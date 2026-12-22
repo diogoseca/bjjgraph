@@ -51,7 +51,8 @@ description: "Master the Pendulum Sweep from Closed Guard to Mount. Learn proper
       "thumbnailUrl": "https://i.ytimg.com/vi/YniHtIW_xbM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YniHtIW_xbM",
       "url": "https://www.youtube.com/watch?v=YniHtIW_xbM",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2015-04-24T17:16:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Pendulum Sweep from Closed Guard to Mount. Learn proper
       "thumbnailUrl": "https://i.ytimg.com/vi/N_VFW8Yd0jI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N_VFW8Yd0jI",
       "url": "https://www.youtube.com/watch?v=N_VFW8Yd0jI",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2020-11-11T10:30:35-08:00"
     }
   ]
 }

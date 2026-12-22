@@ -146,7 +146,8 @@ description: "Leg Weave top perspective: Thread the arm through the available le
       "thumbnailUrl": "https://i.ytimg.com/vi/sNbJLknPgQM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sNbJLknPgQM",
       "url": "https://www.youtube.com/watch?v=sNbJLknPgQM",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2022-09-13T07:20:14-07:00"
     }
   ]
 }

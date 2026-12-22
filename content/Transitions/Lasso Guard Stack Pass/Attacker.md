@@ -197,7 +197,8 @@ description: "Master executing the Lasso Guard Stack Pass. Step-by-step guide to
       "thumbnailUrl": "https://i.ytimg.com/vi/87KLJO21PvE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/87KLJO21PvE",
       "url": "https://www.youtube.com/watch?v=87KLJO21PvE",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2020-05-03T12:14:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Master executing the Lasso Guard Stack Pass. Step-by-step guide to
       "thumbnailUrl": "https://i.ytimg.com/vi/cx7xVS3xuvs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cx7xVS3xuvs",
       "url": "https://www.youtube.com/watch?v=cx7xVS3xuvs",
-      "duration": "PT176S"
+      "duration": "PT176S",
+      "uploadDate": "2025-11-26T16:49:54-08:00"
     }
   ]
 }

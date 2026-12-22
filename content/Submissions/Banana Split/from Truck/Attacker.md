@@ -185,7 +185,8 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
       "thumbnailUrl": "https://i.ytimg.com/vi/AKmsVbDMo6o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AKmsVbDMo6o",
       "url": "https://www.youtube.com/watch?v=AKmsVbDMo6o",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2016-01-10T14:50:48-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
       "thumbnailUrl": "https://i.ytimg.com/vi/OUDbEh7cr4k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OUDbEh7cr4k",
       "url": "https://www.youtube.com/watch?v=OUDbEh7cr4k",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2021-03-01T14:46:45-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
       "thumbnailUrl": "https://i.ytimg.com/vi/W6rQi-vPhsw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/W6rQi-vPhsw",
       "url": "https://www.youtube.com/watch?v=W6rQi-vPhsw",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-09-02T11:50:21-07:00"
     }
   ]
 }

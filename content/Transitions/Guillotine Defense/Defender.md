@@ -157,7 +157,8 @@ description: "How to maintain your guillotine choke against defensive escape att
       "thumbnailUrl": "https://i.ytimg.com/vi/TSHvgheCXpw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TSHvgheCXpw?start=29",
       "url": "https://www.youtube.com/watch?v=TSHvgheCXpw",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2026-05-19T22:13:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "How to maintain your guillotine choke against defensive escape att
       "thumbnailUrl": "https://i.ytimg.com/vi/fvPtHdY_NRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fvPtHdY_NRk",
       "url": "https://www.youtube.com/watch?v=fvPtHdY_NRk",
-      "duration": "PT146S"
+      "duration": "PT146S",
+      "uploadDate": "2017-03-17T05:56:12-07:00"
     }
   ]
 }

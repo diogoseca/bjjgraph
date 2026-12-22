@@ -51,7 +51,8 @@ description: "Master the Electric Chair from lockdown. Complete guide with compr
       "thumbnailUrl": "https://i.ytimg.com/vi/O18n2Z5HISI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O18n2Z5HISI",
       "url": "https://www.youtube.com/watch?v=O18n2Z5HISI",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2023-05-04T08:03:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Electric Chair from lockdown. Complete guide with compr
       "thumbnailUrl": "https://i.ytimg.com/vi/sMbaY4vG2mM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sMbaY4vG2mM",
       "url": "https://www.youtube.com/watch?v=sMbaY4vG2mM",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2020-01-07T21:43:32-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Electric Chair from lockdown. Complete guide with compr
       "thumbnailUrl": "https://i.ytimg.com/vi/I8HLek9eCbg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I8HLek9eCbg",
       "url": "https://www.youtube.com/watch?v=I8HLek9eCbg",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2022-11-25T11:09:35-08:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Electric Chair from lockdown. Complete guide with compr
       "thumbnailUrl": "https://i.ytimg.com/vi/X7JA72d-3vw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X7JA72d-3vw",
       "url": "https://www.youtube.com/watch?v=X7JA72d-3vw",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2023-09-12T17:15:56-07:00"
     }
   ]
 }

@@ -173,7 +173,8 @@ description: "Defend against the mat return from standing rear clinch. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/iyCDzxNfthI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iyCDzxNfthI",
       "url": "https://www.youtube.com/watch?v=iyCDzxNfthI",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2020-03-20T15:23:03-07:00"
     }
   ]
 }

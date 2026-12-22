@@ -165,7 +165,8 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
       "thumbnailUrl": "https://i.ytimg.com/vi/PxmQekq5Zow/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PxmQekq5Zow?start=38",
       "url": "https://www.youtube.com/watch?v=PxmQekq5Zow",
-      "duration": "PT598S"
+      "duration": "PT598S",
+      "uploadDate": "2023-12-19T21:00:20-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dOdO6xJ-TcU",
       "url": "https://www.youtube.com/watch?v=dOdO6xJ-TcU",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2023-10-03T18:54:36-07:00"
     }
   ]
 }

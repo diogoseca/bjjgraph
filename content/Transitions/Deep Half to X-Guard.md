@@ -51,7 +51,8 @@ description: "Master the Deep Half to X-Guard transition in BJJ. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/WWclVTFqucc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WWclVTFqucc?start=24",
       "url": "https://www.youtube.com/watch?v=WWclVTFqucc",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2021-10-23T07:10:33-07:00"
     }
   ]
 }

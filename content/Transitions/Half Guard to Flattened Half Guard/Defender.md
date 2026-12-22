@@ -171,7 +171,8 @@ description: "Defend against being flattened from half guard bottom. Learn frame
       "thumbnailUrl": "https://i.ytimg.com/vi/N_TFrnd2RT0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N_TFrnd2RT0",
       "url": "https://www.youtube.com/watch?v=N_TFrnd2RT0",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2023-05-24T16:09:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Defend against being flattened from half guard bottom. Learn frame
       "thumbnailUrl": "https://i.ytimg.com/vi/I05XdrbakZQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I05XdrbakZQ",
       "url": "https://www.youtube.com/watch?v=I05XdrbakZQ",
-      "duration": "PT338S"
+      "duration": "PT338S",
+      "uploadDate": "2022-05-11T10:42:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -191,7 +193,8 @@ description: "Defend against being flattened from half guard bottom. Learn frame
       "thumbnailUrl": "https://i.ytimg.com/vi/ALhb8nFaFgA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ALhb8nFaFgA",
       "url": "https://www.youtube.com/watch?v=ALhb8nFaFgA",
-      "duration": "PT369S"
+      "duration": "PT369S",
+      "uploadDate": "2019-10-30T14:24:32-07:00"
     }
   ]
 }

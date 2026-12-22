@@ -191,7 +191,8 @@ description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sl
       "thumbnailUrl": "https://i.ytimg.com/vi/di7fsXOGgEg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/di7fsXOGgEg",
       "url": "https://www.youtube.com/watch?v=di7fsXOGgEg",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2018-04-03T06:19:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sl
       "thumbnailUrl": "https://i.ytimg.com/vi/73ukcOj5s74/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/73ukcOj5s74",
       "url": "https://www.youtube.com/watch?v=73ukcOj5s74",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2021-05-12T10:23:46-07:00"
     }
   ]
 }

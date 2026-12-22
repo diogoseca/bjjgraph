@@ -191,7 +191,8 @@ description: "Execute the belly down armbar from turtle top. Master arm isolatio
       "thumbnailUrl": "https://i.ytimg.com/vi/UXPfzHTSCDE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UXPfzHTSCDE",
       "url": "https://www.youtube.com/watch?v=UXPfzHTSCDE",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2023-06-18T19:22:57-07:00"
     }
   ]
 }

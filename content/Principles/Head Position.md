@@ -157,7 +157,8 @@ description: "Maintain useful head alignment and manage the opponent’s head po
       "description": "Head Position film study: Using your head to create passing pressure.",
       "thumbnailUrl": "https://i.ytimg.com/vi/_ADiyj3T7nw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_ADiyj3T7nw",
-      "url": "https://www.youtube.com/watch?v=_ADiyj3T7nw"
+      "url": "https://www.youtube.com/watch?v=_ADiyj3T7nw",
+      "uploadDate": "2022-06-09T13:10:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Maintain useful head alignment and manage the opponent’s head po
       "thumbnailUrl": "https://i.ytimg.com/vi/LTVX-QojYJw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LTVX-QojYJw",
       "url": "https://www.youtube.com/watch?v=LTVX-QojYJw",
-      "duration": "PT637S"
+      "duration": "PT637S",
+      "uploadDate": "2017-10-18T14:29:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Maintain useful head alignment and manage the opponent’s head po
       "thumbnailUrl": "https://i.ytimg.com/vi/HSplh5HeJvE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HSplh5HeJvE",
       "url": "https://www.youtube.com/watch?v=HSplh5HeJvE",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2021-12-04T12:20:37-08:00"
     }
   ]
 }

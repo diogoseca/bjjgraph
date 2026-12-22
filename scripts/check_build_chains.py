@@ -54,6 +54,9 @@ DEPLOY_ONLY = {
     ('python3', 'scripts/check_sitemap_dates.py'): 'sitemap dates against the deploy checkout',
     # LINKS1 (v1.411.0): every internal link of the deployed tree. Spec: tests/internal_links.test.mjs.
     ('python3', 'scripts/check_internal_links.py'): 'internal links of the deployed tree',
+    # VIDEO (v1.416.0): every video item of the deployed tree is complete, and the items hold their floor.
+    # Spec: tests/video_items_test.py (through tests/video_items.test.mjs).
+    ('python3', 'scripts/check_video_items.py', '--built'): 'video items of the deployed tree',
     ('python3', 'scripts/check_systems_payload.py'): 'resolved Systems payload',
     ('python3', 'scripts/check_affiliate_surface.py', '--built'): 'deploy referral state',
     ('python3', 'scripts/check_analytics_surface.py'): 'deploy PostHog environment',
@@ -661,6 +664,8 @@ PR_BUILD_GATES = {
     ('python3', 'scripts/check_sitemap_dates.py'): ('npm run validate:sitemap-dates', ('check_sitemap_dates', 'validate:sitemap-dates')),
     # LINKS1 (v1.411.0), held to the same terms
     ('python3', 'scripts/check_internal_links.py'): ('npm run validate:internal-links', ('check_internal_links', 'validate:internal-links')),
+    # VIDEO (v1.416.0), held to the same terms
+    ('python3', 'scripts/check_video_items.py', '--built'): ('npm run validate:video-items:built', ('check_video_items', 'validate:video-items:built')),
 }
 
 

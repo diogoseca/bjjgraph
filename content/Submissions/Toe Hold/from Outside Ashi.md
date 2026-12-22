@@ -51,7 +51,8 @@ description: "Master the toe hold from Outside Ashi-Garami in BJJ. Complete guid
       "thumbnailUrl": "https://i.ytimg.com/vi/zsnGef5-N2g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zsnGef5-N2g",
       "url": "https://www.youtube.com/watch?v=zsnGef5-N2g",
-      "duration": "PT201S"
+      "duration": "PT201S",
+      "uploadDate": "2022-04-05T08:00:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the toe hold from Outside Ashi-Garami in BJJ. Complete guid
       "thumbnailUrl": "https://i.ytimg.com/vi/tUKGafnOlJo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tUKGafnOlJo",
       "url": "https://www.youtube.com/watch?v=tUKGafnOlJo",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2018-07-05T11:23:41-07:00"
     }
   ]
 }

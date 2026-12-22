@@ -51,7 +51,8 @@ description: "Master Triangle Setup from guard in BJJ. Complete guide covering a
       "thumbnailUrl": "https://i.ytimg.com/vi/CEPp45IenVw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CEPp45IenVw",
       "url": "https://www.youtube.com/watch?v=CEPp45IenVw",
-      "duration": "PT202S"
+      "duration": "PT202S",
+      "uploadDate": "2017-09-20T13:41:12-07:00"
     }
   ]
 }

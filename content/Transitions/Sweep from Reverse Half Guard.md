@@ -51,7 +51,8 @@ description: "Master the Sweep from Reverse Half Guard in BJJ. Momentum-based re
       "thumbnailUrl": "https://i.ytimg.com/vi/15Rs3dVs2uY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/15Rs3dVs2uY",
       "url": "https://www.youtube.com/watch?v=15Rs3dVs2uY",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2015-10-29T06:55:54-07:00"
     }
   ]
 }

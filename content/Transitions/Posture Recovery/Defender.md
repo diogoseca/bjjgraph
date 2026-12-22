@@ -157,7 +157,8 @@ description: "How to prevent Posture Recovery in BJJ. Recognition cues, grip ret
       "thumbnailUrl": "https://i.ytimg.com/vi/dTWJ181R4uo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dTWJ181R4uo",
       "url": "https://www.youtube.com/watch?v=dTWJ181R4uo",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2023-02-08T20:24:47-08:00"
     }
   ]
 }

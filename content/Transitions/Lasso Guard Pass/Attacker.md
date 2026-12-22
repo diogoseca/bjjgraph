@@ -185,7 +185,8 @@ description: "How to execute Lasso Guard Pass in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/EdLPqtAm5yQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EdLPqtAm5yQ",
       "url": "https://www.youtube.com/watch?v=EdLPqtAm5yQ",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2019-04-16T10:03:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Lasso Guard Pass in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/eXriz8Oz99I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eXriz8Oz99I",
       "url": "https://www.youtube.com/watch?v=eXriz8Oz99I",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2023-09-06T15:19:57-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "The Hindulotine is a leg-in guillotine from Hindu Control, using a
       "thumbnailUrl": "https://i.ytimg.com/vi/YbOV4vESByc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YbOV4vESByc",
       "url": "https://www.youtube.com/watch?v=YbOV4vESByc",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2020-09-23T15:17:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "The Hindulotine is a leg-in guillotine from Hindu Control, using a
       "thumbnailUrl": "https://i.ytimg.com/vi/6UwoAQt6u6o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6UwoAQt6u6o",
       "url": "https://www.youtube.com/watch?v=6UwoAQt6u6o",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2019-08-08T02:26:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "The Hindulotine is a leg-in guillotine from Hindu Control, using a
       "thumbnailUrl": "https://i.ytimg.com/vi/99Mq930QVfY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/99Mq930QVfY",
       "url": "https://www.youtube.com/watch?v=99Mq930QVfY",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2023-01-27T04:29:05-08:00"
     }
   ]
 }

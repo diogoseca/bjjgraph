@@ -165,7 +165,8 @@ description: "Defend the outside heel hook from 50-50 guard. Recognition cues, h
       "thumbnailUrl": "https://i.ytimg.com/vi/Wobk37PLXjQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wobk37PLXjQ",
       "url": "https://www.youtube.com/watch?v=Wobk37PLXjQ",
-      "duration": "PT156S"
+      "duration": "PT156S",
+      "uploadDate": "2020-03-21T12:40:43-07:00"
     }
   ]
 }

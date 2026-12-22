@@ -165,7 +165,8 @@ description: "Defend against the Old School Pass in BJJ. Recognition cues, defen
       "thumbnailUrl": "https://i.ytimg.com/vi/tcS7oBdpRW0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tcS7oBdpRW0",
       "url": "https://www.youtube.com/watch?v=tcS7oBdpRW0",
-      "duration": "PT304S"
+      "duration": "PT304S",
+      "uploadDate": "2022-02-25T11:42:04-08:00"
     }
   ]
 }

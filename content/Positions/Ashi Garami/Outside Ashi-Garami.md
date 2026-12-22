@@ -51,7 +51,8 @@ description: "Master Outside Ashi-Garami position in BJJ. Strategic guide coveri
       "thumbnailUrl": "https://i.ytimg.com/vi/pRqoNs4K7cI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pRqoNs4K7cI",
       "url": "https://www.youtube.com/watch?v=pRqoNs4K7cI",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2021-11-11T07:31:22-08:00"
     }
   ]
 }

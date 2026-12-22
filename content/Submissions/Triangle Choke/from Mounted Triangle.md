@@ -51,7 +51,8 @@ description: "Master the triangle choke from mounted triangle position. Learn fi
       "thumbnailUrl": "https://i.ytimg.com/vi/kJl4h31H4Lk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kJl4h31H4Lk?start=215",
       "url": "https://www.youtube.com/watch?v=kJl4h31H4Lk",
-      "duration": "PT317S"
+      "duration": "PT317S",
+      "uploadDate": "2015-04-18T15:05:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the triangle choke from mounted triangle position. Learn fi
       "thumbnailUrl": "https://i.ytimg.com/vi/8f6rsOtI_HU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8f6rsOtI_HU",
       "url": "https://www.youtube.com/watch?v=8f6rsOtI_HU",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2022-01-17T10:15:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the triangle choke from mounted triangle position. Learn fi
       "thumbnailUrl": "https://i.ytimg.com/vi/XWR8C2xp1SU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XWR8C2xp1SU",
       "url": "https://www.youtube.com/watch?v=XWR8C2xp1SU",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2023-09-02T11:46:31-07:00"
     }
   ]
 }

@@ -166,7 +166,8 @@ description: "How to defend against Kosoto Gake in BJJ. Recognition cues, defens
       "thumbnailUrl": "https://i.ytimg.com/vi/rLb8zS7GQpg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rLb8zS7GQpg?start=37",
       "url": "https://www.youtube.com/watch?v=rLb8zS7GQpg",
-      "duration": "PT166S"
+      "duration": "PT166S",
+      "uploadDate": "2024-12-26T16:43:39-08:00"
     }
   ]
 }

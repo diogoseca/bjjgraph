@@ -165,7 +165,8 @@ description: "Defend the Technical Mount to Back Control transition in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/NHrpJdU8wCQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NHrpJdU8wCQ",
       "url": "https://www.youtube.com/watch?v=NHrpJdU8wCQ",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2018-09-09T16:26:33-07:00"
     }
   ]
 }

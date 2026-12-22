@@ -191,7 +191,8 @@ description: "Learn to attack the heel hook from 50-50 Guard. Step-by-step execu
       "thumbnailUrl": "https://i.ytimg.com/vi/eb6ujAO09SY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eb6ujAO09SY",
       "url": "https://www.youtube.com/watch?v=eb6ujAO09SY",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2019-09-04T11:54:17-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Defend against the Kimura Counter via Roll. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/jMbFs98ox60/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jMbFs98ox60",
       "url": "https://www.youtube.com/watch?v=jMbFs98ox60",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2017-01-21T14:23:30-08:00"
     }
   ]
 }

@@ -52,7 +52,8 @@ description: "Master the Omoplata shoulder lock in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/TNvcL55uvrE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TNvcL55uvrE",
       "url": "https://www.youtube.com/watch?v=TNvcL55uvrE",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2017-05-06T09:20:56-07:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Omoplata shoulder lock in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/zZv3V0b3tqg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zZv3V0b3tqg",
       "url": "https://www.youtube.com/watch?v=zZv3V0b3tqg",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2015-03-19T21:07:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Omoplata shoulder lock in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/HtMbIJCiz-4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HtMbIJCiz-4",
       "url": "https://www.youtube.com/watch?v=HtMbIJCiz-4",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2017-06-30T12:10:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -82,7 +85,8 @@ description: "Master the Omoplata shoulder lock in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/hZMbgWNh7MI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hZMbgWNh7MI",
       "url": "https://www.youtube.com/watch?v=hZMbgWNh7MI",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2021-09-17T05:45:32-07:00"
     }
   ]
 }

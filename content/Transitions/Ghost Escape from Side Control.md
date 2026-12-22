@@ -51,7 +51,8 @@ description: "Learn the Ghost Escape from Side Control in BJJ. Expert guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/gawKiLxmZbc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gawKiLxmZbc",
       "url": "https://www.youtube.com/watch?v=gawKiLxmZbc",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2019-06-14T18:07:53-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn the Ghost Escape from Side Control in BJJ. Expert guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/_4Ahdd-O8FM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_4Ahdd-O8FM",
       "url": "https://www.youtube.com/watch?v=_4Ahdd-O8FM",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2023-06-22T16:28:47-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Lapel Sweep to Back in BJJ. Step-by-step execution from
       "thumbnailUrl": "https://i.ytimg.com/vi/LmKuASuN_Hs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LmKuASuN_Hs",
       "url": "https://www.youtube.com/watch?v=LmKuASuN_Hs",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2014-10-21T19:29:04-07:00"
     }
   ]
 }

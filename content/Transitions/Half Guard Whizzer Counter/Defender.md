@@ -144,7 +144,8 @@ description: "How to defend the Half Guard Whizzer Counter in BJJ. Bottom-game p
       "thumbnailUrl": "https://i.ytimg.com/vi/QpiSPUtLtpE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QpiSPUtLtpE",
       "url": "https://www.youtube.com/watch?v=QpiSPUtLtpE",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2022-07-03T05:45:26-07:00"
     }
   ]
 }

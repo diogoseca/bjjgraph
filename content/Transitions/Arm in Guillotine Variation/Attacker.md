@@ -191,7 +191,8 @@ description: "How to execute the arm-in guillotine variation from top guillotine
       "thumbnailUrl": "https://i.ytimg.com/vi/8AGCNn4ElSA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8AGCNn4ElSA",
       "url": "https://www.youtube.com/watch?v=8AGCNn4ElSA",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2023-10-10T19:43:31-07:00"
     }
   ]
 }

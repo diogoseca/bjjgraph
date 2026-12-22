@@ -158,7 +158,8 @@ description: "Control point hierarchy helps you choose which grip or contact mat
       "thumbnailUrl": "https://i.ytimg.com/vi/OVNThMHxY4k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OVNThMHxY4k",
       "url": "https://www.youtube.com/watch?v=OVNThMHxY4k",
-      "duration": "PT275S"
+      "duration": "PT275S",
+      "uploadDate": "2023-05-09T06:31:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Control point hierarchy helps you choose which grip or contact mat
       "thumbnailUrl": "https://i.ytimg.com/vi/x_IrC_-zzYU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/x_IrC_-zzYU",
       "url": "https://www.youtube.com/watch?v=x_IrC_-zzYU",
-      "duration": "PT598S"
+      "duration": "PT598S",
+      "uploadDate": "2023-10-01T02:51:34-07:00"
     }
   ]
 }

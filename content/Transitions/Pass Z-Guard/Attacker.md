@@ -191,7 +191,8 @@ description: "Complete guide to passing Z-Guard as the top player. Systematic kn
       "thumbnailUrl": "https://i.ytimg.com/vi/Nuh4wnROi-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Nuh4wnROi-c",
       "url": "https://www.youtube.com/watch?v=Nuh4wnROi-c",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2015-09-26T20:09:58-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete guide to passing Z-Guard as the top player. Systematic kn
       "thumbnailUrl": "https://i.ytimg.com/vi/MvsgiCFdQPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MvsgiCFdQPA",
       "url": "https://www.youtube.com/watch?v=MvsgiCFdQPA",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2023-09-07T09:39:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Complete guide to passing Z-Guard as the top player. Systematic kn
       "thumbnailUrl": "https://i.ytimg.com/vi/4LIBFmas-oE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4LIBFmas-oE",
       "url": "https://www.youtube.com/watch?v=4LIBFmas-oE",
-      "duration": "PT152S"
+      "duration": "PT152S",
+      "uploadDate": "2023-03-28T09:50:16-07:00"
     }
   ]
 }

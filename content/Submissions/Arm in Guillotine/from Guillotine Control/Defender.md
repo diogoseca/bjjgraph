@@ -159,7 +159,8 @@ description: "Learn to defend and escape the arm-in guillotine from guillotine c
       "thumbnailUrl": "https://i.ytimg.com/vi/tUU62NEPzVU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tUU62NEPzVU",
       "url": "https://www.youtube.com/watch?v=tUU62NEPzVU",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2017-03-22T13:14:37-07:00"
     }
   ]
 }

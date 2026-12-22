@@ -170,7 +170,8 @@ description: "Navigate Butterfly Guard Top in BJJ. Passing strategies against ho
       "thumbnailUrl": "https://i.ytimg.com/vi/cUTZ4bpZVUU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cUTZ4bpZVUU",
       "url": "https://www.youtube.com/watch?v=cUTZ4bpZVUU",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2022-12-14T11:46:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Navigate Butterfly Guard Top in BJJ. Passing strategies against ho
       "thumbnailUrl": "https://i.ytimg.com/vi/khanfPFPpIc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/khanfPFPpIc",
       "url": "https://www.youtube.com/watch?v=khanfPFPpIc",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2018-02-07T17:00:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Navigate Butterfly Guard Top in BJJ. Passing strategies against ho
       "thumbnailUrl": "https://i.ytimg.com/vi/yo6xI2LammA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yo6xI2LammA",
       "url": "https://www.youtube.com/watch?v=yo6xI2LammA",
-      "duration": "PT98S"
+      "duration": "PT98S",
+      "uploadDate": "2023-08-30T00:04:27-07:00"
     }
   ]
 }

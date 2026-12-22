@@ -157,7 +157,8 @@ description: "Learn to counter the Escape from Crab Ride in BJJ. Guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/qp--XOaaFjk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qp--XOaaFjk",
       "url": "https://www.youtube.com/watch?v=qp--XOaaFjk",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2019-08-15T22:43:32-07:00"
     }
   ]
 }

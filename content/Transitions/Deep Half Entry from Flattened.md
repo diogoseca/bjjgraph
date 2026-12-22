@@ -51,7 +51,8 @@ description: "Master the Deep Half Entry from Flattened Half Guard. Complete gui
       "thumbnailUrl": "https://i.ytimg.com/vi/shyc7vVYosI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/shyc7vVYosI",
       "url": "https://www.youtube.com/watch?v=shyc7vVYosI",
-      "duration": "PT132S"
+      "duration": "PT132S",
+      "uploadDate": "2024-09-24T07:22:21-07:00"
     }
   ]
 }

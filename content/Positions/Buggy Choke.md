@@ -51,7 +51,8 @@ description: "Buggy Choke control is a bottom-side-control head-and-arm enclosur
       "thumbnailUrl": "https://i.ytimg.com/vi/mUwBihCvZl8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mUwBihCvZl8",
       "url": "https://www.youtube.com/watch?v=mUwBihCvZl8",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2023-03-03T18:55:23-08:00"
     }
   ]
 }

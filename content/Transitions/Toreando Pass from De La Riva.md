@@ -51,7 +51,8 @@ description: "Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/XO_i9aiSuHU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XO_i9aiSuHU",
       "url": "https://www.youtube.com/watch?v=XO_i9aiSuHU",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2022-06-05T14:20:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/F3Io4_p10Mg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/F3Io4_p10Mg",
       "url": "https://www.youtube.com/watch?v=F3Io4_p10Mg",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2020-06-12T21:11:27-07:00"
     }
   ]
 }

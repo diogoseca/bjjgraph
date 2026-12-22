@@ -51,7 +51,8 @@ description: "Master the Sweep from Knee Shield in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/hU61Nd_Vzys/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hU61Nd_Vzys",
       "url": "https://www.youtube.com/watch?v=hU61Nd_Vzys",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2022-01-01T10:06:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Sweep from Knee Shield in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/YEVojixbKs8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YEVojixbKs8",
       "url": "https://www.youtube.com/watch?v=YEVojixbKs8",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-07-12T23:55:41-07:00"
     }
   ]
 }

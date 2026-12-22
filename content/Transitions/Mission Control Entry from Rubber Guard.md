@@ -51,7 +51,8 @@ description: "Master Mission Control entry from Rubber Guard in BJJ. Learn grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/hc5zImDLQ7k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hc5zImDLQ7k",
       "url": "https://www.youtube.com/watch?v=hc5zImDLQ7k",
-      "duration": "PT46S"
+      "duration": "PT46S",
+      "uploadDate": "2008-05-13T05:38:07-07:00"
     }
   ]
 }

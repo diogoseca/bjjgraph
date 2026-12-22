@@ -197,7 +197,8 @@ description: "Complete guide to executing the clinch break in BJJ. Learn frame c
       "thumbnailUrl": "https://i.ytimg.com/vi/yEGyEjjgkKU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yEGyEjjgkKU",
       "url": "https://www.youtube.com/watch?v=yEGyEjjgkKU",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2020-10-08T10:10:48-07:00"
     }
   ]
 }

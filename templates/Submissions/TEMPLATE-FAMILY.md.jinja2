@@ -42,8 +42,11 @@ description: "{{ description }}"
 {# --- Film study clips: curated by scripts/source_clips.py, never AI-authored --- #}
 {%- set film_clips = clips if clips is defined and clips else [] %}
 {%- set film_context = name %}
+{#- Markup only: an item without its upload date is invalid, so a dateless clip emits none
+    (scripts/check_video_items.py). The visible film-study section below keeps every clip. #}
+{%- set dated_clips = film_clips | selectattr("upload_date") | list %}
 
-{% if film_clips %}
+{% if dated_clips %}
 <!-- Schema Markup - VideoObject (curated film-study clips) -->
 <script type="application/ld+json">
 {
@@ -51,7 +54,7 @@ description: "{{ description }}"
   "@type": "ItemList",
   "name": {{ (film_context ~ " — Film Study") | tojson }},
   "itemListElement": [
-    {%- for clip in film_clips %}
+    {%- for clip in dated_clips %}
     {
       "@type": "VideoObject",
       "position": {{ loop.index }},
@@ -62,10 +65,8 @@ description: "{{ description }}"
       "url": {{ ("https://www.youtube.com/watch?v=" ~ clip.id) | tojson }}
       {%- if clip.duration %},
       "duration": {{ ("PT" ~ (clip.duration) ~ "S") | jsonstr }}
-      {%- endif %}
-      {%- if clip.upload_date %},
+      {%- endif %},
       "uploadDate": {{ clip.upload_date | tojson }}
-      {%- endif %}
     }{{ "," if not loop.last else "" }}
     {%- endfor %}
   ]

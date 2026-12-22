@@ -51,7 +51,8 @@ description: "Master the push knee reguard escape from Knee on Belly in BJJ. Ess
       "thumbnailUrl": "https://i.ytimg.com/vi/poy0wagXBAU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/poy0wagXBAU",
       "url": "https://www.youtube.com/watch?v=poy0wagXBAU",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2017-07-25T00:23:35-07:00"
     }
   ]
 }

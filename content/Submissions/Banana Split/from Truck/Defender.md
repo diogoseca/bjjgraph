@@ -159,7 +159,8 @@ description: "How to defend against the Banana Split from the truck in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/BbpHFRU7Irs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BbpHFRU7Irs",
       "url": "https://www.youtube.com/watch?v=BbpHFRU7Irs",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2021-09-21T10:52:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "How to defend against the Banana Split from the truck in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/E_4Qtm1I9T0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E_4Qtm1I9T0",
       "url": "https://www.youtube.com/watch?v=E_4Qtm1I9T0",
-      "duration": "PT69S"
+      "duration": "PT69S",
+      "uploadDate": "2015-11-10T18:21:47-08:00"
     }
   ]
 }

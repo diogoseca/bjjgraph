@@ -158,7 +158,8 @@ description: "Control the opponent’s hips with weight, contact, and angle chan
       "thumbnailUrl": "https://i.ytimg.com/vi/eU2MKcq5we0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eU2MKcq5we0",
       "url": "https://www.youtube.com/watch?v=eU2MKcq5we0",
-      "duration": "PT353S"
+      "duration": "PT353S",
+      "uploadDate": "2016-04-25T13:20:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Control the opponent’s hips with weight, contact, and angle chan
       "thumbnailUrl": "https://i.ytimg.com/vi/mzAgY0QUtnc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mzAgY0QUtnc",
       "url": "https://www.youtube.com/watch?v=mzAgY0QUtnc",
-      "duration": "PT785S"
+      "duration": "PT785S",
+      "uploadDate": "2021-02-13T08:58:34-08:00"
     }
   ]
 }

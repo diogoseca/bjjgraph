@@ -185,7 +185,8 @@ description: "How to execute Darce from Lockdown Counter in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/R54Wr2lYfEQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R54Wr2lYfEQ",
       "url": "https://www.youtube.com/watch?v=R54Wr2lYfEQ",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2008-10-06T01:42:16-07:00"
     }
   ]
 }

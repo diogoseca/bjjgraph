@@ -157,7 +157,8 @@ description: "Complete guide to defending the Backstep from Single Leg X-Guard. 
       "thumbnailUrl": "https://i.ytimg.com/vi/ZXnPR5zNNXQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZXnPR5zNNXQ?start=228",
       "url": "https://www.youtube.com/watch?v=ZXnPR5zNNXQ",
-      "duration": "PT550S"
+      "duration": "PT550S",
+      "uploadDate": "2019-07-18T15:29:16-07:00"
     }
   ]
 }

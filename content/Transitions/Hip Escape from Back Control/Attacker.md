@@ -197,7 +197,8 @@ description: "Master executing the hip escape from back control bottom in BJJ. D
       "thumbnailUrl": "https://i.ytimg.com/vi/RR-T-7E7yjo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RR-T-7E7yjo",
       "url": "https://www.youtube.com/watch?v=RR-T-7E7yjo",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2020-03-20T16:36:02-07:00"
     }
   ]
 }

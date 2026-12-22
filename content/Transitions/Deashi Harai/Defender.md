@@ -165,7 +165,8 @@ description: "How to defend against Deashi Harai in BJJ. Recognition cues, defen
       "thumbnailUrl": "https://i.ytimg.com/vi/klXnE1xnfKI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/klXnE1xnfKI",
       "url": "https://www.youtube.com/watch?v=klXnE1xnfKI",
-      "duration": "PT12S"
+      "duration": "PT12S",
+      "uploadDate": "2018-11-11T19:31:35-08:00"
     }
   ]
 }

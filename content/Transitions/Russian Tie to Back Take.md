@@ -51,7 +51,8 @@ description: "Master the Russian Tie to Back Take in BJJ. Step-by-step execution
       "thumbnailUrl": "https://i.ytimg.com/vi/NFRtUW5ZIvo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NFRtUW5ZIvo",
       "url": "https://www.youtube.com/watch?v=NFRtUW5ZIvo",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2021-06-01T14:10:54-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Complete guide to preventing the Cartwheel Escape from Omoplata in
       "thumbnailUrl": "https://i.ytimg.com/vi/NZEf9jXzCYA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NZEf9jXzCYA",
       "url": "https://www.youtube.com/watch?v=NZEf9jXzCYA",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2020-04-18T04:24:14-07:00"
     }
   ]
 }

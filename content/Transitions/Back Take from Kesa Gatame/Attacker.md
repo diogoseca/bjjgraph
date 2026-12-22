@@ -197,7 +197,8 @@ description: "Execute the Back Take from Kesa Gatame. Step-by-step guide for bot
       "thumbnailUrl": "https://i.ytimg.com/vi/AQlh8Pa7G3c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AQlh8Pa7G3c",
       "url": "https://www.youtube.com/watch?v=AQlh8Pa7G3c",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2022-01-19T16:17:12-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the Back Take from Kesa Gatame. Step-by-step guide for bot
       "thumbnailUrl": "https://i.ytimg.com/vi/V_L7POoXVv0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/V_L7POoXVv0",
       "url": "https://www.youtube.com/watch?v=V_L7POoXVv0",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2013-01-21T18:55:38-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Z-Guard Pass in BJJ. Complete guide to collapsing the k
       "thumbnailUrl": "https://i.ytimg.com/vi/Nuh4wnROi-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Nuh4wnROi-c",
       "url": "https://www.youtube.com/watch?v=Nuh4wnROi-c",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2015-09-26T20:09:58-07:00"
     }
   ]
 }

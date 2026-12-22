@@ -171,7 +171,8 @@ description: "Master Ushiro Kesa Gatame Bottom escape techniques. Complete defen
       "thumbnailUrl": "https://i.ytimg.com/vi/4QuzAAucQsA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4QuzAAucQsA",
       "url": "https://www.youtube.com/watch?v=4QuzAAucQsA",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-02-04T19:00:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master Ushiro Kesa Gatame Bottom escape techniques. Complete defen
       "thumbnailUrl": "https://i.ytimg.com/vi/9kdzSOMmtMo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9kdzSOMmtMo",
       "url": "https://www.youtube.com/watch?v=9kdzSOMmtMo",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-11-27T16:07:29-08:00"
     }
   ]
 }

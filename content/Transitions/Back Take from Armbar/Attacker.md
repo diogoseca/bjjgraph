@@ -191,7 +191,8 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/XYBC7viDFnU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XYBC7viDFnU",
       "url": "https://www.youtube.com/watch?v=XYBC7viDFnU",
-      "duration": "PT98S"
+      "duration": "PT98S",
+      "uploadDate": "2019-02-06T10:59:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/9upGcbIutvs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9upGcbIutvs",
       "url": "https://www.youtube.com/watch?v=9upGcbIutvs",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2022-09-13T05:05:34-07:00"
     }
   ]
 }

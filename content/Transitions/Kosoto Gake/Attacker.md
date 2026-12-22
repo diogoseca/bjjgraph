@@ -186,7 +186,8 @@ description: "How to execute Kosoto Gake in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/8b6kY4s4zH4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8b6kY4s4zH4",
       "url": "https://www.youtube.com/watch?v=8b6kY4s4zH4",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2020-09-13T21:00:02-07:00"
     }
   ]
 }

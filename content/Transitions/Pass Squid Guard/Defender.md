@@ -157,7 +157,8 @@ description: "Complete guide to defending against Squid Guard passes as the bott
       "thumbnailUrl": "https://i.ytimg.com/vi/m-Xm38PGwN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/m-Xm38PGwN0?start=26",
       "url": "https://www.youtube.com/watch?v=m-Xm38PGwN0",
-      "duration": "PT189S"
+      "duration": "PT189S",
+      "uploadDate": "2025-10-04T06:28:55-07:00"
     }
   ]
 }

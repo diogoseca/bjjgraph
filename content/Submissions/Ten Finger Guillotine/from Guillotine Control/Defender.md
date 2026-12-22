@@ -165,7 +165,8 @@ description: "How to defend and escape the Ten Finger Guillotine from Guillotine
       "thumbnailUrl": "https://i.ytimg.com/vi/P5GX0W1FTH0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P5GX0W1FTH0",
       "url": "https://www.youtube.com/watch?v=P5GX0W1FTH0",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2012-01-26T11:01:22-08:00"
     }
   ]
 }

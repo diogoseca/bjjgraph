@@ -170,7 +170,8 @@ description: "Master Double Unders top position in BJJ. Dominant pressure passin
       "thumbnailUrl": "https://i.ytimg.com/vi/wBZrTpuXV50/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBZrTpuXV50",
       "url": "https://www.youtube.com/watch?v=wBZrTpuXV50",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-06-01T13:28:30-07:00"
     }
   ]
 }

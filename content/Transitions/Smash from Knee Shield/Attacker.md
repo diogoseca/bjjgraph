@@ -197,7 +197,8 @@ description: "Learn to execute the Smash from Knee Shield as the attacking passe
       "thumbnailUrl": "https://i.ytimg.com/vi/_9l1Lc6Zgqg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_9l1Lc6Zgqg?start=168",
       "url": "https://www.youtube.com/watch?v=_9l1Lc6Zgqg",
-      "duration": "PT679S"
+      "duration": "PT679S",
+      "uploadDate": "2025-03-07T07:15:06-08:00"
     }
   ]
 }

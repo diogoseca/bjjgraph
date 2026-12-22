@@ -158,7 +158,8 @@ description: "Air chokes put pressure on the front of the neck and restrict airf
       "thumbnailUrl": "https://i.ytimg.com/vi/bS_TpAK0kwQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bS_TpAK0kwQ",
       "url": "https://www.youtube.com/watch?v=bS_TpAK0kwQ",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2019-04-14T10:46:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Air chokes put pressure on the front of the neck and restrict airf
       "thumbnailUrl": "https://i.ytimg.com/vi/uKpQYwVJASQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uKpQYwVJASQ",
       "url": "https://www.youtube.com/watch?v=uKpQYwVJASQ",
-      "duration": "PT275S"
+      "duration": "PT275S",
+      "uploadDate": "2020-12-18T12:00:12-08:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Air chokes put pressure on the front of the neck and restrict airf
       "thumbnailUrl": "https://i.ytimg.com/vi/zmoyANCY4To/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zmoyANCY4To",
       "url": "https://www.youtube.com/watch?v=zmoyANCY4To",
-      "duration": "PT301S"
+      "duration": "PT301S",
+      "uploadDate": "2025-03-31T20:26:26-07:00"
     }
   ]
 }

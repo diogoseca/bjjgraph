@@ -165,7 +165,8 @@ description: "Learn to prevent the Deep Half Entry from Flattened Half Guard. Re
       "thumbnailUrl": "https://i.ytimg.com/vi/K0XMj9BNJ8U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K0XMj9BNJ8U",
       "url": "https://www.youtube.com/watch?v=K0XMj9BNJ8U",
-      "duration": "PT133S"
+      "duration": "PT133S",
+      "uploadDate": "2022-10-20T21:38:37-07:00"
     }
   ]
 }

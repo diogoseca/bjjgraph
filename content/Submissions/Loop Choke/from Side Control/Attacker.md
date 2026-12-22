@@ -191,7 +191,8 @@ description: "How to execute the Loop Choke from Side Control in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/PAbRHZXGr8Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PAbRHZXGr8Q",
       "url": "https://www.youtube.com/watch?v=PAbRHZXGr8Q",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2022-08-22T18:55:27-07:00"
     }
   ]
 }

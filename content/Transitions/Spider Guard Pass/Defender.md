@@ -171,7 +171,8 @@ description: "How to defend against Spider Guard Pass in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/P0MjwfaMlFE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P0MjwfaMlFE?start=41",
       "url": "https://www.youtube.com/watch?v=P0MjwfaMlFE",
-      "duration": "PT185S"
+      "duration": "PT185S",
+      "uploadDate": "2021-11-23T12:56:37-08:00"
     }
   ]
 }

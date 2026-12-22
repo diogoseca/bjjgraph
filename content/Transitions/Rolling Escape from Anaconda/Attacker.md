@@ -185,7 +185,8 @@ description: "Rolling Escape from Anaconda (attacker): An arm passing beneath th
       "thumbnailUrl": "https://i.ytimg.com/vi/czQckiDogRc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/czQckiDogRc",
       "url": "https://www.youtube.com/watch?v=czQckiDogRc",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2017-04-27T13:13:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Rolling Escape from Anaconda (attacker): An arm passing beneath th
       "thumbnailUrl": "https://i.ytimg.com/vi/SXm9wA1HcvM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SXm9wA1HcvM",
       "url": "https://www.youtube.com/watch?v=SXm9wA1HcvM",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2017-02-15T06:12:01-08:00"
     }
   ]
 }

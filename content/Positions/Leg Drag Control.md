@@ -51,7 +51,8 @@ description: "Master leg drag control in BJJ. Complete analysis of this dominant
       "thumbnailUrl": "https://i.ytimg.com/vi/9CkRlTtnYOk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9CkRlTtnYOk",
       "url": "https://www.youtube.com/watch?v=9CkRlTtnYOk",
-      "duration": "PT597S"
+      "duration": "PT597S",
+      "uploadDate": "2018-03-17T08:48:33-07:00"
     }
   ]
 }

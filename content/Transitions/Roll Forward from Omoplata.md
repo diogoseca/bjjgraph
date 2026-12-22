@@ -51,7 +51,8 @@ description: "Master the Roll Forward from Omoplata in BJJ. Complete guide cover
       "thumbnailUrl": "https://i.ytimg.com/vi/ujD1jcDyF7Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ujD1jcDyF7Y",
       "url": "https://www.youtube.com/watch?v=ujD1jcDyF7Y",
-      "duration": "PT124S"
+      "duration": "PT124S",
+      "uploadDate": "2012-03-19T08:33:24-07:00"
     }
   ]
 }

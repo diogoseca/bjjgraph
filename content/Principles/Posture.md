@@ -157,7 +157,8 @@ description: "Maintain or recover useful body alignment while using grips, legs,
       "description": "Posture film study: Fixing posture to get past the knee cut.",
       "thumbnailUrl": "https://i.ytimg.com/vi/mIrzLpUr2VE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mIrzLpUr2VE",
-      "url": "https://www.youtube.com/watch?v=mIrzLpUr2VE"
+      "url": "https://www.youtube.com/watch?v=mIrzLpUr2VE",
+      "uploadDate": "2026-08-14T08:57:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Maintain or recover useful body alignment while using grips, legs,
       "thumbnailUrl": "https://i.ytimg.com/vi/WtnCe6LPJJ8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WtnCe6LPJJ8",
       "url": "https://www.youtube.com/watch?v=WtnCe6LPJJ8",
-      "duration": "PT479S"
+      "duration": "PT479S",
+      "uploadDate": "2009-03-22T23:23:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Maintain or recover useful body alignment while using grips, legs,
       "thumbnailUrl": "https://i.ytimg.com/vi/onODo5EQkrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/onODo5EQkrk",
       "url": "https://www.youtube.com/watch?v=onODo5EQkrk",
-      "duration": "PT359S"
+      "duration": "PT359S",
+      "uploadDate": "2022-01-31T09:58:54-08:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Maintain or recover useful body alignment while using grips, legs,
       "thumbnailUrl": "https://i.ytimg.com/vi/jx120fTdOfA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jx120fTdOfA",
       "url": "https://www.youtube.com/watch?v=jx120fTdOfA",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2023-10-25T14:20:22-07:00"
     }
   ]
 }

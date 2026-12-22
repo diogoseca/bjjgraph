@@ -51,7 +51,8 @@ description: "Master the Flying Kneebar in BJJ. Complete guide with safety proto
       "thumbnailUrl": "https://i.ytimg.com/vi/IuBrliVbU24/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IuBrliVbU24",
       "url": "https://www.youtube.com/watch?v=IuBrliVbU24",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2025-01-13T23:44:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Flying Kneebar in BJJ. Complete guide with safety proto
       "thumbnailUrl": "https://i.ytimg.com/vi/l9qAHPNbCfM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l9qAHPNbCfM",
       "url": "https://www.youtube.com/watch?v=l9qAHPNbCfM",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2021-11-02T15:37:29-07:00"
     }
   ]
 }

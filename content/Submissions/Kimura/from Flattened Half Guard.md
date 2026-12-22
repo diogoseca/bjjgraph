@@ -51,7 +51,8 @@ description: "Master the Kimura shoulder lock from flattened half guard top. Exp
       "thumbnailUrl": "https://i.ytimg.com/vi/E2eGqpQOmd8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E2eGqpQOmd8",
       "url": "https://www.youtube.com/watch?v=E2eGqpQOmd8",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2012-01-17T10:53:19-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kimura shoulder lock from flattened half guard top. Exp
       "thumbnailUrl": "https://i.ytimg.com/vi/0bDeYhoETD4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0bDeYhoETD4?start=52",
       "url": "https://www.youtube.com/watch?v=0bDeYhoETD4",
-      "duration": "PT223S"
+      "duration": "PT223S",
+      "uploadDate": "2013-06-28T12:52:03-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Kimura shoulder lock from flattened half guard top. Exp
       "thumbnailUrl": "https://i.ytimg.com/vi/WS4OuwGvi9Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WS4OuwGvi9Y",
       "url": "https://www.youtube.com/watch?v=WS4OuwGvi9Y",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2021-06-19T14:48:59-07:00"
     }
   ]
 }

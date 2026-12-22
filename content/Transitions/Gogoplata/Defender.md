@@ -165,7 +165,8 @@ description: "How to defend against Gogoplata in BJJ. Recognition cues, defensiv
       "thumbnailUrl": "https://i.ytimg.com/vi/ROgt8e30a3s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ROgt8e30a3s",
       "url": "https://www.youtube.com/watch?v=ROgt8e30a3s",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2012-08-26T05:47:43-07:00"
     }
   ]
 }

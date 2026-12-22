@@ -51,7 +51,8 @@ description: "Learn how to flatten your opponent from half guard top in BJJ. Mas
       "thumbnailUrl": "https://i.ytimg.com/vi/y9MAxM0jRzw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/y9MAxM0jRzw?start=137",
       "url": "https://www.youtube.com/watch?v=y9MAxM0jRzw",
-      "duration": "PT533S"
+      "duration": "PT533S",
+      "uploadDate": "2025-08-14T15:16:15-07:00"
     }
   ]
 }

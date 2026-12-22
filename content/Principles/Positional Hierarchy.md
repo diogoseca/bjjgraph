@@ -158,7 +158,8 @@ description: "Compare control and available attacks when choosing whether to hol
       "thumbnailUrl": "https://i.ytimg.com/vi/JMrGBjDctd4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JMrGBjDctd4",
       "url": "https://www.youtube.com/watch?v=JMrGBjDctd4",
-      "duration": "PT1548S"
+      "duration": "PT1548S",
+      "uploadDate": "2019-06-19T10:38:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Compare control and available attacks when choosing whether to hol
       "thumbnailUrl": "https://i.ytimg.com/vi/x_IrC_-zzYU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/x_IrC_-zzYU",
       "url": "https://www.youtube.com/watch?v=x_IrC_-zzYU",
-      "duration": "PT598S"
+      "duration": "PT598S",
+      "uploadDate": "2023-10-01T02:51:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Compare control and available attacks when choosing whether to hol
       "thumbnailUrl": "https://i.ytimg.com/vi/duFyN9AoWyE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/duFyN9AoWyE",
       "url": "https://www.youtube.com/watch?v=duFyN9AoWyE",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2020-07-30T23:00:09-07:00"
     }
   ]
 }

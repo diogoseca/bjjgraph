@@ -51,7 +51,8 @@ description: "Master the Peruvian Necktie in BJJ. Complete guide covering front 
       "thumbnailUrl": "https://i.ytimg.com/vi/7J0hJPRPpRQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7J0hJPRPpRQ",
       "url": "https://www.youtube.com/watch?v=7J0hJPRPpRQ",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2020-08-14T21:00:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Peruvian Necktie in BJJ. Complete guide covering front 
       "thumbnailUrl": "https://i.ytimg.com/vi/4ob2ZrEH3Yc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4ob2ZrEH3Yc",
       "url": "https://www.youtube.com/watch?v=4ob2ZrEH3Yc",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2020-01-22T01:50:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Peruvian Necktie in BJJ. Complete guide covering front 
       "thumbnailUrl": "https://i.ytimg.com/vi/WpQIntujyFU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WpQIntujyFU",
       "url": "https://www.youtube.com/watch?v=WpQIntujyFU",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2023-08-22T04:00:26-07:00"
     }
   ]
 }

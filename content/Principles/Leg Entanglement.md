@@ -157,7 +157,8 @@ description: "Build leg control through hip alignment and connected legs before 
       "description": "Leg Entanglement film study: Emergency ashi garami against guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Lf3lPwYnQO8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Lf3lPwYnQO8",
-      "url": "https://www.youtube.com/watch?v=Lf3lPwYnQO8"
+      "url": "https://www.youtube.com/watch?v=Lf3lPwYnQO8",
+      "uploadDate": "2026-08-26T08:42:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Build leg control through hip alignment and connected legs before 
       "thumbnailUrl": "https://i.ytimg.com/vi/wMsYpNQyem8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wMsYpNQyem8",
       "url": "https://www.youtube.com/watch?v=wMsYpNQyem8",
-      "duration": "PT640S"
+      "duration": "PT640S",
+      "uploadDate": "2021-01-17T16:28:04-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Build leg control through hip alignment and connected legs before 
       "thumbnailUrl": "https://i.ytimg.com/vi/xWrEk9MbvUc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xWrEk9MbvUc",
       "url": "https://www.youtube.com/watch?v=xWrEk9MbvUc",
-      "duration": "PT805S"
+      "duration": "PT805S",
+      "uploadDate": "2016-09-09T03:33:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Build leg control through hip alignment and connected legs before 
       "thumbnailUrl": "https://i.ytimg.com/vi/fkl93-NakrI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fkl93-NakrI",
       "url": "https://www.youtube.com/watch?v=fkl93-NakrI",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-11-25T16:13:58-08:00"
     }
   ]
 }

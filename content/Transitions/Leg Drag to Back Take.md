@@ -51,7 +51,8 @@ description: "Master Leg Drag to Back Take in BJJ. Execute this high-percentage 
       "thumbnailUrl": "https://i.ytimg.com/vi/4pqiJsPBIls/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4pqiJsPBIls",
       "url": "https://www.youtube.com/watch?v=4pqiJsPBIls",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2017-11-28T16:43:33-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Leg Drag to Back Take in BJJ. Execute this high-percentage 
       "thumbnailUrl": "https://i.ytimg.com/vi/3W-mpN5pSE0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3W-mpN5pSE0",
       "url": "https://www.youtube.com/watch?v=3W-mpN5pSE0",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2019-01-07T19:51:39-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master Leg Drag to Back Take in BJJ. Execute this high-percentage 
       "thumbnailUrl": "https://i.ytimg.com/vi/4xplJQ-FFvI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4xplJQ-FFvI",
       "url": "https://www.youtube.com/watch?v=4xplJQ-FFvI",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2021-06-10T14:17:47-07:00"
     }
   ]
 }

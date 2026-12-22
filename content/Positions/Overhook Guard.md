@@ -51,7 +51,8 @@ description: "Master Overhook Guard in BJJ. Strategic guide covering control mec
       "thumbnailUrl": "https://i.ytimg.com/vi/5J92PJO-dEo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5J92PJO-dEo",
       "url": "https://www.youtube.com/watch?v=5J92PJO-dEo",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2023-02-01T08:00:20-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Underhook Pass from Half Guard. Complete guide with ste
       "thumbnailUrl": "https://i.ytimg.com/vi/rL6lzwo0W8U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rL6lzwo0W8U?start=124",
       "url": "https://www.youtube.com/watch?v=rL6lzwo0W8U",
-      "duration": "PT780S"
+      "duration": "PT780S",
+      "uploadDate": "2019-10-13T10:21:59-07:00"
     }
   ]
 }

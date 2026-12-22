@@ -157,7 +157,8 @@ description: "How to defend against the Crossface Pass in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/az0WF2YhaNA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/az0WF2YhaNA?start=12",
       "url": "https://www.youtube.com/watch?v=az0WF2YhaNA",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2024-08-03T14:08:06-07:00"
     }
   ]
 }

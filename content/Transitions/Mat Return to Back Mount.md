@@ -51,7 +51,8 @@ description: "Learn Mat Return to Back Mount in BJJ. Step-by-step execution from
       "thumbnailUrl": "https://i.ytimg.com/vi/HWrsepCcaUk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HWrsepCcaUk?start=58",
       "url": "https://www.youtube.com/watch?v=HWrsepCcaUk",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2020-10-06T18:00:03-07:00"
     }
   ]
 }

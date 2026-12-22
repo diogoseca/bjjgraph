@@ -185,7 +185,8 @@ description: "How to execute Turtle to Back Take in BJJ. Attacking perspective c
       "thumbnailUrl": "https://i.ytimg.com/vi/oijKoS9siS4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oijKoS9siS4",
       "url": "https://www.youtube.com/watch?v=oijKoS9siS4",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-03-22T16:04:18-07:00"
     }
   ]
 }

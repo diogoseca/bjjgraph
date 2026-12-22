@@ -51,7 +51,8 @@ description: "Master the Knee Through pass in BJJ. Systematic half guard passing
       "thumbnailUrl": "https://i.ytimg.com/vi/RvIIpXaPyJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RvIIpXaPyJM",
       "url": "https://www.youtube.com/watch?v=RvIIpXaPyJM",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2014-11-27T18:26:16-08:00"
     }
   ]
 }

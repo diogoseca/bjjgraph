@@ -191,7 +191,8 @@ description: "How to execute Guillotine Defense in BJJ. Complete guide to escapi
       "thumbnailUrl": "https://i.ytimg.com/vi/lvjRNWzKMPc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lvjRNWzKMPc",
       "url": "https://www.youtube.com/watch?v=lvjRNWzKMPc",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2014-12-26T12:30:12-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Guillotine Defense in BJJ. Complete guide to escapi
       "thumbnailUrl": "https://i.ytimg.com/vi/Qb8gtundzPg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Qb8gtundzPg",
       "url": "https://www.youtube.com/watch?v=Qb8gtundzPg",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2018-06-27T10:59:35-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to defend against the Upa Escape from mount in BJJ. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/0dzzXGjWKWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0dzzXGjWKWI?start=24",
       "url": "https://www.youtube.com/watch?v=0dzzXGjWKWI",
-      "duration": "PT337S"
+      "duration": "PT337S",
+      "uploadDate": "2022-08-19T07:48:31-07:00"
     }
   ]
 }

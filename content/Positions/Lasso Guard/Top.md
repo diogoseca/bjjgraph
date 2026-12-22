@@ -170,7 +170,8 @@ description: "Master passing Lasso Guard from top position. Learn systematic cle
       "thumbnailUrl": "https://i.ytimg.com/vi/RmeptYbx1to/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RmeptYbx1to",
       "url": "https://www.youtube.com/watch?v=RmeptYbx1to",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2015-10-22T15:10:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master passing Lasso Guard from top position. Learn systematic cle
       "thumbnailUrl": "https://i.ytimg.com/vi/ES5Kz7zHK5E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ES5Kz7zHK5E",
       "url": "https://www.youtube.com/watch?v=ES5Kz7zHK5E",
-      "duration": "PT349S"
+      "duration": "PT349S",
+      "uploadDate": "2020-08-23T00:26:25-07:00"
     }
   ]
 }

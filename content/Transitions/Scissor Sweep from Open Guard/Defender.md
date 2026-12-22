@@ -157,7 +157,8 @@ description: "Learn to defend and counter the Scissor Sweep from Open Guard in B
       "thumbnailUrl": "https://i.ytimg.com/vi/Ke2QNnPRrWQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ke2QNnPRrWQ",
       "url": "https://www.youtube.com/watch?v=Ke2QNnPRrWQ",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2018-02-27T16:44:29-08:00"
     }
   ]
 }

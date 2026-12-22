@@ -185,7 +185,8 @@ description: "Master executing the transition from back control to cross body ri
       "thumbnailUrl": "https://i.ytimg.com/vi/DBXtR-UefWE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DBXtR-UefWE",
       "url": "https://www.youtube.com/watch?v=DBXtR-UefWE",
-      "duration": "PT207S"
+      "duration": "PT207S",
+      "uploadDate": "2021-08-19T08:00:13-07:00"
     }
   ]
 }

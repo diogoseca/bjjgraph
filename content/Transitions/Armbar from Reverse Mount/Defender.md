@@ -165,7 +165,8 @@ description: "Master defensive strategies against the armbar from reverse mount.
       "thumbnailUrl": "https://i.ytimg.com/vi/wX1BvykRReQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wX1BvykRReQ",
       "url": "https://www.youtube.com/watch?v=wX1BvykRReQ",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2008-09-17T07:25:25-07:00"
     }
   ]
 }

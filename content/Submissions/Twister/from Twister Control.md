@@ -51,7 +51,8 @@ description: "Master the Twister submission from Twister Control. Complete guide
       "thumbnailUrl": "https://i.ytimg.com/vi/bZzMfZsAUAc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bZzMfZsAUAc?start=20",
       "url": "https://www.youtube.com/watch?v=bZzMfZsAUAc",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2020-11-07T09:29:17-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Twister submission from Twister Control. Complete guide
       "thumbnailUrl": "https://i.ytimg.com/vi/FjWN_aBp2eE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FjWN_aBp2eE",
       "url": "https://www.youtube.com/watch?v=FjWN_aBp2eE",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2021-09-21T16:30:42-07:00"
     }
   ]
 }

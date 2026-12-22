@@ -185,7 +185,8 @@ description: "How to execute Kimura on Trapped Arm in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/ZM7c3zMtPrQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZM7c3zMtPrQ?start=240",
       "url": "https://www.youtube.com/watch?v=ZM7c3zMtPrQ",
-      "duration": "PT320S"
+      "duration": "PT320S",
+      "uploadDate": "2025-09-29T20:15:33-07:00"
     }
   ]
 }

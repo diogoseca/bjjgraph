@@ -171,7 +171,8 @@ description: "Master De La Riva Guard Bottom in BJJ. Hook-based offensive guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/ErsvmCAGxnA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ErsvmCAGxnA",
       "url": "https://www.youtube.com/watch?v=ErsvmCAGxnA",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2023-04-20T07:19:43-07:00"
     }
   ]
 }

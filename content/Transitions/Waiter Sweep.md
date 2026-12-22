@@ -51,7 +51,8 @@ description: "The Waiter Sweep elevates a controlled leg from deep half guard an
       "thumbnailUrl": "https://i.ytimg.com/vi/yzCTMZRc-ZY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yzCTMZRc-ZY",
       "url": "https://www.youtube.com/watch?v=yzCTMZRc-ZY",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2018-11-16T16:37:21-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "The Waiter Sweep elevates a controlled leg from deep half guard an
       "thumbnailUrl": "https://i.ytimg.com/vi/fCqC2CvOKt0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fCqC2CvOKt0",
       "url": "https://www.youtube.com/watch?v=fCqC2CvOKt0",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2019-01-16T16:43:14-08:00"
     }
   ]
 }

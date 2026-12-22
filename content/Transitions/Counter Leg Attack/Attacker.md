@@ -185,7 +185,8 @@ description: "How to execute Counter Leg Attack in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/2guA4f7IYhQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2guA4f7IYhQ?start=27",
       "url": "https://www.youtube.com/watch?v=2guA4f7IYhQ",
-      "duration": "PT263S"
+      "duration": "PT263S",
+      "uploadDate": "2022-02-03T08:58:08-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Counter Leg Attack in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/7Uc1sEPs5hw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7Uc1sEPs5hw",
       "url": "https://www.youtube.com/watch?v=7Uc1sEPs5hw",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2023-03-21T08:24:17-07:00"
     }
   ]
 }

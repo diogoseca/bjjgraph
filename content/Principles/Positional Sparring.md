@@ -158,7 +158,8 @@ description: "Use clear starting controls, paired objectives, and repeatable res
       "thumbnailUrl": "https://i.ytimg.com/vi/G47Z7h7zVAQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/G47Z7h7zVAQ",
       "url": "https://www.youtube.com/watch?v=G47Z7h7zVAQ",
-      "duration": "PT441S"
+      "duration": "PT441S",
+      "uploadDate": "2019-12-04T11:41:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Use clear starting controls, paired objectives, and repeatable res
       "thumbnailUrl": "https://i.ytimg.com/vi/9mUzVwippH0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9mUzVwippH0",
       "url": "https://www.youtube.com/watch?v=9mUzVwippH0",
-      "duration": "PT121S"
+      "duration": "PT121S",
+      "uploadDate": "2019-10-20T07:39:58-07:00"
     }
   ]
 }

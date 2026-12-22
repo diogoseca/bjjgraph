@@ -51,7 +51,8 @@ description: "Master the Armbar from Side Control in BJJ. Complete guide coverin
       "thumbnailUrl": "https://i.ytimg.com/vi/hvmfvbXgH90/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hvmfvbXgH90",
       "url": "https://www.youtube.com/watch?v=hvmfvbXgH90",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2018-09-19T08:05:33-07:00"
     }
   ]
 }

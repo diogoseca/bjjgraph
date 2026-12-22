@@ -185,7 +185,8 @@ description: "Aoki Lock from Ashi Garami (attacker): Identify the turned-out foo
       "thumbnailUrl": "https://i.ytimg.com/vi/tQWfhZiDREc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tQWfhZiDREc",
       "url": "https://www.youtube.com/watch?v=tQWfhZiDREc",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2023-05-08T12:59:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Aoki Lock from Ashi Garami (attacker): Identify the turned-out foo
       "thumbnailUrl": "https://i.ytimg.com/vi/QDNLTs55V8c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QDNLTs55V8c",
       "url": "https://www.youtube.com/watch?v=QDNLTs55V8c",
-      "duration": "PT121S"
+      "duration": "PT121S",
+      "uploadDate": "2020-05-02T16:00:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Aoki Lock from Ashi Garami (attacker): Identify the turned-out foo
       "thumbnailUrl": "https://i.ytimg.com/vi/qRH7g21c6xQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qRH7g21c6xQ",
       "url": "https://www.youtube.com/watch?v=qRH7g21c6xQ",
-      "duration": "PT199S"
+      "duration": "PT199S",
+      "uploadDate": "2023-01-14T07:52:50-08:00"
     }
   ]
 }

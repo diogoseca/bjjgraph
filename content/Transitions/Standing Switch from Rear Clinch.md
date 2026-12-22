@@ -51,7 +51,8 @@ description: "Master the Standing Switch from Rear Clinch in BJJ. Wrestling-base
       "thumbnailUrl": "https://i.ytimg.com/vi/NJfpYHK2N2I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NJfpYHK2N2I",
       "url": "https://www.youtube.com/watch?v=NJfpYHK2N2I",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2021-06-29T09:09:07-07:00"
     }
   ]
 }

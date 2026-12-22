@@ -191,7 +191,8 @@ description: "Complete attacking guide for the heel hook from Backside 50-50 bot
       "thumbnailUrl": "https://i.ytimg.com/vi/1DiA3n7-zfs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1DiA3n7-zfs?start=42",
       "url": "https://www.youtube.com/watch?v=1DiA3n7-zfs",
-      "duration": "PT161S"
+      "duration": "PT161S",
+      "uploadDate": "2023-09-16T07:50:12-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete attacking guide for the heel hook from Backside 50-50 bot
       "thumbnailUrl": "https://i.ytimg.com/vi/VPDBOfyIE1w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VPDBOfyIE1w",
       "url": "https://www.youtube.com/watch?v=VPDBOfyIE1w",
-      "duration": "PT226S"
+      "duration": "PT226S",
+      "uploadDate": "2021-10-31T08:52:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Complete attacking guide for the heel hook from Backside 50-50 bot
       "thumbnailUrl": "https://i.ytimg.com/vi/fB3FYb-Jx_0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fB3FYb-Jx_0",
       "url": "https://www.youtube.com/watch?v=fB3FYb-Jx_0",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2021-06-25T06:17:59-07:00"
     }
   ]
 }

@@ -143,7 +143,8 @@ description: "Defend against the Mount to Modified Mount transition in BJJ. Lear
       "thumbnailUrl": "https://i.ytimg.com/vi/lhZV216v92M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lhZV216v92M?start=35",
       "url": "https://www.youtube.com/watch?v=lhZV216v92M",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2020-12-19T11:35:40-08:00"
     },
     {
       "@type": "VideoObject",
@@ -153,7 +154,8 @@ description: "Defend against the Mount to Modified Mount transition in BJJ. Lear
       "thumbnailUrl": "https://i.ytimg.com/vi/KU9xJzpdGU8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KU9xJzpdGU8",
       "url": "https://www.youtube.com/watch?v=KU9xJzpdGU8",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2015-01-23T09:40:57-08:00"
     }
   ]
 }

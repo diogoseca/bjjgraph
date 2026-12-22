@@ -170,7 +170,8 @@ description: "Defensive strategies and escape techniques when opponent has estab
       "thumbnailUrl": "https://i.ytimg.com/vi/DFXdqByRxNg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DFXdqByRxNg",
       "url": "https://www.youtube.com/watch?v=DFXdqByRxNg",
-      "duration": "PT318S"
+      "duration": "PT318S",
+      "uploadDate": "2023-03-04T08:00:14-08:00"
     }
   ]
 }

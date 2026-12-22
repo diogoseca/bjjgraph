@@ -191,7 +191,8 @@ description: "How to execute Omoplata to Sweep in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/VFW27i7jHmI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VFW27i7jHmI",
       "url": "https://www.youtube.com/watch?v=VFW27i7jHmI",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2018-06-28T05:28:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Omoplata to Sweep in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/Ar2oa-jV9-Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ar2oa-jV9-Y",
       "url": "https://www.youtube.com/watch?v=Ar2oa-jV9-Y",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2022-07-28T06:28:12-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute Omoplata to Sweep in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/IYbdBR0ilb4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IYbdBR0ilb4",
       "url": "https://www.youtube.com/watch?v=IYbdBR0ilb4",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2019-06-13T15:00:49-07:00"
     }
   ]
 }

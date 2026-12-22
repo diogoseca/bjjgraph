@@ -191,7 +191,8 @@ description: "How to execute Morote Seoi Nage in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/0LGcSjOnmCQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0LGcSjOnmCQ",
       "url": "https://www.youtube.com/watch?v=0LGcSjOnmCQ",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2019-05-02T13:25:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Morote Seoi Nage in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/MF8VrpsIL1c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MF8VrpsIL1c",
       "url": "https://www.youtube.com/watch?v=MF8VrpsIL1c",
-      "duration": "PT124S"
+      "duration": "PT124S",
+      "uploadDate": "2013-09-14T11:40:27-07:00"
     }
   ]
 }

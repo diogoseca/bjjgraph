@@ -165,7 +165,8 @@ description: "How to defend against Standing to Single Leg X in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/cNWAsbRmiyU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cNWAsbRmiyU",
       "url": "https://www.youtube.com/watch?v=cNWAsbRmiyU",
-      "duration": "PT449S"
+      "duration": "PT449S",
+      "uploadDate": "2022-08-09T15:31:55-07:00"
     }
   ]
 }

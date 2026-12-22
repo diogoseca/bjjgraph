@@ -51,7 +51,8 @@ description: "Master the snap down from standing in BJJ. Complete guide to break
       "thumbnailUrl": "https://i.ytimg.com/vi/9QCJFDsDQmk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9QCJFDsDQmk",
       "url": "https://www.youtube.com/watch?v=9QCJFDsDQmk",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2022-02-20T19:14:02-08:00"
     }
   ]
 }

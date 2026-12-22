@@ -51,7 +51,8 @@ description: "Master Gift Wrap position in BJJ - a dominant back control variati
       "thumbnailUrl": "https://i.ytimg.com/vi/5bw7poxVJ1E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5bw7poxVJ1E",
       "url": "https://www.youtube.com/watch?v=5bw7poxVJ1E",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2024-03-25T05:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Gift Wrap position in BJJ - a dominant back control variati
       "thumbnailUrl": "https://i.ytimg.com/vi/EOv5GYpUYDw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EOv5GYpUYDw",
       "url": "https://www.youtube.com/watch?v=EOv5GYpUYDw",
-      "duration": "PT69S"
+      "duration": "PT69S",
+      "uploadDate": "2020-01-29T13:56:46-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master Gift Wrap position in BJJ - a dominant back control variati
       "thumbnailUrl": "https://i.ytimg.com/vi/UIWX13Sx-zw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UIWX13Sx-zw",
       "url": "https://www.youtube.com/watch?v=UIWX13Sx-zw",
-      "duration": "PT224S"
+      "duration": "PT224S",
+      "uploadDate": "2021-01-07T09:20:28-08:00"
     }
   ]
 }

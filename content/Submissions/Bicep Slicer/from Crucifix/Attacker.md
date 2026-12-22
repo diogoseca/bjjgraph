@@ -191,7 +191,8 @@ description: "How to execute Bicep Slicer in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/u9bpAwBgPVo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u9bpAwBgPVo",
       "url": "https://www.youtube.com/watch?v=u9bpAwBgPVo",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2014-01-01T13:16:59-08:00"
     }
   ]
 }

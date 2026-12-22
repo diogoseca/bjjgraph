@@ -51,7 +51,8 @@ description: "Master the Double Sleeve to De La Riva Guard transition in BJJ. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/EazteTlQcl4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EazteTlQcl4?start=180",
       "url": "https://www.youtube.com/watch?v=EazteTlQcl4",
-      "duration": "PT205S"
+      "duration": "PT205S",
+      "uploadDate": "2025-06-24T10:07:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Double Sleeve to De La Riva Guard transition in BJJ. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/mtSvjofjvuM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mtSvjofjvuM?start=21",
       "url": "https://www.youtube.com/watch?v=mtSvjofjvuM",
-      "duration": "PT393S"
+      "duration": "PT393S",
+      "uploadDate": "2024-01-22T13:05:37-08:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Complete defensive guide against the guillotine choke from guillot
       "thumbnailUrl": "https://i.ytimg.com/vi/BBenNflzVSg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BBenNflzVSg?start=71",
       "url": "https://www.youtube.com/watch?v=BBenNflzVSg",
-      "duration": "PT313S"
+      "duration": "PT313S",
+      "uploadDate": "2017-07-01T07:29:58-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Complete defensive guide against the guillotine choke from guillot
       "thumbnailUrl": "https://i.ytimg.com/vi/OQYU2BXdEEw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OQYU2BXdEEw",
       "url": "https://www.youtube.com/watch?v=OQYU2BXdEEw",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2023-02-11T06:41:14-08:00"
     }
   ]
 }

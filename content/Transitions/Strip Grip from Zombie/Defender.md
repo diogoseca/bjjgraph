@@ -157,7 +157,8 @@ description: "Strip Grip from Zombie (defender): Maintain posture control while 
       "thumbnailUrl": "https://i.ytimg.com/vi/OIr4wDxl-Ys/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OIr4wDxl-Ys",
       "url": "https://www.youtube.com/watch?v=OIr4wDxl-Ys",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-09-14T08:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Strip Grip from Zombie (defender): Maintain posture control while 
       "thumbnailUrl": "https://i.ytimg.com/vi/p6M-9BVuWqs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/p6M-9BVuWqs",
       "url": "https://www.youtube.com/watch?v=p6M-9BVuWqs",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-09-05T16:49:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Strip Grip from Zombie (defender): Maintain posture control while 
       "thumbnailUrl": "https://i.ytimg.com/vi/sMsgoChdaHE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sMsgoChdaHE",
       "url": "https://www.youtube.com/watch?v=sMsgoChdaHE",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-30T07:15:06-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
       "thumbnailUrl": "https://i.ytimg.com/vi/8wYsegjBqRA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8wYsegjBqRA",
       "url": "https://www.youtube.com/watch?v=8wYsegjBqRA",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2008-05-13T18:24:34-07:00"
     }
   ]
 }

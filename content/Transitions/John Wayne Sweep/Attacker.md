@@ -185,7 +185,8 @@ description: "John Wayne Sweep (attacker): Contain one opposing leg while keepin
       "thumbnailUrl": "https://i.ytimg.com/vi/kB5XebzuihY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kB5XebzuihY",
       "url": "https://www.youtube.com/watch?v=kB5XebzuihY",
-      "duration": "PT83S"
+      "duration": "PT83S",
+      "uploadDate": "2023-10-10T17:51:17-07:00"
     }
   ]
 }

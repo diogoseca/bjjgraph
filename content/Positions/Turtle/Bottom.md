@@ -170,7 +170,8 @@ description: "Master Turtle Bottom position in BJJ. Defensive position with guar
       "thumbnailUrl": "https://i.ytimg.com/vi/gufPd37zsU4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gufPd37zsU4",
       "url": "https://www.youtube.com/watch?v=gufPd37zsU4",
-      "duration": "PT226S"
+      "duration": "PT226S",
+      "uploadDate": "2019-12-23T10:00:06-08:00"
     }
   ]
 }

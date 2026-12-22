@@ -165,7 +165,8 @@ description: "Learn to defend against the Trap and Roll reversal from top mount.
       "thumbnailUrl": "https://i.ytimg.com/vi/0dzzXGjWKWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0dzzXGjWKWI?start=30",
       "url": "https://www.youtube.com/watch?v=0dzzXGjWKWI",
-      "duration": "PT337S"
+      "duration": "PT337S",
+      "uploadDate": "2022-08-19T07:48:31-07:00"
     }
   ]
 }

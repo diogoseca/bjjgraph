@@ -165,7 +165,8 @@ description: "How to continue your takedown against a sprawl in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/suLByvCIBN4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/suLByvCIBN4?start=34",
       "url": "https://www.youtube.com/watch?v=suLByvCIBN4",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2020-09-23T06:52:15-07:00"
     }
   ]
 }

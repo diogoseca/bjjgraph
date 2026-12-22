@@ -157,7 +157,8 @@ description: "Direct body weight through useful contact points to limit movement
       "description": "Pressure film study: Maintaining side control with relaxed body weight.",
       "thumbnailUrl": "https://i.ytimg.com/vi/H9HLGMgAIO8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/H9HLGMgAIO8",
-      "url": "https://www.youtube.com/watch?v=H9HLGMgAIO8"
+      "url": "https://www.youtube.com/watch?v=H9HLGMgAIO8",
+      "uploadDate": "2026-09-04T14:30:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Direct body weight through useful contact points to limit movement
       "thumbnailUrl": "https://i.ytimg.com/vi/E80mUDnD1mo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E80mUDnD1mo",
       "url": "https://www.youtube.com/watch?v=E80mUDnD1mo",
-      "duration": "PT411S"
+      "duration": "PT411S",
+      "uploadDate": "2022-08-01T12:56:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Direct body weight through useful contact points to limit movement
       "thumbnailUrl": "https://i.ytimg.com/vi/44xq78i6fcU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/44xq78i6fcU",
       "url": "https://www.youtube.com/watch?v=44xq78i6fcU",
-      "duration": "PT380S"
+      "duration": "PT380S",
+      "uploadDate": "2019-09-23T15:00:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Direct body weight through useful contact points to limit movement
       "thumbnailUrl": "https://i.ytimg.com/vi/m85SzGvZe1Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/m85SzGvZe1Q",
       "url": "https://www.youtube.com/watch?v=m85SzGvZe1Q",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2024-03-26T04:44:08-07:00"
     }
   ]
 }

@@ -157,7 +157,8 @@ description: "Control maintenance means following an opponent’s escapes with c
       "description": "Control Maintenance film study: Side control maintenance: beating the knee frame.",
       "thumbnailUrl": "https://i.ytimg.com/vi/d50kv5VdpG4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d50kv5VdpG4",
-      "url": "https://www.youtube.com/watch?v=d50kv5VdpG4"
+      "url": "https://www.youtube.com/watch?v=d50kv5VdpG4",
+      "uploadDate": "2022-07-15T10:14:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Control maintenance means following an opponent’s escapes with c
       "thumbnailUrl": "https://i.ytimg.com/vi/kft2AkvKhWU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kft2AkvKhWU",
       "url": "https://www.youtube.com/watch?v=kft2AkvKhWU",
-      "duration": "PT538S"
+      "duration": "PT538S",
+      "uploadDate": "2021-08-16T09:00:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Control maintenance means following an opponent’s escapes with c
       "thumbnailUrl": "https://i.ytimg.com/vi/URGwWYwdoAs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/URGwWYwdoAs",
       "url": "https://www.youtube.com/watch?v=URGwWYwdoAs",
-      "duration": "PT782S"
+      "duration": "PT782S",
+      "uploadDate": "2021-04-05T09:00:11-07:00"
     }
   ]
 }

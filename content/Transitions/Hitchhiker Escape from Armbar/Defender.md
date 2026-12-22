@@ -167,7 +167,8 @@ description: "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to re
       "thumbnailUrl": "https://i.ytimg.com/vi/rh-bxlYYJvM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rh-bxlYYJvM",
       "url": "https://www.youtube.com/watch?v=rh-bxlYYJvM",
-      "duration": "PT192S"
+      "duration": "PT192S",
+      "uploadDate": "2021-09-30T15:34:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +178,8 @@ description: "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to re
       "thumbnailUrl": "https://i.ytimg.com/vi/PQ3Sj9bc1nU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PQ3Sj9bc1nU",
       "url": "https://www.youtube.com/watch?v=PQ3Sj9bc1nU",
-      "duration": "PT213S"
+      "duration": "PT213S",
+      "uploadDate": "2022-03-16T08:16:32-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master inverted guard from top perspective. Strategic passing appr
       "thumbnailUrl": "https://i.ytimg.com/vi/M6gK8yjDFGE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M6gK8yjDFGE",
       "url": "https://www.youtube.com/watch?v=M6gK8yjDFGE",
-      "duration": "PT91S"
+      "duration": "PT91S",
+      "uploadDate": "2023-10-28T15:13:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master inverted guard from top perspective. Strategic passing appr
       "thumbnailUrl": "https://i.ytimg.com/vi/P7JKadlMi_M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P7JKadlMi_M",
       "url": "https://www.youtube.com/watch?v=P7JKadlMi_M",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2023-07-19T15:00:28-07:00"
     }
   ]
 }

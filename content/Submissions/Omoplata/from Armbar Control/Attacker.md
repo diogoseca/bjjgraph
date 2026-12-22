@@ -191,7 +191,8 @@ description: "Learn to attack the omoplata from armbar control position. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/lKPIFyJVEAE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lKPIFyJVEAE",
       "url": "https://www.youtube.com/watch?v=lKPIFyJVEAE",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2007-08-11T23:33:13-07:00"
     }
   ]
 }

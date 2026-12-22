@@ -162,7 +162,8 @@ description: "Defend the Kimura from Butterfly Guard with early recognition, gri
       "thumbnailUrl": "https://i.ytimg.com/vi/urKU1BKZNXA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/urKU1BKZNXA?start=21",
       "url": "https://www.youtube.com/watch?v=urKU1BKZNXA",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2021-04-18T18:19:45-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Learn to escape and survive the Truck position in BJJ. Systematic 
       "thumbnailUrl": "https://i.ytimg.com/vi/TSUbl6HmLiw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TSUbl6HmLiw",
       "url": "https://www.youtube.com/watch?v=TSUbl6HmLiw",
-      "duration": "PT181S"
+      "duration": "PT181S",
+      "uploadDate": "2018-05-21T14:41:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Learn to escape and survive the Truck position in BJJ. Systematic 
       "thumbnailUrl": "https://i.ytimg.com/vi/dWAZQ2VQcjw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dWAZQ2VQcjw",
       "url": "https://www.youtube.com/watch?v=dWAZQ2VQcjw",
-      "duration": "PT229S"
+      "duration": "PT229S",
+      "uploadDate": "2022-01-09T22:50:32-08:00"
     }
   ]
 }

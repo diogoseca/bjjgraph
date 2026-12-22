@@ -51,7 +51,8 @@ description: "Master hand fighting to escape back control and reach turtle posit
       "thumbnailUrl": "https://i.ytimg.com/vi/waVFl1Ip6VU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/waVFl1Ip6VU",
       "url": "https://www.youtube.com/watch?v=waVFl1Ip6VU",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2021-09-20T11:44:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master hand fighting to escape back control and reach turtle posit
       "thumbnailUrl": "https://i.ytimg.com/vi/dHanNAj6B80/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dHanNAj6B80",
       "url": "https://www.youtube.com/watch?v=dHanNAj6B80",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2023-09-11T08:25:46-07:00"
     }
   ]
 }

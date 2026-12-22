@@ -171,7 +171,8 @@ description: "How to defend against Underhook Pass in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/ZP6eavAmATU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZP6eavAmATU",
       "url": "https://www.youtube.com/watch?v=ZP6eavAmATU",
-      "duration": "PT230S"
+      "duration": "PT230S",
+      "uploadDate": "2018-09-19T00:14:11-07:00"
     }
   ]
 }

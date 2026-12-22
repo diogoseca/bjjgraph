@@ -51,7 +51,8 @@ description: "Master the Rear Triangle Choke in BJJ. Complete guide to finishing
       "thumbnailUrl": "https://i.ytimg.com/vi/l5ayCZh3W78/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l5ayCZh3W78",
       "url": "https://www.youtube.com/watch?v=l5ayCZh3W78",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2020-05-26T21:37:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Rear Triangle Choke in BJJ. Complete guide to finishing
       "thumbnailUrl": "https://i.ytimg.com/vi/LQUICOJ82xk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LQUICOJ82xk",
       "url": "https://www.youtube.com/watch?v=LQUICOJ82xk",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2022-09-04T12:29:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Rear Triangle Choke in BJJ. Complete guide to finishing
       "thumbnailUrl": "https://i.ytimg.com/vi/4h-lxaNIqzw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4h-lxaNIqzw",
       "url": "https://www.youtube.com/watch?v=4h-lxaNIqzw",
-      "duration": "PT189S"
+      "duration": "PT189S",
+      "uploadDate": "2023-07-22T06:00:03-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Rear Triangle Choke in BJJ. Complete guide to finishing
       "thumbnailUrl": "https://i.ytimg.com/vi/w8vzr24_n0s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/w8vzr24_n0s",
       "url": "https://www.youtube.com/watch?v=w8vzr24_n0s",
-      "duration": "PT30S"
+      "duration": "PT30S",
+      "uploadDate": "2023-10-28T13:27:14-07:00"
     }
   ]
 }

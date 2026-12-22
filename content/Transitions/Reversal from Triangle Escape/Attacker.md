@@ -191,7 +191,8 @@ description: "Complete guide to executing the reversal from triangle escape in B
       "thumbnailUrl": "https://i.ytimg.com/vi/u_dZj30fLaU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u_dZj30fLaU",
       "url": "https://www.youtube.com/watch?v=u_dZj30fLaU",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2023-06-06T11:02:30-07:00"
     }
   ]
 }

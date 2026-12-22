@@ -51,7 +51,8 @@ description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cerv
       "thumbnailUrl": "https://i.ytimg.com/vi/PWvr1NUFxGs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PWvr1NUFxGs",
       "url": "https://www.youtube.com/watch?v=PWvr1NUFxGs",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2019-12-21T00:00:07-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cerv
       "thumbnailUrl": "https://i.ytimg.com/vi/nw1iXWH7rP4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nw1iXWH7rP4",
       "url": "https://www.youtube.com/watch?v=nw1iXWH7rP4",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2021-06-05T10:51:42-07:00"
     }
   ]
 }

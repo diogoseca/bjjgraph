@@ -170,7 +170,8 @@ description: "Master Lockdown Bottom in BJJ. 10th Planet's signature half guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/b6PvbfAz2N0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/b6PvbfAz2N0",
       "url": "https://www.youtube.com/watch?v=b6PvbfAz2N0",
-      "duration": "PT511S"
+      "duration": "PT511S",
+      "uploadDate": "2022-09-22T04:08:39-07:00"
     }
   ]
 }

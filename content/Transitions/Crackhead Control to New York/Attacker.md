@@ -185,7 +185,8 @@ description: "Crackhead Control to New York (attacker): Keep the first high leg 
       "thumbnailUrl": "https://i.ytimg.com/vi/_3pJ2tPI0gY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_3pJ2tPI0gY",
       "url": "https://www.youtube.com/watch?v=_3pJ2tPI0gY",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2016-04-05T11:16:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Crackhead Control to New York (attacker): Keep the first high leg 
       "thumbnailUrl": "https://i.ytimg.com/vi/GPWBygTM1b0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GPWBygTM1b0",
       "url": "https://www.youtube.com/watch?v=GPWBygTM1b0",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2011-05-16T16:19:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Crackhead Control to New York (attacker): Keep the first high leg 
       "thumbnailUrl": "https://i.ytimg.com/vi/p6M-9BVuWqs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/p6M-9BVuWqs",
       "url": "https://www.youtube.com/watch?v=p6M-9BVuWqs",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-09-05T16:49:57-07:00"
     }
   ]
 }

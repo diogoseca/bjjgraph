@@ -51,7 +51,8 @@ description: "Master the Transition to Old School from half guard bottom. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/l79h-oYC96k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l79h-oYC96k?start=15",
       "url": "https://www.youtube.com/watch?v=l79h-oYC96k",
-      "duration": "PT181S"
+      "duration": "PT181S",
+      "uploadDate": "2014-02-23T22:43:38-08:00"
     }
   ]
 }

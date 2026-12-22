@@ -171,7 +171,8 @@ description: "Master Kesa Gatame Top position in BJJ. Dominant scarf hold with 7
       "thumbnailUrl": "https://i.ytimg.com/vi/TfNpVcekHGg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TfNpVcekHGg",
       "url": "https://www.youtube.com/watch?v=TfNpVcekHGg",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2020-01-07T12:07:34-08:00"
     }
   ]
 }

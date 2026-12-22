@@ -165,7 +165,8 @@ description: "Defend the Americana shoulder lock from High Mount. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/qfoEZtys84k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qfoEZtys84k",
       "url": "https://www.youtube.com/watch?v=qfoEZtys84k",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-10-24T21:15:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the Americana shoulder lock from High Mount. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/qnRj5DpzGmc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qnRj5DpzGmc",
       "url": "https://www.youtube.com/watch?v=qnRj5DpzGmc",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2018-03-14T19:39:44-07:00"
     }
   ]
 }

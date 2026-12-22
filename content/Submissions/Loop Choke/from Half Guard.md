@@ -51,7 +51,8 @@ description: "Master the Loop Choke from Half Guard Top in BJJ. Learn deep colla
       "thumbnailUrl": "https://i.ytimg.com/vi/TcX0ZzZib-I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TcX0ZzZib-I",
       "url": "https://www.youtube.com/watch?v=TcX0ZzZib-I",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2010-06-21T08:41:02-07:00"
     }
   ]
 }

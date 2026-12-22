@@ -185,7 +185,8 @@ description: "How to execute Triangle from De La Riva in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/0EmXVus5m8o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0EmXVus5m8o",
       "url": "https://www.youtube.com/watch?v=0EmXVus5m8o",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2023-03-19T12:44:43-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Triangle from De La Riva in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/UOFZwIbz9zM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UOFZwIbz9zM",
       "url": "https://www.youtube.com/watch?v=UOFZwIbz9zM",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2019-11-20T03:07:24-08:00"
     }
   ]
 }

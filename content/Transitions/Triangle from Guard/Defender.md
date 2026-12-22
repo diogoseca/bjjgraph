@@ -165,7 +165,8 @@ description: "How to defend against Triangle from Guard in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/szAvJFvIzx4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/szAvJFvIzx4?start=22",
       "url": "https://www.youtube.com/watch?v=szAvJFvIzx4",
-      "duration": "PT590S"
+      "duration": "PT590S",
+      "uploadDate": "2013-03-11T16:53:05-07:00"
     }
   ]
 }

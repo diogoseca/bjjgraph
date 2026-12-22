@@ -144,7 +144,8 @@ description: "How to defend the Double Unders entry from Open Guard bottom in BJ
       "thumbnailUrl": "https://i.ytimg.com/vi/4k-D0Q8DeGQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4k-D0Q8DeGQ",
       "url": "https://www.youtube.com/watch?v=4k-D0Q8DeGQ",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-07-18T15:41:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -154,7 +155,8 @@ description: "How to defend the Double Unders entry from Open Guard bottom in BJ
       "thumbnailUrl": "https://i.ytimg.com/vi/1UOj60dc540/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1UOj60dc540",
       "url": "https://www.youtube.com/watch?v=1UOj60dc540",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2021-12-23T20:56:07-08:00"
     },
     {
       "@type": "VideoObject",
@@ -164,7 +166,8 @@ description: "How to defend the Double Unders entry from Open Guard bottom in BJ
       "thumbnailUrl": "https://i.ytimg.com/vi/Ad0qtay9IVQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ad0qtay9IVQ",
       "url": "https://www.youtube.com/watch?v=Ad0qtay9IVQ",
-      "duration": "PT130S"
+      "duration": "PT130S",
+      "uploadDate": "2022-05-02T04:45:20-07:00"
     }
   ]
 }

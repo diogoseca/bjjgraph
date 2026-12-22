@@ -51,7 +51,8 @@ description: "Transition from collar sleeve guard to De La Riva guard in BJJ. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/uyW7SqD63SQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uyW7SqD63SQ",
       "url": "https://www.youtube.com/watch?v=uyW7SqD63SQ",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-03-27T08:09:35-07:00"
     }
   ]
 }

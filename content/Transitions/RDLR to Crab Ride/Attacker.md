@@ -197,7 +197,8 @@ description: "Master the attacker perspective for RDLR to Crab Ride in BJJ. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/a8wrADdyZPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/a8wrADdyZPA",
       "url": "https://www.youtube.com/watch?v=a8wrADdyZPA",
-      "duration": "PT229S"
+      "duration": "PT229S",
+      "uploadDate": "2020-08-18T17:54:45-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "How to execute Shin Shield Recovery in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/Xu5o307GmRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Xu5o307GmRk",
       "url": "https://www.youtube.com/watch?v=Xu5o307GmRk",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2017-10-25T21:49:34-07:00"
     }
   ]
 }

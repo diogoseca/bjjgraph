@@ -165,7 +165,8 @@ description: "Defend against the heel hook from Honey Hole with early recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/1-17BEM8qgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1-17BEM8qgI?start=62",
       "url": "https://www.youtube.com/watch?v=1-17BEM8qgI",
-      "duration": "PT282S"
+      "duration": "PT282S",
+      "uploadDate": "2022-02-01T08:51:55-08:00"
     }
   ]
 }

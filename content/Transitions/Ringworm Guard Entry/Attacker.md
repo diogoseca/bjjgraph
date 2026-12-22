@@ -185,7 +185,8 @@ description: "How to execute Ringworm Guard Entry in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/DFoCy86fsds/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DFoCy86fsds?start=41",
       "url": "https://www.youtube.com/watch?v=DFoCy86fsds",
-      "duration": "PT422S"
+      "duration": "PT422S",
+      "uploadDate": "2020-04-14T20:23:43-07:00"
     }
   ]
 }

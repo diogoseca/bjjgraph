@@ -51,7 +51,8 @@ description: "Master Rodeo Ride position in BJJ. Advanced turtle attack with asy
       "thumbnailUrl": "https://i.ytimg.com/vi/uFByeiUdSm4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uFByeiUdSm4",
       "url": "https://www.youtube.com/watch?v=uFByeiUdSm4",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2012-12-04T13:29:34-08:00"
     }
   ]
 }

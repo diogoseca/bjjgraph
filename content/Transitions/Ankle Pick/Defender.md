@@ -165,7 +165,8 @@ description: "How to defend against the Ankle Pick takedown in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/2QWHX4NpMvs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2QWHX4NpMvs",
       "url": "https://www.youtube.com/watch?v=2QWHX4NpMvs",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2017-07-12T16:59:55-07:00"
     }
   ]
 }

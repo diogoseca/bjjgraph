@@ -51,7 +51,8 @@ description: "Master the frame to guard escape from Kesa Gatame in BJJ. Complete
       "thumbnailUrl": "https://i.ytimg.com/vi/ycqDAjT7Kr8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ycqDAjT7Kr8",
       "url": "https://www.youtube.com/watch?v=ycqDAjT7Kr8",
-      "duration": "PT217S"
+      "duration": "PT217S",
+      "uploadDate": "2017-05-02T21:53:15-07:00"
     }
   ]
 }

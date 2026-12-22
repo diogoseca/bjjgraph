@@ -165,7 +165,8 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
       "thumbnailUrl": "https://i.ytimg.com/vi/fbBUFqO6Pso/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fbBUFqO6Pso?start=35",
       "url": "https://www.youtube.com/watch?v=fbBUFqO6Pso",
-      "duration": "PT324S"
+      "duration": "PT324S",
+      "uploadDate": "2020-10-07T06:00:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
       "thumbnailUrl": "https://i.ytimg.com/vi/WeKW5XTMUxY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WeKW5XTMUxY",
       "url": "https://www.youtube.com/watch?v=WeKW5XTMUxY",
-      "duration": "PT223S"
+      "duration": "PT223S",
+      "uploadDate": "2021-03-06T20:01:25-08:00"
     }
   ]
 }

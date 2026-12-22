@@ -144,7 +144,8 @@ description: "How to defend the Buggy Choke from top side control. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/q61vmur0g1E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/q61vmur0g1E",
       "url": "https://www.youtube.com/watch?v=q61vmur0g1E",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2021-07-08T08:31:39-07:00"
     },
     {
       "@type": "VideoObject",
@@ -154,7 +155,8 @@ description: "How to defend the Buggy Choke from top side control. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/U_gLL4x7pLU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/U_gLL4x7pLU",
       "url": "https://www.youtube.com/watch?v=U_gLL4x7pLU",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2022-04-30T19:20:33-07:00"
     }
   ]
 }

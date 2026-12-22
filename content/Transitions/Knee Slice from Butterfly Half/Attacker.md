@@ -191,7 +191,8 @@ description: "Complete guide to executing the knee slice pass from butterfly hal
       "thumbnailUrl": "https://i.ytimg.com/vi/jsy9oRpq998/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jsy9oRpq998",
       "url": "https://www.youtube.com/watch?v=jsy9oRpq998",
-      "duration": "PT183S"
+      "duration": "PT183S",
+      "uploadDate": "2023-05-23T21:23:33-07:00"
     }
   ]
 }

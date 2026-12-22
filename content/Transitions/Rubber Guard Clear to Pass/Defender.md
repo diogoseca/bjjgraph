@@ -171,7 +171,8 @@ description: "How to defend against Rubber Guard Clear to Pass in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/E3sCfrFKJDE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E3sCfrFKJDE",
       "url": "https://www.youtube.com/watch?v=E3sCfrFKJDE",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2019-11-10T14:24:18-08:00"
     }
   ]
 }

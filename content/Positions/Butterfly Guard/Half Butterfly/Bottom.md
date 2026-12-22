@@ -170,7 +170,8 @@ description: "Master Half Butterfly Bottom position in BJJ. Hybrid guard combini
       "thumbnailUrl": "https://i.ytimg.com/vi/IPe_nWt17bg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IPe_nWt17bg",
       "url": "https://www.youtube.com/watch?v=IPe_nWt17bg",
-      "duration": "PT628S"
+      "duration": "PT628S",
+      "uploadDate": "2026-02-01T21:15:03-08:00"
     }
   ]
 }

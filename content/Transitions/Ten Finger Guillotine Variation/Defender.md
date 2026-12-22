@@ -165,7 +165,8 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
       "thumbnailUrl": "https://i.ytimg.com/vi/P5GX0W1FTH0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P5GX0W1FTH0",
       "url": "https://www.youtube.com/watch?v=P5GX0W1FTH0",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2012-01-26T11:01:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
       "thumbnailUrl": "https://i.ytimg.com/vi/sU2rveYEfcA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sU2rveYEfcA",
       "url": "https://www.youtube.com/watch?v=sU2rveYEfcA",
-      "duration": "PT214S"
+      "duration": "PT214S",
+      "uploadDate": "2016-01-20T15:39:05-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
       "thumbnailUrl": "https://i.ytimg.com/vi/XoiB1D2WJwE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XoiB1D2WJwE?start=60",
       "url": "https://www.youtube.com/watch?v=XoiB1D2WJwE",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2015-01-08T15:43:48-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
       "thumbnailUrl": "https://i.ytimg.com/vi/jT4wPY2Dc_U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jT4wPY2Dc_U",
       "url": "https://www.youtube.com/watch?v=jT4wPY2Dc_U",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2013-07-22T08:15:18-07:00"
     }
   ]
 }

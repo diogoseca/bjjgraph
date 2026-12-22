@@ -165,7 +165,8 @@ description: "Defend the Knee on Belly to Mount transition. Recognition cues, fr
       "thumbnailUrl": "https://i.ytimg.com/vi/DagXZb2hses/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DagXZb2hses",
       "url": "https://www.youtube.com/watch?v=DagXZb2hses",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2018-07-25T13:18:12-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Learn to convert failed sweep attempts into productive scrambles f
       "thumbnailUrl": "https://i.ytimg.com/vi/WnRVGlhBSAw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WnRVGlhBSAw?start=33",
       "url": "https://www.youtube.com/watch?v=WnRVGlhBSAw",
-      "duration": "PT152S"
+      "duration": "PT152S",
+      "uploadDate": "2012-07-27T15:01:41-07:00"
     }
   ]
 }

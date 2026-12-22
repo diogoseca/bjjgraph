@@ -51,7 +51,8 @@ description: "Master the 50-50 Entry from inverted guards. Step-by-step leg thre
       "thumbnailUrl": "https://i.ytimg.com/vi/PF4pdmp7Plk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PF4pdmp7Plk?start=45",
       "url": "https://www.youtube.com/watch?v=PF4pdmp7Plk",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2023-08-19T12:09:33-07:00"
     }
   ]
 }

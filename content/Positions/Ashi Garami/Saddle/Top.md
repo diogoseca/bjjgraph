@@ -170,7 +170,8 @@ description: "Master saddle position mechanics with systematic entries, control 
       "thumbnailUrl": "https://i.ytimg.com/vi/RbuQjr3-F2I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbuQjr3-F2I",
       "url": "https://www.youtube.com/watch?v=RbuQjr3-F2I",
-      "duration": "PT290S"
+      "duration": "PT290S",
+      "uploadDate": "2025-04-09T13:00:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master saddle position mechanics with systematic entries, control 
       "thumbnailUrl": "https://i.ytimg.com/vi/P-rkPE4bjdE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P-rkPE4bjdE",
       "url": "https://www.youtube.com/watch?v=P-rkPE4bjdE",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2020-12-08T07:10:10-08:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Master saddle position mechanics with systematic entries, control 
       "thumbnailUrl": "https://i.ytimg.com/vi/HniaoFWTsmI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HniaoFWTsmI",
       "url": "https://www.youtube.com/watch?v=HniaoFWTsmI",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2021-12-03T19:42:58-08:00"
     }
   ]
 }

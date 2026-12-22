@@ -51,7 +51,8 @@ description: "Master the Crossface Pass from half guard top to side control. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/6eVu3JvalvI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6eVu3JvalvI?start=12",
       "url": "https://www.youtube.com/watch?v=6eVu3JvalvI",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2023-04-23T18:23:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Crossface Pass from half guard top to side control. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/qqaMVmLxklI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qqaMVmLxklI",
       "url": "https://www.youtube.com/watch?v=qqaMVmLxklI",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2023-07-02T12:06:56-07:00"
     }
   ]
 }

@@ -157,7 +157,8 @@ description: "Master defending the Side Control to Knee on Belly transition. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/Wn01Ynw7O28/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wn01Ynw7O28",
       "url": "https://www.youtube.com/watch?v=Wn01Ynw7O28",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2023-01-17T02:00:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Master defending the Side Control to Knee on Belly transition. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/WIYwi1fKisU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WIYwi1fKisU",
       "url": "https://www.youtube.com/watch?v=WIYwi1fKisU",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2022-06-14T07:51:15-07:00"
     }
   ]
 }

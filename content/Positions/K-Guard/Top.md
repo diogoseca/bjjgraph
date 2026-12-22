@@ -171,7 +171,8 @@ description: "Master K-Guard Top in BJJ. Navigate inverted hook systems while ma
       "thumbnailUrl": "https://i.ytimg.com/vi/91eO9lV-sVE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/91eO9lV-sVE",
       "url": "https://www.youtube.com/watch?v=91eO9lV-sVE",
-      "duration": "PT281S"
+      "duration": "PT281S",
+      "uploadDate": "2020-10-21T22:54:21-07:00"
     }
   ]
 }

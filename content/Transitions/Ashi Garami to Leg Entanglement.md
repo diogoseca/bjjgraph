@@ -51,7 +51,8 @@ description: "Master the transition to leg entanglement from Ashi Garami top pos
       "thumbnailUrl": "https://i.ytimg.com/vi/zXeMxV_3a50/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zXeMxV_3a50?start=27",
       "url": "https://www.youtube.com/watch?v=zXeMxV_3a50",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2023-05-18T21:05:32-07:00"
     }
   ]
 }

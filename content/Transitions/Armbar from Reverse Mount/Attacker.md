@@ -191,7 +191,8 @@ description: "Master the offensive armbar attack from reverse mount. Learn arm i
       "thumbnailUrl": "https://i.ytimg.com/vi/GI0lv-MA2h4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GI0lv-MA2h4",
       "url": "https://www.youtube.com/watch?v=GI0lv-MA2h4",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2022-10-28T08:00:11-07:00"
     }
   ]
 }

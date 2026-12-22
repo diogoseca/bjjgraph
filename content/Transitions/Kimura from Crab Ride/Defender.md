@@ -173,7 +173,8 @@ description: "Learn to defend the Kimura from Crab Ride in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/ZmxCd-zmc_w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZmxCd-zmc_w?start=32",
       "url": "https://www.youtube.com/watch?v=ZmxCd-zmc_w",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2018-08-01T00:58:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Learn to defend the Kimura from Crab Ride in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/OvuDKG0XUao/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OvuDKG0XUao?start=21",
       "url": "https://www.youtube.com/watch?v=OvuDKG0XUao",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2016-01-18T13:26:59-08:00"
     }
   ]
 }

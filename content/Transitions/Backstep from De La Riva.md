@@ -51,7 +51,8 @@ description: "Master the backstep from De La Riva Guard. Learn to clear the DLR 
       "thumbnailUrl": "https://i.ytimg.com/vi/0-QhNJY5UQ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0-QhNJY5UQ0",
       "url": "https://www.youtube.com/watch?v=0-QhNJY5UQ0",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2017-04-07T21:47:30-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the backstep from De La Riva Guard. Learn to clear the DLR 
       "thumbnailUrl": "https://i.ytimg.com/vi/ezbP_xmIs6U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ezbP_xmIs6U?start=33",
       "url": "https://www.youtube.com/watch?v=ezbP_xmIs6U",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2016-08-26T07:30:34-07:00"
     }
   ]
 }

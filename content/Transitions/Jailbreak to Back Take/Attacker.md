@@ -185,7 +185,8 @@ description: "How to execute Jailbreak to Back Take in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/WPSKz2fTCg4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WPSKz2fTCg4?start=75",
       "url": "https://www.youtube.com/watch?v=WPSKz2fTCg4",
-      "duration": "PT250S"
+      "duration": "PT250S",
+      "uploadDate": "2021-09-01T18:53:15-07:00"
     }
   ]
 }

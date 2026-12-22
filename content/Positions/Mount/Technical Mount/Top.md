@@ -170,7 +170,8 @@ description: "Master Technical Mount Top in BJJ. Complete offensive guide coveri
       "thumbnailUrl": "https://i.ytimg.com/vi/plD6TW7pFv4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/plD6TW7pFv4",
       "url": "https://www.youtube.com/watch?v=plD6TW7pFv4",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2012-12-03T03:16:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Technical Mount Top in BJJ. Complete offensive guide coveri
       "thumbnailUrl": "https://i.ytimg.com/vi/pNp2-2-r2Ec/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pNp2-2-r2Ec",
       "url": "https://www.youtube.com/watch?v=pNp2-2-r2Ec",
-      "duration": "PT174S"
+      "duration": "PT174S",
+      "uploadDate": "2016-10-21T13:53:00-07:00"
     }
   ]
 }

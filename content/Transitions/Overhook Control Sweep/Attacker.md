@@ -197,7 +197,8 @@ description: "Master executing the Overhook Control Sweep from bottom position. 
       "thumbnailUrl": "https://i.ytimg.com/vi/2hc9sl1hEkE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2hc9sl1hEkE",
       "url": "https://www.youtube.com/watch?v=2hc9sl1hEkE",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-03-29T08:37:03-07:00"
     }
   ]
 }

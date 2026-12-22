@@ -51,7 +51,8 @@ description: "Master the Stack Escape from Triangle choke in BJJ. Step-by-step g
       "thumbnailUrl": "https://i.ytimg.com/vi/AdH5zyhp-jc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AdH5zyhp-jc",
       "url": "https://www.youtube.com/watch?v=AdH5zyhp-jc",
-      "duration": "PT125S"
+      "duration": "PT125S",
+      "uploadDate": "2023-05-09T10:47:09-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master guard opening in BJJ. Systematic approaches to opening clos
       "thumbnailUrl": "https://i.ytimg.com/vi/eWIs46-R9vU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eWIs46-R9vU?start=31",
       "url": "https://www.youtube.com/watch?v=eWIs46-R9vU",
-      "duration": "PT228S"
+      "duration": "PT228S",
+      "uploadDate": "2022-08-18T11:00:12-07:00"
     }
   ]
 }

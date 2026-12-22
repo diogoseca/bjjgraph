@@ -165,7 +165,8 @@ description: "Overcome Old School Sweep defense in BJJ half guard. Bottom player
       "thumbnailUrl": "https://i.ytimg.com/vi/KX4aiS5DVPU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KX4aiS5DVPU",
       "url": "https://www.youtube.com/watch?v=KX4aiS5DVPU",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2020-12-22T11:20:58-08:00"
     }
   ]
 }

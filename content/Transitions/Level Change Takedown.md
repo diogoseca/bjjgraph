@@ -51,7 +51,8 @@ description: "Master the level change takedown in BJJ. Complete guide to penetra
       "thumbnailUrl": "https://i.ytimg.com/vi/--QDcfjIEAc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/--QDcfjIEAc?start=50",
       "url": "https://www.youtube.com/watch?v=--QDcfjIEAc",
-      "duration": "PT416S"
+      "duration": "PT416S",
+      "uploadDate": "2019-04-19T06:14:17-07:00"
     }
   ]
 }

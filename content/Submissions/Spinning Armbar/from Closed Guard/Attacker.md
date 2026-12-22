@@ -185,7 +185,8 @@ description: "How to execute the Spinning Armbar from Closed Guard in BJJ. Attac
       "thumbnailUrl": "https://i.ytimg.com/vi/yuVO-422A0g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yuVO-422A0g",
       "url": "https://www.youtube.com/watch?v=yuVO-422A0g",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2020-09-16T04:34:20-07:00"
     }
   ]
 }

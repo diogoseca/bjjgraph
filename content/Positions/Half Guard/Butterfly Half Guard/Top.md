@@ -170,7 +170,8 @@ description: "Master top butterfly half guard defense and passing. Learn to coun
       "thumbnailUrl": "https://i.ytimg.com/vi/LIITsrlsAaI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LIITsrlsAaI",
       "url": "https://www.youtube.com/watch?v=LIITsrlsAaI",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2023-05-03T03:41:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master top butterfly half guard defense and passing. Learn to coun
       "thumbnailUrl": "https://i.ytimg.com/vi/Pk_6CrydIRQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Pk_6CrydIRQ",
       "url": "https://www.youtube.com/watch?v=Pk_6CrydIRQ",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2023-03-28T05:38:12-07:00"
     }
   ]
 }

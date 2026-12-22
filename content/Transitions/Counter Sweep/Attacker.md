@@ -191,7 +191,8 @@ description: "How to execute Counter Sweep in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/HbJrdjEZk-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HbJrdjEZk-8?start=46",
       "url": "https://www.youtube.com/watch?v=HbJrdjEZk-8",
-      "duration": "PT310S"
+      "duration": "PT310S",
+      "uploadDate": "2022-08-23T18:14:44-07:00"
     }
   ]
 }

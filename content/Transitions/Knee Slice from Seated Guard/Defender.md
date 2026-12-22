@@ -157,7 +157,8 @@ description: "Defend the knee slice pass from seated guard in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/RvIIpXaPyJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RvIIpXaPyJM",
       "url": "https://www.youtube.com/watch?v=RvIIpXaPyJM",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2014-11-27T18:26:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend the knee slice pass from seated guard in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/1kikzEqPZPQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1kikzEqPZPQ",
       "url": "https://www.youtube.com/watch?v=1kikzEqPZPQ",
-      "duration": "PT178S"
+      "duration": "PT178S",
+      "uploadDate": "2020-09-22T06:00:01-07:00"
     }
   ]
 }

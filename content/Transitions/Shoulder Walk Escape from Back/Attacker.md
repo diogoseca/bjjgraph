@@ -197,7 +197,8 @@ description: "Execute the shoulder walk escape from back control in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/qwt_4xaphEc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qwt_4xaphEc",
       "url": "https://www.youtube.com/watch?v=qwt_4xaphEc",
-      "duration": "PT294S"
+      "duration": "PT294S",
+      "uploadDate": "2011-12-15T07:16:26-08:00"
     }
   ]
 }

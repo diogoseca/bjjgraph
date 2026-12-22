@@ -197,7 +197,8 @@ description: "Learn to execute the ankle lock from X-Guard with expert technique
       "thumbnailUrl": "https://i.ytimg.com/vi/aCh6WbFYkbk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aCh6WbFYkbk",
       "url": "https://www.youtube.com/watch?v=aCh6WbFYkbk",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2020-09-14T10:04:17-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to execute the ankle lock from X-Guard with expert technique
       "thumbnailUrl": "https://i.ytimg.com/vi/lUeZ2AAbm7c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lUeZ2AAbm7c",
       "url": "https://www.youtube.com/watch?v=lUeZ2AAbm7c",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2022-11-02T02:20:11-07:00"
     }
   ]
 }

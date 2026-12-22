@@ -51,7 +51,8 @@ description: "Master the arm drag from clinch bottom in BJJ. Complete guide to g
       "thumbnailUrl": "https://i.ytimg.com/vi/KcCBtWfmKZY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KcCBtWfmKZY",
       "url": "https://www.youtube.com/watch?v=KcCBtWfmKZY",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2011-03-16T05:57:09-07:00"
     }
   ]
 }

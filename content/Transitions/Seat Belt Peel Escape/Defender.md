@@ -149,7 +149,8 @@ description: "Learn to defend against the Seat Belt Peel Escape from top back co
       "thumbnailUrl": "https://i.ytimg.com/vi/MwxnveKrlxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MwxnveKrlxU",
       "url": "https://www.youtube.com/watch?v=MwxnveKrlxU",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-05-04T09:41:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -159,7 +160,8 @@ description: "Learn to defend against the Seat Belt Peel Escape from top back co
       "thumbnailUrl": "https://i.ytimg.com/vi/eioeT2_os88/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eioeT2_os88",
       "url": "https://www.youtube.com/watch?v=eioeT2_os88",
-      "duration": "PT524S"
+      "duration": "PT524S",
+      "uploadDate": "2019-03-19T17:20:54-07:00"
     }
   ]
 }

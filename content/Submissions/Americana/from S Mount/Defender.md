@@ -165,7 +165,8 @@ description: "Defend against the Americana from S Mount. Recognition cues, escap
       "thumbnailUrl": "https://i.ytimg.com/vi/Ny_l7GHApo0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ny_l7GHApo0",
       "url": "https://www.youtube.com/watch?v=Ny_l7GHApo0",
-      "duration": "PT199S"
+      "duration": "PT199S",
+      "uploadDate": "2023-05-03T07:34:40-07:00"
     }
   ]
 }

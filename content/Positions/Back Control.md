@@ -52,7 +52,8 @@ description: "Master back control in BJJ. Complete guide to hooks, harness grip,
       "thumbnailUrl": "https://i.ytimg.com/vi/ypTfNWlR5ls/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ypTfNWlR5ls",
       "url": "https://www.youtube.com/watch?v=ypTfNWlR5ls",
-      "duration": "PT168S"
+      "duration": "PT168S",
+      "uploadDate": "2020-03-31T07:03:45-07:00"
     }
   ]
 }

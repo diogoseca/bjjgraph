@@ -157,7 +157,8 @@ description: "How to defend against Butterfly Pass in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/ADwKEjvhX-U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ADwKEjvhX-U",
       "url": "https://www.youtube.com/watch?v=ADwKEjvhX-U",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-01-19T12:43:40-08:00"
     }
   ]
 }

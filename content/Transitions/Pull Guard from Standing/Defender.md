@@ -165,7 +165,8 @@ description: "Defend the guard pull from standing in BJJ. Recognition cues, spra
       "thumbnailUrl": "https://i.ytimg.com/vi/gstQuj57i_Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gstQuj57i_Y",
       "url": "https://www.youtube.com/watch?v=gstQuj57i_Y",
-      "duration": "PT180S"
+      "duration": "PT180S",
+      "uploadDate": "2024-04-14T13:13:52-07:00"
     }
   ]
 }

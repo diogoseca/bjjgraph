@@ -197,7 +197,8 @@ description: "Learn the Open Guard to De La Riva transition as the bottom player
       "thumbnailUrl": "https://i.ytimg.com/vi/Ct5yCkAxuis/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ct5yCkAxuis",
       "url": "https://www.youtube.com/watch?v=Ct5yCkAxuis",
-      "duration": "PT408S"
+      "duration": "PT408S",
+      "uploadDate": "2021-03-01T07:59:43-08:00"
     }
   ]
 }

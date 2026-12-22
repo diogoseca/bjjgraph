@@ -51,7 +51,8 @@ description: "Master the Inverted Triangle in BJJ. Reverse-angle triangle choke 
       "thumbnailUrl": "https://i.ytimg.com/vi/Pjh_GRD7XDA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Pjh_GRD7XDA",
       "url": "https://www.youtube.com/watch?v=Pjh_GRD7XDA",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2015-08-14T17:48:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Inverted Triangle in BJJ. Reverse-angle triangle choke 
       "thumbnailUrl": "https://i.ytimg.com/vi/sGEBKhs8_yo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sGEBKhs8_yo",
       "url": "https://www.youtube.com/watch?v=sGEBKhs8_yo",
-      "duration": "PT227S"
+      "duration": "PT227S",
+      "uploadDate": "2020-11-24T15:35:18-08:00"
     }
   ]
 }

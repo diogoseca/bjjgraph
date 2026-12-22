@@ -171,7 +171,8 @@ description: "Master Ushiro Kesa Gatame Top in BJJ. Complete guide covering cont
       "thumbnailUrl": "https://i.ytimg.com/vi/SBapox2M2dE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SBapox2M2dE",
       "url": "https://www.youtube.com/watch?v=SBapox2M2dE",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2021-01-31T19:03:25-08:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master Ushiro Kesa Gatame Top in BJJ. Complete guide covering cont
       "thumbnailUrl": "https://i.ytimg.com/vi/4EcIrvgi9q4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4EcIrvgi9q4",
       "url": "https://www.youtube.com/watch?v=4EcIrvgi9q4",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-02-10T14:04:46-08:00"
     }
   ]
 }

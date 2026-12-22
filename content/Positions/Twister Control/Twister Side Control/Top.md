@@ -170,7 +170,8 @@ description: "Control twister side control from top position with systematic sub
       "thumbnailUrl": "https://i.ytimg.com/vi/3RtGUiiDD1k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3RtGUiiDD1k",
       "url": "https://www.youtube.com/watch?v=3RtGUiiDD1k",
-      "duration": "PT301S"
+      "duration": "PT301S",
+      "uploadDate": "2008-08-10T15:03:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Control twister side control from top position with systematic sub
       "thumbnailUrl": "https://i.ytimg.com/vi/W5ihpY3_rL0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/W5ihpY3_rL0",
       "url": "https://www.youtube.com/watch?v=W5ihpY3_rL0",
-      "duration": "PT374S"
+      "duration": "PT374S",
+      "uploadDate": "2012-03-21T14:39:42-07:00"
     }
   ]
 }

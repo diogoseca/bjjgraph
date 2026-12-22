@@ -185,7 +185,8 @@ description: "How to execute Reverse De La Riva Recovery in BJJ. Step-by-step gu
       "thumbnailUrl": "https://i.ytimg.com/vi/yI9J3Bem0Co/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yI9J3Bem0Co",
       "url": "https://www.youtube.com/watch?v=yI9J3Bem0Co",
-      "duration": "PT250S"
+      "duration": "PT250S",
+      "uploadDate": "2022-05-16T03:31:11-07:00"
     }
   ]
 }

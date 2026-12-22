@@ -172,7 +172,8 @@ description: "Master North-South top position in BJJ. Complete guide to establis
       "thumbnailUrl": "https://i.ytimg.com/vi/2evEh7OBnBg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2evEh7OBnBg",
       "url": "https://www.youtube.com/watch?v=2evEh7OBnBg",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2019-02-14T05:00:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -182,7 +183,8 @@ description: "Master North-South top position in BJJ. Complete guide to establis
       "thumbnailUrl": "https://i.ytimg.com/vi/pvu4nhEHqkM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pvu4nhEHqkM",
       "url": "https://www.youtube.com/watch?v=pvu4nhEHqkM",
-      "duration": "PT227S"
+      "duration": "PT227S",
+      "uploadDate": "2021-09-12T21:22:15-07:00"
     }
   ]
 }

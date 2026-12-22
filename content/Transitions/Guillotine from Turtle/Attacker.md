@@ -185,7 +185,8 @@ description: "How to execute Guillotine from Turtle in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/6mHJ8Mh6fDs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6mHJ8Mh6fDs",
       "url": "https://www.youtube.com/watch?v=6mHJ8Mh6fDs",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2020-10-28T20:40:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Guillotine from Turtle in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/Mw5qLLzjay4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Mw5qLLzjay4",
       "url": "https://www.youtube.com/watch?v=Mw5qLLzjay4",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2020-05-01T12:09:17-07:00"
     }
   ]
 }

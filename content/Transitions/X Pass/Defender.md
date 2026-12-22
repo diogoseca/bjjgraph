@@ -165,7 +165,8 @@ description: "X Pass (defender): Control on the knee line plus a light passing l
       "thumbnailUrl": "https://i.ytimg.com/vi/e8lZEZ3pQmg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e8lZEZ3pQmg",
       "url": "https://www.youtube.com/watch?v=e8lZEZ3pQmg",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2019-02-08T14:38:21-08:00"
     }
   ]
 }

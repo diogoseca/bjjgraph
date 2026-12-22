@@ -185,7 +185,8 @@ description: "How to execute Collar Drag in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/mzMJN2lwBbk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mzMJN2lwBbk",
       "url": "https://www.youtube.com/watch?v=mzMJN2lwBbk",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2021-03-12T11:50:06-08:00"
     }
   ]
 }

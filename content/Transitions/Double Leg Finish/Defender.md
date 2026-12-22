@@ -165,7 +165,8 @@ description: "How to defend against Double Leg Finish in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/qeVlTtCrOFs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qeVlTtCrOFs?start=27",
       "url": "https://www.youtube.com/watch?v=qeVlTtCrOFs",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2025-09-12T03:00:12-07:00"
     }
   ]
 }

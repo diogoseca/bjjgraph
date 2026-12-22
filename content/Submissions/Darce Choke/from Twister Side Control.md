@@ -51,7 +51,8 @@ description: "Master the Darce Choke from Twister Side Control with detailed fin
       "thumbnailUrl": "https://i.ytimg.com/vi/EW9QdDZBmrU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EW9QdDZBmrU",
       "url": "https://www.youtube.com/watch?v=EW9QdDZBmrU",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2021-08-14T09:01:32-07:00"
     }
   ]
 }

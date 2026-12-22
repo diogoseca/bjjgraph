@@ -51,7 +51,8 @@ description: "Learn Half Guard to Kimura Trap in BJJ. Thread the inside arm, loc
       "thumbnailUrl": "https://i.ytimg.com/vi/_sOOFebck4s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_sOOFebck4s",
       "url": "https://www.youtube.com/watch?v=_sOOFebck4s",
-      "duration": "PT231S"
+      "duration": "PT231S",
+      "uploadDate": "2026-03-01T09:00:51-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn Half Guard to Kimura Trap in BJJ. Thread the inside arm, loc
       "thumbnailUrl": "https://i.ytimg.com/vi/5F3ZM01oPVo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5F3ZM01oPVo",
       "url": "https://www.youtube.com/watch?v=5F3ZM01oPVo",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2022-01-12T04:56:02-08:00"
     }
   ]
 }

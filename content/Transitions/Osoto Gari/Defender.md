@@ -166,7 +166,8 @@ description: "How to defend against Osoto Gari in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/st_61V1EcVE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/st_61V1EcVE?start=34",
       "url": "https://www.youtube.com/watch?v=st_61V1EcVE",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2021-11-29T08:20:02-08:00"
     }
   ]
 }

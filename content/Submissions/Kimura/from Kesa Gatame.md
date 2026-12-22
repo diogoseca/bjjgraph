@@ -51,7 +51,8 @@ description: "Master the Kimura shoulder lock from Kesa Gatame. Complete guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/u80GDGC1Yno/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u80GDGC1Yno",
       "url": "https://www.youtube.com/watch?v=u80GDGC1Yno",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2018-05-01T21:33:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kimura shoulder lock from Kesa Gatame. Complete guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/d7ucks8aHN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d7ucks8aHN0",
       "url": "https://www.youtube.com/watch?v=d7ucks8aHN0",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2018-10-03T08:14:22-07:00"
     }
   ]
 }

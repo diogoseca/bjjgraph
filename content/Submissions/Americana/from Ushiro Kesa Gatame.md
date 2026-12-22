@@ -51,7 +51,8 @@ description: "Master the Americana shoulder lock from Ushiro Kesa Gatame. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/iGVWSwxKCII/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iGVWSwxKCII",
       "url": "https://www.youtube.com/watch?v=iGVWSwxKCII",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2023-04-28T08:48:31-07:00"
     }
   ]
 }

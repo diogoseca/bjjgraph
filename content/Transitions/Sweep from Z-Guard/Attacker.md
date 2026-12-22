@@ -191,7 +191,8 @@ description: "Execute the Z-Guard sweep as the bottom player. Step-by-step guide
       "thumbnailUrl": "https://i.ytimg.com/vi/oRHnXDK-xYE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oRHnXDK-xYE",
       "url": "https://www.youtube.com/watch?v=oRHnXDK-xYE",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2020-05-08T17:25:19-07:00"
     }
   ]
 }

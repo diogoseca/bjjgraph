@@ -157,7 +157,8 @@ description: "Defend the Kimura from Knee on Belly in BJJ. Recognition cues, gri
       "thumbnailUrl": "https://i.ytimg.com/vi/uRn3DRICpeY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uRn3DRICpeY",
       "url": "https://www.youtube.com/watch?v=uRn3DRICpeY",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2023-06-25T16:10:45-07:00"
     }
   ]
 }

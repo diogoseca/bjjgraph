@@ -171,7 +171,8 @@ description: "Master Headquarters Position in BJJ. Strategic passing control pos
       "thumbnailUrl": "https://i.ytimg.com/vi/aWgHbWcaEpQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aWgHbWcaEpQ",
       "url": "https://www.youtube.com/watch?v=aWgHbWcaEpQ",
-      "duration": "PT325S"
+      "duration": "PT325S",
+      "uploadDate": "2023-07-13T13:11:19-07:00"
     }
   ]
 }

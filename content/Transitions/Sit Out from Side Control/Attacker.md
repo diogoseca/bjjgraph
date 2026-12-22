@@ -191,7 +191,8 @@ description: "Complete guide to executing the sit-out escape from BJJ side contr
       "thumbnailUrl": "https://i.ytimg.com/vi/Dobi1iR8ldE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Dobi1iR8ldE",
       "url": "https://www.youtube.com/watch?v=Dobi1iR8ldE",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2026-04-01T10:15:00-07:00"
     }
   ]
 }

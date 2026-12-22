@@ -170,7 +170,8 @@ description: "Master High Mount Top position in BJJ. Advanced mount control with
       "thumbnailUrl": "https://i.ytimg.com/vi/3PKzYh3wCl8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3PKzYh3wCl8",
       "url": "https://www.youtube.com/watch?v=3PKzYh3wCl8",
-      "duration": "PT259S"
+      "duration": "PT259S",
+      "uploadDate": "2019-06-11T11:29:24-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to defend against Triangle from Back in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/qZ5ahQCqrTE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qZ5ahQCqrTE?start=43",
       "url": "https://www.youtube.com/watch?v=qZ5ahQCqrTE",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2023-02-16T16:19:07-08:00"
     }
   ]
 }

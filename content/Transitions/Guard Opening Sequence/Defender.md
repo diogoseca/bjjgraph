@@ -171,7 +171,8 @@ description: "How to defend against guard opening in BJJ. Recognition cues, guar
       "thumbnailUrl": "https://i.ytimg.com/vi/bSiupGaXSeM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bSiupGaXSeM?start=12",
       "url": "https://www.youtube.com/watch?v=bSiupGaXSeM",
-      "duration": "PT270S"
+      "duration": "PT270S",
+      "uploadDate": "2010-08-17T22:29:22-07:00"
     }
   ]
 }

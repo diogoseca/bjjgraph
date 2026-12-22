@@ -191,7 +191,8 @@ description: "Learn how to execute the Knee Shield to Closed Guard recovery as t
       "thumbnailUrl": "https://i.ytimg.com/vi/aVT5vW4PQN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aVT5vW4PQN0",
       "url": "https://www.youtube.com/watch?v=aVT5vW4PQN0",
-      "duration": "PT223S"
+      "duration": "PT223S",
+      "uploadDate": "2026-05-28T14:36:55-07:00"
     }
   ]
 }

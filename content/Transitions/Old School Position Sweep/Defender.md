@@ -157,7 +157,8 @@ description: "Defend the Old School Position Sweep from half guard top. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/3CM7prP1kzc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3CM7prP1kzc",
       "url": "https://www.youtube.com/watch?v=3CM7prP1kzc",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2018-07-19T15:00:50-07:00"
     }
   ]
 }

@@ -159,7 +159,8 @@ description: "Learn to defend and escape the arm-in guillotine from front headlo
       "thumbnailUrl": "https://i.ytimg.com/vi/tUU62NEPzVU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tUU62NEPzVU",
       "url": "https://www.youtube.com/watch?v=tUU62NEPzVU",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2017-03-22T13:14:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Learn to defend and escape the arm-in guillotine from front headlo
       "thumbnailUrl": "https://i.ytimg.com/vi/hLsxDBd8LJg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hLsxDBd8LJg?start=28",
       "url": "https://www.youtube.com/watch?v=hLsxDBd8LJg",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2015-01-14T17:44:33-08:00"
     }
   ]
 }

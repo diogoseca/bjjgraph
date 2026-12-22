@@ -185,7 +185,8 @@ description: "How to execute Butterfly Sweep in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/ywB6TEyjyRM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ywB6TEyjyRM",
       "url": "https://www.youtube.com/watch?v=ywB6TEyjyRM",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2019-07-13T15:20:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Butterfly Sweep in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/Mo2vJ0_xb1U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Mo2vJ0_xb1U",
       "url": "https://www.youtube.com/watch?v=Mo2vJ0_xb1U",
-      "duration": "PT238S"
+      "duration": "PT238S",
+      "uploadDate": "2011-09-11T21:10:00-07:00"
     }
   ]
 }

@@ -186,7 +186,8 @@ description: "How to execute Osoto Gari in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/Z1axdCFVCJE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z1axdCFVCJE",
       "url": "https://www.youtube.com/watch?v=Z1axdCFVCJE",
-      "duration": "PT45S"
+      "duration": "PT45S",
+      "uploadDate": "2021-10-14T12:10:26-07:00"
     }
   ]
 }

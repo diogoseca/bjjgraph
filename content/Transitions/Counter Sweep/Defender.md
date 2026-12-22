@@ -159,7 +159,8 @@ description: "How to defend against Counter Sweep in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/0qZebp-6aGA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0qZebp-6aGA?start=25",
       "url": "https://www.youtube.com/watch?v=0qZebp-6aGA",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2009-07-01T19:47:23-07:00"
     }
   ]
 }

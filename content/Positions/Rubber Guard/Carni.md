@@ -51,7 +51,8 @@ description: "Carni is a rubber-guard shoulder-lock configuration in which the b
       "thumbnailUrl": "https://i.ytimg.com/vi/iRTWyAmw5vQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iRTWyAmw5vQ",
       "url": "https://www.youtube.com/watch?v=iRTWyAmw5vQ",
-      "duration": "PT139S"
+      "duration": "PT139S",
+      "uploadDate": "2023-04-11T11:13:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Carni is a rubber-guard shoulder-lock configuration in which the b
       "thumbnailUrl": "https://i.ytimg.com/vi/79CUU4afTj4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/79CUU4afTj4",
       "url": "https://www.youtube.com/watch?v=79CUU4afTj4",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2008-07-26T01:04:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Carni is a rubber-guard shoulder-lock configuration in which the b
       "thumbnailUrl": "https://i.ytimg.com/vi/RJ7Iutti8cY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RJ7Iutti8cY",
       "url": "https://www.youtube.com/watch?v=RJ7Iutti8cY",
-      "duration": "PT521S"
+      "duration": "PT521S",
+      "uploadDate": "2020-02-01T06:00:05-08:00"
     }
   ]
 }

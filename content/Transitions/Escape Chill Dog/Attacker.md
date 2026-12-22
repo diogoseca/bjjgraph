@@ -185,7 +185,8 @@ description: "Escape Chill Dog (attacker): The bottom player is on the back or h
       "thumbnailUrl": "https://i.ytimg.com/vi/OIr4wDxl-Ys/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OIr4wDxl-Ys",
       "url": "https://www.youtube.com/watch?v=OIr4wDxl-Ys",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-09-14T08:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Escape Chill Dog (attacker): The bottom player is on the back or h
       "thumbnailUrl": "https://i.ytimg.com/vi/JZ-h0ohQTvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JZ-h0ohQTvA",
       "url": "https://www.youtube.com/watch?v=JZ-h0ohQTvA",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-12-25T15:42:42-08:00"
     }
   ]
 }

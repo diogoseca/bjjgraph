@@ -51,7 +51,8 @@ description: "Master the kneebar from toe hold control in BJJ. Complete guide to
       "thumbnailUrl": "https://i.ytimg.com/vi/-HT8Vfiq5Pk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-HT8Vfiq5Pk?start=39",
       "url": "https://www.youtube.com/watch?v=-HT8Vfiq5Pk",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2016-12-13T07:21:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the kneebar from toe hold control in BJJ. Complete guide to
       "thumbnailUrl": "https://i.ytimg.com/vi/frFaHeQJHTA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/frFaHeQJHTA",
       "url": "https://www.youtube.com/watch?v=frFaHeQJHTA",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2020-08-30T17:50:40-07:00"
     }
   ]
 }

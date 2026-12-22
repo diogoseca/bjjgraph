@@ -52,7 +52,8 @@ description: "Master the Triangle Choke in BJJ. Complete safety guide with setup
       "description": "Triangle Choke film study: Triangle from closed guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/rM8HMq3o9yY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rM8HMq3o9yY",
-      "url": "https://www.youtube.com/watch?v=rM8HMq3o9yY"
+      "url": "https://www.youtube.com/watch?v=rM8HMq3o9yY",
+      "uploadDate": "2023-11-11T10:00:23-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Triangle Choke in BJJ. Complete safety guide with setup
       "description": "Triangle Choke film study: Surprising triangle from guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/MbdpOmzThpQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MbdpOmzThpQ",
-      "url": "https://www.youtube.com/watch?v=MbdpOmzThpQ"
+      "url": "https://www.youtube.com/watch?v=MbdpOmzThpQ",
+      "uploadDate": "2020-08-08T21:00:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -70,7 +72,8 @@ description: "Master the Triangle Choke in BJJ. Complete safety guide with setup
       "description": "Triangle Choke film study: No-gi triangle from guard.",
       "thumbnailUrl": "https://i.ytimg.com/vi/9pjdpFCr4UI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9pjdpFCr4UI",
-      "url": "https://www.youtube.com/watch?v=9pjdpFCr4UI"
+      "url": "https://www.youtube.com/watch?v=9pjdpFCr4UI",
+      "uploadDate": "2015-04-13T13:20:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -79,7 +82,8 @@ description: "Master the Triangle Choke in BJJ. Complete safety guide with setup
       "description": "Triangle Choke film study: Triangle off the overhook.",
       "thumbnailUrl": "https://i.ytimg.com/vi/aR7JafPJ1lw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aR7JafPJ1lw",
-      "url": "https://www.youtube.com/watch?v=aR7JafPJ1lw"
+      "url": "https://www.youtube.com/watch?v=aR7JafPJ1lw",
+      "uploadDate": "2021-06-21T06:08:33-07:00"
     }
   ]
 }

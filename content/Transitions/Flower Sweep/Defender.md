@@ -165,7 +165,8 @@ description: "How to defend against Flower Sweep in BJJ. Recognition cues, defen
       "thumbnailUrl": "https://i.ytimg.com/vi/cpjRXgi3FE4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cpjRXgi3FE4?start=115",
       "url": "https://www.youtube.com/watch?v=cpjRXgi3FE4",
-      "duration": "PT217S"
+      "duration": "PT217S",
+      "uploadDate": "2019-04-23T14:20:15-07:00"
     }
   ]
 }

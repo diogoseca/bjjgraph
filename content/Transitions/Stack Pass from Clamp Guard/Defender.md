@@ -151,7 +151,8 @@ description: "Defend and counter the Stack Pass from Clamp Guard in BJJ. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/2nS-opdwnWk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2nS-opdwnWk?start=157",
       "url": "https://www.youtube.com/watch?v=2nS-opdwnWk",
-      "duration": "PT315S"
+      "duration": "PT315S",
+      "uploadDate": "2022-09-18T09:00:01-07:00"
     }
   ]
 }

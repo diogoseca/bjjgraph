@@ -51,7 +51,8 @@ description: "Master guard recovery from triangle control in BJJ. Step-by-step g
       "thumbnailUrl": "https://i.ytimg.com/vi/HLWwfq8FNMI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HLWwfq8FNMI",
       "url": "https://www.youtube.com/watch?v=HLWwfq8FNMI",
-      "duration": "PT18S"
+      "duration": "PT18S",
+      "uploadDate": "2022-02-06T18:12:16-08:00"
     }
   ]
 }

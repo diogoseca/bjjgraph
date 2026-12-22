@@ -51,7 +51,8 @@ description: "Master Lapel Omoplata Entry from Lapel Guard bottom. Complete guid
       "thumbnailUrl": "https://i.ytimg.com/vi/G6uKQITUg2w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/G6uKQITUg2w",
       "url": "https://www.youtube.com/watch?v=G6uKQITUg2w",
-      "duration": "PT214S"
+      "duration": "PT214S",
+      "uploadDate": "2017-12-14T11:20:10-08:00"
     }
   ]
 }

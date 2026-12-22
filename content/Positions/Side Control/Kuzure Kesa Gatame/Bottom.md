@@ -171,7 +171,8 @@ description: "Defensive guide for escaping modified scarf hold. Learn arm recove
       "thumbnailUrl": "https://i.ytimg.com/vi/2M_6VytUaus/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2M_6VytUaus",
       "url": "https://www.youtube.com/watch?v=2M_6VytUaus",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2021-03-09T19:43:15-08:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Defensive guide for escaping modified scarf hold. Learn arm recove
       "thumbnailUrl": "https://i.ytimg.com/vi/fvp5_BVEtLg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fvp5_BVEtLg",
       "url": "https://www.youtube.com/watch?v=fvp5_BVEtLg",
-      "duration": "PT83S"
+      "duration": "PT83S",
+      "uploadDate": "2017-12-05T19:00:56-08:00"
     },
     {
       "@type": "VideoObject",
@@ -191,7 +193,8 @@ description: "Defensive guide for escaping modified scarf hold. Learn arm recove
       "thumbnailUrl": "https://i.ytimg.com/vi/TfNpVcekHGg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TfNpVcekHGg",
       "url": "https://www.youtube.com/watch?v=TfNpVcekHGg",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2020-01-07T12:07:34-08:00"
     }
   ]
 }

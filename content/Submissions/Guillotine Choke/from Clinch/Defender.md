@@ -165,7 +165,8 @@ description: "Defend and escape the Guillotine Choke from Clinch in BJJ. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/k5BNGdsb5P4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k5BNGdsb5P4",
       "url": "https://www.youtube.com/watch?v=k5BNGdsb5P4",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2020-04-20T21:27:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend and escape the Guillotine Choke from Clinch in BJJ. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/o2fa6dc-ZtA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o2fa6dc-ZtA",
       "url": "https://www.youtube.com/watch?v=o2fa6dc-ZtA",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2024-05-17T17:30:31-07:00"
     }
   ]
 }

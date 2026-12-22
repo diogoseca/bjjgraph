@@ -38,6 +38,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _atomic_io import atomic_write_json, atomic_write_text
 from _clips import CLIP_ID_PATTERN, clips_holder, iter_clip_slots, search_youtube, verify_video
+from enrich_clip_dates import STOPS as DATE_STOPS, read_upload_date
 from claude_infer import call_claude
 from peak_throttle import throttle_if_peak
 from _model import model as _model_tier  # single source of truth: models.env
@@ -520,6 +521,11 @@ one entry per slot, `slot` copied verbatim."""
 # --------------------------------------------------------------------------- #
 # Stage: verify (machine — oEmbed + Shorts check, ranked substitution)
 # --------------------------------------------------------------------------- #
+# One watch-page read at a time, a start at most every 3 s plus jitter, for the whole run; a stop
+# (429, robot check, consent wall) ends every date read until the next run.
+_DATE_PACE = {"next": 0.0, "stopped": False}
+
+
 def stage_verify(state, args):
     keys = select(state, args, {"curated"})
     print(f"[verify] {len(keys)} slot(s) to verify")
@@ -553,7 +559,31 @@ def stage_verify(state, args):
             if v["status"] != "ok":
                 print(f"[verify] {k}: dropped {p['id']} ({v['status']})")
                 continue
-            clip = {"id": p["id"], "title": (p.get("title") or "")[:80],
+            # The upload date is read by the SAME function the dating pass uses
+            # (scripts/enrich_clip_dates.py): a clip is accepted dated or not at all, because the
+            # markup emits no item for a dateless clip and check_video_items.py counts every one.
+            if _DATE_PACE["stopped"]:
+                transient = True
+                continue
+            wait = _DATE_PACE["next"] - time.monotonic()
+            if wait > 0:
+                time.sleep(wait)
+            _DATE_PACE["next"] = time.monotonic() + 3.0 + random.random()
+            dated, upload_date = read_upload_date(p["id"])
+            if dated in DATE_STOPS:
+                # The host refuses this client for now: stop asking, defer the slot, rerun later.
+                _DATE_PACE["stopped"] = True
+                transient = True
+                print(f"[verify] {k}: the host refused the date read ({dated}); dates stop for this run")
+                continue
+            if dated == "error":
+                transient = True
+                print(f"[verify] {k}: transient date-read error on {p['id']} — slot deferred")
+                continue
+            if dated != "dated":
+                print(f"[verify] {k}: dropped {p['id']} (no usable upload date: {dated})")
+                continue
+            clip = {"id": p["id"], "upload_date": upload_date, "title": (p.get("title") or "")[:80],
                     "by": p.get("by") or v["channel"]}
             start, end, dur = p.get("start"), p.get("end"), durations.get(p["id"])
             if isinstance(start, int) and start >= 0 and (start > 0 or isinstance(end, int)):

@@ -171,7 +171,8 @@ description: "Master X-Guard Bottom in BJJ. Complete guide covering sweeps, entr
       "thumbnailUrl": "https://i.ytimg.com/vi/usWlT7CW4HU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/usWlT7CW4HU",
       "url": "https://www.youtube.com/watch?v=usWlT7CW4HU",
-      "duration": "PT247S"
+      "duration": "PT247S",
+      "uploadDate": "2018-10-19T13:45:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master X-Guard Bottom in BJJ. Complete guide covering sweeps, entr
       "thumbnailUrl": "https://i.ytimg.com/vi/MVpjF7Pd8IA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MVpjF7Pd8IA",
       "url": "https://www.youtube.com/watch?v=MVpjF7Pd8IA",
-      "duration": "PT341S"
+      "duration": "PT341S",
+      "uploadDate": "2024-11-09T14:42:54-08:00"
     }
   ]
 }

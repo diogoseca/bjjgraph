@@ -173,7 +173,8 @@ description: "How to defend against Knee Tap in BJJ. Recognition cues, defensive
       "thumbnailUrl": "https://i.ytimg.com/vi/JCdgOoRG4F0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JCdgOoRG4F0",
       "url": "https://www.youtube.com/watch?v=JCdgOoRG4F0",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2015-05-19T13:12:23-07:00"
     }
   ]
 }

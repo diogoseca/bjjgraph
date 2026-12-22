@@ -191,7 +191,8 @@ description: "How to execute Stand and Circle Away in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/ccoivM_CJw8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ccoivM_CJw8",
       "url": "https://www.youtube.com/watch?v=ccoivM_CJw8",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2021-11-09T19:42:31-08:00"
     }
   ]
 }

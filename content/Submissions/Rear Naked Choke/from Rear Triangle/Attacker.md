@@ -185,7 +185,8 @@ description: "Complete guide to finishing the Rear Naked Choke from Rear Triangl
       "thumbnailUrl": "https://i.ytimg.com/vi/Sb-atqD_TqQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Sb-atqD_TqQ",
       "url": "https://www.youtube.com/watch?v=Sb-atqD_TqQ",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2018-06-09T08:27:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Complete guide to finishing the Rear Naked Choke from Rear Triangl
       "thumbnailUrl": "https://i.ytimg.com/vi/F5o8VrMw1SE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/F5o8VrMw1SE",
       "url": "https://www.youtube.com/watch?v=F5o8VrMw1SE",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2023-09-30T17:16:59-07:00"
     }
   ]
 }

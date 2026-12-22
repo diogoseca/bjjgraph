@@ -165,7 +165,8 @@ description: "How to defend against Half Guard to Back Take in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/hHbb7ywVTwU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hHbb7ywVTwU",
       "url": "https://www.youtube.com/watch?v=hHbb7ywVTwU",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2023-03-22T16:02:21-07:00"
     }
   ]
 }

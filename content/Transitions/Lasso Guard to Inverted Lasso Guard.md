@@ -51,7 +51,8 @@ description: "Master the transition to inverted lasso guard in BJJ. Learn invers
       "thumbnailUrl": "https://i.ytimg.com/vi/9WuupXzZt3E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9WuupXzZt3E",
       "url": "https://www.youtube.com/watch?v=9WuupXzZt3E",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2019-12-07T11:54:24-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master underhook pummeling from the clinch in BJJ. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/FKDWdeQzL9A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FKDWdeQzL9A",
       "url": "https://www.youtube.com/watch?v=FKDWdeQzL9A",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2015-11-17T11:47:57-08:00"
     }
   ]
 }

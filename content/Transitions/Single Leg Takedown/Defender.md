@@ -165,7 +165,8 @@ description: "How to defend against Single Leg Takedown in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/KT91bdZtBU4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KT91bdZtBU4",
       "url": "https://www.youtube.com/watch?v=KT91bdZtBU4",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-06-22T16:01:08-07:00"
     }
   ]
 }

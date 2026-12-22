@@ -165,7 +165,8 @@ description: "How to defend against Rolling Back Take in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/OltjLaTW3wQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OltjLaTW3wQ",
       "url": "https://www.youtube.com/watch?v=OltjLaTW3wQ",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2023-02-16T13:40:18-08:00"
     }
   ]
 }

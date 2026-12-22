@@ -51,7 +51,8 @@ description: "Learn De La Riva Sweep in BJJ. Step-by-step execution from De La R
       "thumbnailUrl": "https://i.ytimg.com/vi/pcOF-B4y09Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pcOF-B4y09Q",
       "url": "https://www.youtube.com/watch?v=pcOF-B4y09Q",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-12-29T21:31:42-08:00"
     }
   ]
 }

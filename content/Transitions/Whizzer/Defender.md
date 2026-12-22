@@ -165,7 +165,8 @@ description: "How to defend against the Whizzer overhook in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/pYljJ1yRXO4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pYljJ1yRXO4",
       "url": "https://www.youtube.com/watch?v=pYljJ1yRXO4",
-      "duration": "PT169S"
+      "duration": "PT169S",
+      "uploadDate": "2022-11-16T12:14:59-08:00"
     }
   ]
 }

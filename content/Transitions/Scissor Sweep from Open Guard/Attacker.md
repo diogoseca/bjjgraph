@@ -191,7 +191,8 @@ description: "Master the offensive execution of the Scissor Sweep from Open Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/ii5WNzuZlW8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ii5WNzuZlW8?start=221",
       "url": "https://www.youtube.com/watch?v=ii5WNzuZlW8",
-      "duration": "PT357S"
+      "duration": "PT357S",
+      "uploadDate": "2021-08-03T05:36:14-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the loop choke from turtle in BJJ. Learn cross-collar grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/Vvsa0a3Wzkw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Vvsa0a3Wzkw",
       "url": "https://www.youtube.com/watch?v=Vvsa0a3Wzkw",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2020-04-13T08:16:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the loop choke from turtle in BJJ. Learn cross-collar grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/ruk0kdlr-Qw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ruk0kdlr-Qw",
       "url": "https://www.youtube.com/watch?v=ruk0kdlr-Qw",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2018-01-30T17:14:23-08:00"
     }
   ]
 }

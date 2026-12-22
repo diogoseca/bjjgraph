@@ -170,7 +170,8 @@ description: "Master Open Guard Bottom in BJJ. Complete guide covering setup, co
       "thumbnailUrl": "https://i.ytimg.com/vi/ToKDHylpgDY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ToKDHylpgDY",
       "url": "https://www.youtube.com/watch?v=ToKDHylpgDY",
-      "duration": "PT650S"
+      "duration": "PT650S",
+      "uploadDate": "2021-02-24T08:17:58-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Open Guard Bottom in BJJ. Complete guide covering setup, co
       "thumbnailUrl": "https://i.ytimg.com/vi/aYknDsVN5aM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aYknDsVN5aM",
       "url": "https://www.youtube.com/watch?v=aYknDsVN5aM",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2022-06-06T07:01:21-07:00"
     }
   ]
 }

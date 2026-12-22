@@ -51,7 +51,8 @@ description: "Master the Short Choke from Seat Belt Control Back position in BJJ
       "thumbnailUrl": "https://i.ytimg.com/vi/poQVy53KJ_A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/poQVy53KJ_A?start=33",
       "url": "https://www.youtube.com/watch?v=poQVy53KJ_A",
-      "duration": "PT249S"
+      "duration": "PT249S",
+      "uploadDate": "2019-06-06T17:24:54-07:00"
     }
   ]
 }

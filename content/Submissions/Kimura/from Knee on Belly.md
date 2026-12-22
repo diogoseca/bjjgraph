@@ -51,7 +51,8 @@ description: "Master the Kimura from Knee on Belly in BJJ. Learn how KOB pressur
       "thumbnailUrl": "https://i.ytimg.com/vi/2Ty8e7i4T40/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2Ty8e7i4T40",
       "url": "https://www.youtube.com/watch?v=2Ty8e7i4T40",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2022-02-18T00:10:08-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kimura from Knee on Belly in BJJ. Learn how KOB pressur
       "thumbnailUrl": "https://i.ytimg.com/vi/MEc9jBx5M14/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MEc9jBx5M14",
       "url": "https://www.youtube.com/watch?v=MEc9jBx5M14",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2022-10-24T15:16:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Kimura from Knee on Belly in BJJ. Learn how KOB pressur
       "thumbnailUrl": "https://i.ytimg.com/vi/mEmlkI3zbeE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mEmlkI3zbeE",
       "url": "https://www.youtube.com/watch?v=mEmlkI3zbeE",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2021-01-25T00:00:08-08:00"
     }
   ]
 }

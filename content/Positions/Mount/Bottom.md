@@ -172,7 +172,8 @@ description: "Master defensive strategies from bottom Mount in BJJ. Learn system
       "thumbnailUrl": "https://i.ytimg.com/vi/cyegyon5hVg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cyegyon5hVg",
       "url": "https://www.youtube.com/watch?v=cyegyon5hVg",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2019-04-26T09:29:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -182,7 +183,8 @@ description: "Master defensive strategies from bottom Mount in BJJ. Learn system
       "thumbnailUrl": "https://i.ytimg.com/vi/pUZcLTWHAzk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pUZcLTWHAzk",
       "url": "https://www.youtube.com/watch?v=pUZcLTWHAzk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2021-12-09T19:37:28-08:00"
     },
     {
       "@type": "VideoObject",
@@ -192,7 +194,8 @@ description: "Master defensive strategies from bottom Mount in BJJ. Learn system
       "thumbnailUrl": "https://i.ytimg.com/vi/9252EvCT0q4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9252EvCT0q4",
       "url": "https://www.youtube.com/watch?v=9252EvCT0q4",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2022-09-28T08:00:04-07:00"
     }
   ]
 }

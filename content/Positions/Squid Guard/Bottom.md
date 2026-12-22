@@ -170,7 +170,8 @@ description: "Master Squid Guard Bottom in BJJ. Advanced asymmetrical guard with
       "thumbnailUrl": "https://i.ytimg.com/vi/SfKuOL34AFg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SfKuOL34AFg",
       "url": "https://www.youtube.com/watch?v=SfKuOL34AFg",
-      "duration": "PT302S"
+      "duration": "PT302S",
+      "uploadDate": "2019-07-04T08:44:54-07:00"
     }
   ]
 }

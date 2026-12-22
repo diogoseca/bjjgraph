@@ -51,7 +51,8 @@ description: "Master mount control in BJJ. Maintain dominant position against es
       "thumbnailUrl": "https://i.ytimg.com/vi/SGZ5wD3z73Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SGZ5wD3z73Q",
       "url": "https://www.youtube.com/watch?v=SGZ5wD3z73Q",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2017-02-15T07:17:54-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master mount control in BJJ. Maintain dominant position against es
       "thumbnailUrl": "https://i.ytimg.com/vi/4eDtPYQ0bps/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4eDtPYQ0bps",
       "url": "https://www.youtube.com/watch?v=4eDtPYQ0bps",
-      "duration": "PT151S"
+      "duration": "PT151S",
+      "uploadDate": "2022-11-03T07:47:59-07:00"
     }
   ]
 }

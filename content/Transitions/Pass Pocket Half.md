@@ -51,7 +51,8 @@ description: "Master the Pocket Half Guard pass in BJJ. Complete guide to comple
       "thumbnailUrl": "https://i.ytimg.com/vi/ur34e6zRGd4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ur34e6zRGd4?start=51",
       "url": "https://www.youtube.com/watch?v=ur34e6zRGd4",
-      "duration": "PT460S"
+      "duration": "PT460S",
+      "uploadDate": "2023-03-03T08:00:37-08:00"
     }
   ]
 }

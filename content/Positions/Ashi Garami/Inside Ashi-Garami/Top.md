@@ -170,7 +170,8 @@ description: "Foundational leg entanglement for ankle locks and heel hooks. Entr
       "thumbnailUrl": "https://i.ytimg.com/vi/pYnp2_gJIoM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pYnp2_gJIoM",
       "url": "https://www.youtube.com/watch?v=pYnp2_gJIoM",
-      "duration": "PT330S"
+      "duration": "PT330S",
+      "uploadDate": "2021-04-13T08:00:18-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Master the mounted triangle squeeze mechanics from the attacker pe
       "thumbnailUrl": "https://i.ytimg.com/vi/XmfEXgOyog4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XmfEXgOyog4?start=53",
       "url": "https://www.youtube.com/watch?v=XmfEXgOyog4",
-      "duration": "PT170S"
+      "duration": "PT170S",
+      "uploadDate": "2019-05-05T12:36:02-07:00"
     }
   ]
 }

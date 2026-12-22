@@ -158,7 +158,8 @@ description: "Elbow-knee connection protects the space beside your torso; recove
       "thumbnailUrl": "https://i.ytimg.com/vi/z8pN9PafXTc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/z8pN9PafXTc",
       "url": "https://www.youtube.com/watch?v=z8pN9PafXTc",
-      "duration": "PT167S"
+      "duration": "PT167S",
+      "uploadDate": "2023-01-09T09:48:15-08:00"
     }
   ]
 }

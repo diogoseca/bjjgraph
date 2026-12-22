@@ -165,7 +165,8 @@ description: "How to defend against Can Opener in BJJ. Recognition, escape paths
       "thumbnailUrl": "https://i.ytimg.com/vi/WKT2yF6R3Fs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WKT2yF6R3Fs",
       "url": "https://www.youtube.com/watch?v=WKT2yF6R3Fs",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2019-01-28T07:32:33-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Can Opener in BJJ. Recognition, escape paths
       "thumbnailUrl": "https://i.ytimg.com/vi/fKA4O_RlXzk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fKA4O_RlXzk",
       "url": "https://www.youtube.com/watch?v=fKA4O_RlXzk",
-      "duration": "PT91S"
+      "duration": "PT91S",
+      "uploadDate": "2020-08-07T16:24:50-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Master the Williams Guard Sweep execution in BJJ. Step-by-step gui
       "thumbnailUrl": "https://i.ytimg.com/vi/vcO2z_awL5k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vcO2z_awL5k",
       "url": "https://www.youtube.com/watch?v=vcO2z_awL5k",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2019-04-04T18:35:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the Williams Guard Sweep execution in BJJ. Step-by-step gui
       "thumbnailUrl": "https://i.ytimg.com/vi/RQjhLboSn34/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RQjhLboSn34",
       "url": "https://www.youtube.com/watch?v=RQjhLboSn34",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2022-01-24T00:13:08-08:00"
     }
   ]
 }

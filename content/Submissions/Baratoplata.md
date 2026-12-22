@@ -51,7 +51,8 @@ description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission f
       "thumbnailUrl": "https://i.ytimg.com/vi/1O-BoOWXhzY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1O-BoOWXhzY",
       "url": "https://www.youtube.com/watch?v=1O-BoOWXhzY",
-      "duration": "PT232S"
+      "duration": "PT232S",
+      "uploadDate": "2022-11-20T21:00:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission f
       "thumbnailUrl": "https://i.ytimg.com/vi/tNlNA20iGRw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tNlNA20iGRw",
       "url": "https://www.youtube.com/watch?v=tNlNA20iGRw",
-      "duration": "PT365S"
+      "duration": "PT365S",
+      "uploadDate": "2013-09-29T16:03:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission f
       "thumbnailUrl": "https://i.ytimg.com/vi/v30lrt84x-Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/v30lrt84x-Y",
       "url": "https://www.youtube.com/watch?v=v30lrt84x-Y",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2018-07-31T13:50:48-07:00"
     }
   ]
 }

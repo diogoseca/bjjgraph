@@ -165,7 +165,8 @@ description: "Defend against the Kimura from Diamond Guard in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/h7pzE1Z-ZnM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h7pzE1Z-ZnM?start=63",
       "url": "https://www.youtube.com/watch?v=h7pzE1Z-ZnM",
-      "duration": "PT229S"
+      "duration": "PT229S",
+      "uploadDate": "2023-10-04T15:10:23-07:00"
     }
   ]
 }

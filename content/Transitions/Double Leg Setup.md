@@ -51,7 +51,8 @@ description: "Learn Double Leg Setup in BJJ. Step-by-step execution from Standin
       "thumbnailUrl": "https://i.ytimg.com/vi/vKRchHvf4Io/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vKRchHvf4Io",
       "url": "https://www.youtube.com/watch?v=vKRchHvf4Io",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2023-10-06T06:30:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn Double Leg Setup in BJJ. Step-by-step execution from Standin
       "thumbnailUrl": "https://i.ytimg.com/vi/Rh2SRMwN0y0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Rh2SRMwN0y0",
       "url": "https://www.youtube.com/watch?v=Rh2SRMwN0y0",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2021-11-08T07:33:58-08:00"
     }
   ]
 }

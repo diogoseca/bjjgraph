@@ -197,7 +197,8 @@ description: "Master the hand fight from seat belt back control bottom position.
       "thumbnailUrl": "https://i.ytimg.com/vi/Wga4PfuShEg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wga4PfuShEg",
       "url": "https://www.youtube.com/watch?v=Wga4PfuShEg",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     }
   ]
 }

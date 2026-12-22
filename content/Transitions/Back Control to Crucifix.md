@@ -51,7 +51,8 @@ description: "Learn Back Control to Crucifix in BJJ. Step-by-step execution from
       "thumbnailUrl": "https://i.ytimg.com/vi/iwVX3CUXEKM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iwVX3CUXEKM?start=24",
       "url": "https://www.youtube.com/watch?v=iwVX3CUXEKM",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2020-01-29T05:46:56-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn Back Control to Crucifix in BJJ. Step-by-step execution from
       "thumbnailUrl": "https://i.ytimg.com/vi/56LdXtFc_ek/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/56LdXtFc_ek",
       "url": "https://www.youtube.com/watch?v=56LdXtFc_ek",
-      "duration": "PT176S"
+      "duration": "PT176S",
+      "uploadDate": "2019-07-17T12:45:03-07:00"
     }
   ]
 }

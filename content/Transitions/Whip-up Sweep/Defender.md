@@ -165,7 +165,8 @@ description: "How to defend against Whip-up Sweep in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/msc2L6tMESs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/msc2L6tMESs?start=66",
       "url": "https://www.youtube.com/watch?v=msc2L6tMESs",
-      "duration": "PT387S"
+      "duration": "PT387S",
+      "uploadDate": "2009-01-28T08:55:05-08:00"
     }
   ]
 }

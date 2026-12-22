@@ -157,7 +157,8 @@ description: "Center of gravity describes where your weight is balanced and how 
       "description": "Center of Gravity film study: Leverage and body weight in guard passing.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Oq2qZuw6eWM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Oq2qZuw6eWM",
-      "url": "https://www.youtube.com/watch?v=Oq2qZuw6eWM"
+      "url": "https://www.youtube.com/watch?v=Oq2qZuw6eWM",
+      "uploadDate": "2026-07-29T08:59:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Center of gravity describes where your weight is balanced and how 
       "thumbnailUrl": "https://i.ytimg.com/vi/chuU8FWlF4o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/chuU8FWlF4o",
       "url": "https://www.youtube.com/watch?v=chuU8FWlF4o",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2018-08-08T02:35:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Center of gravity describes where your weight is balanced and how 
       "thumbnailUrl": "https://i.ytimg.com/vi/QtN_TQNFXlI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QtN_TQNFXlI",
       "url": "https://www.youtube.com/watch?v=QtN_TQNFXlI",
-      "duration": "PT283S"
+      "duration": "PT283S",
+      "uploadDate": "2018-04-10T11:45:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Center of gravity describes where your weight is balanced and how 
       "thumbnailUrl": "https://i.ytimg.com/vi/eU2MKcq5we0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eU2MKcq5we0",
       "url": "https://www.youtube.com/watch?v=eU2MKcq5we0",
-      "duration": "PT353S"
+      "duration": "PT353S",
+      "uploadDate": "2016-04-25T13:20:15-07:00"
     }
   ]
 }

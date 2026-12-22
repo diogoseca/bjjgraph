@@ -51,7 +51,8 @@ description: "Master Honey Hole position in BJJ. Advanced leg entanglement with 
       "thumbnailUrl": "https://i.ytimg.com/vi/VmxgqU-ScTM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VmxgqU-ScTM",
       "url": "https://www.youtube.com/watch?v=VmxgqU-ScTM",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2018-05-03T09:34:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Honey Hole position in BJJ. Advanced leg entanglement with 
       "thumbnailUrl": "https://i.ytimg.com/vi/Jn_JST6ZJ3o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Jn_JST6ZJ3o",
       "url": "https://www.youtube.com/watch?v=Jn_JST6ZJ3o",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2019-02-09T23:40:51-08:00"
     }
   ]
 }

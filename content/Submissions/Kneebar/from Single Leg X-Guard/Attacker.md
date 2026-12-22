@@ -185,7 +185,8 @@ description: "How to execute the kneebar from Single Leg X-Guard Top in BJJ. Cou
       "thumbnailUrl": "https://i.ytimg.com/vi/fZRfKh1B53o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fZRfKh1B53o",
       "url": "https://www.youtube.com/watch?v=fZRfKh1B53o",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-12-07T10:46:39-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute the kneebar from Single Leg X-Guard Top in BJJ. Cou
       "thumbnailUrl": "https://i.ytimg.com/vi/8DI4o4LO7xM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8DI4o4LO7xM",
       "url": "https://www.youtube.com/watch?v=8DI4o4LO7xM",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2020-06-08T05:45:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute the kneebar from Single Leg X-Guard Top in BJJ. Cou
       "thumbnailUrl": "https://i.ytimg.com/vi/V7ND4cpJ2_c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/V7ND4cpJ2_c",
       "url": "https://www.youtube.com/watch?v=V7ND4cpJ2_c",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2022-11-23T07:44:12-08:00"
     }
   ]
 }

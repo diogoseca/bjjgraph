@@ -197,7 +197,8 @@ description: "How to execute the RDLR Pass in BJJ. Complete attacking guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/ynFpOlFWdLw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ynFpOlFWdLw",
       "url": "https://www.youtube.com/watch?v=ynFpOlFWdLw",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2021-11-19T12:41:39-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute the RDLR Pass in BJJ. Complete attacking guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/IdfQWVHikws/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IdfQWVHikws",
       "url": "https://www.youtube.com/watch?v=IdfQWVHikws",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2022-09-09T09:04:21-07:00"
     }
   ]
 }

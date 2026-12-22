@@ -197,7 +197,8 @@ description: "Learn to escape the Vaporizer in BJJ. Step-by-step guide to cleari
       "thumbnailUrl": "https://i.ytimg.com/vi/0urKvFXZ4FU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0urKvFXZ4FU?start=506",
       "url": "https://www.youtube.com/watch?v=0urKvFXZ4FU",
-      "duration": "PT724S"
+      "duration": "PT724S",
+      "uploadDate": "2014-04-03T21:53:02-07:00"
     }
   ]
 }

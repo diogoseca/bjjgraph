@@ -165,7 +165,8 @@ description: "Posture from Chill Dog (defender): Keep the opposing hand on the m
       "thumbnailUrl": "https://i.ytimg.com/vi/dHanNAj6B80/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dHanNAj6B80",
       "url": "https://www.youtube.com/watch?v=dHanNAj6B80",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2023-09-11T08:25:46-07:00"
     }
   ]
 }

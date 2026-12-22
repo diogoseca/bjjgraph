@@ -191,7 +191,8 @@ description: "Learn how to execute the Frame and Shrimp escape from Knee on Bell
       "thumbnailUrl": "https://i.ytimg.com/vi/_ajZRQCb7y8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_ajZRQCb7y8",
       "url": "https://www.youtube.com/watch?v=_ajZRQCb7y8",
-      "duration": "PT237S"
+      "duration": "PT237S",
+      "uploadDate": "2025-09-05T08:30:31-07:00"
     }
   ]
 }

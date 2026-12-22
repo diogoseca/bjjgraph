@@ -171,7 +171,8 @@ description: "How to defend against Turtle to Back Control in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/BeSKTMaimhE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BeSKTMaimhE",
       "url": "https://www.youtube.com/watch?v=BeSKTMaimhE",
-      "duration": "PT2893S"
+      "duration": "PT2893S",
+      "uploadDate": "2021-04-09T03:00:16-07:00"
     }
   ]
 }

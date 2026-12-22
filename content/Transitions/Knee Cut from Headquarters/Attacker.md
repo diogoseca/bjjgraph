@@ -191,7 +191,8 @@ description: "Master executing the Knee Cut from Headquarters. Step-by-step guid
       "thumbnailUrl": "https://i.ytimg.com/vi/IUvwQc_Y6RA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IUvwQc_Y6RA",
       "url": "https://www.youtube.com/watch?v=IUvwQc_Y6RA",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2021-08-13T09:39:32-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master Triangle Choke Side from top position in BJJ. Complete safe
       "thumbnailUrl": "https://i.ytimg.com/vi/oyXaGXU3mFU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oyXaGXU3mFU",
       "url": "https://www.youtube.com/watch?v=oyXaGXU3mFU",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2019-02-28T13:50:55-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Triangle Choke Side from top position in BJJ. Complete safe
       "thumbnailUrl": "https://i.ytimg.com/vi/NA50Ay8yL1k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NA50Ay8yL1k",
       "url": "https://www.youtube.com/watch?v=NA50Ay8yL1k",
-      "duration": "PT258S"
+      "duration": "PT258S",
+      "uploadDate": "2023-01-09T09:00:26-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the toe hold from saddle with expert grip mechanics, finish
       "thumbnailUrl": "https://i.ytimg.com/vi/srg8HLCGzHU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/srg8HLCGzHU",
       "url": "https://www.youtube.com/watch?v=srg8HLCGzHU",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2022-01-01T12:54:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the toe hold from saddle with expert grip mechanics, finish
       "thumbnailUrl": "https://i.ytimg.com/vi/Kx8gZ3QdO8s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Kx8gZ3QdO8s",
       "url": "https://www.youtube.com/watch?v=Kx8gZ3QdO8s",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2023-12-19T20:47:43-08:00"
     }
   ]
 }

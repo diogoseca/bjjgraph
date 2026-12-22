@@ -51,7 +51,8 @@ description: "Master the calf slicer from 50-50 Guard. Complete guide covering s
       "thumbnailUrl": "https://i.ytimg.com/vi/d4KgnwWTkuk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d4KgnwWTkuk",
       "url": "https://www.youtube.com/watch?v=d4KgnwWTkuk",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2019-09-26T21:50:39-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the calf slicer from 50-50 Guard. Complete guide covering s
       "thumbnailUrl": "https://i.ytimg.com/vi/buBg-yzLTrY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/buBg-yzLTrY",
       "url": "https://www.youtube.com/watch?v=buBg-yzLTrY",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2023-05-30T09:37:30-07:00"
     }
   ]
 }

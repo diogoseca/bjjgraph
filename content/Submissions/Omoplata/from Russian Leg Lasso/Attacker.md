@@ -191,7 +191,8 @@ description: "Learn to attack the omoplata from Russian Leg Lasso. Expert guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/O_dTDVti0sk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O_dTDVti0sk",
       "url": "https://www.youtube.com/watch?v=O_dTDVti0sk",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2023-08-15T15:22:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack the omoplata from Russian Leg Lasso. Expert guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/qL3-H-TUUeQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qL3-H-TUUeQ",
       "url": "https://www.youtube.com/watch?v=qL3-H-TUUeQ",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2026-09-09T09:26:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to attack the omoplata from Russian Leg Lasso. Expert guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/FCdFl9aAiUg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FCdFl9aAiUg",
       "url": "https://www.youtube.com/watch?v=FCdFl9aAiUg",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2018-08-22T04:03:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -221,7 +224,8 @@ description: "Learn to attack the omoplata from Russian Leg Lasso. Expert guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/X38VbqKI8dY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X38VbqKI8dY",
       "url": "https://www.youtube.com/watch?v=X38VbqKI8dY",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2018-03-14T20:00:01-07:00"
     }
   ]
 }

@@ -157,7 +157,8 @@ description: "Coordinate grips, hooks, and timing to move the opponent off balan
       "description": "Kuzushi film study: Denying base to make sweeps work.",
       "thumbnailUrl": "https://i.ytimg.com/vi/PvOPqX5jQHA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PvOPqX5jQHA",
-      "url": "https://www.youtube.com/watch?v=PvOPqX5jQHA"
+      "url": "https://www.youtube.com/watch?v=PvOPqX5jQHA",
+      "uploadDate": "2026-08-20T08:58:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Coordinate grips, hooks, and timing to move the opponent off balan
       "thumbnailUrl": "https://i.ytimg.com/vi/0ryNzeo3eoc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0ryNzeo3eoc",
       "url": "https://www.youtube.com/watch?v=0ryNzeo3eoc",
-      "duration": "PT458S"
+      "duration": "PT458S",
+      "uploadDate": "2020-09-19T08:00:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Coordinate grips, hooks, and timing to move the opponent off balan
       "thumbnailUrl": "https://i.ytimg.com/vi/hOlLwI3dMMA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hOlLwI3dMMA",
       "url": "https://www.youtube.com/watch?v=hOlLwI3dMMA",
-      "duration": "PT342S"
+      "duration": "PT342S",
+      "uploadDate": "2022-12-24T06:00:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Coordinate grips, hooks, and timing to move the opponent off balan
       "thumbnailUrl": "https://i.ytimg.com/vi/b1zpi81TLPs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/b1zpi81TLPs",
       "url": "https://www.youtube.com/watch?v=b1zpi81TLPs",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2021-08-12T12:04:33-07:00"
     }
   ]
 }

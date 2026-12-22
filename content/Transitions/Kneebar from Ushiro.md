@@ -51,7 +51,8 @@ description: "Master Kneebar from Ushiro Ashi-Garami. Step-by-step execution wit
       "thumbnailUrl": "https://i.ytimg.com/vi/g3j7TZYoW14/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/g3j7TZYoW14?start=36",
       "url": "https://www.youtube.com/watch?v=g3j7TZYoW14",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2023-10-03T21:40:57-07:00"
     }
   ]
 }

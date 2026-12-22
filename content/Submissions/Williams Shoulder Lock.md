@@ -51,7 +51,8 @@ description: "Master the Williams Shoulder Lock in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/CbhMCaKPYA4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CbhMCaKPYA4",
       "url": "https://www.youtube.com/watch?v=CbhMCaKPYA4",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2019-04-04T18:32:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Williams Shoulder Lock in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/YXaJU4DVUUc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YXaJU4DVUUc",
       "url": "https://www.youtube.com/watch?v=YXaJU4DVUUc",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-01-26T17:12:13-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Williams Shoulder Lock in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/URqmSVOr9Qw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/URqmSVOr9Qw",
       "url": "https://www.youtube.com/watch?v=URqmSVOr9Qw",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2020-09-21T08:02:07-07:00"
     }
   ]
 }

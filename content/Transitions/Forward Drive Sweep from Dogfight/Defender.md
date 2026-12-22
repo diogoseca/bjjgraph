@@ -157,7 +157,8 @@ description: "Learn to defend the Forward Drive Sweep from Dogfight in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/8mXBDHXrAu4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8mXBDHXrAu4",
       "url": "https://www.youtube.com/watch?v=8mXBDHXrAu4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-07-30T19:47:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Learn to defend the Forward Drive Sweep from Dogfight in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/GE3rFdjxA-M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GE3rFdjxA-M",
       "url": "https://www.youtube.com/watch?v=GE3rFdjxA-M",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2023-02-06T08:14:14-08:00"
     }
   ]
 }

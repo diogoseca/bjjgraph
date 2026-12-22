@@ -191,7 +191,8 @@ description: "How to execute Kimura Sweep in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/ZU6B6JURfVI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZU6B6JURfVI",
       "url": "https://www.youtube.com/watch?v=ZU6B6JURfVI",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2020-05-05T09:05:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Kimura Sweep in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/1nYCH-d9sKY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1nYCH-d9sKY",
       "url": "https://www.youtube.com/watch?v=1nYCH-d9sKY",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2021-02-04T10:25:15-08:00"
     }
   ]
 }

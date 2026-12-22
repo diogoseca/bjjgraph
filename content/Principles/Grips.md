@@ -157,7 +157,8 @@ description: "Grips are hand connections that control movement, posture, and dis
       "description": "Grips film study: How to grip the gi.",
       "thumbnailUrl": "https://i.ytimg.com/vi/5SVkWFEn3OE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5SVkWFEn3OE",
-      "url": "https://www.youtube.com/watch?v=5SVkWFEn3OE"
+      "url": "https://www.youtube.com/watch?v=5SVkWFEn3OE",
+      "uploadDate": "2022-07-16T09:49:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Grips are hand connections that control movement, posture, and dis
       "thumbnailUrl": "https://i.ytimg.com/vi/n6EUwvCkWJ8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n6EUwvCkWJ8",
       "url": "https://www.youtube.com/watch?v=n6EUwvCkWJ8",
-      "duration": "PT534S"
+      "duration": "PT534S",
+      "uploadDate": "2024-10-27T06:57:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Grips are hand connections that control movement, posture, and dis
       "thumbnailUrl": "https://i.ytimg.com/vi/WO-YzdWoUnw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WO-YzdWoUnw",
       "url": "https://www.youtube.com/watch?v=WO-YzdWoUnw",
-      "duration": "PT298S"
+      "duration": "PT298S",
+      "uploadDate": "2020-05-08T06:15:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Grips are hand connections that control movement, posture, and dis
       "thumbnailUrl": "https://i.ytimg.com/vi/86SrcnnJ6BY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/86SrcnnJ6BY",
       "url": "https://www.youtube.com/watch?v=86SrcnnJ6BY",
-      "duration": "PT294S"
+      "duration": "PT294S",
+      "uploadDate": "2022-11-14T12:00:02-08:00"
     }
   ]
 }

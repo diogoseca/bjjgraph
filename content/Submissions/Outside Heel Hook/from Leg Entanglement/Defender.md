@@ -173,7 +173,8 @@ description: "Defend against the outside heel hook from leg entanglement. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/XQd0-5hk1Lo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XQd0-5hk1Lo",
       "url": "https://www.youtube.com/watch?v=XQd0-5hk1Lo",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2021-08-20T02:51:59-07:00"
     }
   ]
 }

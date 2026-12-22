@@ -191,7 +191,8 @@ description: "Complete guide to executing the Transition to Vaporizer from Lockd
       "thumbnailUrl": "https://i.ytimg.com/vi/8ZgEL2zU_jg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8ZgEL2zU_jg",
       "url": "https://www.youtube.com/watch?v=8ZgEL2zU_jg",
-      "duration": "PT98S"
+      "duration": "PT98S",
+      "uploadDate": "2021-01-12T14:14:05-08:00"
     }
   ]
 }

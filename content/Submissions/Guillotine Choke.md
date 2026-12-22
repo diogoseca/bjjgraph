@@ -53,7 +53,8 @@ description: "Master the Guillotine Choke in BJJ with step-by-step execution, sa
       "thumbnailUrl": "https://i.ytimg.com/vi/SAWvSovVk4A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SAWvSovVk4A",
       "url": "https://www.youtube.com/watch?v=SAWvSovVk4A",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2021-04-21T09:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -63,7 +64,8 @@ description: "Master the Guillotine Choke in BJJ with step-by-step execution, sa
       "thumbnailUrl": "https://i.ytimg.com/vi/Z75kDSCIeN4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z75kDSCIeN4",
       "url": "https://www.youtube.com/watch?v=Z75kDSCIeN4",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-12-18T08:44:47-08:00"
     },
     {
       "@type": "VideoObject",
@@ -73,7 +75,8 @@ description: "Master the Guillotine Choke in BJJ with step-by-step execution, sa
       "thumbnailUrl": "https://i.ytimg.com/vi/2Ioe4B7HF38/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2Ioe4B7HF38",
       "url": "https://www.youtube.com/watch?v=2Ioe4B7HF38",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2015-11-26T05:46:49-08:00"
     },
     {
       "@type": "VideoObject",
@@ -83,7 +86,8 @@ description: "Master the Guillotine Choke in BJJ with step-by-step execution, sa
       "thumbnailUrl": "https://i.ytimg.com/vi/-x0MJel3Ru0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-x0MJel3Ru0",
       "url": "https://www.youtube.com/watch?v=-x0MJel3Ru0",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2016-10-17T12:55:41-07:00"
     }
   ]
 }

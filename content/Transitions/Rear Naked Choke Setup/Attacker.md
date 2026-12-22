@@ -197,7 +197,8 @@ description: "How to execute Rear Naked Choke Setup in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/3vCytl_OI-4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3vCytl_OI-4",
       "url": "https://www.youtube.com/watch?v=3vCytl_OI-4",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-04-21T18:47:41-07:00"
     }
   ]
 }

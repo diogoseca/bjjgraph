@@ -51,7 +51,8 @@ description: "Master the Chair Sit to Back Take in BJJ. Control opponent from tu
       "thumbnailUrl": "https://i.ytimg.com/vi/xyrDkdfSLCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xyrDkdfSLCk?start=52",
       "url": "https://www.youtube.com/watch?v=xyrDkdfSLCk",
-      "duration": "PT359S"
+      "duration": "PT359S",
+      "uploadDate": "2020-03-31T20:00:16-07:00"
     }
   ]
 }

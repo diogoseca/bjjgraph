@@ -170,7 +170,8 @@ description: "Navigate and pass lapel guard configurations with technical precis
       "thumbnailUrl": "https://i.ytimg.com/vi/WLKn8xyf8Ro/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WLKn8xyf8Ro",
       "url": "https://www.youtube.com/watch?v=WLKn8xyf8Ro",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2018-12-17T18:19:48-08:00"
     }
   ]
 }

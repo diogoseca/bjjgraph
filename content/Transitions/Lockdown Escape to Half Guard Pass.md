@@ -51,7 +51,8 @@ description: "Master Lockdown Escape to Half Guard Pass in BJJ. Systematic leg e
       "thumbnailUrl": "https://i.ytimg.com/vi/PptkZQh_MFA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PptkZQh_MFA",
       "url": "https://www.youtube.com/watch?v=PptkZQh_MFA",
-      "duration": "PT30S"
+      "duration": "PT30S",
+      "uploadDate": "2021-12-16T08:36:37-08:00"
     }
   ]
 }

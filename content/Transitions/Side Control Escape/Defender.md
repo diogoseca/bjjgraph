@@ -157,7 +157,8 @@ description: "How to maintain side control against escape attempts in BJJ. Recog
       "thumbnailUrl": "https://i.ytimg.com/vi/XaYoAcTeKkk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XaYoAcTeKkk",
       "url": "https://www.youtube.com/watch?v=XaYoAcTeKkk",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2022-11-17T06:41:55-08:00"
     }
   ]
 }

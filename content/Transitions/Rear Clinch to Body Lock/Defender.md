@@ -165,7 +165,8 @@ description: "Defensive strategies against the Rear Clinch to Body Lock transiti
       "thumbnailUrl": "https://i.ytimg.com/vi/aW0nNv2UWh0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aW0nNv2UWh0",
       "url": "https://www.youtube.com/watch?v=aW0nNv2UWh0",
-      "duration": "PT170S"
+      "duration": "PT170S",
+      "uploadDate": "2023-01-04T21:42:48-08:00"
     }
   ]
 }

@@ -157,7 +157,8 @@ description: "Prevent the Frame from Shoulder of Justice by maintaining pressure
       "thumbnailUrl": "https://i.ytimg.com/vi/e8OUw05ZBwo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e8OUw05ZBwo",
       "url": "https://www.youtube.com/watch?v=e8OUw05ZBwo",
-      "duration": "PT245S"
+      "duration": "PT245S",
+      "uploadDate": "2022-10-10T12:21:31-07:00"
     }
   ]
 }

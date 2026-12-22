@@ -171,7 +171,8 @@ description: "Master escaping back control in BJJ. Learn defensive frames, hand 
       "thumbnailUrl": "https://i.ytimg.com/vi/3RbOD9fhi20/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3RbOD9fhi20",
       "url": "https://www.youtube.com/watch?v=3RbOD9fhi20",
-      "duration": "PT210S"
+      "duration": "PT210S",
+      "uploadDate": "2023-08-31T15:30:49-07:00"
     }
   ]
 }

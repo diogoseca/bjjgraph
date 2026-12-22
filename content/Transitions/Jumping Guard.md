@@ -51,7 +51,8 @@ description: "Master Jumping Guard in BJJ. Dynamic guard pull from standing to C
       "thumbnailUrl": "https://i.ytimg.com/vi/at-wrp51-_Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/at-wrp51-_Q?start=25",
       "url": "https://www.youtube.com/watch?v=at-wrp51-_Q",
-      "duration": "PT90S"
+      "duration": "PT90S",
+      "uploadDate": "2012-12-19T19:00:40-08:00"
     }
   ]
 }

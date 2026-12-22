@@ -159,7 +159,8 @@ description: "Defend against the Stack Escape from Triangle in BJJ. Learn to mai
       "thumbnailUrl": "https://i.ytimg.com/vi/-QXaB5Sl2VQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-QXaB5Sl2VQ",
       "url": "https://www.youtube.com/watch?v=-QXaB5Sl2VQ",
-      "duration": "PT19S"
+      "duration": "PT19S",
+      "uploadDate": "2021-05-22T04:55:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend against the Stack Escape from Triangle in BJJ. Learn to mai
       "thumbnailUrl": "https://i.ytimg.com/vi/RiVzzip_7ls/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RiVzzip_7ls",
       "url": "https://www.youtube.com/watch?v=RiVzzip_7ls",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2011-02-20T13:43:16-08:00"
     }
   ]
 }

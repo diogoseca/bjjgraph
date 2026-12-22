@@ -165,7 +165,8 @@ description: "How to defend against Back Step in BJJ. Recognition cues, defensiv
       "thumbnailUrl": "https://i.ytimg.com/vi/ipBdnq-j--g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ipBdnq-j--g",
       "url": "https://www.youtube.com/watch?v=ipBdnq-j--g",
-      "duration": "PT302S"
+      "duration": "PT302S",
+      "uploadDate": "2024-09-05T22:32:13-07:00"
     }
   ]
 }

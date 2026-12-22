@@ -157,7 +157,8 @@ description: "Align limbs, torso, and base so frames and pressure remain support
       "description": "Structure film study: Frames and weight placement.",
       "thumbnailUrl": "https://i.ytimg.com/vi/SB_RJYRp7jI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SB_RJYRp7jI",
-      "url": "https://www.youtube.com/watch?v=SB_RJYRp7jI"
+      "url": "https://www.youtube.com/watch?v=SB_RJYRp7jI",
+      "uploadDate": "2026-07-25T08:56:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Align limbs, torso, and base so frames and pressure remain support
       "thumbnailUrl": "https://i.ytimg.com/vi/KuZtR1mogvY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KuZtR1mogvY",
       "url": "https://www.youtube.com/watch?v=KuZtR1mogvY",
-      "duration": "PT222S"
+      "duration": "PT222S",
+      "uploadDate": "2019-07-08T12:00:03-07:00"
     }
   ]
 }

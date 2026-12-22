@@ -197,7 +197,8 @@ description: "Learn to execute the Sweep from Leg Hook in BJJ. Step-by-step mech
       "thumbnailUrl": "https://i.ytimg.com/vi/MBBwCFkk3aQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MBBwCFkk3aQ?start=89",
       "url": "https://www.youtube.com/watch?v=MBBwCFkk3aQ",
-      "duration": "PT494S"
+      "duration": "PT494S",
+      "uploadDate": "2019-08-02T10:20:19-07:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "How to execute Armbar from Guard in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/I8f9wkX7n4Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I8f9wkX7n4Y",
       "url": "https://www.youtube.com/watch?v=I8f9wkX7n4Y",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2022-01-29T09:54:21-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Armbar from Guard in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/zpa_49EcTEA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zpa_49EcTEA",
       "url": "https://www.youtube.com/watch?v=zpa_49EcTEA",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2016-12-08T16:51:02-08:00"
     }
   ]
 }

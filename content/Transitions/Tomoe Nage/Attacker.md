@@ -192,7 +192,8 @@ description: "How to execute Tomoe Nage in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/1f2S-JKMbrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1f2S-JKMbrk",
       "url": "https://www.youtube.com/watch?v=1f2S-JKMbrk",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2021-08-05T08:00:01-07:00"
     }
   ]
 }

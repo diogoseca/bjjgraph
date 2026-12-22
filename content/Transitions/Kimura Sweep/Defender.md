@@ -165,7 +165,8 @@ description: "How to defend against Kimura Sweep in BJJ. Recognition cues, defen
       "thumbnailUrl": "https://i.ytimg.com/vi/Gi-YMTXI_AU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Gi-YMTXI_AU",
       "url": "https://www.youtube.com/watch?v=Gi-YMTXI_AU",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2011-12-11T16:08:31-08:00"
     }
   ]
 }

@@ -52,7 +52,8 @@ description: "Master the Baseball Bat Choke in BJJ. Devastating collar choke fro
       "thumbnailUrl": "https://i.ytimg.com/vi/RxMwGEBoPYw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RxMwGEBoPYw",
       "url": "https://www.youtube.com/watch?v=RxMwGEBoPYw",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2021-12-09T13:00:04-08:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Baseball Bat Choke in BJJ. Devastating collar choke fro
       "thumbnailUrl": "https://i.ytimg.com/vi/JFk3ZiedLdY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JFk3ZiedLdY",
       "url": "https://www.youtube.com/watch?v=JFk3ZiedLdY",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2020-09-07T09:05:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Baseball Bat Choke in BJJ. Devastating collar choke fro
       "thumbnailUrl": "https://i.ytimg.com/vi/uvr8pF7ad7k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uvr8pF7ad7k",
       "url": "https://www.youtube.com/watch?v=uvr8pF7ad7k",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2020-12-21T10:20:19-08:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Complete attacking guide for the Baseball Bat Choke from Knee on B
       "thumbnailUrl": "https://i.ytimg.com/vi/RxMwGEBoPYw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RxMwGEBoPYw",
       "url": "https://www.youtube.com/watch?v=RxMwGEBoPYw",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2021-12-09T13:00:04-08:00"
     }
   ]
 }

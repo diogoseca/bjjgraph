@@ -51,7 +51,8 @@ description: "Defending Zombie restores an inside hand and elbow before the knee
       "thumbnailUrl": "https://i.ytimg.com/vi/kTSMGYlVJKY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kTSMGYlVJKY",
       "url": "https://www.youtube.com/watch?v=kTSMGYlVJKY",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2021-09-11T18:39:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Defending Zombie restores an inside hand and elbow before the knee
       "thumbnailUrl": "https://i.ytimg.com/vi/Y4eC_7dtzOA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y4eC_7dtzOA",
       "url": "https://www.youtube.com/watch?v=Y4eC_7dtzOA",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2022-02-22T14:23:19-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Defending Zombie restores an inside hand and elbow before the knee
       "thumbnailUrl": "https://i.ytimg.com/vi/ABSueJ6cwis/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ABSueJ6cwis",
       "url": "https://www.youtube.com/watch?v=ABSueJ6cwis",
-      "duration": "PT98S"
+      "duration": "PT98S",
+      "uploadDate": "2022-02-25T14:50:20-08:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/pZmJpXSwRTk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pZmJpXSwRTk",
       "url": "https://www.youtube.com/watch?v=pZmJpXSwRTk",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-01-10T17:02:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/CO1cWjtlsFw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CO1cWjtlsFw",
       "url": "https://www.youtube.com/watch?v=CO1cWjtlsFw",
-      "duration": "PT166S"
+      "duration": "PT166S",
+      "uploadDate": "2018-11-20T08:07:54-08:00"
     }
   ]
 }

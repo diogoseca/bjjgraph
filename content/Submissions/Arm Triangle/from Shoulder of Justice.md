@@ -51,7 +51,8 @@ description: "Master the Arm Triangle from Shoulder of Justice. Learn how intens
       "thumbnailUrl": "https://i.ytimg.com/vi/eHRx79Xun6A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eHRx79Xun6A?start=72",
       "url": "https://www.youtube.com/watch?v=eHRx79Xun6A",
-      "duration": "PT325S"
+      "duration": "PT325S",
+      "uploadDate": "2022-11-19T10:30:08-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Arm Triangle from Shoulder of Justice. Learn how intens
       "thumbnailUrl": "https://i.ytimg.com/vi/hSo_Km-MOtQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hSo_Km-MOtQ",
       "url": "https://www.youtube.com/watch?v=hSo_Km-MOtQ",
-      "duration": "PT91S"
+      "duration": "PT91S",
+      "uploadDate": "2023-10-31T14:12:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Arm Triangle from Shoulder of Justice. Learn how intens
       "thumbnailUrl": "https://i.ytimg.com/vi/QGiT5mFu_Qo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QGiT5mFu_Qo",
       "url": "https://www.youtube.com/watch?v=QGiT5mFu_Qo",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2022-12-11T17:42:09-08:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Arm Triangle from Shoulder of Justice. Learn how intens
       "thumbnailUrl": "https://i.ytimg.com/vi/wrZCRBlAB3Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wrZCRBlAB3Y",
       "url": "https://www.youtube.com/watch?v=wrZCRBlAB3Y",
-      "duration": "PT265S"
+      "duration": "PT265S",
+      "uploadDate": "2021-09-22T06:00:36-07:00"
     }
   ]
 }

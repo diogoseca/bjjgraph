@@ -157,7 +157,8 @@ description: "How to defend against Guard Pull in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/3vrSYH0xbxg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3vrSYH0xbxg",
       "url": "https://www.youtube.com/watch?v=3vrSYH0xbxg",
-      "duration": "PT183S"
+      "duration": "PT183S",
+      "uploadDate": "2020-03-16T15:35:38-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master body lock control from top position. Dominant standing cont
       "thumbnailUrl": "https://i.ytimg.com/vi/lF5kkB2rq5Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lF5kkB2rq5Y",
       "url": "https://www.youtube.com/watch?v=lF5kkB2rq5Y",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2023-02-08T18:51:47-08:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "How to execute Butterfly Pass in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/IGpcox5vWkw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IGpcox5vWkw?start=27",
       "url": "https://www.youtube.com/watch?v=IGpcox5vWkw",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2022-09-01T20:00:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Butterfly Pass in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/231FhaqR008/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/231FhaqR008",
       "url": "https://www.youtube.com/watch?v=231FhaqR008",
-      "duration": "PT136S"
+      "duration": "PT136S",
+      "uploadDate": "2020-10-28T11:37:25-07:00"
     }
   ]
 }

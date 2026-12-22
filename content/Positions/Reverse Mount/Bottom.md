@@ -171,7 +171,8 @@ description: "Master defensive strategies from Reverse Mount Bottom. Learn syste
       "thumbnailUrl": "https://i.ytimg.com/vi/j-9zCfMp4RY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j-9zCfMp4RY",
       "url": "https://www.youtube.com/watch?v=j-9zCfMp4RY",
-      "duration": "PT197S"
+      "duration": "PT197S",
+      "uploadDate": "2017-10-07T08:32:14-07:00"
     }
   ]
 }

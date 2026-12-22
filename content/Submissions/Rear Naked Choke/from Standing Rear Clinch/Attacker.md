@@ -191,7 +191,8 @@ description: "Master the offensive Standing RNC from Rear Clinch. Learn seatbelt
       "thumbnailUrl": "https://i.ytimg.com/vi/aHcEZPbczO0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aHcEZPbczO0",
       "url": "https://www.youtube.com/watch?v=aHcEZPbczO0",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2009-06-03T20:34:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the offensive Standing RNC from Rear Clinch. Learn seatbelt
       "thumbnailUrl": "https://i.ytimg.com/vi/VMMxUYLSKT8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VMMxUYLSKT8?start=29",
       "url": "https://www.youtube.com/watch?v=VMMxUYLSKT8",
-      "duration": "PT91S"
+      "duration": "PT91S",
+      "uploadDate": "2013-05-22T09:35:57-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master defending and escaping gogoplata control from top position 
       "thumbnailUrl": "https://i.ytimg.com/vi/7WcJK3B-Gwc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7WcJK3B-Gwc",
       "url": "https://www.youtube.com/watch?v=7WcJK3B-Gwc",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2010-07-30T11:45:47-07:00"
     }
   ]
 }

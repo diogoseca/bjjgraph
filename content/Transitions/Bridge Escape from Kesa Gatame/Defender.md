@@ -157,7 +157,8 @@ description: "Defend against the bridge escape from Kesa Gatame. Learn to recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/4gayf_3Mk4E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4gayf_3Mk4E",
       "url": "https://www.youtube.com/watch?v=4gayf_3Mk4E",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2021-05-29T23:34:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend against the bridge escape from Kesa Gatame. Learn to recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/6NFL_qNrROc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6NFL_qNrROc?start=126",
       "url": "https://www.youtube.com/watch?v=6NFL_qNrROc",
-      "duration": "PT299S"
+      "duration": "PT299S",
+      "uploadDate": "2023-04-01T08:26:05-07:00"
     }
   ]
 }

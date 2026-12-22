@@ -165,7 +165,8 @@ description: "Defend against heel hook escape attempts from Honey Hole top. Cont
       "thumbnailUrl": "https://i.ytimg.com/vi/NqcH5OvYXCg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NqcH5OvYXCg",
       "url": "https://www.youtube.com/watch?v=NqcH5OvYXCg",
-      "duration": "PT1063S"
+      "duration": "PT1063S",
+      "uploadDate": "2023-03-30T11:08:46-07:00"
     }
   ]
 }

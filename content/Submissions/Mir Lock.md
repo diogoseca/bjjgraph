@@ -51,7 +51,8 @@ description: "Master the Mir Lock shoulder submission in BJJ. Complete guide wit
       "thumbnailUrl": "https://i.ytimg.com/vi/6IVQPq5BJZ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6IVQPq5BJZ0",
       "url": "https://www.youtube.com/watch?v=6IVQPq5BJZ0",
-      "duration": "PT83S"
+      "duration": "PT83S",
+      "uploadDate": "2018-11-14T16:11:33-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Mir Lock shoulder submission in BJJ. Complete guide wit
       "thumbnailUrl": "https://i.ytimg.com/vi/8dFph1erRNE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8dFph1erRNE",
       "url": "https://www.youtube.com/watch?v=8dFph1erRNE",
-      "duration": "PT168S"
+      "duration": "PT168S",
+      "uploadDate": "2023-05-06T13:51:18-07:00"
     }
   ]
 }

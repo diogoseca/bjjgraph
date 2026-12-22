@@ -191,7 +191,8 @@ description: "How to execute Lapel Triangle Setup in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/oClbb67K0zE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oClbb67K0zE",
       "url": "https://www.youtube.com/watch?v=oClbb67K0zE",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-02-04T08:49:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Lapel Triangle Setup in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/3aRpzqiIvgs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3aRpzqiIvgs",
       "url": "https://www.youtube.com/watch?v=3aRpzqiIvgs",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2016-08-28T09:51:08-07:00"
     }
   ]
 }

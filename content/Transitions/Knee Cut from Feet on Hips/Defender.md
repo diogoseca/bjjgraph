@@ -157,7 +157,8 @@ description: "Complete defensive guide against the knee cut pass from feet on hi
       "thumbnailUrl": "https://i.ytimg.com/vi/rP8SOouke1s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rP8SOouke1s",
       "url": "https://www.youtube.com/watch?v=rP8SOouke1s",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2019-10-24T08:18:11-07:00"
     }
   ]
 }

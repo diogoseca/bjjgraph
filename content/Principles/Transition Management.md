@@ -157,7 +157,8 @@ description: "Use timing, control handoffs, and fallback positions to move betwe
       "description": "Transition Management film study: Flowing through grappling ranges.",
       "thumbnailUrl": "https://i.ytimg.com/vi/QR8G6NYDl8I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QR8G6NYDl8I",
-      "url": "https://www.youtube.com/watch?v=QR8G6NYDl8I"
+      "url": "https://www.youtube.com/watch?v=QR8G6NYDl8I",
+      "uploadDate": "2026-08-19T17:01:12-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Use timing, control handoffs, and fallback positions to move betwe
       "thumbnailUrl": "https://i.ytimg.com/vi/fd2D5hlHTL8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fd2D5hlHTL8",
       "url": "https://www.youtube.com/watch?v=fd2D5hlHTL8",
-      "duration": "PT587S"
+      "duration": "PT587S",
+      "uploadDate": "2022-02-01T07:00:17-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Use timing, control handoffs, and fallback positions to move betwe
       "thumbnailUrl": "https://i.ytimg.com/vi/PARsvWFmssI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PARsvWFmssI",
       "url": "https://www.youtube.com/watch?v=PARsvWFmssI",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2025-10-27T07:53:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Use timing, control handoffs, and fallback positions to move betwe
       "thumbnailUrl": "https://i.ytimg.com/vi/w-uHMVyJDS8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/w-uHMVyJDS8",
       "url": "https://www.youtube.com/watch?v=w-uHMVyJDS8",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-03-31T09:56:38-07:00"
     }
   ]
 }

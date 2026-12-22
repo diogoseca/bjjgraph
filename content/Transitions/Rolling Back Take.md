@@ -51,7 +51,8 @@ description: "Learn Rolling Back Take in BJJ. Step-by-step execution from Turtle
       "thumbnailUrl": "https://i.ytimg.com/vi/o_7f8c64YrY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o_7f8c64YrY",
       "url": "https://www.youtube.com/watch?v=o_7f8c64YrY",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2023-08-05T17:18:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn Rolling Back Take in BJJ. Step-by-step execution from Turtle
       "thumbnailUrl": "https://i.ytimg.com/vi/oijKoS9siS4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oijKoS9siS4",
       "url": "https://www.youtube.com/watch?v=oijKoS9siS4",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-03-22T16:04:18-07:00"
     }
   ]
 }

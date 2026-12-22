@@ -165,7 +165,8 @@ description: "How to defend against Scissor Sweep in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/jYZZgXKerZc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jYZZgXKerZc",
       "url": "https://www.youtube.com/watch?v=jYZZgXKerZc",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-07-31T20:35:44-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Complete defender guide for the Knee Slice from Z-Guard. Learn rec
       "thumbnailUrl": "https://i.ytimg.com/vi/wZ-QdL6wPPI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wZ-QdL6wPPI",
       "url": "https://www.youtube.com/watch?v=wZ-QdL6wPPI",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2019-05-15T08:02:27-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master defending against Ringworm Guard in BJJ. Systematic approac
       "thumbnailUrl": "https://i.ytimg.com/vi/BbON-7b8iM4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BbON-7b8iM4",
       "url": "https://www.youtube.com/watch?v=BbON-7b8iM4",
-      "duration": "PT289S"
+      "duration": "PT289S",
+      "uploadDate": "2022-08-24T14:09:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master defending against Ringworm Guard in BJJ. Systematic approac
       "thumbnailUrl": "https://i.ytimg.com/vi/bmdwBuNPNDU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bmdwBuNPNDU",
       "url": "https://www.youtube.com/watch?v=bmdwBuNPNDU",
-      "duration": "PT554S"
+      "duration": "PT554S",
+      "uploadDate": "2026-02-27T07:48:25-08:00"
     }
   ]
 }

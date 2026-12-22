@@ -185,7 +185,8 @@ description: "How to execute Bow and Arrow Choke Setup in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/hYH-dGQnjrY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hYH-dGQnjrY",
       "url": "https://www.youtube.com/watch?v=hYH-dGQnjrY",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2022-01-30T16:09:20-08:00"
     }
   ]
 }

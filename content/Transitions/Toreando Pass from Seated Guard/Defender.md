@@ -165,7 +165,8 @@ description: "Master defending the Toreando Pass from Seated Guard. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/guEr6TkpBOQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/guEr6TkpBOQ",
       "url": "https://www.youtube.com/watch?v=guEr6TkpBOQ",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2023-01-12T03:53:21-08:00"
     }
   ]
 }

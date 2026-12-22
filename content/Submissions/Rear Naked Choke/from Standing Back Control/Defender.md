@@ -173,7 +173,8 @@ description: "Learn to defend and escape the rear naked choke from standing back
       "thumbnailUrl": "https://i.ytimg.com/vi/rlJlNeccbEw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rlJlNeccbEw",
       "url": "https://www.youtube.com/watch?v=rlJlNeccbEw",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2022-03-06T12:00:14-08:00"
     }
   ]
 }

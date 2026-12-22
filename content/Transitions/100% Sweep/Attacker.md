@@ -197,7 +197,8 @@ description: "How to execute the 100% Sweep in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/KizFNjw2h18/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KizFNjw2h18",
       "url": "https://www.youtube.com/watch?v=KizFNjw2h18",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2022-10-05T14:45:05-07:00"
     }
   ]
 }

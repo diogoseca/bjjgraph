@@ -51,7 +51,8 @@ description: "Master the Sweep from Matrix in BJJ. Complete guide to rotational 
       "thumbnailUrl": "https://i.ytimg.com/vi/BWDsJPV7iPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BWDsJPV7iPA",
       "url": "https://www.youtube.com/watch?v=BWDsJPV7iPA",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2023-03-05T10:42:23-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Sweep from Matrix in BJJ. Complete guide to rotational 
       "thumbnailUrl": "https://i.ytimg.com/vi/H0SUb0Eo168/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/H0SUb0Eo168",
       "url": "https://www.youtube.com/watch?v=H0SUb0Eo168",
-      "duration": "PT132S"
+      "duration": "PT132S",
+      "uploadDate": "2023-07-06T10:58:46-07:00"
     }
   ]
 }

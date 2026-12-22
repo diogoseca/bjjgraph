@@ -191,7 +191,8 @@ description: "How to execute Spider Guard to Omoplata in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/wl48JJRddV8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wl48JJRddV8",
       "url": "https://www.youtube.com/watch?v=wl48JJRddV8",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2020-06-14T23:12:27-07:00"
     }
   ]
 }

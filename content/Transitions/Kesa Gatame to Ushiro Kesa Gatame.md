@@ -51,7 +51,8 @@ description: "Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Comp
       "thumbnailUrl": "https://i.ytimg.com/vi/QzegNgUUfZs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QzegNgUUfZs",
       "url": "https://www.youtube.com/watch?v=QzegNgUUfZs",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2022-05-05T03:16:13-07:00"
     }
   ]
 }

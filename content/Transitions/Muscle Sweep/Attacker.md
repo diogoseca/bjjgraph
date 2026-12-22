@@ -185,7 +185,8 @@ description: "How to execute Muscle Sweep in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/9pHYo_Sonpw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9pHYo_Sonpw",
       "url": "https://www.youtube.com/watch?v=9pHYo_Sonpw",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2025-06-16T11:13:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Muscle Sweep in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/oD1WVLGgDXo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oD1WVLGgDXo",
       "url": "https://www.youtube.com/watch?v=oD1WVLGgDXo",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2020-12-18T20:16:50-08:00"
     }
   ]
 }

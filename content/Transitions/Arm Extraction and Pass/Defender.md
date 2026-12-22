@@ -165,7 +165,8 @@ description: "Arm Extraction and Pass (defender): Establish the first high leg a
       "thumbnailUrl": "https://i.ytimg.com/vi/zgvlMKLWxAI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zgvlMKLWxAI",
       "url": "https://www.youtube.com/watch?v=zgvlMKLWxAI",
-      "duration": "PT224S"
+      "duration": "PT224S",
+      "uploadDate": "2020-07-05T21:00:12-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Arm Extraction and Pass (defender): Establish the first high leg a
       "thumbnailUrl": "https://i.ytimg.com/vi/wjcPhUmFRhM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wjcPhUmFRhM",
       "url": "https://www.youtube.com/watch?v=wjcPhUmFRhM",
-      "duration": "PT169S"
+      "duration": "PT169S",
+      "uploadDate": "2019-04-17T07:43:05-07:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "How to execute Choke from Crucifix in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/A6H5KUCB_0E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/A6H5KUCB_0E",
       "url": "https://www.youtube.com/watch?v=A6H5KUCB_0E",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2023-09-28T17:33:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Choke from Crucifix in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/vCCarCZUPpM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vCCarCZUPpM",
       "url": "https://www.youtube.com/watch?v=vCCarCZUPpM",
-      "duration": "PT174S"
+      "duration": "PT174S",
+      "uploadDate": "2023-07-17T06:00:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Choke from Crucifix in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/3t6j9HT6Mr8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3t6j9HT6Mr8",
       "url": "https://www.youtube.com/watch?v=3t6j9HT6Mr8",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2019-12-10T12:26:31-08:00"
     }
   ]
 }

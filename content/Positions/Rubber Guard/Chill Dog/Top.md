@@ -152,7 +152,8 @@ description: "Chill Dog top perspective: Keep the free hand available for framin
       "thumbnailUrl": "https://i.ytimg.com/vi/fVp3cJSjOfc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fVp3cJSjOfc",
       "url": "https://www.youtube.com/watch?v=fVp3cJSjOfc",
-      "duration": "PT178S"
+      "duration": "PT178S",
+      "uploadDate": "2020-04-18T08:15:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -162,7 +163,8 @@ description: "Chill Dog top perspective: Keep the free hand available for framin
       "thumbnailUrl": "https://i.ytimg.com/vi/-lMabjvtaLk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-lMabjvtaLk",
       "url": "https://www.youtube.com/watch?v=-lMabjvtaLk",
-      "duration": "PT252S"
+      "duration": "PT252S",
+      "uploadDate": "2019-01-16T20:12:27-08:00"
     }
   ]
 }

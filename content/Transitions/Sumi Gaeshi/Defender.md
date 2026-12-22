@@ -166,7 +166,8 @@ description: "How to defend against Sumi Gaeshi in BJJ. Recognition cues, defens
       "thumbnailUrl": "https://i.ytimg.com/vi/W_B_eY6Kc1k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/W_B_eY6Kc1k",
       "url": "https://www.youtube.com/watch?v=W_B_eY6Kc1k",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2021-01-04T15:05:59-08:00"
     }
   ]
 }

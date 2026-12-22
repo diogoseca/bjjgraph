@@ -191,7 +191,8 @@ description: "Learn to execute the Rear Naked Choke from Harness. Step-by-step g
       "thumbnailUrl": "https://i.ytimg.com/vi/AumcM8Sq4kQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AumcM8Sq4kQ?start=27",
       "url": "https://www.youtube.com/watch?v=AumcM8Sq4kQ",
-      "duration": "PT279S"
+      "duration": "PT279S",
+      "uploadDate": "2023-10-04T14:00:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Rear Naked Choke from Harness. Step-by-step g
       "thumbnailUrl": "https://i.ytimg.com/vi/8tdVE2zgjXw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8tdVE2zgjXw",
       "url": "https://www.youtube.com/watch?v=8tdVE2zgjXw",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2020-07-16T12:59:10-07:00"
     }
   ]
 }

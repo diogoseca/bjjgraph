@@ -157,7 +157,8 @@ description: "Complete guide to defending against the Overhook Guard pass from b
       "thumbnailUrl": "https://i.ytimg.com/vi/bVDyi54074A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bVDyi54074A?start=30",
       "url": "https://www.youtube.com/watch?v=bVDyi54074A",
-      "duration": "PT299S"
+      "duration": "PT299S",
+      "uploadDate": "2025-05-06T11:07:49-07:00"
     }
   ]
 }

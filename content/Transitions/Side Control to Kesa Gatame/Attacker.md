@@ -191,7 +191,8 @@ description: "How to execute the transition from side control to Kesa Gatame in 
       "thumbnailUrl": "https://i.ytimg.com/vi/k5V2_rdKXW8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k5V2_rdKXW8?start=30",
       "url": "https://www.youtube.com/watch?v=k5V2_rdKXW8",
-      "duration": "PT172S"
+      "duration": "PT172S",
+      "uploadDate": "2020-01-26T09:00:22-08:00"
     }
   ]
 }

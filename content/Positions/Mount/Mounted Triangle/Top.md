@@ -170,7 +170,8 @@ description: "Master mounted triangle attacks from top position. High-percentage
       "thumbnailUrl": "https://i.ytimg.com/vi/1qxxbBWo9kw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1qxxbBWo9kw",
       "url": "https://www.youtube.com/watch?v=1qxxbBWo9kw",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2022-02-10T11:33:16-08:00"
     }
   ]
 }

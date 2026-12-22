@@ -185,7 +185,8 @@ description: "How to execute Leg Drag to Inside Ashi in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/xUd-Wl2m90o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xUd-Wl2m90o",
       "url": "https://www.youtube.com/watch?v=xUd-Wl2m90o",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2021-06-23T11:15:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Leg Drag to Inside Ashi in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/6aU1TgtnAN8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6aU1TgtnAN8?start=80",
       "url": "https://www.youtube.com/watch?v=6aU1TgtnAN8",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2018-09-05T06:51:20-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master Turtle Top position in BJJ. Offensive position with multipl
       "thumbnailUrl": "https://i.ytimg.com/vi/I3tKiknIR70/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I3tKiknIR70",
       "url": "https://www.youtube.com/watch?v=I3tKiknIR70",
-      "duration": "PT329S"
+      "duration": "PT329S",
+      "uploadDate": "2024-05-17T14:41:38-07:00"
     }
   ]
 }
