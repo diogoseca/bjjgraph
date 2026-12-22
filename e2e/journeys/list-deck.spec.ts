@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { barTakes, journey } from "../dsl"
 
 /**
  * A LIST IS A DECK (LISTDECK1, v1.383.0). The owner, 7 Dec 2026: "any list can be turned into a deck for training. That can be
@@ -71,6 +71,7 @@ const seed = (page: Page, listName: string, names: string[], rows: Record<string
 
 /** A press at the control's measured centre, after checking the point is the control's own (CLAUDE.md §6.1, §6.3). */
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  await barTakes(page)
   for (let i = 0; ; i++) {
     try { await page.locator(selector).first().scrollIntoViewIfNeeded({ timeout: 3_000 }); break }
     catch (e) { if (i >= 4) throw e; await page.waitForTimeout(250) }
@@ -249,8 +250,8 @@ test.describe("1440 by mouse", () => {
       const inp = `[data-list-rename="${R.id}"]`
       await expect(page.locator(inp)).toBeFocused()
       await page.keyboard.type("Tuesday")
-      await page.keyboard.press("ArrowLeft")
-      await page.keyboard.press("ArrowLeft")
+      await barTakes(page); await page.keyboard.press("ArrowLeft")
+      await barTakes(page); await page.keyboard.press("ArrowLeft")
       // the scroll and the two rows as they stand, marked, so a redraw (a new element) cannot pass as the same
       const before = await page.evaluate(({ row, inp }) => {
         const el = document.querySelector(row) as W, field = document.querySelector(inp) as W
@@ -271,7 +272,7 @@ test.describe("1440 by mouse", () => {
       expect([after.sameRow, after.sameField], "the figures land in place: the rows are the same elements, nothing redrawn").toEqual([true, true])
       expect({ focused: after.focused, value: after.value, caret: after.caret }, "a rename being typed keeps its field, text and caret").toEqual({ focused: true, value: "Tuesday", caret: [5, 5] })
       expect(after.scroll, "the list keeps its scroll").toBe(before.scroll)
-      await page.keyboard.press("Enter")
+      await barTakes(page); await page.keyboard.press("Enter")
       await expect(page.locator(`[data-list-name="${R.id}"]`), "…and the rename commits as typed").toHaveText("Tuesday")
     } finally { release() }
   })

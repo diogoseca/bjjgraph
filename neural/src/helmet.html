@@ -61,6 +61,12 @@
   .ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important;}
   @keyframes ngSpin{to{transform:rotate(360deg);}}
   @keyframes ngCardIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+  /* THE RIGHT ANSWER'S EMPHASIS (F3, v1.416.2): the same 8px rise over the same .3s, without the fade. It played ngCardIn, which starts
+     at opacity 0, on an option already on screen, so the right answer blinked out before it was marked. */
+  @keyframes ngRightIn{from{transform:translateY(8px);}}
+  /* REDUCED MOTION (F2, v1.416.2): what enters by ngCardIn fades, over the same time, and nothing travels; the right answer's
+     emphasis, all travel, is its mark alone. After the two above: the last @keyframes of a name is the one that plays. */
+  @media (prefers-reduced-motion: reduce){@keyframes ngCardIn{from{opacity:0;}}@keyframes ngRightIn{}}
   /* ngCardIn overrides `transform` outright, which silently drops the translateX(-50%) that
      horizontally centres a left:50% overlay: the card enters half its own width to the right and
      snaps into place when the animation ends. Anything centred that way needs this variant. */

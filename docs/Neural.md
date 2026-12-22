@@ -843,10 +843,10 @@ because time passed (a failed card can lower it; it can never lower a belt, belo
 then a fitted curve; a late right answer earns more than a step, a miss 1 day): *what you are shown*, never what a deck is *worth*. A card
 climbs its step at a steady pace: each day you waited before answering right earns the same share of the step, whenever
 you answer (his formula, at the ratio of the step the card is in). So an early right answer never leaves a card due sooner
-than without it. A card can end ahead of answering on time only by whole days, never in exact days: at most 3 in the
-reader's early-only search, adding about a day per on-time answer as a card ages (`tests/schedule_rung.test.mjs`).
+than without it. A card can end ahead of answering on time only by whole days, never in exact days: at most 3
+measured, adding about a day per on-time answer as a card ages (`tests/schedule_rung.test.mjs`).
 
-**Practice is one session** (v1.278.0, U171 a).
+**Practice is one session.**
 It asks what is due first, position by position, worth most first (`practice-queue.src.js`), at most 6 a visit;
 the 3 due longest come every session (an untouched one planned before the live set lands is replanned:
 `_practiceGuard`). New cards come only when nothing due in this ruleset is left, by win-chance gain from standing (a hidden card
@@ -854,11 +854,12 @@ waits in “Everything owed, oldest first”). A place's moves come first, as a 
 “Multiple choice”). The default goal is 20 (`dailyGoal`); it counts distinct graded questions and
 asked moves, mistakes included, once a day. Show earns nothing. With no game or answer yet, today's order serves, reviews
 first, and says so. “Keep practising” deals the next round into
-the session, past the goal too; “More new cards” and a Path lesson add new ones at the player's press. A shared
+the session, past the goal too; “More new cards” and a Path lesson add new ones at a press. A shared
 question is one obligation.
 
-Master the game: a card over the dimmed sidebar (v1.400.0), `aria-busy` till its first ask; Show, then › grades;
-← → page; no list till goal (U280 d). Dimmed part, slab fold.
+Master the game: a card over the dimmed sidebar, `aria-busy` till its first ask; Show, then › grades;
+a miss waits for ›; a redrawn bar takes no press for 400 ms (`_barTakes`).
+← → page; no list till goal. Dimmed part, slab fold.
 “Session details & queue” keeps reviewed counts, blocked debt, day notices, reasons, comparison controls
 and loading/retry states. Planner arrival appends even after a reveal or grade; it never replaces
 an engaged card or an in-flight press. Opening asks for the planner. Comparison

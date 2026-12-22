@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { resolve } from "node:path";
-import { journey, masterListSeam } from "../dsl";
+import { barTakes, journey, masterListSeam } from "../dsl";
 
 /**
  * EVERY PICK OF YOUR NEXT NEW TECHNIQUE PREPARES FOR A ROLL THAT STARTS STANDING (PLAN2, v1.398.0; the owner's U270 a, 9 Dec 2026:
@@ -147,6 +147,7 @@ async function unfold(page: Page) {
   await masterListSeam(page);
 }
 async function press(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
+  await barTakes(page);
   if (await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
     await unfold(page);
   await page.locator(sel).first().scrollIntoViewIfNeeded();
@@ -635,10 +636,10 @@ for (const [w, h, touch] of [
         s = await row(page);
         expect([s.focus, s.standing, s.scramble], "an arrow reaches the scramble and does not choose it").toEqual(["scramble", "true", "false"]);
         const prior = (await row(page)).raw;
-        await page.keyboard.press("Space");
+        await barTakes(page); await page.keyboard.press("Space");
         await expect.poll(async () => (await row(page)).raw, { message: "Space on it says why, again" }).not.toBe(prior);
         expect((await row(page)).note, "in the same words").toBe(NOTE);
-        await page.keyboard.press("Enter");
+        await barTakes(page); await page.keyboard.press("Enter");
         s = await row(page);
         expect([s.focus, s.standing, s.scramble], "Space and Enter choose nothing").toEqual(["scramble", "true", "false"]);
         await page.keyboard.press("ArrowDown");

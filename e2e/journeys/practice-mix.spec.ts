@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { journey } from "../dsl";
+import { barTakes, journey } from "../dsl";
 // v1.282.0 (rulings R2, SET1-GO): written when nothing stored meant Classic recall in the sidebar; since then nothing
 // stored is Auto (a new card asks multiple choice), so every journey here states the mode it was written under,
 // Recall, through the DSL (`journey(page, CLASSIC)`), and keeps every assertion.
@@ -100,6 +100,7 @@ async function openPractice(j: any, cold = false) {
 
 /** A measured mouse press on a deck control, scrolled into the pane first: the pane chose the row. */
 async function press(page: any, j: any, sel: string, what: string) {
+  await barTakes(page);
   await expect(page.locator(sel)).toHaveCount(1, { timeout: 5_000 });
   // PUX1: while a card is open the list (the session's details with it) waits behind ≡; a list target not on screen then
   // is reached the way a player reaches it, ≡ first

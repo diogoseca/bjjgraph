@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { barTakes, journey } from "../dsl"
 
 /** A PLAN LANDING NEVER TAKES A CONTROL FROM UNDER THE PLAYER (PLAN3, v1.399.2; restated for v1.400.0's card, M4). Practice
  * opens on its first card before its value is priced (PUX1, PLAN2); when the value lands, an untouched session takes the priced
@@ -74,6 +74,7 @@ async function centre(page: Page, selector: string, what: string) {
 }
 
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  await barTakes(page)
   const at = await centre(page, selector, what)
   if (touch) await page.touchscreen.tap(at.x, at.y)
   else await page.mouse.click(at.x, at.y)
