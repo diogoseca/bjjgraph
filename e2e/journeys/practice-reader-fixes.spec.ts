@@ -8,7 +8,8 @@ import { barTakes, journey, masterListSeam } from "../dsl"
  *  held ⏎ acted on a card nobody had looked at: "Try again" set the card's `again` with nothing on screen, and the next Show + ›
  *  wrote EVERY asked move as not had, back to one day; a held ⏎ graded clozes never seen as had. Fixed: a flip within 400 ms of
  *  the last is none (master-cloze.src.js `ngClozeFlip`); a held key's repeat (`_keyRepeat`) never acts on a practice card or a
- *  cloze (app.src.jsx `_onKey`); and once "Try again" is pressed, › says what it will write, "Not known ›", before the press.
+ *  cloze (app.src.jsx `_onKey`); and once "Try again" is pressed, › writes every asked move not known: a plain › since v1.416.2 (the
+ *  owner, 22 Dec 2026, on a phone's screenshot: the arrow as it was before Show), so only its accessible name says it before the press.
  *  The players' moves were known for a YEAR (365-day intervals), as the rule's own words have it.
  *  M1: a session whose last ask is a cloze: › grades it and leads on, to the list (`_masterList`, dev's "Next · the list").
  *  M2: the card's look reaches no other session: a System's review keeps its card dots and its tag chip's place; and a
@@ -202,7 +203,7 @@ test.describe("H1, 1440x900, mouse", () => {
     await expect.poll(() => written(page, c0.asked), { message: "a ⏎ 450 ms after the Show still steps, and grades what was shown: every asked move had" }).toEqual({ had: c0.asked.length, not: 0, ivl: expect.any(Array) })
   })
 
-  test("H1: once Try again is pressed, › says \"Not known\" before the press, and writes that (1440x900)", async ({ page }) => {
+  test("H1: once Try again is pressed, › is the plain arrow, says what it writes to a screen reader, and writes that (1440x900)", async ({ page }) => {
     await label(page, false)
   })
 })
@@ -228,13 +229,13 @@ test.describe("H1, 390x631, touch", () => {
     expect(w, "H1: › writes every asked move had").toEqual({ had: c0.asked.length, not: 0, ivl: expect.any(Array) })
   })
 
-  test("H1: once Try again is pressed, › says \"Not known\" before the press, fits at 390, and writes that", async ({ page }) => {
+  test("H1: once Try again is pressed, › writes \"not known\", its accessible name says so, and it fits at 390", async ({ page }) => {
     await label(page, true)
   })
 })
 
-/** Show, Try again (each a deliberate press, 450 ms apart): › says "Not known" in sight before the press, on the dark bar, whole;
- *  Show again: it still says so; › then writes every asked move not had, as it said */
+/** Show, Try again (each a deliberate press, 450 ms apart): › is the plain arrow it was, whole, and its accessible name says what it
+ *  will write; Show again: it still says so; › then writes every asked move not had, as it said */
 async function label(page: Page, touch: boolean) {
   const j = await movesPlayer(page, PLACES)
   await openPractice(page, j, touch)
@@ -247,16 +248,16 @@ async function label(page: Page, touch: boolean) {
   await page.waitForTimeout(450)
   const says = () => page.evaluate((sel) => {
     const b = document.querySelector(sel) as HTMLElement, r = b.getBoundingClientRect(), bar = (b.parentElement as HTMLElement).getBoundingClientRect()
-    return { text: (b.textContent || "").trim(), whole: b.scrollWidth <= b.clientWidth + 1, inBar: r.left >= bar.left - 0.5 && r.right <= bar.right + 0.5, inView: r.right <= innerWidth && r.left >= 0, ink: getComputedStyle(b).color }
+    return { text: (b.textContent || "").trim(), says: b.getAttribute("aria-label"), whole: b.scrollWidth <= b.clientWidth + 1, inBar: r.left >= bar.left - 0.5 && r.right <= bar.right + 0.5, inView: r.right <= innerWidth && r.left >= 0, ink: getComputedStyle(b).color }
   }, step)
   const s1 = await says()
   note("› after Try again:", s1)
-  expect(s1.text, "H1: › says what it will write, before the press").toBe("Not known ›")
+  expect([s1.text, s1.says], "H1: a plain arrow, which says what it will write").toEqual(["›", "Next, and mark these moves not known"])
   expect([s1.whole, s1.inBar, s1.inView], "H1: whole, in the bar, on the screen").toEqual([true, true, true])
   await press(page, `${BAR} [data-cz-show]`, "Show again", touch)
   await page.waitForTimeout(450)
-  expect((await says()).text, "H1: shown again, › still says it").toBe("Not known ›")
-  await press(page, step, "Not known ›", touch)
+  expect((await says()).says, "H1: shown again, › still says it").toBe("Next, and mark these moves not known")
+  await press(page, step, "›", touch)
   expect(await written(page, c0.asked), "› wrote what it said: every asked move not known").toEqual({ had: 0, not: c0.asked.length, ivl: expect.any(Array) })
 }
 

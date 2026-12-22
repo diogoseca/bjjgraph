@@ -383,11 +383,10 @@ function ngClozeBar(app, s, c) {
     : c.shown ? b("cz-b", "Try again <kbd>space</kbd>", "data-cz-hide", () => ngClozeFlip(app, s, false))
       : b("cz-b", "Show <kbd>space</kbd>", "data-cz-show", () => ngClozeFlip(app, s, true));
   if (c.done) mid.setAttribute("aria-pressed", String(!!c.peek));
-  // ONCE "TRY AGAIN" IS PRESSED, › SAYS WHAT IT WILL WRITE (H1, the ruling's (b)): "Not known ›", before the press, so the grade
-  // is never invisible
-  bar.replaceChildren(b("mp cz-b cz-n", "‹", "data-cz-prev", () => app._barTakes(s) && app._masterStep(s, -1), !N.prev), mid, b("mn cz-b cz-n", miss ? "Not known ›" : "›", "data-cz-step", () => app._barTakes(s) && app._masterStep(s, 1), !(next || N.own || owes)));
+  // › IS A PLAIN ARROW IN EVERY STATE (the owner, 22 Dec 2026, on a phone's screenshot; newer than H1's ruling (b) of 10 Dec, which
+  // wrote "Not known ›" on it once "Try again" was pressed). What it writes has not changed; its accessible name says it
+  bar.replaceChildren(b("mp cz-b cz-n", "‹", "data-cz-prev", () => app._masterStep(s, -1), !N.prev), mid, b("mn cz-b cz-n", "›", "data-cz-step", () => app._masterStep(s, 1), !(next || N.own || owes)));
   bar.lastChild.toggleAttribute("data-lead", c.done ? !!c.peek : c.shown);
-  bar.lastChild.toggleAttribute("data-cz-miss", miss);
   bar.firstChild.setAttribute("aria-label", "Previous"); bar.lastChild.setAttribute("aria-label", miss ? "Next, and mark these moves not known" : owes ? "Next, and grade this card" : "Next");
   app._barDrawn(bar);
 }
@@ -462,7 +461,7 @@ function ngClozeShow(app, s, seat, mine) {
   }
   if (!document.getElementById("ng-cloze-css")) { const st = document.createElement("style"); st.id = "ng-cloze-css"; st.textContent = NG_CLOZE_CSS; document.head.appendChild(st); }
   if (s.czOpen != null && s.czOpen !== seat) ngClozeLeave(app, s);
-  app._walkOff();   // a walk to the next deck still pending from a card's last answer must not open a card over the cloze (L1-R2's fault, its third lifter)
+  clearTimeout(app._sessionAdvance);   // a walk to the next deck still pending from a card's last answer must not open a card over the cloze (L1-R2's fault, its third lifter)
   if (app._openMini) app._openMini.close();
   if (app._mc && app._mc.surface === "practice") { app._mc.spent = true; app._mc = null; }
   app._openRow = app._focusRow = null;
