@@ -12,7 +12,8 @@ import { barTakes, journey } from "../dsl"
  *  RED BEFORE (v1.415.0's build): each "writes nothing" test, both sizes. The controls (450 ms apart) green on both.
  *  F1, A WRONG ANSWER ON THE CARD THAT FINISHES A PLACE CAN BE READ. The right answer was marked, and 520 ms later the session had
  *  walked on to the next place. Now a miss there waits as a miss on any other card does, for the press that moves on from any other
- *  card (›, →, ⏎), and that press starts the same walk. A right answer keeps the walk it had: one timer of 520 ms, read and fired
+ *  card (›, →, ⏎), and that press starts the same walk; on the session's very last card, where › is off, the held walk switches it
+ *  on (the first version did not, and no test saw it: a phone had no way on). A right answer keeps the walk it had: one timer of 520 ms, read and fired
  *  by the test, never waited for.
  *  F2, REDUCED MOTION MEANS THE CARD DOES NOT MOVE. The card, its answer and the right answer's emphasis rose 8 px under
  *  `prefers-reduced-motion` too. Now they fade over the same time, or stand still. Without the setting, today's motion: the figures
@@ -28,7 +29,7 @@ import { barTakes, journey } from "../dsl"
  *  must be: a right answer's walk, a recall card's motion without the setting, F4.
  *  MUTANTS (tests/artifacts/neural_app_mutants.mjs, `fault-*`, served bundle, each on a green baseline and red at the claim quoted
  *  there): miss-walks (the walk starts by itself after a wrong answer) · right-held (it no longer starts after a right one) ·
- *  miss-graded-at-the-press, miss-graded-twice · walk-lost-to-a-landing, press-forgets-the-walk · reduced-card-travels,
+ *  miss-graded-at-the-press, miss-graded-twice · walk-lost-to-a-landing, press-forgets-the-walk, held-walk-without-next · reduced-card-travels,
  *  reduced-right-travels · right-blinks · no-hold, grades-act-in-the-hold, arrow-acts-in-the-hold · hold-too-long,
  *  hold-too-long-keys (a press made after the hold swallowed) · key-measured-when-gone. BY HAND, in gameplan.js, which the runner
  *  does not serve mutated: the cloze's › acting inside the hold (red here, "the second press on "Try again" wrote nothing"), and its
@@ -198,8 +199,9 @@ for (const V of SIZES) test.describe(`F6, ${V.w}x${V.h}, ${V.touch ? "touch" : "
     })
 })
 
-/** a guest who has never played, on multiple choice, at the first place's cards; every one but the last answered right */
-async function lastCard(page: Page, touch: boolean, first = false) {
+/** a guest who has never played, on multiple choice, at the first place's cards; every one but the last answered right. `end`: at the
+ *  session's LAST place instead, the places before it passed over with ›, unanswered */
+async function lastCard(page: Page, touch: boolean, first = false, end = false) {
   await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
   const j = journey(page, { answerMode: "mc" })
   await j.boot("/")
@@ -213,10 +215,11 @@ async function lastCard(page: Page, touch: boolean, first = false) {
   const ask = () => page.evaluate(() => { const a = (window as W).__neural, s = a._session, m = a._focusedMini(); return s.czOpen != null ? "cloze " + s.czOpen : m ? (m.at() as number[]) : null })
   let was = ""
   await expect.poll(async () => { const now = JSON.stringify([await ask(), await page.evaluate(() => !!(window as W).__neural._session.plan)]), same = now === was && !/null|false/.test(now); was = now; return same }, { message: "premise: the first ask has settled", intervals: [700], timeout: 30_000 }).toBe(true)
-  for (let n = 0; n < 40; n++) {
+  const before = () => page.evaluate(() => { const s = (window as W).__neural._session; return s.idx < s.keys.length - 1 })
+  for (let n = 0; n < (end ? 90 : 40); n++) {
     const at = await ask()
     if (!at) { await page.waitForTimeout(150); continue }
-    if (typeof at !== "string") {
+    if (typeof at !== "string" && !(end && await before())) {
       await expect(page.locator(OPT).first(), "premise: the card asks multiple choice").toBeVisible({ timeout: 30_000 })
       const last = at[0] === at[1] - 1
       if (last && !first) return j
@@ -229,12 +232,14 @@ async function lastCard(page: Page, touch: boolean, first = false) {
         return j
       }
     }
+    const spot = async () => JSON.stringify([await page.evaluate(() => (window as W).__neural._session.idx), await ask()]), was = await spot()
     await press(page, `${BAR} .mn`, "›", touch)
-    await expect.poll(async () => JSON.stringify(await ask()), { message: "premise: › moved on" }).not.toBe(JSON.stringify(at))
+    await expect.poll(spot, { message: "premise: › moved on" }).not.toBe(was)
   }
-  throw new Error("premise: a place's last card within 40 steps")
+  throw new Error("premise: a place's last card within the steps allowed")
 }
-const OPT = ".ng-drill [data-practice-mc-opt]"
+// (the open row's own options: a place passed over with › stays in the page, hidden, and so do its options)
+const OPEN = '.ng-drill [data-session-row][aria-expanded="true"] + div', OPT = OPEN + " [data-practice-mc-opt]"
 const LETTERS = ["a", "b", "c", "d"]
 /** answers the open card, right or wrong, by a press on the option or by its letter */
 async function answer(page: Page, right: boolean, touch: boolean, key = false) {
@@ -243,7 +248,7 @@ async function answer(page: Page, right: boolean, touch: boolean, key = false) {
   else {
     // (in one step: Playwright's own scroll waits for still frames, and a deck drawn again between two of them loses the element)
     await page.evaluate(([o, i]) => document.querySelectorAll(o as string)[i as number]?.scrollIntoView({ block: "nearest" }), [OPT, i] as [string, number])
-    await press(page, `.ng-drill [data-practice-mc-opt="${i}"]`, right ? "the right answer" : "a wrong answer", touch)
+    await press(page, `${OPEN} [data-practice-mc-opt="${i}"]`, right ? "the right answer" : "a wrong answer", touch)
   }
 }
 /** what is in front of the player: the place, its card, the marks on the answers (a wrong one is marked by its kind), and how many
@@ -279,6 +284,22 @@ for (const V of SIZES) test.describe(`F1, ${V.w}x${V.h}, ${V.touch ? "touch" : "
       expect([(await front(page)).graded, (await record(page)) === r1], "and writes nothing: one grade, the answer's").toEqual([f0.graded + 1, true])
     })
   }
+
+  // the session's LAST place, an earlier one unfinished: no ask follows this card, so › is off on it, and the walk leads BACK. A miss
+  // that holds that walk must switch › on, or nothing on the screen moves on (a phone has no → key)
+  test("a wrong answer on the session's very last card, an earlier place unfinished: › is on, and opens that place", async ({ page }) => {
+    await lastCard(page, V.touch, false, true)
+    const f0 = await front(page), off = () => page.evaluate((s) => (document.querySelector(s) as HTMLButtonElement).disabled, `${BAR} .mn`)
+    const seats = await page.evaluate(() => { const a = (window as W).__neural, s = a._session; return { idx: s.idx, n: s.keys.length, open: s.keys.findIndex((k: string) => !a._sessionRowDone(s, k)) } })
+    expect([seats.idx, seats.open >= 0 && seats.open < seats.n - 1, await off()], "premise: the last place's last card, an earlier place unfinished, › off").toEqual([seats.n - 1, true, true])
+    await answer(page, false, V.touch)
+    const f1 = await front(page)
+    expect([f1.marks, f0.done, f1.done], "premise: the miss is marked, and finishes the place").toEqual(["correct wrong", false, true])
+    expect(await off(), "› is on: the held walk is its press").toBe(false)
+    await press(page, `${BAR} .mn`, "›", V.touch)
+    await expect.poll(async () => { const f = await front(page); return f.cloze || f.place }, { message: "› opens a place still unfinished" }).not.toBe(f0.place)
+    expect((await front(page)).graded, "one grade").toBe(f0.graded + 1)
+  })
 
   test("a right answer on a place's last card walks on by itself, on one 520 ms timer, as before", async ({ page }) => {
     await lastCard(page, V.touch)

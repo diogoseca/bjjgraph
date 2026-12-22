@@ -8677,7 +8677,7 @@ class Component extends DCLogic {
       this._barDrawn(bar);
     } else if (!w) bar.replaceChildren();
     const at = this._focusedMini()?.at?.(), [mp, mn] = [bar.querySelector(".mp"), bar.querySelector(".mn")];
-    if (at && mp) { mp.disabled = !s.idx && at[0] <= 0; mn.disabled = s.idx >= s.keys.length - 1 && at[0] >= at[1] - 1; }
+    if (at && mp) { mp.disabled = !s.idx && at[0] <= 0; mn.disabled = !this._sessionWalk && s.idx >= s.keys.length - 1 && at[0] >= at[1] - 1; }   // (a held walk is a press of ›, F1: it leads back from the last place to one unfinished)
   }
   /**
    * MAY A PRESS ON THE FOOT'S BAR ACT (F6, v1.416.2; found by pressing today's app)? Not for 400 ms after a redraw that changed what
@@ -9030,7 +9030,7 @@ class Component extends DCLogic {
       return !!op;
     };
     this._walkOff();
-    if (ok === false) { this._sessionWalk = walk; walk.at = key; say(); }   // the count is the answer's, not the walk's
+    if (ok === false) { this._sessionWalk = walk; walk.at = key; say(); if (s.dock) this._masterDock(s); }   // the count is the answer's, not the walk's; › is on
     else this._sessionAdvance = setTimeout(walk, 520);
   }
   /** The pinned foot: how far through the queue you are, and the keys that drive it. */

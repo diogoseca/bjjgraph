@@ -583,7 +583,7 @@ const controls = [
   // FAULTS (v1.416.2), one row per claim of card-faults.spec.ts. F4 has none: its rule never played, so putting it back changes
   // nothing on screen, and the spec is green with it and without it (run on v1.415.0's own bundle).
   ['fault-miss-walks', 'card-faults.spec.ts', 'F1, 1440x900, mouse a wrong answer .*presses',
-    [['s===!1?(this._sessionWalk=a,a.at=n,o()):this._sessionAdvance=setTimeout(a,520)', 'this._sessionAdvance=setTimeout(a,520)']],
+    [['s===!1?(this._sessionWalk=a,a.at=n,o(),t.dock&&this._masterDock(t)):this._sessionAdvance=setTimeout(a,520)', 'this._sessionAdvance=setTimeout(a,520)']],
     'two seconds on, the card and its marks are still in front of the player'],
   ['fault-right-held', 'card-faults.spec.ts', 'F1, 1440x900, mouse a right answer',
     [['s===!1?(this._sessionWalk=a,', '!0?(this._sessionWalk=a,']], 'one walk of 520 ms armed'],
@@ -598,6 +598,9 @@ const controls = [
   // (on a deck's LAST card › crosses to the next place with no walk at all, so the two rows about the walk stand in mid-deck)
   ['fault-press-forgets-the-walk', 'card-faults.spec.ts', 'finishes the place from the middle of its deck',
     [['if(e>0&&this._walkOn())return;', '']], '› opens the next place'],
+  // (the first version of F1 was this one: › off on the session's last card, whatever waited for it)
+  ['fault-held-walk-without-next', 'card-faults.spec.ts', "F1, 1440x900, mouse a wrong answer on the session's very last card",
+    [['o.disabled=!this._sessionWalk&&t.idx>=', 'o.disabled=t.idx>=']], '› is on: the held walk is its press'],
   ['fault-reduced-card-travels', 'card-faults.spec.ts', "F2 and F3, reduced motion a recall card's answer", [], 'nothing travels or scales',
     [['@keyframes ngCardIn{0%{opacity:0}}', '']]],
   ['fault-reduced-right-travels', 'card-faults.spec.ts', 'F2 and F3, reduced motion the right answer', [], 'nothing travels or scales',
