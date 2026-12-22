@@ -51,7 +51,8 @@ description: "Master Kneebar Entry from Inverted Guard Guard. Complete execution
       "thumbnailUrl": "https://i.ytimg.com/vi/4W6-SDBRPo4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4W6-SDBRPo4",
       "url": "https://www.youtube.com/watch?v=4W6-SDBRPo4",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2019-05-05T02:16:21-07:00"
     }
   ]
 }

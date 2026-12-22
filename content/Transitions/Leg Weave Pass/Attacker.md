@@ -185,7 +185,8 @@ description: "Leg Weave Pass (attacker): Thread the arm through the available le
       "thumbnailUrl": "https://i.ytimg.com/vi/4LIBFmas-oE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4LIBFmas-oE",
       "url": "https://www.youtube.com/watch?v=4LIBFmas-oE",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2023-03-28T09:50:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Leg Weave Pass (attacker): Thread the arm through the available le
       "thumbnailUrl": "https://i.ytimg.com/vi/kQrTYXOO1To/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kQrTYXOO1To",
       "url": "https://www.youtube.com/watch?v=kQrTYXOO1To",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2021-10-23T08:51:47-07:00"
     }
   ]
 }

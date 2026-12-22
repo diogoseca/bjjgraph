@@ -165,7 +165,8 @@ description: "Defend against the Americana from Technical Mount in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/qfoEZtys84k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qfoEZtys84k",
       "url": "https://www.youtube.com/watch?v=qfoEZtys84k",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-10-24T21:15:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the Americana from Technical Mount in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/qVINUjefot8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qVINUjefot8",
       "url": "https://www.youtube.com/watch?v=qVINUjefot8",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2020-03-20T18:17:22-07:00"
     }
   ]
 }

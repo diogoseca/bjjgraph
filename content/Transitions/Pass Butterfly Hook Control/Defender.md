@@ -165,7 +165,8 @@ description: "Complete guide to defending against butterfly hook control passes 
       "thumbnailUrl": "https://i.ytimg.com/vi/VZV0Qh5oYNE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VZV0Qh5oYNE",
       "url": "https://www.youtube.com/watch?v=VZV0Qh5oYNE",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2015-05-19T12:11:47-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Complete guide to defending against butterfly hook control passes 
       "thumbnailUrl": "https://i.ytimg.com/vi/gHhxIZk1bf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gHhxIZk1bf8",
       "url": "https://www.youtube.com/watch?v=gHhxIZk1bf8",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2014-09-02T04:00:01-07:00"
     }
   ]
 }

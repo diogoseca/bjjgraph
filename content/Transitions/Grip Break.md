@@ -51,7 +51,8 @@ description: "Master grip breaking in BJJ with systematic hand fighting methods.
       "thumbnailUrl": "https://i.ytimg.com/vi/EPAOODLwCj4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EPAOODLwCj4?start=118",
       "url": "https://www.youtube.com/watch?v=EPAOODLwCj4",
-      "duration": "PT168S"
+      "duration": "PT168S",
+      "uploadDate": "2020-04-29T11:23:13-07:00"
     }
   ]
 }

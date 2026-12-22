@@ -173,7 +173,8 @@ description: "Defend and survive the body triangle squeeze submission in BJJ. Re
       "thumbnailUrl": "https://i.ytimg.com/vi/hgaULMND3ag/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hgaULMND3ag",
       "url": "https://www.youtube.com/watch?v=hgaULMND3ag",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2021-03-28T05:30:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Defend and survive the body triangle squeeze submission in BJJ. Re
       "thumbnailUrl": "https://i.ytimg.com/vi/VYef5MPcNZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VYef5MPcNZA",
       "url": "https://www.youtube.com/watch?v=VYef5MPcNZA",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2021-08-12T17:22:50-07:00"
     }
   ]
 }

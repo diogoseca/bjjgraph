@@ -52,7 +52,8 @@ description: "Master Kouchi Gari in BJJ. Small inner reap takedown from standing
       "thumbnailUrl": "https://i.ytimg.com/vi/4Kgcm3TthAg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4Kgcm3TthAg",
       "url": "https://www.youtube.com/watch?v=4Kgcm3TthAg",
-      "duration": "PT45S"
+      "duration": "PT45S",
+      "uploadDate": "2018-07-23T17:30:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master Kouchi Gari in BJJ. Small inner reap takedown from standing
       "thumbnailUrl": "https://i.ytimg.com/vi/4FDRR9ukLjc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4FDRR9ukLjc",
       "url": "https://www.youtube.com/watch?v=4FDRR9ukLjc",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2018-07-04T09:00:00-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, ear
       "thumbnailUrl": "https://i.ytimg.com/vi/SXm9wA1HcvM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SXm9wA1HcvM?start=31",
       "url": "https://www.youtube.com/watch?v=SXm9wA1HcvM",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2017-02-15T06:12:01-08:00"
     }
   ]
 }

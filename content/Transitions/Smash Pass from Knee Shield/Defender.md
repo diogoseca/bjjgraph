@@ -165,7 +165,8 @@ description: "Defend against the Smash Pass from Knee Shield in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/8YxAYfWINeQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8YxAYfWINeQ",
       "url": "https://www.youtube.com/watch?v=8YxAYfWINeQ",
-      "duration": "PT164S"
+      "duration": "PT164S",
+      "uploadDate": "2023-02-23T07:35:33-08:00"
     }
   ]
 }

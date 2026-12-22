@@ -165,7 +165,8 @@ description: "Learn to recognize and defend the Inside Sankaku to Saddle transit
       "thumbnailUrl": "https://i.ytimg.com/vi/VSTMOIkVMAk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VSTMOIkVMAk",
       "url": "https://www.youtube.com/watch?v=VSTMOIkVMAk",
-      "duration": "PT216S"
+      "duration": "PT216S",
+      "uploadDate": "2023-07-31T09:38:05-07:00"
     }
   ]
 }

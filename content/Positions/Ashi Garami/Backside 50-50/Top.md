@@ -170,7 +170,8 @@ description: "Master Backside 50-50 Top in BJJ. Complete guide covering dominant
       "thumbnailUrl": "https://i.ytimg.com/vi/DBbSqQf6iCo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DBbSqQf6iCo",
       "url": "https://www.youtube.com/watch?v=DBbSqQf6iCo",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2022-05-30T10:57:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Backside 50-50 Top in BJJ. Complete guide covering dominant
       "thumbnailUrl": "https://i.ytimg.com/vi/LTPdSfUqeFc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LTPdSfUqeFc",
       "url": "https://www.youtube.com/watch?v=LTPdSfUqeFc",
-      "duration": "PT19S"
+      "duration": "PT19S",
+      "uploadDate": "2021-08-31T07:00:08-07:00"
     }
   ]
 }

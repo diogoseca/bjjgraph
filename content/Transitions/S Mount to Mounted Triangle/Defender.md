@@ -165,7 +165,8 @@ description: "Defend the S Mount to Mounted Triangle transition. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/l-HhOV9UjJU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l-HhOV9UjJU",
       "url": "https://www.youtube.com/watch?v=l-HhOV9UjJU",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2020-04-01T12:00:11-07:00"
     }
   ]
 }

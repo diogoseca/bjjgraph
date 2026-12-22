@@ -191,7 +191,8 @@ description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step exec
       "thumbnailUrl": "https://i.ytimg.com/vi/V77Pzrj6AOE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/V77Pzrj6AOE",
       "url": "https://www.youtube.com/watch?v=V77Pzrj6AOE",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2023-03-25T10:05:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step exec
       "thumbnailUrl": "https://i.ytimg.com/vi/v12bCWO19tk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/v12bCWO19tk",
       "url": "https://www.youtube.com/watch?v=v12bCWO19tk",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2022-07-24T11:40:48-07:00"
     }
   ]
 }

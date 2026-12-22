@@ -172,7 +172,8 @@ description: "Master Side Control Top in BJJ. Complete guide to submissions, tra
       "thumbnailUrl": "https://i.ytimg.com/vi/e8OUw05ZBwo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e8OUw05ZBwo",
       "url": "https://www.youtube.com/watch?v=e8OUw05ZBwo",
-      "duration": "PT245S"
+      "duration": "PT245S",
+      "uploadDate": "2022-10-10T12:21:31-07:00"
     }
   ]
 }

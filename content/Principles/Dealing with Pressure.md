@@ -157,7 +157,8 @@ description: "Dealing with pressure means protecting your neck and arms, buildin
       "description": "Dealing with Pressure film study: How to prevent getting crushed.",
       "thumbnailUrl": "https://i.ytimg.com/vi/gymff0hcYhQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gymff0hcYhQ",
-      "url": "https://www.youtube.com/watch?v=gymff0hcYhQ"
+      "url": "https://www.youtube.com/watch?v=gymff0hcYhQ",
+      "uploadDate": "2026-08-28T08:54:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Dealing with pressure means protecting your neck and arms, buildin
       "thumbnailUrl": "https://i.ytimg.com/vi/EOJsjsYYmX0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EOJsjsYYmX0",
       "url": "https://www.youtube.com/watch?v=EOJsjsYYmX0",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2021-09-06T11:28:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Dealing with pressure means protecting your neck and arms, buildin
       "thumbnailUrl": "https://i.ytimg.com/vi/HYON7oAvB2s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HYON7oAvB2s",
       "url": "https://www.youtube.com/watch?v=HYON7oAvB2s",
-      "duration": "PT982S"
+      "duration": "PT982S",
+      "uploadDate": "2021-09-19T07:51:30-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Dealing with pressure means protecting your neck and arms, buildin
       "thumbnailUrl": "https://i.ytimg.com/vi/Vf07y7rmsxE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Vf07y7rmsxE",
       "url": "https://www.youtube.com/watch?v=Vf07y7rmsxE",
-      "duration": "PT545S"
+      "duration": "PT545S",
+      "uploadDate": "2018-02-23T06:00:02-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Learn Headquarters Pass in BJJ. Step-by-step execution from headqu
       "thumbnailUrl": "https://i.ytimg.com/vi/IUvwQc_Y6RA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IUvwQc_Y6RA",
       "url": "https://www.youtube.com/watch?v=IUvwQc_Y6RA",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2021-08-13T09:39:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn Headquarters Pass in BJJ. Step-by-step execution from headqu
       "thumbnailUrl": "https://i.ytimg.com/vi/YNmgTjIxtNQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YNmgTjIxtNQ",
       "url": "https://www.youtube.com/watch?v=YNmgTjIxtNQ",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2020-04-22T22:00:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Learn Headquarters Pass in BJJ. Step-by-step execution from headqu
       "thumbnailUrl": "https://i.ytimg.com/vi/VDsDFK-ntLE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VDsDFK-ntLE",
       "url": "https://www.youtube.com/watch?v=VDsDFK-ntLE",
-      "duration": "PT195S"
+      "duration": "PT195S",
+      "uploadDate": "2023-04-10T06:24:17-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Complete guide to executing guard recovery from leg entanglement. 
       "thumbnailUrl": "https://i.ytimg.com/vi/0g_ALDkfU2Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0g_ALDkfU2Q",
       "url": "https://www.youtube.com/watch?v=0g_ALDkfU2Q",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2020-10-19T06:55:25-07:00"
     }
   ]
 }

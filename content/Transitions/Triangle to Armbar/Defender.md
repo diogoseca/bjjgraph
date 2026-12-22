@@ -165,7 +165,8 @@ description: "How to defend against Triangle to Armbar in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/ZyRbg7ubHio/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZyRbg7ubHio",
       "url": "https://www.youtube.com/watch?v=ZyRbg7ubHio",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2022-12-07T20:32:16-08:00"
     }
   ]
 }

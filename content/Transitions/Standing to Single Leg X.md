@@ -51,7 +51,8 @@ description: "Learn Standing to Single Leg X transition in BJJ. Step-by-step ent
       "thumbnailUrl": "https://i.ytimg.com/vi/DP6n6HlrCqM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DP6n6HlrCqM",
       "url": "https://www.youtube.com/watch?v=DP6n6HlrCqM",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2026-09-08T11:23:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn Standing to Single Leg X transition in BJJ. Step-by-step ent
       "thumbnailUrl": "https://i.ytimg.com/vi/Vw9ZvK_Lp3c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Vw9ZvK_Lp3c",
       "url": "https://www.youtube.com/watch?v=Vw9ZvK_Lp3c",
-      "duration": "PT125S"
+      "duration": "PT125S",
+      "uploadDate": "2023-01-07T11:31:53-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Learn Standing to Single Leg X transition in BJJ. Step-by-step ent
       "thumbnailUrl": "https://i.ytimg.com/vi/xyy5xm72UJ8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xyy5xm72UJ8",
       "url": "https://www.youtube.com/watch?v=xyy5xm72UJ8",
-      "duration": "PT139S"
+      "duration": "PT139S",
+      "uploadDate": "2023-02-28T08:51:19-08:00"
     }
   ]
 }

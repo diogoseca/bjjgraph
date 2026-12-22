@@ -158,7 +158,8 @@ description: "Cranks load the neck or spine through bending or twisting; recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/U7S78VFuwmU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/U7S78VFuwmU",
       "url": "https://www.youtube.com/watch?v=U7S78VFuwmU",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2022-09-05T14:36:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Cranks load the neck or spine through bending or twisting; recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/ydd68X6-1Cg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ydd68X6-1Cg",
       "url": "https://www.youtube.com/watch?v=ydd68X6-1Cg",
-      "duration": "PT346S"
+      "duration": "PT346S",
+      "uploadDate": "2023-10-08T11:23:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Cranks load the neck or spine through bending or twisting; recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/wtgggEGnMOo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wtgggEGnMOo",
       "url": "https://www.youtube.com/watch?v=wtgggEGnMOo",
-      "duration": "PT1021S"
+      "duration": "PT1021S",
+      "uploadDate": "2023-08-28T14:07:48-07:00"
     }
   ]
 }

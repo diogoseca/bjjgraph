@@ -170,7 +170,8 @@ description: "Master Open Guard Top in BJJ. Complete guide covering passing stra
       "thumbnailUrl": "https://i.ytimg.com/vi/pn59xw1z9nE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pn59xw1z9nE",
       "url": "https://www.youtube.com/watch?v=pn59xw1z9nE",
-      "duration": "PT728S"
+      "duration": "PT728S",
+      "uploadDate": "2022-01-23T07:21:44-08:00"
     }
   ]
 }

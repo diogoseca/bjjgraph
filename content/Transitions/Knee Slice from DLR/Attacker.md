@@ -197,7 +197,8 @@ description: "Learn to execute the Knee Slice from De La Riva Guard as the passe
       "thumbnailUrl": "https://i.ytimg.com/vi/8QnCpFYN0L8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8QnCpFYN0L8",
       "url": "https://www.youtube.com/watch?v=8QnCpFYN0L8",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2020-05-06T07:47:04-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to execute the Knee Slice from De La Riva Guard as the passe
       "thumbnailUrl": "https://i.ytimg.com/vi/WumNvXa4ueI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WumNvXa4ueI",
       "url": "https://www.youtube.com/watch?v=WumNvXa4ueI",
-      "duration": "PT196S"
+      "duration": "PT196S",
+      "uploadDate": "2022-08-10T01:36:08-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the knee slice pass from closed guard in BJJ. Complete guid
       "thumbnailUrl": "https://i.ytimg.com/vi/V6Q79fPuJHQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/V6Q79fPuJHQ",
       "url": "https://www.youtube.com/watch?v=V6Q79fPuJHQ",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2016-05-06T08:54:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the knee slice pass from closed guard in BJJ. Complete guid
       "thumbnailUrl": "https://i.ytimg.com/vi/l4CEu9xW9Vo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l4CEu9xW9Vo",
       "url": "https://www.youtube.com/watch?v=l4CEu9xW9Vo",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2023-03-13T09:11:21-07:00"
     }
   ]
 }

@@ -157,7 +157,8 @@ description: "Defend against hip escape attempts from consolidated side control.
       "thumbnailUrl": "https://i.ytimg.com/vi/N4MK2oNSJCs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N4MK2oNSJCs",
       "url": "https://www.youtube.com/watch?v=N4MK2oNSJCs",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2023-03-23T03:41:17-07:00"
     }
   ]
 }

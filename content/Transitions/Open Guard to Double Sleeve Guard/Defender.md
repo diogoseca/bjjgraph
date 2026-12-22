@@ -157,7 +157,8 @@ description: "How to defend the Transition to Double Sleeve Guard in BJJ. Grip p
       "thumbnailUrl": "https://i.ytimg.com/vi/eTYDVOtBAYg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eTYDVOtBAYg?start=54",
       "url": "https://www.youtube.com/watch?v=eTYDVOtBAYg",
-      "duration": "PT830S"
+      "duration": "PT830S",
+      "uploadDate": "2020-03-16T15:33:31-07:00"
     }
   ]
 }

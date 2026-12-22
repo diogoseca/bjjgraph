@@ -52,7 +52,8 @@ description: "Enter Toe Hold Control from Ashi Garami in BJJ. Switch from the st
       "thumbnailUrl": "https://i.ytimg.com/vi/tUKGafnOlJo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tUKGafnOlJo",
       "url": "https://www.youtube.com/watch?v=tUKGafnOlJo",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2018-07-05T11:23:41-07:00"
     }
   ]
 }

@@ -52,7 +52,8 @@ description: "Master the Armbar submission in BJJ. Complete guide covering setup
       "thumbnailUrl": "https://i.ytimg.com/vi/N-fwXASdMCQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N-fwXASdMCQ",
       "url": "https://www.youtube.com/watch?v=N-fwXASdMCQ",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2022-01-01T13:24:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Armbar submission in BJJ. Complete guide covering setup
       "thumbnailUrl": "https://i.ytimg.com/vi/XVxTzuJ1F60/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XVxTzuJ1F60",
       "url": "https://www.youtube.com/watch?v=XVxTzuJ1F60",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-01-21T11:45:28-08:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Armbar submission in BJJ. Complete guide covering setup
       "thumbnailUrl": "https://i.ytimg.com/vi/vSmRbpNmf-E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vSmRbpNmf-E",
       "url": "https://www.youtube.com/watch?v=vSmRbpNmf-E",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2022-07-25T12:49:04-07:00"
     }
   ]
 }

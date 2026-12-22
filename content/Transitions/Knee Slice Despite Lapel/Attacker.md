@@ -185,7 +185,8 @@ description: "How to execute Knee Slice Despite Lapel in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/4Z6t0ckTIbU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4Z6t0ckTIbU",
       "url": "https://www.youtube.com/watch?v=4Z6t0ckTIbU",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2020-06-01T16:00:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Knee Slice Despite Lapel in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/aaopZZGh0DE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aaopZZGh0DE",
       "url": "https://www.youtube.com/watch?v=aaopZZGh0DE",
-      "duration": "PT83S"
+      "duration": "PT83S",
+      "uploadDate": "2022-12-13T15:44:25-08:00"
     }
   ]
 }

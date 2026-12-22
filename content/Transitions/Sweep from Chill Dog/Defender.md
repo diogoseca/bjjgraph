@@ -165,7 +165,8 @@ description: "Sweep from Chill Dog (defender): Keep the free hand available for 
       "thumbnailUrl": "https://i.ytimg.com/vi/taus4FKiXww/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/taus4FKiXww",
       "url": "https://www.youtube.com/watch?v=taus4FKiXww",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2022-09-19T00:00:17-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Sweep from Chill Dog (defender): Keep the free hand available for 
       "thumbnailUrl": "https://i.ytimg.com/vi/Ft6OyIZ6vPs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ft6OyIZ6vPs",
       "url": "https://www.youtube.com/watch?v=Ft6OyIZ6vPs",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2025-11-27T07:00:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Sweep from Chill Dog (defender): Keep the free hand available for 
       "thumbnailUrl": "https://i.ytimg.com/vi/d312j3n9fIw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d312j3n9fIw",
       "url": "https://www.youtube.com/watch?v=d312j3n9fIw",
-      "duration": "PT30S"
+      "duration": "PT30S",
+      "uploadDate": "2020-12-26T05:36:09-08:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to defend against X-Guard Sweep in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/qStfwTHPxLw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qStfwTHPxLw",
       "url": "https://www.youtube.com/watch?v=qStfwTHPxLw",
-      "duration": "PT136S"
+      "duration": "PT136S",
+      "uploadDate": "2019-08-30T01:00:45-07:00"
     }
   ]
 }

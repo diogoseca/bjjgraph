@@ -185,7 +185,8 @@ description: "How to execute Consolidate Mount in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/9BDCNSAnw7I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9BDCNSAnw7I",
       "url": "https://www.youtube.com/watch?v=9BDCNSAnw7I",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2010-03-05T13:09:49-08:00"
     }
   ]
 }

@@ -460,6 +460,7 @@
     "clips": [
       {
         "id": "EmQ8Sloj1Oo",
+        "upload_date": "2022-12-27T10:30:30-08:00",
         "vertical": false,
         "title": "How to Pass the Seated Guard in BJJ",
         "channel": "JonThomasBJJ",
@@ -1112,6 +1113,7 @@
     "clips": [
       {
         "id": "aomPFOrnW9g",
+        "upload_date": "2023-02-17T08:00:02-08:00",
         "vertical": false,
         "title": "Seated Guard vs Standing: Distance Control and Problem Solving",
         "channel": "Brian Glick",
@@ -1121,6 +1123,7 @@
       },
       {
         "id": "H3HHTStUtVs",
+        "upload_date": "2022-02-10T11:07:21-08:00",
         "title": "Seated Guard Hand Fighting Drill: Sweep | Wrestle Up | Single Leg X",
         "by": "Factory Fresh Jiu Jitsu",
         "vertical": false,
@@ -1249,6 +1252,7 @@
   "clips": [
     {
       "id": "aomPFOrnW9g",
+      "upload_date": "2023-02-17T08:00:02-08:00",
       "vertical": false,
       "title": "Seated Guard vs Standing: Distance Control and Problem Solving",
       "channel": "Brian Glick",
@@ -1258,6 +1262,7 @@
     },
     {
       "id": "EmQ8Sloj1Oo",
+      "upload_date": "2022-12-27T10:30:30-08:00",
       "vertical": false,
       "title": "How to Pass the Seated Guard in BJJ",
       "channel": "JonThomasBJJ",
@@ -1267,6 +1272,7 @@
     },
     {
       "id": "H3HHTStUtVs",
+      "upload_date": "2022-02-10T11:07:21-08:00",
       "title": "Seated Guard Hand Fighting Drill: Sweep | Wrestle Up | Single Leg X",
       "by": "Factory Fresh Jiu Jitsu",
       "vertical": false,

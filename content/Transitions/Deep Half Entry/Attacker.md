@@ -191,7 +191,8 @@ description: "How to execute Deep Half Entry in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/i_GRH8pQgU8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i_GRH8pQgU8?start=17",
       "url": "https://www.youtube.com/watch?v=i_GRH8pQgU8",
-      "duration": "PT354S"
+      "duration": "PT354S",
+      "uploadDate": "2020-05-07T16:13:01-07:00"
     }
   ]
 }

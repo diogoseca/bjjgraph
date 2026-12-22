@@ -197,7 +197,8 @@ description: "Learn to recover knee shield from flattened half guard as the bott
       "thumbnailUrl": "https://i.ytimg.com/vi/1RU8d6a7BxQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1RU8d6a7BxQ?start=356",
       "url": "https://www.youtube.com/watch?v=1RU8d6a7BxQ",
-      "duration": "PT476S"
+      "duration": "PT476S",
+      "uploadDate": "2025-09-01T14:23:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to recover knee shield from flattened half guard as the bott
       "thumbnailUrl": "https://i.ytimg.com/vi/hXAs2HsP9Cg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hXAs2HsP9Cg",
       "url": "https://www.youtube.com/watch?v=hXAs2HsP9Cg",
-      "duration": "PT121S"
+      "duration": "PT121S",
+      "uploadDate": "2021-01-20T11:33:46-08:00"
     }
   ]
 }

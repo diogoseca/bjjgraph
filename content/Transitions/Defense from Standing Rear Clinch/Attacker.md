@@ -191,7 +191,8 @@ description: "Master escaping the standing rear clinch in BJJ. Step-by-step grip
       "thumbnailUrl": "https://i.ytimg.com/vi/kT4OFOp-j2M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kT4OFOp-j2M",
       "url": "https://www.youtube.com/watch?v=kT4OFOp-j2M",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2025-09-28T15:34:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master escaping the standing rear clinch in BJJ. Step-by-step grip
       "thumbnailUrl": "https://i.ytimg.com/vi/2VCyaassiRI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2VCyaassiRI",
       "url": "https://www.youtube.com/watch?v=2VCyaassiRI",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2022-02-20T18:53:01-08:00"
     }
   ]
 }

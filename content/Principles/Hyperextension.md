@@ -158,7 +158,8 @@ description: "Recognize the limb control and joint alignment behind armbars and 
       "thumbnailUrl": "https://i.ytimg.com/vi/gXSSXLGFOQU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gXSSXLGFOQU",
       "url": "https://www.youtube.com/watch?v=gXSSXLGFOQU",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2022-10-04T16:53:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Recognize the limb control and joint alignment behind armbars and 
       "thumbnailUrl": "https://i.ytimg.com/vi/aXP_4Jncfj0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aXP_4Jncfj0",
       "url": "https://www.youtube.com/watch?v=aXP_4Jncfj0",
-      "duration": "PT1024S"
+      "duration": "PT1024S",
+      "uploadDate": "2025-10-31T14:40:02-07:00"
     }
   ]
 }

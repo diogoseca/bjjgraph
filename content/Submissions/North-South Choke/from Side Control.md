@@ -51,7 +51,8 @@ description: "Master the North-South Choke from Side Control in BJJ. Learn the t
       "thumbnailUrl": "https://i.ytimg.com/vi/TkdKbLp5Ugo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TkdKbLp5Ugo",
       "url": "https://www.youtube.com/watch?v=TkdKbLp5Ugo",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2023-06-24T04:45:02-07:00"
     }
   ]
 }

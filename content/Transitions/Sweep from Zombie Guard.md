@@ -51,7 +51,8 @@ description: "A sweep from Zombie needs a controlled posting arm and an off-bala
       "thumbnailUrl": "https://i.ytimg.com/vi/c5aHZxvr2bk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c5aHZxvr2bk",
       "url": "https://www.youtube.com/watch?v=c5aHZxvr2bk",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2021-01-07T21:18:49-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "A sweep from Zombie needs a controlled posting arm and an off-bala
       "thumbnailUrl": "https://i.ytimg.com/vi/CFQXFFFNQhM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CFQXFFFNQhM",
       "url": "https://www.youtube.com/watch?v=CFQXFFFNQhM",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2023-02-03T07:48:46-08:00"
     }
   ]
 }

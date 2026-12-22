@@ -51,7 +51,8 @@ description: "Master the Escape from Reverse Half Guard in BJJ. Learn hip rotati
       "thumbnailUrl": "https://i.ytimg.com/vi/wZbDX4X6ZCM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wZbDX4X6ZCM?start=2",
       "url": "https://www.youtube.com/watch?v=wZbDX4X6ZCM",
-      "duration": "PT388S"
+      "duration": "PT388S",
+      "uploadDate": "2013-04-17T22:34:38-07:00"
     }
   ]
 }

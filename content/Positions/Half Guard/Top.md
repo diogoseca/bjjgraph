@@ -171,7 +171,8 @@ description: "Master Half Guard Top with systematic passing strategies. Advanced
       "thumbnailUrl": "https://i.ytimg.com/vi/qNHk-dNW5pI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qNHk-dNW5pI",
       "url": "https://www.youtube.com/watch?v=qNHk-dNW5pI",
-      "duration": "PT546S"
+      "duration": "PT546S",
+      "uploadDate": "2022-11-22T11:45:49-08:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master Half Guard Top with systematic passing strategies. Advanced
       "thumbnailUrl": "https://i.ytimg.com/vi/yj_6xcl2emA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj_6xcl2emA",
       "url": "https://www.youtube.com/watch?v=yj_6xcl2emA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-08-22T14:49:13-07:00"
     }
   ]
 }

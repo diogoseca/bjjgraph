@@ -197,7 +197,8 @@ description: "How to execute Step Over Escape in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/Fan5vBze4Lg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fan5vBze4Lg",
       "url": "https://www.youtube.com/watch?v=Fan5vBze4Lg",
-      "duration": "PT292S"
+      "duration": "PT292S",
+      "uploadDate": "2017-04-15T13:38:54-07:00"
     }
   ]
 }

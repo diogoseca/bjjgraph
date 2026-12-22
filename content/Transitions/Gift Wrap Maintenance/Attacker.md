@@ -191,7 +191,8 @@ description: "Learn Gift Wrap Maintenance attacking techniques in BJJ. Master ar
       "thumbnailUrl": "https://i.ytimg.com/vi/TqKNr2lC7B0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TqKNr2lC7B0",
       "url": "https://www.youtube.com/watch?v=TqKNr2lC7B0",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2019-04-30T20:19:10-07:00"
     }
   ]
 }

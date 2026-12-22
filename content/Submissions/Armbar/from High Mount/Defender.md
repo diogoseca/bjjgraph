@@ -165,7 +165,8 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/KuhIFZMNIKs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KuhIFZMNIKs",
       "url": "https://www.youtube.com/watch?v=KuhIFZMNIKs",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2021-02-14T07:43:31-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/sDdqvh_1kbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sDdqvh_1kbA",
       "url": "https://www.youtube.com/watch?v=sDdqvh_1kbA",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-11-13T06:29:46-08:00"
     }
   ]
 }

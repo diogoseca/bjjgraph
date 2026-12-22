@@ -170,7 +170,8 @@ description: "Master Darce Control Top in BJJ. Dominant front headlock variation
       "thumbnailUrl": "https://i.ytimg.com/vi/BMU1_wfjYTw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BMU1_wfjYTw",
       "url": "https://www.youtube.com/watch?v=BMU1_wfjYTw",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2021-01-10T12:01:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Darce Control Top in BJJ. Dominant front headlock variation
       "thumbnailUrl": "https://i.ytimg.com/vi/8Idnp8DpSHU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8Idnp8DpSHU",
       "url": "https://www.youtube.com/watch?v=8Idnp8DpSHU",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2017-03-22T08:14:59-07:00"
     }
   ]
 }

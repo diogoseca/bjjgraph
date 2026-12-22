@@ -52,7 +52,8 @@ description: "Leaving Dead Orchard from bottom releases the high both-arm leg tr
       "thumbnailUrl": "https://i.ytimg.com/vi/FMAWiNfgp74/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FMAWiNfgp74",
       "url": "https://www.youtube.com/watch?v=FMAWiNfgp74",
-      "duration": "PT30S"
+      "duration": "PT30S",
+      "uploadDate": "2021-09-01T19:10:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Leaving Dead Orchard from bottom releases the high both-arm leg tr
       "thumbnailUrl": "https://i.ytimg.com/vi/iNZpCbutyrM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iNZpCbutyrM",
       "url": "https://www.youtube.com/watch?v=iNZpCbutyrM",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2022-04-21T10:48:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Leaving Dead Orchard from bottom releases the high both-arm leg tr
       "thumbnailUrl": "https://i.ytimg.com/vi/LTGHO-aRBxw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LTGHO-aRBxw",
       "url": "https://www.youtube.com/watch?v=LTGHO-aRBxw",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2023-09-21T18:53:43-07:00"
     }
   ]
 }

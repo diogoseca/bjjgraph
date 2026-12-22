@@ -51,7 +51,8 @@ description: "Learn the Guillotine Escape via Posture in BJJ. Master posture mec
       "thumbnailUrl": "https://i.ytimg.com/vi/SaRY5r6N1wc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SaRY5r6N1wc?start=65",
       "url": "https://www.youtube.com/watch?v=SaRY5r6N1wc",
-      "duration": "PT362S"
+      "duration": "PT362S",
+      "uploadDate": "2018-01-14T07:34:28-08:00"
     }
   ]
 }

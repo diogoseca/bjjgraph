@@ -51,7 +51,8 @@ description: "Master the Reguard from Half Butterfly in BJJ. Learn to recover fu
       "thumbnailUrl": "https://i.ytimg.com/vi/MBBwCFkk3aQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MBBwCFkk3aQ?start=206",
       "url": "https://www.youtube.com/watch?v=MBBwCFkk3aQ",
-      "duration": "PT495S"
+      "duration": "PT495S",
+      "uploadDate": "2019-08-02T10:20:19-07:00"
     }
   ]
 }

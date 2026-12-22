@@ -158,7 +158,8 @@ description: "Chill Dog bottom perspective: Keep the opposing hand on the mat an
       "thumbnailUrl": "https://i.ytimg.com/vi/_sBB-O8fqP4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_sBB-O8fqP4",
       "url": "https://www.youtube.com/watch?v=_sBB-O8fqP4",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2020-08-16T21:00:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Chill Dog bottom perspective: Keep the opposing hand on the mat an
       "thumbnailUrl": "https://i.ytimg.com/vi/kaVklKMW3aw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kaVklKMW3aw",
       "url": "https://www.youtube.com/watch?v=kaVklKMW3aw",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2008-10-26T15:13:47-07:00"
     }
   ]
 }

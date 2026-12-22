@@ -51,7 +51,8 @@ description: "Master Turtle Transition attacks in BJJ. Complete guide to back ta
       "thumbnailUrl": "https://i.ytimg.com/vi/JTw40IV1QlU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JTw40IV1QlU",
       "url": "https://www.youtube.com/watch?v=JTw40IV1QlU",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2015-04-13T14:23:28-07:00"
     }
   ]
 }

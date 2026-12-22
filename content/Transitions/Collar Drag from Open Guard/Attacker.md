@@ -191,7 +191,8 @@ description: "Execute the collar drag from open guard to achieve front headlock 
       "thumbnailUrl": "https://i.ytimg.com/vi/hOM67NwKXqE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hOM67NwKXqE",
       "url": "https://www.youtube.com/watch?v=hOM67NwKXqE",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2018-02-02T07:52:56-08:00"
     }
   ]
 }

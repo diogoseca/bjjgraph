@@ -191,7 +191,8 @@ description: "How to execute Restore Back Control in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/Rlk4mGg7vW4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Rlk4mGg7vW4",
       "url": "https://www.youtube.com/watch?v=Rlk4mGg7vW4",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2020-05-26T21:31:30-07:00"
     }
   ]
 }

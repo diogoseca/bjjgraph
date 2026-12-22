@@ -165,7 +165,8 @@ description: "How to defend and escape the arm-in guillotine from bottom positio
       "thumbnailUrl": "https://i.ytimg.com/vi/IdHNqDoxlGE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IdHNqDoxlGE",
       "url": "https://www.youtube.com/watch?v=IdHNqDoxlGE",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2023-01-21T01:32:26-08:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "Learn to execute the Kimura shoulder lock from Lasso Guard top. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/1UccW2-_G00/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1UccW2-_G00?start=94",
       "url": "https://www.youtube.com/watch?v=1UccW2-_G00",
-      "duration": "PT395S"
+      "duration": "PT395S",
+      "uploadDate": "2021-08-15T23:00:19-07:00"
     }
   ]
 }

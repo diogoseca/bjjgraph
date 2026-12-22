@@ -170,7 +170,8 @@ description: "Escape front headlock control in BJJ. Defensive strategies for avo
       "thumbnailUrl": "https://i.ytimg.com/vi/OZkTT8kT1G8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OZkTT8kT1G8",
       "url": "https://www.youtube.com/watch?v=OZkTT8kT1G8",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2021-03-01T13:00:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Escape front headlock control in BJJ. Defensive strategies for avo
       "thumbnailUrl": "https://i.ytimg.com/vi/ry5lH-N7O-0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ry5lH-N7O-0",
       "url": "https://www.youtube.com/watch?v=ry5lH-N7O-0",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2016-09-13T12:53:31-07:00"
     }
   ]
 }

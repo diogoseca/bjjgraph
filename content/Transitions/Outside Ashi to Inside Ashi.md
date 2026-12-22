@@ -51,7 +51,8 @@ description: "Master Outside Ashi to Inside Ashi counter-entanglement in BJJ. Gu
       "thumbnailUrl": "https://i.ytimg.com/vi/ZbK5uGQJ_3w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZbK5uGQJ_3w",
       "url": "https://www.youtube.com/watch?v=ZbK5uGQJ_3w",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2020-12-23T12:34:07-08:00"
     }
   ]
 }

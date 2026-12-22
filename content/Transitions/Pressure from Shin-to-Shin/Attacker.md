@@ -191,7 +191,8 @@ description: "Execute the pressure pass from Shin-to-Shin Guard with systematic 
       "thumbnailUrl": "https://i.ytimg.com/vi/zYIRjM3Yjj0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zYIRjM3Yjj0?start=22",
       "url": "https://www.youtube.com/watch?v=zYIRjM3Yjj0",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2019-08-21T08:49:11-07:00"
     }
   ]
 }

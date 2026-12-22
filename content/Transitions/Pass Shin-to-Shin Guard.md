@@ -51,7 +51,8 @@ description: "Master passing Shin-to-Shin Guard in BJJ. Learn shin clearing mech
       "thumbnailUrl": "https://i.ytimg.com/vi/YV26zZARJdA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YV26zZARJdA?start=35",
       "url": "https://www.youtube.com/watch?v=YV26zZARJdA",
-      "duration": "PT163S"
+      "duration": "PT163S",
+      "uploadDate": "2020-05-11T10:00:17-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master passing Shin-to-Shin Guard in BJJ. Learn shin clearing mech
       "thumbnailUrl": "https://i.ytimg.com/vi/4jrUwVLezI4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4jrUwVLezI4",
       "url": "https://www.youtube.com/watch?v=4jrUwVLezI4",
-      "duration": "PT184S"
+      "duration": "PT184S",
+      "uploadDate": "2022-11-19T22:11:13-08:00"
     }
   ]
 }

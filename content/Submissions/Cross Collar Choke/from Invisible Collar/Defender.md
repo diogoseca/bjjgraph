@@ -165,7 +165,8 @@ description: "Cross Collar Choke from Invisible Collar (defender): Fight collar 
       "thumbnailUrl": "https://i.ytimg.com/vi/6rMCDkWRlgg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6rMCDkWRlgg",
       "url": "https://www.youtube.com/watch?v=6rMCDkWRlgg",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2020-01-20T19:12:42-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Cross Collar Choke from Invisible Collar (defender): Fight collar 
       "thumbnailUrl": "https://i.ytimg.com/vi/KZBFuqvmKpo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KZBFuqvmKpo",
       "url": "https://www.youtube.com/watch?v=KZBFuqvmKpo",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2020-05-18T20:33:47-07:00"
     }
   ]
 }

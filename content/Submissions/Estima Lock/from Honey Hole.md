@@ -51,7 +51,8 @@ description: "Master the Estima Lock from Honey Hole in BJJ. Complete guide to f
       "thumbnailUrl": "https://i.ytimg.com/vi/Cj9M9qeS0WE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cj9M9qeS0WE",
       "url": "https://www.youtube.com/watch?v=Cj9M9qeS0WE",
-      "duration": "PT151S"
+      "duration": "PT151S",
+      "uploadDate": "2023-06-20T06:26:01-07:00"
     }
   ]
 }

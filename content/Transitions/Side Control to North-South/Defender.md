@@ -173,7 +173,8 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/mrWijFgD2d0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mrWijFgD2d0?start=8",
       "url": "https://www.youtube.com/watch?v=mrWijFgD2d0",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2016-12-28T13:23:38-08:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/YTKbNwNaaPQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YTKbNwNaaPQ",
       "url": "https://www.youtube.com/watch?v=YTKbNwNaaPQ",
-      "duration": "PT216S"
+      "duration": "PT216S",
+      "uploadDate": "2020-03-23T10:20:09-07:00"
     }
   ]
 }

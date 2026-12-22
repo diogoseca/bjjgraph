@@ -191,7 +191,8 @@ description: "Master the guard pull from combat base bottom in BJJ. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/6V7p9Mt2zqY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6V7p9Mt2zqY?start=41",
       "url": "https://www.youtube.com/watch?v=6V7p9Mt2zqY",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2024-01-29T13:04:02-08:00"
     }
   ]
 }

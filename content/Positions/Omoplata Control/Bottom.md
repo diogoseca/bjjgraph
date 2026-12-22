@@ -170,7 +170,8 @@ description: "Master Omoplata Control Bottom in BJJ. Complete guide covering sho
       "thumbnailUrl": "https://i.ytimg.com/vi/_AkYtTIWWCU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_AkYtTIWWCU",
       "url": "https://www.youtube.com/watch?v=_AkYtTIWWCU",
-      "duration": "PT280S"
+      "duration": "PT280S",
+      "uploadDate": "2026-02-09T05:30:48-08:00"
     }
   ]
 }

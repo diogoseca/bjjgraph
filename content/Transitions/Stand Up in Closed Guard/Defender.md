@@ -165,7 +165,8 @@ description: "Defend against the standing guard break in closed guard. Learn rec
       "thumbnailUrl": "https://i.ytimg.com/vi/weabtq_uapY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/weabtq_uapY",
       "url": "https://www.youtube.com/watch?v=weabtq_uapY",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2018-07-10T21:08:07-07:00"
     }
   ]
 }

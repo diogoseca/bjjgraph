@@ -158,7 +158,8 @@ description: "How to defend against Hip Bump Sweep in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/Bqy30Ua9dkQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Bqy30Ua9dkQ?start=60",
       "url": "https://www.youtube.com/watch?v=Bqy30Ua9dkQ",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2021-03-08T15:18:30-08:00"
     }
   ]
 }

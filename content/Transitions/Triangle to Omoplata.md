@@ -51,7 +51,8 @@ description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed t
       "thumbnailUrl": "https://i.ytimg.com/vi/ELRgwbUyZ1U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ELRgwbUyZ1U?start=70",
       "url": "https://www.youtube.com/watch?v=ELRgwbUyZ1U",
-      "duration": "PT155S"
+      "duration": "PT155S",
+      "uploadDate": "2017-04-12T09:43:24-07:00"
     }
   ]
 }

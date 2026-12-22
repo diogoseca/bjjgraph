@@ -159,7 +159,8 @@ description: "Defend against the Bow and Arrow Choke from Rear Triangle. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/6PP0y4ael7w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6PP0y4ael7w",
       "url": "https://www.youtube.com/watch?v=6PP0y4ael7w",
-      "duration": "PT134S"
+      "duration": "PT134S",
+      "uploadDate": "2023-01-05T04:35:46-08:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend against the Bow and Arrow Choke from Rear Triangle. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/QVUP7U8W-0c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QVUP7U8W-0c",
       "url": "https://www.youtube.com/watch?v=QVUP7U8W-0c",
-      "duration": "PT246S"
+      "duration": "PT246S",
+      "uploadDate": "2017-10-23T09:31:05-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Learn Closed Guard to Omoplata in BJJ. Step-by-step shoulder lock 
       "thumbnailUrl": "https://i.ytimg.com/vi/zM4_rXU-riA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zM4_rXU-riA",
       "url": "https://www.youtube.com/watch?v=zM4_rXU-riA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-12-12T18:30:09-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn Closed Guard to Omoplata in BJJ. Step-by-step shoulder lock 
       "thumbnailUrl": "https://i.ytimg.com/vi/69__JuUPslk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/69__JuUPslk",
       "url": "https://www.youtube.com/watch?v=69__JuUPslk",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2020-05-06T11:30:29-07:00"
     }
   ]
 }

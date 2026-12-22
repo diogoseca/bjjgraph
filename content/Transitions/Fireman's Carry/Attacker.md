@@ -192,7 +192,8 @@ description: "How to execute Fireman's Carry in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/_WGwKJy7VV0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_WGwKJy7VV0",
       "url": "https://www.youtube.com/watch?v=_WGwKJy7VV0",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2022-05-11T12:55:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -202,7 +203,8 @@ description: "How to execute Fireman's Carry in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/DcJIXsSNc-0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DcJIXsSNc-0",
       "url": "https://www.youtube.com/watch?v=DcJIXsSNc-0",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2019-06-03T17:09:34-07:00"
     }
   ]
 }

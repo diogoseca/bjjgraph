@@ -149,7 +149,8 @@ description: "Defend against the sit-out escape from side control in BJJ. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/Xft_S7G_yeo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Xft_S7G_yeo",
       "url": "https://www.youtube.com/watch?v=Xft_S7G_yeo",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2023-07-28T04:26:37-07:00"
     }
   ]
 }

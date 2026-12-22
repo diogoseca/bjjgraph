@@ -191,7 +191,8 @@ description: "Complete attacking guide for the Leg Hook to Side Control pass. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/xThHE-44Flk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xThHE-44Flk?start=28",
       "url": "https://www.youtube.com/watch?v=xThHE-44Flk",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2015-10-05T21:32:23-07:00"
     }
   ]
 }

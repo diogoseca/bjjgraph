@@ -157,7 +157,8 @@ description: "Complete defensive guide against the Z-Guard pass. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/j2Yo87312cg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j2Yo87312cg?start=165",
       "url": "https://www.youtube.com/watch?v=j2Yo87312cg",
-      "duration": "PT765S"
+      "duration": "PT765S",
+      "uploadDate": "2019-08-21T07:20:06-07:00"
     }
   ]
 }

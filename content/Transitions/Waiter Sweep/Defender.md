@@ -165,7 +165,8 @@ description: "Waiter Sweep (defender): A deep-half player supporting your elevat
       "thumbnailUrl": "https://i.ytimg.com/vi/Cl8EgnHIOiI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cl8EgnHIOiI",
       "url": "https://www.youtube.com/watch?v=Cl8EgnHIOiI",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2017-04-19T18:53:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Waiter Sweep (defender): A deep-half player supporting your elevat
       "thumbnailUrl": "https://i.ytimg.com/vi/LT6RXdUY-VQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LT6RXdUY-VQ",
       "url": "https://www.youtube.com/watch?v=LT6RXdUY-VQ",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2016-01-19T00:52:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Waiter Sweep (defender): A deep-half player supporting your elevat
       "thumbnailUrl": "https://i.ytimg.com/vi/kNfVYhZbgrg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNfVYhZbgrg",
       "url": "https://www.youtube.com/watch?v=kNfVYhZbgrg",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2023-06-25T09:21:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +198,8 @@ description: "Waiter Sweep (defender): A deep-half player supporting your elevat
       "thumbnailUrl": "https://i.ytimg.com/vi/ZAOF5qNApJ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZAOF5qNApJ0",
       "url": "https://www.youtube.com/watch?v=ZAOF5qNApJ0",
-      "duration": "PT98S"
+      "duration": "PT98S",
+      "uploadDate": "2023-08-23T18:49:47-07:00"
     }
   ]
 }

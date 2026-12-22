@@ -165,7 +165,8 @@ description: "Learn to defend the kneebar from toe hold control. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/wBRG0fY94fs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBRG0fY94fs",
       "url": "https://www.youtube.com/watch?v=wBRG0fY94fs",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2019-01-25T09:54:07-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Learn to defend the kneebar from toe hold control. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/hze1WyTvkzA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hze1WyTvkzA",
       "url": "https://www.youtube.com/watch?v=hze1WyTvkzA",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2021-11-02T08:43:29-07:00"
     }
   ]
 }

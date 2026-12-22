@@ -162,7 +162,8 @@ description: "Recognising the capture early, defending the blade, and escaping t
       "thumbnailUrl": "https://i.ytimg.com/vi/lNLRhW9GFSo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lNLRhW9GFSo",
       "url": "https://www.youtube.com/watch?v=lNLRhW9GFSo",
-      "duration": "PT206S"
+      "duration": "PT206S",
+      "uploadDate": "2026-07-02T14:46:06-07:00"
     }
   ]
 }

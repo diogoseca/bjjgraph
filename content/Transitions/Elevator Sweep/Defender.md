@@ -165,7 +165,8 @@ description: "How to defend against the Elevator Sweep in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/MnTImUhHgvo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MnTImUhHgvo",
       "url": "https://www.youtube.com/watch?v=MnTImUhHgvo",
-      "duration": "PT391S"
+      "duration": "PT391S",
+      "uploadDate": "2025-11-09T09:00:36-08:00"
     }
   ]
 }

@@ -569,6 +569,14 @@ IDs must match the 11-character YouTube shape;
 that regex does not establish that a video exists. Start/end are seconds. Provenance dates and
 uploader metadata are not practitioner endorsements.
 
+`upload_date` is the video's first publication exactly as its public watch page states it: date,
+time and UTC offset (`2019-11-27T15:03:06-08:00`). `scripts/enrich_clip_dates.py` reads it, one
+page at a time, and `scripts/source_clips.py` reads it through the same function when it accepts a
+clip; a clip whose page gives no usable date is not accepted. Never type or guess one. A clip
+without it still shows on the page, but emits no video item in the structured data, because an item
+without `uploadDate` is invalid. `npm run validate:video-items` counts the entries left without one
+against `tests/artifacts/video_items_baseline.json`, by id, and holds one date per video.
+
 The array order is the curated order. Mark at most one clip per half with `front: true`, and put
 it first. The front must teach the named position or technique (or an authored alias) in that
 half's role, without being a teaser or sales pitch. Leave the front absent when no clip qualifies;

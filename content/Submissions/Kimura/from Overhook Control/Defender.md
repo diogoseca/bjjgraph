@@ -165,7 +165,8 @@ description: "Defend against the Kimura from overhook control. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/MM9rddEgJ58/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MM9rddEgJ58",
       "url": "https://www.youtube.com/watch?v=MM9rddEgJ58",
-      "duration": "PT155S"
+      "duration": "PT155S",
+      "uploadDate": "2023-05-27T19:33:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the Kimura from overhook control. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/uRn3DRICpeY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uRn3DRICpeY",
       "url": "https://www.youtube.com/watch?v=uRn3DRICpeY",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2023-06-25T16:10:45-07:00"
     }
   ]
 }

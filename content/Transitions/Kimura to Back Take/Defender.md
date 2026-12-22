@@ -165,7 +165,8 @@ description: "How to defend against Kimura to Back Take in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/qKj5Y-jDEeM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qKj5Y-jDEeM",
       "url": "https://www.youtube.com/watch?v=qKj5Y-jDEeM",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2021-10-04T19:14:56-07:00"
     }
   ]
 }

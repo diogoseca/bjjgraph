@@ -51,7 +51,8 @@ description: "Master Truck Position in BJJ with comprehensive bottom and top per
       "thumbnailUrl": "https://i.ytimg.com/vi/Y693ZHlCd2Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y693ZHlCd2Q",
       "url": "https://www.youtube.com/watch?v=Y693ZHlCd2Q",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2021-02-18T07:26:02-08:00"
     }
   ]
 }

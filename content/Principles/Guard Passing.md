@@ -157,7 +157,8 @@ description: "Guard passing clears the opponent’s grips, legs, and hip movemen
       "description": "Guard Passing film study: Setting up your guard passing.",
       "thumbnailUrl": "https://i.ytimg.com/vi/_UTf3WChDNE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_UTf3WChDNE",
-      "url": "https://www.youtube.com/watch?v=_UTf3WChDNE"
+      "url": "https://www.youtube.com/watch?v=_UTf3WChDNE",
+      "uploadDate": "2026-08-04T08:55:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Guard passing clears the opponent’s grips, legs, and hip movemen
       "thumbnailUrl": "https://i.ytimg.com/vi/OdscGUlottI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OdscGUlottI",
       "url": "https://www.youtube.com/watch?v=OdscGUlottI",
-      "duration": "PT761S"
+      "duration": "PT761S",
+      "uploadDate": "2022-09-27T09:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Guard passing clears the opponent’s grips, legs, and hip movemen
       "thumbnailUrl": "https://i.ytimg.com/vi/RvgT17Xri5g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RvgT17Xri5g",
       "url": "https://www.youtube.com/watch?v=RvgT17Xri5g",
-      "duration": "PT374S"
+      "duration": "PT374S",
+      "uploadDate": "2019-01-11T02:40:10-08:00"
     }
   ]
 }

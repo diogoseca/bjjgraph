@@ -165,7 +165,8 @@ description: "How to defend against Front Headlock to Back Take in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/t4xBYQ1VauU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/t4xBYQ1VauU",
       "url": "https://www.youtube.com/watch?v=t4xBYQ1VauU",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2020-11-14T12:32:29-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Front Headlock to Back Take in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/lV4cgzaVhb8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lV4cgzaVhb8",
       "url": "https://www.youtube.com/watch?v=lV4cgzaVhb8",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2022-02-20T19:39:30-08:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "How to execute Turtle to Truck Entry in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/yGkKdnPksik/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yGkKdnPksik",
       "url": "https://www.youtube.com/watch?v=yGkKdnPksik",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2022-11-03T01:58:23-07:00"
     }
   ]
 }

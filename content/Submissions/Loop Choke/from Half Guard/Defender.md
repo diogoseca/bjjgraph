@@ -165,7 +165,8 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/pZmJpXSwRTk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pZmJpXSwRTk",
       "url": "https://www.youtube.com/watch?v=pZmJpXSwRTk",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-01-10T17:02:22-08:00"
     }
   ]
 }

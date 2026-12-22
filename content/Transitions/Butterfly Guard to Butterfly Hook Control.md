@@ -51,7 +51,8 @@ description: "Master the transition to Butterfly Hook Control in BJJ. Learn to c
       "thumbnailUrl": "https://i.ytimg.com/vi/taS1_hoQh7A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/taS1_hoQh7A?start=25",
       "url": "https://www.youtube.com/watch?v=taS1_hoQh7A",
-      "duration": "PT220S"
+      "duration": "PT220S",
+      "uploadDate": "2015-01-06T21:05:15-08:00"
     }
   ]
 }

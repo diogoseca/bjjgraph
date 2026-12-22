@@ -185,7 +185,8 @@ description: "How to execute Harai Goshi in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/UZyDGyvxWCY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UZyDGyvxWCY?start=3",
       "url": "https://www.youtube.com/watch?v=UZyDGyvxWCY",
-      "duration": "PT103S"
+      "duration": "PT103S",
+      "uploadDate": "2023-09-07T11:42:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Harai Goshi in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/hj1wTW5poro/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hj1wTW5poro",
       "url": "https://www.youtube.com/watch?v=hj1wTW5poro",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2021-11-05T15:00:10-07:00"
     }
   ]
 }

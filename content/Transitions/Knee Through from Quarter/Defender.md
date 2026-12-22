@@ -165,7 +165,8 @@ description: "Master defending the Knee Through from Quarter Guard in BJJ. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/3d2gH5Z6ETA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3d2gH5Z6ETA?start=42",
       "url": "https://www.youtube.com/watch?v=3d2gH5Z6ETA",
-      "duration": "PT281S"
+      "duration": "PT281S",
+      "uploadDate": "2023-07-05T14:11:56-07:00"
     }
   ]
 }

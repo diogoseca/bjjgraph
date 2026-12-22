@@ -157,7 +157,8 @@ description: "Guillotine Choke from Hindulotine (defender): Manage posture and i
       "thumbnailUrl": "https://i.ytimg.com/vi/bkTJD6RIyKY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bkTJD6RIyKY",
       "url": "https://www.youtube.com/watch?v=bkTJD6RIyKY",
-      "duration": "PT118S"
+      "duration": "PT118S",
+      "uploadDate": "2025-10-30T09:01:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Guillotine Choke from Hindulotine (defender): Manage posture and i
       "thumbnailUrl": "https://i.ytimg.com/vi/8okq4cIHMO0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8okq4cIHMO0",
       "url": "https://www.youtube.com/watch?v=8okq4cIHMO0",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2022-07-05T15:07:32-07:00"
     }
   ]
 }

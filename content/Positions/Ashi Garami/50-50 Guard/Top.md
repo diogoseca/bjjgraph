@@ -170,7 +170,8 @@ description: "Master 50-50 Guard Top position in BJJ. Complete guide covering le
       "thumbnailUrl": "https://i.ytimg.com/vi/mKbMqB6I9FI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mKbMqB6I9FI",
       "url": "https://www.youtube.com/watch?v=mKbMqB6I9FI",
-      "duration": "PT820S"
+      "duration": "PT820S",
+      "uploadDate": "2025-08-18T06:01:32-07:00"
     }
   ]
 }

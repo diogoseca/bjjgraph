@@ -151,7 +151,8 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/fRhm4gy-kxo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fRhm4gy-kxo",
       "url": "https://www.youtube.com/watch?v=fRhm4gy-kxo",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2023-07-16T03:00:48-07:00"
     }
   ]
 }

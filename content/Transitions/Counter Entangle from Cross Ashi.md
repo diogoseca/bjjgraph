@@ -51,7 +51,8 @@ description: "Master Counter Entangle from Cross Ashi in BJJ. Learn to escape cr
       "thumbnailUrl": "https://i.ytimg.com/vi/9jZqm9COxo4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9jZqm9COxo4",
       "url": "https://www.youtube.com/watch?v=9jZqm9COxo4",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2021-07-27T06:40:29-07:00"
     }
   ]
 }

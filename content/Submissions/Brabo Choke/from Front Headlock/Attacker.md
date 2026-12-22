@@ -185,7 +185,8 @@ description: "How to execute Brabo Choke in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/HUiCQHRTsPk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HUiCQHRTsPk",
       "url": "https://www.youtube.com/watch?v=HUiCQHRTsPk",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2016-10-06T05:10:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Brabo Choke in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/BMU1_wfjYTw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BMU1_wfjYTw",
       "url": "https://www.youtube.com/watch?v=BMU1_wfjYTw",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2021-01-10T12:01:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Brabo Choke in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/xl14mmXhFCo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xl14mmXhFCo",
       "url": "https://www.youtube.com/watch?v=xl14mmXhFCo",
-      "duration": "PT283S"
+      "duration": "PT283S",
+      "uploadDate": "2021-10-15T07:56:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -215,7 +218,8 @@ description: "How to execute Brabo Choke in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/pad9c-Ldljg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pad9c-Ldljg",
       "url": "https://www.youtube.com/watch?v=pad9c-Ldljg",
-      "duration": "PT46S"
+      "duration": "PT46S",
+      "uploadDate": "2019-12-10T04:13:57-08:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Complete defender guide for surviving the Inside Sankaku Heel Hook
       "thumbnailUrl": "https://i.ytimg.com/vi/gEEHqiSznS4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gEEHqiSznS4",
       "url": "https://www.youtube.com/watch?v=gEEHqiSznS4",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2019-12-04T13:04:22-08:00"
     }
   ]
 }

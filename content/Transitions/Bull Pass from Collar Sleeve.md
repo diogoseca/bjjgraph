@@ -51,7 +51,8 @@ description: "Master the Bull Pass from Collar Sleeve Guard. Complete BJJ guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/DMvvqaUfOtw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DMvvqaUfOtw",
       "url": "https://www.youtube.com/watch?v=DMvvqaUfOtw",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2022-03-08T11:21:08-08:00"
     }
   ]
 }

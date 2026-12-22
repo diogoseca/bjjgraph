@@ -166,7 +166,8 @@ description: "How to defend against Ouchi Gari in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/hVv4saQm5Do/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hVv4saQm5Do",
       "url": "https://www.youtube.com/watch?v=hVv4saQm5Do",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2019-03-29T06:41:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -176,7 +177,8 @@ description: "How to defend against Ouchi Gari in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/qEV8CKGqwWE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qEV8CKGqwWE",
       "url": "https://www.youtube.com/watch?v=qEV8CKGqwWE",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2021-07-29T11:24:09-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Master the defensive perspective against RDLR to Crab Ride in BJJ.
       "thumbnailUrl": "https://i.ytimg.com/vi/JTEoohJ9mGM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JTEoohJ9mGM",
       "url": "https://www.youtube.com/watch?v=JTEoohJ9mGM",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2019-07-24T17:08:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Master the defensive perspective against RDLR to Crab Ride in BJJ.
       "thumbnailUrl": "https://i.ytimg.com/vi/0QNdTgoDIm8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0QNdTgoDIm8",
       "url": "https://www.youtube.com/watch?v=0QNdTgoDIm8",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2020-04-24T06:06:33-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Z-Guard sweep in BJJ. Complete guide covering knee shie
       "thumbnailUrl": "https://i.ytimg.com/vi/oRHnXDK-xYE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oRHnXDK-xYE",
       "url": "https://www.youtube.com/watch?v=oRHnXDK-xYE",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2020-05-08T17:25:19-07:00"
     }
   ]
 }

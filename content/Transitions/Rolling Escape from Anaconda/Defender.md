@@ -157,7 +157,8 @@ description: "Rolling Escape from Anaconda (defender): Contain the opponent's he
       "thumbnailUrl": "https://i.ytimg.com/vi/1e2GPOUYR-o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1e2GPOUYR-o",
       "url": "https://www.youtube.com/watch?v=1e2GPOUYR-o",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-04-11T09:58:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Rolling Escape from Anaconda (defender): Contain the opponent's he
       "thumbnailUrl": "https://i.ytimg.com/vi/guHPx-OKi0M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/guHPx-OKi0M",
       "url": "https://www.youtube.com/watch?v=guHPx-OKi0M",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2022-07-16T11:39:28-07:00"
     }
   ]
 }

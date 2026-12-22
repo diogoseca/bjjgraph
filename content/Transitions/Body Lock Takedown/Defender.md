@@ -159,7 +159,8 @@ description: "Comprehensive defensive guide against the Body Lock Takedown. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/Fxpu62evbwk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fxpu62evbwk",
       "url": "https://www.youtube.com/watch?v=Fxpu62evbwk",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2021-03-09T19:49:56-08:00"
     }
   ]
 }

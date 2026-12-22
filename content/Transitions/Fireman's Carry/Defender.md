@@ -166,7 +166,8 @@ description: "How to defend against Fireman's Carry in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/xbol7GnN63I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xbol7GnN63I?start=118",
       "url": "https://www.youtube.com/watch?v=xbol7GnN63I",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2020-01-04T09:00:18-08:00"
     }
   ]
 }

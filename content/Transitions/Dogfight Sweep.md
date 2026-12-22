@@ -51,7 +51,8 @@ description: "Master the Dogfight Sweep in BJJ. Complete guide to this underhook
       "thumbnailUrl": "https://i.ytimg.com/vi/4G7QrGbNkVA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4G7QrGbNkVA?start=130",
       "url": "https://www.youtube.com/watch?v=4G7QrGbNkVA",
-      "duration": "PT198S"
+      "duration": "PT198S",
+      "uploadDate": "2023-06-15T22:51:10-07:00"
     }
   ]
 }

@@ -173,7 +173,8 @@ description: "How to defend against Armbar from North-South in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/GECZ6bciLPk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GECZ6bciLPk?start=28",
       "url": "https://www.youtube.com/watch?v=GECZ6bciLPk",
-      "duration": "PT184S"
+      "duration": "PT184S",
+      "uploadDate": "2021-06-13T16:40:20-07:00"
     }
   ]
 }

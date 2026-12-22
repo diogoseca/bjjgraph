@@ -197,7 +197,8 @@ description: "Learn to execute the armbar from clamp guard with precision. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/CerSOcBWsKM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CerSOcBWsKM",
       "url": "https://www.youtube.com/watch?v=CerSOcBWsKM",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2021-12-30T18:15:31-08:00"
     }
   ]
 }

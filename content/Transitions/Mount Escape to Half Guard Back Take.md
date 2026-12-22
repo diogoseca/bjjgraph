@@ -51,7 +51,8 @@ description: "Master Mount Escape to Half Guard Back Take in BJJ. Multi-step esc
       "thumbnailUrl": "https://i.ytimg.com/vi/bwg_jawS8-0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bwg_jawS8-0?start=21",
       "url": "https://www.youtube.com/watch?v=bwg_jawS8-0",
-      "duration": "PT276S"
+      "duration": "PT276S",
+      "uploadDate": "2012-04-01T09:55:46-07:00"
     }
   ]
 }

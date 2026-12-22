@@ -197,7 +197,8 @@ description: "Master the attacker perspective for the kneebar to 50-50 transitio
       "thumbnailUrl": "https://i.ytimg.com/vi/Q97KDIJayWo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q97KDIJayWo?start=37",
       "url": "https://www.youtube.com/watch?v=Q97KDIJayWo",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2013-04-12T20:24:22-07:00"
     }
   ]
 }

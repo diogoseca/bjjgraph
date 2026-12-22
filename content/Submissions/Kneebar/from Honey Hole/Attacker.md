@@ -191,7 +191,8 @@ description: "Learn to attack the kneebar from Honey Hole position. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/tm98rJZCvdc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tm98rJZCvdc?start=22",
       "url": "https://www.youtube.com/watch?v=tm98rJZCvdc",
-      "duration": "PT252S"
+      "duration": "PT252S",
+      "uploadDate": "2023-07-26T09:49:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack the kneebar from Honey Hole position. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/3KAO2Ck4HRg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3KAO2Ck4HRg",
       "url": "https://www.youtube.com/watch?v=3KAO2Ck4HRg",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2017-03-17T04:50:34-07:00"
     }
   ]
 }

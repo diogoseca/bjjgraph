@@ -51,7 +51,8 @@ description: "Master Reverse X to Ashi Garami Entry in BJJ. Transition from Reve
       "thumbnailUrl": "https://i.ytimg.com/vi/Bf5cJNYCMcA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Bf5cJNYCMcA",
       "url": "https://www.youtube.com/watch?v=Bf5cJNYCMcA",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2020-03-22T14:51:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Reverse X to Ashi Garami Entry in BJJ. Transition from Reve
       "thumbnailUrl": "https://i.ytimg.com/vi/RIo0PSEgxSg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RIo0PSEgxSg",
       "url": "https://www.youtube.com/watch?v=RIo0PSEgxSg",
-      "duration": "PT257S"
+      "duration": "PT257S",
+      "uploadDate": "2020-03-10T16:55:26-07:00"
     }
   ]
 }

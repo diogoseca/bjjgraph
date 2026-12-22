@@ -157,7 +157,8 @@ description: "Defend the cross collar choke from 3-4 mount with proven grip-stri
       "thumbnailUrl": "https://i.ytimg.com/vi/quuT1NHbY6Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/quuT1NHbY6Y",
       "url": "https://www.youtube.com/watch?v=quuT1NHbY6Y",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-06-08T08:30:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend the cross collar choke from 3-4 mount with proven grip-stri
       "thumbnailUrl": "https://i.ytimg.com/vi/QIRF2B9riAA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QIRF2B9riAA",
       "url": "https://www.youtube.com/watch?v=QIRF2B9riAA",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2021-07-20T21:06:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Defend the cross collar choke from 3-4 mount with proven grip-stri
       "thumbnailUrl": "https://i.ytimg.com/vi/F1qoGHKy_uE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/F1qoGHKy_uE",
       "url": "https://www.youtube.com/watch?v=F1qoGHKy_uE",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2021-06-15T06:26:33-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to defend against Gift Wrap Transition in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/OMzki0Uu7vA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OMzki0Uu7vA",
       "url": "https://www.youtube.com/watch?v=OMzki0Uu7vA",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2020-04-20T11:31:59-07:00"
     }
   ]
 }

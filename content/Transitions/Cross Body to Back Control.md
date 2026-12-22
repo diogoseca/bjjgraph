@@ -51,7 +51,8 @@ description: "Master Cross Body to Back Control in BJJ. Step-by-step guide to ta
       "thumbnailUrl": "https://i.ytimg.com/vi/aX87dPPVcGU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aX87dPPVcGU",
       "url": "https://www.youtube.com/watch?v=aX87dPPVcGU",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2023-03-23T05:04:38-07:00"
     }
   ]
 }

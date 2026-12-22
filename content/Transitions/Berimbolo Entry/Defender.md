@@ -171,7 +171,8 @@ description: "How to defend against Berimbolo Entry in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/1W6LzmLl5xk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1W6LzmLl5xk",
       "url": "https://www.youtube.com/watch?v=1W6LzmLl5xk",
-      "duration": "PT201S"
+      "duration": "PT201S",
+      "uploadDate": "2020-11-03T05:49:14-08:00"
     }
   ]
 }

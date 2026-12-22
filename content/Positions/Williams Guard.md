@@ -51,7 +51,8 @@ description: "Master Williams Guard in BJJ. Innovative shoulder lock guard with 
       "thumbnailUrl": "https://i.ytimg.com/vi/9H9AoNHN8mU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9H9AoNHN8mU",
       "url": "https://www.youtube.com/watch?v=9H9AoNHN8mU",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2021-09-10T23:47:49-07:00"
     }
   ]
 }

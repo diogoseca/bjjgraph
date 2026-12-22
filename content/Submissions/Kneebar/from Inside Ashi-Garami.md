@@ -51,7 +51,8 @@ description: "Master the kneebar from inside ashi-garami. Learn hip positioning,
       "thumbnailUrl": "https://i.ytimg.com/vi/fZRfKh1B53o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fZRfKh1B53o",
       "url": "https://www.youtube.com/watch?v=fZRfKh1B53o",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-12-07T10:46:39-08:00"
     }
   ]
 }

@@ -197,7 +197,8 @@ description: "Complete guide to executing the Inside Ashi to Outside Ashi transi
       "thumbnailUrl": "https://i.ytimg.com/vi/1gNAjcKwug4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1gNAjcKwug4?start=152",
       "url": "https://www.youtube.com/watch?v=1gNAjcKwug4",
-      "duration": "PT385S"
+      "duration": "PT385S",
+      "uploadDate": "2021-04-20T08:00:00-07:00"
     }
   ]
 }

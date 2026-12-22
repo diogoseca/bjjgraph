@@ -170,7 +170,8 @@ description: "Master Double Sleeve Guard Bottom in BJJ. Control-focused open gua
       "thumbnailUrl": "https://i.ytimg.com/vi/luF9qQnFU3A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/luF9qQnFU3A",
       "url": "https://www.youtube.com/watch?v=luF9qQnFU3A",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2024-02-07T13:29:08-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Double Sleeve Guard Bottom in BJJ. Control-focused open gua
       "thumbnailUrl": "https://i.ytimg.com/vi/pOlPzquFhS0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pOlPzquFhS0",
       "url": "https://www.youtube.com/watch?v=pOlPzquFhS0",
-      "duration": "PT283S"
+      "duration": "PT283S",
+      "uploadDate": "2019-09-13T12:18:05-07:00"
     }
   ]
 }

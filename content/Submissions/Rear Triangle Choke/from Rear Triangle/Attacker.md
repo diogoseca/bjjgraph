@@ -191,7 +191,8 @@ description: "Complete guide to finishing the rear triangle choke from rear tria
       "thumbnailUrl": "https://i.ytimg.com/vi/c4wN4z41c9o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c4wN4z41c9o",
       "url": "https://www.youtube.com/watch?v=c4wN4z41c9o",
-      "duration": "PT328S"
+      "duration": "PT328S",
+      "uploadDate": "2019-08-12T16:36:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete guide to finishing the rear triangle choke from rear tria
       "thumbnailUrl": "https://i.ytimg.com/vi/-lMJHL8SXlA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-lMJHL8SXlA",
       "url": "https://www.youtube.com/watch?v=-lMJHL8SXlA",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2023-09-23T16:20:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Complete guide to finishing the rear triangle choke from rear tria
       "thumbnailUrl": "https://i.ytimg.com/vi/w8vzr24_n0s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/w8vzr24_n0s",
       "url": "https://www.youtube.com/watch?v=w8vzr24_n0s",
-      "duration": "PT30S"
+      "duration": "PT30S",
+      "uploadDate": "2023-10-28T13:27:14-07:00"
     }
   ]
 }

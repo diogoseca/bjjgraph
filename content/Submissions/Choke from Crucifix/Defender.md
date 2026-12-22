@@ -159,7 +159,8 @@ description: "How to defend against Choke from Crucifix in BJJ. Recognition, esc
       "thumbnailUrl": "https://i.ytimg.com/vi/FPmsUVe2FHw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FPmsUVe2FHw",
       "url": "https://www.youtube.com/watch?v=FPmsUVe2FHw",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2018-03-14T19:42:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "How to defend against Choke from Crucifix in BJJ. Recognition, esc
       "thumbnailUrl": "https://i.ytimg.com/vi/EAeA1bYN3t8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EAeA1bYN3t8?start=380",
       "url": "https://www.youtube.com/watch?v=EAeA1bYN3t8",
-      "duration": "PT666S"
+      "duration": "PT666S",
+      "uploadDate": "2020-05-22T08:00:10-07:00"
     }
   ]
 }

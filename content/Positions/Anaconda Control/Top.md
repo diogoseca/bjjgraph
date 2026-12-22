@@ -152,7 +152,8 @@ description: "Master offensive control from Anaconda Control Top position. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/RbkOnRb2lvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbkOnRb2lvA",
       "url": "https://www.youtube.com/watch?v=RbkOnRb2lvA",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2017-04-05T21:13:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -162,7 +163,8 @@ description: "Master offensive control from Anaconda Control Top position. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/EbhWFWp-B6s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EbhWFWp-B6s",
       "url": "https://www.youtube.com/watch?v=EbhWFWp-B6s",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2021-02-16T12:48:18-08:00"
     },
     {
       "@type": "VideoObject",
@@ -172,7 +174,8 @@ description: "Master offensive control from Anaconda Control Top position. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/6d6Wkgh9imU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6d6Wkgh9imU",
       "url": "https://www.youtube.com/watch?v=6d6Wkgh9imU",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2023-08-02T17:30:04-07:00"
     }
   ]
 }

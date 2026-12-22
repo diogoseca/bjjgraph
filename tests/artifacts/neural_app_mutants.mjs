@@ -368,6 +368,18 @@ const controls = [
   ['winbar3-bar-back', 'winbar-retired.spec.ts', 'a roll, a number due.*\\(1440\\)',
     [['<div ref="{{ legendRef }}" class="ng-legendkey"', '<div class="ng-winbar" style="display:flex;gap:8px;"><span data-legend-win>Win</span><span>Lose</span></div><div ref="{{ legendRef }}" class="ng-legendkey"']],
     'a roll, a number due: there is no win bar'],
+  // ...and in the state v1.415.0 had dropped from the spec without naming it (WINBAR-F, v1.416.1): the card and the moves put away.
+  ['winbarf-bar-back-put-away', 'winbar-retired.spec.ts', 'its card and its moves put away.*\\(1440\\)',
+    [['<div ref="{{ legendRef }}" class="ng-legendkey"', '<div class="ng-winbar" style="display:flex;gap:8px;"><span data-legend-win>Win</span><span>Lose</span></div><div ref="{{ legendRef }}" class="ng-legendkey"']],
+    'a landing, its card and moves put away: there is no win bar'],
+  // WINBAR-F (the independent reader of PR #576, finding 1): the retired Feedback control's saved "off" read again, in its two shapes:
+  // the toast hidden while it is off (as the reader's `ng-reader-no-feedback` did until v1.253.0), and nothing said at all.
+  ['winbarf-feedback-hidden', 'land-layers.spec.ts', 'for the retired controls strands nobody',
+    [['a&&(a.style.opacity="1")}_evStepBelowControls', 'a&&(a.style.opacity="1",a.style.visibility=this.get("landFeedback",!0)?"":"hidden")}_evStepBelowControls']],
+    "the move's toast is on screen"],
+  ['winbarf-feedback-unsaid', 'land-layers.spec.ts', 'for the retired controls strands nobody',
+    [['i!==this._execution&&!this._replay)return;this._replay||(this._evExecution=i||null)', 'i!==this._execution&&!this._replay||!this.get("landFeedback",!0))return;this._replay||(this._evExecution=i||null)']],
+    "the move's toast is on screen"],
   // The Win % off every own move card (its slot dropped from the card's stats, as an Off study has it).
   ['winbar3-win-off-cards', 'winbar-retired.spec.ts', 'a roll, a number due.*\\(1440\\)',
     [['+(this._studyRoll?"":e("Win",t.value,"data-choice-win",t.stale))', '+""']],
@@ -388,6 +400,12 @@ const controls = [
   ['winbar3-normal-view-unpublished', 'opponent-off.spec.ts', 'OFF5: Normal control: at the moment Off shows no Win %.*1440x900',
     [['_publishWinView(t){let e=t&&t.root', '_publishWinView(t){if(!this._studyRoll){this._winView=null;return}let e=t&&t.root']],
     'the state gets its Win %'],
+  // WINBAR-F (finding 6): a study that asks for the solve and publishes the state's number when it returns, seconds after the landing.
+  // The spec's old read, once and 200 ms after landing, let it survive.
+  ['winbarf-off-publishes-late', 'opponent-off.spec.ts', 'at 1440x900: Off: every move lands',
+    [['if(this._studyRoll){this.paintChoiceValues();return}this._ensureGameValues()', 'this._ensureGameValues()'],
+      ['every(r=>r.opt.threat||["ready","bounded"].includes(this.choiceValueView(r.opt).status))', 'every(r=>this._studyRoll||r.opt.threat||["ready","bounded"].includes(this.choiceValueView(r.opt).status))']],
+    "the state's own Win % is blank"],
   // esc-leaves-roll's R2, retargeted: `_bareMap` without the line that blanks the left roll's Win % (the bar's line until WINBAR3).
   ['winbar3-baremap-keeps-view', 'esc-leaves-roll.spec.ts', '1440x900 Esc at your turn, its Win % worked out',
     [['this.holdChallengeReward?.(),this._publishWinView(null),this._combo=0', 'this.holdChallengeReward?.(),this._combo=0']],
@@ -404,6 +422,14 @@ const controls = [
   // subtraction, no `_within`, so no deadline wakes the sleeping map when they end.
   ['map-sleeps-mk-key-no-deadline', 'map-sleeps.spec.ts', "the legend's key goes 3 s after its first frame",
     [['let o=!this._within(this._legendAt,3);', 'let o=!(this.now-this._legendAt<3);']], 'the key is gone 3 s after its first frame, on a map asleep when they end'],
+  // WINBAR-F (finding 2): a map that wakes itself for ever, slowly. By a deadline of its own 2 s on, asked for by every frame: no
+  // window opens on it, red at the long window's opening. And by a plain timer every 4.5 s, which no deadline shows: red inside it.
+  ['map-sleeps-self-waker-2s', 'map-sleeps.spec.ts', 'asleep at rest, and the sleeping map is the map',
+    [['this.now<(this._cssT||0)&&this._live("css");', 'this.now<(this._cssT||0)&&this._live("css"),this._due(this.now+2);']],
+    'with no wake of its own inside the next 5000 ms'],
+  ['map-sleeps-self-waker-timer', 'map-sleeps.spec.ts', 'asleep at rest, and the sleeping map is the map',
+    [['this._calm=0,this._zz=this.lastT,this.requestFrame("boot")', 'this._calm=0,this._zz=this.lastT,setInterval(()=>this.requestFrame("timer"),4500),this.requestFrame("boot")']],
+    'a frame was drawn at rest'],
   // map-sleeps' M10 (no timer for any deadline), killed at `barRests` until WINBAR3 (the bar's fade was a deadline too); re-run
   // with that wait gone, at the label's own deadline.
   ['winbar3-m10-no-deadline-timer', 'map-sleeps.spec.ts', "due: the pointer's label goes half a second",

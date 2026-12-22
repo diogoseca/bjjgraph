@@ -51,7 +51,8 @@ description: "Master the frame and escape from mounted triangle in BJJ. Essentia
       "thumbnailUrl": "https://i.ytimg.com/vi/a6SPEOcuNzs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/a6SPEOcuNzs",
       "url": "https://www.youtube.com/watch?v=a6SPEOcuNzs",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2021-11-18T07:46:44-08:00"
     }
   ]
 }

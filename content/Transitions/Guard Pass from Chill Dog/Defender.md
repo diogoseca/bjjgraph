@@ -165,7 +165,8 @@ description: "Guard Pass from Chill Dog (defender): Keep the opposing hand on th
       "thumbnailUrl": "https://i.ytimg.com/vi/hP7EmS47l0E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hP7EmS47l0E",
       "url": "https://www.youtube.com/watch?v=hP7EmS47l0E",
-      "duration": "PT116S"
+      "duration": "PT116S",
+      "uploadDate": "2019-10-05T04:35:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Guard Pass from Chill Dog (defender): Keep the opposing hand on th
       "thumbnailUrl": "https://i.ytimg.com/vi/wzmVwFDmx8I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wzmVwFDmx8I",
       "url": "https://www.youtube.com/watch?v=wzmVwFDmx8I",
-      "duration": "PT174S"
+      "duration": "PT174S",
+      "uploadDate": "2016-05-18T11:30:18-07:00"
     }
   ]
 }

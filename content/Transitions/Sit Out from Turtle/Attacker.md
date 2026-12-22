@@ -197,7 +197,8 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/d312j3n9fIw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d312j3n9fIw",
       "url": "https://www.youtube.com/watch?v=d312j3n9fIw",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2020-12-26T05:36:09-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/7biwctrcRck/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7biwctrcRck",
       "url": "https://www.youtube.com/watch?v=7biwctrcRck",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2020-03-21T18:31:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -217,7 +219,8 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/_OPv4LuzgW0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_OPv4LuzgW0",
       "url": "https://www.youtube.com/watch?v=_OPv4LuzgW0",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2023-01-26T22:28:37-08:00"
     }
   ]
 }

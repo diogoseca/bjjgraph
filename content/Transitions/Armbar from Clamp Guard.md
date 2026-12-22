@@ -51,7 +51,8 @@ description: "Master the armbar from clamp guard in BJJ. Complete guide to conve
       "thumbnailUrl": "https://i.ytimg.com/vi/CerSOcBWsKM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CerSOcBWsKM",
       "url": "https://www.youtube.com/watch?v=CerSOcBWsKM",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2021-12-30T18:15:31-08:00"
     }
   ]
 }

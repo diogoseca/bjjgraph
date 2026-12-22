@@ -191,7 +191,8 @@ description: "Master outside heel hook attacking technique from Honey Hole. Grip
       "thumbnailUrl": "https://i.ytimg.com/vi/7ZrKaOZhGnU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7ZrKaOZhGnU",
       "url": "https://www.youtube.com/watch?v=7ZrKaOZhGnU",
-      "duration": "PT170S"
+      "duration": "PT170S",
+      "uploadDate": "2020-05-05T16:00:04-07:00"
     }
   ]
 }

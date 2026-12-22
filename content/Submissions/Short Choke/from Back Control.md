@@ -51,7 +51,8 @@ description: "Master the Short Choke from Back Control in BJJ. Learn cross-colla
       "thumbnailUrl": "https://i.ytimg.com/vi/EJaBa7Q3qVI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EJaBa7Q3qVI?start=21",
       "url": "https://www.youtube.com/watch?v=EJaBa7Q3qVI",
-      "duration": "PT187S"
+      "duration": "PT187S",
+      "uploadDate": "2021-11-08T22:58:10-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Short Choke from Back Control in BJJ. Learn cross-colla
       "thumbnailUrl": "https://i.ytimg.com/vi/qkqvg7SEwzc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qkqvg7SEwzc",
       "url": "https://www.youtube.com/watch?v=qkqvg7SEwzc",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2020-04-07T15:31:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Short Choke from Back Control in BJJ. Learn cross-colla
       "thumbnailUrl": "https://i.ytimg.com/vi/poQVy53KJ_A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/poQVy53KJ_A?start=33",
       "url": "https://www.youtube.com/watch?v=poQVy53KJ_A",
-      "duration": "PT249S"
+      "duration": "PT249S",
+      "uploadDate": "2019-06-06T17:24:54-07:00"
     }
   ]
 }

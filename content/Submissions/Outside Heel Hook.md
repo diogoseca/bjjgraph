@@ -51,7 +51,8 @@ description: "Master Outside Heel Hook in BJJ. Safety guide covering proper appl
       "thumbnailUrl": "https://i.ytimg.com/vi/UuluKZKDt8w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UuluKZKDt8w",
       "url": "https://www.youtube.com/watch?v=UuluKZKDt8w",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2022-06-17T13:17:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Outside Heel Hook in BJJ. Safety guide covering proper appl
       "thumbnailUrl": "https://i.ytimg.com/vi/5RyU5LDc3C4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5RyU5LDc3C4",
       "url": "https://www.youtube.com/watch?v=5RyU5LDc3C4",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2019-11-25T09:02:24-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master Outside Heel Hook in BJJ. Safety guide covering proper appl
       "thumbnailUrl": "https://i.ytimg.com/vi/sIYeSMSkqeE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sIYeSMSkqeE",
       "url": "https://www.youtube.com/watch?v=sIYeSMSkqeE",
-      "duration": "PT18S"
+      "duration": "PT18S",
+      "uploadDate": "2021-05-31T13:34:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master Outside Heel Hook in BJJ. Safety guide covering proper appl
       "thumbnailUrl": "https://i.ytimg.com/vi/7I0Lj1aSon4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7I0Lj1aSon4",
       "url": "https://www.youtube.com/watch?v=7I0Lj1aSon4",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2021-08-15T19:35:51-07:00"
     }
   ]
 }

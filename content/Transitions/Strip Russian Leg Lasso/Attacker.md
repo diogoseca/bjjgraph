@@ -191,7 +191,8 @@ description: "Master the attacker perspective for Strip Russian Leg Lasso. Compl
       "thumbnailUrl": "https://i.ytimg.com/vi/kNpws9uAY8o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNpws9uAY8o?start=40",
       "url": "https://www.youtube.com/watch?v=kNpws9uAY8o",
-      "duration": "PT383S"
+      "duration": "PT383S",
+      "uploadDate": "2020-08-23T00:24:21-07:00"
     }
   ]
 }

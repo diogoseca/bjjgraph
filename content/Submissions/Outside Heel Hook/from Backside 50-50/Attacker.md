@@ -197,7 +197,8 @@ description: "Execute the Outside Heel Hook from Backside 50-50 with systematic 
       "thumbnailUrl": "https://i.ytimg.com/vi/tLcHN042w48/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tLcHN042w48",
       "url": "https://www.youtube.com/watch?v=tLcHN042w48",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2022-04-03T17:59:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the Outside Heel Hook from Backside 50-50 with systematic 
       "thumbnailUrl": "https://i.ytimg.com/vi/7I0Lj1aSon4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7I0Lj1aSon4",
       "url": "https://www.youtube.com/watch?v=7I0Lj1aSon4",
-      "duration": "PT46S"
+      "duration": "PT46S",
+      "uploadDate": "2021-08-15T19:35:51-07:00"
     }
   ]
 }

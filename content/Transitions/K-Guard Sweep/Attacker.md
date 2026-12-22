@@ -191,7 +191,8 @@ description: "Master executing the K-Guard Sweep in BJJ. Step-by-step guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/iOGMjvl0x-o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iOGMjvl0x-o",
       "url": "https://www.youtube.com/watch?v=iOGMjvl0x-o",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2026-03-24T07:53:46-07:00"
     }
   ]
 }

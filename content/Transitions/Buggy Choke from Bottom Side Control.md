@@ -52,7 +52,8 @@ description: "Set the Buggy Choke from under side control. Frame the near arm, t
       "thumbnailUrl": "https://i.ytimg.com/vi/5r1WjjuO5xM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5r1WjjuO5xM",
       "url": "https://www.youtube.com/watch?v=5r1WjjuO5xM",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2023-03-17T14:00:03-07:00"
     }
   ]
 }

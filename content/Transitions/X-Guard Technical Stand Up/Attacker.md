@@ -191,7 +191,8 @@ description: "Learn to execute the X-Guard Technical Stand Up with step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/zfKTZUtT7ec/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zfKTZUtT7ec",
       "url": "https://www.youtube.com/watch?v=zfKTZUtT7ec",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-03-18T09:00:38-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to counter the Rolling Kimura Escape in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/cOLgB0evgoo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cOLgB0evgoo",
       "url": "https://www.youtube.com/watch?v=cOLgB0evgoo",
-      "duration": "PT532S"
+      "duration": "PT532S",
+      "uploadDate": "2025-03-04T15:36:36-08:00"
     }
   ]
 }

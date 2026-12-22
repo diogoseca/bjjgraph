@@ -140,7 +140,8 @@ description: "Dead Orchard Control top perspective: Treat a high leg triangle co
       "thumbnailUrl": "https://i.ytimg.com/vi/XoiB1D2WJwE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XoiB1D2WJwE",
       "url": "https://www.youtube.com/watch?v=XoiB1D2WJwE",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2015-01-08T15:43:48-08:00"
     },
     {
       "@type": "VideoObject",
@@ -150,7 +151,8 @@ description: "Dead Orchard Control top perspective: Treat a high leg triangle co
       "thumbnailUrl": "https://i.ytimg.com/vi/i9rAyo8tRZw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i9rAyo8tRZw",
       "url": "https://www.youtube.com/watch?v=i9rAyo8tRZw",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2019-07-18T17:02:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -160,7 +162,8 @@ description: "Dead Orchard Control top perspective: Treat a high leg triangle co
       "thumbnailUrl": "https://i.ytimg.com/vi/6UwoAQt6u6o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6UwoAQt6u6o",
       "url": "https://www.youtube.com/watch?v=6UwoAQt6u6o",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2019-08-08T02:26:34-07:00"
     }
   ]
 }

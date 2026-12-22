@@ -157,7 +157,8 @@ description: "Complete defensive guide for retaining Double Sleeve Guard against
       "thumbnailUrl": "https://i.ytimg.com/vi/7oc84ycyXM8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7oc84ycyXM8",
       "url": "https://www.youtube.com/watch?v=7oc84ycyXM8",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-12-22T11:39:16-08:00"
     }
   ]
 }

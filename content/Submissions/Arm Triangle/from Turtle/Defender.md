@@ -173,7 +173,8 @@ description: "Learn to defend and escape the arm triangle choke from turtle. Rec
       "thumbnailUrl": "https://i.ytimg.com/vi/Fx6qjR6a_xE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fx6qjR6a_xE",
       "url": "https://www.youtube.com/watch?v=Fx6qjR6a_xE",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2021-06-03T08:00:05-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
       "thumbnailUrl": "https://i.ytimg.com/vi/LyJhcKUYa4Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LyJhcKUYa4Y?start=63",
       "url": "https://www.youtube.com/watch?v=LyJhcKUYa4Y",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2015-12-14T02:58:43-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
       "thumbnailUrl": "https://i.ytimg.com/vi/2M_6VytUaus/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2M_6VytUaus",
       "url": "https://www.youtube.com/watch?v=2M_6VytUaus",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2021-03-09T19:43:15-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
       "thumbnailUrl": "https://i.ytimg.com/vi/fvp5_BVEtLg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fvp5_BVEtLg",
       "url": "https://www.youtube.com/watch?v=fvp5_BVEtLg",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2017-12-05T19:00:56-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Saddle Entry from Outside Ashi in BJJ. Advanced counter
       "thumbnailUrl": "https://i.ytimg.com/vi/Cu3cDBeOxsg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cu3cDBeOxsg",
       "url": "https://www.youtube.com/watch?v=Cu3cDBeOxsg",
-      "duration": "PT353S"
+      "duration": "PT353S",
+      "uploadDate": "2019-07-10T13:34:45-07:00"
     }
   ]
 }

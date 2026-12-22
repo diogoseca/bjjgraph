@@ -51,7 +51,8 @@ description: "Master the Turtle to Back Control transition in BJJ. Essential bac
       "thumbnailUrl": "https://i.ytimg.com/vi/gvFU2sS3fLE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gvFU2sS3fLE",
       "url": "https://www.youtube.com/watch?v=gvFU2sS3fLE",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2017-05-14T10:13:05-07:00"
     }
   ]
 }

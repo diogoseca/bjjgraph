@@ -158,7 +158,8 @@ description: "Defend against S Mount attacks in BJJ. Critical escape techniques,
       "thumbnailUrl": "https://i.ytimg.com/vi/WKqvJLpq7nc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WKqvJLpq7nc",
       "url": "https://www.youtube.com/watch?v=WKqvJLpq7nc",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2015-04-10T10:17:58-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the far side armbar from knee on belly in BJJ. Complete gui
       "thumbnailUrl": "https://i.ytimg.com/vi/uYYJp7SaT4E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uYYJp7SaT4E?start=12",
       "url": "https://www.youtube.com/watch?v=uYYJp7SaT4E",
-      "duration": "PT191S"
+      "duration": "PT191S",
+      "uploadDate": "2023-03-05T15:26:05-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the far side armbar from knee on belly in BJJ. Complete gui
       "thumbnailUrl": "https://i.ytimg.com/vi/OXMOkdBo1Ao/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OXMOkdBo1Ao",
       "url": "https://www.youtube.com/watch?v=OXMOkdBo1Ao",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2010-12-15T12:58:10-08:00"
     }
   ]
 }

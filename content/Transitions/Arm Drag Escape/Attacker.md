@@ -191,7 +191,8 @@ description: "How to execute Arm Drag Escape in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/VBeLYRHEhVM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VBeLYRHEhVM?start=75",
       "url": "https://www.youtube.com/watch?v=VBeLYRHEhVM",
-      "duration": "PT356S"
+      "duration": "PT356S",
+      "uploadDate": "2023-04-26T13:10:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Arm Drag Escape in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/muHh8bDzdSw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/muHh8bDzdSw",
       "url": "https://www.youtube.com/watch?v=muHh8bDzdSw",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-04-25T06:19:46-07:00"
     }
   ]
 }

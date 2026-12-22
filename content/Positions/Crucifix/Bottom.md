@@ -170,7 +170,8 @@ description: "Master defensive strategies from Crucifix Bottom in BJJ. Complete 
       "thumbnailUrl": "https://i.ytimg.com/vi/Wrg5Tx-88yM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wrg5Tx-88yM",
       "url": "https://www.youtube.com/watch?v=Wrg5Tx-88yM",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2021-10-10T04:30:12-07:00"
     }
   ]
 }

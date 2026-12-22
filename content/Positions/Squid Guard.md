@@ -51,7 +51,8 @@ description: "Master Squid Guard in BJJ. Strategic guide covering asymmetrical c
       "thumbnailUrl": "https://i.ytimg.com/vi/zmy16f69rb4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zmy16f69rb4",
       "url": "https://www.youtube.com/watch?v=zmy16f69rb4",
-      "duration": "PT608S"
+      "duration": "PT608S",
+      "uploadDate": "2023-01-20T09:15:03-08:00"
     }
   ]
 }

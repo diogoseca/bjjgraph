@@ -51,7 +51,8 @@ description: "Master the Single Leg Takedown in BJJ. Complete guide covering ent
       "thumbnailUrl": "https://i.ytimg.com/vi/WDtgYMYppHE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WDtgYMYppHE",
       "url": "https://www.youtube.com/watch?v=WDtgYMYppHE",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2021-12-28T21:06:49-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Single Leg Takedown in BJJ. Complete guide covering ent
       "thumbnailUrl": "https://i.ytimg.com/vi/YBG9LkoAMoo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YBG9LkoAMoo",
       "url": "https://www.youtube.com/watch?v=YBG9LkoAMoo",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2016-10-07T22:18:01-07:00"
     }
   ]
 }

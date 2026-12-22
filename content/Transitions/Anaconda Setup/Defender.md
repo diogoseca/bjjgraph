@@ -173,7 +173,8 @@ description: "How to defend against Anaconda Setup in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/s94GexEkoQ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s94GexEkoQ0",
       "url": "https://www.youtube.com/watch?v=s94GexEkoQ0",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2019-07-18T07:15:57-07:00"
     }
   ]
 }

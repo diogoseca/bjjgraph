@@ -165,7 +165,8 @@ description: "How to defend against Pressure Pass in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/_XovOvE_Bwg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_XovOvE_Bwg",
       "url": "https://www.youtube.com/watch?v=_XovOvE_Bwg",
-      "duration": "PT433S"
+      "duration": "PT433S",
+      "uploadDate": "2019-08-27T08:23:50-07:00"
     }
   ]
 }

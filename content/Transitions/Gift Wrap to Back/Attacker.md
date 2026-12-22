@@ -185,7 +185,8 @@ description: "How to execute Gift Wrap to Back in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/yVW9SqCTIyU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yVW9SqCTIyU?start=30",
       "url": "https://www.youtube.com/watch?v=yVW9SqCTIyU",
-      "duration": "PT345S"
+      "duration": "PT345S",
+      "uploadDate": "2023-01-10T08:07:20-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Gift Wrap to Back in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/UIWX13Sx-zw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UIWX13Sx-zw",
       "url": "https://www.youtube.com/watch?v=UIWX13Sx-zw",
-      "duration": "PT224S"
+      "duration": "PT224S",
+      "uploadDate": "2021-01-07T09:20:28-08:00"
     }
   ]
 }

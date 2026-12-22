@@ -185,7 +185,8 @@ description: "Learn to attack the kneebar from Inside Sankaku. Step-by-step exec
       "thumbnailUrl": "https://i.ytimg.com/vi/fig6JjjU-bE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fig6JjjU-bE",
       "url": "https://www.youtube.com/watch?v=fig6JjjU-bE",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2022-04-01T12:53:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Learn to attack the kneebar from Inside Sankaku. Step-by-step exec
       "thumbnailUrl": "https://i.ytimg.com/vi/H7nUDNYPavw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/H7nUDNYPavw",
       "url": "https://www.youtube.com/watch?v=H7nUDNYPavw",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2022-01-01T16:25:09-08:00"
     }
   ]
 }

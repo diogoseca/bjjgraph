@@ -51,7 +51,8 @@ description: "Learn the Single Leg to Back Take in BJJ. Convert a defended singl
       "thumbnailUrl": "https://i.ytimg.com/vi/FsJlz-J_h9w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FsJlz-J_h9w",
       "url": "https://www.youtube.com/watch?v=FsJlz-J_h9w",
-      "duration": "PT46S"
+      "duration": "PT46S",
+      "uploadDate": "2023-03-29T10:26:48-07:00"
     }
   ]
 }

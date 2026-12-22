@@ -51,7 +51,8 @@ description: "Master the transition from Side Control to Shoulder of Justice in 
       "thumbnailUrl": "https://i.ytimg.com/vi/PjFg8gFVPpQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PjFg8gFVPpQ",
       "url": "https://www.youtube.com/watch?v=PjFg8gFVPpQ",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2022-06-15T08:01:48-07:00"
     }
   ]
 }

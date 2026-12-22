@@ -165,7 +165,8 @@ description: "Defend and counter the Sweep from Matrix in BJJ. Learn recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/QCEdvqfWZMI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QCEdvqfWZMI",
       "url": "https://www.youtube.com/watch?v=QCEdvqfWZMI",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2023-07-20T06:59:23-07:00"
     }
   ]
 }

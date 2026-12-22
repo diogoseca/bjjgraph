@@ -171,7 +171,8 @@ description: "Master closed guard bottom with offensive sweeps, submissions, and
       "thumbnailUrl": "https://i.ytimg.com/vi/Z_FBT8ZDSmo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z_FBT8ZDSmo",
       "url": "https://www.youtube.com/watch?v=Z_FBT8ZDSmo",
-      "duration": "PT497S"
+      "duration": "PT497S",
+      "uploadDate": "2022-01-03T08:45:29-08:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master closed guard bottom with offensive sweeps, submissions, and
       "thumbnailUrl": "https://i.ytimg.com/vi/ZKsfnBbBdjk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZKsfnBbBdjk",
       "url": "https://www.youtube.com/watch?v=ZKsfnBbBdjk",
-      "duration": "PT438S"
+      "duration": "PT438S",
+      "uploadDate": "2021-03-15T09:28:53-07:00"
     }
   ]
 }

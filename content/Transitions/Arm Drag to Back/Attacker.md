@@ -191,7 +191,8 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/Z8d4Kc2jeos/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z8d4Kc2jeos?start=9",
       "url": "https://www.youtube.com/watch?v=Z8d4Kc2jeos",
-      "duration": "PT308S"
+      "duration": "PT308S",
+      "uploadDate": "2023-02-07T09:03:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/MFed9IE8afA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MFed9IE8afA",
       "url": "https://www.youtube.com/watch?v=MFed9IE8afA",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2020-03-06T10:34:22-08:00"
     }
   ]
 }

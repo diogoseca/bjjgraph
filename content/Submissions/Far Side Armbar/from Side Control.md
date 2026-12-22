@@ -51,7 +51,8 @@ description: "Master Far Side Armbar from top positions. Complete guide with saf
       "thumbnailUrl": "https://i.ytimg.com/vi/XxdFHCKd568/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XxdFHCKd568",
       "url": "https://www.youtube.com/watch?v=XxdFHCKd568",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2021-12-22T11:47:41-08:00"
     }
   ]
 }

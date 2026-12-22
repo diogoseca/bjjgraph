@@ -51,7 +51,8 @@ description: "Master leg drag to north-south transition in BJJ. Consolidate cont
       "thumbnailUrl": "https://i.ytimg.com/vi/AwwJ1HI7D20/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AwwJ1HI7D20",
       "url": "https://www.youtube.com/watch?v=AwwJ1HI7D20",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2017-12-13T00:00:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master leg drag to north-south transition in BJJ. Consolidate cont
       "thumbnailUrl": "https://i.ytimg.com/vi/yCIUXFyowFs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yCIUXFyowFs?start=40",
       "url": "https://www.youtube.com/watch?v=yCIUXFyowFs",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2024-07-04T04:35:14-07:00"
     }
   ]
 }

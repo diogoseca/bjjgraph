@@ -165,7 +165,8 @@ description: "Defend the arm triangle from high mount. Recognize the setup, prev
       "thumbnailUrl": "https://i.ytimg.com/vi/CmXniIPFMhU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CmXniIPFMhU",
       "url": "https://www.youtube.com/watch?v=CmXniIPFMhU",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2020-09-25T08:05:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the arm triangle from high mount. Recognize the setup, prev
       "thumbnailUrl": "https://i.ytimg.com/vi/Fx6qjR6a_xE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fx6qjR6a_xE?start=26",
       "url": "https://www.youtube.com/watch?v=Fx6qjR6a_xE",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2021-06-03T08:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend the arm triangle from high mount. Recognize the setup, prev
       "thumbnailUrl": "https://i.ytimg.com/vi/N7SC93aEOIA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N7SC93aEOIA",
       "url": "https://www.youtube.com/watch?v=N7SC93aEOIA",
-      "duration": "PT174S"
+      "duration": "PT174S",
+      "uploadDate": "2021-04-29T08:46:07-07:00"
     }
   ]
 }

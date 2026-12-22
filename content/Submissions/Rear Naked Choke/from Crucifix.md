@@ -51,7 +51,8 @@ description: "Master the Rear Naked Choke from Crucifix position in BJJ. High-pe
       "thumbnailUrl": "https://i.ytimg.com/vi/amVyOvT2yJs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/amVyOvT2yJs",
       "url": "https://www.youtube.com/watch?v=amVyOvT2yJs",
-      "duration": "PT14S"
+      "duration": "PT14S",
+      "uploadDate": "2022-01-30T16:09:38-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Rear Naked Choke from Crucifix position in BJJ. High-pe
       "thumbnailUrl": "https://i.ytimg.com/vi/3t6j9HT6Mr8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3t6j9HT6Mr8",
       "url": "https://www.youtube.com/watch?v=3t6j9HT6Mr8",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2019-12-10T12:26:31-08:00"
     }
   ]
 }

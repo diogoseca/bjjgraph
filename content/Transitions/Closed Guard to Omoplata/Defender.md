@@ -165,7 +165,8 @@ description: "How to defend against Closed Guard to Omoplata in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/_2dhd21ffbc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_2dhd21ffbc",
       "url": "https://www.youtube.com/watch?v=_2dhd21ffbc",
-      "duration": "PT7S"
+      "duration": "PT7S",
+      "uploadDate": "2016-06-05T15:32:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Closed Guard to Omoplata in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/ocIHY3jBYIQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ocIHY3jBYIQ",
       "url": "https://www.youtube.com/watch?v=ocIHY3jBYIQ",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-26T17:17:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Closed Guard to Omoplata in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/jKdERMTQqPY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jKdERMTQqPY",
       "url": "https://www.youtube.com/watch?v=jKdERMTQqPY",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2023-07-26T20:39:53-07:00"
     }
   ]
 }

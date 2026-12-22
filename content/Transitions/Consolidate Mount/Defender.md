@@ -165,7 +165,8 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/9252EvCT0q4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9252EvCT0q4",
       "url": "https://www.youtube.com/watch?v=9252EvCT0q4",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2022-09-28T08:00:04-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/QHuh7h0VDOM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QHuh7h0VDOM",
       "url": "https://www.youtube.com/watch?v=QHuh7h0VDOM",
-      "duration": "PT134S"
+      "duration": "PT134S",
+      "uploadDate": "2019-10-22T09:21:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/boWprABmeaU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/boWprABmeaU",
       "url": "https://www.youtube.com/watch?v=boWprABmeaU",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2022-03-16T14:07:49-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
       "thumbnailUrl": "https://i.ytimg.com/vi/4yc0Swz_El0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4yc0Swz_El0",
       "url": "https://www.youtube.com/watch?v=4yc0Swz_El0",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2022-10-25T10:37:42-07:00"
     }
   ]
 }

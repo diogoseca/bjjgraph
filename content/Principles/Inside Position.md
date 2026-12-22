@@ -157,7 +157,8 @@ description: "Use underhooks, inside ties, knees, and feet to occupy useful spac
       "description": "Inside Position film study: Inside-tie control into a double leg.",
       "thumbnailUrl": "https://i.ytimg.com/vi/PRvfJSP_MdI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PRvfJSP_MdI",
-      "url": "https://www.youtube.com/watch?v=PRvfJSP_MdI"
+      "url": "https://www.youtube.com/watch?v=PRvfJSP_MdI",
+      "uploadDate": "2026-08-29T14:30:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Use underhooks, inside ties, knees, and feet to occupy useful spac
       "thumbnailUrl": "https://i.ytimg.com/vi/my3fvg5RDJ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/my3fvg5RDJ0",
       "url": "https://www.youtube.com/watch?v=my3fvg5RDJ0",
-      "duration": "PT737S"
+      "duration": "PT737S",
+      "uploadDate": "2020-11-03T11:00:15-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Use underhooks, inside ties, knees, and feet to occupy useful spac
       "thumbnailUrl": "https://i.ytimg.com/vi/peYJDb7LZMM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/peYJDb7LZMM",
       "url": "https://www.youtube.com/watch?v=peYJDb7LZMM",
-      "duration": "PT499S"
+      "duration": "PT499S",
+      "uploadDate": "2023-05-01T12:11:29-07:00"
     }
   ]
 }

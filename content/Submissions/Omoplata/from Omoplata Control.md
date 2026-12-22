@@ -51,7 +51,8 @@ description: "Master the omoplata finish from omoplata control position. Complet
       "thumbnailUrl": "https://i.ytimg.com/vi/oQAP8nARiHU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oQAP8nARiHU",
       "url": "https://www.youtube.com/watch?v=oQAP8nARiHU",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2021-02-14T15:32:28-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the omoplata finish from omoplata control position. Complet
       "thumbnailUrl": "https://i.ytimg.com/vi/HCuRfqaM0tM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HCuRfqaM0tM",
       "url": "https://www.youtube.com/watch?v=HCuRfqaM0tM",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2021-09-05T02:30:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the omoplata finish from omoplata control position. Complet
       "thumbnailUrl": "https://i.ytimg.com/vi/w3_FCkkNQxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/w3_FCkkNQxU",
       "url": "https://www.youtube.com/watch?v=w3_FCkkNQxU",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2020-05-07T10:08:01-07:00"
     }
   ]
 }

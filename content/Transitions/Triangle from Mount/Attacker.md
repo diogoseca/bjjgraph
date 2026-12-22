@@ -197,7 +197,8 @@ description: "How to execute Triangle from Mount in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/FPpTdENZrcE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FPpTdENZrcE?start=89",
       "url": "https://www.youtube.com/watch?v=FPpTdENZrcE",
-      "duration": "PT187S"
+      "duration": "PT187S",
+      "uploadDate": "2026-02-21T23:09:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute Triangle from Mount in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/9m9VA9StG4w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9m9VA9StG4w",
       "url": "https://www.youtube.com/watch?v=9m9VA9StG4w",
-      "duration": "PT275S"
+      "duration": "PT275S",
+      "uploadDate": "2018-01-10T00:28:03-08:00"
     }
   ]
 }

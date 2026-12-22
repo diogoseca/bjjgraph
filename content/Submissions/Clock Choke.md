@@ -51,7 +51,8 @@ description: "Master the Clock Choke in BJJ. Gi-based blood choke from turtle us
       "thumbnailUrl": "https://i.ytimg.com/vi/Yc4zm2EWi4g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Yc4zm2EWi4g",
       "url": "https://www.youtube.com/watch?v=Yc4zm2EWi4g",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2018-12-14T10:38:09-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Clock Choke in BJJ. Gi-based blood choke from turtle us
       "thumbnailUrl": "https://i.ytimg.com/vi/rjP4GvxTO6s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rjP4GvxTO6s",
       "url": "https://www.youtube.com/watch?v=rjP4GvxTO6s",
-      "duration": "PT166S"
+      "duration": "PT166S",
+      "uploadDate": "2017-12-17T21:00:54-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Clock Choke in BJJ. Gi-based blood choke from turtle us
       "thumbnailUrl": "https://i.ytimg.com/vi/rJ1YYOBoXMg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rJ1YYOBoXMg",
       "url": "https://www.youtube.com/watch?v=rJ1YYOBoXMg",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2017-01-11T17:45:45-08:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Clock Choke in BJJ. Gi-based blood choke from turtle us
       "thumbnailUrl": "https://i.ytimg.com/vi/grDZ5vo84bg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/grDZ5vo84bg",
       "url": "https://www.youtube.com/watch?v=grDZ5vo84bg",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2020-09-10T11:31:49-07:00"
     }
   ]
 }

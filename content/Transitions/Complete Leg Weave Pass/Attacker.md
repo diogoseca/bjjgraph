@@ -185,7 +185,8 @@ description: "Complete Leg Weave Pass (attacker): Thread the arm through the ava
       "thumbnailUrl": "https://i.ytimg.com/vi/fufsU0Cmsn8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fufsU0Cmsn8?start=67",
       "url": "https://www.youtube.com/watch?v=fufsU0Cmsn8",
-      "duration": "PT242S"
+      "duration": "PT242S",
+      "uploadDate": "2023-08-29T06:00:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Complete Leg Weave Pass (attacker): Thread the arm through the ava
       "thumbnailUrl": "https://i.ytimg.com/vi/CkE-XEU26nc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CkE-XEU26nc",
       "url": "https://www.youtube.com/watch?v=CkE-XEU26nc",
-      "duration": "PT90S"
+      "duration": "PT90S",
+      "uploadDate": "2023-01-10T19:49:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Complete Leg Weave Pass (attacker): Thread the arm through the ava
       "thumbnailUrl": "https://i.ytimg.com/vi/4LIBFmas-oE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4LIBFmas-oE",
       "url": "https://www.youtube.com/watch?v=4LIBFmas-oE",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2023-03-28T09:50:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -215,7 +218,8 @@ description: "Complete Leg Weave Pass (attacker): Thread the arm through the ava
       "thumbnailUrl": "https://i.ytimg.com/vi/Cs9xSx57Rpg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cs9xSx57Rpg",
       "url": "https://www.youtube.com/watch?v=Cs9xSx57Rpg",
-      "duration": "PT176S"
+      "duration": "PT176S",
+      "uploadDate": "2023-10-07T09:00:06-07:00"
     }
   ]
 }

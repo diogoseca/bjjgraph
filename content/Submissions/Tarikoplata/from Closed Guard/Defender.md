@@ -151,7 +151,8 @@ description: "How to defend against Tarikoplata in BJJ. Recognition, escape path
       "thumbnailUrl": "https://i.ytimg.com/vi/3TIKkks6Uu4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3TIKkks6Uu4",
       "url": "https://www.youtube.com/watch?v=3TIKkks6Uu4",
-      "duration": "PT6902S"
+      "duration": "PT6902S",
+      "uploadDate": "2025-11-12T06:00:13-08:00"
     }
   ]
 }

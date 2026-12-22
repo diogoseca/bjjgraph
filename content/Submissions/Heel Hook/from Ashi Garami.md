@@ -51,7 +51,8 @@ description: "Master the heel hook from Ashi Garami with systematic grip mechani
       "thumbnailUrl": "https://i.ytimg.com/vi/pRqoNs4K7cI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pRqoNs4K7cI",
       "url": "https://www.youtube.com/watch?v=pRqoNs4K7cI",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2021-11-11T07:31:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the heel hook from Ashi Garami with systematic grip mechani
       "thumbnailUrl": "https://i.ytimg.com/vi/FfkVEt5YHbY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FfkVEt5YHbY",
       "url": "https://www.youtube.com/watch?v=FfkVEt5YHbY",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2023-10-22T06:48:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the heel hook from Ashi Garami with systematic grip mechani
       "thumbnailUrl": "https://i.ytimg.com/vi/m4sGDhukUmk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/m4sGDhukUmk",
       "url": "https://www.youtube.com/watch?v=m4sGDhukUmk",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2020-11-07T08:12:53-08:00"
     }
   ]
 }

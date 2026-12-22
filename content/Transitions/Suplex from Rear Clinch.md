@@ -51,7 +51,8 @@ description: "Master the Suplex from Rear Clinch in BJJ. High-impact takedown co
       "thumbnailUrl": "https://i.ytimg.com/vi/NojPtq5V7FI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NojPtq5V7FI?start=56",
       "url": "https://www.youtube.com/watch?v=NojPtq5V7FI",
-      "duration": "PT321S"
+      "duration": "PT321S",
+      "uploadDate": "2014-03-31T03:14:57-07:00"
     }
   ]
 }

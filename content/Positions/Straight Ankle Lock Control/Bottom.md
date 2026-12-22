@@ -170,7 +170,8 @@ description: "Master the attacking perspective of straight ankle lock control. C
       "thumbnailUrl": "https://i.ytimg.com/vi/9jaSEuYbq_4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9jaSEuYbq_4",
       "url": "https://www.youtube.com/watch?v=9jaSEuYbq_4",
-      "duration": "PT420S"
+      "duration": "PT420S",
+      "uploadDate": "2020-12-11T09:15:01-08:00"
     }
   ]
 }

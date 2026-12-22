@@ -191,7 +191,8 @@ description: "Complete guide to executing the Old School Sweep from half guard l
       "thumbnailUrl": "https://i.ytimg.com/vi/Jnc2siD9cak/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Jnc2siD9cak",
       "url": "https://www.youtube.com/watch?v=Jnc2siD9cak",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2016-06-05T17:29:24-07:00"
     }
   ]
 }

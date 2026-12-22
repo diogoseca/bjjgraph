@@ -51,7 +51,8 @@ description: "Master SLX to Ashi Garami in BJJ. Complete guide to transitioning 
       "thumbnailUrl": "https://i.ytimg.com/vi/fdGGvKijGtw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fdGGvKijGtw?start=92",
       "url": "https://www.youtube.com/watch?v=fdGGvKijGtw",
-      "duration": "PT272S"
+      "duration": "PT272S",
+      "uploadDate": "2019-08-16T05:40:44-07:00"
     }
   ]
 }

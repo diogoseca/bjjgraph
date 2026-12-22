@@ -165,7 +165,8 @@ description: "Defend the Bow and Arrow Choke from Truck. Recognition cues, colla
       "thumbnailUrl": "https://i.ytimg.com/vi/Iz0aesx6cKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Iz0aesx6cKk",
       "url": "https://www.youtube.com/watch?v=Iz0aesx6cKk",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2015-05-29T08:07:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the Bow and Arrow Choke from Truck. Recognition cues, colla
       "thumbnailUrl": "https://i.ytimg.com/vi/qmO8Jo22YDY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qmO8Jo22YDY",
       "url": "https://www.youtube.com/watch?v=qmO8Jo22YDY",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2010-01-26T11:01:45-08:00"
     }
   ]
 }

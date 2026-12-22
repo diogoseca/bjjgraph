@@ -185,7 +185,8 @@ description: "Crackhead Control Entry (attacker): Establish the first high leg a
       "thumbnailUrl": "https://i.ytimg.com/vi/_3pJ2tPI0gY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_3pJ2tPI0gY",
       "url": "https://www.youtube.com/watch?v=_3pJ2tPI0gY",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2016-04-05T11:16:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Crackhead Control Entry (attacker): Establish the first high leg a
       "thumbnailUrl": "https://i.ytimg.com/vi/rpsvedaYKUY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rpsvedaYKUY",
       "url": "https://www.youtube.com/watch?v=rpsvedaYKUY",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2012-04-15T08:32:12-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Crackhead Control Entry (attacker): Establish the first high leg a
       "thumbnailUrl": "https://i.ytimg.com/vi/WliTCjEDA-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WliTCjEDA-8",
       "url": "https://www.youtube.com/watch?v=WliTCjEDA-8",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2022-10-11T08:46:44-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Saddle Entry from Top in BJJ. Step-by-step leg entangle
       "thumbnailUrl": "https://i.ytimg.com/vi/P-rkPE4bjdE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P-rkPE4bjdE",
       "url": "https://www.youtube.com/watch?v=P-rkPE4bjdE",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2020-12-08T07:10:10-08:00"
     }
   ]
 }

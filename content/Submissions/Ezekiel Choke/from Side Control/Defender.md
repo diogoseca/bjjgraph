@@ -159,7 +159,8 @@ description: "Defend the Ezekiel Choke from side control bottom. Recognize cross
       "thumbnailUrl": "https://i.ytimg.com/vi/9J9JTB17-Sk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9J9JTB17-Sk?start=39",
       "url": "https://www.youtube.com/watch?v=9J9JTB17-Sk",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2018-01-15T15:26:16-08:00"
     }
   ]
 }

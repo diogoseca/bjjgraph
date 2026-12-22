@@ -191,7 +191,8 @@ description: "Learn to attack the omoplata from double sleeve guard. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/zwQypvk5OUs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zwQypvk5OUs",
       "url": "https://www.youtube.com/watch?v=zwQypvk5OUs",
-      "duration": "PT177S"
+      "duration": "PT177S",
+      "uploadDate": "2024-01-17T13:12:57-08:00"
     }
   ]
 }

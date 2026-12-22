@@ -173,7 +173,8 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/nli8iLuPFKA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nli8iLuPFKA?start=54",
       "url": "https://www.youtube.com/watch?v=nli8iLuPFKA",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2023-10-09T23:19:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to defend against the Armbar Finish in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     }
   ]
 }

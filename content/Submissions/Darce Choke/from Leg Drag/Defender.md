@@ -157,7 +157,8 @@ description: "Defend and escape the Darce choke from leg drag position. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/cmaIzjv3QG8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cmaIzjv3QG8",
       "url": "https://www.youtube.com/watch?v=cmaIzjv3QG8",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2016-10-14T03:05:48-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Heel Hook from Ushiro Ashi-Garami. Complete guide cover
       "thumbnailUrl": "https://i.ytimg.com/vi/h_SRARh0B6U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h_SRARh0B6U",
       "url": "https://www.youtube.com/watch?v=h_SRARh0B6U",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2021-01-14T21:07:07-08:00"
     }
   ]
 }

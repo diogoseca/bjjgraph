@@ -51,7 +51,8 @@ description: "Master Estima Lock foot submission with safety protocols, setup fr
       "thumbnailUrl": "https://i.ytimg.com/vi/_6BC8d5B5Hs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_6BC8d5B5Hs",
       "url": "https://www.youtube.com/watch?v=_6BC8d5B5Hs",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2023-01-14T22:55:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Estima Lock foot submission with safety protocols, setup fr
       "thumbnailUrl": "https://i.ytimg.com/vi/Ao0IatSHEi0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ao0IatSHEi0",
       "url": "https://www.youtube.com/watch?v=Ao0IatSHEi0",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2017-04-02T18:22:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master Estima Lock foot submission with safety protocols, setup fr
       "thumbnailUrl": "https://i.ytimg.com/vi/-RKlONkjanA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-RKlONkjanA",
       "url": "https://www.youtube.com/watch?v=-RKlONkjanA",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2015-09-13T18:30:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master Estima Lock foot submission with safety protocols, setup fr
       "thumbnailUrl": "https://i.ytimg.com/vi/Cj9M9qeS0WE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cj9M9qeS0WE",
       "url": "https://www.youtube.com/watch?v=Cj9M9qeS0WE",
-      "duration": "PT151S"
+      "duration": "PT151S",
+      "uploadDate": "2023-06-20T06:26:01-07:00"
     }
   ]
 }

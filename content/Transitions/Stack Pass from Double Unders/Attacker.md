@@ -191,7 +191,8 @@ description: "Learn to execute the Stack Pass from Double Unders in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/wBZrTpuXV50/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBZrTpuXV50?start=24",
       "url": "https://www.youtube.com/watch?v=wBZrTpuXV50",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2022-06-01T13:28:30-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Stack Pass from Double Unders in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/0qu9a0a3ozQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0qu9a0a3ozQ",
       "url": "https://www.youtube.com/watch?v=0qu9a0a3ozQ",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2018-02-26T13:55:23-08:00"
     }
   ]
 }

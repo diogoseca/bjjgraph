@@ -159,7 +159,8 @@ description: "How to defend against the kneebar from Backside 50-50 in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/wBRG0fY94fs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBRG0fY94fs",
       "url": "https://www.youtube.com/watch?v=wBRG0fY94fs",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2019-01-25T09:54:07-08:00"
     }
   ]
 }

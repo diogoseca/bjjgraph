@@ -165,7 +165,8 @@ description: "How to defend against Armbar from Guard in BJJ. Recognition, escap
       "thumbnailUrl": "https://i.ytimg.com/vi/vfKVCQ-tA9M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vfKVCQ-tA9M",
       "url": "https://www.youtube.com/watch?v=vfKVCQ-tA9M",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2022-05-11T12:22:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Armbar from Guard in BJJ. Recognition, escap
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     }
   ]
 }

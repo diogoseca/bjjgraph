@@ -51,7 +51,8 @@ description: "Master the Kimura from Kimura Trap in BJJ. Complete guide to finis
       "thumbnailUrl": "https://i.ytimg.com/vi/dgYwflmcxKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dgYwflmcxKk",
       "url": "https://www.youtube.com/watch?v=dgYwflmcxKk",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2020-03-01T09:00:07-08:00"
     }
   ]
 }

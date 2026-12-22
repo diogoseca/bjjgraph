@@ -52,7 +52,8 @@ description: "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering c
       "thumbnailUrl": "https://i.ytimg.com/vi/2M_6VytUaus/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2M_6VytUaus",
       "url": "https://www.youtube.com/watch?v=2M_6VytUaus",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2021-03-09T19:43:15-08:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering c
       "thumbnailUrl": "https://i.ytimg.com/vi/fvp5_BVEtLg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fvp5_BVEtLg",
       "url": "https://www.youtube.com/watch?v=fvp5_BVEtLg",
-      "duration": "PT83S"
+      "duration": "PT83S",
+      "uploadDate": "2017-12-05T19:00:56-08:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering c
       "thumbnailUrl": "https://i.ytimg.com/vi/jwArJKRlJ8o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jwArJKRlJ8o",
       "url": "https://www.youtube.com/watch?v=jwArJKRlJ8o",
-      "duration": "PT211S"
+      "duration": "PT211S",
+      "uploadDate": "2019-08-27T06:40:27-07:00"
     }
   ]
 }

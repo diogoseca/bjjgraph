@@ -51,7 +51,8 @@ description: "Cross Collar Choke from Invisible Collar requires jacket grips. Es
       "thumbnailUrl": "https://i.ytimg.com/vi/km9506KvIJg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/km9506KvIJg",
       "url": "https://www.youtube.com/watch?v=km9506KvIJg",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-10-28T14:48:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Cross Collar Choke from Invisible Collar requires jacket grips. Es
       "thumbnailUrl": "https://i.ytimg.com/vi/KE4ulYBSmjY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KE4ulYBSmjY",
       "url": "https://www.youtube.com/watch?v=KE4ulYBSmjY",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2023-06-06T06:23:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Cross Collar Choke from Invisible Collar requires jacket grips. Es
       "thumbnailUrl": "https://i.ytimg.com/vi/pe4jLWTzpSE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pe4jLWTzpSE",
       "url": "https://www.youtube.com/watch?v=pe4jLWTzpSE",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2021-08-23T10:00:25-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Learn to execute the Double Sleeve Sweep from bottom guard. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/RHe0Is-Ax6M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RHe0Is-Ax6M",
       "url": "https://www.youtube.com/watch?v=RHe0Is-Ax6M",
-      "duration": "PT198S"
+      "duration": "PT198S",
+      "uploadDate": "2024-02-14T13:31:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Double Sleeve Sweep from bottom guard. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/zAz7Zu5Nf58/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zAz7Zu5Nf58",
       "url": "https://www.youtube.com/watch?v=zAz7Zu5Nf58",
-      "duration": "PT256S"
+      "duration": "PT256S",
+      "uploadDate": "2013-06-30T16:07:18-07:00"
     }
   ]
 }

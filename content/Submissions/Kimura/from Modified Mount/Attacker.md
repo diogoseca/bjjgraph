@@ -191,7 +191,8 @@ description: "Learn to attack with the Kimura from Modified Mount. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/GDc3HlhB5rM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GDc3HlhB5rM",
       "url": "https://www.youtube.com/watch?v=GDc3HlhB5rM",
-      "duration": "PT90S"
+      "duration": "PT90S",
+      "uploadDate": "2011-07-17T23:42:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack with the Kimura from Modified Mount. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/Lkh8kQG8ArA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Lkh8kQG8ArA",
       "url": "https://www.youtube.com/watch?v=Lkh8kQG8ArA",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2020-04-15T16:39:48-07:00"
     }
   ]
 }

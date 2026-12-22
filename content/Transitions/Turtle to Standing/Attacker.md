@@ -191,7 +191,8 @@ description: "How to execute Turtle to Standing escape in BJJ. Complete attackin
       "thumbnailUrl": "https://i.ytimg.com/vi/Hto8vSvnry0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Hto8vSvnry0?start=49",
       "url": "https://www.youtube.com/watch?v=Hto8vSvnry0",
-      "duration": "PT293S"
+      "duration": "PT293S",
+      "uploadDate": "2016-12-04T19:47:06-08:00"
     }
   ]
 }

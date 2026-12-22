@@ -164,7 +164,8 @@ description: "Master Outside Ashi-Garami Bottom in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/YayZF8XS2M4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YayZF8XS2M4",
       "url": "https://www.youtube.com/watch?v=YayZF8XS2M4",
-      "duration": "PT527S"
+      "duration": "PT527S",
+      "uploadDate": "2021-12-03T10:49:54-08:00"
     },
     {
       "@type": "VideoObject",
@@ -174,7 +175,8 @@ description: "Master Outside Ashi-Garami Bottom in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/XLE_9QwSnnw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XLE_9QwSnnw",
       "url": "https://www.youtube.com/watch?v=XLE_9QwSnnw",
-      "duration": "PT313S"
+      "duration": "PT313S",
+      "uploadDate": "2020-11-29T03:28:32-08:00"
     }
   ]
 }

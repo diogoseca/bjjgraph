@@ -165,7 +165,8 @@ description: "How to maintain armbar control and prevent escape in BJJ. Counter 
       "thumbnailUrl": "https://i.ytimg.com/vi/aVFeiYhj4cs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aVFeiYhj4cs",
       "url": "https://www.youtube.com/watch?v=aVFeiYhj4cs",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2011-10-11T22:10:59-07:00"
     }
   ]
 }

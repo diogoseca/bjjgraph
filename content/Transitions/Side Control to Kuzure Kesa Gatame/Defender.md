@@ -157,7 +157,8 @@ description: "How to defend and prevent the side control to Kuzure Kesa Gatame t
       "thumbnailUrl": "https://i.ytimg.com/vi/-zFQ6h4yKT4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-zFQ6h4yKT4",
       "url": "https://www.youtube.com/watch?v=-zFQ6h4yKT4",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-01-28T19:32:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "How to defend and prevent the side control to Kuzure Kesa Gatame t
       "thumbnailUrl": "https://i.ytimg.com/vi/_HjmunOXVtY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_HjmunOXVtY",
       "url": "https://www.youtube.com/watch?v=_HjmunOXVtY",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-11-11T09:44:41-08:00"
     }
   ]
 }

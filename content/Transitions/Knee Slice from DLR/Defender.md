@@ -165,7 +165,8 @@ description: "Defend against the Knee Slice from De La Riva Guard. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/yyVlOavhQZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yyVlOavhQZA",
       "url": "https://www.youtube.com/watch?v=yyVlOavhQZA",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2022-08-29T09:09:34-07:00"
     }
   ]
 }

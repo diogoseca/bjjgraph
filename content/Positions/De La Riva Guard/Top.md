@@ -171,7 +171,8 @@ description: "Master De La Riva Guard Top passing in BJJ. Complete guide coverin
       "thumbnailUrl": "https://i.ytimg.com/vi/okJK3uSS1M0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/okJK3uSS1M0",
       "url": "https://www.youtube.com/watch?v=okJK3uSS1M0",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2026-01-16T12:00:54-08:00"
     }
   ]
 }

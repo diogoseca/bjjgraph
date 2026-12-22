@@ -159,7 +159,8 @@ description: "New York Control to Invisible Collar (defender): The free leg movi
       "thumbnailUrl": "https://i.ytimg.com/vi/cY1xCIx-9-I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cY1xCIx-9-I",
       "url": "https://www.youtube.com/watch?v=cY1xCIx-9-I",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2017-01-05T22:14:39-08:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "New York Control to Invisible Collar (defender): The free leg movi
       "thumbnailUrl": "https://i.ytimg.com/vi/KCyIwacRKu8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KCyIwacRKu8",
       "url": "https://www.youtube.com/watch?v=KCyIwacRKu8",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2018-03-05T11:30:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -179,7 +181,8 @@ description: "New York Control to Invisible Collar (defender): The free leg movi
       "thumbnailUrl": "https://i.ytimg.com/vi/8wYsegjBqRA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8wYsegjBqRA",
       "url": "https://www.youtube.com/watch?v=8wYsegjBqRA",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2008-05-13T18:24:34-07:00"
     }
   ]
 }

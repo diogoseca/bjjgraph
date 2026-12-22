@@ -165,7 +165,8 @@ description: "How to defend against Sit Through to Guard in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/cs87MxpXdB4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cs87MxpXdB4",
       "url": "https://www.youtube.com/watch?v=cs87MxpXdB4",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2021-10-16T06:29:00-07:00"
     }
   ]
 }

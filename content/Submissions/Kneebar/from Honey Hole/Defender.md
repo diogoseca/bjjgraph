@@ -165,7 +165,8 @@ description: "Defend against the kneebar from Honey Hole in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/wBRG0fY94fs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBRG0fY94fs",
       "url": "https://www.youtube.com/watch?v=wBRG0fY94fs",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2019-01-25T09:54:07-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the kneebar from Honey Hole in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/NuWBh3LN-SY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NuWBh3LN-SY",
       "url": "https://www.youtube.com/watch?v=NuWBh3LN-SY",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2021-06-19T13:40:27-07:00"
     }
   ]
 }

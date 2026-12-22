@@ -51,7 +51,8 @@ description: "Master passing Double Sleeve Guard in BJJ. Complete guide to break
       "thumbnailUrl": "https://i.ytimg.com/vi/_vUNYRbf-fo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_vUNYRbf-fo?start=30",
       "url": "https://www.youtube.com/watch?v=_vUNYRbf-fo",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2017-02-25T13:34:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master passing Double Sleeve Guard in BJJ. Complete guide to break
       "thumbnailUrl": "https://i.ytimg.com/vi/eTYDVOtBAYg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eTYDVOtBAYg?start=24",
       "url": "https://www.youtube.com/watch?v=eTYDVOtBAYg",
-      "duration": "PT830S"
+      "duration": "PT830S",
+      "uploadDate": "2020-03-16T15:33:31-07:00"
     }
   ]
 }

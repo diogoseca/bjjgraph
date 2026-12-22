@@ -171,7 +171,8 @@ description: "How to defend against Half Guard Pass in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/D2SbyUSllM4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/D2SbyUSllM4?start=10",
       "url": "https://www.youtube.com/watch?v=D2SbyUSllM4",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2022-01-27T22:17:33-08:00"
     }
   ]
 }

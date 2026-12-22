@@ -51,7 +51,8 @@ description: "Master the Darce choke from leg drag control in BJJ. Complete guid
       "thumbnailUrl": "https://i.ytimg.com/vi/tVrhlQyClpQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tVrhlQyClpQ",
       "url": "https://www.youtube.com/watch?v=tVrhlQyClpQ",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2019-09-17T05:11:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Darce choke from leg drag control in BJJ. Complete guid
       "thumbnailUrl": "https://i.ytimg.com/vi/VOliFfkp5Ik/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VOliFfkp5Ik",
       "url": "https://www.youtube.com/watch?v=VOliFfkp5Ik",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2023-09-13T20:37:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Darce choke from leg drag control in BJJ. Complete guid
       "thumbnailUrl": "https://i.ytimg.com/vi/eEDKC2F3U2k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eEDKC2F3U2k",
       "url": "https://www.youtube.com/watch?v=eEDKC2F3U2k",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2023-01-04T15:12:44-08:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Darce choke from leg drag control in BJJ. Complete guid
       "thumbnailUrl": "https://i.ytimg.com/vi/Rosmg5rjo_s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Rosmg5rjo_s",
       "url": "https://www.youtube.com/watch?v=Rosmg5rjo_s",
-      "duration": "PT121S"
+      "duration": "PT121S",
+      "uploadDate": "2022-11-18T12:00:17-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Against Carni, release the shoulder clamp, triceps control and hea
       "thumbnailUrl": "https://i.ytimg.com/vi/MqtG9kuVt-Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MqtG9kuVt-Q",
       "url": "https://www.youtube.com/watch?v=MqtG9kuVt-Q",
-      "duration": "PT103S"
+      "duration": "PT103S",
+      "uploadDate": "2023-05-14T05:00:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Against Carni, release the shoulder clamp, triceps control and hea
       "thumbnailUrl": "https://i.ytimg.com/vi/R7lPdQWLOus/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R7lPdQWLOus",
       "url": "https://www.youtube.com/watch?v=R7lPdQWLOus",
-      "duration": "PT161S"
+      "duration": "PT161S",
+      "uploadDate": "2019-12-06T09:00:08-08:00"
     }
   ]
 }

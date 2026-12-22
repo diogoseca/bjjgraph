@@ -191,7 +191,8 @@ description: "Learn to execute the kneebar from straight ankle lock control. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/5dVYECoSbZY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5dVYECoSbZY?start=77",
       "url": "https://www.youtube.com/watch?v=5dVYECoSbZY",
-      "duration": "PT280S"
+      "duration": "PT280S",
+      "uploadDate": "2026-09-11T07:43:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the kneebar from straight ankle lock control. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/B8q8wZx0b74/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/B8q8wZx0b74",
       "url": "https://www.youtube.com/watch?v=B8q8wZx0b74",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2020-12-02T06:03:22-08:00"
     }
   ]
 }

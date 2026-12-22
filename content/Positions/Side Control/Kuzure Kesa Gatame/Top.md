@@ -171,7 +171,8 @@ description: "Offensive guide for controlling and attacking from modified scarf 
       "thumbnailUrl": "https://i.ytimg.com/vi/oXzrusNRq70/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oXzrusNRq70",
       "url": "https://www.youtube.com/watch?v=oXzrusNRq70",
-      "duration": "PT19S"
+      "duration": "PT19S",
+      "uploadDate": "2020-07-23T19:00:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Offensive guide for controlling and attacking from modified scarf 
       "thumbnailUrl": "https://i.ytimg.com/vi/TfNpVcekHGg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TfNpVcekHGg",
       "url": "https://www.youtube.com/watch?v=TfNpVcekHGg",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2020-01-07T12:07:34-08:00"
     }
   ]
 }

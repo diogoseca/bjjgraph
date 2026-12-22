@@ -51,7 +51,8 @@ description: "Master the cross collar choke from closed guard with detailed grip
       "thumbnailUrl": "https://i.ytimg.com/vi/OKXBAzR_Y98/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OKXBAzR_Y98",
       "url": "https://www.youtube.com/watch?v=OKXBAzR_Y98",
-      "duration": "PT91S"
+      "duration": "PT91S",
+      "uploadDate": "2026-09-18T01:26:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the cross collar choke from closed guard with detailed grip
       "thumbnailUrl": "https://i.ytimg.com/vi/TDBe1SHzHKo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TDBe1SHzHKo",
       "url": "https://www.youtube.com/watch?v=TDBe1SHzHKo",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2023-06-10T22:15:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the cross collar choke from closed guard with detailed grip
       "thumbnailUrl": "https://i.ytimg.com/vi/X93MdMlmrUg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X93MdMlmrUg",
       "url": "https://www.youtube.com/watch?v=X93MdMlmrUg",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2023-05-19T22:15:02-07:00"
     }
   ]
 }

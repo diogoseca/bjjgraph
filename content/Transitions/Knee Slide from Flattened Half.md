@@ -51,7 +51,8 @@ description: "Master the knee slide from flattened half guard in BJJ. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/FyDzVn-OCWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FyDzVn-OCWI",
       "url": "https://www.youtube.com/watch?v=FyDzVn-OCWI",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2012-10-11T21:16:40-07:00"
     }
   ]
 }

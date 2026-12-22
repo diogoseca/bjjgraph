@@ -165,7 +165,8 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
       "thumbnailUrl": "https://i.ytimg.com/vi/AptNwQLD_EQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AptNwQLD_EQ",
       "url": "https://www.youtube.com/watch?v=AptNwQLD_EQ",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2012-02-21T19:30:48-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Learn to defend and escape the Inverted Triangle from Triangle Con
       "thumbnailUrl": "https://i.ytimg.com/vi/EaZA0UUXIq8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EaZA0UUXIq8",
       "url": "https://www.youtube.com/watch?v=EaZA0UUXIq8",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2013-09-18T06:34:25-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master Reverse Half Guard Top in BJJ. Complete guide covering cont
       "thumbnailUrl": "https://i.ytimg.com/vi/ykTaOFB2fTc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ykTaOFB2fTc",
       "url": "https://www.youtube.com/watch?v=ykTaOFB2fTc",
-      "duration": "PT632S"
+      "duration": "PT632S",
+      "uploadDate": "2015-02-20T08:17:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Reverse Half Guard Top in BJJ. Complete guide covering cont
       "thumbnailUrl": "https://i.ytimg.com/vi/4mHVpST5lLw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4mHVpST5lLw",
       "url": "https://www.youtube.com/watch?v=4mHVpST5lLw",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2018-01-22T20:36:30-08:00"
     }
   ]
 }

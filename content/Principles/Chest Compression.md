@@ -158,7 +158,8 @@ description: "Chest compression uses bodyweight around the torso to limit moveme
       "thumbnailUrl": "https://i.ytimg.com/vi/kqPP3Of4aUo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kqPP3Of4aUo",
       "url": "https://www.youtube.com/watch?v=kqPP3Of4aUo",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2022-08-28T14:21:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Chest compression uses bodyweight around the torso to limit moveme
       "thumbnailUrl": "https://i.ytimg.com/vi/puYruhLh2sQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/puYruhLh2sQ",
       "url": "https://www.youtube.com/watch?v=puYruhLh2sQ",
-      "duration": "PT206S"
+      "duration": "PT206S",
+      "uploadDate": "2022-12-20T13:05:33-08:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Chest compression uses bodyweight around the torso to limit moveme
       "thumbnailUrl": "https://i.ytimg.com/vi/14cakPb1he0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/14cakPb1he0",
       "url": "https://www.youtube.com/watch?v=14cakPb1he0",
-      "duration": "PT395S"
+      "duration": "PT395S",
+      "uploadDate": "2023-01-20T05:59:19-08:00"
     }
   ]
 }

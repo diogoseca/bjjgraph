@@ -197,7 +197,8 @@ description: "Master attacking with the Bow and Arrow Setup from Standing Back C
       "thumbnailUrl": "https://i.ytimg.com/vi/DQQgYqnCVAA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DQQgYqnCVAA",
       "url": "https://www.youtube.com/watch?v=DQQgYqnCVAA",
-      "duration": "PT116S"
+      "duration": "PT116S",
+      "uploadDate": "2019-05-22T20:27:21-07:00"
     }
   ]
 }

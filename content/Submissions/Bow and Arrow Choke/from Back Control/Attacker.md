@@ -191,7 +191,8 @@ description: "Learn to attack the Bow and Arrow Choke from back control. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/YoX8fNbA9l4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YoX8fNbA9l4",
       "url": "https://www.youtube.com/watch?v=YoX8fNbA9l4",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2011-10-19T22:02:54-07:00"
     }
   ]
 }

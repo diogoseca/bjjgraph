@@ -51,7 +51,8 @@ description: "Master Triangle Escape in BJJ. Defensive strategies to escape tria
       "thumbnailUrl": "https://i.ytimg.com/vi/MdsD3i8l3ao/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MdsD3i8l3ao",
       "url": "https://www.youtube.com/watch?v=MdsD3i8l3ao",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2022-02-06T18:12:15-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Triangle Escape in BJJ. Defensive strategies to escape tria
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     }
   ]
 }

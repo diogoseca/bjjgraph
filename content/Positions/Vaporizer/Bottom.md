@@ -170,7 +170,8 @@ description: "Master Vaporizer bottom position in BJJ. 10th Planet innovation fo
       "thumbnailUrl": "https://i.ytimg.com/vi/dLIqO90Ix7o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dLIqO90Ix7o",
       "url": "https://www.youtube.com/watch?v=dLIqO90Ix7o",
-      "duration": "PT112S"
+      "duration": "PT112S",
+      "uploadDate": "2020-04-15T20:40:46-07:00"
     }
   ]
 }

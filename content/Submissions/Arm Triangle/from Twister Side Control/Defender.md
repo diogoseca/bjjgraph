@@ -165,7 +165,8 @@ description: "Learn to defend the Arm Triangle from Twister Side Control. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/3nbeNMmvF-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3nbeNMmvF-c?start=66",
       "url": "https://www.youtube.com/watch?v=3nbeNMmvF-c",
-      "duration": "PT405S"
+      "duration": "PT405S",
+      "uploadDate": "2018-10-23T14:00:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Learn to defend the Arm Triangle from Twister Side Control. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/Fx6qjR6a_xE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fx6qjR6a_xE",
       "url": "https://www.youtube.com/watch?v=Fx6qjR6a_xE",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2021-06-03T08:00:05-07:00"
     }
   ]
 }

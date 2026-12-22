@@ -51,7 +51,8 @@ description: "Master the 50-50 Guard to Outside Ashi transition. Clear opponent'
       "thumbnailUrl": "https://i.ytimg.com/vi/Htk0TyHi2zg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Htk0TyHi2zg?start=48",
       "url": "https://www.youtube.com/watch?v=Htk0TyHi2zg",
-      "duration": "PT220S"
+      "duration": "PT220S",
+      "uploadDate": "2023-08-10T09:27:58-07:00"
     }
   ]
 }

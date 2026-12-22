@@ -185,7 +185,8 @@ description: "How to execute Leg Drag to Knee on Belly in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/_VrNzCcIKcg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_VrNzCcIKcg",
       "url": "https://www.youtube.com/watch?v=_VrNzCcIKcg",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2023-05-03T17:52:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Leg Drag to Knee on Belly in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/rirhJ9ybjc8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rirhJ9ybjc8",
       "url": "https://www.youtube.com/watch?v=rirhJ9ybjc8",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2020-04-20T11:50:14-07:00"
     }
   ]
 }

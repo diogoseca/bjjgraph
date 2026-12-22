@@ -170,7 +170,8 @@ description: "Master Reverse De La Riva Guard Top passing in BJJ. Complete guide
       "thumbnailUrl": "https://i.ytimg.com/vi/cOUEcFxDtL8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cOUEcFxDtL8",
       "url": "https://www.youtube.com/watch?v=cOUEcFxDtL8",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2018-06-05T06:27:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Reverse De La Riva Guard Top passing in BJJ. Complete guide
       "thumbnailUrl": "https://i.ytimg.com/vi/ynFpOlFWdLw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ynFpOlFWdLw",
       "url": "https://www.youtube.com/watch?v=ynFpOlFWdLw",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2021-11-19T12:41:39-08:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking pe
       "thumbnailUrl": "https://i.ytimg.com/vi/aE0FsRZGKdU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aE0FsRZGKdU?start=30",
       "url": "https://www.youtube.com/watch?v=aE0FsRZGKdU",
-      "duration": "PT148S"
+      "duration": "PT148S",
+      "uploadDate": "2020-04-16T04:00:00-07:00"
     }
   ]
 }

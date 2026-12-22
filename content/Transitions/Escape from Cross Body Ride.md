@@ -51,7 +51,8 @@ description: "Escape from Cross Body Ride in BJJ. Complete guide to clearing hoo
       "thumbnailUrl": "https://i.ytimg.com/vi/l7FuJKfhhug/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l7FuJKfhhug",
       "url": "https://www.youtube.com/watch?v=l7FuJKfhhug",
-      "duration": "PT191S"
+      "duration": "PT191S",
+      "uploadDate": "2022-06-15T13:54:17-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Escape from Cross Body Ride in BJJ. Complete guide to clearing hoo
       "thumbnailUrl": "https://i.ytimg.com/vi/tUuT7lVaIRA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tUuT7lVaIRA",
       "url": "https://www.youtube.com/watch?v=tUuT7lVaIRA",
-      "duration": "PT324S"
+      "duration": "PT324S",
+      "uploadDate": "2021-07-26T20:40:40-07:00"
     }
   ]
 }

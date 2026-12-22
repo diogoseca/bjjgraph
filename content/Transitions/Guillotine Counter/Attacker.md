@@ -191,7 +191,8 @@ description: "How to execute Guillotine Counter in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/lvjRNWzKMPc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lvjRNWzKMPc",
       "url": "https://www.youtube.com/watch?v=lvjRNWzKMPc",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2014-12-26T12:30:12-08:00"
     }
   ]
 }

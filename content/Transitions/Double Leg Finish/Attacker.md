@@ -191,7 +191,8 @@ description: "How to execute Double Leg Finish in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/yqyCo-skPvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yqyCo-skPvA",
       "url": "https://www.youtube.com/watch?v=yqyCo-skPvA",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2019-03-18T20:26:26-07:00"
     }
   ]
 }

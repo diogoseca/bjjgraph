@@ -173,7 +173,8 @@ description: "Learn to counter the stack defense from omoplata. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/Sv1KP-8IQvI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Sv1KP-8IQvI",
       "url": "https://www.youtube.com/watch?v=Sv1KP-8IQvI",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2020-07-22T19:31:36-07:00"
     }
   ]
 }

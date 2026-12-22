@@ -51,7 +51,8 @@ description: "Master the Americana from Kimura Trap in BJJ. Convert your Kimura 
       "thumbnailUrl": "https://i.ytimg.com/vi/3lVaIp79rIo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3lVaIp79rIo",
       "url": "https://www.youtube.com/watch?v=3lVaIp79rIo",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2023-02-27T07:25:34-08:00"
     }
   ]
 }

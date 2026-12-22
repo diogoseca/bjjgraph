@@ -51,7 +51,8 @@ description: "Master the Double Sleeve to Spider Guard transition in BJJ. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/wje0dLTWHlo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wje0dLTWHlo",
       "url": "https://www.youtube.com/watch?v=wje0dLTWHlo",
-      "duration": "PT247S"
+      "duration": "PT247S",
+      "uploadDate": "2020-03-29T19:42:24-07:00"
     }
   ]
 }

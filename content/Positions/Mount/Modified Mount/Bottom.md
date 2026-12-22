@@ -170,7 +170,8 @@ description: "Defend Modified Mount position effectively. Learn escape sequences
       "thumbnailUrl": "https://i.ytimg.com/vi/WUNFDi5Cz4E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WUNFDi5Cz4E",
       "url": "https://www.youtube.com/watch?v=WUNFDi5Cz4E",
-      "duration": "PT163S"
+      "duration": "PT163S",
+      "uploadDate": "2020-01-12T10:56:03-08:00"
     }
   ]
 }

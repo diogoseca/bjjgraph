@@ -197,7 +197,8 @@ description: "Learn to execute the Trap and Roll reversal from bottom mount. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/WJmDwNWTXKY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WJmDwNWTXKY",
       "url": "https://www.youtube.com/watch?v=WJmDwNWTXKY",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2020-07-22T09:09:33-07:00"
     }
   ]
 }

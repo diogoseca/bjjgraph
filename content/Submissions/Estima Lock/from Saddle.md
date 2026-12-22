@@ -51,7 +51,8 @@ description: "Learn the Estima Lock from Saddle position with expert finishing m
       "thumbnailUrl": "https://i.ytimg.com/vi/I-Jb4qHOFZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I-Jb4qHOFZA",
       "url": "https://www.youtube.com/watch?v=I-Jb4qHOFZA",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2020-04-06T12:22:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn the Estima Lock from Saddle position with expert finishing m
       "thumbnailUrl": "https://i.ytimg.com/vi/kZL3SjFwZNw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kZL3SjFwZNw",
       "url": "https://www.youtube.com/watch?v=kZL3SjFwZNw",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2022-12-11T09:25:38-08:00"
     }
   ]
 }

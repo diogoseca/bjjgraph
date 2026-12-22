@@ -51,7 +51,8 @@ description: "Master Truck Maintenance in BJJ. Learn boot pressure retention, le
       "thumbnailUrl": "https://i.ytimg.com/vi/YqlKl-La88s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YqlKl-La88s",
       "url": "https://www.youtube.com/watch?v=YqlKl-La88s",
-      "duration": "PT216S"
+      "duration": "PT216S",
+      "uploadDate": "2017-12-17T13:31:49-08:00"
     }
   ]
 }

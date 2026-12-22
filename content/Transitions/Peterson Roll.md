@@ -51,7 +51,8 @@ description: "Master the Peterson Roll escape from turtle in BJJ. Step-by-step e
       "thumbnailUrl": "https://i.ytimg.com/vi/ZSP2fh42fmw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZSP2fh42fmw",
       "url": "https://www.youtube.com/watch?v=ZSP2fh42fmw",
-      "duration": "PT14S"
+      "duration": "PT14S",
+      "uploadDate": "2020-12-15T10:05:35-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Peterson Roll escape from turtle in BJJ. Step-by-step e
       "thumbnailUrl": "https://i.ytimg.com/vi/DZyvEHWuVb0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DZyvEHWuVb0",
       "url": "https://www.youtube.com/watch?v=DZyvEHWuVb0",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2012-07-11T11:48:21-07:00"
     }
   ]
 }

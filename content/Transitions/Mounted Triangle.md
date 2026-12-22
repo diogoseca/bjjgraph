@@ -51,7 +51,8 @@ description: "Master Mounted Triangle from Modified Mount. Step-by-step entry fr
       "thumbnailUrl": "https://i.ytimg.com/vi/bSpySnLNiQg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bSpySnLNiQg",
       "url": "https://www.youtube.com/watch?v=bSpySnLNiQg",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2021-10-28T06:53:01-07:00"
     }
   ]
 }

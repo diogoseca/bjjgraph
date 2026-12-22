@@ -52,7 +52,8 @@ description: "Learn the De La Riva to Lapel Guard entry in BJJ. Extract the oppo
       "thumbnailUrl": "https://i.ytimg.com/vi/n5_uWP0hc_c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n5_uWP0hc_c?start=262",
       "url": "https://www.youtube.com/watch?v=n5_uWP0hc_c",
-      "duration": "PT670S"
+      "duration": "PT670S",
+      "uploadDate": "2026-03-10T16:58:43-07:00"
     }
   ]
 }

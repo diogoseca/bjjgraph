@@ -170,7 +170,8 @@ description: "Technical Mount Bottom escape guide in BJJ. Comprehensive defense 
       "thumbnailUrl": "https://i.ytimg.com/vi/2pUpL1zdrsc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2pUpL1zdrsc",
       "url": "https://www.youtube.com/watch?v=2pUpL1zdrsc",
-      "duration": "PT272S"
+      "duration": "PT272S",
+      "uploadDate": "2009-02-05T18:04:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Technical Mount Bottom escape guide in BJJ. Comprehensive defense 
       "thumbnailUrl": "https://i.ytimg.com/vi/YjWi3ijM-QA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YjWi3ijM-QA",
       "url": "https://www.youtube.com/watch?v=YjWi3ijM-QA",
-      "duration": "PT662S"
+      "duration": "PT662S",
+      "uploadDate": "2016-06-02T06:53:32-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "How to execute Triangle Choke Side in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/OZ0v1pu8gJU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OZ0v1pu8gJU",
       "url": "https://www.youtube.com/watch?v=OZ0v1pu8gJU",
-      "duration": "PT222S"
+      "duration": "PT222S",
+      "uploadDate": "2021-04-24T04:43:49-07:00"
     }
   ]
 }

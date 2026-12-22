@@ -51,7 +51,8 @@ description: "Learn Counter Heel Hook from 50-50 Guard Bottom. Defensive leg att
       "thumbnailUrl": "https://i.ytimg.com/vi/FiWCEkRgA0o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FiWCEkRgA0o",
       "url": "https://www.youtube.com/watch?v=FiWCEkRgA0o",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2018-05-30T19:38:39-07:00"
     }
   ]
 }

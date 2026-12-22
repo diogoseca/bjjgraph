@@ -191,7 +191,8 @@ description: "Complete guide to executing the Toreando pass from Headquarters Po
       "thumbnailUrl": "https://i.ytimg.com/vi/nGAhAmeQHYk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nGAhAmeQHYk",
       "url": "https://www.youtube.com/watch?v=nGAhAmeQHYk",
-      "duration": "PT401S"
+      "duration": "PT401S",
+      "uploadDate": "2016-10-14T23:14:58-07:00"
     }
   ]
 }

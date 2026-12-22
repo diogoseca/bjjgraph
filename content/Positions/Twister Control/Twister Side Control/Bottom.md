@@ -170,7 +170,8 @@ description: "Defend twister side control with systematic escape strategies. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/F1170I6qL7c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/F1170I6qL7c",
       "url": "https://www.youtube.com/watch?v=F1170I6qL7c",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2019-05-31T22:02:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Defend twister side control with systematic escape strategies. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/0-Ht2pQtWRs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0-Ht2pQtWRs",
       "url": "https://www.youtube.com/watch?v=0-Ht2pQtWRs",
-      "duration": "PT228S"
+      "duration": "PT228S",
+      "uploadDate": "2023-03-05T07:29:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Defend twister side control with systematic escape strategies. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/hXp34AtDjac/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hXp34AtDjac",
       "url": "https://www.youtube.com/watch?v=hXp34AtDjac",
-      "duration": "PT291S"
+      "duration": "PT291S",
+      "uploadDate": "2017-12-21T23:02:48-08:00"
     }
   ]
 }

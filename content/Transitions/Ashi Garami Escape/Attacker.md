@@ -191,7 +191,8 @@ description: "How to execute Ashi Garami Escape in BJJ. Systematic leg extractio
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU?start=27",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2022-09-22T05:49:52-07:00"
     }
   ]
 }

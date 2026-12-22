@@ -51,7 +51,8 @@ description: "Master North-South Choke in BJJ. Complete guide with setup from to
       "thumbnailUrl": "https://i.ytimg.com/vi/z3RNUfHfiSM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/z3RNUfHfiSM",
       "url": "https://www.youtube.com/watch?v=z3RNUfHfiSM",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2014-04-16T19:50:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master North-South Choke in BJJ. Complete guide with setup from to
       "thumbnailUrl": "https://i.ytimg.com/vi/SPXanCnoBYA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SPXanCnoBYA",
       "url": "https://www.youtube.com/watch?v=SPXanCnoBYA",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2023-02-25T05:00:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master North-South Choke in BJJ. Complete guide with setup from to
       "thumbnailUrl": "https://i.ytimg.com/vi/LurZB_PfUmA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LurZB_PfUmA",
       "url": "https://www.youtube.com/watch?v=LurZB_PfUmA",
-      "duration": "PT121S"
+      "duration": "PT121S",
+      "uploadDate": "2020-11-12T19:02:57-08:00"
     }
   ]
 }

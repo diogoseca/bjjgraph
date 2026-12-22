@@ -165,7 +165,8 @@ description: "Defend the triangle setup from Diamond Guard. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/Pl-Rpmi1PKY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Pl-Rpmi1PKY?start=2",
       "url": "https://www.youtube.com/watch?v=Pl-Rpmi1PKY",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2013-03-12T13:53:36-07:00"
     }
   ]
 }

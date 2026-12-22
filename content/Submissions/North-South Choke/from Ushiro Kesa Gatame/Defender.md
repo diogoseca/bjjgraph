@@ -173,7 +173,8 @@ description: "Defend and escape the North-South Choke from Ushiro Kesa Gatame Ho
       "thumbnailUrl": "https://i.ytimg.com/vi/O-2iSvT8zDk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O-2iSvT8zDk",
       "url": "https://www.youtube.com/watch?v=O-2iSvT8zDk",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-08-15T20:09:42-07:00"
     }
   ]
 }

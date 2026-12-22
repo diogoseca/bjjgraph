@@ -51,7 +51,8 @@ description: "Master the Leg Drag Pass to Side Control in BJJ. Step-by-step cons
       "thumbnailUrl": "https://i.ytimg.com/vi/dN_9aLZLzzY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dN_9aLZLzzY",
       "url": "https://www.youtube.com/watch?v=dN_9aLZLzzY",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2013-09-08T17:02:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Leg Drag Pass to Side Control in BJJ. Step-by-step cons
       "thumbnailUrl": "https://i.ytimg.com/vi/1V9lM5UQn7s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1V9lM5UQn7s",
       "url": "https://www.youtube.com/watch?v=1V9lM5UQn7s",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-11-15T13:08:37-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the omoplata from inverted guard in BJJ. Complete guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/r3gy1JDPeyU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/r3gy1JDPeyU",
       "url": "https://www.youtube.com/watch?v=r3gy1JDPeyU",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2009-08-23T18:25:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the omoplata from inverted guard in BJJ. Complete guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/lFrzogJkHBw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lFrzogJkHBw",
       "url": "https://www.youtube.com/watch?v=lFrzogJkHBw",
-      "duration": "PT181S"
+      "duration": "PT181S",
+      "uploadDate": "2014-01-18T23:53:51-08:00"
     }
   ]
 }

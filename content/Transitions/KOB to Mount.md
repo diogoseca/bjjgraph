@@ -51,7 +51,8 @@ description: "Master the Knee on Belly to Mount transition in BJJ. Learn weight 
       "thumbnailUrl": "https://i.ytimg.com/vi/HNo-y8SJlgY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HNo-y8SJlgY",
       "url": "https://www.youtube.com/watch?v=HNo-y8SJlgY",
-      "duration": "PT132S"
+      "duration": "PT132S",
+      "uploadDate": "2013-03-23T13:08:52-07:00"
     }
   ]
 }

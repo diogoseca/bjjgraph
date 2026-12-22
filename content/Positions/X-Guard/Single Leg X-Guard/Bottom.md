@@ -170,7 +170,8 @@ description: "Master Single Leg X-Guard Bottom in BJJ. Complete guide covering s
       "thumbnailUrl": "https://i.ytimg.com/vi/k0tmlrPk8B4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k0tmlrPk8B4",
       "url": "https://www.youtube.com/watch?v=k0tmlrPk8B4",
-      "duration": "PT310S"
+      "duration": "PT310S",
+      "uploadDate": "2019-07-01T15:22:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Single Leg X-Guard Bottom in BJJ. Complete guide covering s
       "thumbnailUrl": "https://i.ytimg.com/vi/EcxCadpBePk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EcxCadpBePk",
       "url": "https://www.youtube.com/watch?v=EcxCadpBePk",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2023-08-30T08:43:27-07:00"
     }
   ]
 }

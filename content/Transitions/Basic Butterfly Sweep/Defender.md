@@ -165,7 +165,8 @@ description: "How to defend against Basic Butterfly Sweep in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/Cr_5TyQu_k8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cr_5TyQu_k8",
       "url": "https://www.youtube.com/watch?v=Cr_5TyQu_k8",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2010-11-18T10:45:46-08:00"
     }
   ]
 }

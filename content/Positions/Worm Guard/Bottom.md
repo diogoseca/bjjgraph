@@ -170,7 +170,8 @@ description: "Master Worm Guard Bottom in BJJ. Advanced lapel guard system with 
       "thumbnailUrl": "https://i.ytimg.com/vi/rE7YuZTNmyE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rE7YuZTNmyE",
       "url": "https://www.youtube.com/watch?v=rE7YuZTNmyE",
-      "duration": "PT1917S"
+      "duration": "PT1917S",
+      "uploadDate": "2025-06-29T18:35:16-07:00"
     }
   ]
 }

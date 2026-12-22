@@ -51,7 +51,8 @@ description: "Master the Leg Drag to Darce Setup transition. Step-by-step execut
       "thumbnailUrl": "https://i.ytimg.com/vi/SnBX6wF9kvU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SnBX6wF9kvU",
       "url": "https://www.youtube.com/watch?v=SnBX6wF9kvU",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2015-02-20T08:37:20-08:00"
     }
   ]
 }

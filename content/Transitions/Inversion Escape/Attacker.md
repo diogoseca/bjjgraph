@@ -185,7 +185,8 @@ description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete a
       "thumbnailUrl": "https://i.ytimg.com/vi/sy3w9iaUsio/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sy3w9iaUsio",
       "url": "https://www.youtube.com/watch?v=sy3w9iaUsio",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2019-02-17T16:40:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete a
       "thumbnailUrl": "https://i.ytimg.com/vi/JAJH0x4ss74/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JAJH0x4ss74",
       "url": "https://www.youtube.com/watch?v=JAJH0x4ss74",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2019-06-29T19:58:52-07:00"
     }
   ]
 }

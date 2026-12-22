@@ -185,7 +185,8 @@ description: "How to execute Sprawl in BJJ. Attacking perspective with setup, ex
       "thumbnailUrl": "https://i.ytimg.com/vi/8AaRLOSM61U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8AaRLOSM61U",
       "url": "https://www.youtube.com/watch?v=8AaRLOSM61U",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2013-04-26T11:12:47-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Sprawl in BJJ. Attacking perspective with setup, ex
       "thumbnailUrl": "https://i.ytimg.com/vi/Io79xaXZx_c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Io79xaXZx_c",
       "url": "https://www.youtube.com/watch?v=Io79xaXZx_c",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-03-04T10:01:37-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Sprawl in BJJ. Attacking perspective with setup, ex
       "thumbnailUrl": "https://i.ytimg.com/vi/LiRrlPGboK8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LiRrlPGboK8",
       "url": "https://www.youtube.com/watch?v=LiRrlPGboK8",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2015-11-06T15:19:05-08:00"
     }
   ]
 }

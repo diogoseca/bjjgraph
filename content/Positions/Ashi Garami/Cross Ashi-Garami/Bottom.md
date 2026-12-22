@@ -170,7 +170,8 @@ description: "Master defensive Cross Ashi-Garami from bottom position. Learn hee
       "thumbnailUrl": "https://i.ytimg.com/vi/FUjlpGRjU44/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FUjlpGRjU44",
       "url": "https://www.youtube.com/watch?v=FUjlpGRjU44",
-      "duration": "PT45S"
+      "duration": "PT45S",
+      "uploadDate": "2021-12-05T15:44:59-08:00"
     }
   ]
 }

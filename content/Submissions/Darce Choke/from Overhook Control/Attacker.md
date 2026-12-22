@@ -185,7 +185,8 @@ description: "Learn to execute the Darce Choke from Overhook Control with expert
       "thumbnailUrl": "https://i.ytimg.com/vi/pJcwan8Mza4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pJcwan8Mza4?start=25",
       "url": "https://www.youtube.com/watch?v=pJcwan8Mza4",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2020-03-24T07:03:17-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Learn to execute the Darce Choke from Overhook Control with expert
       "thumbnailUrl": "https://i.ytimg.com/vi/HR6Bk9RY5W4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HR6Bk9RY5W4",
       "url": "https://www.youtube.com/watch?v=HR6Bk9RY5W4",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2020-03-18T14:02:06-07:00"
     }
   ]
 }

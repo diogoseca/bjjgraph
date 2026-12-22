@@ -164,7 +164,8 @@ description: "Master Estima Lock Top Position in BJJ. Control opponent's foot an
       "thumbnailUrl": "https://i.ytimg.com/vi/lGnr1JIew0A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lGnr1JIew0A",
       "url": "https://www.youtube.com/watch?v=lGnr1JIew0A",
-      "duration": "PT310S"
+      "duration": "PT310S",
+      "uploadDate": "2020-12-02T03:28:34-08:00"
     }
   ]
 }

@@ -159,7 +159,8 @@ description: "Defend the Rear Naked Choke from Russian Cowboy. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/0ubZ65hvM2M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0ubZ65hvM2M?start=26",
       "url": "https://www.youtube.com/watch?v=0ubZ65hvM2M",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2025-04-10T19:17:33-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Complete guide to executing the Old School Pass in BJJ. Master whi
       "thumbnailUrl": "https://i.ytimg.com/vi/gtsKv_sDRnw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gtsKv_sDRnw?start=78",
       "url": "https://www.youtube.com/watch?v=gtsKv_sDRnw",
-      "duration": "PT359S"
+      "duration": "PT359S",
+      "uploadDate": "2022-05-16T16:17:52-07:00"
     }
   ]
 }

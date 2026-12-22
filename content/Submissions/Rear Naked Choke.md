@@ -53,7 +53,8 @@ description: "Master the Rear Naked Choke in BJJ. Complete safety guide with pro
       "thumbnailUrl": "https://i.ytimg.com/vi/3vCytl_OI-4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3vCytl_OI-4",
       "url": "https://www.youtube.com/watch?v=3vCytl_OI-4",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-04-21T18:47:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -63,7 +64,8 @@ description: "Master the Rear Naked Choke in BJJ. Complete safety guide with pro
       "thumbnailUrl": "https://i.ytimg.com/vi/70jECxFfCSA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/70jECxFfCSA",
       "url": "https://www.youtube.com/watch?v=70jECxFfCSA",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2020-09-23T15:16:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -73,7 +75,8 @@ description: "Master the Rear Naked Choke in BJJ. Complete safety guide with pro
       "thumbnailUrl": "https://i.ytimg.com/vi/rPRORaAiJAs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rPRORaAiJAs",
       "url": "https://www.youtube.com/watch?v=rPRORaAiJAs",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2023-03-20T02:45:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -83,7 +86,8 @@ description: "Master the Rear Naked Choke in BJJ. Complete safety guide with pro
       "thumbnailUrl": "https://i.ytimg.com/vi/3OkCuU0B0UE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3OkCuU0B0UE",
       "url": "https://www.youtube.com/watch?v=3OkCuU0B0UE",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2023-07-08T12:23:37-07:00"
     }
   ]
 }

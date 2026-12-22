@@ -159,7 +159,8 @@ description: "Defend against the kneebar from kneebar control position. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/dnvVsPGHGtY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dnvVsPGHGtY",
       "url": "https://www.youtube.com/watch?v=dnvVsPGHGtY",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2025-02-09T12:16:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend against the kneebar from kneebar control position. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/hze1WyTvkzA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hze1WyTvkzA",
       "url": "https://www.youtube.com/watch?v=hze1WyTvkzA",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2021-11-02T08:43:29-07:00"
     }
   ]
 }

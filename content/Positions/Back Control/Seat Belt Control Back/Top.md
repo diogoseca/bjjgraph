@@ -170,7 +170,8 @@ description: "Master Seat Belt Control from top back position. Dominant 4-point 
       "thumbnailUrl": "https://i.ytimg.com/vi/MwxnveKrlxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MwxnveKrlxU",
       "url": "https://www.youtube.com/watch?v=MwxnveKrlxU",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-05-04T09:41:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Seat Belt Control from top back position. Dominant 4-point 
       "thumbnailUrl": "https://i.ytimg.com/vi/rvh8MFq_tb0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rvh8MFq_tb0",
       "url": "https://www.youtube.com/watch?v=rvh8MFq_tb0",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2023-10-13T09:00:45-07:00"
     }
   ]
 }

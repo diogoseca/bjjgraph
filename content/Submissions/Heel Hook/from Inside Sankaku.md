@@ -51,7 +51,8 @@ description: "Master the heel hook from Inside Sankaku position. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/mBjjFZy-w-0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mBjjFZy-w-0",
       "url": "https://www.youtube.com/watch?v=mBjjFZy-w-0",
-      "duration": "PT130S"
+      "duration": "PT130S",
+      "uploadDate": "2019-07-14T06:26:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the heel hook from Inside Sankaku position. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/6gu-n4P9JXo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6gu-n4P9JXo",
       "url": "https://www.youtube.com/watch?v=6gu-n4P9JXo",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2022-08-08T12:30:42-07:00"
     }
   ]
 }

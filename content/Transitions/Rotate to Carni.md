@@ -51,7 +51,8 @@ description: "Rotating to Carni seeks a leg-assisted shoulder clamp after cleari
       "thumbnailUrl": "https://i.ytimg.com/vi/WliTCjEDA-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WliTCjEDA-8",
       "url": "https://www.youtube.com/watch?v=WliTCjEDA-8",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2022-10-11T08:46:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Rotating to Carni seeks a leg-assisted shoulder clamp after cleari
       "thumbnailUrl": "https://i.ytimg.com/vi/nuT1Jk0KVoI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nuT1Jk0KVoI",
       "url": "https://www.youtube.com/watch?v=nuT1Jk0KVoI",
-      "duration": "PT246S"
+      "duration": "PT246S",
+      "uploadDate": "2019-11-09T06:30:02-08:00"
     }
   ]
 }

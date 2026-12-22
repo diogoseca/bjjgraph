@@ -191,7 +191,8 @@ description: "Complete guide to executing the arm drag from clinch bottom. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/KcCBtWfmKZY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KcCBtWfmKZY",
       "url": "https://www.youtube.com/watch?v=KcCBtWfmKZY",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2011-03-16T05:57:09-07:00"
     }
   ]
 }

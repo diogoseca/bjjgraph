@@ -165,7 +165,8 @@ description: "Defend the Darce Choke from Overhook Control with recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/RfQErkvhZI4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RfQErkvhZI4",
       "url": "https://www.youtube.com/watch?v=RfQErkvhZI4",
-      "duration": "PT192S"
+      "duration": "PT192S",
+      "uploadDate": "2024-06-19T09:34:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the Darce Choke from Overhook Control with recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/ug2Kxs54GuU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ug2Kxs54GuU",
       "url": "https://www.youtube.com/watch?v=ug2Kxs54GuU",
-      "duration": "PT714S"
+      "duration": "PT714S",
+      "uploadDate": "2023-04-25T04:40:11-07:00"
     }
   ]
 }

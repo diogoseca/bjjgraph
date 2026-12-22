@@ -191,7 +191,8 @@ description: "Step-by-step guide to finishing the Arm Triangle from Side Control
       "thumbnailUrl": "https://i.ytimg.com/vi/eid4RdAQ4gI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eid4RdAQ4gI",
       "url": "https://www.youtube.com/watch?v=eid4RdAQ4gI",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2017-01-16T07:09:40-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Guillotine Choke from Hindulotine changes the neck enclosure. Clea
       "thumbnailUrl": "https://i.ytimg.com/vi/NqAXUtNqYLk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NqAXUtNqYLk",
       "url": "https://www.youtube.com/watch?v=NqAXUtNqYLk",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2022-04-07T07:52:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Guillotine Choke from Hindulotine changes the neck enclosure. Clea
       "thumbnailUrl": "https://i.ytimg.com/vi/58q16MnT8pM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/58q16MnT8pM",
       "url": "https://www.youtube.com/watch?v=58q16MnT8pM",
-      "duration": "PT264S"
+      "duration": "PT264S",
+      "uploadDate": "2019-09-23T13:30:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Guillotine Choke from Hindulotine changes the neck enclosure. Clea
       "thumbnailUrl": "https://i.ytimg.com/vi/IvSVZuezQGo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IvSVZuezQGo",
       "url": "https://www.youtube.com/watch?v=IvSVZuezQGo",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2022-03-25T03:00:10-07:00"
     }
   ]
 }

@@ -52,7 +52,8 @@ description: "Master the Hip Bump Sweep from Closed Guard. Step-by-step executio
       "thumbnailUrl": "https://i.ytimg.com/vi/jh04Qp8n32Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jh04Qp8n32Y?start=25",
       "url": "https://www.youtube.com/watch?v=jh04Qp8n32Y",
-      "duration": "PT184S"
+      "duration": "PT184S",
+      "uploadDate": "2016-10-24T14:14:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Hip Bump Sweep from Closed Guard. Step-by-step executio
       "thumbnailUrl": "https://i.ytimg.com/vi/O1hBu9yZkX0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O1hBu9yZkX0",
       "url": "https://www.youtube.com/watch?v=O1hBu9yZkX0",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2020-03-29T09:42:25-07:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Hip Bump Sweep from Closed Guard. Step-by-step executio
       "thumbnailUrl": "https://i.ytimg.com/vi/h8_sHO2W44Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h8_sHO2W44Q",
       "url": "https://www.youtube.com/watch?v=h8_sHO2W44Q",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2023-02-16T04:57:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -82,7 +85,8 @@ description: "Master the Hip Bump Sweep from Closed Guard. Step-by-step executio
       "thumbnailUrl": "https://i.ytimg.com/vi/kGjbaMDs65g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kGjbaMDs65g",
       "url": "https://www.youtube.com/watch?v=kGjbaMDs65g",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2018-08-09T12:42:01-07:00"
     }
   ]
 }

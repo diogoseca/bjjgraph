@@ -191,7 +191,8 @@ description: "How to execute Von Flue Choke in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/0Iv9WUpKb4E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0Iv9WUpKb4E",
       "url": "https://www.youtube.com/watch?v=0Iv9WUpKb4E",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2017-02-23T14:41:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Von Flue Choke in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/ExQHrRPcvLM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ExQHrRPcvLM",
       "url": "https://www.youtube.com/watch?v=ExQHrRPcvLM",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2020-11-02T05:45:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute Von Flue Choke in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/xpWNlOoalKs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xpWNlOoalKs",
       "url": "https://www.youtube.com/watch?v=xpWNlOoalKs",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2020-03-21T14:55:40-07:00"
     }
   ]
 }

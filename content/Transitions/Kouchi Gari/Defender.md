@@ -166,7 +166,8 @@ description: "How to defend against Kouchi Gari in BJJ. Recognition cues, defens
       "thumbnailUrl": "https://i.ytimg.com/vi/V8vTaFAqMmo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/V8vTaFAqMmo",
       "url": "https://www.youtube.com/watch?v=V8vTaFAqMmo",
-      "duration": "PT15S"
+      "duration": "PT15S",
+      "uploadDate": "2012-09-13T16:43:27-07:00"
     }
   ]
 }

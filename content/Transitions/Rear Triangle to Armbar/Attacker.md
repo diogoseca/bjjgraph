@@ -191,7 +191,8 @@ description: "Execute the Rear Triangle to Armbar transition with precision. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/47YDP98Ostc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/47YDP98Ostc",
       "url": "https://www.youtube.com/watch?v=47YDP98Ostc",
-      "duration": "PT156S"
+      "duration": "PT156S",
+      "uploadDate": "2020-04-03T16:34:10-07:00"
     }
   ]
 }

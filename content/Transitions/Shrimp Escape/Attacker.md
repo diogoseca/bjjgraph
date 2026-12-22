@@ -185,7 +185,8 @@ description: "How to execute Shrimp Escape in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/nf8lVz7bKvw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nf8lVz7bKvw",
       "url": "https://www.youtube.com/watch?v=nf8lVz7bKvw",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2018-12-13T13:17:53-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Shrimp Escape in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/CifmPSV7aXY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CifmPSV7aXY",
       "url": "https://www.youtube.com/watch?v=CifmPSV7aXY",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2020-01-09T19:37:52-08:00"
     }
   ]
 }

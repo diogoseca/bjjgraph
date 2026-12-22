@@ -157,7 +157,8 @@ description: "Complete defensive guide for preventing the standing guard pass in
       "thumbnailUrl": "https://i.ytimg.com/vi/GzzXGzrPE2Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GzzXGzrPE2Q",
       "url": "https://www.youtube.com/watch?v=GzzXGzrPE2Q",
-      "duration": "PT306S"
+      "duration": "PT306S",
+      "uploadDate": "2010-04-28T01:12:57-07:00"
     }
   ]
 }

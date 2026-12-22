@@ -165,7 +165,8 @@ description: "Complete guide to defending the Knee Cut from Headquarters in BJJ.
       "thumbnailUrl": "https://i.ytimg.com/vi/yiIHeo7NgsE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yiIHeo7NgsE",
       "url": "https://www.youtube.com/watch?v=yiIHeo7NgsE",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2020-02-19T18:15:49-08:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "How to execute Back Take from 50-50 in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/i5KlsZLgKGs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i5KlsZLgKGs",
       "url": "https://www.youtube.com/watch?v=i5KlsZLgKGs",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2020-05-17T12:20:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Back Take from 50-50 in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/gRTPtnZgdKA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gRTPtnZgdKA",
       "url": "https://www.youtube.com/watch?v=gRTPtnZgdKA",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2022-02-08T19:35:52-08:00"
     }
   ]
 }

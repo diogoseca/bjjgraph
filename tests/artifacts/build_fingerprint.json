@@ -1,26 +1,15 @@
 {
  "_meta": {
-  "app_provenance": {
-   "command": "npm run regenerate:neural",
-   "esbuild": "0.27.0",
-   "git_head": "ec293a94b7e7a51c756640a9d8290664b286cf0e",
-   "inputs": {
-    "tree": "12c7fb047d6094b2b932d15a04deeed24b7fa19b"
-   },
-   "package_version": "1.415.0",
-   "rows_from": "neural/dist",
-   "schema": "app-assets-rebuild-v2"
-  },
-  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-sitemaps-925fcb059/pr-sitemaps-925fcb059",
+  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-video-6e6785ed1/pr-video-6e6785ed1",
   "content_provenance": {
-   "capture_git_head": "925fcb05996690c4928a0bbbc4dadb2d27343ffb",
-   "capture_id": "82de54388021452a9e2657fe89e06e38",
+   "capture_git_head": "6e6785ed1a7e71bc69871b952bfeadee61ca7920",
+   "capture_id": "2cfd85f80f76432aadbb9b4318f494c5",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6323,
    "content_md": 4541,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "9ab178d33756912b2d9494e82562fa046bbf2d88",
+   "content_tree": "0d2e50676b1d99ae37bec2c3a205157311f9ca0d",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -44,12 +33,12 @@
     }
    },
    "output_identity": {
-    "files": 16340,
-    "sha256": "1144f9ef4fd2af387d642729b848629f111f7eee0e70aa865a84a2f5b3347c9b"
+    "files": 16339,
+    "sha256": "167c6da4d4bf04656e935da8174860f32192c633f64acd7959bc26b78b03d770"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-sitemaps/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-sitemaps-925fcb059/pr-sitemaps-925fcb059"
+    "/home/user/bjj-orchestrator/qz/cap-video/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-video-6e6785ed1/pr-video-6e6785ed1"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"

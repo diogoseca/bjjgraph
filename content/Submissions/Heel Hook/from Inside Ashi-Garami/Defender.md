@@ -173,7 +173,8 @@ description: "Defend the heel hook from Inside Ashi-Garami with early recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/gpg88DFH9D4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gpg88DFH9D4",
       "url": "https://www.youtube.com/watch?v=gpg88DFH9D4",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2019-11-08T04:55:05-08:00"
     }
   ]
 }

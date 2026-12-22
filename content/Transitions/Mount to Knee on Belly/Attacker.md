@@ -191,7 +191,8 @@ description: "Learn to execute the Mount to Knee on Belly transition. Master wei
       "thumbnailUrl": "https://i.ytimg.com/vi/McA9cPwx22g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/McA9cPwx22g?start=41",
       "url": "https://www.youtube.com/watch?v=McA9cPwx22g",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2017-06-05T08:52:30-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master front headlock control in BJJ. Complete offensive system fo
       "thumbnailUrl": "https://i.ytimg.com/vi/R-D4swX69mE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R-D4swX69mE",
       "url": "https://www.youtube.com/watch?v=R-D4swX69mE",
-      "duration": "PT189S"
+      "duration": "PT189S",
+      "uploadDate": "2026-10-03T09:00:03-07:00"
     }
   ]
 }

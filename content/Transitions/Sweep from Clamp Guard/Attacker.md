@@ -191,7 +191,8 @@ description: "Master the offensive sweep from Clamp Guard. Learn to time sweep e
       "thumbnailUrl": "https://i.ytimg.com/vi/GFCYfh1c72Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GFCYfh1c72Q",
       "url": "https://www.youtube.com/watch?v=GFCYfh1c72Q",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2025-09-13T06:00:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the offensive sweep from Clamp Guard. Learn to time sweep e
       "thumbnailUrl": "https://i.ytimg.com/vi/5nxG_35bTvY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5nxG_35bTvY",
       "url": "https://www.youtube.com/watch?v=5nxG_35bTvY",
-      "duration": "PT156S"
+      "duration": "PT156S",
+      "uploadDate": "2025-08-11T06:00:13-07:00"
     }
   ]
 }

@@ -328,7 +328,7 @@ The shared defending card uses `_mcBlock` on surface `"panic"` (`data-panic-mc-o
 Correct answers pump escape odds and deal the next card; wrong answers reveal without a boost
 and break momentum. Expiry reveals a miss. Reveal/Got-it is the cold-pool fallback, with one
 warm-upgrade attempt per deck. Seeing the answer permanently prevents that upgrade, even
-after Space hides it or paging brings it back. The meter is 165×7px.
+after Space hides it or paging brings it back.
 
 **Danger animation**, beside Answer time in Rolling, uses permanent boolean `dangerAnimation`
 (default `true`). Off removes pulsing edges and card warnings, retaining static catch status,
@@ -367,8 +367,7 @@ A staged technique's own option gets the action accent and commit verb ("Finish 
 submission, "Execute" otherwise), with its deal position preserved (`_highlightStagedCard`).
 Commit executes in place with pulse path `[tech, tech]`; the pair label names the action.
 Arriving on or clicking the defending orb opens the generic defending card and escape hand
-calmly. Only an in-roll opponent catch enables the vignette and defensive question clock. The meter reads Win (blue) left and
-Lose (red) right, mirroring `adv.cur`; category tracking is .05em so SUBMISSION fits.
+calmly. Only an in-roll opponent catch enables the vignette and defensive question clock.
 
 ### The hand
 

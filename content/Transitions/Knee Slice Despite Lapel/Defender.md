@@ -165,7 +165,8 @@ description: "How to defend against Knee Slice Despite Lapel in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/HrWUpisdg80/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HrWUpisdg80",
       "url": "https://www.youtube.com/watch?v=HrWUpisdg80",
-      "duration": "PT244S"
+      "duration": "PT244S",
+      "uploadDate": "2026-08-02T18:13:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Knee Slice Despite Lapel in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/fpHh5-DyeAk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fpHh5-DyeAk",
       "url": "https://www.youtube.com/watch?v=fpHh5-DyeAk",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2022-01-14T21:14:29-08:00"
     }
   ]
 }

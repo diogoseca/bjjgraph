@@ -51,7 +51,8 @@ description: "Master the Kimura shoulder lock from front headlock in BJJ. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/H8falUKaNMQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/H8falUKaNMQ?start=24",
       "url": "https://www.youtube.com/watch?v=H8falUKaNMQ",
-      "duration": "PT125S"
+      "duration": "PT125S",
+      "uploadDate": "2020-07-05T04:27:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kimura shoulder lock from front headlock in BJJ. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/fgJhHt03Klk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fgJhHt03Klk",
       "url": "https://www.youtube.com/watch?v=fgJhHt03Klk",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2022-06-16T18:43:34-07:00"
     }
   ]
 }

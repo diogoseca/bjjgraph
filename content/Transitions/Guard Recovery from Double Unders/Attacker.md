@@ -191,7 +191,8 @@ description: "Master the attacker perspective for guard recovery from double und
       "thumbnailUrl": "https://i.ytimg.com/vi/YZkWd9yDOjg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YZkWd9yDOjg",
       "url": "https://www.youtube.com/watch?v=YZkWd9yDOjg",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-01-10T19:31:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the attacker perspective for guard recovery from double und
       "thumbnailUrl": "https://i.ytimg.com/vi/1UOj60dc540/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1UOj60dc540",
       "url": "https://www.youtube.com/watch?v=1UOj60dc540",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2021-12-23T20:56:07-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Master the attacker perspective for guard recovery from double und
       "thumbnailUrl": "https://i.ytimg.com/vi/PlvedjiTZ3U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PlvedjiTZ3U",
       "url": "https://www.youtube.com/watch?v=PlvedjiTZ3U",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2019-11-05T10:59:55-08:00"
     }
   ]
 }

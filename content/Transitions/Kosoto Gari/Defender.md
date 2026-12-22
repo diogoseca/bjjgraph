@@ -166,7 +166,8 @@ description: "How to defend against Kosoto Gari in BJJ. Recognition cues, defens
       "thumbnailUrl": "https://i.ytimg.com/vi/KG3kJoh57uk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KG3kJoh57uk",
       "url": "https://www.youtube.com/watch?v=KG3kJoh57uk",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2020-12-06T02:19:23-08:00"
     }
   ]
 }

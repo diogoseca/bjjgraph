@@ -191,7 +191,8 @@ description: "Step-by-step guide to finishing the bow and arrow choke from body 
       "thumbnailUrl": "https://i.ytimg.com/vi/R5LFNqtx1ps/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R5LFNqtx1ps",
       "url": "https://www.youtube.com/watch?v=R5LFNqtx1ps",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2019-01-31T11:45:01-08:00"
     }
   ]
 }

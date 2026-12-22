@@ -260,6 +260,14 @@ jobs:
       - name: Every internal link leads to a built page (gate)
         run: python3 scripts/check_internal_links.py
 
+      # VIDEO (v1.416.0): every VideoObject of every built page carries name, thumbnailUrl and uploadDate (Google's
+      # three required fields; the markup emits an item only for a clip whose upload date is stored), a block that does
+      # not parse is a finding, and the items, counted once per page, are at least the floor in
+      # tests/artifacts/video_items_baseline.json. Deploy-only beside the links gate (scripts/check_build_chains.py);
+      # e2e-full.yml runs it on the PR's own build, ci-validate.yml runs its source half.
+      - name: Every video item carries its name, thumbnail and upload date (gate)
+        run: python3 scripts/check_video_items.py --built
+
       # Every displayed placeholder fails, with or without a configured ref.
       - name: Systems payload gate (dead highlights + dead affiliate links)
         env:

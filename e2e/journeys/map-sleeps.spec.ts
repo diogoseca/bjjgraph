@@ -20,7 +20,8 @@ import { expect, test, type Page } from "@playwright/test"
  *
  * THE CLAIMS, each red under the mutant named (a mutant of the app removing the one thing the claim is about), and WHERE it
  * goes red, as measured on 8 Dec (scratch/shared/sleep/mutants.py, every mutant's own run):
- *  1. ASLEEP AT REST, AND THE SLEEPING MAP IS THE MAP: after the boot no frame is drawn for 1.5 s of real time, and a frame
+ *  1. ASLEEP AT REST, AND THE SLEEPING MAP IS THE MAP: after the boot no frame is drawn for 5 s of real time (`LONG_MS`; 1.5 s
+ *     until v1.416.1, below), and a frame
  *     forced then is, pixel for pixel, the canvas that was left. A mover that forgot to say it moves would differ there: the
  *     general gate for every animation the inventory might have missed, here on the boot's own board. Its window, and the first
  *     of "due", `_again` and 13, opens once the page's own hand has settled (`handSettles`, 14's premise; 9 Dec 2026): nothing
@@ -34,6 +35,13 @@ import { expect, test, type Page } from "@playwright/test"
  *                                                                             red at "the sleeping map is the map"
  *       M14  a write of the value already there counts as a change (the reader's layout pass rewrites its parts' attributes
  *            from its own frame)                                              red at "a frame was drawn at rest" (23 dom wakes)
+ *     THE LONG WINDOW (WINBAR-F, v1.416.1; the independent reader of PR #576, finding 2). A window opens only where the map has no
+ *     deadline of its own inside it (`restsFor`), so a map that wakes itself for ever on a deadline longer than the window was never
+ *     seen (2 s, against windows of 1 and 1.5 s). This one is 5 s, so a waker of ANY period up to 5 s is
+ *     red here, whichever way it wakes: by its own deadline, at the window's opening; by a plain timer, inside the window.
+ *       MSELF2   a deadline 2 s on, asked for by every frame          red at "no wake of its own inside the next 5000 ms"
+ *       MSELF45  a plain timer that asks for a frame every 4.5 s      red at "a frame was drawn at rest" (rows map-sleeps-self-*)
+ *     (Against the 1.5 s window MSELF2 passed unseen; MSELF45 was red there only when its phase fell inside, about one run in three.)
  *  2. A WAKE FOR EACH WAKER (`wakesBy`): the act, outside any frame; then a frame is drawn; the waker the counter names is the
  *     one under test; and what the act changed is on the canvas. Where the act ALSO wakes the map another way in this harness
  *     (a beat, a DOM change), the picture arrives anyway and the kill is the COUNTER's: those are marked, so nobody reads them
@@ -207,13 +215,23 @@ const pixels = (page: Page): Promise<number> => page.evaluate(() => {
  *  with a wake still to come: "woke inside the window: {due: 1}" 2 of 2 on the drawer's press (the end of `userActiveNow`'s 4 s,
  *  by design: the follow camera takes over then) and {dom: 1} once after a move played (its next hand still arriving); green
  *  9 of 9 at --workers=1. `wakesBy` opens on it too. Both are the app's rule (a map asleep at a deadline wakes for it; a DOM change wakes it), so the window
- *  waits them out. A deadline re-armed for ever, or a hand that never settles, is red here (the wait's 30 s), never absorbed. */
-const restsFor = (page: Page, ms: number) => page.waitForFunction((ms) => {
-  const a = (window as any).__neural, said = document.querySelector("[data-choice-value-status]")?.textContent || ""
-  const hand = !/…$/.test(said) && !(a._choiceMediaQueue || []).length && !a._choiceMediaActive
-    && [...document.querySelectorAll(".ng-choice-media img")].every((i) => (i as HTMLImageElement).complete)
-  return a._zz != null && a._dueT - performance.now() / 1000 > ms / 1000 + 0.25 && hand
-}, ms, { timeout: 30_000 })
+ *  waits them out. A hand that never settles, or a deadline re-armed for ever that is never further off than the window and its
+ *  quarter second, is red here (the wait's 30 s), never absorbed. A deadline further off than that is outside what THIS window
+ *  claims, however often it comes back, so a slow waker needs a long window: `LONG_MS`, in the first test. */
+const LONG_MS = 5000
+async function restsFor(page: Page, ms: number) {
+  const opened = await page.waitForFunction((ms) => {
+    const a = (window as any).__neural, said = document.querySelector("[data-choice-value-status]")?.textContent || ""
+    const hand = !/…$/.test(said) && !(a._choiceMediaQueue || []).length && !a._choiceMediaActive
+      && [...document.querySelectorAll(".ng-choice-media img")].every((i) => (i as HTMLImageElement).complete)
+    return a._zz != null && a._dueT - performance.now() / 1000 > ms / 1000 + 0.25 && hand
+  }, ms, { timeout: 30_000 }).then(() => null, async (e: Error) => {
+    if (e.name !== "TimeoutError") throw e
+    return page.evaluate(() => { const a = (window as any).__neural
+      return { asleep: a._zz != null, nextWakeIn: +(a._dueT - performance.now() / 1000).toFixed(2), by: a._dueWhy, woke: { ...a._fr.woke }, line: document.querySelector("[data-choice-value-status]")?.textContent || "" } })
+  })
+  expect(opened, `the map comes to rest, its hand settled, with no wake of its own inside the next ${ms} ms (30 s waited)`).toBeNull()
+}
 
 /** asleep for `ms` of real time: not one frame drawn, still asleep at the end */
 async function staysAsleep(page: Page, ms = 1500) {
@@ -313,7 +331,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await boot(page)
     const settled = await handSettles(page)
     expect(settled, "premise: the page's hand settles, the map asleep through a quiet second").toBeGreaterThanOrEqual(0)
-    await staysAsleep(page, 1500)
+    await staysAsleep(page, LONG_MS)
     await fixedPoint(page)
   })
 

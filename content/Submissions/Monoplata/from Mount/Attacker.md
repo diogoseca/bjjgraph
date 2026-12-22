@@ -185,7 +185,8 @@ description: "How to execute Monoplata from Mount in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/Js6AH2v78Qo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Js6AH2v78Qo",
       "url": "https://www.youtube.com/watch?v=Js6AH2v78Qo",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2023-02-17T14:51:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Monoplata from Mount in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/bBxjErpbBy8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bBxjErpbBy8",
       "url": "https://www.youtube.com/watch?v=bBxjErpbBy8",
-      "duration": "PT252S"
+      "duration": "PT252S",
+      "uploadDate": "2020-04-23T01:43:04-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Monoplata from Mount in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/kXwTSv13ATw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kXwTSv13ATw",
       "url": "https://www.youtube.com/watch?v=kXwTSv13ATw",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2019-06-05T17:40:58-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Knee Tap takedown in BJJ. Wrestling-based technique fro
       "thumbnailUrl": "https://i.ytimg.com/vi/vK7xJrBO3Jc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vK7xJrBO3Jc",
       "url": "https://www.youtube.com/watch?v=vK7xJrBO3Jc",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2022-07-03T10:25:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Knee Tap takedown in BJJ. Wrestling-based technique fro
       "thumbnailUrl": "https://i.ytimg.com/vi/b459BzZNmTA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/b459BzZNmTA",
       "url": "https://www.youtube.com/watch?v=b459BzZNmTA",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2020-08-14T16:15:24-07:00"
     }
   ]
 }

@@ -157,7 +157,8 @@ description: "Defensive guide for surviving and escaping the paper cutter choke 
       "thumbnailUrl": "https://i.ytimg.com/vi/oUAtAggATDg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oUAtAggATDg",
       "url": "https://www.youtube.com/watch?v=oUAtAggATDg",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2020-01-05T20:17:46-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defensive guide for surviving and escaping the paper cutter choke 
       "thumbnailUrl": "https://i.ytimg.com/vi/MIgIjgc4olg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MIgIjgc4olg?start=55",
       "url": "https://www.youtube.com/watch?v=MIgIjgc4olg",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2016-04-24T14:53:43-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Defensive guide for surviving and escaping the paper cutter choke 
       "thumbnailUrl": "https://i.ytimg.com/vi/JSQ2Hc6KQbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JSQ2Hc6KQbA",
       "url": "https://www.youtube.com/watch?v=JSQ2Hc6KQbA",
-      "duration": "PT155S"
+      "duration": "PT155S",
+      "uploadDate": "2020-09-05T03:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Defensive guide for surviving and escaping the paper cutter choke 
       "thumbnailUrl": "https://i.ytimg.com/vi/iaHCShqMFvs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iaHCShqMFvs",
       "url": "https://www.youtube.com/watch?v=iaHCShqMFvs",
-      "duration": "PT228S"
+      "duration": "PT228S",
+      "uploadDate": "2023-10-30T17:40:29-07:00"
     }
   ]
 }

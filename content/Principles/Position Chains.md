@@ -157,7 +157,8 @@ description: "Link short sequences of positions with clear control checkpoints a
       "description": "Position Chains film study: Transitioning into mount.",
       "thumbnailUrl": "https://i.ytimg.com/vi/gtHMHpP3sd4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gtHMHpP3sd4",
-      "url": "https://www.youtube.com/watch?v=gtHMHpP3sd4"
+      "url": "https://www.youtube.com/watch?v=gtHMHpP3sd4",
+      "uploadDate": "2026-02-12T15:25:38-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Link short sequences of positions with clear control checkpoints a
       "thumbnailUrl": "https://i.ytimg.com/vi/X0pxgQGcvgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X0pxgQGcvgI",
       "url": "https://www.youtube.com/watch?v=X0pxgQGcvgI",
-      "duration": "PT872S"
+      "duration": "PT872S",
+      "uploadDate": "2020-04-11T14:13:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Link short sequences of positions with clear control checkpoints a
       "thumbnailUrl": "https://i.ytimg.com/vi/JDpqQJdktq4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JDpqQJdktq4",
       "url": "https://www.youtube.com/watch?v=JDpqQJdktq4",
-      "duration": "PT287S"
+      "duration": "PT287S",
+      "uploadDate": "2018-08-02T15:00:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Link short sequences of positions with clear control checkpoints a
       "thumbnailUrl": "https://i.ytimg.com/vi/e3NL2SQZPV0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e3NL2SQZPV0",
       "url": "https://www.youtube.com/watch?v=e3NL2SQZPV0",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-08-19T11:25:33-07:00"
     }
   ]
 }

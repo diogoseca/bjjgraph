@@ -165,7 +165,8 @@ description: "How to counter hand fighting defense from back control in BJJ. Mai
       "thumbnailUrl": "https://i.ytimg.com/vi/51cmLSANvsw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/51cmLSANvsw?start=35",
       "url": "https://www.youtube.com/watch?v=51cmLSANvsw",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2025-06-03T18:00:04-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to defend against Reverse X-Guard Sweep in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/hGAJrQP3QDs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hGAJrQP3QDs",
       "url": "https://www.youtube.com/watch?v=hGAJrQP3QDs",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2020-04-13T09:32:59-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master Crucifix Top in BJJ. Dominant arm-trapping control with sys
       "thumbnailUrl": "https://i.ytimg.com/vi/-Vmyjv8-WFw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-Vmyjv8-WFw",
       "url": "https://www.youtube.com/watch?v=-Vmyjv8-WFw",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-11-18T02:00:00-08:00"
     }
   ]
 }

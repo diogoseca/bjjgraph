@@ -51,7 +51,8 @@ description: "Learn the Triangle from Guard in BJJ. Step-by-step entry from Miss
       "thumbnailUrl": "https://i.ytimg.com/vi/Ekg3PrW62Ts/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ekg3PrW62Ts",
       "url": "https://www.youtube.com/watch?v=Ekg3PrW62Ts",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2020-07-12T00:33:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn the Triangle from Guard in BJJ. Step-by-step entry from Miss
       "thumbnailUrl": "https://i.ytimg.com/vi/8osperxGvxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8osperxGvxU",
       "url": "https://www.youtube.com/watch?v=8osperxGvxU",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2017-08-11T13:26:05-07:00"
     }
   ]
 }

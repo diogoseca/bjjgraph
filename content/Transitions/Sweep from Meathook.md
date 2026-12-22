@@ -51,7 +51,8 @@ description: "Master the Sweep from Meathook in BJJ. Convert Rubber Guard arm is
       "thumbnailUrl": "https://i.ytimg.com/vi/pJ4G8hW6dIE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pJ4G8hW6dIE",
       "url": "https://www.youtube.com/watch?v=pJ4G8hW6dIE",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2019-08-02T17:02:28-07:00"
     }
   ]
 }

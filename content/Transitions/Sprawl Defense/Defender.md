@@ -173,7 +173,8 @@ description: "How to counter the sprawl in BJJ. Strategies for completing takedo
       "thumbnailUrl": "https://i.ytimg.com/vi/CZ-TUSCkvSs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CZ-TUSCkvSs?start=52",
       "url": "https://www.youtube.com/watch?v=CZ-TUSCkvSs",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2022-09-25T23:11:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to counter the sprawl in BJJ. Strategies for completing takedo
       "thumbnailUrl": "https://i.ytimg.com/vi/suLByvCIBN4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/suLByvCIBN4",
       "url": "https://www.youtube.com/watch?v=suLByvCIBN4",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2020-09-23T06:52:15-07:00"
     }
   ]
 }

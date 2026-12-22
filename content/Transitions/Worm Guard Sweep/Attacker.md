@@ -191,7 +191,8 @@ description: "Execute the Worm Guard Sweep in BJJ. Complete offensive guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/rCFiQeV6aHU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rCFiQeV6aHU",
       "url": "https://www.youtube.com/watch?v=rCFiQeV6aHU",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2022-12-04T08:09:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Worm Guard Sweep in BJJ. Complete offensive guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/BHwU-bbyvkc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BHwU-bbyvkc",
       "url": "https://www.youtube.com/watch?v=BHwU-bbyvkc",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2022-04-16T04:24:11-07:00"
     }
   ]
 }

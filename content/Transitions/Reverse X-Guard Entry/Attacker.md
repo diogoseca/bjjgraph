@@ -185,7 +185,8 @@ description: "How to execute Reverse X-Guard Entry in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/dISye8G6dpU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dISye8G6dpU",
       "url": "https://www.youtube.com/watch?v=dISye8G6dpU",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2023-01-09T23:00:10-08:00"
     }
   ]
 }

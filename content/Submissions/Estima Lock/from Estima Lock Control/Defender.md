@@ -165,7 +165,8 @@ description: "Learn to defend against the Estima Lock finish from Estima Lock co
       "thumbnailUrl": "https://i.ytimg.com/vi/ESNrUEVZOL8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ESNrUEVZOL8",
       "url": "https://www.youtube.com/watch?v=ESNrUEVZOL8",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2019-09-26T19:45:27-07:00"
     }
   ]
 }

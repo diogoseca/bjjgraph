@@ -165,7 +165,8 @@ description: "How to defend against Brabo Choke in BJJ. Recognition, escape path
       "thumbnailUrl": "https://i.ytimg.com/vi/d1YBV8UTKds/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d1YBV8UTKds",
       "url": "https://www.youtube.com/watch?v=d1YBV8UTKds",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2022-07-21T04:41:20-07:00"
     }
   ]
 }

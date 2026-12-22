@@ -157,7 +157,8 @@ description: "Defensive concepts help you rank threats, protect vulnerable areas
       "description": "Defensive Concepts film study: Protecting your head.",
       "thumbnailUrl": "https://i.ytimg.com/vi/0VwPBCmvU3s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0VwPBCmvU3s",
-      "url": "https://www.youtube.com/watch?v=0VwPBCmvU3s"
+      "url": "https://www.youtube.com/watch?v=0VwPBCmvU3s",
+      "uploadDate": "2022-07-23T14:30:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defensive concepts help you rank threats, protect vulnerable areas
       "thumbnailUrl": "https://i.ytimg.com/vi/ce_0XT1BBQA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ce_0XT1BBQA",
       "url": "https://www.youtube.com/watch?v=ce_0XT1BBQA",
-      "duration": "PT1251S"
+      "duration": "PT1251S",
+      "uploadDate": "2019-06-24T05:22:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Defensive concepts help you rank threats, protect vulnerable areas
       "thumbnailUrl": "https://i.ytimg.com/vi/775gXyYzB08/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/775gXyYzB08",
       "url": "https://www.youtube.com/watch?v=775gXyYzB08",
-      "duration": "PT521S"
+      "duration": "PT521S",
+      "uploadDate": "2019-08-02T10:17:46-07:00"
     }
   ]
 }

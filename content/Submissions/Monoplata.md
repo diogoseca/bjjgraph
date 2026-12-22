@@ -51,7 +51,8 @@ description: "Master the Monoplata submission in BJJ. Complete guide covering se
       "thumbnailUrl": "https://i.ytimg.com/vi/u9fF8OCRDks/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u9fF8OCRDks",
       "url": "https://www.youtube.com/watch?v=u9fF8OCRDks",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2020-04-16T15:27:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Monoplata submission in BJJ. Complete guide covering se
       "thumbnailUrl": "https://i.ytimg.com/vi/5J6Gtv1hAMo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5J6Gtv1hAMo",
       "url": "https://www.youtube.com/watch?v=5J6Gtv1hAMo",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2021-03-08T10:42:34-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Monoplata submission in BJJ. Complete guide covering se
       "thumbnailUrl": "https://i.ytimg.com/vi/DeVb2R8SQL4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DeVb2R8SQL4",
       "url": "https://www.youtube.com/watch?v=DeVb2R8SQL4",
-      "duration": "PT18S"
+      "duration": "PT18S",
+      "uploadDate": "2022-05-06T08:12:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Monoplata submission in BJJ. Complete guide covering se
       "thumbnailUrl": "https://i.ytimg.com/vi/kXwTSv13ATw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kXwTSv13ATw",
       "url": "https://www.youtube.com/watch?v=kXwTSv13ATw",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2019-06-05T17:40:58-07:00"
     }
   ]
 }

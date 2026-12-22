@@ -171,7 +171,8 @@ description: "Master Z-Guard Top in BJJ. Complete guide covering passing strateg
       "thumbnailUrl": "https://i.ytimg.com/vi/39EhiiW-p6o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/39EhiiW-p6o",
       "url": "https://www.youtube.com/watch?v=39EhiiW-p6o",
-      "duration": "PT151S"
+      "duration": "PT151S",
+      "uploadDate": "2019-01-18T11:15:35-08:00"
     }
   ]
 }

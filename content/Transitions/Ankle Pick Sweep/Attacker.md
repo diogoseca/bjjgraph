@@ -191,7 +191,8 @@ description: "How to execute Ankle Pick Sweep in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/pF7jaKzHra0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pF7jaKzHra0",
       "url": "https://www.youtube.com/watch?v=pF7jaKzHra0",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2022-07-03T15:39:15-07:00"
     }
   ]
 }

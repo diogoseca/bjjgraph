@@ -157,7 +157,8 @@ description: "Defend against the Posture Up from Triangle in BJJ. Maintain trian
       "thumbnailUrl": "https://i.ytimg.com/vi/wuu5WWcNfY0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wuu5WWcNfY0",
       "url": "https://www.youtube.com/watch?v=wuu5WWcNfY0",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-08-05T13:08:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend against the Posture Up from Triangle in BJJ. Maintain trian
       "thumbnailUrl": "https://i.ytimg.com/vi/M3_VDLm6PoE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M3_VDLm6PoE",
       "url": "https://www.youtube.com/watch?v=M3_VDLm6PoE",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2022-01-02T20:49:02-08:00"
     }
   ]
 }

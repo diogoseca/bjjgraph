@@ -157,7 +157,8 @@ description: "Defend the Clock Choke from Rodeo Ride in BJJ. Recognition cues, g
       "thumbnailUrl": "https://i.ytimg.com/vi/9x_quJLuJl0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9x_quJLuJl0",
       "url": "https://www.youtube.com/watch?v=9x_quJLuJl0",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2007-12-20T20:24:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend the Clock Choke from Rodeo Ride in BJJ. Recognition cues, g
       "thumbnailUrl": "https://i.ytimg.com/vi/bHIR07WZ8yI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bHIR07WZ8yI",
       "url": "https://www.youtube.com/watch?v=bHIR07WZ8yI",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2022-04-03T10:55:03-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Defend the Clock Choke from Rodeo Ride in BJJ. Recognition cues, g
       "thumbnailUrl": "https://i.ytimg.com/vi/vckXustqtpQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vckXustqtpQ",
       "url": "https://www.youtube.com/watch?v=vckXustqtpQ",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2021-03-08T03:37:25-08:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Defend the Clock Choke from Rodeo Ride in BJJ. Recognition cues, g
       "thumbnailUrl": "https://i.ytimg.com/vi/Ivs8Lt1oI0I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ivs8Lt1oI0I",
       "url": "https://www.youtube.com/watch?v=Ivs8Lt1oI0I",
-      "duration": "PT103S"
+      "duration": "PT103S",
+      "uploadDate": "2020-07-30T09:30:01-07:00"
     }
   ]
 }

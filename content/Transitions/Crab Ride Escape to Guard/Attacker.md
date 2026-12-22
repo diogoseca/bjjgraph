@@ -197,7 +197,8 @@ description: "Learn to execute the Crab Ride Escape to Guard as the bottom playe
       "thumbnailUrl": "https://i.ytimg.com/vi/-S6bU0mQp1Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-S6bU0mQp1Y",
       "url": "https://www.youtube.com/watch?v=-S6bU0mQp1Y",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2021-07-30T20:26:33-07:00"
     }
   ]
 }

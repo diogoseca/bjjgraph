@@ -170,7 +170,8 @@ description: "Master defensive strategies from Cross Body Ride Bottom in BJJ. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/hghlBKHON1s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hghlBKHON1s",
       "url": "https://www.youtube.com/watch?v=hghlBKHON1s",
-      "duration": "PT307S"
+      "duration": "PT307S",
+      "uploadDate": "2020-08-10T18:11:56-07:00"
     }
   ]
 }

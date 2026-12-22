@@ -170,7 +170,8 @@ description: "Master Kimura Trap Bottom in BJJ. Defensive control position with 
       "thumbnailUrl": "https://i.ytimg.com/vi/eIGogiDi0XI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eIGogiDi0XI",
       "url": "https://www.youtube.com/watch?v=eIGogiDi0XI",
-      "duration": "PT293S"
+      "duration": "PT293S",
+      "uploadDate": "2022-05-05T12:00:13-07:00"
     }
   ]
 }

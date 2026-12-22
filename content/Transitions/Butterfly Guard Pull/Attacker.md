@@ -191,7 +191,8 @@ description: "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, ti
       "thumbnailUrl": "https://i.ytimg.com/vi/5jFOssG9Gi0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5jFOssG9Gi0",
       "url": "https://www.youtube.com/watch?v=5jFOssG9Gi0",
-      "duration": "PT296S"
+      "duration": "PT296S",
+      "uploadDate": "2020-06-13T18:05:06-07:00"
     }
   ]
 }

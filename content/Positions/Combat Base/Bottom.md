@@ -152,7 +152,8 @@ description: "Master Combat Base bottom in BJJ. Guard player's guide to retainin
       "thumbnailUrl": "https://i.ytimg.com/vi/iR4_EYOBjJ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iR4_EYOBjJ0",
       "url": "https://www.youtube.com/watch?v=iR4_EYOBjJ0",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2021-08-04T16:32:56-07:00"
     }
   ]
 }

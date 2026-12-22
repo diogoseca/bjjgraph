@@ -157,7 +157,8 @@ description: "Complete guide to preventing posture recovery from Williams Guard.
       "thumbnailUrl": "https://i.ytimg.com/vi/JiBpEOPBkGs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JiBpEOPBkGs?start=175",
       "url": "https://www.youtube.com/watch?v=JiBpEOPBkGs",
-      "duration": "PT372S"
+      "duration": "PT372S",
+      "uploadDate": "2020-11-25T19:55:37-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Complete guide to preventing posture recovery from Williams Guard.
       "thumbnailUrl": "https://i.ytimg.com/vi/P4MZrC6752A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P4MZrC6752A",
       "url": "https://www.youtube.com/watch?v=P4MZrC6752A",
-      "duration": "PT69S"
+      "duration": "PT69S",
+      "uploadDate": "2020-03-04T21:10:22-08:00"
     }
   ]
 }

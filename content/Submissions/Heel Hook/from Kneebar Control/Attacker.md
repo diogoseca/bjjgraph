@@ -191,7 +191,8 @@ description: "Master attacking the heel hook from kneebar control. Grip transiti
       "thumbnailUrl": "https://i.ytimg.com/vi/HQSxxYL1Aew/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HQSxxYL1Aew",
       "url": "https://www.youtube.com/watch?v=HQSxxYL1Aew",
-      "duration": "PT26S"
+      "duration": "PT26S",
+      "uploadDate": "2021-10-22T20:55:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master attacking the heel hook from kneebar control. Grip transiti
       "thumbnailUrl": "https://i.ytimg.com/vi/B8q8wZx0b74/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/B8q8wZx0b74",
       "url": "https://www.youtube.com/watch?v=B8q8wZx0b74",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2020-12-02T06:03:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Master attacking the heel hook from kneebar control. Grip transiti
       "thumbnailUrl": "https://i.ytimg.com/vi/6gu-n4P9JXo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6gu-n4P9JXo",
       "url": "https://www.youtube.com/watch?v=6gu-n4P9JXo",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2022-08-08T12:30:42-07:00"
     }
   ]
 }

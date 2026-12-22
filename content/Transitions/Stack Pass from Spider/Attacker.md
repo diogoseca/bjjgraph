@@ -197,7 +197,8 @@ description: "Master the Stack Pass from Spider Guard as the passer. Learn timin
       "thumbnailUrl": "https://i.ytimg.com/vi/Flp_LvZE1YE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Flp_LvZE1YE",
       "url": "https://www.youtube.com/watch?v=Flp_LvZE1YE",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2016-02-17T11:47:46-08:00"
     }
   ]
 }

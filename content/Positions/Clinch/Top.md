@@ -170,7 +170,8 @@ description: "Master the clinch position in BJJ with comprehensive grip fighting
       "thumbnailUrl": "https://i.ytimg.com/vi/WU31d086kQc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WU31d086kQc",
       "url": "https://www.youtube.com/watch?v=WU31d086kQc",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2025-09-05T07:58:10-07:00"
     }
   ]
 }

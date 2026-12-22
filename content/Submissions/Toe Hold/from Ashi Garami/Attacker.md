@@ -185,7 +185,8 @@ description: "Learn to execute the toe hold from Ashi Garami top position. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/tUKGafnOlJo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tUKGafnOlJo",
       "url": "https://www.youtube.com/watch?v=tUKGafnOlJo",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2018-07-05T11:23:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Learn to execute the toe hold from Ashi Garami top position. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/Kx8gZ3QdO8s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Kx8gZ3QdO8s",
       "url": "https://www.youtube.com/watch?v=Kx8gZ3QdO8s",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2023-12-19T20:47:43-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Learn to execute the toe hold from Ashi Garami top position. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/o-xpj81VZzE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o-xpj81VZzE",
       "url": "https://www.youtube.com/watch?v=o-xpj81VZzE",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2021-08-12T12:54:49-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to defend against Butterfly Smash in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/gOAmddWFLXE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gOAmddWFLXE",
       "url": "https://www.youtube.com/watch?v=gOAmddWFLXE",
-      "duration": "PT753S"
+      "duration": "PT753S",
+      "uploadDate": "2021-09-22T13:59:06-07:00"
     }
   ]
 }

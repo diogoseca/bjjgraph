@@ -197,7 +197,8 @@ description: "Execute the hip escape from Ushiro Kesa Gatame. Step-by-step guide
       "thumbnailUrl": "https://i.ytimg.com/vi/4QuzAAucQsA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4QuzAAucQsA",
       "url": "https://www.youtube.com/watch?v=4QuzAAucQsA",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-02-04T19:00:00-08:00"
     }
   ]
 }

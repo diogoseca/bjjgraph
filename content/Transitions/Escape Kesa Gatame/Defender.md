@@ -157,7 +157,8 @@ description: "Defend against Escape from Kesa Gatame in BJJ. Learn to maintain k
       "thumbnailUrl": "https://i.ytimg.com/vi/g2DJyaBI2pk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/g2DJyaBI2pk",
       "url": "https://www.youtube.com/watch?v=g2DJyaBI2pk",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2018-02-19T22:49:23-08:00"
     }
   ]
 }

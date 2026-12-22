@@ -191,7 +191,8 @@ description: "Execute the Hitchhiker Escape from Armbar in BJJ. Step-by-step rot
       "thumbnailUrl": "https://i.ytimg.com/vi/3EG4Gfs30V8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3EG4Gfs30V8",
       "url": "https://www.youtube.com/watch?v=3EG4Gfs30V8",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2019-07-23T21:13:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Hitchhiker Escape from Armbar in BJJ. Step-by-step rot
       "thumbnailUrl": "https://i.ytimg.com/vi/O9nAcCVqIJU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O9nAcCVqIJU",
       "url": "https://www.youtube.com/watch?v=O9nAcCVqIJU",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2023-10-05T19:21:15-07:00"
     }
   ]
 }

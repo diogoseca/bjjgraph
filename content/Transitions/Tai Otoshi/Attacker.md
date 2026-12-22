@@ -191,7 +191,8 @@ description: "How to execute Tai Otoshi in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/DUiZ8JZkGx8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DUiZ8JZkGx8",
       "url": "https://www.youtube.com/watch?v=DUiZ8JZkGx8",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2017-12-08T13:16:12-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Tai Otoshi in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/bPPigY8SxRc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bPPigY8SxRc?start=29",
       "url": "https://www.youtube.com/watch?v=bPPigY8SxRc",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2011-04-06T11:01:49-07:00"
     }
   ]
 }

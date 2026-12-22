@@ -185,7 +185,8 @@ description: "How to execute Triangle from Closed Guard in BJJ. Attacking perspe
       "thumbnailUrl": "https://i.ytimg.com/vi/9pjdpFCr4UI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9pjdpFCr4UI?start=16",
       "url": "https://www.youtube.com/watch?v=9pjdpFCr4UI",
-      "duration": "PT294S"
+      "duration": "PT294S",
+      "uploadDate": "2015-04-13T13:20:19-07:00"
     }
   ]
 }

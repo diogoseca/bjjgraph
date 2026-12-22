@@ -51,7 +51,8 @@ description: "Master the Kneebar from Estima Lock in BJJ. Convert defended footl
       "thumbnailUrl": "https://i.ytimg.com/vi/dnvVsPGHGtY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dnvVsPGHGtY",
       "url": "https://www.youtube.com/watch?v=dnvVsPGHGtY",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2025-02-09T12:16:00-08:00"
     }
   ]
 }

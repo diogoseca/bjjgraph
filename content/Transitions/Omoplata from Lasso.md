@@ -51,7 +51,8 @@ description: "Master the Omoplata from Lasso Guard in BJJ. Complete guide to con
       "thumbnailUrl": "https://i.ytimg.com/vi/U_CEhwz8EpQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/U_CEhwz8EpQ",
       "url": "https://www.youtube.com/watch?v=U_CEhwz8EpQ",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2020-07-24T06:59:30-07:00"
     }
   ]
 }

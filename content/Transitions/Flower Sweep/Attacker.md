@@ -185,7 +185,8 @@ description: "How to execute Flower Sweep in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/guLR_4msTH4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/guLR_4msTH4",
       "url": "https://www.youtube.com/watch?v=guLR_4msTH4",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2020-11-26T21:00:10-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Flower Sweep in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/VPuRGIFaWz4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VPuRGIFaWz4",
       "url": "https://www.youtube.com/watch?v=VPuRGIFaWz4",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2020-02-25T11:29:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Flower Sweep in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/HptsGRf7PX0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HptsGRf7PX0",
       "url": "https://www.youtube.com/watch?v=HptsGRf7PX0",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2018-05-29T08:45:30-07:00"
     }
   ]
 }

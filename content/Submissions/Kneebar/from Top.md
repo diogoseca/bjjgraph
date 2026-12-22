@@ -51,7 +51,8 @@ description: "Master the Kneebar from Top positions in BJJ. Complete safety guid
       "thumbnailUrl": "https://i.ytimg.com/vi/5GOWKe9WTs8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5GOWKe9WTs8",
       "url": "https://www.youtube.com/watch?v=5GOWKe9WTs8",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2011-10-20T13:16:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kneebar from Top positions in BJJ. Complete safety guid
       "thumbnailUrl": "https://i.ytimg.com/vi/2mleTh3ZoBk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2mleTh3ZoBk",
       "url": "https://www.youtube.com/watch?v=2mleTh3ZoBk",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-07-25T16:26:51-07:00"
     }
   ]
 }

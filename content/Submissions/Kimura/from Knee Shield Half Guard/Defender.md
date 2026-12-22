@@ -151,7 +151,8 @@ description: "Defend against the Kimura from Knee Shield Half Guard. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/A5jjqAxGXIM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/A5jjqAxGXIM",
       "url": "https://www.youtube.com/watch?v=A5jjqAxGXIM",
-      "duration": "PT244S"
+      "duration": "PT244S",
+      "uploadDate": "2020-07-22T13:11:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -161,7 +162,8 @@ description: "Defend against the Kimura from Knee Shield Half Guard. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/urKU1BKZNXA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/urKU1BKZNXA",
       "url": "https://www.youtube.com/watch?v=urKU1BKZNXA",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2021-04-18T18:19:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -171,7 +173,8 @@ description: "Defend against the Kimura from Knee Shield Half Guard. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/2gJ7XDPyOLQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2gJ7XDPyOLQ",
       "url": "https://www.youtube.com/watch?v=2gJ7XDPyOLQ",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2022-09-09T10:03:41-07:00"
     }
   ]
 }

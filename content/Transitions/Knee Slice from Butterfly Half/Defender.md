@@ -165,7 +165,8 @@ description: "Complete defensive guide against the knee slice pass from butterfl
       "thumbnailUrl": "https://i.ytimg.com/vi/86KseinKoSY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/86KseinKoSY",
       "url": "https://www.youtube.com/watch?v=86KseinKoSY",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2017-03-10T11:45:34-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Complete defensive guide against the knee slice pass from butterfl
       "thumbnailUrl": "https://i.ytimg.com/vi/yiIHeo7NgsE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yiIHeo7NgsE",
       "url": "https://www.youtube.com/watch?v=yiIHeo7NgsE",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2020-02-19T18:15:49-08:00"
     }
   ]
 }

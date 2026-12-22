@@ -51,7 +51,8 @@ description: "Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/ZqwsEunEsTU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZqwsEunEsTU?start=50",
       "url": "https://www.youtube.com/watch?v=ZqwsEunEsTU",
-      "duration": "PT458S"
+      "duration": "PT458S",
+      "uploadDate": "2023-10-15T21:00:14-07:00"
     }
   ]
 }

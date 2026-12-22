@@ -51,7 +51,8 @@ description: "Master the short choke from body triangle in BJJ. Learn lapel feed
       "thumbnailUrl": "https://i.ytimg.com/vi/aH75QD_8n_M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aH75QD_8n_M?start=29",
       "url": "https://www.youtube.com/watch?v=aH75QD_8n_M",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2013-02-11T12:35:46-08:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "How to execute Kimura Defense in BJJ. Step-by-step escape mechanic
       "thumbnailUrl": "https://i.ytimg.com/vi/pJG_2XYYaOw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pJG_2XYYaOw",
       "url": "https://www.youtube.com/watch?v=pJG_2XYYaOw",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2019-06-20T21:05:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Kimura Defense in BJJ. Step-by-step escape mechanic
       "thumbnailUrl": "https://i.ytimg.com/vi/uRn3DRICpeY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uRn3DRICpeY",
       "url": "https://www.youtube.com/watch?v=uRn3DRICpeY",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2023-06-25T16:10:45-07:00"
     }
   ]
 }

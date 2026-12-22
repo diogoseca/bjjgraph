@@ -165,7 +165,8 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
       "thumbnailUrl": "https://i.ytimg.com/vi/FFK5Y8dBDTg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FFK5Y8dBDTg?start=17",
       "url": "https://www.youtube.com/watch?v=FFK5Y8dBDTg",
-      "duration": "PT227S"
+      "duration": "PT227S",
+      "uploadDate": "2017-01-18T06:23:31-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
       "thumbnailUrl": "https://i.ytimg.com/vi/5DnhNOvP66I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5DnhNOvP66I",
       "url": "https://www.youtube.com/watch?v=5DnhNOvP66I",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2022-05-11T14:58:25-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
       "thumbnailUrl": "https://i.ytimg.com/vi/bHIR07WZ8yI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bHIR07WZ8yI",
       "url": "https://www.youtube.com/watch?v=bHIR07WZ8yI",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2022-04-03T10:55:03-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +198,8 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
       "thumbnailUrl": "https://i.ytimg.com/vi/RiBLBO9zinA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RiBLBO9zinA",
       "url": "https://www.youtube.com/watch?v=RiBLBO9zinA",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2013-04-04T15:34:05-07:00"
     }
   ]
 }

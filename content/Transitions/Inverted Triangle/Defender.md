@@ -165,7 +165,8 @@ description: "How to defend against the Inverted Triangle in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/AptNwQLD_EQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AptNwQLD_EQ?start=28",
       "url": "https://www.youtube.com/watch?v=AptNwQLD_EQ",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2012-02-21T19:30:48-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against the Inverted Triangle in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/EaZA0UUXIq8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EaZA0UUXIq8?start=56",
       "url": "https://www.youtube.com/watch?v=EaZA0UUXIq8",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2013-09-18T06:34:25-07:00"
     }
   ]
 }

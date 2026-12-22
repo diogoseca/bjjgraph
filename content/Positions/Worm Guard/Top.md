@@ -170,7 +170,8 @@ description: "Master Worm Guard Top position in BJJ. Complete passing guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/LrcdkHwbHK8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LrcdkHwbHK8",
       "url": "https://www.youtube.com/watch?v=LrcdkHwbHK8",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2021-10-18T01:43:01-07:00"
     }
   ]
 }

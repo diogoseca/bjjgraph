@@ -165,7 +165,8 @@ description: "Master defending the transition to Diamond Guard. Recognize overho
       "thumbnailUrl": "https://i.ytimg.com/vi/TuAZXBEx5A4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TuAZXBEx5A4",
       "url": "https://www.youtube.com/watch?v=TuAZXBEx5A4",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-09-02T03:01:03-07:00"
     }
   ]
 }

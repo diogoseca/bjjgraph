@@ -165,7 +165,8 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/lhZV216v92M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lhZV216v92M?start=26",
       "url": "https://www.youtube.com/watch?v=lhZV216v92M",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2020-12-19T11:35:40-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/NHrpJdU8wCQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NHrpJdU8wCQ",
       "url": "https://www.youtube.com/watch?v=NHrpJdU8wCQ",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2018-09-09T16:26:33-07:00"
     }
   ]
 }

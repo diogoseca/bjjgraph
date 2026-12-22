@@ -165,7 +165,8 @@ description: "How to defend against Americana from Side Control in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/sf-qacbOTZI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sf-qacbOTZI",
       "url": "https://www.youtube.com/watch?v=sf-qacbOTZI",
-      "duration": "PT180S"
+      "duration": "PT180S",
+      "uploadDate": "2013-04-23T07:22:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Americana from Side Control in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/Unz1euhI2y8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Unz1euhI2y8",
       "url": "https://www.youtube.com/watch?v=Unz1euhI2y8",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2020-08-18T23:40:16-07:00"
     }
   ]
 }

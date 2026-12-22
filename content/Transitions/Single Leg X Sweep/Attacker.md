@@ -191,7 +191,8 @@ description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/ME_mRqxWbbk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ME_mRqxWbbk",
       "url": "https://www.youtube.com/watch?v=ME_mRqxWbbk",
-      "duration": "PT350S"
+      "duration": "PT350S",
+      "uploadDate": "2025-09-14T16:48:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/ElAdD4QuxXk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ElAdD4QuxXk",
       "url": "https://www.youtube.com/watch?v=ElAdD4QuxXk",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2020-04-17T01:00:11-07:00"
     }
   ]
 }

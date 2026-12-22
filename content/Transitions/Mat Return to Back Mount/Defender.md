@@ -165,7 +165,8 @@ description: "How to defend against Mat Return to Back Mount in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/4E342893NJY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4E342893NJY",
       "url": "https://www.youtube.com/watch?v=4E342893NJY",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2024-01-07T12:29:42-08:00"
     }
   ]
 }

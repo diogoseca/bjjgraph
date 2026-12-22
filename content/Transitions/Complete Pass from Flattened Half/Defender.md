@@ -157,7 +157,8 @@ description: "Defend the guard pass from flattened half guard. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/-S230cttiTk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-S230cttiTk",
       "url": "https://www.youtube.com/watch?v=-S230cttiTk",
-      "duration": "PT690S"
+      "duration": "PT690S",
+      "uploadDate": "2019-11-20T13:55:32-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend the guard pass from flattened half guard. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/k74zyEn_Z_0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k74zyEn_Z_0",
       "url": "https://www.youtube.com/watch?v=k74zyEn_Z_0",
-      "duration": "PT396S"
+      "duration": "PT396S",
+      "uploadDate": "2018-07-01T07:18:35-07:00"
     }
   ]
 }

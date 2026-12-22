@@ -51,7 +51,8 @@ description: "Master the Backside 50-50 Entry from Ashi Garami. Learn rotation m
       "thumbnailUrl": "https://i.ytimg.com/vi/yT3euuWRWXw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yT3euuWRWXw",
       "url": "https://www.youtube.com/watch?v=yT3euuWRWXw",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2020-12-07T02:49:42-08:00"
     }
   ]
 }

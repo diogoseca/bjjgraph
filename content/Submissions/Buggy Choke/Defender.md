@@ -159,7 +159,8 @@ description: "Defend the Buggy Choke while passing half guard: keep your head up
       "thumbnailUrl": "https://i.ytimg.com/vi/Huv5wYwC3_o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Huv5wYwC3_o",
       "url": "https://www.youtube.com/watch?v=Huv5wYwC3_o",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2022-06-18T07:00:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend the Buggy Choke while passing half guard: keep your head up
       "thumbnailUrl": "https://i.ytimg.com/vi/6VmI-HMAQso/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6VmI-HMAQso",
       "url": "https://www.youtube.com/watch?v=6VmI-HMAQso",
-      "duration": "PT238S"
+      "duration": "PT238S",
+      "uploadDate": "2021-06-24T08:00:02-07:00"
     }
   ]
 }

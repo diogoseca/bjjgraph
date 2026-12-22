@@ -197,7 +197,8 @@ description: "Execute the Electric Chair entry from Deep Half Guard. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/O18n2Z5HISI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O18n2Z5HISI",
       "url": "https://www.youtube.com/watch?v=O18n2Z5HISI",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2023-05-04T08:03:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the Electric Chair entry from Deep Half Guard. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/-2Uuvg3B-WI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-2Uuvg3B-WI",
       "url": "https://www.youtube.com/watch?v=-2Uuvg3B-WI",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-07-12T08:56:19-07:00"
     }
   ]
 }

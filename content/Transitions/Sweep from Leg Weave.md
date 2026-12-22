@@ -51,7 +51,8 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
       "thumbnailUrl": "https://i.ytimg.com/vi/uqjSK8G2B3o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uqjSK8G2B3o",
       "url": "https://www.youtube.com/watch?v=uqjSK8G2B3o",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2018-10-31T19:13:50-07:00"
     }
   ]
 }

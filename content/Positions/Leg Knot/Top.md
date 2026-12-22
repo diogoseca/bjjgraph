@@ -164,7 +164,8 @@ description: "Master Leg Knot Top in BJJ. Advanced leg entanglement control with
       "thumbnailUrl": "https://i.ytimg.com/vi/MaQQU4ydJoc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MaQQU4ydJoc",
       "url": "https://www.youtube.com/watch?v=MaQQU4ydJoc",
-      "duration": "PT169S"
+      "duration": "PT169S",
+      "uploadDate": "2018-05-27T18:35:50-07:00"
     }
   ]
 }

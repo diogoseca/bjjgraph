@@ -157,7 +157,8 @@ description: "Defend against Leg Extraction from your Cross Ashi-Garami control.
       "thumbnailUrl": "https://i.ytimg.com/vi/_8F3paq-8O4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_8F3paq-8O4?start=29",
       "url": "https://www.youtube.com/watch?v=_8F3paq-8O4",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2026-01-20T03:01:11-08:00"
     }
   ]
 }

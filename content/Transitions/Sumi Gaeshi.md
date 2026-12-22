@@ -52,7 +52,8 @@ description: "Master Sumi Gaeshi sacrifice throw in BJJ. Learn proper entry, exe
       "thumbnailUrl": "https://i.ytimg.com/vi/x1BHax6c_zg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/x1BHax6c_zg",
       "url": "https://www.youtube.com/watch?v=x1BHax6c_zg",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2019-11-14T01:47:26-08:00"
     }
   ]
 }

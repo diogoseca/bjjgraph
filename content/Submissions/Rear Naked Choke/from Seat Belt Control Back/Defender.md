@@ -165,7 +165,8 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/kXvNLzTMVPk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kXvNLzTMVPk",
       "url": "https://www.youtube.com/watch?v=kXvNLzTMVPk",
-      "duration": "PT46S"
+      "duration": "PT46S",
+      "uploadDate": "2015-02-16T21:24:46-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/R6W9P4_SMzY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R6W9P4_SMzY",
       "url": "https://www.youtube.com/watch?v=R6W9P4_SMzY",
-      "duration": "PT103S"
+      "duration": "PT103S",
+      "uploadDate": "2021-02-28T05:30:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/ylLO80PM4zg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ylLO80PM4zg",
       "url": "https://www.youtube.com/watch?v=ylLO80PM4zg",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2022-05-11T14:45:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +198,8 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/L1KeviYu1FQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/L1KeviYu1FQ",
       "url": "https://www.youtube.com/watch?v=L1KeviYu1FQ",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2017-11-14T13:32:37-08:00"
     }
   ]
 }
