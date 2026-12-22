@@ -1578,7 +1578,7 @@ class Component extends DCLogic {
         // round), as on dev: a card or a round is the player's deliberate press
         e.preventDefault();
         if (e.key === "ArrowUp" || e.key === "ArrowDown") this.sessionNav(e.key === "ArrowDown" ? 1 : -1, true);
-        else if (this._session.practice) { if (!this._session.list) this._masterStep(this._session, e.key === "ArrowLeft" ? -1 : 1); }
+        else if (this._session.practice) { if (!this._session.list && this._barTakes(this._session)) this._masterStep(this._session, e.key === "ArrowLeft" ? -1 : 1); }
         else { const c = this._focusedMini(); if (c) (e.key === "ArrowLeft" ? c.prev() : c.next()); }
       } else if (!typing && this.isDrillOpen() && (e.key === "ArrowLeft" || e.key === "ArrowRight" || e.key === "ArrowUp" || e.key === "ArrowDown")) {
         e.preventDefault();
@@ -1611,7 +1611,7 @@ class Component extends DCLogic {
         if (place) { e.preventDefault(); if (place.go) place.go(); }
         // A HELD ⏎ OR SPACE IS ONE PRESS IN PRACTICE (the reader of PR #526, H1; Cobbler's ruling): its repeats (`_keyRepeat`) showed
         // and graded clozes nobody saw, and toggled Show and "Try again" under a held Space
-        else if (mini) { e.preventDefault(); if (!(this._keyRepeat && this._session && this._session.practice)) mini.enter(); }
+        else if (mini) { e.preventDefault(); if (!(this._session && this._session.practice && (this._keyRepeat || !this._barTakes(this._session)))) mini.enter(); }
         else if (this.isDrillOpen()) {
           // the study takeover reads back the same way, so ⏎ means the same thing there as ↓ —
           // and, like ↓, never during an open checkpoint quiz (see the drill arrows above)
@@ -1638,7 +1638,7 @@ class Component extends DCLogic {
         if (e.key === " " && this.isDrillOpen()) { if (this._checkpoint) { /* the quiz owns the deck (drill arrows above) */ } else if (!this.revealed) this.drillReveal(); else this.drillGrade(true); }
         // `_focusedMini()` is the surface scope, not just a registry hit: it is what keeps Space
         // off a deck that belongs to another tab (see its own header).
-        else if (e.key === " " && this._focusedMini()) { if (!(this._keyRepeat && this._session && this._session.practice)) this._focusedMini().reveal(); }   // (H1: a held Space is one press)
+        else if (e.key === " " && this._focusedMini()) { if (!(this._session && this._session.practice && (this._keyRepeat || !this._barTakes(this._session)))) this._focusedMini().reveal(); }   // (H1: a held Space is one press; F6: the bar's hold)
         else if (e.key === " " && this._placeOpen()) this._placeOpen().show();   // an open Last rolls row: Show on the map (L3, ruling 2)
         // SPACE TOGGLES A LIVE RECALL BLOCK (ported from journey/defend-wt, v1.91.0). LAST of the
         // three, so an open study surface and a focused mini-row both keep the key they already
@@ -6456,8 +6456,8 @@ class Component extends DCLogic {
     // "practice". (Last rolls' decks asked it on a surface of their own, "inline", from v1.282.0 until they left in v1.293.0.)
     const surf = "practice";
     const recognition = () => cards[st.idx] !== recallFallback && this.mcActive(key, cards[st.idx]) && !graded(cards[st.idx]);
-    const doPrev = () => { st.idx = (st.idx - 1 + total) % total; st.revealed = false; render(); };
-    const doNext = () => { st.idx = (st.idx + 1) % total; st.revealed = false; render(); };
+    const doPrev = () => { this._sessionWalk = null; st.idx = (st.idx - 1 + total) % total; st.revealed = false; render(); };
+    const doNext = () => { if (this._walkOn()) return; st.idx = (st.idx + 1) % total; st.revealed = false; render(); };
     const doReveal = () => {
       if (recognition()) return;
       st.revealed = !st.revealed;
@@ -6553,11 +6553,11 @@ class Component extends DCLogic {
             if (wrap.isConnected && cards[st.idx] === card && recognition()) render();
           }));
         } else {
-          const choices = this._mcBlock(card, key, () => {
+          const choices = this._mcBlock(card, key, (ok) => {
             st.revealed = true;
             // ANSWERED, › LEADS ON (v1.400.0, the owner's lab #59 and #60, which take "Next card" away): one action at a time
             mr.hidden = true;
-            if (onGrade) onGrade();
+            if (onGrade) onGrade(ok);
             this._refreshGameplanUI();
           }, surf);
           if (choices) wrap.insertBefore(choices, mr.parentElement);
@@ -8543,7 +8543,7 @@ class Component extends DCLogic {
    */
   _masterGo(s, seat, chose) {
     if (this._session !== s) return;
-    clearTimeout(this._sessionAdvance);   // the player opens a place: a walk still pending from the last answer does not override it
+    this._walkOff();   // the player opens a place: a walk still pending from the last answer does not override it
     // L2: the position's moves first, as a cloze (moves before cards at a position, S0's law); its cards after
     const R = this._gameplanRuntime;
     if (R && R.ngClozeGo && R.ngClozeGo(this, s, seat, chose)) return;
@@ -8636,13 +8636,14 @@ class Component extends DCLogic {
   // ≡ in the navigation: back to the list as it opened, the session and every answer kept; the belt reads again
   _masterList(s) {
     if (this._session !== s) return;
-    clearTimeout(this._sessionAdvance);   // ≡: the list shows, and nothing opens by itself (L1-R2)
+    this._walkOff();   // ≡: the list shows, and nothing opens by itself (L1-R2)
     this._czClose(s);
     if (this._openMini) this._openMini.close();
     // A, B, C answer the live multiple-choice block (`_onKey`): a card that has left the screen must not keep one (L1-R1, the
     // reader's finding 4; Esc and the drawer's own exits already clear it)
     if (this._mc && this._mc.surface === "practice") { this._mc.spent = true; this._mc = null; }
     this._openRow = this._focusRow = null;
+    if (s.dock) s.dock.lastChild._says = "";   // the next place's bar is new under no press (`_barDrawn`)
     s.list = true; s.auto = 2; s.frame = false; this._masterMode(s); this._masterPaint(s);   // the list asked for again (a door; ≡ until v1.400.0) is the list, never a card again (PUX1-R1, finding 1)
     const l = this.drillListRef.current; if (l) l.scrollTop = 0;
     this._askBeltRow();
@@ -8669,13 +8670,38 @@ class Component extends DCLogic {
       const row = mr.parentElement, got = w.querySelector("[data-mini-got]"), grades = got && got.parentElement, mp = row.querySelector(".mp"), mn = row.querySelector(".mn");
       bar.replaceChildren(mp, ...(got ? [w.querySelector("[data-mini-again]"), got] : [mr]), mn);
       row.remove(); if (grades) grades.remove();   // the grades' own row, taken before the move (after it, their parent is the bar)
-      mp.onclick = () => this._masterStep(s, -1); mn.onclick = () => this._masterStep(s, 1);
+      for (const b of bar.children) {   // each control's own press, asked of the one hold (F6)
+        const act = b === mp ? () => this._masterStep(s, -1) : b === mn ? () => this._masterStep(s, 1) : b.onclick;
+        b.onclick = () => { if (this._barTakes(s)) act(); };
+      }
+      this._barDrawn(bar);
     } else if (!w) bar.replaceChildren();
     const at = this._focusedMini()?.at?.(), [mp, mn] = [bar.querySelector(".mp"), bar.querySelector(".mn")];
     if (at && mp) { mp.disabled = !s.idx && at[0] <= 0; mn.disabled = s.idx >= s.keys.length - 1 && at[0] >= at[1] - 1; }
   }
+  /**
+   * MAY A PRESS ON THE FOOT'S BAR ACT (F6, v1.416.2; found by pressing today's app)? Not for 400 ms after a redraw that changed what
+   * stands in it. The bar is redrawn at once by the press itself, so the second press of a quick pair met another control than the
+   * first: "Try again" made room for "Not known ›" over its right third (graded not known, and walked on), and a recall card's Show
+   * splits into "Review again" and "Got it" in its own box (graded, wherever it was pressed). THE ONE ANSWER for every control of the
+   * bar, pointer and key alike: Show and "Try again" (`ngClozeFlip`), Show / Hide (`ngClozePeek`), ‹ ›, ← →, ⏎, Space and the two
+   * grades. Until v1.416.2 the flip and the cloze's ⏎ each kept a 400 ms of their own (`flipAt`: the reader of PR #526, H1 and R1)
+   * and the rest had none. A press in the hold is dropped, never kept for later; a session with no bar is never held.
+   * WHAT COUNTS AS A CHANGE (`_barDrawn`, the bar's two writers call it): the words of the controls a press can act on, ‹ apart (it
+   * never moves), and › whether or not it is off. So ››› over cards that keep their bar is never slowed, a plan landing that only
+   * switches ‹ or › on holds nothing, and neither does a bar that was empty (a place opened from the list).
+   * Pinned by e2e/journeys/card-faults.spec.ts (F6).
+   */
+  _barTakes(s) { const bar = s && s.dock && s.dock.lastChild; return !bar || !(performance.now() - bar._at < 400); }
+  _barDrawn(bar) {
+    const now = [...bar.children].filter((b) => !b.classList.contains("mp") && !b.hidden && (!b.disabled || b.classList.contains("mn"))).map((b) => b.textContent.trim()).join("|");
+    if (bar._says && now !== bar._says) bar._at = performance.now();
+    bar._says = now;
+  }
   // ‹ › in the foot: the deck's previous or next card, and past its ends the neighbouring deck at its first (or last) card
   _masterStep(s, dir) {
+    if (dir > 0 && this._walkOn()) return;   // a miss that finished its deck held the walk for this press (F1)
+    this._sessionWalk = null;
     const m = this._focusedMini(), at = m && m.at && m.at();
     if (at && (dir > 0 ? at[0] < at[1] - 1 : at[0] > 0)) { (dir > 0 ? m.next : m.prev)(); return; }
     // L2: a position's cloze is one of the asks, before its cards: ‹ › step onto it and off it
@@ -8878,7 +8904,7 @@ class Component extends DCLogic {
       detail.appendChild(ncards && resident && (!only || only.length)
         // onGrade repaints THIS row (the tick, the progress figure) and, when the deck is
         // finished, walks the queue on — the session's whole reason to be a queue.
-        ? this._miniDeck(key, deck, false, rid, () => { paint(); this._sessionGraded(s, i); }, only)
+        ? this._miniDeck(key, deck, false, rid, (ok) => { paint(); this._sessionGraded(s, i, ok); }, only)
         : this._miniDeckEmpty({ key: key }));
       detail.appendChild(explanation);
       // authored but not here yet: opening the row IS the request for it (and, after a dropped
@@ -8915,6 +8941,7 @@ class Component extends DCLogic {
       if (!built || s.plan) { built = true; build(); }
       detail.style.display = "block";
       box.hidden = false;
+      if (this._sessionWalk && this._sessionWalk.at !== key) this._sessionWalk = null;   // another card opened: a held walk is over (F1); its own drawn again keeps it
       s.idx = i;
       this._openRow = rid; this._focusRow = rid;
       this._openMini = { rid: rid, el: detail, close: closeSelf };
@@ -8944,8 +8971,25 @@ class Component extends DCLogic {
    *
    * Deliberately NOT re-rendering the session: `renderSession` rebuilds every row, and doing that
    * on a grade would tear down the card the user just answered mid-animation.
+   *
+   * A MISS WAITS TO BE READ (F1, v1.416.2; found by pressing today's app). A wrong answer, or "Review again", on the card that
+   * finished a deck marked the right answer and 520 ms later the walk had replaced it: a correction nobody could read. On any other
+   * card a miss stays until the player moves on, so here too (`ok` false): the walk is held in `_sessionWalk`, and the press that
+   * moves on from any other card (›, →, ⏎, a swipe: `_masterStep`, `_miniDeck`'s next) runs it, the same walk to the same place. A
+   * right answer keeps the 520 ms. What is written, and when, is the answer's own: nothing here grades. ONE SLOT, AND WHAT LIFTS IT
+   * (§6.5): `_walkOff` (a place opened by the player, the list, a cloze shown, another grade), any step, another row opened (`at`); and the walk
+   * itself checks it still stands on the card it was held for. Pinned by e2e/journeys/card-faults.spec.ts (F1).
    */
-  _sessionGraded(s, i) {
+  _walkOff() { clearTimeout(this._sessionAdvance); this._sessionWalk = null; }
+  /** the press that moves on: runs the held walk; false when there is none, or it no longer applies */
+  _walkOn() {
+    const walk = this._sessionWalk, s = this._session;
+    this._sessionWalk = null;
+    if (!walk || !walk()) return false;
+    s.moved = true;
+    return true;
+  }
+  _sessionGraded(s, i, ok) {
     if (!this._sessionInline() || this._session !== s) return;
     s.gradedHere = true;   // the every-card drill shows its end card only after a run (H1)
     if (s.plan || s.review) this._paintGameplanProgress(s);
@@ -8954,30 +8998,40 @@ class Component extends DCLogic {
     const n = s.plan ? s.required : s.keys.length;
     if (s.plan || s.review ? s.live.complete : this._sessionDone(s) >= n) {
       // Practice's end card is already painted under the card, so a grade never rebuilds the page.
-      if (s.practice) s.end.scrollIntoView({ block: "nearest" }); else this.renderSession();
+      if (s.practice) s.end.scrollIntoView({ block: "nearest" });
+      else if (ok === false) { this._walkOff(); (this._sessionWalk = () => this._sessionInline() && this._session === s && (this.renderSession(), true)).at = s.keys[i]; }
+      else this.renderSession();
       return;
     }
-    const nextAt = (() => {
-      for (let d = 1; d <= n; d++) { const j = (i + d) % n; if (!this._sessionRowDone(s, s.keys[j])) return j; }
+    // (read again when the walk runs: a held one can wait long enough for a plan to land and the rows to move)
+    const key = s.keys[i], next = () => {
+      const n = s.plan ? s.required : s.keys.length;
+      for (let d = 1; d <= n; d++) { const j = (s.keys.indexOf(key) + d) % n; if (!this._sessionRowDone(s, s.keys[j])) return j; }
       return -1;
-    })();
-    if (nextAt < 0) return;
-    clearTimeout(this._sessionAdvance);
-    this._sessionAdvance = setTimeout(() => {
-      // NOTHING OPENS BY ITSELF ONCE THE PLAYER HAS MOVED (L1-R2, found by the cut place's journey: 2 of 4 red on clean code).
-      // The walk to the next unfinished deck waits 520 ms; until L1 the open row's index said whether the player had moved.
-      // Master the game's list (≡) and a press on the same place again leave that index where it was, so a card opened by
-      // itself from the list, or the walk pulled the player off the card just chosen. LIFTERS of the pending walk (§6.5):
-      // `_masterList` (≡) and `_masterGo` (a place opened by the player) clear it; the list showing stops it here.
-      if (!this._sessionInline() || this._session !== s || s.idx !== i || s.list || s.czOpen != null) return;   // nor over an open cloze (L2: it has no row index of its own)
-      const op = this._sessionOpeners && this._sessionOpeners[nextAt];
-      if (op) { if (!this._czEnter(s, nextAt)) op(); this._scrollFocusedDeck(); }
+    };
+    if (next() < 0) return;
+    const say = () => {
       if (s.plan || s.review) this._paintGameplanProgress(s);
       if (!s.practice) {   // a list's session (LISTDECK1) is a review AND keeps this foot and count
         const f = this.drillFootRef.current; if (f) f.replaceChildren(this._sessionFoot(s));
         this.setDrillHeader(s.label, s.sub || "", this._sessionDone(s) + "/" + n);
       }
-    }, 520);
+    };
+    const walk = () => {
+      // NOTHING OPENS BY ITSELF ONCE THE PLAYER HAS MOVED (L1-R2, found by the cut place's journey: 2 of 4 red on clean code).
+      // The walk to the next unfinished deck waits 520 ms; until L1 the open row's index said whether the player had moved.
+      // Master the game's list (≡) and a press on the same place again leave that index where it was, so a card opened by
+      // itself from the list, or the walk pulled the player off the card just chosen. LIFTERS of the pending walk (§6.5):
+      // `_masterList` (≡) and `_masterGo` (a place opened by the player) clear it; the list showing stops it here.
+      if (!this._sessionInline() || this._session !== s || s.keys[s.idx] !== key || s.list || s.czOpen != null) return false;   // nor over an open cloze (L2: it has no row index of its own)
+      const nextAt = next(), op = nextAt >= 0 && this._sessionOpeners && this._sessionOpeners[nextAt];
+      if (op) { if (!this._czEnter(s, nextAt)) op(); this._scrollFocusedDeck(); }
+      say();
+      return !!op;
+    };
+    this._walkOff();
+    if (ok === false) { this._sessionWalk = walk; walk.at = key; say(); }   // the count is the answer's, not the walk's
+    else this._sessionAdvance = setTimeout(walk, 520);
   }
   /** The pinned foot: how far through the queue you are, and the keys that drive it. */
   _sessionFoot(s) {
@@ -16649,7 +16703,7 @@ class Component extends DCLogic {
       this._knowledgeEffect("option-odds", () => this.refreshOptionOdds());
       this.fx("mc_correct", { deckKey: key, qhash: mc.qhash, stage: stage });
       live.textContent = "Correct.";
-      cbtn.style.animation = "ngCardIn .3s ease";
+      cbtn.style.animation = "ngRightIn .3s ease";   // (its keyframes: helmet.html, F2 and F3)
       // only the sidebar deck auto-advances to the next card; the landing question is a
       // one-shot beat inside the roll and must hand back to its own onDone.
       if (!this.isTest() && !this._checkpoint && mc.surface === "deck") {
@@ -17226,10 +17280,12 @@ class Component extends DCLogic {
     // that changes it: the key's away (the DOM it reads wakes the map, `dom`), the step above the cue (its display).
     // THE MAP'S PLAYER (v1.401.0): does something else hold the corner, from what is on screen this frame (`_paintMapYou`)
     this._paintMapYou();
-    const leg = this.legendRef.current, alone = this._mapAlone(), cue = this.shareCueRef.current.getBoundingClientRect();
+    const leg = this.legendRef.current, cue = this.shareCueRef.current.getBoundingClientRect();
     this._legendAt ||= this.now;   // the first frame's time (a 0 is taken again: one frame later)
     const gone = !this._within(this._legendAt, 3);
-    if (leg) { leg.toggleAttribute("data-gone", gone); leg.toggleAttribute("data-away", !alone); leg.parentElement.style.bottom = (cue.height ? this.H - cue.top + 12 : 30) + "px"; }
+    // (F5, v1.416.2: the map alone is measured, up to four boxes and their styles a frame, only while the key can still show; once it
+    // is gone for the visit nothing reads the answer, and its last one stays written. The reader of PR #576, finding 7.)
+    if (leg) { leg.toggleAttribute("data-gone", gone); if (!gone) leg.toggleAttribute("data-away", !this._mapAlone()); leg.parentElement.style.bottom = (cue.height ? this.H - cue.top + 12 : 30) + "px"; }
     // fade the key out only while option cards actually overlap it; fade back in otherwise
     if (leg && op && !gone) {
       let overlap = false;

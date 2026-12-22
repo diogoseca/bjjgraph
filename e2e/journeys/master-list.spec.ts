@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey, masterListSeam, foldPractice } from "../dsl"
+import { barTakes, journey, masterListSeam, foldPractice } from "../dsl"
 
 /** (PUX1, v1.353.0: the page now opens on its first card, and this list is behind ≡ in the navigation: `openMaster` reaches it
  * the way a player does, and a list target pressed while a card is open goes through ≡ first, `press`. The card-first page
@@ -105,6 +105,7 @@ const dot = (seat: string) => seat.replace("|", " · ")
 const GONE = "Gone Position|Top"
 
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+  await barTakes(page)
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)

@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey, masterListSeam } from "../dsl"
+import { barTakes, journey, masterListSeam } from "../dsl"
 
 /** THE READER OF PR #526 (v1.400.0), FIXED AS COBBLER RULED (10 Dec 2026). The BUILT page, real presses at measured points.
  *  H1 (High; the owner's rule: a mis-tap must not send a year-old move back to one day with no way back). Show turns into "Try
@@ -22,7 +22,7 @@ import { journey, masterListSeam } from "../dsl"
  *  screen's 390 px (from its left edge; at 1440 it is a 360 px side panel); a second ✕ does. RED BEFORE on 417f86355's build
  *  (L6's ✕, "Close panel", the drawer shut, the session kept): at "named for what it does while a card is up" at both sizes.
  *  R1 (the re-check): two separate ⏎ presses within 400 ms on a cloze, the first its Show, graded every asked move "had" after a
- *  look nobody had: `czReg.enter` steps only 400 ms after the last flip (`NG_CZ_FLIP_MS`, master-cloze.src.js). RED WITHOUT
+ *  look nobody had: ⏎ steps only 400 ms after the last flip (since v1.416.2 the bar's one hold, app.src.jsx `_barTakes`). RED WITHOUT
  *  THE GUARD (on 417f86355's build, and the guard taken out of this build's source, built, gameplan.js 114423c0 served): at
  *  "the first ⏎ showed the cloze, and it is still the one open, ungraded" (the second ⏎, 161 ms on, graded it and stepped on).
  *  RED BEFORE (b49e0d25e's build, 10 Dec): each test at its first claim; the repro counts are in the archive's "Reader fixes".
@@ -36,6 +36,7 @@ const BAR = "[data-master-bar]"
 
 /** a press at the control's measured centre, which must be the control under the point */
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  await barTakes(page)
   const at = await centre(page, selector)
   expect(at.ok, `${what}: the point under the press is the control (${at.why})`).toBe(true)
   if (touch) await page.touchscreen.tap(at.x, at.y)

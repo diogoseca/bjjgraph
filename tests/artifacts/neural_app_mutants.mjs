@@ -331,9 +331,9 @@ const controls = [
     [['this._landEl,this._landFilmEl,(e=this._reader)==null?void 0:e.articleEl]', 'this._landEl,this._landFilmEl,(e=this._reader)==null?void 0:null]']],
     'an article on screen is a node revealed: the key stays away on a page'],
   ['key-never-away', 'legend-search.spec.ts', 'on a node.s page the key is away',
-    [['n.toggleAttribute("data-away",!r)', 'n.toggleAttribute("data-away",!1)']], 'a node revealed: the key is away'],
+    [['n.toggleAttribute("data-away",!this._mapAlone())', 'n.toggleAttribute("data-away",!1)']], 'a node revealed: the key is away'],
   ['key-never-shown', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
-    [['n.toggleAttribute("data-away",!r)', 'n.toggleAttribute("data-away",!0)']], 'it shows on arrival, the key on the map alone'],
+    [['n.toggleAttribute("data-away",!this._mapAlone())', 'n.toggleAttribute("data-away",!0)']], 'it shows on arrival, the key on the map alone'],
   // RETIRED by PR #513's L2: key-away-sticks ("the key comes back when the map is alone again"). Since UXLAB #35 the key is gone for
   // the visit past its 3 s, so free roam no longer brings it back, and inside its 3 s no journey leaves the map alone and returns.
   ['key-away-css-lost', 'legend-search.spec.ts', 'on a node.s page the key is away', [], 'a node revealed: the key is away',
@@ -344,18 +344,18 @@ const controls = [
   // a -> o): key-never-away, key-never-shown, key-gone-never-set, key-gone-cleared-in-roam, legend-right-lost and legend-cue-unread
   // retargeted on the v1.415.0 bundle, the same mutations.
   ['key-gone-never-set', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
-    [['n.toggleAttribute("data-gone",a)', 'n.toggleAttribute("data-gone",!1)']], 'past 3 s the key is hidden'],
+    [['n.toggleAttribute("data-gone",o)', 'n.toggleAttribute("data-gone",!1)']], 'past 3 s the key is hidden'],
   ['key-gone-css-lost', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse', [], 'past 3 s the key is hidden',
     [['.ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important}', '']]],
   ['key-gone-cleared-in-roam', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
-    [['n.toggleAttribute("data-gone",a)', 'n.toggleAttribute("data-gone",a&&!this._roam)']], 'the map alone does not bring the key back'],
+    [['n.toggleAttribute("data-gone",o)', 'n.toggleAttribute("data-gone",o&&!this._roam)']], 'the map alone does not bring the key back'],
   ['legend-right-lost', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
-    [['this.H-o.top+12:30)+"px"', 'this.H-o.top+12:0)+"px"']], 'the legend stands 38px from the right, 30px from the bottom'],
+    [['this.H-r.top+12:30)+"px"', 'this.H-r.top+12:0)+"px"']], 'the legend stands 38px from the right, 30px from the bottom'],
   ['key-align-lost', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
     [['class="ng-legendkey" style="display:flex;flex-direction:column;align-items:flex-end;', 'class="ng-legendkey" style="display:flex;flex-direction:column;']],
     'right-aligned'],
   ['legend-cue-unread', 'legend-search.spec.ts', 'a shared link, 1440x900',
-    [['(o.height?this.H-o.top+12:30)', '(30)']], 'the legend stands 12px above the share cue, clear of it'],
+    [['(r.height?this.H-r.top+12:30)', '(30)']], 'the legend stands 12px above the share cue, clear of it'],
   // WINBAR3 (v1.415.0, the owner, 2026-12-22: "Retire the bar entirely: with your rule it would never show a number anyway. The
   // Win % on each move card stays"): the bar, its away, its fade and its answer (`_winbarShown`) are gone, and so is every target
   // these rows mutated. RETIRED with their code: winbar-hidden-with-key, winbar-hidden-with-key-fold, winbar-hidden-with-key-sidebar
@@ -403,7 +403,7 @@ const controls = [
   // map-sleeps' MK (built alone from source on v1.390.0), a row since WINBAR3 rewrote the legend's writer: the key's 3 s as the bare
   // subtraction, no `_within`, so no deadline wakes the sleeping map when they end.
   ['map-sleeps-mk-key-no-deadline', 'map-sleeps.spec.ts', "the legend's key goes 3 s after its first frame",
-    [['let a=!this._within(this._legendAt,3);', 'let a=!(this.now-this._legendAt<3);']], 'the key is gone 3 s after its first frame, on a map asleep when they end'],
+    [['let o=!this._within(this._legendAt,3);', 'let o=!(this.now-this._legendAt<3);']], 'the key is gone 3 s after its first frame, on a map asleep when they end'],
   // map-sleeps' M10 (no timer for any deadline), killed at `barRests` until WINBAR3 (the bar's fade was a deadline too); re-run
   // with that wait gone, at the label's own deadline.
   ['winbar3-m10-no-deadline-timer', 'map-sleeps.spec.ts', "due: the pointer's label goes half a second",
@@ -554,6 +554,45 @@ const controls = [
   // index-crowd (the reading index reads a `data-crowd` control by its visibility alone, 0.2 s late) is BY HAND too, for the same
   // reason: reader-index-band red at "the pass its toggle asks for runs the band on". It leaves reading-media-placement's 390
   // case, where CI found it, green on the merged tree (5 of 5), so that case is not its pin.
+  // FAULTS (v1.416.2), one row per claim of card-faults.spec.ts. F4 has none: its rule never played, so putting it back changes
+  // nothing on screen, and the spec is green with it and without it (run on v1.415.0's own bundle).
+  ['fault-miss-walks', 'card-faults.spec.ts', 'F1, 1440x900, mouse a wrong answer .*presses',
+    [['s===!1?(this._sessionWalk=a,a.at=n,o()):this._sessionAdvance=setTimeout(a,520)', 'this._sessionAdvance=setTimeout(a,520)']],
+    'two seconds on, the card and its marks are still in front of the player'],
+  ['fault-right-held', 'card-faults.spec.ts', 'F1, 1440x900, mouse a right answer',
+    [['s===!1?(this._sessionWalk=a,', '!0?(this._sessionWalk=a,']], 'one walk of 520 ms armed'],
+  ['fault-miss-graded-at-the-press', 'card-faults.spec.ts', 'F1, 1440x900, mouse a wrong answer .*presses',
+    [['if(this._gradeKnowledge(s,e,!1,"mc",p,b,a.surface).status!=="applied")return;', 'this._late=()=>this._gradeKnowledge(s,e,!1,"mc",p,b,a.surface);'],
+      ['_walkOn(){let t=this._sessionWalk,', '_walkOn(){this._late&&this._late(),this._late=null;let t=this._sessionWalk,']], 'the grade written, at the answer'],
+  ['fault-miss-graded-twice', 'card-faults.spec.ts', 'F1, 1440x900, mouse a wrong answer .*presses',
+    [['if(this._gradeKnowledge(s,e,!1,"mc",p,b,a.surface).status!=="applied")return;', 'if(this._late=()=>this._gradeKnowledge(s,e,!1,"mc",p,b+"again",a.surface),this._gradeKnowledge(s,e,!1,"mc",p,b,a.surface).status!=="applied")return;'],
+      ['_walkOn(){let t=this._sessionWalk,', '_walkOn(){this._late&&this._late(),this._late=null;let t=this._sessionWalk,']], "and writes nothing: one grade, the answer's"],
+  ['fault-walk-lost-to-a-landing', 'card-faults.spec.ts', 'then its session is drawn again',
+    [['this._sessionWalk&&this._sessionWalk.at!==t&&(this._sessionWalk=null)', 'this._sessionWalk=null']], '› opens the next place'],
+  // (on a deck's LAST card › crosses to the next place with no walk at all, so the two rows about the walk stand in mid-deck)
+  ['fault-press-forgets-the-walk', 'card-faults.spec.ts', 'finishes the place from the middle of its deck',
+    [['if(e>0&&this._walkOn())return;', '']], '› opens the next place'],
+  ['fault-reduced-card-travels', 'card-faults.spec.ts', "F2 and F3, reduced motion a recall card's answer", [], 'nothing travels or scales',
+    [['@keyframes ngCardIn{0%{opacity:0}}', '']]],
+  ['fault-reduced-right-travels', 'card-faults.spec.ts', 'F2 and F3, reduced motion the right answer', [], 'nothing travels or scales',
+    [['@keyframes ngRightIn{}', '']]],
+  ['fault-right-blinks', 'card-faults.spec.ts', 'F2 and F3, motion as it is the right answer',
+    [['ngRightIn .3s ease', 'ngCardIn .3s ease']], 'never less than whole while its emphasis plays'],
+  ['fault-no-hold', 'card-faults.spec.ts', 'F6, 1440x900, mouse two quick presses on "Try again"',
+    [['return!e||!(performance.now()-e._at<400)', 'return!0']], 'the second press on "Try again" wrote nothing'],
+  // (› alone acting in the hold is BY HAND: the cloze's bar is gameplan.js, which this runner does not serve mutated. Its gate taken
+  // out of `data-cz-step`'s press: the same test red at the same claim)
+  ['fault-grades-act-in-the-hold', 'card-faults.spec.ts', "F6, 1440x900, mouse two quick presses on a recall card's Show .its right",
+    [['this._barTakes(t)&&b()', 'b()']], 'the second press on Show wrote nothing'],
+  ['fault-arrow-acts-in-the-hold', 'card-faults.spec.ts', 'F6, 1440x900, mouse the keys keep the same hold',
+    [['!this._session.list&&this._barTakes(this._session)&&this._masterStep(', '!this._session.list&&this._masterStep(']],
+    '→ and ⏎ inside the hold wrote nothing'],
+  ['fault-hold-too-long', 'card-faults.spec.ts', "F6, 1440x900, mouse two quick presses on a recall card's Show .its right",
+    [['performance.now()-e._at<400', 'performance.now()-e._at<4e3']], 'a press after the hold acts, once'],
+  ['fault-hold-too-long-keys', 'card-faults.spec.ts', 'F6, 1440x900, mouse the keys keep the same hold',
+    [['performance.now()-e._at<400', 'performance.now()-e._at<4e3']], '⏎ after the hold shows it'],
+  ['fault-key-measured-when-gone', 'card-faults.spec.ts', "F5: once the legend's key is gone",
+    [['o||n.toggleAttribute("data-away",!this._mapAlone())', 'n.toggleAttribute("data-away",!this._mapAlone())']], 'the key gone: nothing is measured for it'],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')

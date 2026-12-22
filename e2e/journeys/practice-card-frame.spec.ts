@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { barTakes, journey } from "../dsl"
 
 /** THE EMPTY CARD FRAME (v1.400.0; U266 a, answered 7 Dec 2026, to the question of what shows in the
  * half second before the first practice card, while the planner works). At once, where the card will be, the card's own sheet
@@ -70,6 +70,7 @@ const HELD = { "app/gameplan.js": { never: true } }
 
 /** a press where a player presses: the mouse, or a touch tap, at the control's measured centre, which must be the control */
 async function press(page: Page, sel: string, what: string, touch: boolean) {
+  await barTakes(page)
   const at = await page.evaluate((s) => {
     const el = document.querySelector(s) as HTMLElement | null
     if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 }
@@ -205,7 +206,7 @@ test.describe("1440x900, mouse", () => {
     // 2 of 3), then again where Space is pressed
     expect(lift.focus, "the cloze holds the focus").toBe(true)
     expect(await page.evaluate(() => !!document.activeElement?.closest("[data-master-ask]")), "and still at Space").toBe(true)
-    await page.keyboard.press("Space")
+    await barTakes(page); await page.keyboard.press("Space")
     await expect(page.locator("[data-cloze] [data-cz-row=ask][data-hid]"), "Space: Show").toHaveCount(0)
   })
 
@@ -262,7 +263,7 @@ test.describe("1440x900, mouse", () => {
     expect([...held.keys()].filter((u) => u.includes(keep)), "premise: that chunk is the one held").toHaveLength(1)
     for (const [u, go] of [...held]) { held.delete(u); go() }
     await expect.poll(() => page.evaluate((k) => (window as W).__neural.deckStatus(k), first.key), { timeout: 30_000, message: "the first card's deck lands, late" }).toBe("ready")
-    await page.keyboard.press("Space")
+    await barTakes(page); await page.keyboard.press("Space")
     await expect(page.locator("[data-master-ask] [data-mini-a]:visible"), "Space: the answer of the card on the page").toHaveCount(1)
   })
 })
@@ -288,7 +289,7 @@ test.describe("390x844, touch", () => {
       { timeout: 30_000, message: "the value priced and taken (the late swap, or a plan priced before it opened)" }).toBe(true)
     await expect.poll(async () => { const r = await now(page); return r.ask && r.busy === null && r.barBusy === null }, { timeout: 30_000, message: "its card drawn" }).toBe(true)
     expect(await page.evaluate(() => !!document.activeElement?.closest("[data-master-ask]")), "the card the page settled on holds the focus").toBe(true)
-    await page.keyboard.press("Space")
+    await barTakes(page); await page.keyboard.press("Space")
     await expect(page.locator("[data-mini-a]:visible"), "Space: the answer").toHaveCount(1)
   })
 })

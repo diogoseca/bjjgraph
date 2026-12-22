@@ -872,7 +872,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
   /** the legend's key as the screen has it (`updateUiShift`, its one writer), and the map's clock */
   const legend = (page: Page) => page.evaluate(() => {
     const a = (window as any).__neural, k = a.legendRef.current as HTMLElement, ks = getComputedStyle(k)
-    return { gone: k.hasAttribute("data-gone"), away: k.hasAttribute("data-away"), keyVis: ks.visibility, keyOp: +ks.opacity, at: a._legendAt, now: a.now, dueT: a._dueT }
+    return { gone: k.hasAttribute("data-gone"), away: k.hasAttribute("data-away"), alone: !!a._mapAlone(), keyVis: ks.visibility, keyOp: +ks.opacity, at: a._legendAt, now: a.now, dueT: a._dueT }
   })
 
   // THE ROLL'S PULSE (U272 b, v1.403.0; claim 16): over the boot's own roll, its hand dealt and the map asleep as it waits for a
@@ -952,7 +952,8 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await page.keyboard.press("Escape")
     await page.waitForFunction(() => { const a = (window as any).__neural; return a._roam && a._zz != null && a._dueT === Infinity }, null, { timeout: 20_000 })
     const r = await legend(page)
-    expect(!r.away && r.gone && r.keyVis === "hidden", `premise: the map alone, the key gone for the visit (${JSON.stringify(r)})`).toBe(true)
+    // (asked of the map itself since v1.416.2: `data-away` is written only while the key can still show, and keeps its last value after)
+    expect(r.alone && r.gone && r.keyVis === "hidden", `premise: the map alone, the key gone for the visit (${JSON.stringify(r)})`).toBe(true)
     // A KEY WHOSE 3 S END ON A SLEEPING MAP. No boot measured sleeps inside them ("/" at 6.8 s, an article at 3.7 s with the key
     // already away, a legal page never), so its first frame is taken again here (`_legendAt`): its attribute lifted from outside
     // a frame wakes the map once ("dom"), and that frame is the key's first

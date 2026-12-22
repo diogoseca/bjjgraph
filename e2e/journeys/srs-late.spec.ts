@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { journey } from "../dsl";
+import { barTakes, journey } from "../dsl";
 
 /**
  * THE LATE ANSWER, BY A PLAYER'S PRESSES (v1.305.0; LATE1, the owner's rule, 25 Nov 2026, ruled U223 b; its final form LATE2,
@@ -56,6 +56,7 @@ test("a card answered late in Practice comes back after his late rule's interval
   // Got it, by a touch tap at its measured centre, after checking that point is the button
   const got = page.locator("[data-master-bar] [data-mini-got]");
   await expect(got).toBeVisible();
+  await barTakes(page);
   const at = await got.evaluate((el: HTMLElement) => {
     const r = el.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2, hit = document.elementFromPoint(x, y);
     return { x, y, hit: hit === el || (!!hit && el.contains(hit)), inView: y > 0 && y < innerHeight && x > 0 && x < innerWidth };
