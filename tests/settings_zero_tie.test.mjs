@@ -20,7 +20,18 @@
 //   6. a fuzz of the merge over random pairs of records (real, missing and zero stamps; the blob's time present, 0 or missing;
 //      plain and `mod:` keys; repeated values): against dev's rule, transcribed below and proven against dev's source before the
 //      change, 0 differences where the two zeros do not meet, and the cloud's value exactly where they do.
-// MUTANTS: see the list at the end of this header once run.
+// THE ORACLE IS DEV'S RULE: test 6 run against dev's source before the change (df6005b70, 22 Dec 2026): 0 differences over the
+// 29,541 keys where two zeros do not meet and the 294 where they meet with equal values, and 427 of 427 two-zero ties with
+// different values kept local (the fault). Red on dev: 1, 2 and 6; 3, 4 and 5 were green there (they pin what must not move).
+// MUTANTS (22 Dec 2026, 9 run against this green file through scratch replacements of app.src.jsx; none survived):
+//   no tie rule (dev's merge)                                          → 1, 2, 6
+//   the fall-back's 0 counted as a stored one (`ct === 0`)              → 4, 6
+//   any equal stamp takes the cloud's value                            → 4, 6
+//   a 0 on the local side alone / on the cloud's side alone            → 4, 6 (each)
+//   a `mod:` key at two zeros taken by the zero rule, not its own      → 5, 6
+//   at two zeros the local value kept, its stamp raised to 1            → 1, 2, 6
+//   the taken value stamped with the clock, not 0                      → 1, 3, 5, 6
+//   two equal REAL stamps take the cloud's value                       → 6
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
