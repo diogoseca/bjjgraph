@@ -88,7 +88,8 @@ import { expect, test, type Page } from "@playwright/test"
  *     ("/" sleeps at 6.8 s, an article at 3.7 s with the key already away, a legal page not at all), so on the bare map (Esc,
  *     free roam) its first frame is taken again, the map sleeps, and the key goes at its 3 s on its own deadline (`due`).
  *       MK   the 3 s as the bare subtraction (no `_within`)             red at "the key is gone 3 s after its first frame, on a map
- *                                                                      asleep when they end"
+ *                                                                      asleep when they end" (a harness row since WINBAR3,
+ *                                                                      map-sleeps-mk-key-no-deadline: re-run on v1.415.0, the same)
  * 12. A PRESS ON THE BARE MAP BESIDE THE OPEN DRAWER CLOSES IT (UXLAB #25, U259 a; on dev a map press never closed it on a
  *     computer), the map sliding back by half the drawer with no frame jumping, and the roll goes on (M2: only the drawer).
  *       MPANE `updateUiShift` without `_live("pane")`                    red at "the map slid back by half the drawer" (12 of 150 px)

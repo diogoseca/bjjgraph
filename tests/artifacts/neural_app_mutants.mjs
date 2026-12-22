@@ -400,6 +400,10 @@ const controls = [
   ['map-sleeps-m14-every-record', 'map-sleeps.spec.ts', 'an article and its index on screen',
     [['this._mo=new MutationObserver(i=>{i.some(s)&&this.requestFrame("dom")})', 'this._mo=new MutationObserver(i=>{i.length&&this.requestFrame("dom")})']],
     "premise: the page's hand settles, the map asleep through a quiet second"],
+  // map-sleeps' MK (built alone from source on v1.390.0), a row since WINBAR3 rewrote the legend's writer: the key's 3 s as the bare
+  // subtraction, no `_within`, so no deadline wakes the sleeping map when they end.
+  ['map-sleeps-mk-key-no-deadline', 'map-sleeps.spec.ts', "the legend's key goes 3 s after its first frame",
+    [['let a=!this._within(this._legendAt,3);', 'let a=!(this.now-this._legendAt<3);']], 'the key is gone 3 s after its first frame, on a map asleep when they end'],
   // map-sleeps' M10 (no timer for any deadline), killed at `barRests` until WINBAR3 (the bar's fade was a deadline too); re-run
   // with that wait gone, at the label's own deadline.
   ['winbar3-m10-no-deadline-timer', 'map-sleeps.spec.ts', "due: the pointer's label goes half a second",
