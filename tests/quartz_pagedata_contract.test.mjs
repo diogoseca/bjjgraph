@@ -147,7 +147,7 @@ const NOT_PAGE_DATA = {
 }
 const CHAINED_METHODS = new Set([
   "trim", "split", "map", "flatMap", "filter", "join", "includes", "length",
-  "toISOString", "slice", "at", "children",
+  "toISOString", "slice", "at", "children", "startsWith",
 ])
 
 function deriveComponentReads() {
