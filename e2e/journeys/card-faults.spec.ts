@@ -467,6 +467,29 @@ test.describe("F1, more, 1440x900", () => {
     expect(f2.graded, "one grade").toBe(f0.graded + 1)
   })
 
+  // the foot's › on a deck's last card steps into the NEXT place, the walk goes to the next UNFINISHED one: only where the next is
+  // finished already do the two part
+  for (const right of [false, true]) test(`${right ? "the control: a right answer" : "a miss"} that finishes a place, the next one finished already: ${right ? "it walks" : "› goes"} past that one, to the next unfinished`, async ({ page }) => {
+    await lastCard(page, false)
+    const places = () => page.evaluate(() => { const a = (window as W).__neural, s = a._session; return { idx: s.idx as number, done: s.keys.slice(0, 3).map((k: string) => a._sessionRowDone(s, k)) as boolean[] } })
+    const last = (await ask(page)) as number[]
+    await leave(page, false, false)
+    for (let n = 0; n < 40 && (await places()).idx < 2; n++) {
+      const at = await ask(page)
+      if (at) await leave(page, false, Array.isArray(at)); else await page.waitForTimeout(150)
+    }
+    for (let n = 0; n < 20 && ((await places()).idx > 0 || typeof (await ask(page)) === "string"); n++) {
+      const was = JSON.stringify([(await places()).idx, await ask(page)])
+      await press(page, `${BAR} .mp`, "‹", false)
+      await expect.poll(async () => { const at = await ask(page); return at ? JSON.stringify([(await places()).idx, at]) : was }, { message: "premise: ‹ steps back" }).not.toBe(was)
+    }
+    expect([await places(), await ask(page)], "premise: back on the first place's last card, the second place finished, the third not").toEqual([{ idx: 0, done: [false, true, false] }, last])
+    await answer(page, right, false)
+    await expect.poll(async () => (await places()).done[0], { message: "premise: the answer finishes the first place" }).toBe(true)
+    if (!right) await press(page, `${BAR} .mn`, "›", false)
+    await expect.poll(async () => (await places()).idx, { message: "past the finished place, to the next unfinished" }).toBe(2)
+  })
+
   test("\"Review again\" on a place's last card stays to be read too; › opens what the walk would have", async ({ page }) => {
     const j = await cardsPlayer(page)
     await openPractice(page, j, false, false)
