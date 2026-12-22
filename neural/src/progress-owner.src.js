@@ -833,13 +833,18 @@ export function ngProgressGuestMerge(merge, live, guestBlob, flowCap = NG_FLOW_C
 // LATER stamp, so 0 loses every clash with a change the account makes anywhere (each is stamped `Date.now()`), even a change made
 // before the choice was pushed, or against a guest clock that ran ahead. 0 is a valid stamp throughout: the validator wants a finite
 // number >= 0 (`ngProgressValidateBlob`), the merge reads a stamp by `!= null` and never falls back from 0 to the blob's own time,
-// and `ngProgressGuestPart` keeps a 0. Two choices at 0 meet only when two devices each give a different guest's choice to one new
-// account, the second before the first device's first SUCCESSFUL push (round 3, R9; the reader's N3): a push goes 500 ms after the
-// join, but the window lasts until one lands, which has no bound while that device's pushes fail (a phone that lost its signal
-// just after signing up). What the reader measured then (its PT, PT2, PF): each device keeps its own value, the cloud holds
-// whichever device pushed last, every pull pushes again until the heal backoff stops it (`_restoreRun > 2`, MOVE-R2), a key only
-// one guest set reaches both devices, and the account's own choice of that key, made anywhere, then wins everywhere. A tie rule
-// for two zeros is an open follow-up, not this change.
+// and `ngProgressGuestPart` keeps a 0. TWO CHOICES AT 0 MEET when two devices each give a different guest's choice to one new
+// account, the second before the first device's first SUCCESSFUL push: a push goes 500 ms after the join, but the window lasts
+// until one lands, with no bound while that device's pushes fail (a phone that lost its signal just after signing up). THERE THE
+// CLOUD'S VALUE IS TAKEN (v1.414.1, SIGNIN-TIE; the per-key merge, `_mergeProgressFields`). Before it, the merge kept the local
+// value on that tie as on any other, so each device kept its own for good, the cloud held whichever pushed last, and every pull
+// pushed again: the heal backoff only spaced those pushes, to one an hour per device, and never ended them (the reader of
+// PR 573, its N3 and I2). The cloud's value is the one choice every device makes alike, because they all read one cloud: after
+// one pull each, every device holds what the cloud holds, and a pull that changes nothing pushes nothing. Only two STORED zeros
+// meet (a missing stamp still falls back to its blob's time; a `mod:` key keeps `ngModTieTakes`), and this function is the only
+// writer of a 0 (the setter, the challenge track and the unsubscribe function stamp the clock; `ngModStamp` stamps at least
+// the clock; the rest copy a stamp they were given), so nothing the account chose is ever replaced by it. The account's own
+// choice of that key, made anywhere, still wins everywhere. tests/settings_zero_tie.test.mjs.
 // BESIDE THE PART, NEVER IN IT: `ngProgressGuestPart` still drops the settings, so no guest copy's hash moves, no "seen" mark changes
 // and no practice is joined again; and a choice is not practice (`ngProgressPracticeKey`), so choices alone join quietly.
 // NEVER: a `mod:` key (rule 4 decides those); an e-mail consent (`email…`: given by the account, never inherited from a browser; the

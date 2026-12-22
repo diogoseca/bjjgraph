@@ -9701,8 +9701,14 @@ class Component extends DCLogic {
           for (const sk in cloud.settings) {
             const ct = cAt[sk] != null ? cAt[sk] : cBlob;      // pre-per-key clouds fall back to the blob ts
             const lt = lAt[sk] != null ? lAt[sk] : localAt;
-            // ...and an equal stamp on a modifier's key decided the same on every device (MODS1-R1; `ngModTieTakes`)
-            if (!(sk in merged) || ct > lt || (ct === lt && sk.startsWith(NG_MOD_PREFIX) && ngModTieTakes(merged[sk], cloud.settings[sk]))) { merged[sk] = cloud.settings[sk]; mAt[sk] = ct; }
+            // ...and an equal stamp on a modifier's key decided the same on every device (MODS1-R1; `ngModTieTakes`). Any other
+            // key at TWO STORED STAMPS OF EXACTLY 0 (v1.414.1, SIGNIN-TIE): the cloud's value. Two guests' choices, given to one
+            // new account on two devices (`ngProgressGuestChoices`), are the only way two zeros meet; keeping the local one kept
+            // each device on its own value for good and had every pull push again. The cloud is the one side every device reads,
+            // so after one pull each they all hold it, and a pull that changes nothing pushes nothing. Only a stored 0 counts: a
+            // missing stamp's fall-back to its blob's time (a 0 when that time is missing too) stays as it was.
+            // tests/settings_zero_tie.test.mjs.
+            if (!(sk in merged) || ct > lt || (ct === lt && (sk.startsWith(NG_MOD_PREFIX) ? ngModTieTakes(merged[sk], cloud.settings[sk]) : cAt[sk] === 0 && lAt[sk] === 0))) { merged[sk] = cloud.settings[sk]; mAt[sk] = ct; }
           }
           this.settings = merged; this._settingsAt = mAt;
 
