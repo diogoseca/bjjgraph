@@ -601,6 +601,8 @@ const controls = [
   // (the first version of F1 was this one: › off on the session's last card, whatever waited for it)
   ['fault-held-walk-without-next', 'card-faults.spec.ts', "F1, 1440x900, mouse a wrong answer on the session's very last card",
     [['o.disabled=!this._sessionWalk&&t.idx>=', 'o.disabled=t.idx>=']], '› is on: the held walk is its press'],
+  ['fault-list-miss-redrawn', 'card-faults.spec.ts', 'a saved list: a miss on its last due card',
+    [['s===!1?(this._walkOff(),(this._sessionWalk=', '!1?(this._walkOff(),(this._sessionWalk=']], 'graded at the press, the answer still shown'],
   ['fault-reduced-card-travels', 'card-faults.spec.ts', "F2 and F3, reduced motion a recall card's answer", [], 'nothing travels or scales',
     [['@keyframes ngCardIn{0%{opacity:0}}', '']]],
   ['fault-reduced-right-travels', 'card-faults.spec.ts', 'F2 and F3, reduced motion the right answer', [], 'nothing travels or scales',

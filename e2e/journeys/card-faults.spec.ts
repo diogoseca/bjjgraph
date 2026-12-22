@@ -29,7 +29,7 @@ import { barTakes, journey } from "../dsl"
  *  must be: a right answer's walk, a recall card's motion without the setting, F4.
  *  MUTANTS (tests/artifacts/neural_app_mutants.mjs, `fault-*`, served bundle, each on a green baseline and red at the claim quoted
  *  there): miss-walks (the walk starts by itself after a wrong answer) · right-held (it no longer starts after a right one) ·
- *  miss-graded-at-the-press, miss-graded-twice · walk-lost-to-a-landing, press-forgets-the-walk, held-walk-without-next · reduced-card-travels,
+ *  miss-graded-at-the-press, miss-graded-twice · walk-lost-to-a-landing, press-forgets-the-walk, held-walk-without-next, list-miss-redrawn · reduced-card-travels,
  *  reduced-right-travels · right-blinks · no-hold, grades-act-in-the-hold, arrow-acts-in-the-hold · hold-too-long,
  *  hold-too-long-keys (a press made after the hold swallowed) · key-measured-when-gone. BY HAND, in gameplan.js, which the runner
  *  does not serve mutated: the cloze's › acting inside the hold (red here, "the second press on "Try again" wrote nothing"), and its
@@ -356,6 +356,40 @@ test.describe("F1, more, 1440x900", () => {
     await press(page, `${BAR} .mn`, "›", false)
     await expect.poll(async () => JSON.stringify([(await front(page)).cloze, (await mini(page)).at]), { message: "› moves on" }).not.toBe(JSON.stringify([null, m0.at]))
     expect((await mini(page)).graded, "one grade").toBe(m0.graded + 1)
+  })
+
+  // a saved list's session is not Master the game: its cards keep their own ‹ ›, and the answer that ends its due cards goes on to its
+  // new ones (or to its end card) by drawing the session again, at once, which took the card away with it
+  test("a saved list: a miss on its last due card stays to be read; › goes on to the list's new cards", async ({ page }) => {
+    const j = journey(page)
+    await j.boot("/")
+    await j.land("Mount Top")
+    await page.evaluate(() => (window as W).__neural.set("mcMode", "classic"))
+    // one card due since yesterday, the deck's others new
+    const seeded = await page.evaluate(async () => {
+      const a = (window as W).__neural, n = a.nodes.find((x: W) => x.t === "Upa Escape"), id = a.newList("One due"), d = a._epochDay()
+      a.addToList(n.id, id)
+      const k = a.deckKeyFor(n).key
+      await a.hydrateDeck(k)
+      const qs = a._cardsOf(a.flashcards.decks[k]).filter((c: W) => c.q).map((c: W) => a.cardKey(c))
+      a.srs[k] = { ...(a.srs[k] || {}), [qs[0]]: [d - 1, 7, d - 5] }
+      a.openPane("explore"); a.openListSession(id)
+      return { k, q: qs[0], n: qs.length }
+    })
+    expect(seeded.n, "premise: the deck holds new cards too").toBeGreaterThan(1)
+    const list = () => page.evaluate(({ k, q }) => {
+      const a = (window as W).__neural, s = a._session, d = a._epochDay()
+      return { phase: s.review ? s.review.phase : null, shown: !!document.querySelector(".ng-drill [data-mini-a]"), q: document.querySelector(".ng-drill [data-mini-q]")?.textContent || "", graded: a.srs[k][q][2] === d }
+    }, seeded)
+    await expect.poll(async () => (await list()).phase, { message: "premise: the list asks what is due first", timeout: 20_000 }).toBe("due")
+    await press(page, `${OPEN} [data-mini-reveal]`, "Show", false)
+    await press(page, `${OPEN} [data-mini-again]`, "Review again", false)
+    const l1 = await list()
+    expect(l1, "graded at the press, the answer still shown").toMatchObject({ phase: "due", shown: true, graded: true })
+    await page.waitForTimeout(2000)
+    expect(await list(), "two seconds on, the same card, its answer shown").toEqual(l1)
+    await press(page, `${OPEN} .mn`, "›", false)
+    await expect.poll(async () => (await list()).phase, { message: "› goes on to the list's new cards" }).toBe("new")
   })
 })
 
