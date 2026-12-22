@@ -166,6 +166,15 @@
 /Positions/Z-Guard/bottom /Positions/Z-Guard/Bottom 301
 /positions/z-guard/bottom /Positions/Z-Guard/Bottom 301
 
+# v1.416.4 — a page left behind by a rename. v1.17.17 (d7eafb91c) wrote one technique's pages twice, as
+# Cross Collar Choke/Finish and as Cross Collar Choke/from Invisible Collar, and only the second kept a
+# JSON source. The three pages without one are deleted; their addresses lead to the page that replaced them.
+# Splat first, then the exact rules. The lowercase one is by hand too: regenerate_redirects.py wrote it from
+# the page that is gone, and it is a published address (tests/artifacts/identity_redirect_sources.json).
+/Submissions/Cross-Collar-Choke/Finish/* /Submissions/Cross-Collar-Choke/from-Invisible-Collar/:splat 301
+/Submissions/Cross-Collar-Choke/Finish /Submissions/Cross-Collar-Choke/from-Invisible-Collar 301
+/submissions/cross-collar-choke/finish /Submissions/Cross-Collar-Choke/from-Invisible-Collar 301
+
 # BEGIN generated node identity retirements
 # Source: calibration/node_identity_retirements.json; retain old ordinals.
 /Submissions/Bow-and-Arrow-Choke/from-Invisible-Collar/* /Positions/Rubber-Guard/Invisible-Collar 301

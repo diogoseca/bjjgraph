@@ -951,6 +951,23 @@ def load_schema(category, json_path=None, data=None):
         raise ValueError(f"Invalid JSON in schema {schema_path}: {e}")
 
 
+def pages_written_for(category, json_path, data):
+    """Every page one source writes, its hub first. The ONE statement of that rule (v1.416.4): process_json_file
+    writes to these paths, and scripts/check_page_sources.py calls a page that no source names an orphan. This
+    script never deletes a page, so a renamed or removed source leaves its old pages behind."""
+    json_path = Path(json_path)
+    hub = json_path.with_suffix('.md')
+    if category in ("Transitions", "Submissions"):
+        if detect_transition_template_type(json_path, data) == 'DUAL':
+            folder = json_path.parent / json_path.stem
+            return [hub, folder / "Attacker.md", folder / "Defender.md"]
+    elif category == "Positions":
+        if detect_position_template_type(json_path, data) != 'SINGLE':
+            folder = json_path.parent / data.get('name', json_path.stem)  # the position's name, for clean URLs
+            return [hub, folder / "Bottom.md", folder / "Top.md"]
+    return [hub]
+
+
 def process_json_file(json_path, dry_run=False, resolve_fn=None):
     """Process a single JSON file: load data, render template(s), write MD.
 
@@ -1031,7 +1048,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             hub_data = {**data, 'variants_comparison': variants_comparison}
             hub_template = load_template(category, "TEMPLATE-FAMILY.md.jinja2")
             hub_content = hub_template.render(**hub_data, resolve=resolve_fn)
-            hub_path = json_path.with_suffix('.md')
+            [hub_path] = pages_written_for(category, json_path, data)
             write_markdown_file(hub_path, hub_content, dry_run)
             return [hub_path]
 
@@ -1046,7 +1063,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             # Render hub page
             hub_template = load_template(category, "TEMPLATE-DUAL.md.jinja2")
             hub_content = hub_template.render(**data, resolve=resolve_fn, content_path=content_path)
-            hub_path = json_path.with_suffix('.md')
+            hub_path, attacker_path, defender_path = pages_written_for(category, json_path, data)
             write_markdown_file(hub_path, hub_content, dry_run)
             generated_files.append(hub_path)
 
@@ -1071,7 +1088,6 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
                 resolve=resolve_fn,
                 **role_extras,
             )
-            attacker_path = json_path.parent / json_path.stem / "Attacker.md"
             attacker_path.parent.mkdir(parents=True, exist_ok=True)
             write_markdown_file(attacker_path, attacker_content, dry_run)
             generated_files.append(attacker_path)
@@ -1089,7 +1105,6 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
                 resolve=resolve_fn,
                 **role_extras,
             )
-            defender_path = json_path.parent / json_path.stem / "Defender.md"
             write_markdown_file(defender_path, defender_content, dry_run)
             generated_files.append(defender_path)
 
@@ -1098,7 +1113,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             # Legacy SINGLE: render single file using old flat template
             template = load_template(category, f"{category}.md.jinja2")
             markdown_content = generate_markdown(data, template, resolve_fn=resolve_fn)
-            md_path = json_path.with_suffix('.md')
+            [md_path] = pages_written_for(category, json_path, data)
             write_markdown_file(md_path, markdown_content, dry_run)
             return [md_path]
 
@@ -1106,7 +1121,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
     if category not in ("Positions",):
         template = load_template(category, f"{category}.md.jinja2")
         markdown_content = generate_markdown(data, template, resolve_fn=resolve_fn)
-        md_path = json_path.with_suffix('.md')
+        [md_path] = pages_written_for(category, json_path, data)
         write_markdown_file(md_path, markdown_content, dry_run)
         return [md_path]
 
@@ -1117,7 +1132,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
         # Render single file
         template = load_template(category, "TEMPLATE-SINGLE.md.jinja2")
         markdown_content = template.render(data=data, resolve=resolve_fn)
-        md_path = json_path.with_suffix('.md')
+        [md_path] = pages_written_for(category, json_path, data)
         write_markdown_file(md_path, markdown_content, dry_run)
         return [md_path]
 
@@ -1139,7 +1154,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             'variants_comparison': variants_comparison
         }
         hub_content = hub_template.render(**hub_data, resolve=resolve_fn)
-        hub_path = json_path.with_suffix('.md')
+        hub_path, bottom_path, top_path = pages_written_for(category, json_path, data)
         write_markdown_file(hub_path, hub_content, dry_run)
         generated_files.append(hub_path)
 
@@ -1162,7 +1177,6 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             resolve=resolve_fn,
             **position_extras,
         )
-        bottom_path = json_path.parent / position_name / "Bottom.md"
         bottom_path.parent.mkdir(parents=True, exist_ok=True)
         write_markdown_file(bottom_path, bottom_content, dry_run)
         generated_files.append(bottom_path)
@@ -1176,7 +1190,6 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             resolve=resolve_fn,
             **position_extras,
         )
-        top_path = json_path.parent / position_name / "Top.md"
         write_markdown_file(top_path, top_content, dry_run)
         generated_files.append(top_path)
 

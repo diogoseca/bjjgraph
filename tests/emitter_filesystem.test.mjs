@@ -1346,11 +1346,12 @@ test("FolderPage mints one index per folder, and keeps the authored slug on a pa
 // TagPage
 // ---------------------------------------------------------------------------------------------
 
-// 11 pages in production: 10 tags plus `tags/index.html`. UNGATED before this (recon §2.1).
-// The 11 ship indexable zero-character <article>s with no `meta robots` — the same soft-404 shape
-// Head.tsx documents as deliberately fixed for /Game-Over (recon R6). Inherited under D-03; this
-// test pins the SET and the minting rules, and asserts nothing about that emptiness in either
-// direction so that fixing it later is not reported as a regression.
+// 73 pages in production: 72 tags plus `tags/index.html`, 55 of them listing one page. Their <article> is
+// empty and no page links to one, so since v1.416.4 each says `noindex, follow`, as a folder with no page of
+// its own does. This test pins the SET, the minting rules and that robots line; the emptiness itself is not
+// asserted in either direction, so filling a tag page later is not reported as a regression.
+// Red-proof (v1.416.4, each mutant applied to tagPage.tsx, run, restored): `noindex: true` removed -> the synthetic
+// pages; the authored tuple given `noindex` too -> tags/alpha.
 
 test("TagPage mints a page per tag plus the index, expanding nested tags to every prefix", () => {
   const root = tmp("bjj-tagpage-")
@@ -1391,6 +1392,15 @@ test("TagPage mints a page per tag plus the index, expanding nested tags to ever
   )
   const gamma = fs.readFileSync(path.join(output, "tags", "gamma.html"), "utf8")
   assert.ok(gamma.includes("gamma"), "the synthetic tag page lost its tag title")
+
+  const robots = (file) => fs.readFileSync(path.join(output, file), "utf8").match(/<meta name="robots"[^>]*>/g) ?? []
+  for (const file of emitted.filter((f) => f !== "tags/alpha.html"))
+    assert.deepEqual(
+      robots(file),
+      ['<meta name="robots" content="noindex, follow"/>'],
+      `${file} is a bare listing and does not say noindex exactly once`,
+    )
+  assert.deepEqual(robots("tags/alpha.html"), [], "an authored tag page tells search engines not to index it")
 
   const returned = value.returned ?? []
   assert.equal(returned.length, emitted.length, "TagPage's return value and its output disagree")

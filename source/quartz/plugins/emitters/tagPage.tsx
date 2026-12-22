@@ -67,7 +67,15 @@ export const TagPage: QuartzEmitterPlugin<Partial<TagPageOptions>> = (userOpts) 
               tag,
               defaultProcessedContent({
                 slug: joinSegments("tags", tag) as FullSlug,
-                frontmatter: { title, tags: [] },
+                frontmatter: {
+                  title,
+                  tags: [],
+                  // A tag page is a bare listing whose article is empty, most of them of one page, and no page
+                  // links to one. It keeps answering readers; search engines are told not to index it (v1.416.4),
+                  // as folderPage.tsx does for a folder with no page of its own. An authored tags/ page replaces
+                  // this whole entry below, so it never says so.
+                  noindex: true,
+                },
               }),
             ]
           }),

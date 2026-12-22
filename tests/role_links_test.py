@@ -26,7 +26,7 @@ MUTANTS (each turns this file red; measured 2026-12-21):
     29 moves of 4,173;
   - a name matched whatever its letter case: test_a_move_links_the_page_that_answers;
   - test_every_move_in_the_data_... given no `transitions[]`, or no decision tree, to read: its own two floors;
-  - the **Other side** line taken out of `Cross Collar Choke/Finish/Attacker.md`: test_every_committed_role_page_...;
+  - the **Other side** line taken out of one committed role page: test_every_committed_role_page_...;
   - the `_LINK_STATS["role"] == 0` floor removed: test_a_full_run_that_linked_no_move_fails;
   - `v.page_name` -> `v.variant_name` in TEMPLATE-FAMILY: test_a_family_table_links_the_variants_own_file.
 Run by tests/role_links_py.test.mjs, which `test:units` collects.
@@ -92,20 +92,18 @@ class RoleLinks(unittest.TestCase):
         return pages
 
     def test_every_committed_role_page_links_its_hub_and_its_other_role(self):
+        # every role page has a source, so the sources name them all (scripts/check_page_sources.py, v1.416.4)
         written = {(hub, role, other) for hub, roles in hubs() for role, other in (roles, roles[::-1])}
-        # and the role pages with no JSON (Cross Collar Choke/Finish): no generator run reaches them, so they are kept by hand
-        by_hand = {(page.parent, role, other) for category, roles in PAIRS.items() for role, other in (roles, roles[::-1])
-                   for page in (CONTENT / category).rglob(f"{role}.md")} - written
         wrong = []
-        for hub, role, other in sorted(written | by_hand):
+        for hub, role, other in sorted(written):
             page = hub / f"{role}.md"
             gone = missing_links(page.read_text(encoding="utf-8"), hub, other)
             if gone:
                 wrong.append(f"{page} does not link {gone}")
-        checked = len(written | by_hand)
-        self.assertGreater(len(written), 2800, "coverage floor: too few role pages were read")
+        checked = len(written)
+        self.assertGreater(checked, 2800, "coverage floor: too few role pages were read")
         self.assertEqual(wrong, [], f"{len(wrong)} of {checked} role pages:\n" + "\n".join(wrong[:10]))
-        print(f"  {checked} role pages link their hub and their other role, {len(by_hand)} of them kept by hand")
+        print(f"  {checked} role pages link their hub and their other role")
 
     def test_each_role_template_writes_the_line(self):
         for name in ("Positions/Mount", "Positions/Mount/S Mount", "Transitions/100% Sweep", "Submissions/Kimura/from Mount"):

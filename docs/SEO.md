@@ -45,27 +45,30 @@ Test schema at: https://search.google.com/test/rich-results
 
 ## Keyword Strategy
 
-### Primary Targets
-
-| Keyword | Search Volume | Current Position | Priority |
-|---------|---------------|------------------|----------|
-| bjj positions | 2,200/mo | Page 1 target | HIGH |
-| bjj techniques | 1,600/mo | Page 1 target | HIGH |
-| bjj submissions | 5,400/mo | Page 1 target | HIGH |
-| bjj guards | 880/mo | Ranking | MEDIUM |
-| bjj sweeps | 720/mo | Ranking | MEDIUM |
+A page is written for the words a player uses for the thing it teaches: the name of the position or
+technique, and its other names (`aliases`). No search volume or ranking is kept in this file: such a figure
+is worth nothing without its source and its date.
 
 ### Hub Pages
 
-Dedicated aggregation pages for primary keywords:
+One index page per category, written by `npm run regenerate:hubs` from the category's own sources:
 
-| Hub Page | Target Keyword |
+| Hub page | What it lists |
 |----------|---------------|
-| `/BJJ-Positions` | bjj positions |
-| `/BJJ-Transitions` | bjj techniques |
-| `/BJJ-Submissions` | bjj submissions |
-| `/BJJ-Guard-Passing` | bjj guard passing |
-| `/BJJ-Escapes` | bjj escapes |
+| `/Positions` | every position, the guards included |
+| `/Transitions` | every transition: sweeps, passes, escapes, takedowns, entries |
+| `/Submissions` | every submission |
+| `/Systems` | every System guide |
+| `/Principles` | every principle |
+| `/Learning` | every learning page |
+
+The first three answer "bjj positions", "bjj techniques" and "bjj submissions". Guards, sweeps, guard passing
+and escapes have no index page of their own.
+
+### Pages Kept Out of Search
+
+They answer readers and carry `noindex, follow`: the tag pages (`tagPage.tsx`), a submission family's folder
+with no page of its own (`folderPage.tsx`), and a page whose frontmatter says `noindex: true` (`Head.tsx`).
 
 ---
 
@@ -80,7 +83,7 @@ Dedicated aggregation pages for primary keywords:
 Examples:
 - "Mount | BJJ Position Guide | BJJ Graph"
 - "Hip Bump Sweep | BJJ Technique | BJJ Graph"
-- "Triangle Choke | BJJ Submission | BJJ Graph"
+- "Armbar from Mount | BJJ Submission | BJJ Graph"
 
 ### Description Template
 
@@ -91,8 +94,10 @@ Master [Position] in BJJ. Complete guide covering control, techniques, and trans
 
 **Transitions:**
 ```
-Learn [Technique] in BJJ. Step-by-step from [Start] to [End]. Success rates: Beginner X%, Intermediate Y%, Advanced Z%.
+Learn [Technique] in BJJ. Step-by-step from [Start] to [End].
 ```
+
+A description names no success rate by belt or experience level: rates are authored per ruleset (gi, no-gi) only.
 
 **Submissions:**
 ```
@@ -324,7 +329,7 @@ The daily content improvement bot (`content-improvement-bot.yml`) applies SEO en
 - [ ] Title follows format: `[Name] | [Type] | BJJ Graph`
 - [ ] Description is 150-160 characters
 - [ ] 3+ internal wikilinks included
-- [ ] Success rates in correct order (Beginner <= Intermediate <= Advanced)
+- [ ] No success rate by belt or experience level (rates are per ruleset, `{gi, nogi}`)
 - [ ] Schema markup will be auto-generated from template
 
 ### Monthly SEO Tasks
