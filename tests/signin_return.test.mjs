@@ -232,7 +232,7 @@ test("13. private mode: no note can be written, so nothing is opened and nothing
   assert.equal(p.note(), null); assert.deepEqual([t.address(), t.opened, t.completed()], ["/", [], 0]);
 });
 
-test("14. the page is the tab's, not the app instance's: a note the guest's instance takes as it is replaced is opened by the account's", async () => {
+test("14. the page goes to the instance that is live when the note is taken: a note the guest's instance takes as it is replaced is opened by the account's", async () => {
   const p = await pressed("/Positions/Mount/Top"), t = tab("/", { mem: p.mem });
   await t.inTab(async () => {
     await t.boot(); const guest = t.graph(); await guest._initAuth();
@@ -279,4 +279,68 @@ test("17. one boot counts once (`ngBoots`): the page the tab owes opens as this 
     assert.deepEqual([t.address(), t.opened.length], [page, 1], page + ": premise: the page opened");
     assert.equal(t.boots(), 1, page + ": the boot that opened it, counted once");
   }
+});
+
+// ── Round 3 (R7, the reader's N1): the page goes to the instance that is LIVE when the note is taken, and to no later one ──
+// The order the reader forced: tab B (born after the press) is a guest when it hears SIGNED_IN; the switch mounts the account's
+// instance, whose boot reaches its `_openReturn` before the Web Lock grants the old listener's take. A browser with Web Locks
+// is stood in by a lock granted 5 ms late (node has none, so every other case takes the note at once).
+const lateLock = async (run) => {
+  const was = Object.getOwnPropertyDescriptor(globalThis, "navigator");
+  Object.defineProperty(globalThis, "navigator", { configurable: true, writable: true, value: { locks: { request: (k, cb) => new Promise((r) => setTimeout(r, 5)).then(cb) } } });
+  try { return await run(); } finally { if (was) Object.defineProperty(globalThis, "navigator", was); else delete globalThis.navigator; }
+};
+const settle = () => new Promise((r) => setTimeout(r, 30));
+/** a LATER boot of the same document at the front door: Back to "/" (Quartz remounts the app) or a sign-out (the guest's instance) */
+const LATER = {
+  "Back to the front door": async (t) => { globalThis.history.pushState({}, "", "/Positions/Side-Control/Top"); globalThis.history.pushState({}, "", "/"); t.get().destroy(); await t.boot(); t.graph(); },
+  "a sign-out at the front door": async (t) => { globalThis.history.pushState({}, "", "/"); t.setIdentity(null); t.get()._clearAuthUser(); for (let i = 0; i < 4; i++) await new Promise((r) => setImmediate(r)); t.graph(); },
+};
+/** tab B at `at`, the switch, then the account's boot BEFORE the locked take (`order` "boot first"), or after it ("take first") */
+async function switched(at, { order = "boot first", hold = false } = {}) {
+  const p = await pressed("/Positions/Mount/Top"), t = tab(at, { mem: p.mem }), seen = {};
+  await lateLock(() => t.inTab(async () => {
+    await t.boot(); const guest = t.graph(); await guest._initAuth();
+    t.setIdentity(PLAYER); t.listeners.at(-1)("SIGNED_IN", PLAYER);   // the switch: the account's instance is mounted now
+    const account = t.get();
+    assert.ok(guest.__ngDestroyed && account !== guest, "premise: the guest's instance is gone, the account's is live");
+    if (hold) account._progressHeld = true;   // as the host's own hold does (`invalidate`): no instance is live
+    if (order === "boot first") t.graph();
+    await settle();                           // the lock is granted: the destroyed guest's listener takes the note
+    assert.equal(t.completed(), 1, "premise: the note was taken, and counted");
+    if (order === "take first") t.graph();
+    seen.taken = [t.address(), t.opened.map((o) => o.path)]; seen.account = account;
+  }));
+  return { t, seen };
+}
+
+for (const [later, go] of Object.entries(LATER)) test("18. " + later + ": the tab at the front door when the note is taken late gets the page at once, from the live instance, and no later boot opens it", async () => {
+  const { t, seen } = await switched("/");
+  assert.equal(seen.account.__ngDestroyed, undefined, "premise: the account's instance is live at the take");
+  await t.inTab(async () => { await go(t); });
+  assert.ok(t.get() !== seen.account, "premise: a later boot, a new instance");
+  assert.deepEqual({ atTheTake: seen.taken, later: [t.address(), t.opened.length, t.completed()] },
+    { atTheTake: ["/Positions/Mount/Top", ["/Positions/Mount/Top"]], later: ["/", 1, 1] }, "opened at once by the live instance; the later boot opens nothing");
+});
+
+for (const [later, go] of Object.entries(LATER)) test("19. " + later + ": a tab on a page when the note is taken late is never moved, and no later boot opens the page", async () => {
+  const { t, seen } = await switched("/Positions/Side-Control/Top");
+  assert.deepEqual(seen.taken, ["/Positions/Side-Control/Top", ["/Positions/Side-Control/Top", "/Positions/Side-Control/Top"]], "only its own address, as each boot reads it");
+  await t.inTab(async () => { await go(t); });
+  assert.deepEqual([t.address(), t.opened.map((o) => o.path).includes("/Positions/Mount/Top"), t.completed()], ["/", false, 1], "the later boot opens nothing");
+});
+
+for (const [later, go] of Object.entries(LATER)) test("20. " + later + ": taken before the live instance's graph is in (unit 14's order): opened by that instance's boot, once, and by no later one", async () => {
+  const { t, seen } = await switched("/", { order: "take first" });
+  assert.deepEqual(seen.taken, ["/Positions/Mount/Top", ["/Positions/Mount/Top"]], "its boot opens it");
+  await t.inTab(async () => { await go(t); });
+  assert.deepEqual([t.address(), t.opened.length, t.completed()], ["/", 1, 1], "the later boot opens nothing");
+});
+
+test("21. no live instance when the note is taken (the account's held): the page is dropped, and a later boot at the front door opens nothing", async () => {
+  const { t, seen } = await switched("/", { hold: true });
+  assert.deepEqual(seen.taken, ["/", []], "nothing opened under the hold");
+  await t.inTab(async () => { t.get().destroy(); await t.boot(); t.graph(); });
+  assert.ok(t.get() !== seen.account, "premise: a later boot, a new instance");
+  assert.deepEqual([t.address(), t.opened, t.completed()], ["/", [], 1], "the later boot opens nothing");
 });
