@@ -834,8 +834,12 @@ export function ngProgressGuestMerge(merge, live, guestBlob, flowCap = NG_FLOW_C
 // before the choice was pushed, or against a guest clock that ran ahead. 0 is a valid stamp throughout: the validator wants a finite
 // number >= 0 (`ngProgressValidateBlob`), the merge reads a stamp by `!= null` and never falls back from 0 to the blob's own time,
 // and `ngProgressGuestPart` keeps a 0. Two choices at 0 meet only when two devices each give a different guest's choice to one new
-// account before either has pushed (the first push lands 500 ms after the join): each device then keeps its own until the player
-// sets that key anywhere, and that stamp wins on both.
+// account, the second before the first device's first SUCCESSFUL push (round 3, R9; the reader's N3): a push goes 500 ms after the
+// join, but the window lasts until one lands, which has no bound while that device's pushes fail (a phone that lost its signal
+// just after signing up). What the reader measured then (its PT, PT2, PF): each device keeps its own value, the cloud holds
+// whichever device pushed last, every pull pushes again until the heal backoff stops it (`_restoreRun > 2`, MOVE-R2), a key only
+// one guest set reaches both devices, and the account's own choice of that key, made anywhere, then wins everywhere. A tie rule
+// for two zeros is an open follow-up, not this change.
 // BESIDE THE PART, NEVER IN IT: `ngProgressGuestPart` still drops the settings, so no guest copy's hash moves, no "seen" mark changes
 // and no practice is joined again; and a choice is not practice (`ngProgressPracticeKey`), so choices alone join quietly.
 // NEVER: a `mod:` key (rule 4 decides those); an e-mail consent (`email…`: given by the account, never inherited from a browser; the
@@ -1237,6 +1241,10 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
   host = {
     store, controller,
     current(inst) { return inst === app && !inst.__ngDestroyed && !inst._progressHeld && controller.current(inst._progressOwnerStamp); },
+    // the instance that is current now, or null (none bound, or it is torn down or held). v1.414.0 (SIGNIN round 3, R7): a
+    // sign-in's note can be taken by an instance the switch to the account has just torn down, and the page it owes goes to
+    // this one (`_signinCompleted`, app.src.jsx), never to a later mount.
+    live() { return app && host.current(app) ? app : null; },
     bind(inst, boot) {
       app = inst; inst._progressHost = host; inst._progressOwner = boot.owner;
       inst._progressOwnerStamp = { owner: boot.owner, epoch: boot.epoch };

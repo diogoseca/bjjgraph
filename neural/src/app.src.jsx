@@ -218,10 +218,6 @@ const NG_SITE_TITLE = "BJJ Graph - Free BJJ Study App and Technique Map";
 // App instances booted in this document (BGCLOSE). Quartz's router answers every Back and Forward by fetching the entry
 // and REMOUNTING the app, and the bundle stays resident across those, so this counts them: 1 is the document's own load.
 let ngBoots = 0;
-// THE PAGE THIS TAB OWES (v1.414.0): the address a sign-in's note carried, set where the note is counted (`_signinCompleted`), opened
-// and cleared by `_openReturn`. The tab's, not the app's: the instance that takes the note may be the guest's, already torn down by
-// the switch to the account, and the one that opens the page is mounted after it.
-let ngReturn = "";
 // THIS VISIT'S SHELF OUTLIVES THE APP INSTANCE (BGCLOSE-R1, F4; the reader of PR #446). Last rolls is the instance's memory
 // (`_pastRolls`), and Back and Forward mount a new instance (above): one press closed a roll and filed it, Back brought the
 // page back and an empty Last rolls, and the roll was lost by the very press offered to get the page back. An instance
@@ -9422,7 +9418,7 @@ class Component extends DCLogic {
   // The window is 24 hours for a sign-up, whose confirmation email may be opened much later, and 30 minutes otherwise (E4).
   _signinCompleted() {
     const take = () => {
-      let intent = null;
+      let intent = null; const live = this._progressHost?.live();
       try {
         intent = JSON.parse(localStorage.getItem(NG_SIGNIN_INTENT_KEY) || "null");
         if (intent) localStorage.removeItem(NG_SIGNIN_INTENT_KEY);
@@ -9435,10 +9431,16 @@ class Component extends DCLogic {
         // be the one moved. An e-mail sign-up pressed on a page in tab A; the player then opens tab B at "/" and plays as a guest;
         // the confirmation opens tab C. If B takes the note first (it hears SIGNED_IN over the broadcast), B opens A's page and C
         // stays at the front door. Still only a tab at the front door, still once.
-        if (typeof intent.page === "string" && intent.at < performance.timeOrigin) ngReturn = intent.page;
+        // THE PAGE GOES TO THE INSTANCE THAT IS LIVE NOW (round 3, R7; the reader's N1), held on it (`_returnTo`), never on the
+        // document. The instance taking the note may be the guest's, torn down by the switch to the account a moment ago; the
+        // account's own instance is the host's current one (`live`), and it opens the page at once or as soon as its own graph is
+        // in (its boot's `_openReturn`). The note can be taken after that boot has passed its `_openReturn` (the lock is granted
+        // late): then it opens here, at once. With no live instance (none bound, or held) the page is dropped; a later mount of
+        // the document (Back or Forward, a sign-out) is a new instance that owes nothing, so it opens nothing.
+        if (live && typeof intent.page === "string" && intent.at < performance.timeOrigin) live._returnTo = intent.page;
         this.track("neural_signin_completed", { method: intent.method, mode: intent.mode, intent_at: intent.at });
       }
-      this._openReturn();   // the graph is in already; else boot opens it (after `ingest`)
+      live?._openReturn();   // its graph is in already; else its boot opens it (after `ingest`)
     };
     const locks = typeof navigator !== "undefined" && navigator.locks;
     if (!locks || typeof locks.request !== "function") { take(); return; }
@@ -9447,7 +9449,8 @@ class Component extends DCLogic {
   }
   _signinAbandoned() { try { localStorage.removeItem(NG_SIGNIN_INTENT_KEY); } catch (e) { /* private mode */ } }
   /**
-   * OPEN THE PAGE THE PLAYER SIGNED IN FROM, ONCE (v1.414.0). Called where the note is taken and at the end of boot's own arrival;
+   * OPEN THE PAGE THE PLAYER SIGNED IN FROM, ONCE (v1.414.0). The page is this instance's (`_returnTo`, set by the take on the
+   * instance live at that moment, round 3), and it is called where the note is taken and at the end of this instance's own boot;
    * whichever comes second finds both the page and the graph. Only at the front door ("/"), only an address the app knows, and by
    * the app's own arrival: the front door's history entry is REPLACED (Back never lands on a page the player did not choose) and
    * boot's two readers of the address run on the new one, so the page opens exactly as a reload of it would.
@@ -9461,16 +9464,18 @@ class Component extends DCLogic {
    * the tab no longer at "/" and opens nothing; the player stays on the hand, as before v1.414.0. Measured in the built app (21 Dec
    * 2026): dealt at ~1.6 s, landed at ~2.5 s; an index 2 s late opened the page over the hand just dealt, one 5 s late or stalled
    * opened nothing, and nothing was held in any case.
-   * A THROW while it opens is a logged fault, as boot's own two calls are, never an unhandled rejection: the address and the title
-   * are put back, and the tab stays at the front door. It counts in `ngBoots` once, as the boot it is (`_seedFromUrl`'s `again`).
+   * A THROW while it opens is a logged fault, as boot's own two calls are, never an unhandled rejection. The catch puts back the
+   * address ("/", by a replace) and the title, and nothing more (round 3, R8): whatever an opener had done before it threw stays as
+   * a throw on a direct load of that address leaves it today (a category's list, for one: `_seedPageFromUrl` has set `_refPage`
+   * and stored the open section before `openPane`). It counts in `ngBoots` once, as the boot it is (`_seedFromUrl`'s `again`).
    * WHAT IT COUNTS (round 2, R6): the return is a new page load, and the page it reopens counts what a reload of that page counts
    * today, `neural_share_list_opened` among them; no event of its own (`neural_signin_completed` is the take's, above, unchanged).
    * tests/signin_return.test.mjs; e2e/journeys/signin-return.spec.ts.
    */
   async _openReturn() {
-    const to = ngReturn, home = () => !this.__ngDestroyed && location.pathname === "/";
-    if (!to || this.__ngDestroyed || !this._idIndex) return;
-    ngReturn = "";
+    const to = this._returnTo, home = () => !this.__ngDestroyed && location.pathname === "/";
+    if (!to || !this._idIndex) return;
+    this._returnTo = "";
     if (!home() || !/^(?!.*\/\/)\/[^\\\s\x00-\x1f]+$/.test(to)) return;
     const url = new URL(to, location.origin), path = url.pathname, code = ngListParseSharePath(path);
     const page = /^(?:Positions|Transitions|Submissions|(Principles|Learning|(Systems)))(\/.+)?$/.exec(this._decodePath(path));
