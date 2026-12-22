@@ -44,8 +44,6 @@
     .ng-evtoast{width:86vw!important;}
     .ng-optionrow{padding:10px 12px 6px!important;gap:9px!important;}
     .ng-legendkey{display:none!important;}
-    .ng-winbar{width:104px!important;}
-    .ng-legend{right:14px!important;bottom:27px!important;gap:0!important;}
   }
 </style>
 <script src="technique-content.js"></script>
@@ -205,11 +203,12 @@
   </div>
 
   <!-- legend (bottom right, right-aligned: UXLAB #35; the bottom-left is the player's). Its key shows for its first seconds on the
-       page and is then gone for the visit; the win bar stays for the roll (`updateUiShift`, its one writer; helmet.html
-       `.ng-legendkey[data-gone]`). It stands above a share cue in its corner (the writer sets `bottom`; 30px is its own). TOCR1: it is
+       page and is then gone for the visit (`updateUiShift`, its one writer; helmet.html `.ng-legendkey[data-gone]`). WINBAR3 (owner,
+       2026-12-22: "Retire the bar entirely ... The Win % on each move card stays"): the Win/Lose bar that stood under the key is
+       gone, element, styles and writer; the state's own Win % is on the suggested move card and the film's seat row. It stands above a share cue in its corner (the writer sets `bottom`; 30px is its own). TOCR1: it is
        the reading index's foot on the right (`data-map-foot`: the index ends 12 px above its box, which both keep shown or not; the
        writer's frame lays the reader out after it steps, reader.src.js `layoutNow`). -->
-  <div class="ng-legend" data-map-foot="1" style="position:absolute;bottom:30px;right:38px;z-index:1;display:flex;flex-direction:column;align-items:flex-end;gap:16px;pointer-events:none;">
+  <div class="ng-legend" data-map-foot="1" style="position:absolute;bottom:30px;right:38px;z-index:1;display:flex;flex-direction:column;align-items:flex-end;pointer-events:none;">
     <div ref="{{ legendRef }}" class="ng-legendkey" style="display:flex;flex-direction:column;align-items:flex-end;gap:11px;opacity:0;transition:opacity .6s ease;">
       <div style="display:flex;align-items:center;gap:11px;">
         <span style="width:13px;height:13px;border-radius:50%;background:#c9d2e3;"></span>
@@ -226,17 +225,7 @@
       <!-- the EDGE legend row lived here for two versions (v1.133.0 -> v1.135.0) and was
            deleted at the owner's call: "the +7 tilt toward winning looks off … it's over
            designing — the bar already shows that nicely". The EDGE explainer survives where the
-           player actually stops: the option sheet's caption. -->
-    </div>
-    <div class="ng-winbar" style="display:flex;flex-direction:column;gap:6px;width:165px;">
-      <div style="height:7px;border-radius:4px;background:linear-gradient(90deg,#4084ff 0%,#8e8e94 50%,#e84040 100%);position:relative;overflow:visible;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);">
-        <div ref="{{ legendMarkRef }}" style="position:absolute;top:-4px;bottom:-4px;left:50%;width:2.5px;border-radius:2px;background:#fff;box-shadow:0 0 5px rgba(0,0,0,.6),0 0 3px rgba(255,255,255,.8);transform:translateX(-50%);opacity:0;">
-          <span ref="{{ legendPointRef }}" style="position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid #fff;"></span>
-        </div>
-      </div>
-      <div style="display:flex;justify-content:space-between;font-size:10.5px;color:#8b93a8;font-weight:600;letter-spacing:.02em;">
-        <span data-legend-win>Win</span><span>Lose</span>
-      </div>
+           player actually stops: the option sheet's caption. (That bar is retired too, WINBAR3.) -->
     </div>
   </div>
 

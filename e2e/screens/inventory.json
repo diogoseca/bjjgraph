@@ -74,23 +74,6 @@
    "marker": ".ng-legendkey:not([data-gone]):not([data-away])"
   },
   {
-   "id": "win-bar",
-   "area": "The map",
-   "name": "Win/Lose bar bottom-right with a white marker and \"Win N%\"",
-   "reach": "Any roll after values land.",
-   "needs": "a live roll, not a study roll",
-   "drawnBy": "neural/src/app.src.jsx:_paintWinThermometer",
-   "openers": [
-    "_paintWinThermometer",
-    "updateUiShift"
-   ],
-   "route": "visible",
-   "routeNote": "",
-   "viewport": "both",
-   "notes": "away under the reader's column (WINBAR1) and in a study roll; beside a page it fades 3 s after its value (WINFADE)",
-   "marker": ".ng-winbar:not([data-away]):not([data-faded]) [data-legend-win][data-win-chance]"
-  },
-  {
    "id": "top-left-buttons",
    "area": "The map",
    "name": "Drawer button (with a gold dot when reviews are due) and Search button, top-left",

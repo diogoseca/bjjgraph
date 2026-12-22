@@ -16,8 +16,9 @@ async function settledText(page: Page) {
   })
   await expect.poll(async () => {
     await j.advance(100)
-    return page.locator('[data-legend-win]').getAttribute('data-win-chance')
-  }, { message: 'the legend percentage must be painted before every owner frame', timeout: 45000 }).toMatch(/\d.*%/)
+    // the state's own Win % (`currentWinView`); the Win/Lose bar's label printed it until WINBAR3 retired the bar
+    return page.evaluate(() => String((window as any).__neural.currentWinView().text))
+  }, { message: 'the state\'s Win % must be worked out before every owner frame', timeout: 45000 }).toMatch(/\d.*%/)
   let previous = '', stable = 0
   await expect.poll(async () => {
     await j.advance(80); await j.readerLayoutSettled()
@@ -55,7 +56,7 @@ async function ownerFrame(page: Page, name: string) {
   }))
   mkdirSync(out, { recursive: true })
   await page.screenshot({ path: join(out, name + '.png'), animations: 'disabled' })
-  writeFileSync(join(out, name + '.json'), JSON.stringify({ name, legend: await page.locator('[data-legend-win]').textContent(), styles }, null, 2) + '\n')
+  writeFileSync(join(out, name + '.json'), JSON.stringify({ name, win: await page.evaluate(() => String((window as any).__neural.currentWinView().text)), styles }, null, 2) + '\n')
 }
 
 for (const width of [1440, 390]) test(`article grid ${width}px preserves content, packing and hidden-section controls`, async ({ page }) => {

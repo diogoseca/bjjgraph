@@ -832,15 +832,16 @@ test("a family-hub URL lands on the family, not on a random weighted start", asy
 })
 
 /* J8 — v1.134.0's three unpinned claims, pinned in one boot.
- * (1) The Win–Lose meter is mirrored at the writer: Win (blue) rides LEFT, so a
- *     30%-toward-win marker paints at left:70%. Kills: dropping the `100 -` mirror.
+ * (1) RETIRED (WINBAR3, v1.415.0, the owner: "Retire the bar entirely"): "the Win–Lose meter is
+ *     mirrored at the writer: Win (blue) rides LEFT, so a 30%-toward-win marker paints at left:70%"
+ *     and its mutant (dropping the `100 -` mirror) went with the meter and its writer.
  * (2) The question clock is PAUSE-IMMUNE — "that's our test to the user" (owner):
  *     setPaused(true) does not stop the drain. Kills: an `if (paused) return` in
  *     _tickDecision.
  * (3) The last three seconds pulse the card itself — ng-clock-hot goes on at ≤3s
  *     and comes off with the disarm. Kills: dropping the hot-class add.
  */
-test("the meter mirrors Win-left, and the clock drains through pause into the hot pulse", async ({
+test("the clock drains through pause into the hot pulse", async ({
   page,
 }) => {
   const j = journey(page)
@@ -857,14 +858,7 @@ test("the meter mirrors Win-left, and the clock drains through pause into the ho
   }
 
   await j.engage() // v1.137.0: the clock waits for the player — this journey plays one
-  // (1) the mirrored meter
-  const left = await page.evaluate(async () => {
-    const a: any = (window as any).__neural
-    a.adv = { cur: 30, target: 30, shown: true, glow: 0, glowMag: 1, sign: 1 }
-    a.updateAdvMarker()
-    return a.legendMarkRef.current.style.left
-  })
-  expect(parseFloat(left), "30 toward Win paints at left:70% — Win rides LEFT").toBeCloseTo(70, 0)
+  // (1) the mirrored meter: retired with the bar (WINBAR3), see the header
 
   // (2) pause immunity — the drain continues while paused
   await j.openQuestion()

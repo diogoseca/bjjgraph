@@ -11,28 +11,28 @@ import { journey } from "../dsl"
  * WINBAR1 (owner, 2026-11-11: "the win-lose bar shouldn't show for such screens"): where the bar falls under the grid it is now away
  * and the reader runs to the fold. The claim "the reader ends one 8px gap above the win bar" is REPLACED, not loosened: it pinned the
  * 41px cut-off the owner asked to remove. Its mutant (reader-end-double-gap) is now killed by "the reader runs to the fold" below.
- * The owner's node, the four phone and tablet widths and the 1440 control are in winbar-fold.spec.ts.
+ * The owner's node, the four phone and tablet widths and the 1440 control are in article-edge.spec.ts (winbar-fold.spec.ts until
+ * WINBAR3). WINBAR3 (owner, 2026-12-22: "Retire the bar entirely") retired the bar: REMOVED here, the premise "the win bar falls
+ * (or does not fall) under the grid" and the claim "the win bar under the grid is away (WINBAR1)", at 1100, 1024 and 390 (there
+ * is no bar: winbar-retired.spec.ts); the 1440 claim reads the legend's own box, where it read the bar's.
  *
- * THE CLAIMS, from the boxes the page emitted:
- *   - where the win bar falls under the grid (1100, 1024, 390): the bar is away (WINBAR1), the reader runs to the fold, and the last
- *     tile, scrolled to, ends inside the reader. WINBAR1 also retired the 8px dock ("the legend docks 8px off the bottom"): it existed
- *     to shrink the reserve, and docked only a hidden bar once the bar was away there;
- *   - where it does not (1440, beside the index): the legend keeps the template's 30px, and the reader runs to the fold (from the
- *     shelf's retirement, U114 a, which took its 12px floor).
+ * THE CLAIMS, from the boxes the page emitted, at 1440 (beside the index), 1100, 1024 and 390: the reader runs to the fold, and the
+ * last tile, scrolled to, ends inside the reader (from the shelf's retirement, U114 a, which took its 12px floor, and WINBAR1, which
+ * took the bar's 41px and the 8px dock); at 1440 the legend keeps the template's 30px.
  * Red-proof is at the foot of this file.
  */
 
 const PATH = "/Positions/Mount/Top"
 const measure = (page: Page) => page.evaluate(() => {
   const a = (window as any).__neural, root = a._reader.root as HTMLElement, rb = root.getBoundingClientRect()
-  const bar = document.querySelector(".ng-winbar")!.getBoundingClientRect(), grid = document.querySelector("[data-reader-body]")!.getBoundingClientRect()
+  const legend = document.querySelector(".ng-legend")!.getBoundingClientRect()
   const tiles = [...root.querySelectorAll("[data-reader-body] > *")].filter(e => e.getClientRects().length)
-  return { H: innerHeight, rootBottom: rb.bottom, barTop: bar.top, barBottom: bar.bottom, under: bar.left < grid.right && bar.right > grid.left,
+  return { H: innerHeight, rootBottom: rb.bottom, legendBottom: legend.bottom,
     lastBottom: Math.max(...tiles.map(e => e.getBoundingClientRect().bottom)), atEnd: Math.abs(root.scrollHeight - root.clientHeight - root.scrollTop) < 2 }
 })
 
-for (const [width, height, under] of [[1440, 900, false], [1100, 900, true], [1024, 768, true], [390, 844, true]] as const) {
-  test(`v1.253.0: the article runs to the fold, and the win bar under it is away (WINBAR1) (${width}x${height})`, async ({ page }) => {
+for (const [width, height] of [[1440, 900], [1100, 900], [1024, 768], [390, 844]] as const) {
+  test(`v1.253.0: the article runs to the fold (${width}x${height})`, async ({ page }) => {
     await page.setViewportSize({ width, height })
     const j = journey(page)
     await j.boot(PATH)
@@ -42,15 +42,7 @@ for (const [width, height, under] of [[1440, 900, false], [1100, 900, true], [10
     await j.readerLayoutSettled()
     const m = await measure(page)
     expect(m.atEnd, "premise: scrolled to the article's end").toBe(true)
-    expect(m.under, `premise: the win bar ${under ? "falls" : "does not fall"} under the grid`).toBe(under)
-    if (under) {
-      // The legend's writer runs on a pumped frame (test mode arms no rAF loop), and `visibility` turns 0.3s after `data-away`.
-      await j.advance(50)
-      await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility), { message: "the win bar under the grid is away (WINBAR1)" }).toBe("hidden")
-      expect(await page.locator(".ng-winbar").getAttribute("data-away"), "the win bar under the grid is away (WINBAR1) (its decision, `data-away`: since WINFADE a faded bar is hidden too, so visibility alone no longer tells)").toBe("")
-    } else {
-      expect(m.H - m.barBottom, "the legend keeps the template's 30px").toBeCloseTo(30, 0)
-    }
+    if (width >= 1440) expect(m.H - m.legendBottom, "the legend keeps the template's 30px").toBeCloseTo(30, 0)
     // The retired shelf's 12px floor went with it (U114 a), and WINBAR1 took the bar's 41px: nothing reserves the bottom here.
     expect(m.H - m.rootBottom, "the reader runs to the fold").toBeLessThanOrEqual(0.5)
     expect(m.lastBottom, "the last tile ends inside the reader").toBeLessThanOrEqual(m.rootBottom + 0.5)

@@ -46,9 +46,10 @@ import { journey } from "../dsl"
  *  6. STORED AS TODAY (each moment): a roll left before its first landing files nothing; after a landing with no move played it
  *     is dropped (`roll_discarded`); after a move it joins Last rolls (`roll_archived`, one more row). The survey found these
  *     identical on v1.357.0 and with the change, 24 of 24.
- *  7. ROUND 2 (the reader of PR #508). Claim 2's bare map also reads the win bar (no marker, the label "Win", no
- *     `data-win-chance`), momentum (no chip, no pop), the outcome flash and the slow-motion dim, at two more moments: your turn
- *     with its Win % up, and momentum ×2 (two landing questions answered right). Before the map exists a press and Esc do
+ *  7. ROUND 2 (the reader of PR #508). Claim 2's bare map also reads the state's Win % (the win bar's marker and label until
+ *     WINBAR3, v1.415.0, which retired the bar: now no bar at all, and the state's view blank, "—", what a film's seat row
+ *     prints), momentum (no chip, no pop), the outcome flash and the slow-motion dim, at two more moments: your turn with its
+ *     Win % worked out, and momentum ×2 (two landing questions answered right). Before the map exists a press and Esc do
  *     nothing (no error, no drag left behind, and the boot deals its roll). A start left before it was played does not make the
  *     next start say "Restarting the roll"; one played does. A right or a middle click is not a press. During a place's camera
  *     lease (Show on the map) a press on ANOTHER place leaves. A shut drawer's session rings go with the close. With the drawer
@@ -108,12 +109,10 @@ const frame = (page: Page) => page.evaluate(() => {
     names: (a._lastNameBoxes || []).filter((b: W) => !own(b)).map((b: W) => b.w + ":" + (a.nodes[b.i]?.t || "?")),
     pair: pl ? pl.main : null, rich: a._lastRichLabel ? a._lastRichLabel.name : null,
     glows: log.glows, lines: log.lines,
-    // ESC2-R2: the win bar's marker and label (`_paintWinThermometer` writes both), the momentum chip and its pop, the outcome
-    // flash (`flashFx`'s layer) and the slow-motion dim (`draw()` dims the whole map from `_slowmo`, read at its source)
-    win: (() => {
-      const m = a.legendMarkRef.current as HTMLElement, l = m?.closest(".ng-winbar")?.querySelector("[data-legend-win]") as HTMLElement | null
-      return { marker: shown(m), label: (l?.textContent || "").trim(), chance: l?.getAttribute("data-win-chance") ?? null }
-    })(),
+    // ESC2-R2: the state's Win % (WINBAR3: no win bar by any of its names, and the view `_publishWinView` writes, which a film's
+    // seat row prints), the momentum chip and its pop, the outcome flash (`flashFx`'s layer) and the slow-motion dim (`draw()`
+    // dims the whole map from `_slowmo`, read at its source)
+    win: { bar: document.querySelectorAll(".ng-winbar, [data-legend-win], [data-win-chance]").length, view: String(a.currentWinView().text) },
     momentum: [...document.querySelectorAll(".ng-momentum, .ng-combo-pop")].filter(shown).map((e) => (e.textContent || "").trim().replace(/\s+/g, " ")),
     flash: a.fxRef.current.style.opacity, dim: !!a._slowmo,
   }
@@ -148,7 +147,7 @@ async function bareMap(page: Page, what: string) {
   expect([s.pair, s.rich], `${what}: no selected node's label`).toEqual([null, null])
   expect(s.glows, `${what}: no light drawn on the map (a lit node, the focus, a ripple, the pulse)`).toBe(0)
   expect(s.lines, `${what}: no trail, ripple or sweep line drawn`).toBe(0)
-  expect(s.win, `${what}: the win bar as free roam has it: no marker, the label "Win" with no number`).toEqual({ marker: false, label: "Win", chance: null })
+  expect(s.win, `${what}: no win bar, and the state's Win % blank as free roam has it (the view a film's seat row prints)`).toEqual({ bar: 0, view: "—" })
   expect(s.momentum, `${what}: no momentum chip or pop`).toEqual([])
   expect({ flash: s.flash, dim: s.dim }, `${what}: no outcome flash, no slow-motion dim`).toEqual({ flash: "0", dim: false })
 }
@@ -318,11 +317,12 @@ const ROLL: Moment[] = [
     await j.advance(300)
     expect(await center(page), "premise").toMatch(/Restarting the roll/)
   } },
-  // ESC2-R2 (the reader of PR #508, F2): the win bar kept the left roll's marker and its "Win NN%" on the bare map
-  { name: "your turn, its Win % on the win bar", files: "dropped", go: async (page, j) => {
+  // ESC2-R2 (the reader of PR #508, F2): the win bar kept the left roll's marker and its "Win NN%" on the bare map (the bar is
+  // retired since WINBAR3; the state's view is what keeps the number now)
+  { name: "your turn, its Win % worked out", files: "dropped", go: async (page, j) => {
     await yours(page, j)
-    await expect.poll(async () => { await j.advance(200); return page.evaluate(() => (window as W).__neural.legendMarkRef.current?.closest(".ng-winbar")?.querySelector("[data-legend-win]")?.getAttribute("data-win-chance") ?? null) },
-      { message: "premise: the win bar prints the roll's Win %", timeout: 30_000 }).not.toBeNull()
+    await expect.poll(async () => { await j.advance(200); return page.evaluate(() => String((window as W).__neural.currentWinView().text)) },
+      { message: "premise: the state's Win % is worked out", timeout: 30_000 }).toMatch(/\d/)
   } },
   // ESC2-R2 (F10): the momentum chip ("×2 momentum · +N%") stayed top right on the bare map
   { name: "momentum ×2 (two landing questions answered right)", files: "Last rolls", go: async (page, j) => {
@@ -777,11 +777,12 @@ for (const v of VIEWS) test.describe(v.name, () => {
 // ROUND 2 (the reader of PR #508), each as above:
 //  R1  `_closePage` without its map check: red at both "before the map exists…" (the press and the Esc throw "Cannot read
 //      properties of undefined (reading 'filter')" in `_pullBack`)
-//  R2  `_bareMap` without the win bar's line: red at all four "…its Win % on the win bar" (+0.1 s: "Win 90%", the marker up)
-//  R2b the label left, the marker hidden: red at three of those four. The 390 bare press stayed green: a value refresh landing
-//      after the close repainted the label through the value painter (`_paintWinThermometer(complete ? snapshot : null)`,
-//      no cards left), a second writer on its own timing
-//  R2c the marker left (`adv.shown` kept): red at all four ("marker": true)
+//  R2  `_bareMap` without the win bar's line: red at all four "…its Win % on the win bar" (+0.1 s: "Win 90%", the marker up);
+//      WINBAR3 (v1.415.0): the line is `_publishWinView(null)`, the moment "…its Win % worked out"; re-run (winbar3-baremap-keeps-view,
+//      1440): red at "no win bar, and the state's Win % blank as free roam has it"
+//  R2b the label left, the marker hidden; R2c the marker left (`adv.shown` kept): RETIRED with the bar (WINBAR3), their code
+//      gone. R2b's finding stands for the view: a value refresh landing after the close repaints it through the value painter
+//      (`_publishWinView(complete ? snapshot : null)`, no cards left: blank), a second writer on its own timing
 //  R3  `_bareMap` without momentum's line: red at all four "…momentum ×2…" ("×2momentum · +3%")
 //  R3b the pop left (its removal timer goes with `clearTimers`): red at both "Esc while the momentum pop is up…" ("MOMENTUM
 //      ×2DOUBLE COMBO!…"); green at the momentum moment, whose press comes after the pop's 1.15 s fade (wall clock) has run

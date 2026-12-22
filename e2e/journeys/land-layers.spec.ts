@@ -359,16 +359,16 @@ test("the measured reader and shelf reserve the final paragraph's space", async 
   await page.keyboard.press("Control+End")
   // STALE CONTRACT (D-318 U1(1)): with Book shown there is no shelf to reserve (the old claim's
   // rect measured 0x0). The flow ends clear of the bottom controls that share its column instead.
-  // WINBAR1 (owner, 2026-11-11): on a phone the win bar was the one such control, and it is now away under the column, so the
-  // premise "the phone has bottom controls under the column" and "the article ends above the screen's bottom" are REPLACED: any
-  // visible control under the column is still cleared, and with none the article runs to the bottom edge.
-  await j.advance(50)   // the legend's writer runs on a pumped frame; `visibility` turns 0.3s after `data-away`
-  await expect(page.locator(".ng-winbar"), "WINBAR1: under the column the win bar is away (its decision, `data-away`: since WINFADE a faded bar is hidden too, so visibility alone no longer tells)").toHaveAttribute("data-away", "")
-  await expect(page.locator(".ng-winbar"), "WINBAR1: under the column the win bar is away").toBeHidden()
+  // WINBAR1 (owner, 2026-11-11): on a phone the win bar was the one such control, and it was put away under the column, so the
+  // premise "the phone has bottom controls under the column" and "the article ends above the screen's bottom" were REPLACED: any
+  // visible control under the column is still cleared, and with none the article runs to the bottom edge. WINBAR3 (v1.415.0)
+  // retired the bar: REMOVED, "WINBAR1: under the column the win bar is away" (twice) and the bar from the controls (there is no
+  // bar: winbar-retired.spec.ts).
+  await j.advance(50)   // a pumped frame for the bottom chrome's writer
   const boxes = await page.evaluate(() => {
     const a = (window as any).__neural, r = document.querySelector("[data-reader]")!.getBoundingClientRect()
     const col = document.querySelector(".ng-reader-article")!.getBoundingClientRect()
-    const controls = [a.accountRef.current, a.shareCueRef.current, a.wrapRef.current.querySelector(".ng-winbar")]
+    const controls = [a.accountRef.current, a.shareCueRef.current]
       .filter((el: any) => el && getComputedStyle(el).visibility !== "hidden")
       .map((el: any) => el.getBoundingClientRect()).filter((b: any) => b.height && b.left < col.right && b.right > col.left)
       .map((b: any) => ({ top: b.top, bottom: b.bottom }))
@@ -381,8 +381,9 @@ test("the measured reader and shelf reserve the final paragraph's space", async 
 
 // v1.253.0 (U114 a, #354's review finding 4): the retired ✕ and shelf were the only writers of readerBook, landMap and landFeedback, and
 // the app reads none of the three now, so a returning player who saved any of them "off" is stranded nowhere. NOTE for every spec
-// whose quiet fixture still carries landFeedback:false: it quiets nothing any more; toasts and the win bar show in those runs.
-test("a saved \"off\" for the retired controls strands nobody: the article, the map and the win bar all show", async ({ page }) => {
+// whose quiet fixture still carries landFeedback:false: it quiets nothing any more; toasts show in those runs. (WINBAR3, v1.415.0:
+// the win bar is retired, so "the win bar shows" is REMOVED from this test's claim and its title.)
+test("a saved \"off\" for the retired controls strands nobody: the article and the map both show", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 })
   const j = journey(page)
   await j.boot("/Positions/Mount/Top", { initialState: { v: 2, settings: { readerBook: false, landMap: false, landFeedback: false }, settingsAt: {} } })
@@ -391,10 +392,10 @@ test("a saved \"off\" for the retired controls strands nobody: the article, the 
   const seen = await page.evaluate(() => {
     const a = (window as any).__neural, vis = (e: Element | null) => !!e && e.getClientRects().length > 0 && getComputedStyle(e).visibility !== "hidden" && !e.closest("[hidden]")
     return { saved: [a.get("readerBook", true), a.get("landMap", true), a.get("landFeedback", true)], article: vis(a._reader.articleEl) && !!a._reader.body?.children.length,
-      map: vis(a.wrapRef.current.querySelector("canvas")), winbar: vis(a.wrapRef.current.querySelector(".ng-winbar")) }
+      map: vis(a.wrapRef.current.querySelector("canvas")) }
   })
   expect(seen.saved, "premise: all three saved off").toEqual([false, false, false])
-  expect({ article: seen.article, map: seen.map, winbar: seen.winbar }, "the article, the map and the win bar all show").toEqual({ article: true, map: true, winbar: true })
+  expect({ article: seen.article, map: seen.map }, "the article and the map both show").toEqual({ article: true, map: true })
 })
 
 // BGCLOSE (v1.294.0): "the background ladder stays per-landing: a tap closes THIS card, the next landing has one". The ladder is
