@@ -25,16 +25,25 @@ function ngProgressClone(value) { return JSON.parse(JSON.stringify(value)); }
 // still changes this key and is pushed (tests/list_moves_sync.test.mjs, 6). Every other array is ORDERED and compared in
 // order: the srs, moves and flow rows (positional tuples), `dayLog[d].b`, the belt grandfather, `listOrderAt`, and any array
 // a setting holds (settings merge by whole value).
-export function ngProgressCloudKey(blob) {
+// ONE VALUE, ONE TEXT: its JSON with every object's keys in sorted order, at every depth, whatever order they came in (the
+// database's JSONB gives them back reordered; a stored copy keeps the order its writer built). The cloud key below, and the order
+// the settings merge decides a tie at two zeros by (v1.414.1, `_mergeProgressFields`): total on every value a setting can hold,
+// since two such values with one text are one value, and the same on every device, since the text never depends on key order
+// and is compared by code unit. An own `__proto__` key is dropped (`out[k] =` sets a prototype there, not a key), as in the
+// cloud key since before v1.414.1, and no writer of settings can build one; `sorted` stays as it is, so no stored copy moves.
+export function ngProgressCanon(value) {
   const sorted = (v) => Array.isArray(v) ? v.map(sorted)
     : ngProgressObject(v) ? Object.keys(v).sort().reduce((out, k) => { out[k] = sorted(v[k]); return out; }, {}) : v;
+  return JSON.stringify(sorted(value));
+}
+export function ngProgressCloudKey(blob) {
   const set = (v) => Array.isArray(v) ? v.slice().sort() : v;
   const each = (map, field) => ngProgressObject(map) ? Object.fromEntries(Object.entries(map).map(([k, e]) => [k, ngProgressObject(e) ? { ...e, [field]: set(e[field]) } : e])) : map;
   const { updatedAt, ...rest } = ngProgressObject(blob) ? blob : {};
   if ("explored" in rest) rest.explored = set(rest.explored);
   if ("dayLog" in rest) rest.dayLog = each(rest.dayLog, "k");
   if ("lists" in rest) rest.lists = each(rest.lists, "items");
-  return JSON.stringify(sorted(rest));
+  return ngProgressCanon(rest);
 }
 function ngProgressFreeze(value) {
   if (value && typeof value === "object") { Object.values(value).forEach(ngProgressFreeze); Object.freeze(value); }
@@ -833,13 +842,21 @@ export function ngProgressGuestMerge(merge, live, guestBlob, flowCap = NG_FLOW_C
 // LATER stamp, so 0 loses every clash with a change the account makes anywhere (each is stamped `Date.now()`), even a change made
 // before the choice was pushed, or against a guest clock that ran ahead. 0 is a valid stamp throughout: the validator wants a finite
 // number >= 0 (`ngProgressValidateBlob`), the merge reads a stamp by `!= null` and never falls back from 0 to the blob's own time,
-// and `ngProgressGuestPart` keeps a 0. Two choices at 0 meet only when two devices each give a different guest's choice to one new
-// account, the second before the first device's first SUCCESSFUL push (round 3, R9; the reader's N3): a push goes 500 ms after the
-// join, but the window lasts until one lands, which has no bound while that device's pushes fail (a phone that lost its signal
-// just after signing up). What the reader measured then (its PT, PT2, PF): each device keeps its own value, the cloud holds
-// whichever device pushed last, every pull pushes again until the heal backoff stops it (`_restoreRun > 2`, MOVE-R2), a key only
-// one guest set reaches both devices, and the account's own choice of that key, made anywhere, then wins everywhere. A tie rule
-// for two zeros is an open follow-up, not this change.
+// and `ngProgressGuestPart` keeps a 0. TWO CHOICES AT 0 MEET when two devices each give a different guest's choice to one new
+// account, the second before the first device's first SUCCESSFUL push: a push goes 500 ms after the join, but the window lasts
+// until one lands, with no bound while that device's pushes fail (a phone that lost its signal just after signing up). THERE A
+// FIXED ORDER ON THE TWO VALUES DECIDES, whichever side each is on (v1.414.1, SIGNIN-TIE; `ngProgressCanon`, at the tie in
+// `_mergeProgressFields`), so merge(a, b) and merge(b, a) end on one value. A rule that names a side cannot settle it, because
+// that merge runs twice over with the sides swapped: on a pull, with the cloud's copy on the incoming side, and between two tabs
+// of one browser, with the browser's stored copy there (`mergeExternal`). Keeping the local value (before v1.414.1) kept each
+// device on its own; taking the incoming one (the first draft) kept each browser with two tabs open on its own (the readers of
+// PR 573 and PR 574). Either way every pull pushed again, the heal backoff spacing those pushes to one an hour PER TAB (its state
+// lives in each tab) and never ending them. With an order every caller picks the same value, so all hold it once it has reached
+// them, and a pull that changes nothing pushes nothing. Which guest's choice wins is arbitrary, and no player chose between them;
+// the account's own stamped choice beats both, always. Only two STORED zeros meet (a missing stamp still falls back to its blob's
+// time; a `mod:` key keeps `ngModTieTakes`), and this function is the only writer of a 0 (the setter, the challenge track and
+// the unsubscribe function stamp the clock; `ngModStamp` stamps at least the clock; the rest copy a stamp they were given).
+// tests/settings_zero_tie.test.mjs.
 // BESIDE THE PART, NEVER IN IT: `ngProgressGuestPart` still drops the settings, so no guest copy's hash moves, no "seen" mark changes
 // and no practice is joined again; and a choice is not practice (`ngProgressPracticeKey`), so choices alone join quietly.
 // NEVER: a `mod:` key (rule 4 decides those); an e-mail consent (`email…`: given by the account, never inherited from a browser; the

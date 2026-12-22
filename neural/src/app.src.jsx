@@ -9701,8 +9701,19 @@ class Component extends DCLogic {
           for (const sk in cloud.settings) {
             const ct = cAt[sk] != null ? cAt[sk] : cBlob;      // pre-per-key clouds fall back to the blob ts
             const lt = lAt[sk] != null ? lAt[sk] : localAt;
-            // ...and an equal stamp on a modifier's key decided the same on every device (MODS1-R1; `ngModTieTakes`)
-            if (!(sk in merged) || ct > lt || (ct === lt && sk.startsWith(NG_MOD_PREFIX) && ngModTieTakes(merged[sk], cloud.settings[sk]))) { merged[sk] = cloud.settings[sk]; mAt[sk] = ct; }
+            // ...and an equal stamp on a modifier's key decided the same on every device (MODS1-R1; `ngModTieTakes`). Any other
+            // key at TWO STORED STAMPS OF EXACTLY 0 (v1.414.1, SIGNIN-TIE): the value whose key-order-free JSON sorts first
+            // (`ngProgressCanon`), whichever side it is on. Two guests' choices given to one new account on two devices
+            // (`ngProgressGuestChoices`) are the only way two zeros meet. This merge runs on a pull with the cloud's copy as
+            // `cloud`, and between two tabs of one browser with the stored copy in that place (`mergeExternal`), so a rule that
+            // names a side settles nothing: keeping the local value kept each device on its own, taking the incoming one kept a
+            // browser with two tabs on its own, and every pull pushed again. An order on the values gives every caller one
+            // answer. Which guest's choice wins is arbitrary; the account's own stamped choice beats both, always. Only a STORED
+            // 0 counts: a missing stamp's fall-back (a 0 when its blob's time is missing too) stays as it was.
+            // The order is code-unit order on the canonical text (string `<`), never a locale's, which differs between devices.
+            // tests/settings_zero_tie.test.mjs.
+            if (!(sk in merged) || ct > lt || (ct === lt && (sk.startsWith(NG_MOD_PREFIX) ? ngModTieTakes(merged[sk], cloud.settings[sk])
+              : cAt[sk] === 0 && lAt[sk] === 0 && ngProgressCanon(cloud.settings[sk]) < ngProgressCanon(merged[sk])))) { merged[sk] = cloud.settings[sk]; mAt[sk] = ct; }
           }
           this.settings = merged; this._settingsAt = mAt;
 
