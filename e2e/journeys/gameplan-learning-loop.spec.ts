@@ -123,8 +123,8 @@ async function answerAll(page: any, touch: boolean, again = false) {
     const grade = again ? "[data-mini-again]" : "[data-mini-got]";
     // a row whose every card is answered is left to the queue's own walk (520 ms): a press aimed at it in that window meets
     // a deck that is closing (measured: the walk hid the Reveal between the measure and the press, 2 of 3 runs)
-    // (since v1.416.2 a MISS that answers the row's last card waits to be read, and the player's › starts that walk: F1, card-faults.spec.ts)
-    const [done, held] = await page.evaluate(() => { const a = (window as any).__neural, s = a._session; return [a._sessionRowDone(s, s.keys[s.idx]), !!a._sessionWalk]; });
+    // (since v1.416.2 a MISS that answers the row's last card waits to be read, and the player's › goes on from it: F1, card-faults.spec.ts)
+    const [done, held] = await page.evaluate(() => { const a = (window as any).__neural, s = a._session; return [a._sessionRowDone(s, s.keys[s.idx]), !!(s.missed && s.missed[s.keys[s.idx]])]; });
     if (done) { if (held) await hit(page, bar(".mn"), touch); await page.waitForTimeout(400); continue; }
     await journey(page, CLASSIC).scrollSettled('[data-session-row][aria-expanded="true"] + div');
     if (await shown("[data-mini-graded]")) await hit(page, bar(".mn"), touch);
