@@ -40,11 +40,12 @@ import { barTakes, journey } from "../dsl"
  *  miss-graded-at-the-press, miss-graded-twice · way-on-lost-after-a-step-back, list-goes-round, last-place-has-no-way-back,
  *  press-forgets-the-walk, missed-card-forgotten, way-on-never-spent, walk-crosses-sessions · list-miss-redrawn, end-card-twice,
  *  end-event-twice · reduced-card-travels, reduced-right-travels · right-blinks · no-hold, clicks-act-in-the-hold,
- *  grades-act-in-the-hold, arrow-acts-in-the-hold · hold-reads-the-clock, key-hold-reads-the-clock · hold-too-long,
+ *  grades-act-in-the-hold, arrow-acts-in-the-hold · hold-reads-the-clock, key-hold-reads-the-clock, hold-clock-ahead · hold-too-long,
  *  hold-too-long-keys, late-press-dropped (a press made after the hold swallowed) · key-measured-when-gone. BY HAND, in gameplan.js,
- *  which the runner does not serve mutated: the cloze's flip acting inside the hold (red in practice-reader-fixes.spec.ts, H1), and
- *  the old words put back on › (red here, "› is what it was before Show").
- *  NOT KILLED: F4 has no mutant. Its rule put back changes nothing on screen, which is why it went. */
+ *  which the runner does not serve mutated: the old words put back on › (red here, "› is what it was before Show").
+ *  NOT KILLED: F4 has no mutant. Its rule put back changes nothing on screen, which is why it went. The cloze's own two checks of the
+ *  hold (`ngClozeFlip`, `ngClozePeek`) taken out: green here and in practice-reader-fixes.spec.ts, because the dock's listener and
+ *  `_onKey` answer before them. They stand for a tap on the card's blurred answers, which grades nothing. */
 
 type W = any
 const DAY = 20774
@@ -137,18 +138,27 @@ const mini = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, m = a._focusedMini(), d = a._epochDay()
   return { at: [a._session.idx, ...(m ? m.at() : [])], shown: !!document.querySelector(".ng-drill [data-mini-a]"), graded: Object.values(a.srs || {}).flatMap((x: W) => Object.values(x)).filter((r: W) => Array.isArray(r) && r[2] === d).length }
 })
-/** two real presses at one point, 140 ms apart: when each came down, and on which of the bar's controls */
+type CDP = import("@playwright/test").CDPSession
+/** one real press at a point, sent whole and not waited for: a press waits in the browser while the page is busy, as a finger's does */
+const send = (c: CDP, p: { x: number; y: number }, touch: boolean) => touch
+  ? [c.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [p] }), c.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] })]
+  : (["mousePressed", "mouseReleased"] as const).map((type) => c.send("Input.dispatchMouseEvent", { type, ...p, button: "left", clickCount: 1 }))
+/** two real presses at one point, 140 ms apart by this side's clock: which of the bar's controls each one met. The premise is read off
+ *  the clicks' own stamps, the release the app judges, so a slow machine that handles them late is not taken for a slow player */
 async function twice(page: Page, selector: string, at: number, touch: boolean) {
   const p = await page.evaluate(({ s, at }) => {
     const w = window as W, r = document.querySelector(s)!.getBoundingClientRect()
-    w.__downs = []
-    window.addEventListener("pointerdown", (e) => w.__downs.push([performance.now(), ((e.target as HTMLElement).closest("button")?.textContent || "none").trim()]), true)
+    w.__clicks = []
+    window.addEventListener("click", (e) => w.__clicks.push([e.timeStamp, ((e.target as HTMLElement).closest("button")?.textContent || "none").trim()]), true)
     return { x: r.left + r.width * at, y: r.top + r.height / 2 }
   }, { s: selector, at })
-  const one = () => (touch ? page.touchscreen.tap(p.x, p.y) : page.mouse.click(p.x, p.y))
-  await one(); await page.waitForTimeout(140); await one()
-  const d = await page.evaluate(() => (window as W).__downs as [number, string][])
-  expect(d.length === 2 && d[1][0] - d[0][0] < 400, `premise: two presses under 400 ms apart (${JSON.stringify(d)})`).toBe(true)
+  const c = await page.context().newCDPSession(page), first = send(c, p, touch)
+  await new Promise((r) => setTimeout(r, 140))
+  await Promise.all([...first, ...send(c, p, touch)])
+  const clicks = () => page.evaluate(() => (window as W).__clicks as [number, string][])
+  await expect.poll(async () => (await clicks()).length, { message: "premise: both presses reached the page" }).toBe(2)
+  const d = await clicks()
+  expect(d[1][0] - d[0][0] < 400, `premise: two presses under 400 ms apart (${JSON.stringify(d)})`).toBe(true)
   return d.map((x) => x[1])
 }
 
@@ -249,7 +259,7 @@ for (const V of SIZES) test.describe(`F6, ${V.w}x${V.h}, ${V.touch ? "touch" : "
 // THE HOLD READS WHEN THE PRESS WAS MADE (fix round 1; the reader: two taps 131 ms apart, the page busy for 450 ms between them, wrote
 // "Got it"). The second press waits in the browser while the page is busy, and is handled long after the hold's 400 ms: `late` ms from
 // the first press to the second, `busy` ms of work as the first ends. Both presses go in without waiting for the page
-async function whileBusy(page: Page, busy: number, late: number, send: (c: import("@playwright/test").CDPSession, n: number) => Promise<unknown>[]) {
+async function whileBusy(page: Page, busy: number, late: number, press: (c: CDP, n: number) => Promise<unknown>[]) {
   await page.evaluate((busy) => {
     const w = window as W; w.__made = []
     for (const type of ["click", "keydown"]) {
@@ -258,9 +268,9 @@ async function whileBusy(page: Page, busy: number, late: number, send: (c: impor
       window.addEventListener(type, () => { if (w.__made.length === 1) { const t = performance.now(); while (performance.now() - t < busy) { /* a slow phone's long task */ } } })
     }
   }, busy)
-  const c = await page.context().newCDPSession(page), sent = send(c, 0)
+  const c = await page.context().newCDPSession(page), sent = press(c, 0)
   await new Promise((r) => setTimeout(r, late))
-  await Promise.all([...sent, ...send(c, 1)])
+  await Promise.all([...sent, ...press(c, 1)])
   await page.waitForTimeout(600)
   const m = await page.evaluate(() => (window as W).__made as [number, number][])
   expect(m.length, "premise: both presses reached the page").toBe(2)
@@ -276,8 +286,7 @@ for (const V of SIZES) test.describe(`F6, the page busy, ${V.w}x${V.h}, ${V.touc
     const p = await page.evaluate((s) => { const r = document.querySelector(s)!.getBoundingClientRect(); return { x: r.left + r.width * 0.86, y: r.top + r.height / 2 } }, `${BAR} [data-mini-reveal]`)
     const t = await whileBusy(page, busy, late, (c, n) => {
       if (how === "key") { const k = n ? { key: "Enter", code: "Enter", windowsVirtualKeyCode: 13, text: "\r" } : { key: " ", code: "Space", windowsVirtualKeyCode: 32, text: " " }; return [c.send("Input.dispatchKeyEvent", { type: "keyDown", ...k }), c.send("Input.dispatchKeyEvent", { type: "keyUp", ...k })] }
-      if (V.touch) return [c.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [p] }), c.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] })]
-      return (["mousePressed", "mouseReleased"] as const).map((type) => c.send("Input.dispatchMouseEvent", { type, ...p, button: "left", clickCount: 1 }))
+      return send(c, p, V.touch)
     })
     expect(t.handled > 410 && (late < 400 ? t.apart < 390 : t.apart > 410), `premise: made ${late} ms apart, handled after the hold's 400 ms (${JSON.stringify(t)})`).toBe(true)
     const m1 = await mini(page)
@@ -285,6 +294,24 @@ for (const V of SIZES) test.describe(`F6, the page busy, ${V.w}x${V.h}, ${V.touc
       expect((await record(page)) === r0, "the second press, made in the hold, wrote nothing").toBe(true)
       expect(m1, "the same card, shown, not graded").toEqual({ ...m0, shown: true })
     } else expect(m1.graded, "a press made after the hold acts, once").toBe(m0.graded + 1)
+  })
+
+  // a screen reader's click, or a worker's message, can carry another clock than a finger's press (Safari's drift apart): the bar it
+  // draws must not hold every press until the difference is made up
+  test("a bar drawn by an event whose clock runs a minute ahead takes a press after the hold", async ({ page }) => {
+    const j = await cardsPlayer(page)
+    await openPractice(page, j, V.touch, false)
+    await barTakes(page)
+    const m0 = await mini(page)
+    await page.evaluate((s) => {
+      const e = new MouseEvent("click", { bubbles: true, cancelable: true })
+      Object.defineProperty(e, "timeStamp", { value: performance.now() + 60_000 })
+      document.querySelector(s)!.dispatchEvent(e)
+    }, `${BAR} [data-mini-reveal]`)
+    expect((await mini(page)).shown, "premise: that click showed the card").toBe(true)
+    await page.waitForTimeout(450)
+    await press(page, `${BAR} [data-mini-got]`, "Got it", V.touch, true)
+    expect((await mini(page)).graded, "a press after the hold acts, whatever clock drew the bar").toBe(m0.graded + 1)
   })
 })
 

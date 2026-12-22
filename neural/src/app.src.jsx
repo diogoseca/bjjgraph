@@ -8697,14 +8697,16 @@ class Component extends DCLogic {
    * WHEN THE PRESS WAS MADE, NOT WHEN IT IS HANDLED (`e`; the reader of PR #580, finding 4): a press made 131 ms after the first
    * waited out a page busy for 450 ms, was handled after the hold, and graded. So the press's own stamp is compared too, WITH THE
    * STAMP OF THE PRESS THAT DREW THE BAR (`_by`), never with `performance.now()`: in Safari the two clocks drift apart the longer
-   * a page stays open (WebKit bug 217099), and a hold measured across them would last longer and longer, or for good. A bar drawn
-   * by no press (the walk, a landing) has the clock alone.
+   * a page stays open (WebKit bug 217099), and a hold measured across them would last longer and longer, or for good. Within
+   * 400 ms EITHER WAY (`Math.abs`): an event of another kind that drew the bar (a worker's message, a screen reader's click) can carry
+   * a stamp ahead of a real press's by that same drift, and "less than" alone would hold every press until it was made up. A bar drawn
+   * by no event (the walk, a landing's timer) has the clock alone.
    * WHAT COUNTS AS A CHANGE (`_barDrawn`, the bar's two writers call it): the words of the controls a press can act on, ‹ apart (it
    * never moves), and › whether or not it is off. So ››› over cards that keep their bar is never slowed, a plan landing that only
    * switches ‹ or › on holds nothing, and neither does a bar that was empty (a place opened from the list).
    * Pinned by e2e/journeys/card-faults.spec.ts (F6).
    */
-  _barTakes(s, e) { const bar = s && s.dock && s.dock.lastChild; return !bar || !(performance.now() - bar._at < 400 || e?.timeStamp - bar._by < 400); }
+  _barTakes(s, e) { const bar = s && s.dock && s.dock.lastChild; return !bar || !(performance.now() - bar._at < 400 || Math.abs(e?.timeStamp - bar._by) < 400); }
   _barDrawn(bar) {
     const now = [...bar.children].filter((b) => !b.classList.contains("mp") && !b.hidden && (!b.disabled || b.classList.contains("mn"))).map((b) => b.textContent.trim()).join("|");
     if (bar._says && now !== bar._says) { bar._at = performance.now(); bar._by = window.event?.timeStamp; }
