@@ -5,6 +5,9 @@
 // (`_openSharedListFromUrl`, `_seedFromUrl`); stubbed are the browser's `location` / `history`, the network behind the two deferred
 // indexes, and `_readArticle` (it imports the reader's chunk). The built app's half, Google's return through a real page load, is
 // e2e/journeys/signin-return.spec.ts.
+// ROUND 3 (R7, the reader's N1; cases 18-24): the page goes to the instance that is LIVE when the note is taken (the host's
+// `live()`), held on that instance, opened at once or when its own graph is in, and by no later mount (Back, a sign-out). 18, 19,
+// 21, 22 and 24 were red on the round-2 head (a2d180a55); 20 and 23 guard what it already did (unit 14's order; the clear).
 // MUTANTS (21 Dec 2026, round 2: 30 run against this green file through scratch replacements of app.src.jsx; each turned the
 // cases named red; no survivor):
 //   the note written without the page                                → 1, 2, 3, 7, 8, 11, 12, 14, 15, 16, 17
@@ -17,9 +20,8 @@
 //   the page's type unchecked                                         → 9
 //   a note past its time moves the tab                                → 7
 //   the count made to depend on the page                              → 2, 4, 7, 8, 9, 12, 12b, 14, 15, 16
-//   the page not cleared once read (opened on every boot of the tab)  → 15
-//   the take never opens (only boot does)                             → 2, 3
-//   the page kept on the app instance, not the tab                    → 14
+//   (the page not cleared once read; the take never opens; the page kept on the app instance, not the tab: round 2's three
+//   lines for code round 3 replaced; their round-3 forms are below)
 //   `//`, a backslash, a space allowed; the address unchecked         → 9 (each)
 //   an unknown page opened; any kind of path opened                   → 10 (each)
 //   a class that no longer opens, opened                              → 12b
@@ -29,6 +31,15 @@
 //   the front door kept behind the page in history (a push, not a replace) → 2, 16
 //   the opening unguarded (a throw rejects) / the address not put back / the title not put back / the fault not logged → 16 (each)
 //   `_seedFromUrl` counted again by the return (`ngBoots`)            → 17
+// ROUND 3 (22 Dec 2026: 8 run against this green file, each red at the cases named, no survivor; two were survivors at first,
+// and cases 23 and 24 were written for them):
+//   the page given to the instance that heard the note, not the live one → 14, 18, 20, 24
+//   the page kept on the document, not on the live instance (round 2's slot, with the hand-over) → 22
+//   the page not cleared once read                                    → 23
+//   the take never opens (only boot does)                             → 2, 3, 18
+//   `live()` returns the bound instance unchecked / a held one counts as live → 21, 24 (each)
+//   an older tab moved (no `performance.timeOrigin` check)            → 5
+//   the page given to the taker when none is live (`live || this`)    → 24
 //   ONLY THE BROWSER CAN KILL, in e2e/journeys/signin-return.spec.ts (a rebuilt bundle each): boot's own `_openReturn()`
 //   call removed → its tests 1 and 2; the note written without the page → 1, 2 and 3; the choices never offered → 1 and 2 (in
 //   round 1 and again in round 2); the guest's own stamps carried → 1 and 2.
