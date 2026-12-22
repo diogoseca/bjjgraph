@@ -236,7 +236,8 @@ function ngClozeTo(app, s, stop, dir) {
   s.moved = true; app._sessionOpeners[stop.i]?.(); app._masterShow(s);
 }
 // ‹ › : true when the step was onto or off a cloze (the cards' own step does the rest)
-export function ngClozeStep(app, s, dir) {
+// (`ask`: only whether it would step; ‹ and ← both read it, G3, `_masterBack`)
+export function ngClozeStep(app, s, dir, ask) {
   if (!app._asksMoves()) return false;
   const c = ngCzNow(s);
   // › GRADES THE CARD IT LEAVES (the owner's lab #52, newer than L2-o's "Hide or Done first"): a card shown at least once and
@@ -245,6 +246,7 @@ export function ngClozeStep(app, s, dir) {
   if (c && dir > 0 && c.showN && !c.done) ngClozeGrade(app, s, c);
   const n = ngClozeNext(app, s), to = dir > 0 ? n.stop : n.prev;
   if (s.czOpen == null && (!to || to.cz == null)) return false;
+  if (ask) return true;
   if (to) ngClozeTo(app, s, to, dir);
   else if (dir > 0 && n.own) app._masterGo(s, n.own, true);   // answered: `ngClozeGo` lets its cards open (`_masterFree`)
   // THE LAST ASK GRADED LEADS ON (the reader of PR #526, M1; Cobbler's ruling, 10 Dec 2026): a cloze that is the session's last

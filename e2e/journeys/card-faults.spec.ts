@@ -491,3 +491,67 @@ test("F5: once the legend's key is gone, a frame no longer measures for it; whil
   expect([during.gone, during.asks], "control: while it can show, once a frame").toEqual([false, 1])
   expect(during.reads - after.reads, "the reads it saves on every drawn frame").toBeGreaterThanOrEqual(2)
 })
+
+/** G3 (v1.416.3): ‹ AND ← GIVE ONE ANSWER. On the first place's first card ‹ was off while ← stepped back onto that place's "Guess the
+ *  moves" card. ‹ is on whenever ← would step, off when it would not: one function, `_masterBack`, read by the key and the button. */
+for (const V of SIZES) test.describe(`G3, ${V.w}x${V.h}, ${V.touch ? "touch" : "mouse"}`, () => {
+  test.use({ viewport: { width: V.w, height: V.h }, ...(V.touch ? { hasTouch: true, isMobile: true } : {}) })
+
+  /** the ask in front of the player, and whether ‹ is on */
+  const ask = (page: Page) => page.evaluate((bar) => {
+    const a = (window as W).__neural, s = a._session, m = a._focusedMini(), b = document.querySelector(bar + " .mp") as HTMLButtonElement
+    return { place: s.czOpen != null ? "the moves of " + s.czOpen : s.keys[s.idx], card: s.czOpen != null ? 0 : m ? m.at()[0] : -1, on: !!b && !b.disabled }
+  }, BAR)
+  const where = (x: { place: string; card: number }) => x.place + " #" + x.card
+  /** `movesPlayer`, with two cards of each place due as well: a place asks its moves, then its cards */
+  async function bothPlayer(page: Page) {
+    const j = await movesPlayer(page, PLACES)
+    await page.evaluate(async (ps: string[]) => {
+      const a = (window as W).__neural, d = a._epochDay()
+      for (const k of ps) {
+        await a.hydrateDeck(k)
+        const qs = a._cardsOf(a.flashcards.decks[k]).filter((c: W) => c.q).map((c: W) => a.cardKey(c))
+        a.srs[k] = Object.fromEntries(qs.slice(0, 2).map((q: string) => [q, [d - 1, 7, d - 8]]))
+      }
+      a._saveProgress(); a._flushSave()
+    }, PLACES)
+    return j
+  }
+  const key = async (page: Page, k: string) => { await barTakes(page); await page.keyboard.press(k); await page.waitForTimeout(60) }
+
+  test("on the session's first card, moves asked before it, ‹ is on, and a press on it lands where ← lands", async ({ page }) => {
+    const j = await bothPlayer(page)
+    await openPractice(page, j, V.touch)
+    let card = await ask(page)
+    expect([card.place.startsWith("the moves of"), card.on], "premise: the first ask is a place's moves, nothing before it").toEqual([true, false])
+    for (let n = 0; n < 8 && card.place.startsWith("the moves of"); n++) { await key(page, "ArrowRight"); card = await ask(page) }
+    expect([await cz(page), ...(await mini(page)).at.slice(0, 2)], "premise: the session's first card, no moves open").toEqual([null, 0, 0])
+    expect(card.on, "‹ is on where ← steps").toBe(true)
+    await key(page, "ArrowLeft")
+    const byKey = await ask(page)
+    expect(byKey.place, "premise: ← steps back onto moves").toMatch(/^the moves of /)
+    await key(page, "ArrowRight")
+    expect(where(await ask(page)), "premise: → is back on the card").toBe(where(card))
+    await press(page, `${BAR} .mp`, "‹", V.touch)
+    expect(where(await ask(page)), "a press on ‹ lands where ← landed").toBe(where(byKey))
+  })
+
+  for (const [who, moves, asks] of [["its moves, then its cards", true, 9], ["cards alone", false, 6]] as const)
+    test(`at every ask of a walk (${who}) ‹ is on exactly where ← steps; at the first it is off, and ← does nothing`, async ({ page }) => {
+      const j = await (moves ? bothPlayer(page) : cardsPlayer(page))
+      await openPractice(page, j, V.touch, moves)
+      const said: [string, boolean, boolean][] = []
+      for (let n = 0; n < asks; n++) {
+        const here = await ask(page)
+        await key(page, "ArrowLeft")
+        const left = await ask(page), steps = where(left) !== where(here)
+        said.push([where(here), here.on, steps])
+        if (steps) { await key(page, "ArrowRight"); expect(where(await ask(page)), "premise: → comes back").toBe(where(here)) }
+        await key(page, "ArrowRight")
+      }
+      const names = said.map((x) => x[0])
+      expect([new Set(names).size > 4, names.some((x) => x.startsWith("the moves of")), names.some((x) => !x.startsWith("the moves of"))], `premise: the walk met more than four asks, and the kinds it should (${JSON.stringify(said)})`).toEqual([true, moves, true])
+      expect(said[0].slice(1), "the first ask, nothing before it: ‹ off, and ← does nothing").toEqual([false, false])
+      expect(said.filter((x) => x[1] !== x[2]), "‹ and ← agree at every ask").toEqual([])
+    })
+})

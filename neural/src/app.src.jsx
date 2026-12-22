@@ -8677,7 +8677,7 @@ class Component extends DCLogic {
       this._barDrawn(bar);
     } else if (!w) bar.replaceChildren();
     const at = this._focusedMini()?.at?.(), [mp, mn] = [bar.querySelector(".mp"), bar.querySelector(".mn")];
-    if (at && mp) { mp.disabled = !s.idx && at[0] <= 0; mn.disabled = !this._sessionWalk && s.idx >= s.keys.length - 1 && at[0] >= at[1] - 1; }   // (a held walk is a press of ›, F1: it leads back from the last place to one unfinished)
+    if (at && mp) { mp.disabled = !this._masterBack(s); mn.disabled = !this._sessionWalk && s.idx >= s.keys.length - 1 && at[0] >= at[1] - 1; }   // (a held walk is a press of ›, F1: it leads back from the last place to one unfinished)
   }
   /**
    * MAY A PRESS ON THE FOOT'S BAR ACT (F6, v1.416.2; found by pressing today's app)? Not for 400 ms after a redraw that changed what
@@ -8698,10 +8698,15 @@ class Component extends DCLogic {
     if (bar._says && now !== bar._says) bar._at = performance.now();
     bar._says = now;
   }
+  // IS THERE AN ASK BEFORE THE OPEN CARD (G3, v1.416.3)? The one answer for ‹ (on or off, `_masterDock`) and for the step ‹ and ← take:
+  // a card before it in its deck, the moves asked before it (L2), or a place before this one. ‹ counted cards and places only, so on
+  // the session's first card it was off while ← went back onto the moves. Pinned by e2e/journeys/card-faults.spec.ts (G3).
+  _masterBack(s) { return this._focusedMini()?.at?.()[0] > 0 || !!this._gameplanRuntime?.ngClozeStep?.(this, s, -1, 1) || s.idx > 0; }
   // ‹ › in the foot: the deck's previous or next card, and past its ends the neighbouring deck at its first (or last) card
   _masterStep(s, dir) {
     if (dir > 0 && this._walkOn()) return;   // a miss that finished its deck held the walk for this press (F1)
     this._sessionWalk = null;
+    if (dir < 0 && !this._masterBack(s)) return;
     const m = this._focusedMini(), at = m && m.at && m.at();
     if (at && (dir > 0 ? at[0] < at[1] - 1 : at[0] > 0)) { (dir > 0 ? m.next : m.prev)(); return; }
     // L2: a position's cloze is one of the asks, before its cards: ‹ › step onto it and off it
@@ -21241,10 +21246,12 @@ class Component extends DCLogic {
     pop.style.setProperty("--hp", (tok * 1.3).toFixed(1) + "px");
     pop.style.setProperty("--rise", Math.round(tok * 1.7) + "px");
     pop.style.color = col;
-    // just LEFT of the number, over the card's own label (which the pop repeats): the number itself
-    // stays visible while it ticks, and the word never spills off the card's right edge
-    pop.style.left = Math.round(r.left - 4) + "px";
-    pop.style.top = Math.round(r.top - tok * 0.6) + "px";
+    // JUST ABOVE THE NUMBER, FROM ITS LEFT EDGE, over the card's own label (which the pop repeats): the number itself stays visible
+    // while it ticks (G4, v1.416.3). It hung LEFT of the number until then, from when the number stood at the card's right; the
+    // number stands at the card's left edge now, so the pop lay over the card before (94% of it at 1280x800), or was cut by the
+    // screen's edge. Beside it there is no room (93 px of the card's 174, the pop 104 to 141). Its own height is tok x 1.3 (`--hp`).
+    pop.style.left = Math.round(r.left) + "px";
+    pop.style.top = Math.round(r.top - tok * 1.35) + "px";
     (this.__ngRoot || document.body).appendChild(pop);
     setTimeout(() => pop.remove(), 1250);
   }
@@ -25837,6 +25844,19 @@ class Component extends DCLogic {
     const i = this._pickAt(e.clientX, e.clientY)[0];
     return i >= 0 && this._pressSelects(i) ? i : -1;
   }
+  // MAY A PRESS ON THE MAP ACT YET? (v1.416.3.) The one answer, asked at BOTH ENDS of a press (`attachInput`): one that begins or
+  // ends while the map waits does nothing, on the bare map or on a place; a drag, a pinch, a wheel and Esc never ask.
+  //  · THE HAND IS HELD HIDDEN (G0): after a landing `_readerHold` keeps it `data-reader-pending` for up to 800 ms while the article is
+  //    laid out. Hidden, it takes no press, so one aimed at a card reached the map behind it, and one press there closes the page and
+  //    files the roll. Its LIFTER is `_readerHold` (every layout of the reader), and with cards in the hand it always comes: the hold
+  //    arms a timer for its own end, and `layoutNow` waits only for a press on the card or the hand, which nothing hidden can take.
+  //    WITHOUT CARDS THE MARK CAN OUTLIVE THE HOLD: a reference page's layout returns before `_readerHold`, so a Principle opened inside
+  //    a hold left it on the empty row. Hence the cards are asked for: a map that stays deaf is worse than the fault this mends.
+  //  · THE QUESTION WAS JUST TAKEN UP (G2): the answers' own guard (`_landTapGuard`, NG_LAND_TAP_GUARD_MS). At a computer's size
+  //    "Answer for Points" stands right of the open card, so the second click of a double click met the bare map and closed the
+  //    page with the question. The map only: a move pressed in the row inside that half second plays, as it always did.
+  _handHeld() { const r = this.optionsRef.current; return !!(r?.hasAttribute("data-reader-pending") && r.querySelector("[data-tech]")); }
+  _mapWaits() { return this._handHeld() || this._landTapGuard("land"); }
   // WHERE A PRESS ON THE MAP SELECTS (ESC2, and PR #513's M2, merged at v1.395.0): never beside a drawer that keeps (a session's
   // deck, a checkpoint, a list run: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
   // half (not a hover's look, `by` 2); a board held before its first move (not a roll the drawer paused). Anywhere else a press
@@ -25903,7 +25923,13 @@ class Component extends DCLogic {
         this._on(document, ev, eng, { once: true, capture: true });
       // A LATE ROW TAKES NO TAP (OPEN2, NG_CAM_OPEN_WAIT_E): a landing the bound ended before its rows were placed leaves
       // them refusing presses until they are, asked at the press itself (in test mode no frame runs between presses)
+      // ...and THE CLICK OF A PRESS THAT BEGAN WHILE THE HAND WAS HELD (`_handHeld`, G0) plays and answers nothing: a finger's click
+      // goes to what is under it at the LIFT, so a hand that came under a resting finger was played by a press on a card nobody
+      // could see (measured at 390x631: one move committed). `detail` is 0 for a key's click, which has no press.
+      let waited = false;
       const late = (e) => {
+        if (e.type === "pointerdown") waited = this._handHeld();
+        if (waited && e.detail && [this._landEl, this.optionsRef.current].some((x) => x?.contains(e.target))) { e.preventDefault(); e.stopImmediatePropagation(); return; }
         if (!this._rowsLate) return;
         if (this._rowsPlaced() || !this._rowsComing()) { this._rowsLate = false; return; }
         if (this._landTarget(e.target) || this.optionsRef.current?.contains(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); }
@@ -25983,6 +26009,7 @@ class Component extends DCLogic {
         this._lookEnd("map", true);
         if (looked && ptrs.size === 0) closing = true;
       }
+      if (ptrs.size === 0 && this._mapWaits()) closing = true;   // consumed whole, as those are (G0): a drag begun with it still pans
       ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
       try { el.setPointerCapture(e.pointerId); } catch (err) {}
       if (ptrs.size === 2) {
@@ -26073,7 +26100,7 @@ class Component extends DCLogic {
         // had not moved was routed as a tap: on the bare map it closed the page and a roll under way (on v1.293.4 it took the
         // ladder's first step, the question: a fault older than BGCLOSE), on a node it opened that node. It ends the gesture
         // and presses nothing: the capture is released, the pointer forgotten, a pinch or a pan ended, as above and below.
-        if (dragging && moved < 5 && e && e.type !== "pointercancel" && !closing && !aside) {
+        if (dragging && moved < 5 && e && e.type !== "pointercancel" && !closing && !aside && !this._mapWaits()) {
           // UXLAB #25 (owner, 2026-12-04: "Sidebar closes on a press outside it", reversing the pane law's "on desktop a graph click
           // NEVER closes the pane"), U259 a (owner, 2026-12-07): A TAP ON THE MAP BESIDE THE DRAWER (a computer's: a phone's is
           // consumed above) CLOSES IT. On a place it goes on, after, to what the place does with the drawer beside it (but during a
