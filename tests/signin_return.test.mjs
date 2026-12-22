@@ -297,7 +297,7 @@ const LATER = {
   "a sign-out at the front door": async (t) => { globalThis.history.pushState({}, "", "/"); t.setIdentity(null); t.get()._clearAuthUser(); for (let i = 0; i < 4; i++) await new Promise((r) => setImmediate(r)); t.graph(); },
 };
 /** tab B at `at`, the switch, then the account's boot BEFORE the locked take (`order` "boot first"), or after it ("take first") */
-async function switched(at, { order = "boot first", hold = false } = {}) {
+async function switched(at, { order = "boot first", hold = false, graph = true } = {}) {
   const p = await pressed("/Positions/Mount/Top"), t = tab(at, { mem: p.mem }), seen = {};
   await lateLock(() => t.inTab(async () => {
     await t.boot(); const guest = t.graph(); await guest._initAuth();
@@ -308,7 +308,7 @@ async function switched(at, { order = "boot first", hold = false } = {}) {
     if (order === "boot first") t.graph();
     await settle();                           // the lock is granted: the destroyed guest's listener takes the note
     assert.equal(t.completed(), 1, "premise: the note was taken, and counted");
-    if (order === "take first") t.graph();
+    if (order === "take first" && graph) t.graph();
     seen.taken = [t.address(), t.opened.map((o) => o.path)]; seen.account = account;
   }));
   return { t, seen };
@@ -342,5 +342,13 @@ test("21. no live instance when the note is taken (the account's held): the page
   assert.deepEqual(seen.taken, ["/", []], "nothing opened under the hold");
   await t.inTab(async () => { t.get().destroy(); await t.boot(); t.graph(); });
   assert.ok(t.get() !== seen.account, "premise: a later boot, a new instance");
+  assert.deepEqual([t.address(), t.opened, t.completed()], ["/", [], 1], "the later boot opens nothing");
+});
+
+for (const [later, go] of Object.entries(LATER)) test("22. " + later + " before the live instance's graph is in: the page goes with that instance, and the later boot opens nothing", async () => {
+  const { t, seen } = await switched("/", { order: "take first", graph: false });
+  assert.deepEqual(seen.taken, ["/", []], "premise: nothing opened yet (the account's graph is not in)");
+  await t.inTab(async () => { await go(t); });
+  assert.ok(seen.account.__ngDestroyed && t.get() !== seen.account, "premise: that instance is gone, a later boot is a new one");
   assert.deepEqual([t.address(), t.opened, t.completed()], ["/", [], 1], "the later boot opens nothing");
 });
