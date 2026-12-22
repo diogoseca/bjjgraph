@@ -383,7 +383,12 @@ test("the measured reader and shelf reserve the final paragraph's space", async 
 // the app reads none of the three now, so a returning player who saved any of them "off" is stranded nowhere. NOTE for every spec
 // whose quiet fixture still carries landFeedback:false: it quiets nothing any more; toasts show in those runs. (WINBAR3, v1.415.0:
 // the win bar is retired, so "the win bar shows" is REMOVED from this test's claim and its title.)
-test("a saved \"off\" for the retired controls strands nobody: the article and the map both show", async ({ page }) => {
+// WINBAR-F (v1.416.1; the independent reader of PR #576, finding 1): the bar had been the only evidence here that `landFeedback` is
+// ignored. The evidence is now the feedback a player gets for a move: they press one, it lands, and the toast at the top of the map
+// says so, on screen (its paint read, not its text alone: the old "off" hid it with `visibility`, its text still written).
+// MUTANTS (tests/artifacts/neural_app_mutants.mjs), each red at "the move's toast is on screen": winbarf-feedback-hidden (the toast
+// hidden while the key is off, as the reader's `ng-reader-no-feedback` did until v1.253.0) and winbarf-feedback-unsaid (nothing said).
+test("a saved \"off\" for the retired controls strands nobody: the article, the map and a move's feedback all show", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 })
   const j = journey(page)
   await j.boot("/Positions/Mount/Top", { initialState: { v: 2, settings: { readerBook: false, landMap: false, landFeedback: false }, settingsAt: {} } })
@@ -396,6 +401,24 @@ test("a saved \"off\" for the retired controls strands nobody: the article and t
   })
   expect(seen.saved, "premise: all three saved off").toEqual([false, false, false])
   expect({ article: seen.article, map: seen.map }, "the article and the map both show").toEqual({ article: true, map: true })
+  // the feedback: a move pressed with the mouse, rigged to land, and what the page says of it
+  await j.land("Mount Top")
+  await j.readerLayoutSettled()
+  const move = await page.evaluate(() => { const a = (window as any).__neural, o = (a._optList || []).find((o: any) => o.node.ty === "transitions"); return o ? o.node.t : null })
+  expect(move, "premise: a transition is dealt").not.toBeNull()
+  await j.rig("resolve", [0]); await j.rig("outcome", Array(32).fill(0))
+  const card = `[data-tech="${move}"] .ng-choice-title-button`
+  await page.locator(card).scrollIntoViewIfNeeded()
+  await j.clickByMouse(card, "choose " + move)
+  await j.advanceUntil("sweep_start", 20000, 40)
+  await j.advance(1081)
+  const toast = () => page.evaluate(() => {
+    const el = document.querySelector(".ng-evtoast") as HTMLElement, r = el.getBoundingClientRect(), c = getComputedStyle(el)
+    return { says: /Transition lands/i.test(el.textContent || ""), visible: el.checkVisibility() && c.visibility === "visible", opaque: +c.opacity > 0.9,
+      onScreen: r.width > 0 && r.height > 0 && r.top >= 0 && r.bottom <= innerHeight && r.left >= 0 && r.right <= innerWidth }
+  })
+  await expect.poll(toast, { message: "the move's toast is on screen, with the feedback saved off", timeout: 5000 }).toEqual({ says: true, visible: true, opaque: true, onScreen: true })
+  expect(await page.evaluate(() => (window as any).__neural.get("landFeedback", true)), "and the saved \"off\" is still there, unread").toBe(false)
 })
 
 // BGCLOSE (v1.294.0): "the background ladder stays per-landing: a tap closes THIS card, the next landing has one". The ladder is
