@@ -367,6 +367,8 @@ export function ngProgressJournalAfter(journal, replay, drop) {
 //      account has no key for, live or removed: the account wins on a clash (`ngProgressGuestMerge`; the part keeps the
 //      guest's live keys, `ngProgressGuestPart`); and only while the account holds fewer than NG_MOD_CAP keys (MODS1-R1). They are not practice: a copy holding only modifiers joins them and says
 //      nothing (`joinGuest`'s `quiet`, ruling 2 a). tests/guest_join_safety.test.mjs M1 to M5.
+//   5. the guest's other settings come into a BRAND-NEW account (its first pull returned nothing), beside the part, each stamped 0
+//      so it loses every clash (v1.414.0, `ngProgressGuestChoices`).
 // Every other field of that merge already only adds (prep/rec/stage/days MAX, belts.held MAX and won union,
 // badges/coins/explored/tut union, challenges MAX progress, lists add-wins). Units, `belts.won` records, `dayLog.w` and
 // fields from later builds keep the account's value where it has one: the account's value AFTER the first pull, i.e.
@@ -818,6 +820,40 @@ export function ngProgressGuestMerge(merge, live, guestBlob, flowCap = NG_FLOW_C
   if (combined.moves) combined.moves = ngProgressGuestMoves(live.moves, combined.moves);
   return combined;
 }
+// THE GUEST'S CHOICES, INTO A BRAND-NEW ACCOUNT (v1.414.0, SIGNIN; round 2 of its reader, rulings R1 to R3). `live` (the blob the
+// join writes) with the guest copy's settings it lacks written straight into its two maps, or null when there are none to add. A
+// brand-new account used to start at every default, so a player who had set a goal or muted the sound as a guest chose it twice.
+// WHEN (R1): only for an account whose first successful pull returned NOTHING AT ALL, no row or the migration's empty default (`empty`
+// in `_pullAndMerge`), and only from a guest copy it has not taken before (`joinGuest` passes a taken copy over first, as before).
+// An account whose cloud holds anything is never given choices, at any mount, on any reload, whatever its settings are: an existing
+// account with empty settings keeps its defaults, and one whose first device gave no settings never takes a later guest's.
+// IT ONLY ADDS, AND ONLY TO TWO MAPS (R2): a key the account holds is left out, whatever the stamps; nothing is merged, so every other
+// field of the account's blob is what it was (a partial blob through the field merge dropped `belts.gf`: `ngMergeBeltGrandfather`).
+// EVERY CHOICE IS STAMPED 0 (R3), the guest's own stamps never carried: the per-key settings merge (`_mergeProgressFields`) takes the
+// LATER stamp, so 0 loses every clash with a change the account makes anywhere (each is stamped `Date.now()`), even a change made
+// before the choice was pushed, or against a guest clock that ran ahead. 0 is a valid stamp throughout: the validator wants a finite
+// number >= 0 (`ngProgressValidateBlob`), the merge reads a stamp by `!= null` and never falls back from 0 to the blob's own time,
+// and `ngProgressGuestPart` keeps a 0. Two choices at 0 meet only when two devices each give a different guest's choice to one new
+// account, the second before the first device's first SUCCESSFUL push (round 3, R9; the reader's N3): a push goes 500 ms after the
+// join, but the window lasts until one lands, which has no bound while that device's pushes fail (a phone that lost its signal
+// just after signing up). What the reader measured then (its PT, PT2, PF): each device keeps its own value, the cloud holds
+// whichever device pushed last, every pull pushes again until the heal backoff stops it (`_restoreRun > 2`, MOVE-R2), a key only
+// one guest set reaches both devices, and the account's own choice of that key, made anywhere, then wins everywhere. A tie rule
+// for two zeros is an open follow-up, not this change.
+// BESIDE THE PART, NEVER IN IT: `ngProgressGuestPart` still drops the settings, so no guest copy's hash moves, no "seen" mark changes
+// and no practice is joined again; and a choice is not practice (`ngProgressPracticeKey`), so choices alone join quietly.
+// NEVER: a `mod:` key (rule 4 decides those); an e-mail consent (`email…`: given by the account, never inherited from a browser; the
+// digest worker mails the rows that hold one); `flowDevice`, a retired per-browser code. Every other key comes, a later build's too:
+// they are the choices an account already carries between its own devices.
+export function ngProgressGuestChoices(live, guestBlob) {
+  const map = (v) => ngProgressObject(v) ? v : {}, from = map(guestBlob.settings), settings = { ...map(live.settings) }, settingsAt = { ...map(live.settingsAt) };
+  let n = 0;
+  for (const k of Object.keys(from)) {
+    if (/^(mod:|email|flowDevice$)/.test(k) || Object.prototype.hasOwnProperty.call(settings, k)) continue;
+    settings[k] = from[k]; settingsAt[k] = 0; n++;
+  }
+  return n ? { ...live, settings, settingsAt } : null;
+}
 export function ngProgressOwner(userId = null) {
   if (userId === null) return Object.freeze({ kind: "guest" });
   if (typeof userId !== "string" || !userId) throw new TypeError("A verified account ID is required");
@@ -1205,6 +1241,10 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
   host = {
     store, controller,
     current(inst) { return inst === app && !inst.__ngDestroyed && !inst._progressHeld && controller.current(inst._progressOwnerStamp); },
+    // the instance that is current now, or null (none bound, or it is torn down or held). v1.414.0 (SIGNIN round 3, R7): a
+    // sign-in's note can be taken by an instance the switch to the account has just torn down, and the page it owes goes to
+    // this one (`_signinCompleted`, app.src.jsx), never to a later mount.
+    live() { return app && host.current(app) ? app : null; },
     bind(inst, boot) {
       app = inst; inst._progressHost = host; inst._progressOwner = boot.owner;
       inst._progressOwnerStamp = { owner: boot.owner, epoch: boot.epoch };
@@ -1404,7 +1444,10 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
     // and an account whose pull has not succeeded join nothing and mark nothing; this refuses them too, a second guard.
     // Statuses: `joined` (with the blob to hydrate), `none` (no guest copy), `seen` (this guest copy already taken here),
     // `nothing` (no practice in it: marked, silent), or a failure (nothing written, nothing marked).
-    joinGuest(inst) {
+    // `bare` (v1.414.0, round 2): the pull that just succeeded returned nothing at all (no row, or the empty default), so the
+    // account is brand-new and the guest's choices come too (`ngProgressGuestChoices`). A copy this account has taken gives nothing
+    // again, its choices included: the `seen` return below comes first, as in v1.413.0.
+    joinGuest(inst, bare = false) {
       if (!host.current(inst) || inst._progressOwner?.kind !== "account") return ngProgressFailure("not-an-account");
       if (inst._progressLocalOnly) return ngProgressFailure("identity-unverified");
       if (inst._pulled !== true || inst._pulledUserId !== inst._progressOwner.id) return ngProgressFailure("not-pulled");
@@ -1441,6 +1484,10 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
         practised = ngProgressPracticeKey(combined) !== ngProgressPracticeKey(base);
         // the guest's modifiers (v1.301.0, MODS1) join too, and a copy holding nothing else joins them QUIETLY (ruling 2 a)
         adds = practised || ngProgressModsKey(combined) !== ngProgressModsKey(base);
+        // the choices of a brand-new account, written into the two maps of what is joined (never merged: R2); with nothing else to
+        // join they come alone, on the account's own blob: a bare visit's trail still never rides along, and no answer is taken in
+        const chosen = bare ? ngProgressGuestChoices(adds ? combined : live, found.blob) : null;
+        if (chosen) { combined = chosen; if (!adds) taken = null; adds = true; }
       } catch { return ngProgressFailure("merge-failed"); }
       if (!adds) { try { storage.setItem(mark, key); } catch { /* looked at again next time: harmless */ } return { status: "nothing" }; }
       if (!ngProgressBlob(combined)) return ngProgressFailure("merge-failed");
@@ -1469,7 +1516,7 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
       // marked and stays silent; it says the line again only if the practice is in neither this browser's account copy
       // nor the cloud (the push failed and the copy was lost). Every merge step is idempotent, so nothing counts twice.
       try { storage.setItem(mark, key); } catch { /* see above */ }
-      // `quiet`: only modifiers joined, so the app says nothing (the line speaks of practice)
+      // `quiet`: only modifiers or choices joined, so the app says nothing (the line speaks of practice)
       return { status: "joined", blob: saved.blob || combined, quiet: !practised };
     },
   };
