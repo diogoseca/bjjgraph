@@ -8679,12 +8679,12 @@ class Component extends DCLogic {
     this._masterEnds(s);
   }
   /** ‹ is off where no ask comes before the open card (`_masterBack`). › is off on the session's last card only when nothing else in
-   *  the session is unanswered (`_walkTo`): while something is, › leads back to it (F1). Asked again at each grade (`_sessionGraded`): a multiple choice draws no new bar */
+   *  the session is unanswered (`_walkTo`, `_czOwed`): while something is, › leads back to it (F1). Asked again at each grade (`_sessionGraded`): a multiple choice draws no new bar */
   _masterEnds(s) {
     const bar = s.dock && s.dock.lastChild, at = this._focusedMini()?.at?.(), mp = bar && bar.querySelector(".mp");
     if (!at || !mp || s.czOpen != null) return;
     mp.disabled = !this._masterBack(s);
-    bar.querySelector(".mn").disabled = s.idx >= s.keys.length - 1 && at[0] >= at[1] - 1 && this._walkTo(s, s.keys[s.idx]) < 0;
+    bar.querySelector(".mn").disabled = s.idx >= s.keys.length - 1 && at[0] >= at[1] - 1 && this._walkTo(s, s.keys[s.idx]) < 0 && !this._czOwed(s);
   }
   /**
    * MAY A PRESS ON THE FOOT'S BAR ACT (F6, v1.416.2; found by pressing today's app)? Not for 400 ms after a redraw that changed what
@@ -8706,10 +8706,22 @@ class Component extends DCLogic {
    * switches ‹ or › on holds nothing, and neither does a bar that was empty (a place opened from the list).
    * Pinned by e2e/journeys/card-faults.spec.ts (F6).
    */
-  _barTakes(s, e) { const bar = s && s.dock && s.dock.lastChild; return !bar || !(performance.now() - bar._at < 400 || Math.abs(e?.timeStamp - bar._by) < 400); }
+  _barTakes(s, e) { return !this._held(s?.dock?.lastChild, e); }
+  _held(el, e) { return performance.now() - el?._at < 400 || Math.abs(e?.timeStamp - el?._by) < 400; }
+  _drawn(el) { el._at = performance.now(); el._by = window.event?.timeStamp; }
+  /** A LIST DRAWN AGAIN UNDER THE PRESS THAT FINISHED IT (v1.416.3; the reader of PR #580): its new cards, or its end card, take the
+   *  place of the card, and on a phone "Go through every card" came to stand where › was, so a quick second tap took it. Nothing of the
+   *  list takes a press in the bar's own hold of such a redraw. Not of any other: the list as it opens, or draws itself when something
+   *  lands, holds nothing. Pinned by e2e/journeys/card-faults.spec.ts ("a list drawn again under the finger") */
+  _listAgain() {
+    const l = this.drillListRef.current;
+    this.renderSession();
+    if (!l._at) l.addEventListener("click", (e) => { if (this._held(l, e)) e.stopPropagation(); }, true);
+    this._drawn(l);
+  }
   _barDrawn(bar) {
     const now = [...bar.children].filter((b) => !b.classList.contains("mp") && !b.hidden && (!b.disabled || b.classList.contains("mn"))).map((b) => b.textContent.trim()).join("|");
-    if (bar._says && now !== bar._says) { bar._at = performance.now(); bar._by = window.event?.timeStamp; }
+    if (bar._says && now !== bar._says) this._drawn(bar);
     bar._says = now;
   }
   // IS THERE AN ASK BEFORE THE OPEN CARD (G3, v1.416.3)? The one answer for ‹ (on or off, `_masterDock`) and for the step ‹ and ← take:
@@ -8998,7 +9010,7 @@ class Component extends DCLogic {
    * THE WAY ON IS WORKED OUT AT THE PRESS (`_walkOn`), NEVER KEPT AS SOMETHING TO DO. The first version held the walk itself in one
    * slot, which every step, another row and a cloze had to lift: a look back lost it, › went round the answered cards for ever, and a
    * list's new cards and end card never came (§6.5; the reader of PR #580). What is kept is a fact, on the session it belongs to:
-   * `s.missed[deck]`, the card whose miss finished that deck. Nothing lifts it but the way on being taken from there (after that the
+   * `s.missed[deck]`, the card whose miss (or, the session's last card, whose answer) finished that deck. Nothing lifts it but the way on being taken from there (after that the
    * deck pages like any other) and the deck's next finishing answer; it goes with its session. Pinned by
    * e2e/journeys/card-faults.spec.ts ("F1").
    */
@@ -9019,8 +9031,8 @@ class Component extends DCLogic {
     // `_masterList` (≡) and `_masterGo` (a place opened by the player) clear it; the list showing stops it here.
     if (!this._sessionInline() || this._session !== s || s.keys[s.idx] !== key || s.list || s.czOpen != null) return false;   // nor over an open cloze (L2: it has no row index of its own)
     const at = this._walkTo(s, key), op = this._sessionOpeners && this._sessionOpeners[at];
-    if (!op) return false;
-    if (!this._czEnter(s, at)) op();
+    if (!op) { if (!this._czOwed(s, 1)) return false; }   // every card answered: the moves still owed, if any
+    else if (!this._czEnter(s, at)) op();
     this._scrollFocusedDeck();
     this._sessionSay(s);
     return true;
@@ -9032,7 +9044,7 @@ class Component extends DCLogic {
     if (!at || s.czOpen != null || !this._sessionRowDone(s, key) || !(at[0] < at[1] - 1 ? was && was === this.cardKey(m.card()) : was || any)) return false;
     // nothing is left unfinished: a list draws itself again, its new cards or its end card (Practice's is on the page already). The
     // every-card drill read through with nothing answered in it has no end to draw (H1)
-    if (!s.practice && s.gradedHere && this._walkTo(s, key) < 0) this.renderSession();
+    if (!s.practice && s.gradedHere && this._walkTo(s, key) < 0) this._listAgain();
     else if (!this._walk(s, key)) return false;
     if (was) s.missed[key] = 0;
     return s.moved = true;
@@ -9047,15 +9059,16 @@ class Component extends DCLogic {
   _sessionGraded(s, i, ok) {
     if (!this._sessionInline() || this._session !== s) return;
     s.gradedHere = true;   // the every-card drill shows its end card only after a run (H1)
-    if (s.plan || s.review) this._paintGameplanProgress(s);
+    this._sessionSay(s);   // the head's and the foot's counts with the row's tick, at every grade: a list's waited for › (v1.416.3)
     for (const paint of Object.values(this._sessionPaint || {})) paint();
     this._masterEnds(s);
     const key = s.keys[i], m = this._focusedMini();
     if (!this._sessionRowDone(s, key)) return;
-    (s.missed = s.missed || {})[key] = ok === false && m && m.card && this.cardKey(m.card());   // (a miss stays put, so its card is still the one drawn)
+    // (a miss stays put, so its card is still the one drawn; so does the answer that leaves no card open, right or wrong)
+    (s.missed = s.missed || {})[key] = (ok === false || s.live?.complete) && m?.card && this.cardKey(m.card());
     if (s.plan || s.review ? s.live.complete : this._sessionDone(s) >= s.keys.length) {
       // Practice's end card is already painted under the card, so a grade never rebuilds the page.
-      if (s.practice) s.end.scrollIntoView({ block: "nearest" }); else if (ok !== false) this.renderSession();
+      if (s.practice) s.end.scrollIntoView({ block: "nearest" }); else if (ok !== false) this._listAgain();
       return;
     }
     if (this._walkTo(s, key) < 0) return;
@@ -9185,6 +9198,11 @@ class Component extends DCLogic {
   // L2: A PLACE ENTERED FROM ANOTHER ASKS ITS MOVES FIRST (S0's law: moves before cards at a position), whichever way it is
   // entered without its row's press: ↑ ↓ and the walk after a deck's last answer land on a DECK; when that deck is another
   // place's and that place's moves are still to ask, its cloze opens in the card's stead (the row's press: `_masterGo`).
+  /** EVERY CARD ANSWERED, A PLACE'S MOVES STILL OWED (v1.416.3; the reader of PR #580): a "Guess the moves" card passed with › left ›
+   *  off on the session's last card, with no end card and no way back to it. › leads to the first moves still owed (`go`), and is on
+   *  while there are any; a list has none. The count is the place's own (`ngClozeOwed`, master-cloze.src.js). What ends the day has
+   *  not changed. Pinned by e2e/journeys/card-faults.spec.ts ("the moves passed") */
+  _czOwed(s, go) { return s.practice && this._gameplanRuntime?.ngClozeOwed(this, s, go); }
   _czEnter(s, at) {
     const R = this._gameplanRuntime, seat = this._masterSeatOf(s, s.keys[at]);
     return !!(seat && s.practice && R && R.ngClozeGo && seat !== this._masterSeatOf(s, s.keys[s.idx]) && R.ngClozeGo(this, s, seat, false));
@@ -26730,25 +26748,25 @@ class Component extends DCLogic {
       for (const fi of [drawFocus, hv]) if (fi >= 0) lit.push(fi);   // ...and a resting mouse's node, the same pass (HOVER2)
       for (const li of lit) {
         const cn = this.nodes[li]; if (!cn || !this.adj[li]) continue;
-        const mw = (this._maxW && this._maxW[li]) || 0;
+        const mw = (this._maxW && this._maxW[li]) || 0, cy = LY(cn);   // both ends at the frame's lift, as the orbs are (§6.2, its sixth instance)
         for (const k2 of this.adj[li]) {
           const o = this.nodes[k2]; if (!o || !rsOk[k2]) continue;
           const w = (this._edgeW && this._edgeW.get(li * NN + k2)) || 0;
-          const rel = mw > 0 ? w / mw : 0;
+          const rel = mw > 0 ? w / mw : 0, oy = LY(o);
           ctx.lineWidth = (0.8 + 1.4 * rel) / scale;
-          const g2 = ctx.createLinearGradient(cn.x, cn.y, o.x, o.y);
+          const g2 = ctx.createLinearGradient(cn.x, cy, o.x, oy);
           g2.addColorStop(0, this.rgba(this._mapColor(o), (0.04 + 0.06 * rel) * A * dim));
           g2.addColorStop(1, this.rgba(this._mapColor(o), (0.10 + 0.28 * rel) * A * dim));
           ctx.strokeStyle = g2;
-          ctx.beginPath(); ctx.moveTo(cn.x, cn.y); ctx.lineTo(o.x, o.y); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(cn.x, cy); ctx.lineTo(o.x, oy); ctx.stroke();
         }
       }
     }
     // THE HOVER'S PULSE (HOVER3; the owner, 7 Dec 2026: "a pulse of signals from the main position to this position ... every
     // few seconds ... like this dashed line that moves from the inbound to the outbound node"). While a resting mouse lights a
     // node (`hv`) and the main node is lit (`drawFocus`: the selected node, or where you stand), a dashed stretch travels the
-    // way from it to the hovered one (`_hoverPath`) every few seconds, on the lines the edges pass draws above (their stored
-    // y), so a hover reads "from here, that way" where its colours are close to the selection's. None without such a way, and
+    // way from it to the hovered one (`_hoverPath`) every few seconds, on the lines the edges pass draws above (`P`:
+    // each orb's own centre, by the same `LY`), so a hover reads "from here, that way" where its colours are close to the selection's. None without such a way, and
     // nothing to compute when nothing is hovered. Reduced motion: the way drawn still and dashed. Timed from the rest
     // (`_hover.t`), first 0.35 s after it, then every 2.6 s, 1.1 s along; published for the specs (`_lastHoverPulse`).
     // OVER A RUNNING ROLL (U272 b): nothing is lit, but a resting mouse on one of the dealt moves (`_rollPulseIdx`, published as
@@ -26759,7 +26777,7 @@ class Component extends DCLogic {
     this._lastHoverPulse = null;
     if (hp) {
       // (HOVER6) still under reduced motion, after NG_HOVER_PULSES pulses of this rest, and in a window that lost focus
-      const t0 = this._hover.pt ?? this._hover.t ?? 0, age = this.now - t0 - 0.35, P = hp.map((i) => this.nodes[i]), seg = [];   // (`pt`: HOVER7 R3)
+      const t0 = this._hover.pt ?? this._hover.t ?? 0, age = this.now - t0 - 0.35, P = hp.map((i) => ({ x: this.nodes[i].x, y: LY(this.nodes[i]) })), seg = [];   // (`pt`: HOVER7 R3)
       const still = this._reducedMotion() || age >= (NG_HOVER_PULSES - 1) * 2.6 + 1.1 || !!this._winBlur;
       let L = 0; for (let i = 1; i < P.length; i++) L += seg[i - 1] = Math.hypot(P[i].x - P[i - 1].x, P[i].y - P[i - 1].y);
       const k = still ? (rh < 0 ? 1 : -1) : age >= 0 && age % 2.6 < 1.1 ? age % 2.6 / 1.1 : -1;
@@ -26774,7 +26792,7 @@ class Component extends DCLogic {
         ctx.save();
         ctx.setLineDash([7 / scale, 5 / scale]); ctx.lineDashOffset = still ? 0 : -this.now * 36 / scale;
         ctx.lineWidth = 2.2 / scale;
-        ctx.strokeStyle = this.rgba(this._mapColor(P[P.length - 1]), (still ? 0.6 : 0.95 * Math.min(1, 4 * k, 4 * (1 - k))) * A);
+        ctx.strokeStyle = this.rgba(this._mapColor(this.nodes[hp[hp.length - 1]]), (still ? 0.6 : 0.95 * Math.min(1, 4 * k, 4 * (1 - k))) * A);
         ctx.beginPath(); ctx.moveTo(a.x, a.y); for (let i = a.i + 1; i <= b.i; i++) ctx.lineTo(P[i].x, P[i].y); ctx.lineTo(b.x, b.y); ctx.stroke();
         ctx.restore();
         Object.assign(this._lastHoverPulse, { from: [a.x, a.y], to: [b.x, b.y] });
@@ -26789,7 +26807,7 @@ class Component extends DCLogic {
         if (pa && pb) {
           ctx.strokeStyle = this.rgba(this._mapColor(pb), (0.12 + 0.55 * k) * A);
           ctx.lineWidth = (3.4 - 2.2 * k) / scale;
-          ctx.beginPath(); ctx.moveTo(pa.x, pa.y); ctx.lineTo(pb.x, pb.y); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(pa.x, LY(pa)); ctx.lineTo(pb.x, LY(pb)); ctx.stroke();
         }
       }
     }

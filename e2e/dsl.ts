@@ -142,7 +142,7 @@ type NavEvent = { url: string; type: string; userInitiated: boolean; source: str
  * INSIDE the hold does is card-faults.spec.ts's (F6) and practice-reader-fixes.spec.ts's (H1, R1), which press without this.
  */
 export const barTakes = (page: Page) =>
-  page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._barTakes || a._barTakes(a._session); });
+  page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._barTakes || (a._barTakes(a._session) && !(a._held && a._held(a.drillListRef.current))); });
 
 /** Master the game's list through the app's one seam for it, `_masterList` (no button since v1.400.0, the owner's lab #43):
  *  what the app's own doors call (a corridor door, a place the list does not hold, the last ask graded, the goal met). No press

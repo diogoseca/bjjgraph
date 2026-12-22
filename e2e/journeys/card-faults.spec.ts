@@ -598,7 +598,8 @@ async function listAtItsEnd(page: Page, touch: boolean, rows: 1 | 2, news: boole
   const spot = async () => { const l = await list(page); return JSON.stringify([l.idx, l.at]) }, was = await spot()
   await reach(page, `${OPEN} [data-mini-reveal]`, "Show", touch)
   await reach(page, `${OPEN} [data-mini-got]`, "Got it", touch)
-  await expect.poll(spot, { message: "premise: the second due card" }).not.toBe(was)
+  // (15 s: the walk's 520 ms timer has run 2.5 s late on a machine at load 30, and a red here says nothing of the way on)
+  await expect.poll(spot, { message: "premise: the second due card", timeout: 15_000 }).not.toBe(was)
   await reach(page, `${OPEN} [data-mini-reveal]`, "Show", touch)
   await reach(page, `${OPEN} [data-mini-${right ? "got" : "again"}]`, right ? "Got it" : "Review again", touch)
 }
@@ -964,4 +965,179 @@ for (const V of SIZES) test.describe(`G3, ${V.w}x${V.h}, ${V.touch ? "touch" : "
       expect(said[0].slice(1), "the first ask, nothing before it: ‹ off, and ← does nothing").toEqual([false, false])
       expect(said.filter((x) => x[1] !== x[2]), "‹ and ← agree at every ask").toEqual([])
     })
+})
+
+/** THE READER'S THREE SMALL FINDINGS ON PR #580 (v1.416.3).
+ *  THE MOVES PASSED: a place's "Guess the moves" card passed with ›, every card answered: › was off on the session's last card, no end
+ *  card came, and nothing led back to the moves. › leads to the first moves still owed, by the count a place's row shows
+ *  (`ngClozeOwed`, master-cloze.src.js); what ends a day, and what is written, have not changed.
+ *  THE SECOND TAP: › after a miss on a list's last due card draws the list again under the finger, and on a phone "Go through every
+ *  card" came to stand there: a quick second tap took every card of the list in place of its new ones. The list takes no press within
+ *  the bar's own hold of such a redraw, by the same stamps (`_held`).
+ *  THE COUNTS: that card being read, its row was ticked while the head still said 0/1 and the foot "0 of 1".
+ *  RED BEFORE (v1.416.2's build), at the first claim after the premises: every "the moves passed", every "a quick second press", every "a
+ *  list's counts". Green on both, as it must be: "a list as it opens holds nothing".
+ *  MUTANTS (`fault2-*`): moves-passed-no-way, moves-passed-not-led-to, moves-owed-for-ever, last-answer-forgotten · list-takes-the-second-press,
+ *  list-holds-as-it-opens · counts-wait. BY HAND, in gameplan.js, which the runner does not serve mutated: `ngClozeOwed` counting the
+ *  day's plan alone → "› is on while a place owes moves"; taking the first place that owes, the day's own or not → "until the day ends ›
+ *  leads to the day's own moves". */
+for (const V of SIZES) test.describe(`the moves passed, ${V.w}x${V.h}, ${V.touch ? "touch" : "mouse"}`, () => {
+  test.use({ viewport: { width: V.w, height: V.h }, ...(V.touch ? { hasTouch: true, isMobile: true } : {}) })
+
+  // `mid`: a card of the second place is passed as well, so the last one open stands in mid-session, answered cards after it
+  for (const [how, right, mid] of [["wrong", false, false], ["right", true, false], ["right, in mid-session", true, true]] as const) test(`every card answered, the last one ${how}: › leads back to the moves passed, and with them the session ends, once`, async ({ page }) => {
+    await guest(page, V.touch, "auto")
+    await page.evaluate(() => { const w = window as W, a = w.__neural, send = a.track.bind(a); w.__sent = []; a.track = (n: string, p: W) => { w.__sent.push(n); return send(n, p) } })
+    let seat = "", passed = !mid
+    const last = () => page.evaluate(() => {
+      const a = (window as W).__neural, s = a._session, m = a._focusedMini(), open = s.live.rows.flatMap((r: W) => r.remaining.map((q: string) => r.key + " " + q))
+      return open.length === 1 && open[0] === s.keys[s.idx] + " " + a.cardKey(m.card())
+    })
+    for (let n = 0; ; n++) {
+      expect(n, "premise: the session's last card within the steps allowed").toBeLessThan(90)
+      const at = await ask(page)
+      if (!at) { await page.waitForTimeout(150); continue }
+      if (typeof at === "string") {
+        // the first moves passed unseen; any others shown and left with ›, which grades them
+        if (!seat) seat = at
+        else await press(page, `${BAR} [data-cz-show]`, "Show", V.touch)
+        await press(page, `${BAR} .mn`, "›", V.touch)
+        await expect.poll(() => ask(page), { message: "premise: › left the moves" }).not.toBe(at)
+        continue
+      }
+      if (await last()) break
+      const pass = !passed && (await page.evaluate(() => (window as W).__neural._session.idx)) === 1
+      await leave(page, V.touch, !pass)
+      if (pass) passed = true
+    }
+    expect([seat.startsWith("cloze "), passed], "premise: the first place's moves were asked, and passed; and the second place's card").toEqual([true, true])
+    expect(await page.evaluate(() => { const s = (window as W).__neural._session; return s.idx === s.keys.length - 1 }), "premise: where the last open card stands").toBe(!mid)
+    const state = () => page.evaluate(() => { const w = window as W; return [document.querySelectorAll("[data-session-complete]").length, w.__sent.filter((x: string) => x === "neural_session_completed").length] })
+    const here = await ask(page), graded = (await front(page)).graded
+    await answer(page, right, V.touch)
+    await expect.poll(async () => (await front(page)).graded, { message: "premise: the answer took" }).toBe(graded + 1)
+    await page.waitForTimeout(900)
+    expect([await ask(page), await state()], "the card stays, and the day is not done: its moves are owed").toEqual([here, [0, 0]])
+    await expect(page.locator(`${BAR} .mn`), "› is on while a place's moves are owed").toBeEnabled()
+    await press(page, `${BAR} .mn`, "›", V.touch)
+    await expect.poll(() => ask(page), { message: "› leads to the moves passed" }).toBe(seat)
+    expect((await front(page)).graded, "nothing written by the way there").toBe(graded + 1)
+    await press(page, `${BAR} [data-cz-show]`, "Show", V.touch)
+    await press(page, `${BAR} .mn`, "›", V.touch)
+    await expect.poll(state, { message: "the moves answered, the session ends, once" }).toEqual([1, 1])
+    // and with nothing owed anywhere › is off on the session's last card, as it was
+    for (let n = 0; n < 60 && (await page.locator(`${BAR} .mn`).isEnabled()); n++) await press(page, `${BAR} .mn`, "›", V.touch)
+    await expect(page.locator(`${BAR} .mn`), "nothing owed anywhere: › is off at the session's end").toBeDisabled()
+    expect([await page.evaluate(() => { const s = (window as W).__neural._session; return s.idx === s.keys.length - 1 }), await state()], "and that is the last card's, the day ended once").toEqual([true, [1, 1]])
+  })
+})
+
+/** NOTHING PASSED AT ALL: the places after the session's last card had moves to ask, → stepped on to them, and › was off (found while
+ *  this was tested). The day's own moves come before those a place owes beyond the day */
+test("the moves passed: moves after the session's last card are led to by ›, the day's own first; the day ended, those a place still owes", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
+  const j = await movesPlayer(page, PLACES, 14)
+  await page.evaluate(async (ps: string[]) => {   // four cards of each place too, worth more than some of its moves
+    const a = (window as W).__neural, d = a._epochDay()
+    for (const k of ps) { await a.hydrateDeck(k); a.srs[k] = Object.fromEntries(a._cardsOf(a.flashcards.decks[k]).filter((c: W) => c.q).slice(0, 4).map((c: W) => [a.cardKey(c), [d - 40, 60, d - 100]])) }
+    a._saveProgress(); a._flushSave()
+  }, PLACES)
+  await openPractice(page, j, false)
+  /** the open moves' place, the end card, and the places with moves left: the day's own, and all that is owed */
+  const state = () => page.evaluate(() => {
+    const a = (window as W).__neural, s = a._session, day = a._epochDay(), left = (l: W[]) => [...new Set(l.filter((m) => { const r = ((a.moves || {})[m.key] || {})[m.move]; return !(Array.isArray(r) && r[2] === day) }).map((m) => m.seat as string))]
+    return { cz: s.czOpen as string | null, last: s.czOpen == null && s.idx === s.keys.length - 1, end: document.querySelectorAll("[data-session-complete]").length, cards: s.live.total, day: left(s.plan.moves), owed: left([...s.owedMoves.values()].flat()) }
+  })
+  const strays: string[] = []
+  let led = 0
+  for (let n = 0; n < 40; n++) {
+    const s = await state(), g = (await mini(page)).graded
+    if (s.end) break
+    if (s.cz && !s.day.includes(s.cz)) strays.push(s.cz)
+    // (a card answered already, met again on the way to the next moves, is passed)
+    const card = !s.cz && !(await page.evaluate(() => { const a = (window as W).__neural, s = a._session; return a._gradedToday(s.keys[s.idx], a._focusedMini().card()) }))
+    if (s.cz || card) await press(page, `${BAR} ${s.cz ? "[data-cz-show]" : "[data-mini-reveal]"}`, "Show", false)
+    if (card) { await press(page, `${BAR} [data-mini-got]`, "Got it", false); await expect.poll(async () => (await mini(page)).graded).toBeGreaterThan(g); await page.waitForTimeout(700); continue }
+    if (s.last && s.day.length) { led++; await expect(page.locator(`${BAR} .mn`), "› is on at the session's last card while the day still asks moves").toBeEnabled() }
+    await press(page, `${BAR} .mn`, "›", false)
+  }
+  expect(led, "premise: the session's last card came before some of the day's moves").toBeGreaterThan(0)
+  expect(strays, "until the day ends › leads to the day's own moves").toEqual([])
+  const s = await state()
+  expect([s.end, s.day, s.cards > 0, s.owed.length > 0], "premise: the day ended, with cards in it, and a place still owes moves").toEqual([1, [], true, true])
+  for (let n = 0; n < 20 && !(await state()).last; n++) await press(page, `${BAR} .mn`, "›", false)
+  await expect(page.locator(`${BAR} .mn`), "› is on while a place owes moves").toBeEnabled()
+  await press(page, `${BAR} .mn`, "›", false)
+  await expect.poll(async () => s.owed.includes((await state()).cz || ""), { message: "› leads to the moves still owed" }).toBe(true)
+  expect((await state()).end, "the day stays ended").toBe(1)
+})
+
+for (const V of [...SIZES, { w: 390, h: 844, touch: true }]) test.describe(`a list drawn again under the finger, ${V.w}x${V.h}`, () => {
+  test.use({ viewport: { width: V.w, height: V.h }, ...(V.touch ? { hasTouch: true, isMobile: true } : {}) })
+  for (const [what, news, sel] of [["Go through every card", true, "[data-list-deck-all]"], ["Close", false, "[data-session-complete] > button:last-child"]] as const)
+    test(`a quick second press on the last › does not take "${what}"; 450 ms on it acts`, async ({ page }) => {
+      await listOf(page, [1], news)
+      const n = await page.evaluate(() => (window as W).__neural._session.review.more as number)
+      await reach(page, `${OPEN} [data-mini-reveal]`, "Show", V.touch)
+      await reach(page, `${OPEN} [data-mini-again]`, "Review again", V.touch)
+      await page.evaluate(async (sel) => { for (let i = 0; i < 2; i++) await new Promise((r) => requestAnimationFrame(r)); document.querySelector(sel)!.scrollIntoView({ block: "center" }) }, `${OPEN} .mn`)
+      // what the redraw brings under the finger is a matter of a few pixels (met as it stood at 390x631 and 390x844, one due card, the
+      // least scroll), so the control is moved there once the first press is done; both presses are real
+      await page.evaluate((sel) => window.addEventListener("click", (e) => setTimeout(() => {
+        const b = document.querySelector(sel) as HTMLElement, r = b.getBoundingClientRect()
+        b.style.translate = `${e.clientX - r.left - r.width / 2}px ${e.clientY - r.top - r.height / 2}px`
+      }), { capture: true, once: true }), sel)
+      const met = await twice(page, `${OPEN} .mn`, 0.5, V.touch)
+      expect(met[1], "premise: the list was drawn again, and the control stood under the finger").toBe(what)
+      await page.waitForTimeout(450)
+      const now = () => page.evaluate(() => { const s = (window as W).__neural._session; return !s ? "closed" : !s.review ? "every card" : s.review.phase + " " + (document.querySelector("[data-session-complete]") ? "ended" : s.review.count) })
+      expect(await now(), "what › asked for, and nothing more").toBe(news ? "new " + n : "due ended")
+      await page.evaluate((sel) => { (document.querySelector(sel) as HTMLElement).style.translate = "" }, sel)
+      await reach(page, sel, what, V.touch)
+      await expect.poll(now, { message: "after the hold it acts" }).toBe(news ? "every card" : "closed")
+    })
+})
+test("a list as it opens holds nothing: \"Go through every card\" takes a press the moment it is there", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 631 })
+  const j = journey(page)
+  await j.boot("/")
+  await j.land("Mount Top")
+  await page.evaluate(async () => {
+    const w = window as W, a = w.__neural, id = a.newList("My guard"), node = a.nodes.find((x: W) => x.t === "Upa Escape"), k = a.deckKeyFor(node).key
+    a.addToList(node.id, id); await a.hydrateDeck(k)
+    const seen = new MutationObserver(() => { const b = document.querySelector("[data-list-deck-all]") as HTMLElement | null; if (b) { seen.disconnect(); w.__pressed = true; b.click() } })
+    seen.observe(document.body, { subtree: true, childList: true })
+    a.openPane("explore"); a.openListSession(id)
+  })
+  await expect.poll(() => page.evaluate(() => (window as W).__pressed), { message: "premise: the list opened with its button", timeout: 20_000 }).toBe(true)
+  expect(await page.evaluate(() => (window as W).__neural._session.drillAll), "the press was taken").toBe(true)
+})
+
+for (const V of SIZES) test.describe(`a list's counts, ${V.w}x${V.h}, ${V.touch ? "touch" : "mouse"}`, () => {
+  test.use({ viewport: { width: V.w, height: V.h }, ...(V.touch ? { hasTouch: true, isMobile: true } : {}) })
+  for (const rows of [1, 2] as const) test(`${rows === 1 ? "one technique" : "two techniques"}, the last card missed: the ticks, the head and the foot say one number at every moment`, async ({ page }) => {
+    await listOf(page, rows === 1 ? [2] : [1, 1], false)
+    // read after every change of the page, once whoever made it is done: ticks, the head's count, the foot's
+    await page.evaluate(() => {
+      const w = window as W, seen: string[] = (w.__counts = [])
+      const read = () => {
+        const s = w.__neural._session; if (!document.querySelector(".ng-drill [data-session-row]")) return
+        const head = [...w.__neural.drillHeadRef.current.querySelectorAll("span")].map((e: W) => e.textContent.match(/^(\d+)\/(\d+)$/)).filter(Boolean).map((m: W) => m[1] + " of " + m[2]).join(), foot = document.querySelector("[data-session-foot] span")!.textContent
+        const now = [document.querySelectorAll(".ng-drill [data-session-tick]").length + " of " + s.keys.length, head, foot].join(" | ")
+        if (seen[seen.length - 1] !== now) seen.push(now)
+      }
+      read(); new MutationObserver(read).observe(document.querySelector(".ng-drill")!, { subtree: true, childList: true, characterData: true, attributes: true })
+    })
+    const spot = async () => { const l = await list(page); return JSON.stringify([l.idx, l.at]) }, was = await spot()
+    await reach(page, `${OPEN} [data-mini-reveal]`, "Show", V.touch)
+    await reach(page, `${OPEN} [data-mini-got]`, "Got it", V.touch)
+    await expect.poll(spot, { message: "premise: the second due card", timeout: 15_000 }).not.toBe(was)
+    await reach(page, `${OPEN} [data-mini-reveal]`, "Show", V.touch)
+    await reach(page, `${OPEN} [data-mini-again]`, "Review again", V.touch)
+    await page.waitForTimeout(700)
+    const l = await list(page)
+    expect([l.idx, l.shown, l.ends], "premise: the missed card is still being read").toEqual([rows - 1, true, 0])
+    const say = (k: number) => Array(3).fill(`${k} of ${rows}`).join(" | ")
+    expect(await page.evaluate(() => (window as W).__counts), "one number, whichever is read").toEqual(rows === 1 ? [say(0), say(1)] : [say(0), say(1), say(2)])
+  })
 })

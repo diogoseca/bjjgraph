@@ -264,6 +264,13 @@ export function ngClozeGo(app, s, seat, chose) {
   ngClozeShow(app, s, seat, true);
   return true;
 }
+// EVERY CARD ANSWERED: the first place of the session whose moves are still owed, by the count its row shows (`ngClozeAsks`), the day's
+// own before what a place owes beyond the day; `go`: opened. (v1.416.3; `_czOwed`, app.src.jsx)
+export function ngClozeOwed(app, s, go) {
+  const at = app._asksMoves() ? ngClozeStops(app, s).filter((x) => x.cz != null && ngClozeAsks(app, s, x.cz).length) : [];
+  const x = at.find((x) => (s.plan?.moves || []).some((m) => m.seat === x.cz && !ngCzToday(app, m))) || at[0];
+  return !!x && (!go || ngClozeGo(app, s, x.cz, true));
+}
 function ngClozeFor(app, s, seat) {
   const C = s.cz || (s.cz = new Map());
   let c = C.get(seat);

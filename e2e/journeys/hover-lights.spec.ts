@@ -48,7 +48,7 @@ import { journey } from "../dsl"
  * the map's directed likelihoods, or one move between (`_hoverPath`); none where there is no way, none during a roll but the
  * roll's own (below), none once the mouse leaves; under reduced motion the way drawn still and dashed. Timed from the mouse's rest:
  * first 0.35 s after it, then every 2.6 s, 1.1 s along (the specs set the rest time to put a frame at a phase: `along`).
- * WHAT IS READ: points every 3 px along the way where the edges pass and the pulse draw it (each node's STORED y), clear of
+ * WHAT IS READ: points every 3 px along the way where the edges pass and the pulse draw it (each orb's drawn centre, `_LY`; until v1.416.3 the node's stored y, §6.2's sixth instance), clear of
  * the orbs and the names, in frames drawn off screen at one instant with only the rest time moved (which only the pulse reads
  * while a node is lit), against the frame of the instant of rest (no pulse yet). A dash is a point 24 or more brighter. The
  * leave is read at 14 set instants of the clock, against the same instants read before the mouse came (the selected node's
@@ -201,11 +201,11 @@ const lightOf = (page: Page, idx: number) => page.evaluate((idx) => {
     if (!named(x, y) && x > 2 && y > 2 && x < W - 2 && y < H - 2) ring.push(diff(x, y))
   }
   ring.sort((p, q) => p - q)
-  // the edges pass draws from each node's STORED y (draw(): "active edges"), so its lines are read where it draws them
-  const s0 = S(n, n.y), edges: W[] = []
+  // the edges pass draws from orb to orb, at the frame's lift (draw(): "active edges"), so its lines are read where it draws them
+  const s0 = S(n, a._LY(n)), edges: W[] = []
   for (const k of new Set<number>(a.adj[idx] || [])) {
     if (!a.rsAllowsIdx(k)) continue
-    const e = S(a.nodes[k], a.nodes[k].y)
+    const e = S(a.nodes[k], a._LY(a.nodes[k]))
     let best = -1e9, seen = 0
     for (let t = 0.2; t <= 0.8001; t += 0.04) {
       const x = s0.x + (e.x - s0.x) * t, y = s0.y + (e.y - s0.y) * t
@@ -270,7 +270,7 @@ const wayTarget = async (page: Page, kind: "edge" | "none" | "via", from: number
     const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), sc = a.W / a.cam.vw, NN = a.nodes.length, E = a._edgeW, keep = a._hover
     const w = (u: number, v: number) => E.get(u * NN + v) || 0
     const S = (q: W, y: number) => ({ x: a.W / 2 + (q.x - a.cam.cx) * sc, y: a.H / 2 + (y - a.cam.cy) * sc })
-    const fn = a.nodes[f], f0 = S(fn, fn.y), out: W[] = [], why = { kind: 0, inView: 0, canvas: 0, picked: 0 }
+    const fn = a.nodes[f], f0 = S(fn, a._LY(fn)), out: W[] = [], why = { kind: 0, inView: 0, canvas: 0, picked: 0 }
     try {
       for (const n of a.nodes) {
         if (n.idx === f || n.idx === fn.pi || n.pi === f || !a.rsAllowsIdx(n.idx) || (only && !(only as number[]).includes(n.idx)) || (not as number[]).includes(n.idx)) continue
@@ -285,8 +285,7 @@ const wayTarget = async (page: Page, kind: "edge" | "none" | "via", from: number
         a._hover = null; a._updateHover({ type: "probe", clientX: c.left + p.x, clientY: c.top + p.y, pointerType: "mouse" })
         if (!a._hover || a._hover.idx !== n.idx) continue
         why.picked++
-        const e = S(n, n.y)
-        out.push({ idx: n.idx, id: n.id, x: c.left + p.x, y: c.top + p.y, len: Math.hypot(e.x - f0.x, e.y - f0.y) })
+        out.push({ idx: n.idx, id: n.id, x: c.left + p.x, y: c.top + p.y, len: Math.hypot(p.x - f0.x, p.y - f0.y) })
       }
     } finally { a._hover = keep }
     out.sort((p, q) => q.len - p.len)
@@ -298,7 +297,7 @@ const wayTarget = async (page: Page, kind: "edge" | "none" | "via", from: number
 
 type Fr = { k?: number; gap?: boolean; rest?: boolean; spent?: boolean; at?: number }
 /** THE PULSE AS THE FRAME DRAWS IT (HOVER3), read along the way `path` (node indices) where the edges pass and the pulse draw it
- *  (each node's STORED y): a point every 3 px of its stretches, clear of each orb on it (its drawn radius + 8 px) and of every
+ *  (each orb's drawn centre, `_LY`): a point every 3 px of its stretches, clear of each orb on it (its drawn radius + 8 px) and of every
  *  name (12 px out), and per frame asked the brightest RGB sum of a 3x3 at each point, drawn off screen at THIS instant
  *  (`draw()` into a scratch canvas). The frames move only the pulses' clock (`_hover.pt`, HOVER7: the rest, carried while the
  *  hover stays on its node), which only the pulse reads: `k`, the pulse k of its travel (0.1 to 0.9); `gap`, between two pulses;
@@ -318,7 +317,7 @@ const along = (page: Page, path: number[], frames: Fr[]) => page.evaluate(([path
   })
   a.draw()   // the real frame again on the live canvas, so what the page publishes is not a scratch frame's
   const names = shots.flatMap((s) => s.names), named = (x: number, y: number) => names.some((b: W) => x > b.l - 12 && x < b.r + 12 && y > b.t - 12 && y < b.b + 12)
-  const P = (path as number[]).map((i) => S(a.nodes[i], a.nodes[i].y))
+  const P = (path as number[]).map((i) => S(a.nodes[i], a._LY(a.nodes[i])))
   const orbs = (path as number[]).map((i) => { const n = a.nodes[i]; return { ...S(n, a._LY(n)), r: a._nodeHalfW(n, sc, a._nodeK, a._lodK, true) } })
   let L = 0; const seg: number[] = []
   for (let i = 1; i < P.length; i++) L += seg[i - 1] = Math.hypot(P[i].x - P[i - 1].x, P[i].y - P[i - 1].y)
@@ -785,8 +784,11 @@ test.describe("1440x900", () => {
     expect(p, "premise: a point of empty map").not.toBeNull()
     await page.mouse.move(p!.x, p!.y); await j.advance(100)
     const after = await along(page, way, ats)
-    expect(after.f, "premise: the same points read").toEqual(before.f)
-    const worst = Math.max(...ats.map((_, i) => Math.max(0, ...after.v[i].map((q, k) => Math.abs(q - before.v[i][k])))))
+    // the points both reads hold: the names are laid out anew by a hover, so one may stand by the way in one read only (the way runs
+    // past one since the lines go orb to orb, v1.416.3), and the points under a name are never read
+    const both = after.f.map((x, k) => [k, before.f.indexOf(x)]).filter(([, b]) => b >= 0)
+    expect(both.length, `premise: 40 or more points read both times (of ${before.f.length} and ${after.f.length})`).toBeGreaterThanOrEqual(40)
+    const worst = Math.max(...ats.map((_, i) => Math.max(0, ...both.map(([k, b]) => Math.abs(after.v[i][k] - before.v[i][b])))))
     test.info().annotations.push({ type: "measured", description: JSON.stringify({ leftWorst: worst, pub: after.pub }) })
     // (24, a dash: two reads seconds apart differ by a unit of anti-aliasing at most, measured 0 and 1; a pulse left running, 407)
     expect([after.pub, worst < 24], `the mouse gone: no pulse published, and over a whole cycle no dash where there was none before the mouse came (${worst})`).toEqual([null, true])
