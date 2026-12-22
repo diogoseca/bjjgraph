@@ -76,7 +76,8 @@ def check_pictures(output: Path) -> int:
         deep = next((p for p in sorted(folder.rglob("*.html")) if p.name != "index.html"), None)
         if deep is None:
             raise ValueError(f"{category}: no page to check in the build")
-        for page in (folder / "index.html", deep):
+        # <category>.html is the page /<category> answers with; its slug, and the folder page's, is "<category>"
+        for page in (folder / "index.html", deep, output / f"{category}.html"):
             pages[page.relative_to(output).as_posix()] = f"/static/og/{category.lower()}.jpg"
     for page, picture in pages.items():
         head = Head()

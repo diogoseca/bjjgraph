@@ -54,8 +54,11 @@ const CATEGORIES = ["Learning", "Positions", "Principles", "Submissions", "Syste
 function fixture(t) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "pwa-test-"));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
-  for (const slug of ["index", "Positions/Mount/Top", "404", ...CATEGORIES.flatMap((c) => [`${c}/index`, `${c}/Fixture`])]) {
-    const file = path.join(dir, `${slug}.html`);
+  // [file, the slug the engine gives its head]: a category's front page is two files, and both carry the slug of
+  // content/<category>.md. Given "<category>/index" here, a head that missed all twelve was green, and red on the real build.
+  const pages = ["index", "Positions/Mount/Top", "404", ...CATEGORIES.flatMap((c) => [c, `${c}/Fixture`])].map((p) => [p, p]);
+  for (const [name, slug] of [...pages, ...CATEGORIES.map((c) => [`${c}/index`, c])]) {
+    const file = path.join(dir, `${name}.html`);
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, head(slug));
   }
@@ -182,6 +185,7 @@ test("every address answers with the size its page declares; each category carri
     ["apple-touch-icon.png", () => swap("apple-touch-icon.png", "static/pwa/icon-192.png"), /Stale or altered root icon/],
     ["favicon.ico", (f) => fs.rmSync(f), /No such file/],
     ["Systems/Fixture.html", (f) => fs.writeFileSync(f, fs.readFileSync(f, "utf8").replaceAll("og/systems.jpg", "og/positions.jpg")), /Systems\/Fixture\.html: must carry \/static\/og\/systems\.jpg/],
+    ["Positions.html", (f) => fs.writeFileSync(f, fs.readFileSync(f, "utf8").replaceAll("og/positions.jpg", "og-image.png")), /Positions\.html: must carry/],
     ["Learning/index.html", (f) => fs.writeFileSync(f, fs.readFileSync(f, "utf8").replaceAll("og/learning.jpg", "og-image.png")), /Learning\/index\.html: must carry/],
     ["Principles/Fixture.html", (f) => fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace('"image":"https://bjjgraph.org/static/og/principles.jpg"', '"image":"x"')), /WebPage block carries x/],
     ["404.html", (f) => fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace('"/favicon.ico"', '"favicon.ico"')), /must be root-absolute/],

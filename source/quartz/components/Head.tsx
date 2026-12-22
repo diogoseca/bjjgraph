@@ -6,7 +6,7 @@ import { escapeScriptContent } from "../util/escape"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import pwaManifest from "../../../pwa/manifest.json"
 
-// THE SHARE PICTURE (v1.417.0): a page under one of these folders carries its category's own picture,
+// THE SHARE PICTURE (v1.417.0): a page of one of these categories, its front page included, carries its category's own picture,
 // static/og/<category>.jpg; every other page (the home page, and /l.html, which copies its head) the
 // site's. All are 1200x630. The files are committed (scripts/render_brand_marks.py draws them);
 // scripts/check_pwa.py fails a build whose page names a picture it does not hold.
@@ -32,7 +32,7 @@ export default (() => {
     // became `/Positions/static/icon.png`, a 404 (CONSOLE0). Same rule as siteRoot() for the
     // page's other resources (plugins/emitters/helpers.ts); gated by console-clean.spec.ts.
     const iconPath = joinSegments(path, "static/icon.png")
-    const category = PICTURED.find((c) => fileData.slug?.startsWith(c + "/"))
+    const category = PICTURED.find((c) => `${fileData.slug}/`.startsWith(c + "/"))
     const ogImagePath = `https://${cfg.baseUrl}/static/${
       category ? `og/${category.toLowerCase()}.jpg` : "og-image.png"
     }`
