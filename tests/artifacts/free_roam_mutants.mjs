@@ -50,10 +50,11 @@ const controls = [
   ['index-stays', spec, 'each way in.*\\(1440, by touch\\)', s => once(s, ',this._readerTocEl&&(this._readerTocEl.style.display=e?"none":"")', '', 'index-stays'),
     'free roam: the index is not on screen (one press, the card up)'],
   // Claim 2: the key reads the screen, and the hidden article keeps its box, so `_mapAlone` must read visibility.
-  // v1.395.0 (UXLAB #9/#35, PR #513's M3): past its 3 s the key is gone whatever `_mapAlone` says, so the claim that sees this is
-  // the win bar's (WINBAR1 puts it away under a column on screen); retargeted to it, and the minifier's e -> t, on the merged build.
-  ['key-reads-boxes-only', spec, 'each way in.*\\(390, by mouse\\)', s => once(s, 'i.bottom>0&&i.top<t&&getComputedStyle(s).visibility!=="hidden"', 'i.bottom>0&&i.top<t', 'key-reads-boxes-only'),
-    'free roam is the map alone, and the win bar shows (one press, the card up)'],
+  // v1.395.0 (UXLAB #9/#35, PR #513's M3): past its 3 s the key is gone whatever `_mapAlone` says, so the claim that saw this was
+  // the win bar's (WINBAR1 put it away under a column on screen). WINBAR3 (v1.415.0) retired the bar: retargeted to the key's own
+  // claim, its 3 s taken again in free roam (the same mutation; the minifier's i/s -> n/i on the v1.415.0 bundle).
+  ['key-reads-boxes-only', spec, 'each way in.*\\(390, by mouse\\)', s => once(s, 'n.bottom>0&&n.top<t&&getComputedStyle(i).visibility!=="hidden"', 'n.bottom>0&&n.top<t', 'key-reads-boxes-only'),
+    'free roam is the map alone, and the key shows once its 3 s are taken again (one press, the card up)'],
   // Claim 3: nothing lifts the latch.
   ['nothing-lifts', spec, 'each way in.*\\(390, by mouse\\)', s => once(once(s, LIFT, NOLIFT, 'nothing-lifts'), BACKSTOP, ',o}', 'nothing-lifts'),
     'landing again: the article returns'],

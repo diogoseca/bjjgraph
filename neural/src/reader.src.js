@@ -1595,7 +1595,7 @@ class Reader {
     };
     for (const el of [a._execution.card, a.evRef.current, this.articleEl, this.body, this.contents, this.head, this.tools,
       ...this.gameSections.map(s => s.card), a._landEl, a._landFilmEl, a._handCloseEl,
-      a.accountRef.current, a.shareCueRef.current, a._challengeRewardEl, ...a.wrapRef.current.querySelectorAll(".ng-logo,.ng-search,.ng-winbar,[data-map-you] button")]) {
+      a.accountRef.current, a.shareCueRef.current, a._challengeRewardEl, ...a.wrapRef.current.querySelectorAll(".ng-logo,.ng-search,[data-map-you] button")]) {
       const r = visible(el); if (r && r.bottom > r.top) occupied.push(r);
     }
     const card = visible(a._execution.card), toast = visible(a.evRef.current);
@@ -1751,17 +1751,11 @@ class Reader {
       // the bottom too: the reader ends above it and the cue never covers text or a link.
       // v1.253.0 (owner, 2026-11-09: "cuts off its content 10 to 20 px before the fold"): where the win bar fell under the grid the legend
       // docked 8px off the bottom and the reader ended one 8px gap above the bar: 41px of article on every phone and tablet.
-      // WINBAR1 (owner, 2026-11-11: "the win-lose bar shouldn't show for such screens"): "such screens" is this test, MEASURED, never
-      // a width. Where the bar falls under the grid it is put away (updateUiShift, the legend's one writer, reads `barUnder`) and the
-      // reader reserves nothing for it (`_readerReserve`), so the column runs to the bottom edge. A hidden bar keeps its box, so the
-      // answer cannot feed back into itself. The 8px dock went with the reserve it existed to shrink (it now docked only a hidden bar,
-      // and left the map's key 8px off the edge after an article): the legend keeps its stylesheet's place. Measured on this build,
-      // pane shut: under at 390, 574, 768, 1024, 1152, 1280 and 1300; clear at 1320 and 1340 (the grid's edge computes to 1,308) and
-      // beside the index (from 1,350px free); and clear with the pane open at 1440 (the column moves right, the drawer covers the bar).
-      // UXLAB #35 (owner, 2026-12-04): the legend moved to the bottom RIGHT, so "under the grid" is read against the grid's own two
-      // edges. The lane below still runs to the screen's right edge for the share cue's reserve (the cue stands in that corner).
-      const bar = rect(a.wrapRef.current.querySelector(".ng-winbar")), lane = { left: free.center - grid / 2, right: W };
-      this.barUnder = !!bar && bar.left < free.center + grid / 2 && bar.right > lane.left;
+      // WINBAR1 (owner, 2026-11-11: "the win-lose bar shouldn't show for such screens") put the bar away there and the reserve stopped
+      // counting it, so the column runs to the bottom edge; the 8px dock went with it. WINBAR3 (owner, 2026-12-22) retired the bar, and
+      // with it `barUnder`, this layout's measure of where the bar fell. The lane runs to the screen's right edge for the share cue's
+      // reserve (the cue stands in that corner).
+      const lane = { left: free.center - grid / 2, right: W };
       // With the shelf retired (U114 a) nothing else reserves the bottom: the article runs to the fold (owner, 2026-11-09).
       const end = H - (chrome?.bottomReserve ?? a._readerReserve(lane));
       for (const [key, value] of Object.entries({ left: 0, top, width: W, height: Math.max(80, end - top) })) style(root, key, value);
@@ -1809,8 +1803,8 @@ class Reader {
         // (`[data-map-foot]`: the map's own controls in a corner join by carrying the attribute, and call `_reader.layout()` when they
         // show, hide or move). TOCR1 (2026-12-17): on the RIGHT it keeps that top ("the same top"): the drawer button and search are
         // read wherever the index stands, when painted (the drawer, open, hides both, and the band then starts at the reader's own
-        // top, as it did on the left beside the open drawer). Its foot is the right corner's control: the legend (`.ng-legend`: the
-        // win bar, and its key's place, its box kept whether either shows or not), which steps up over a share cue (updateUiShift,
+        // top, as it did on the left beside the open drawer). Its foot is the right corner's control: the legend (`.ng-legend`: its
+        // key's place, its box kept whether the key shows or not; WINBAR3 took the win bar from under it), which steps up over a share cue (updateUiShift,
         // its one writer, which asks for this layout through `_layoutLandHorizontal` before it steps the legend; the layout runs on
         // the next animation frame, so it reads the step: an explicit call after the step changed nothing, TOCR1's mutant M5).
         // Only a foot control that is painted and stands over the index's x-range counts (the bottom-left player no longer does);

@@ -67,8 +67,10 @@ test('triangle defender sees escape actions and can preview the opponent finish 
   await expect(own.locator('[data-choice-action="finish"]')).toHaveCount(0)
   await expect(page.locator('[data-choice-group="opponent"] [data-choice-action="finish"]')).toHaveCount(1)
   const finish=page.locator('[data-choice-group="opponent"] [data-choice-action="finish"]')
-  await expect.poll(()=>page.locator('[data-legend-win]').getAttribute('data-win-chance'),{timeout:45_000}).toMatch(/%$/)
-  const vs=await page.locator('[data-legend-win]').getAttribute('data-win-chance')
+  // the state's own Win % (`currentWinView`, the film's seat row's; read off the Win/Lose bar's label until WINBAR3 retired it)
+  const stateWin=()=>page.evaluate(()=>String((window as any).__neural.currentWinView().text))
+  await expect.poll(stateWin,{timeout:45_000}).toMatch(/%$/)
+  const vs=await stateWin()
   // STALE SPEC (v1.230.0, feat/video-cards, U8; red on that branch's own build, H132): a threat card labels its number
   // by its action ("Escape %", "Submit %") and its Win value is digits, the sentence and the % in its title.
   await expect(finish.locator('[data-threat-win]')).toHaveText(vs!.replace(/%$/,''))

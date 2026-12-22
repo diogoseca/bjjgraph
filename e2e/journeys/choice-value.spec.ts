@@ -271,7 +271,8 @@ test('a re-solve after an answer keeps each card\'s last Win chance, dimmed, and
   await expect.poll(() => wins(page)).toContain('65')
   const sorted = await names(page), shown = await wins(page)
   expect(shown.every(v => /^\d+$/.test(v)), 'the first values are on every card').toBe(true)
-  await expect(page.locator('[data-legend-win]')).toHaveAttribute('data-win-chance', /%/)
+  // the state's own Win % (`currentWinView`, the film's seat row's; the Win/Lose bar's label printed it until WINBAR3)
+  await expect.poll(() => page.evaluate(() => String((window as any).__neural.currentWinView().text))).toMatch(/%/)
   await page.keyboard.press('ABC'[question!.correct])
   await j.expectBeat('mc_correct')
   await expect.poll(() => page.evaluate(() => (window as any).__neural._choiceFixture.pending.length)).toBe(2)
@@ -286,9 +287,9 @@ test('a re-solve after an answer keeps each card\'s last Win chance, dimmed, and
   const cue = await stale.first().evaluate(el => ({ after: getComputedStyle(el, '::after').content, aria: el.getAttribute('aria-label'), text: el.textContent }))
   expect(cue.after, 'a stale number trails an ellipsis ("52%…")').toBe('"\u2026"')
   expect(cue.aria, 'a stale number is announced as updating').toBe(`Win ${cue.text}%, updating`)
-  // a stale number is not current: no suggestion, no number on the legend, no card moved
+  // a stale number is not current: no suggestion, no state's Win % (it was the legend's number until WINBAR3), no card moved
   await expect(page.locator('[data-choice-group="you"] [data-choice-recommended]').filter({ hasText: /\S/ })).toHaveCount(0)
-  expect(await page.locator('[data-legend-win]').getAttribute('data-win-chance'), 'a stale number is not current (legend)').toBeNull()
+  expect(await page.evaluate(() => String((window as any).__neural.currentWinView().text)), 'a stale number is not current (the state\'s Win %)').toBe('—')
   expect(await names(page)).toEqual(sorted)
   // the new values land undimmed; the hand already sorted once, so a new best does not move a card
   const n = shown.length

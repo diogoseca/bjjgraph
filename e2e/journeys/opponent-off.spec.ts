@@ -8,8 +8,8 @@ import { journey } from "../dsl";
  * It used to be a weaker opponent (skill 0: moves still missed and the opponent's turn ran after every miss). With the stored value
  * `difficulty` "off" (the same key and value, nothing migrated), a roll is a study (`_studyRoll`, app.src.jsx):
  *  1. every move the player picks lands at its own success destination, with no dice, and the opponent never takes a turn;
- *     there is no move budget; no Win % anywhere (card, status line, win bar) and no threats row; nothing in Last rolls and
- *     no challenge progress from the roll, while the hand read still counts;
+ *     there is no move budget; no Win % anywhere (card, status line, the state's own; the win bar is retired, WINBAR3) and no
+ *     threats row; nothing in Last rolls and no challenge progress from the roll, while the hand read still counts;
  *  2. a finish lands, its card stays, the banner says "You finish with X", and the roll ends quietly: no verdict, no
  *     countdown, no restart, one New roll press in the hand's place (a fold claim at 390x631, by touch);
  *  3. a roll staged from the map is a study too (rollFromPosition's latch);
@@ -33,12 +33,14 @@ import { journey } from "../dsl";
  *     move writes one row. MUTANTS `_studyLand` calling `_noteFlow(act, true)`, and a study routed through `resolve(opt, true)` ->
  *     both "the ledger is as it was" red. A move is read from a position: `_noteFlow` skips other seats, so the first form of this
  *     test (a submission's entry and finish) let the first mutant SURVIVE;
- *  8. at the moment the Off test reads the win bar away, Normal shows it, and it gets the state's Win % (1440). MUTANTS the bar away
- *     in every mode (legend writer) -> "the win bar is not away" red; Normal's Win % never painted (`_paintWinThermometer` returning
- *     for a roll) -> "the bar gets the state's Win %" red. NOT NEW COVERAGE for Normal: the first mutant is also red in
- *     sidebar.spec.ts ("on a phone, a left swipe closes the drawer") and land-layers.spec.ts ("... strands nobody"), the second in
- *     choice-value.spec.ts; what this adds is the control for test 2's "the win bar is away". At 390x631 Normal has the bar away at
- *     that moment too (WINBAR1, the phone's column), so test 2's "away" at 390 cannot tell a study from a roll: recorded, unchanged.
+ *  8. at the moment the Off test reads no Win % anywhere, Normal's cards carry theirs and the state gets its own (1440 and 390). Until
+ *     WINBAR3 (v1.415.0) this read the win bar away in Off and shown in Normal; the bar is retired, so test 2 reads the state's own
+ *     Win % blank ("—", `currentWinView`, what the film's seat row prints) and this control reads it worked out. MUTANTS (v1.415.0):
+ *     a study that publishes the state's Win % -> test 2's "the state's own Win % is blank" red; Normal's state never published
+ *     (`_publishWinView` returning for a roll) -> "the state gets its Win %" red (both run on v1.415.0 at 1440, winbar3-off-view-published
+ *     and winbar3-normal-view-unpublished, each killed at its claim). REMOVED with the bar: test 2's "the win bar is
+ *     away", this control's "the win bar is not away" and "and it shows, unless its own 3 s faded it", and the two mutants that
+ *     killed them (the bar away in every mode; `_paintWinThermometer` returning). "There is no bar" in Off is winbar-retired.spec.ts's.
  * The drawer's roll count (a closed study is never counted) is tests/study_uncounted.test.mjs's test 4, a unit.
  * NOT PINNED, a finding (reports/escapekey.md, OFF5): a study can earn the coin Tap and Carry On after a lost Normal roll (the
  * engine pays it on the next `roll_staged`, a beat a study counts). No test pins that fault; the fix is the owner's call.
@@ -140,7 +142,7 @@ for (const [w, h, touch] of [[1440, 900, false], [390, 631, true]] as [number, n
       await j.land("Mount Top");
       const s0 = await W(page)(() => { const a = (window as any).__neural; return { study: a._studyRoll, ai: a.aiSkill }; });
       expect(s0, "the stored 'off' plays the new Off: a study, with no opponent skill").toEqual({ study: true, ai: 0 });
-      // the hand: its move % and no Win % anywhere, no threats row, the value line empty, the win bar away
+      // the hand: its move % and no Win % anywhere (no card's, not the state's own), no threats row, the value line empty
       await expect(page.locator('[data-choice-group="you"] [data-tech]').first(), "a hand is dealt").toBeVisible();
       await expect(page.locator('[data-choice-group="opponent"]'), "no threats row").toHaveCount(0);
       await expect(page.locator("[data-choice-win]"), "no Win % on any card").toHaveCount(0);
@@ -151,7 +153,7 @@ for (const [w, h, touch] of [[1440, 900, false], [390, 631, true]] as [number, n
       expect(odds.filter((t) => !/^(\d+|<1|>99)$/.test(t)), "every card keeps its own %").toEqual([]);
       await expect(page.locator("[data-choice-value-status]"), "the value line says nothing").toHaveText("");
       await j.advance(200);
-      await expect(page.locator(".ng-winbar"), "the win bar is away").toHaveAttribute("data-away", "");
+      expect(await W(page)(() => String((window as any).__neural.currentWinView().text)), "the state's own Win % is blank (what the film's seat row prints)").toBe("—");
       // FOLD (390x631): the first card's move % is on screen, under the fold line. READ BY A RETRYING POLL (PR #532, 15 Dec 2026):
       // `paintChoiceValues` rewrites each card's stats by innerHTML (app.src.jsx), so the `.ngodds` label is a new node at every
       // paint, with the same text, and a one-shot `boundingBox()` that resolved the old node measured a detached one: null, and
@@ -290,29 +292,25 @@ for (const [w, h, touch] of [[1440, 900, false], [390, 631, true]] as [number, n
     });
   });
 
-// OFF5 rule 3 (app.src.jsx, the legend's writer: `bar.toggleAttribute("data-away", !!this._studyRoll || !alone && ...)`, and
-// `_paintWinThermometer`, which names the bar's Win %). The Off test above reads the bar away at this moment (land, then 200 ms); here
-// Normal, at the same moment, has it shown, so that "away" is the study's, and Normal's bar gets the state's Win %. 1440 only: at
-// 390x631 Normal has the bar away at that moment too (WINBAR1: under the phone's column), so the Off test's "away" there cannot tell
-// a study from a roll. Recorded, not changed: that phone assertion is not evidence of the latch.
-test("OFF5: Normal control: at the moment Off has the win bar away, Normal shows it, and it gets the state's Win %", async ({ page }) => {
-  await page.setViewportSize({ width: 1440, height: 900 });
-  const j = journey(page);
-  await j.boot("/");
-  await j.land("Mount Top");
-  expect(await W(page)(() => (window as any).__neural._studyRoll), "premise: a Normal roll").toBe(false);
-  await j.advance(200);
-  const bar = page.locator(".ng-winbar");
-  expect(await bar.getAttribute("data-away"), "the win bar is not away").toBeNull();
-  // WINFADE (owner, 2026-12-15; winbar-fade.spec.ts): beside the page the bar fades 3 s after its own last value or its coming into
-  // view, and `j.land` pumps past them, so it is read as shown unless that count faded it (the decision, then the computed
-  // visibility past the fade's 0.3 s). What this control is about is unchanged: at this moment Normal's bar is not AWAY.
-  const faded = (await bar.getAttribute("data-faded")) != null;
-  await page.waitForTimeout(400);
-  expect(await bar.evaluate((b) => getComputedStyle(b).visibility), `and it shows, unless its own 3 s faded it (faded: ${faded})`).toBe(faded ? "hidden" : "visible");
-  await expect.poll(async () => { await j.advance(500); return page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance"); },
-    { message: "the bar gets the state's Win %", timeout: 30000 }).toMatch(/%/);
-});
+// OFF5 rule 3: the Off test above reads no Win % anywhere at this moment (land, then 200 ms); here Normal, at the same moment and
+// the same sizes, has a Win % on every own card and the state's own worked out (`_publishWinView`, `currentWinView`), so that
+// blank is the study's. (Until WINBAR3 this control read the win bar shown where Off had it away, at 1440 only: at 390x631 WINBAR1
+// had Normal's bar away too, under the phone's column.)
+for (const [w, h] of [[1440, 900], [390, 631]] as [number, number][]) {
+  test(`OFF5: Normal control: at the moment Off shows no Win %, Normal's cards carry theirs and the state gets its own (${w}x${h})`, async ({ page }) => {
+    await page.setViewportSize({ width: w, height: h });
+    const j = journey(page);
+    await j.boot("/");
+    await j.land("Mount Top");
+    expect(await W(page)(() => (window as any).__neural._studyRoll), "premise: a Normal roll").toBe(false);
+    await j.advance(200);
+    const read = () => W(page)(() => ({ wins: [...document.querySelectorAll('[data-choice-group="you"] [data-tech]')].map((c) => (c.querySelector("[data-choice-win]")?.textContent || "").trim()),
+      view: String((window as any).__neural.currentWinView().text) }));
+    await expect.poll(async () => { await j.advance(500); const r = await read(); return r.wins.length > 3 && r.wins.every((x) => /^\d+$/.test(x)); },
+      { message: "Normal's cards carry their Win %", timeout: 30000 }).toBe(true);
+    await expect.poll(async () => { await j.advance(100); return (await read()).view; }, { message: "the state gets its Win %", timeout: 30000 }).toMatch(/^\d+%$/);
+  });
+}
 
 // OFF5 rule 1's control: the same seat and the same rigged escape in Normal tap out, so the rig bites.
 test("OFF5: Normal control: in a defender's seat staged from the map, the rigged escape taps out", async ({ page }) => {

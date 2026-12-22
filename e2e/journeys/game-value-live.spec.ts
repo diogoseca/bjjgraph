@@ -68,14 +68,14 @@ for (const width of [1440, 390]) {
     expect(displayed.length).toBe(receipt.ids.length)
     expect(displayed.every(value => value !== '—' && !/%/.test(value))).toBe(true)
     await expect(own.locator('.ng-choice-stat:last-child > span')).toHaveText(displayed.map(() => 'Win %'))
-    // V(s) ON THE LEGEND (owner, 2026-09-29): the Win/Lose label prints this decision's own win
-    // chance, and the suggested card (the root's selected action) prints the same number. Both read
-    // off the DOM the player sees. Mutant, recorded 2026-09-29: looking the label up inside the
-    // legend key (`legendRef`, which does not contain it) turns this red: the label never gets its
-    // `data-win-chance`.
-    const legend = await page.locator('[data-legend-win]').getAttribute('data-win-chance')
-    expect(legend, 'the legend prints V(s)').toMatch(/%/)
-    await expect(page.locator('[data-legend-win]')).toHaveText('Win ' + legend)
+    // V(s), THE STATE'S OWN WIN % (owner, 2026-09-29): the app publishes this decision's own win chance once
+    // (`_publishWinView`; `currentWinView`, which the film's seat row prints), and the suggested card (the
+    // root's selected action) prints the same number on the DOM the player sees. Until WINBAR3 (v1.415.0,
+    // the owner: "Retire the bar entirely ... The Win % on each move card stays") the number was read off
+    // the Win/Lose bar's label; the bar is retired, and with it the mutant recorded 2026-09-29 (the label
+    // looked up inside the legend key, `legendRef`, so it never got its `data-win-chance`).
+    const legend = await page.evaluate(() => String((window as any).__neural.currentWinView().text))
+    expect(legend, 'the state\'s own Win % is V(s), worked out').toMatch(/^\d+%$/)
     const suggested = await own.locator('[data-tech]').evaluateAll(cards => cards
       .filter(card => (card.querySelector('[data-choice-recommended]')?.textContent || '') !== '')
       .map(card => card.querySelector('[data-choice-win]')?.textContent))

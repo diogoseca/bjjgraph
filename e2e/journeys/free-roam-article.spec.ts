@@ -20,7 +20,9 @@ import { journey } from "../dsl"
  *  2. The map's key follows its rule (`_mapAlone`): with nothing of a node on screen, free roam is the map alone, so it shows.
  *     CLAIM CHANGED (UXLAB #9/#35, owner 2026-12-04): the key shows only its first 3 s of the visit, then is gone for good
  *     (legend-search.spec.ts), so free roam, seconds into the visit, has it hidden: the map alone no longer brings it back. The
- *     win bar stays (PR #513's M3: information, not legend), and the map alone keeps it (WINBAR1's other half).
+ *     win bar stayed (PR #513's M3), and the map alone kept it (WINBAR1's other half), until WINBAR3 (v1.415.0) retired the bar:
+ *     that line is REPLACED by the key's own, its 3 s taken again in free roam (map-sleeps.spec.ts's rail): it shows, because
+ *     free roam is the map alone (`_mapAlone` reads the hidden article's visibility, not its kept box).
  *  3. Landing again brings them back. On the node free roam left: the same article, not rendered again, and not sent back to its
  *     top; at 1440 the index too. Entering free roam itself moves nothing: the reader's scroll is the same before and after.
  *  4. An article opened on purpose from free roam shows: a Principle's row in the drawer.
@@ -146,8 +148,16 @@ async function roamed(page: Page, j: ReturnType<typeof journey>, touch: boolean,
   expect((await key())[0], `free roam is the map alone, and the key is gone (${how})`).toBe(true)
   await expect.poll(async () => (await key())[1], { message: `the key's fade ends hidden (${how})`, timeout: 3000 }).toBe("hidden")
   for (let i = 0; i < 3; i++) { await frame(j); expect(await key(), `free roam is the map alone, and the key stays gone (${how})`).toEqual([true, "hidden"]) }
-  // PR #513's M3: the win bar is not the key; the map alone keeps it (WINBAR1's other half, U137 a)
-  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility), `free roam is the map alone, and the win bar shows (${how})`).toBe("visible")
+  // WINBAR3 (v1.415.0) retired the win bar this read here ("free roam is the map alone, and the win bar shows"), the one claim
+  // that saw `_mapAlone` past the key's 3 s. The key is its one reader now, so its 3 s are taken again (map-sleeps.spec.ts's rail:
+  // `_legendAt` reset, its attribute lifted), one frame drawn, and the key must not be put away: free roam is the map alone. Then
+  // its 3 s are spent again, so the next way in reads it gone as before.
+  await page.evaluate(() => { const a = (window as W).__neural; a._legendAt = 0; a.legendRef.current.removeAttribute("data-gone") })
+  await frame(j)
+  const again = await page.evaluate(() => { const k = (window as W).__neural.legendRef.current; return { gone: k.hasAttribute("data-gone"), away: k.hasAttribute("data-away") } })
+  await page.evaluate(() => { const a = (window as W).__neural; a._legendAt = a.now - 10 })
+  await frame(j)
+  expect(again, `free roam is the map alone, and the key shows once its 3 s are taken again (${how})`).toEqual({ gone: false, away: false })
 }
 
 for (const [width, height, touch] of [[390, 844, false], [390, 844, true], [1440, 900, false], [1440, 900, true]] as [number, number, boolean][]) {
@@ -322,6 +332,8 @@ test.describe("1074x796, by mouse, a landing's queued article", () => {
 })
 
 // Red-proof: tests/artifacts/free_roam_mutants.mjs, each control against a green baseline of the same spec and grep, killed only
-// at its named claim (receipts in the PR and docs/Changelog-Archive.md).
+// at its named claim (receipts in the PR and docs/Changelog-Archive.md). WINBAR3 (v1.415.0): key-reads-boxes-only, killed through
+// "free roam is the map alone, and the win bar shows" until the bar went, is retargeted and killed at "free roam is the map alone,
+// and the key shows once its 3 s are taken again".
 // UNGUARDED: the backstop's lift in `_readerHold` (a landing that publishes is never hidden). Only a landing that asks the reader
 // for no article after free roam reaches it, and every way back today asks first, so no journey here can tell it is gone.

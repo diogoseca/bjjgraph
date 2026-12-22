@@ -107,54 +107,6 @@ export const recipes: Record<string, Recipe> = {
       if (t > 2.2) throw new Error(`the key's 3 s are nearly over already (${t.toFixed(2)} s)`)
     },
   },
-  // legend-search.spec.ts / winbar-fold.spec.ts: a landing, then the bar's number worked out. At 390 the bar falls under the
-  // reader's column and is away there (WINBAR1), and the map alone has it back: a press on bare map closes the page (U137 a).
-  "win-bar": {
-    via: "presses",
-    run: async (c) => {
-      const j = await boot(c, "/")
-      await j.land("Mount Top")
-      await dismissRewards(c)
-      await expect.poll(async () => { await j.advance(50); return c.page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance") },
-        { timeout: 60_000, message: "the bar's number is worked out" }).toMatch(/\d/)
-      if (c.touch) {
-        // At 390 a live decision always has the reader's column on screen, and the bar falls under it (WINBAR1, winbar-fold.spec.ts).
-        // The map alone (a press on bare map, U137 a) brings the bar back, but that press closes the page and the decision with it,
-        // so the bar there carries the dimmed marker and "Win" with no number (`_paintWinThermometer`: no snapshot). Both are read.
-        const bar = () => c.page.evaluate(() => { const b = document.querySelector(".ng-winbar") as HTMLElement, l = b.querySelector("[data-legend-win]")
-          return { away: b.hasAttribute("data-away"), visibility: getComputedStyle(b).visibility, label: (l?.textContent || "").trim(), alone: (window as any).__neural._mapAlone() } })
-        await j.advance(50)
-        const live = await bar()
-        await j.advance(600)
-        const p = await bareMap(c.page)
-        if (!p) throw new Error("no point of bare map to close the page with")
-        await pressAt(c, p)
-        await j.readerLayoutSettled().catch(() => {})
-        let roam = await bar()
-        for (let i = 0; i < 20 && !(roam.alone && roam.visibility === "visible"); i++) { await j.advance(100); roam = await bar() }
-        if (live.away && !/\d/.test(roam.label)) unreachable(`at 390x631 the live decision's bar is away under the reader's column (${JSON.stringify(live)}); `
-          + `on the map alone it is back but the decision is closed with the page, so it reads "${roam.label}" with no number (${JSON.stringify(roam)})`)
-      }
-      // WINFADE (owner, 2026-12-15; winbar-fade.spec.ts): beside the page the bar shows for 3 s after its value (or its coming into
-      // view), then fades. A bar the landing's pumps already faded comes back with the next decision's number: one move to another
-      // position, every draw that could end the exchange early rigged (CLAUDE.md 6.3); the shot is then taken inside its 3 s.
-      if (!c.touch && await c.page.evaluate(() => document.querySelector(".ng-winbar")!.hasAttribute("data-faded"))) {
-        await j.rig("resolve", [0]); await j.rig("outcome", Array(32).fill(0)); await j.rig("opp-finish", [0.99])
-        const was = await c.page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance")
-        const move = await c.page.evaluate(() => {
-          const a = (window as W).__neural, dealt = (a.optionIdxs || []).map((i: number) => a.nodes[i].t)
-          return ["Mount to Knee on Belly", "Mount to 3-4 Mount", "Mount to S-Mount"].find(t => dealt.includes(t)) ?? null
-        })
-        if (!move) throw new Error("no move to another position in the hand")
-        await j.pick(move); await j.nextHand(30000)
-        await expect.poll(async () => { await j.advance(50); return c.page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance") },
-          { timeout: 60_000, message: "the next decision's number is worked out" }).not.toBe(was)
-        await dismissRewards(c)
-      }
-      await expect.poll(async () => { await j.advance(50); return c.page.evaluate(() => { const b = document.querySelector(".ng-winbar") as HTMLElement; return !b.hasAttribute("data-away") && getComputedStyle(b).visibility === "visible" && /\d/.test(b.querySelector("[data-legend-win]")?.getAttribute("data-win-chance") || "") }) },
-        { timeout: 30_000, message: "the bar shows, with its number" }).toBe(true)
-    },
-  },
   // Always on the map. due-count-retired.spec.ts's seed lights the drawer's gold dot: an owed row in a real deck stays counted until
   // the drawer has read the deck, and today's goal is not met. The deck key and the day are read on a first boot, as that spec does.
   "top-left-buttons": {
