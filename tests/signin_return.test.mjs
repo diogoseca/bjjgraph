@@ -352,3 +352,26 @@ for (const [later, go] of Object.entries(LATER)) test("22. " + later + " before 
   assert.ok(seen.account.__ngDestroyed && t.get() !== seen.account, "premise: that instance is gone, a later boot is a new one");
   assert.deepEqual([t.address(), t.opened, t.completed()], ["/", [], 1], "the later boot opens nothing");
 });
+
+test("23. once in the same instance too: the page opened, the player back at the front door without a remount, the tab's return (a second SIGNED_IN) opens nothing", async () => {
+  const t = await back("/Positions/Mount/Top");
+  assert.deepEqual([t.address(), t.opened.length], ["/Positions/Mount/Top", 1], "premise: the page opened");
+  const was = t.get();
+  await t.inTab(async () => { globalThis.history.pushState({}, "", "/"); t.listeners.at(-1)("SIGNED_IN", PLAYER); was._openReturn(); });
+  assert.ok(t.get() === was, "premise: the same instance");
+  assert.deepEqual([t.address(), t.opened.length, t.completed()], ["/", 1, 1]);
+});
+
+test("24. the instance that takes the note is itself held (so none is live), its graph not yet in: the page is dropped, and its own boot opens nothing", async () => {
+  const p = await pressed("/Positions/Mount/Top"), t = tab("/", { mem: p.mem });
+  await t.inTab(async () => {
+    await t.boot(); const a = t.get(); await a._initAuth();   // a guest tab born after the press, listening
+    a._progressHeld = true;                                      // as the host's own hold does (`invalidate`)
+    t.setIdentity(PLAYER); t.listeners.at(-1)("SIGNED_IN", PLAYER);
+    for (let i = 0; i < 4; i++) await new Promise((r) => setImmediate(r));
+    assert.ok(t.get() === a && !a.__ngDestroyed, "premise: no switch while held; this instance took the note");
+    assert.equal(t.completed(), 1, "premise: counted");
+    t.graph();
+  });
+  assert.deepEqual([t.address(), t.opened], ["/", []]);
+});
