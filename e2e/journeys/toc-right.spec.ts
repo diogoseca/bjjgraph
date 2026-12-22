@@ -5,8 +5,8 @@ import { journey } from "../dsl"
  * TOCR1 (owner, 2026-12-17: "move the toc right pls"). The article's contents list (`.ng-reader-toc`, the reader's index) stood in
  * the grid's LEFT margin, 24px inside the free area, its top 12px under the drawer button and search (U9 b, UXLAB #88). It now stands
  * in the RIGHT margin, 24px inside the window's right edge, with the same top, width, rows, eyes, fade and scrolling. The grid keeps
- * its two equal margins, so nothing else on the page moves. Its foot on the right is the legend (the win bar and its key's place,
- * `.ng-legend[data-map-foot]`); the reward notice, which stood over the list's heading in the top right corner for its 4.8 s, steps
+ * its two equal margins, so nothing else on the page moves. Its foot on the right is the legend (its key's place, and the win bar's
+ * until WINBAR3 retired the bar: `.ng-legend[data-map-foot]`); the reward notice, which stood over the list's heading in the top right corner for its 4.8 s, steps
  * left of it while it shows (`--toc-clear`). Where the margin is narrower than the list (under 1,350px of free width, or 500px of
  * height) the list stays hidden, as it did on the left: at 1280x720 and 1024x768, and at 1440x900 with the drawer open.
  *

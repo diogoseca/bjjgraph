@@ -4,19 +4,19 @@
  "shotBundle": "c80b046c3391a0dd",
  "shotAt": "2026-12-14T05:37:39.258Z",
  "counts": {
-  "surfaces": 263,
-  "captured": 256,
+  "surfaces": 262,
+  "captured": 255,
   "notCaptured": 7,
-  "shots": 526,
-  "shotsCaptured": 503,
-  "shotsNotCaptured": 23,
+  "shots": 524,
+  "shotsCaptured": 502,
+  "shotsNotCaptured": 22,
   "noJourney": 56,
   "notJudged": 28,
   "noRoute": 74,
   "specsRead": 345
  },
  "budgetBytes": 12000000,
- "bytes": 9562306,
+ "bytes": 9534620,
  "rows": [
   {
    "id": "layer-dock",
@@ -89,41 +89,6 @@
      "h": 600,
      "bytes": 35474,
      "via": "url"
-    }
-   }
-  },
-  {
-   "id": "win-bar",
-   "area": "The map",
-   "name": "Win/Lose bar bottom-right with a white marker and \"Win N%\"",
-   "reach": "Any roll after values land.",
-   "needs": "a live roll, not a study roll",
-   "drawnBy": "neural/src/app.src.jsx:_paintWinThermometer",
-   "route": "visible",
-   "routeNote": "",
-   "viewport": "both",
-   "notes": "away under the reader's column (WINBAR1) and in a study roll",
-   "journey": {
-    "reached": true,
-    "by": [
-     "e2e/journeys/article-grid.spec.ts",
-     "e2e/journeys/card-click-contract.spec.ts",
-     "e2e/journeys/choice-row-centre.spec.ts",
-     "e2e/journeys/choice-row-ends.spec.ts",
-     "e2e/journeys/choice-value.spec.ts"
-    ],
-    "count": 19
-   },
-   "shots": {
-    "phone": {
-     "notCaptured": "unreachable: at 390x631 the live decision's bar is away under the reader's column ({\"away\":true,\"visibility\":\"hidden\",\"label\":\"Win 90%\",\"alone\":false}); on the map alone it is back but the decision is closed with the page, so it reads \"Win\" with no number ({\"away\":false,\"visibility\":\"visible\",\"label\":\"Win\",\"alone\":true})"
-    },
-    "desktop": {
-     "file": "shots/win-bar.desktop.webp",
-     "w": 960,
-     "h": 600,
-     "bytes": 27686,
-     "via": "presses"
     }
    }
   },

@@ -307,9 +307,10 @@ const controls = [
   ['deck-end-arrow-hidden', 'deck-boundary.spec.ts', 'past either end',
     [['a.hidden=l.hidden=!!this._landAsk,', 'a.hidden=!!this._landAsk||this._landPage===0,l.hidden=!!this._landAsk||this._landPage===i-1,']],
     'a press where Previous stands on the first card keeps the question card and the film'],
-  // v1.253.0: the film's seat row prints the win bar's own number.
+  // v1.253.0: the film's seat row prints the win bar's own number. WINBAR3 (v1.415.0) retired the bar: the claim is now the
+  // suggested card's Win % (the other print of the same V(s)); same mutation, its target unmoved.
   ['seat-win-unwired', 'state-win.spec.ts', 'seat row prints',
-    [['currentWinView(){return this._winView||', 'currentWinView(){return null||']], 'the seat row agrees with the win bar'],
+    [['currentWinView(){return this._winView||', 'currentWinView(){return null||']], "the seat row prints the suggested card's Win %"],
   // BGCLOSE (v1.294.0) RETIRED land-away-unrestored with its subject (v1.253.0, #354's review, finding 1: a landing the background
   // tap took away comes back from its index row): one press on the map closes the whole page; restoreLanding is gone.
   // v1.253.0 (U114 a): with the shelf retired, nothing reserves the bottom where no chrome falls under the grid.
@@ -330,52 +331,79 @@ const controls = [
     [['this._landEl,this._landFilmEl,(e=this._reader)==null?void 0:e.articleEl]', 'this._landEl,this._landFilmEl,(e=this._reader)==null?void 0:null]']],
     'an article on screen is a node revealed: the key stays away on a page'],
   ['key-never-away', 'legend-search.spec.ts', 'on a node.s page the key is away',
-    [['n.toggleAttribute("data-away",!o)', 'n.toggleAttribute("data-away",!1)']], 'a node revealed: the key is away'],
+    [['n.toggleAttribute("data-away",!r)', 'n.toggleAttribute("data-away",!1)']], 'a node revealed: the key is away'],
   ['key-never-shown', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
-    [['n.toggleAttribute("data-away",!o)', 'n.toggleAttribute("data-away",!0)']], 'it shows on arrival, the key on the map alone'],
+    [['n.toggleAttribute("data-away",!r)', 'n.toggleAttribute("data-away",!0)']], 'it shows on arrival, the key on the map alone'],
   // RETIRED by PR #513's L2: key-away-sticks ("the key comes back when the map is alone again"). Since UXLAB #35 the key is gone for
   // the visit past its 3 s, so free roam no longer brings it back, and inside its 3 s no journey leaves the map alone and returns.
   ['key-away-css-lost', 'legend-search.spec.ts', 'on a node.s page the key is away', [], 'a node revealed: the key is away',
     [['.ng-legendkey[data-away]{opacity:0!important;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s!important}', '']]],
-  // UXLAB #9/#35 (v1.395.0) and PR #513's M3: the KEY goes after its 3 s, for the visit (`data-gone`); the win bar keeps WINBAR1's and
-  // OFF1's rules; the legend stands at the bottom right, 12px left of a share cue in that corner.
+  // UXLAB #9/#35 (v1.395.0) and PR #513's M3: the KEY goes after its 3 s, for the visit (`data-gone`); the win bar kept WINBAR1's and
+  // OFF1's rules until WINBAR3 retired it; the legend stands at the bottom right, above a share cue in that corner. WINBAR3 (v1.415.0)
+  // rewrote the legend's writer without the bar, and the minifier renamed its locals (the alone l/o -> r, gone l -> a, the cue
+  // a -> o): key-never-away, key-never-shown, key-gone-never-set, key-gone-cleared-in-roam, legend-right-lost and legend-cue-unread
+  // retargeted on the v1.415.0 bundle, the same mutations.
   ['key-gone-never-set', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
-    [['n.toggleAttribute("data-gone",l)', 'n.toggleAttribute("data-gone",!1)']], 'past 3 s the key is hidden'],
+    [['n.toggleAttribute("data-gone",a)', 'n.toggleAttribute("data-gone",!1)']], 'past 3 s the key is hidden'],
   ['key-gone-css-lost', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse', [], 'past 3 s the key is hidden',
     [['.ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important}', '']]],
   ['key-gone-cleared-in-roam', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
-    [['n.toggleAttribute("data-gone",l)', 'n.toggleAttribute("data-gone",l&&!this._roam)']], 'the map alone does not bring the key back'],
+    [['n.toggleAttribute("data-gone",a)', 'n.toggleAttribute("data-gone",a&&!this._roam)']], 'the map alone does not bring the key back'],
   ['legend-right-lost', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
-    [['this.H-a.top+12:30)+"px"', 'this.H-a.top+12:0)+"px"']], 'the legend stands 38px from the right, 30px from the bottom'],
+    [['this.H-o.top+12:30)+"px"', 'this.H-o.top+12:0)+"px"']], 'the legend stands 38px from the right, 30px from the bottom'],
   ['key-align-lost', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
     [['class="ng-legendkey" style="display:flex;flex-direction:column;align-items:flex-end;', 'class="ng-legendkey" style="display:flex;flex-direction:column;']],
     'right-aligned'],
   ['legend-cue-unread', 'legend-search.spec.ts', 'a shared link, 1440x900',
-    [['(a.height?this.H-a.top+12:30)', '(30)']], 'the legend stands 12px above the share cue, clear of it'],
-  // PR #513's M3: the win bar hidden with the key, after its 3 s (the first cut's whole-box `data-away`), in each spec that pins it.
-  // WINFADE (v1.401.5) RETARGETED the eight win-bar rows on this line (these three, bar-never-away, bar-away-sticks, winbar-under-shown,
-  // winbar-away-everywhere, winbar-away-on-map-alone) on its own build: the writer's away became a local (`h`), so the
-  // `toggleAttribute("data-away",!!this._studyRoll||` target moved; and four of them had been stale on dev since v1.399.3 (esbuild
-  // target es2020 keeps `?.`, so their `(p=this._reader)!=null&&p.barUnder` matched nothing). Replayed against green baselines.
-  // WINPRAC (v1.404.2) moved the column's term into `_winbarShown`, the bar's one answer (`let e=t||!this._reader?.barUnder`, its
-  // `t` the map alone): the five rows that mutated it there (bar-never-away, winbar-under-shown, winbar-away-everywhere,
-  // winbar-away-on-map-alone, and its new winprac-roll-* rows) are retargeted to that line, with the same mutations; replayed.
-  ['winbar-hidden-with-key', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
-    [['let h=!!this._studyRoll||', 'let h=l||!!this._studyRoll||']], "past the key's 3 s the win bar stays"],
-  ['winbar-hidden-with-key-fold', 'winbar-fold.spec.ts', 'resize that brings it back',
-    [['let h=!!this._studyRoll||', 'let h=l||!!this._studyRoll||']], "shown at 1440, past the key's 3 s"],
-  ['winbar-hidden-with-key-sidebar', 'sidebar.spec.ts', 'a left swipe closes the drawer',
-    [['let h=!!this._studyRoll||', 'let h=l||!!this._studyRoll||']], 'the Win/Lose bar stays'],
-  // v1.254.0's step-aside ("comes back when there is room") at the bar's place since UXLAB #35, the bottom right: what takes its room
-  // there is the reader's column (WINBAR1's `barUnder`). RETIRED by PR #513's L2 with the code they mutated (the bar's place in the
-  // index's column and its 12px clearance): bar-clearance-lost, bar-never-away-touch.
-  ['bar-never-away', 'legend-search.spec.ts', 'win bar steps aside',
-    [['let e=t||!this._reader?.barUnder;', 'let e=!0;']], 'where the column takes its room, the bar steps aside'],
-  ['bar-away-sticks', 'legend-search.spec.ts', 'win bar steps aside',
-    [['let h=!!this._studyRoll||', 'let h=!!r?.hasAttribute("data-away")||!!this._studyRoll||']],
-    'with room again, the bar comes back'],
-  ['bar-away-css-lost', 'legend-search.spec.ts', 'win bar steps aside', [], 'where the column takes its room, the bar steps aside',
-    [['.ng-winbar[data-away],.ng-winbar[data-faded]{', '.ng-winbar[data-faded]{']]],   // WINFADE: the minifier merges the two identical rules
+    [['(o.height?this.H-o.top+12:30)', '(30)']], 'the legend stands 12px above the share cue, clear of it'],
+  // WINBAR3 (v1.415.0, the owner, 2026-12-22: "Retire the bar entirely: with your rule it would never show a number anyway. The
+  // Win % on each move card stays"): the bar, its away, its fade and its answer (`_winbarShown`) are gone, and so is every target
+  // these rows mutated. RETIRED with their code: winbar-hidden-with-key, winbar-hidden-with-key-fold, winbar-hidden-with-key-sidebar
+  // (PR #513's M3, the bar put away with the key); bar-never-away, bar-away-sticks, bar-away-css-lost (v1.254.0's step-aside);
+  // winbar-under-shown, winbar-reserve-bar-back, winbar-away-everywhere, winbar-away-on-map-alone, winbar-paint-skips-away
+  // (WINBAR1/2); winprac-practice-shown, -drawer-shown, -pill-shown, -article-shown, -look-shown, -roll-moved, -roll-never-under
+  // (WINPRAC). Their claims went with the bar, each named in its spec's header; "there is no bar" is winbar-retired.spec.ts's, in
+  // every state they covered, and the rows below put the bar back and take the Win % off the cards.
+  // The bar's element back in the template (unstyled: a box with "Win" and "Lose" beside the key), red at the state's first read.
+  ['winbar3-bar-back', 'winbar-retired.spec.ts', 'a roll, a number due.*\\(1440\\)',
+    [['<div ref="{{ legendRef }}" class="ng-legendkey"', '<div class="ng-winbar" style="display:flex;gap:8px;"><span data-legend-win>Win</span><span>Lose</span></div><div ref="{{ legendRef }}" class="ng-legendkey"']],
+    'a roll, a number due: there is no win bar'],
+  // The Win % off every own move card (its slot dropped from the card's stats, as an Off study has it).
+  ['winbar3-win-off-cards', 'winbar-retired.spec.ts', 'a roll, a number due.*\\(1440\\)',
+    [['+(this._studyRoll?"":e("Win",t.value,"data-choice-win",t.stale))', '+""']],
+    'a landing: every move card gets its Win %'],
+  // The state's own Win % never published (`_publishWinView` writes null): the film's seat row and `currentWinView` print "—".
+  ['winbar3-view-unpublished', 'winbar-retired.spec.ts', 'a roll, a number due.*\\(1440\\)',
+    [['this._winView={text:r,handId:t.handId}}currentWinView', 'this._winView=null}currentWinView']],
+    "a landing: the state's own Win % (the film's seat row's) is the suggested card's"],
+  // The state's own Win % kept from the first decision (published only while none is held): stale after a move.
+  ['winbar3-view-sticks', 'winbar-retired.spec.ts', 'a move to the next place.*\\(1440\\)',
+    [['this._publishWinView(i?t:null),this._paintCurrentFilmWin()', 'this._winView||this._publishWinView(i?t:null),this._paintCurrentFilmWin()']],
+    "the next decision: the state's own Win % (the film's seat row's) is the suggested card's"],
+  // OFF5 (opponent-off), replacing the two bar rows of its header: a study that publishes a Win % for the state, and Normal's
+  // state never published.
+  ['winbar3-off-view-published', 'opponent-off.spec.ts', 'at 1440x900: Off: every move lands',
+    [['currentWinView(){return this._winView||{text:"\\u2014"', 'currentWinView(){return this._winView||{text:this._studyRoll?"55%":"\\u2014"']],
+    "the state's own Win % is blank"],
+  ['winbar3-normal-view-unpublished', 'opponent-off.spec.ts', 'OFF5: Normal control: at the moment Off shows no Win %.*1440x900',
+    [['_publishWinView(t){let e=t&&t.root', '_publishWinView(t){if(!this._studyRoll){this._winView=null;return}let e=t&&t.root']],
+    'the state gets its Win %'],
+  // esc-leaves-roll's R2, retargeted: `_bareMap` without the line that blanks the left roll's Win % (the bar's line until WINBAR3).
+  ['winbar3-baremap-keeps-view', 'esc-leaves-roll.spec.ts', '1440x900 Esc at your turn, its Win % worked out',
+    [['this.holdChallengeReward?.(),this._publishWinView(null),this._combo=0', 'this.holdChallengeReward?.(),this._combo=0']],
+    "no win bar, and the state's Win % blank"],
+  // WINBAR3: map-sleeps' windows open on `restsFor` (asleep, no deadline of the map's own inside the window, the page's hand
+  // settled) where they waited for the bar's fade (`barRests`); its header's M14, built alone from source on v1.390.0, is a row
+  // here now: every attribute record counts (the filter on records that change nothing gone). Red at the test's FIRST premise, not
+  // at its window (run on v1.415.0): the map it keeps awake never sleeps through the quiet second that premise waits for, on dev's
+  // spec too since that wait opened the test (9 Dec). Its claim is that premise's words; MF, the window's own kill, is a reader row.
+  ['map-sleeps-m14-every-record', 'map-sleeps.spec.ts', 'an article and its index on screen',
+    [['this._mo=new MutationObserver(i=>{i.some(s)&&this.requestFrame("dom")})', 'this._mo=new MutationObserver(i=>{i.length&&this.requestFrame("dom")})']],
+    "premise: the page's hand settles, the map asleep through a quiet second"],
+  // map-sleeps' M10 (no timer for any deadline), killed at `barRests` until WINBAR3 (the bar's fade was a deadline too); re-run
+  // with that wait gone, at the label's own deadline.
+  ['winbar3-m10-no-deadline-timer', 'map-sleeps.spec.ts', "due: the pointer's label goes half a second",
+    [['this._zzTo=setTimeout(', 'this._zzTo=(()=>0)(']], 'the name goes'],
   // v1.254.0: the search icon beside the drawer button: its own press path (§6.1), hidden with the drawer open, one seam with "/".
   ['search-icon-capture', 'legend-search.spec.ts', 'search icon.*1440x900',
     [['querySelectorAll(".ng-logo,.ng-search"))n.addEventListener', 'querySelectorAll(".ng-logo"))n.addEventListener']], 'a press opens the drawer'],
@@ -411,49 +439,11 @@ const controls = [
     [['catch(p){this._signinAbandoned(),a(p&&p.message||"Sign-in failed', 'catch(p){a(p&&p.message||"Sign-in failed']], 'a failed attempt leaves no intent (email)'],
   ['google-failure-keeps-intent', 'signin-intent.spec.ts', 'fails in place leaves no intent',
     [['catch(f){this._signinAbandoned(),a(f&&f.message||"Google sign-in failed.', 'catch(f){a(f&&f.message||"Google sign-in failed.']], 'a failed attempt leaves no intent (Google)'],
-  // WINBAR1 (owner, 2026-11-11: "the win-lose bar shouldn't show for such screens"): where the bar falls under the reader's grid it is
-  // (PR #513's L2 retargeted these five on the fixed build: the minifier had renamed their locals. The merges with dev 5da7a4322 and
-  // e76171105 renamed the reader's local again, f -> p; retargeted on v1.395.0's merged build, 8 Dec 2026, with bar-never-away.)
-  // away, the reserve no longer counts it, and the one painter keeps writing it while away. One control per claim of winbar-fold.spec.ts.
-  ['winbar-under-shown', 'winbar-fold.spec.ts', '574x760',
-    [['let e=t||!this._reader?.barUnder;', 'let e=!0;']], 'the win bar is not visible'],
-  ['winbar-reserve-bar-back', 'winbar-fold.spec.ts', '574x760',
-    [['for(let s of[this.shareCueRef.current]){', 'for(let s of[this.shareCueRef.current,this.wrapRef.current.querySelector(".ng-winbar")]){']], "the column's bottom is the viewport's bottom"],
-  ['winbar-reserve-floor', 'winbar-fold.spec.ts', '390x631',
+  // WINBAR1 (owner, 2026-11-11: "the win-lose bar shouldn't show for such screens"): the reserve no longer counts the bar; its one
+  // surviving row (the bar's 41px back as a floor) is retargeted to the renamed article-edge.spec.ts (winbar-fold.spec.ts until
+  // WINBAR3, which retired the bar and its other rows: see the WINBAR3 note above).
+  ['winbar-reserve-floor', 'article-edge.spec.ts', '390x631',
     [['_readerReserve(t){let e=0;', '_readerReserve(t){let e=41;']], "the column's bottom is the viewport's bottom"],
-  ['winbar-away-everywhere', 'winbar-fold.spec.ts', '1440x900',
-    [['let e=t||!this._reader?.barUnder;', 'let e=t;']], 'the win bar shows'],
-  // WINBAR2 (owner's pick U137 a): the other half of the rule, the bar is away only while the column is on screen; free roam is the
-  // map alone and has it back (legend-search at 768, where it was away under the column).
-  ['winbar-away-on-map-alone', 'legend-search.spec.ts', '768, by touch',
-    [['let e=t||!this._reader?.barUnder;', 'let e=!this._reader?.barUnder;']], 'the map alone keeps the win bar'],
-  ['winbar-paint-skips-away', 'winbar-fold.spec.ts', 'keeps today',
-    [['_paintWinThermometer(t){if(!this.adv)return;', '_paintWinThermometer(t){if(!this.adv||this.legendMarkRef.current?.closest(".ng-winbar")?.hasAttribute("data-away"))return;']],
-    'not the one it went away with'],
-  // WINPRAC (WINBAR2's part 1, the orchestrator's brief from the owner's note of 2026-12-17): the bar is away in every practice state
-  // and whenever the drawer is open, at both sizes; a roll, a reference page and free roam as before (the roll's term). One row per
-  // way the one answer (`_winbarShown`) could let it show, each at its state's test in winbar-states.spec.ts (1440 first, then 390).
-  ['winprac-practice-shown', 'winbar-states.spec.ts', 'Master the game: a card',
-    [['return!this.deckShown&&!this._czLookOn()&&e}', 'return(!this.deckShown||this._paneStudyActive())&&e}']],
-    "Master the game, a card: the bar is away from the state's first frame"],
-  ['winprac-drawer-shown', 'winbar-states.spec.ts', 'the drawer open on its list',
-    [['return!this.deckShown&&!this._czLookOn()&&e}', 'return!this._czLookOn()&&e}']],
-    "the drawer open on its list: the bar is away from the state's first frame"],
-  ['winprac-pill-shown', 'winbar-states.spec.ts', 'Show article. on screen',
-    [['return!this.deckShown&&!this._czLookOn()&&e}', 'return(!this.deckShown||!!this._artPillEl?.offsetWidth)&&!this._czLookOn()&&e}']],
-    "Master the game, a card: the bar is away from the state's first frame"],
-  // The card's article stands under the bar at 1440, so the roll's term puts it away there too: an article exempting the drawer
-  // term ALONE is an equivalent mutant at this state (NOT KILLED, replayed: it passes). The row mutates both answers of the state.
-  ['winprac-article-shown', 'winbar-states.spec.ts', "card.s article shown",
-    [['return!this.deckShown&&!this._czLookOn()&&e}', 'return(!this.deckShown||!t)&&!this._czLookOn()&&(e||this.deckShown)}']],
-    "Master the game, the card's article shown: the bar is away from the state's first frame"],
-  ['winprac-look-shown', 'winbar-states.spec.ts', 'then its look',
-    [['return!this.deckShown&&!this._czLookOn()&&e}', 'return!this.deckShown&&e}']],
-    "a cloze's look: the bar is away from the state's first frame"],
-  ['winprac-roll-moved', 'winbar-states.spec.ts', 'a landing, its card, its moves and the article',
-    [['let e=t||!this._reader?.barUnder;', 'let e=t;']], 'a landing: as today beside the page, the bar is not put away'],
-  ['winprac-roll-never-under', 'winbar-states.spec.ts', 'a landing, its card, its moves and the article',
-    [['let e=t||!this._reader?.barUnder;', 'let e=!0;']], "a landing: the bar is away from the state's first frame"],
   // OFF1's FOLD at 390x631 (opponent-off "Off: every move lands"), read by a retrying poll since PR #532 (15 Dec 2026): the move %
   // under the fold must still fail it (the claim), and a move % that never lays out must fail the poll rather than pass it.
   ['off-fold-odds-below', 'opponent-off.spec.ts', 'at 390x631: Off: every move lands',

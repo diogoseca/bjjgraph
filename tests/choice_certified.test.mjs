@@ -1,7 +1,7 @@
 // Certified consumer contract regressions; source fixture intentionally isolated.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {ngChoiceValueController,ngChoiceValueView,ngChoiceValueOrder} from '../neural/src/choice-value.src.js';
+import {ngChoiceValueController,ngChoiceValueView,ngChoiceValueOrder,ngChoiceValuePercent} from '../neural/src/choice-value.src.js';
 function fixture() {
   const request={apiVersion:2,revision:1,ruleset:'gi',objective:'max-win/min-loss/min-nontermination',futureStudyPolicy:'no-additional-study-events',state:{id:'s'},horizon:{kind:'actual-roll',episodeCap:9,moveCount:8},requestedActionIds:['b','a']};
   for(const k of ['requestId','contractHash','modelHash','mechanicsHash','graphHash','profileHash','opponentPolicyHash']) request[k]=k;
@@ -60,7 +60,10 @@ test('real app paint method uses Suggested in badge and accessible label through
   const a=new Component({}),f=fixture();f.c.accept(f.token,f.response);
   const opt={node:{ty:'transitions'}},badge={textContent:''},execute={setAttribute:(k,v)=>execute[k]=v};
   a._choiceValues=f.c;a._choiceHandId='h';a._choiceValueBindings=[{opt,actionId:'a'}];
-  a._choiceValueRuntime={ngChoiceValueView};a.choiceLabel=()=> 'Move';
+  // WINBAR3 (v1.415.0): the painter also publishes the state's own Win % (`_publishWinView`, the film's seat row's), through the
+  // runtime's own formatter. Until then it was `_paintWinThermometer`, which returned at once here (`this.adv`, a class field, is
+  // undefined in a unit), so this fixture's runtime never needed the formatter; it is the real one now.
+  a._choiceValueRuntime={ngChoiceValueView,ngChoiceValuePercent};a.choiceLabel=()=> 'Move';
   // D-318: the card's move button is painted through the DOM collection API.
   // Keep the same visible-badge and accessible-label assertions below.
   // v1.272.0: the painter names every card through `_cardAria` (the seal's words follow the move's name), which reads
@@ -71,6 +74,8 @@ test('real app paint method uses Suggested in badge and accessible label through
     hasAttribute:()=>false,getAttribute:()=>null,
   }}];
   a.paintChoiceValues();assert.equal(badge.textContent,'Suggested');assert.match(execute['aria-label'],/Suggested/);assert.doesNotMatch(execute['aria-label'],/Best/);
+  assert.deepEqual(a.currentWinView(),{text:ngChoiceValuePercent(.5,[.49999,.50001]),handId:'h'},"the state's own Win % is published from the root, through the runtime's formatter");
+  assert.match(a.currentWinView().text,/^\d+%$/);
 });
 test('endpoint radius must satisfy its own tighter absolute tolerance',()=>{
   const f=fixture();f.request.precision={absoluteProbabilityError:1e-4,policyRegret:1e-3};

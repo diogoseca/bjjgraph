@@ -48,7 +48,7 @@ import { expect, test, type Page } from "@playwright/test"
  *       setting    a setting written is drawn                                 M8   red: no frame is drawn
  *       knowledge  knowledge published (the gold outlines) is drawn           M9   red at the counter (a DOM change woke it too)
  *       due        the hover label goes 0.5 s after the pointer stopped, on a map asleep with it up (FLAKY2: its test's own
- *                  header)                                                    M10h red: the name stays; M10 red at the bar's rest
+ *                  header)                                                    M10h red: the name stays; M10 red: the name stays
  *       camera     a flight started from a timer (`frameNodes`) is flown      M15  red: no frame is drawn
  *  3. A PULSE TRAVELS TO ITS END, NEVER FROZEN MID-FLIGHT: one leg sent from a plain timer (so only `startTravel`'s own
  *     wake sets it off), the camera held, nothing else moving; sampled every 10 ms, a pulse in flight on a sleeping map is
@@ -83,14 +83,12 @@ import { expect, test, type Page } from "@playwright/test"
  * READER & CHROME (v1.395.0, PR #513): the branch's movers, audited against THE INVENTORY (its `legend` line). Measured 8 Dec,
  * each mutant built alone from source and run against its own claim, the bundle rebuilt clean after (cmp, 42 files):
  * 11. THE LEGEND'S KEY GOES AT ITS 3 S, ON A MAP ASLEEP WHEN THEY END (UXLAB #9/#35, M3). On the first map it is on screen from
- *     the boot's first frames and gone at its 3 s (`_legendAt`), the Win/Lose bar not put away with it (WINFADE, 15 Dec: beside a
- *     page the bar fades 3 s after its own last value, winbar-fade.spec.ts, so there it is read as not AWAY; on the bare map below
- *     it is read as on screen). No boot measured sleeps inside the 3 s
+ *     the boot's first frames and gone at its 3 s (`_legendAt`). (The Win/Lose bar beside it, read here as not put away with it,
+ *     is retired since WINBAR3, v1.415.0: that claim and its mutant MBAR went with it.) No boot measured sleeps inside the 3 s
  *     ("/" sleeps at 6.8 s, an article at 3.7 s with the key already away, a legal page not at all), so on the bare map (Esc,
  *     free roam) its first frame is taken again, the map sleeps, and the key goes at its 3 s on its own deadline (`due`).
  *       MK   the 3 s as the bare subtraction (no `_within`)             red at "the key is gone 3 s after its first frame, on a map
  *                                                                      asleep when they end"
- *       MBAR the bar put away with the key (M3's first cut)             red at "the Win/Lose bar is not put away with the key (M3)"
  * 12. A PRESS ON THE BARE MAP BESIDE THE OPEN DRAWER CLOSES IT (UXLAB #25, U259 a; on dev a map press never closed it on a
  *     computer), the map sliding back by half the drawer with no frame jumping, and the roll goes on (M2: only the drawer).
  *       MPANE `updateUiShift` without `_live("pane")`                    red at "the map slid back by half the drawer" (12 of 150 px)
@@ -102,6 +100,12 @@ import { expect, test, type Page } from "@playwright/test"
  *       MB   the band's max-height half a pixel off every other layout  red at "a frame was drawn at rest" (dom 15), at 1440x900
  *       MF   `indexFade` without its change guard (removed, then set)   red at "a frame was drawn at rest" (dom 11), at 1440x520: the
  *            set's record has no old value, so dev's filter counts it; the guard, not the filter, holds the fade at rest
+ *     RE-RUN ON v1.415.0 (WINBAR3: the windows open on `restsFor` where they waited for the bar's fade), as harness rows now
+ *     (map-sleeps-m14-every-record in neural_app_mutants.mjs; map-sleeps-mb-band-wobble and map-sleeps-mf-fade-unguarded in
+ *     article_sections_mutants.mjs): MF red at the window, "a frame was drawn at rest" (dom 6 inside it). M14 and MB red one step
+ *     earlier, at "premise: the page's hand settles, the map asleep through a quiet second": since this test's first window waits for
+ *     the hand (14's premise, 9 Dec), a map those two keep awake never reaches the window, on dev's spec as on this one. The test is
+ *     red under all three; only MF is red at the window.
  * 14. A SECTION THAT ARRIVES LATE (v1.395.0: PR #519's Related principles, dev v1.393.0, merged here): the concepts index held
  *     until the map has slept with Hip Bump Sweep's article up, then let through; the section and its index row land (one
  *     `layoutNow`, the held line's one scroll), the map sleeps again, stays asleep, and the slept map is the map. NO MUTANT OF
@@ -193,27 +197,31 @@ const pixels = (page: Page): Promise<number> => page.evaluate(() => {
   return h >>> 0
 })
 
-/** THE WIN BAR'S FADE IS OVER, OR NOT PENDING (WINFADE, owner 2026-12-15; winbar-fade.spec.ts). Beside any section of a node's
- *  page the bar fades 3 s after its last new value or its coming into view (`updateUiShift`, `_winAt`): a deadline the map wakes
- *  for ("due"), an attribute ("dom") and a CSS transition ("css", 0.6 s). That is a change the page makes on purpose, as the
- *  hand's arrival is, so a window at rest opens after it: the bar not counting down (`_winLive` false: the map alone, or away), or
- *  faded with its transition over (`visibility` turns hidden at its end). Measured on the first WINFADE build without it: four
- *  windows of this file red ("a frame was drawn at rest (why: css)"), the fade's 3 s falling inside them. Bounded: 8 s, the 3 s
- *  plus the fade with room, so a bar that never settles (re-armed on every frame) is red here, not absorbed. Each "at rest"
- *  primitive (`staysAsleep`, `wakesBy`) asks it first; the windows and every claim after it are unchanged. */
-const barRests = (page: Page) => page.waitForFunction(() => {
-  const a = (window as any).__neural, b = document.querySelector(".ng-winbar") as HTMLElement | null
-  return !b || !a._winLive || b.hasAttribute("data-faded") && getComputedStyle(b).visibility === "hidden"
-}, null, { timeout: 8_000 })
+/** THE WINDOW OPENS AT REST (WINBAR3, in place of `barRests`, the bar's fade, which every window here asked first since WINFADE).
+ *  A window claims that nothing wakes the map, so it opens on a map ASLEEP, with NO DEADLINE OF ITS OWN INSIDE THE WINDOW (`_dueT`,
+ *  the time it set for its next wake: Infinity, or past the window's end with a quarter second to spare; while asleep `now` is the
+ *  page's clock) and THE PAGE'S HAND AT REST (as `handSettles` reads it: the value line not working, the films' queue empty and
+ *  none loading, every thumbnail done). `barRests` made each window wait for the bar's fade, 3 s past the hand's last value, and
+ *  so, by the way, past the hand's own work and every shorter deadline. Without it, at --workers=2 on v1.415.0, windows opened
+ *  with a wake still to come: "woke inside the window: {due: 1}" 2 of 2 on the drawer's press (the end of `userActiveNow`'s 4 s,
+ *  by design: the follow camera takes over then) and {dom: 1} once after a move played (its next hand still arriving); green
+ *  9 of 9 at --workers=1. `wakesBy` opens on it too. Both are the app's rule (a map asleep at a deadline wakes for it; a DOM change wakes it), so the window
+ *  waits them out. A deadline re-armed for ever, or a hand that never settles, is red here (the wait's 30 s), never absorbed. */
+const restsFor = (page: Page, ms: number) => page.waitForFunction((ms) => {
+  const a = (window as any).__neural, said = document.querySelector("[data-choice-value-status]")?.textContent || ""
+  const hand = !/…$/.test(said) && !(a._choiceMediaQueue || []).length && !a._choiceMediaActive
+    && [...document.querySelectorAll(".ng-choice-media img")].every((i) => (i as HTMLImageElement).complete)
+  return a._zz != null && a._dueT - performance.now() / 1000 > ms / 1000 + 0.25 && hand
+}, ms, { timeout: 30_000 })
 
 /** asleep for `ms` of real time: not one frame drawn, still asleep at the end */
 async function staysAsleep(page: Page, ms = 1500) {
-  await barRests(page)
-  await asleep(page)
+  await restsFor(page, ms)
   const s0 = await stats(page)
   await page.waitForTimeout(ms)
   const s1 = await stats(page)
-  expect(s1.drawn, `a frame was drawn at rest (why: ${s1.why}, woke: ${JSON.stringify(s1.woke)})`).toBe(s0.drawn)
+  const inside = Object.fromEntries(Object.entries(s1.woke).filter(([k, v]) => v !== (s0.woke[k] || 0)).map(([k, v]) => [k, v - (s0.woke[k] || 0)]))
+  expect(s1.drawn, `a frame was drawn at rest (why: ${s1.why}, woke inside the window: ${JSON.stringify(inside)}, in all: ${JSON.stringify(s1.woke)})`).toBe(s0.drawn)
   expect(s1.asleep).toBe(true)
 }
 
@@ -283,10 +291,11 @@ const openOrbs = (page: Page) => page.evaluate(() => {
 })
 const openOrb = async (page: Page) => (await openOrbs(page))[0] || null
 
-/** asleep; then `act` (outside any frame); then a frame is drawn and the named waker is the one that woke the map */
+/** at rest (`restsFor`: no deadline of the map's own within the next second, the hand settled: so only `act` can wake it); then
+ *  `act` (outside any frame); then a frame is drawn and the named waker is the one that woke the map. (WINBAR3: on `asleep` alone,
+ *  "timer" was woken by {dom: 1} once at --workers=1, its 0.2 s overtaken by the hand still arriving; `barRests` had waited it out.) */
 async function wakesBy(page: Page, why: string, act: () => Promise<unknown>) {
-  await barRests(page)
-  await asleep(page)
+  await restsFor(page, 1000)
   const s0 = await stats(page)
   await act()
   await page.waitForFunction((d) => (window as any).__neural._fr.drawn > d, s0.drawn, { timeout: 5_000 })
@@ -333,7 +342,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
 
   /** THE WINDOW OPENS AT REST, AND THE MAP SLEEPS WITH THE NAME UP (FLAKY2, v1.408.4, 17 Dec 2026). Red once in dev's own push
    *  run at v1.408.0 (shard 3: "Expected: > 1, Received: 1" at the `due` count), on a tree its PR run had passed. WHAT DREW THE
-   *  FRAME: the Win/Lose bar's fade (WINFADE). This case rested the pointer straight after `handSettles`, the one window of this
+   *  FRAME: the Win/Lose bar's fade (WINFADE; the bar is retired since WINBAR3, so that waker is gone too). This case rested the pointer straight after `handSettles`, the one window of this
    *  file that did not ask `barRests` first, and the bar was always still counting down there: logged 10 of 10 at --workers=1,
    *  the rest 1.70 to 1.75 s after its count began (`_winAt`), its fade due 1.25 to 1.30 s after the rest. A slower runner moves
    *  the rest later in that count, and the fade's frame (a `due` of its own, `_within`) starts a CSS transition, which keeps
@@ -344,18 +353,17 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
    *  about 0.51 s after the rest on "css" frames. THE CLASS: test timing, the spec's "no event from here on" not true beside a counting bar; the
    *  app's rule holds (`_before`/`_within`: a map ASLEEP at a deadline wakes for it; one awake draws the change on its running
    *  frame), and the label went on time in every run. THE FIX, on signals the app owns: the window opens as every other window
-   *  here does (`barRests`, then `asleep`), the map must be ASLEEP WITH THE NAME STILL UP (from there only a deadline can draw
+   *  here does (`asleep`; `barRests` before it until WINBAR3), the map must be ASLEEP WITH THE NAME STILL UP (from there only a deadline can draw
    *  its end), and between that sleep and the name gone ONLY `due` may have woken it. So a competing wake is now a named red
    *  (the premise, or the wakers that grew), never a count that passes or fails by chance.
    *  MUTANTS (built alone into the served bundle): M10h the label's half second without its deadline (`_within` replaced by the
-   *  bare subtraction) red at "the name goes"; M10 no timer for any deadline red at `barRests` (the bar's fade is a deadline
-   *  too, so the window never opens). NOT KILLED HERE: nothing (the forced bar fade above, re-run against this case, is red at
+   *  bare subtraction) red at "the name goes"; M10 no timer for any deadline red at `barRests` until WINBAR3 (the bar's fade
+   *  was a deadline too, so the window never opened), and since then at "the name goes" (re-run on v1.415.0). NOT KILLED HERE: nothing (the forced bar fade above, re-run against this case, is red at
    *  "the map sleeps with the name still up"). */
   test("due: the pointer's label goes half a second after it stopped, with no event", async ({ page }) => {
     await boot(page)
     const settled = await handSettles(page)
     expect(settled, "premise: the page's hand settles, the map asleep through a quiet second").toBeGreaterThanOrEqual(0)
-    await barRests(page)
     await asleep(page)
     const h = await restOnOrb(page)
     await expect.poll(() => named(page, h), { timeout: 2_000 }).toBe(true)
@@ -483,7 +491,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     expect(leg, "premise: a place 350 to 700 away").not.toBeNull()
     await page.evaluate(({ from, to }) => {
       const a = (window as any).__neural, out: any[] = (a.__frozen = [])
-      a.__flight = 0; a.__arrived = false
+      a.__flight = 0; a.__arrived = false; a.__sent = performance.now() + 50; a.__took = -1
       a.__probe = setInterval(() => {
         const p = a.pulse
         if (!p || p.done || a.paused) return
@@ -491,14 +499,14 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
         if (a._zz != null && out.length < 5) out.push({ seg: p.seg, t: +p.t.toFixed(3), woke: { ...a._fr.woke } })
       }, 10)
       // a plain timer, not the app's `after` (which wakes the map itself): only `startTravel`'s own wake can set it off
-      setTimeout(() => a.startTravel([from, to], () => { a.__arrived = true }), 50)
+      setTimeout(() => a.startTravel([from, to], () => { a.__arrived = true; a.__took = Math.round(performance.now() - a.__sent) }), 50)
     }, leg!)
     // until it arrives or is seen frozen (a frozen pulse may never arrive: the freeze is the claim, so it is asserted first)
     await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural; return a.__arrived || a.__frozen.length > 0 }), { timeout: 15_000 }).toBe(true)
-    const flight = await page.evaluate(() => { const a = (window as any).__neural; clearInterval(a.__probe); return { samples: a.__flight, frozen: a.__frozen, arrived: a.__arrived } })
+    const flight = await page.evaluate(() => { const a = (window as any).__neural; clearInterval(a.__probe); return { samples: a.__flight, frozen: a.__frozen, arrived: a.__arrived, took: a.__took } })
     expect(flight.frozen, "a pulse in flight on a sleeping map (frozen where it was drawn)").toEqual([])
     expect(flight.arrived, "the pulse arrived").toBe(true)
-    expect(flight.samples, "premise: the pulse was seen in flight for over a second").toBeGreaterThan(100)
+    expect(flight.samples, `premise: the pulse was seen in flight for over a second (its flight took ${flight.took} ms)`).toBeGreaterThan(100)
     await asleep(page, 10_000)
     await fixedPoint(page)
   })
@@ -860,12 +868,10 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
   })
 
   // ── the movers of READER & CHROME (v1.395.0, PR #513), in production mode (header, 11 and 12) ──────────────────────────
-  /** the legend's key and the Win/Lose bar as the screen has them (`updateUiShift`, their one writer), and the map's clock */
+  /** the legend's key as the screen has it (`updateUiShift`, its one writer), and the map's clock */
   const legend = (page: Page) => page.evaluate(() => {
-    const a = (window as any).__neural, k = a.legendRef.current as HTMLElement, bar = a.legendMarkRef.current?.closest(".ng-winbar") as HTMLElement | null
-    const ks = getComputedStyle(k), bs = bar && getComputedStyle(bar), br = bar && bar.getBoundingClientRect()
-    return { gone: k.hasAttribute("data-gone"), away: k.hasAttribute("data-away"), keyVis: ks.visibility, keyOp: +ks.opacity, at: a._legendAt, now: a.now, dueT: a._dueT,
-      bar: bar && bs && br ? { away: bar.hasAttribute("data-away"), vis: bs.visibility, op: +bs.opacity, w: br.width } : null }
+    const a = (window as any).__neural, k = a.legendRef.current as HTMLElement, ks = getComputedStyle(k)
+    return { gone: k.hasAttribute("data-gone"), away: k.hasAttribute("data-away"), keyVis: ks.visibility, keyOp: +ks.opacity, at: a._legendAt, now: a.now, dueT: a._dueT }
   })
 
   // THE ROLL'S PULSE (U272 b, v1.403.0; claim 16): over the boot's own roll, its hand dealt and the map asleep as it waits for a
@@ -931,18 +937,15 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await fixedPoint(page)
   })
 
-  test("the legend's key goes 3 s after its first frame, on a map asleep when they end, and the Win/Lose bar stays", async ({ page }) => {
+  test("the legend's key goes 3 s after its first frame, on a map asleep when they end", async ({ page }) => {
     await boot(page, { legend: true })
     // THE FIRST MAP: the key was on screen from the boot's first frames and went at its 3 s (`_legendAt`), the map awake through
-    // them (the opening and the first landing); the Win/Lose bar is not put away with it, the roll going on (M3). WINFADE (15 Dec):
-    // beside the first landing's page the bar fades 3 s after its own last value (winbar-fade.spec.ts), so here it is read as not
-    // AWAY; its staying on screen is read on the bare map below, where nothing fades it
+    // them (the opening and the first landing). REMOVED (WINBAR3, v1.415.0): "the Win/Lose bar is not put away with the key (M3)"
+    // here and "the Win/Lose bar stays (M3)" on the bare map below; there is no bar (winbar-retired.spec.ts: the free map, a roll)
     const k = await page.evaluate(() => (window as any).__keyS)
     expect(k.shown, `the key shows on the first map (${JSON.stringify(k)})`).not.toBeNull()
     expect(k.gone - k.at, `the key is gone at its 3 s on the first map (${JSON.stringify(k)})`).toBeGreaterThan(2.98)
     expect(k.gone - k.at, `the key is gone at its 3 s on the first map (${JSON.stringify(k)})`).toBeLessThan(3.3)
-    const b = await legend(page)
-    expect(!!b.bar && !b.bar.away && b.bar.w > 0, `the Win/Lose bar is not put away with the key (M3) (${JSON.stringify(b)})`).toBe(true)
     // THE BARE MAP: Esc leaves the roll (free roam), the map alone, where the key would show but for its 3 s; asleep with no
     // deadline pending (`_dueT`: `userActiveNow`'s 4 s after the key press is the last), so only the key's own can wake it below
     await page.keyboard.press("Escape")
@@ -976,7 +979,6 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await asleep(page, 5_000)
     const e = await legend(page)
     expect(e.gone && e.keyVis === "hidden", `the key is hidden for the visit (${JSON.stringify(e)})`).toBe(true)
-    expect(!!e.bar && !e.bar.away && e.bar.vis === "visible" && e.bar.op > 0.9, `the Win/Lose bar stays (M3) (${JSON.stringify(e)})`).toBe(true)
     await staysAsleep(page, 1000)
     await fixedPoint(page)
   })

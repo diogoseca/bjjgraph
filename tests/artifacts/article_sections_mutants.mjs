@@ -506,7 +506,8 @@ const mutants = [
   ['tease-column-width', 'tease-width.spec.ts', 'one-line tease spans.*1440', s => replace(s, 'const tease = column && asking && showHand ? grid : column;', 'const tease = column;')],
   ['tease-drop-lost', 'tease-width.spec.ts', 'one-line tease spans.*1440', s => replace(s, 'const drop = showCard && showHand && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;', 'const drop = 0;')],
   ['tease-drop-asking-only', 'tease-width.spec.ts', 'one-line tease spans.*1440', s => replace(s, 'const drop = showCard && showHand && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;', 'const drop = askStep != null && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;')],
-  // v1.253.0: the article runs to the fold, or to one gap above the win bar where the bar falls under the grid.
+  // v1.253.0: the article runs to the fold, or to one gap above the win bar where the bar falls under the grid (WINBAR3 retired the
+  // bar; the claim that kills this is "the reader runs to the fold").
   // WINBAR1 RETIRED legend-restore-blank and legend-not-docked with their subject: the reader no longer writes the legend's bottom.
   ['reader-end-double-gap', 'reader-fold.spec.ts', '1024x768', s => replace(s, 'a._readerReserve(lane));', 'a._readerReserve(lane) + 8);')],
   // v1.253.0: an index row reopens its closed section (U11), checked by mouse.
@@ -580,12 +581,17 @@ const mutants = [
   ['ghost-press-reopens-card', 'legend-search.spec.ts', 'the legend shows at the bottom right.*768, by touch', s => replace(s, 'if (!event.detail || node.contains(downOn)) action(event);', 'action(event);')],
   // v1.395.0: the index row's press goes nowhere (its section's scroll dropped): legend-search's mouse half at 1440x560, restored.
   ['index-press-goes-nowhere', 'legend-search.spec.ts', '1440x560, by mouse', s => replace(s, 'else if (section) this.scrollTo(section.card, section.toggle);', 'else if (section) {}')],
-  // WINBAR1 (2026-11-11): the reader's measured answer "the bar falls under the grid" is what puts the bar away (claim 1 of winbar-fold).
-  // v1.395.0 (the sync's verifier, 9 Dec 2026: "Mutation target moved" since UXLAB #35 read "under" against the grid's right edge,
-  // v1.358.0): retargeted onto that line, the mutation the same.
-  ['winbar-under-unpublished', 'winbar-fold.spec.ts', '574x760', s => replace(s, 'this.barUnder = !!bar && bar.left < free.center + grid / 2 && bar.right > lane.left;', 'this.barUnder = false;')],
-  // WINBAR1: something that clips the article leaves its last section out of reach although the column runs to the edge (claim 3).
-  ['winbar-last-section-clipped', 'winbar-fold.spec.ts', '768x1024', s => s, css => replace(css, '.ng-reader-article{position:relative;', '.ng-reader-article{max-height:2400px;overflow:hidden;position:relative;')],
+  // WINBAR1 (2026-11-11): the reader's measured answer "the bar falls under the grid" (`barUnder`) put the bar away. RETIRED with
+  // its code by WINBAR3 (v1.415.0, the bar retired): winbar-under-unpublished.
+  // WINBAR1: something that clips the article leaves its last section out of reach although the column runs to the edge (claim 3 of
+  // winbar-fold.spec.ts, renamed article-edge.spec.ts by WINBAR3: retargeted, the same mutation).
+  ['winbar-last-section-clipped', 'article-edge.spec.ts', '768x1024', s => s, css => replace(css, '.ng-reader-article{position:relative;', '.ng-reader-article{max-height:2400px;overflow:hidden;position:relative;')],
+  // WINBAR3 (v1.415.0): map-sleeps' windows open on `restsFor` (asleep, no deadline of the map's own inside the window, the page's
+  // hand settled) where they waited for the bar's fade (`barRests`). Its header's MB and MF, built alone from source on v1.390.0,
+  // are rows here now, so the windows' kills can be run again, each at "a frame was drawn at rest": the band's max-height half a
+  // pixel off every other layout, and `indexFade` without its change guard (removed, then set).
+  ['map-sleeps-mb-band-wobble', 'map-sleeps.spec.ts', 'an article and its index on screen', s => replace(s, '"max-height": Math.max(44, bandEnd - bandTop)', '"max-height": Math.max(44, bandEnd - bandTop) + ((this.__mb = !this.__mb) ? 0.5 : 0)')],
+  ['map-sleeps-mf-fade-unguarded', 'map-sleeps.spec.ts', 'an article and its index on screen', s => replace(s, 'fade ? c.dataset.tocFade != fade && (c.dataset.tocFade = fade) : delete c.dataset.tocFade;', 'delete c.dataset.tocFade; if (fade) c.dataset.tocFade = fade;')],
   // HIDESEC2 (owner, U131 b2): one control per claim of hidden-sections.spec.ts, each red at its own assertion.
   ['hidesec2-label-left', hidesec, 'every part closes.*390', s => replace(s, 's.card.hidden = !(held || closed && this.on(s.part)) || REFERENCE.test(this.path);', 's.card.hidden = !(held || closed) || REFERENCE.test(this.path);')],
   // hidesec2-fold-back was dropped before it ran: the Hidden sections fold is deleted outright, so there is no code left to bring it back.
