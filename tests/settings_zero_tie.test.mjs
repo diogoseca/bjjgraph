@@ -32,7 +32,21 @@
 //   9. an order fuzz over two browsers of two tabs and one device: pulls and pushes that land late, failed pushes, the account's
 //      writes between a pull and its push, clock jumps: every seed converges and goes quiet, and every seed with the account's own
 //      choice of the tied key ends on it.
-// MUTANTS: listed at the end of this header once run.
+// RED ON ROUND 1 (30280a6d8, the cloud's value at two zeros): 1, 2, 6, 7, all three of 8, and 9; 3, 4 and 5 green there (they pin
+// what must not move). Test 9 needed the swapped deal: on round 1 every seed settles and goes quiet, but on the value its deal
+// put on the side that wins (seed 5740002 ends 35 one way and 50 the other), as the reader's own order fuzz also passed on round 1.
+// MUTANTS (22 Dec 2026, 12, each against this green file through scratch replacements of the source; none survived):
+//   the side decides again (the cloud's value, round 1)              → 1, 2, 6, 7, 8 (all three), 9
+//   the local value kept (dev's merge)                               → 1, 2, 6, 7, 8 (all three), 9
+//   the order not total (`String`: 1 equals "1", every object equal) → 7, 8 1x1x1, 9
+//   the order moves with key order (plain JSON.stringify)            → 7, 9
+//   the shared text keeps key order (the sort gone from `ngProgressCanon`, which the cloud key also uses) → 1, 2, 7, 8 (all), 9
+//   the modifiers' order for plain keys (`ngModTieTakes`)            → 7, 9
+//   the rule fires on a computed 0 (`ct === 0`)                      → 4, 6
+//   the rule fires for a `mod:` key                                  → 5 (on a damaged value only: see 5)
+//   two equal REAL stamps decided by the order too                   → 4, 6
+//   a 0 on the local side alone / on the cloud side alone            → 4, 6 (each)
+//   the taken value stamped with the clock, not 0                    → 5, 6, 7, 8 1x1x1, 9
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -212,9 +226,13 @@ test("4. a missing stamp against a 0, both ways round, the blob's own time prese
   }
 });
 
-test("5. a `mod:` key at two zeros: its own tie rule decides, as today, in both value orders and at equal values", () => {
+// On a well-formed modifier value (0, or a row: an array) the order at the plain keys' tie and `ngModTieTakes` agree, so a `mod:`
+// key decided by the plain keys' order shows only on a DAMAGED value, which the modifiers' read takes as a removal (`ngModsRead`):
+// a string, a negative number, an object. Those are here too.
+test("5. a `mod:` key at two zeros: its own tie rule decides, as today, in both value orders, at equal values, and on damaged values", () => {
   const ROW_A = [60, 1, "S", 5], ROW_B = [40, 0, "T", 3], K = "mod:Kimura";
-  for (const [l, c] of [[ROW_A, ROW_B], [ROW_B, ROW_A], [ROW_A, 0], [0, ROW_A], [ROW_A, ROW_A]]) {
+  for (const [l, c] of [[ROW_A, ROW_B], [ROW_B, ROW_A], [ROW_A, 0], [0, ROW_A], [ROW_A, ROW_A],
+    ["x", 0], [0, "x"], [-1, 0], [0, -1], [{ b: 1, a: 2 }, ROW_A], [ROW_A, { b: 1, a: 2 }], [{ b: 1, a: 2 }, { a: 1, c: 0 }]]) {
     const local = blob({ [K]: l }, { [K]: 0 }, 9), cloud = blob({ [K]: c }, { [K]: 0 }, 7), got = merge(local, cloud);
     assert.deepEqual(got, devRule(local, cloud), JSON.stringify([l, c]) + ": today's result");
     assert.deepEqual(got.settings[K], M.ngModTieTakes(l, c) ? c : l, JSON.stringify([l, c]) + ": `ngModTieTakes` decides");
