@@ -27,8 +27,10 @@ function ngProgressClone(value) { return JSON.parse(JSON.stringify(value)); }
 // a setting holds (settings merge by whole value).
 // ONE VALUE, ONE TEXT: its JSON with every object's keys in sorted order, at every depth, whatever order they came in (the
 // database's JSONB gives them back reordered; a stored copy keeps the order its writer built). The cloud key below, and the order
-// the settings merge decides a tie at two zeros by (v1.414.1, `_mergeProgressFields`): total on every JSON value, since two
-// values with one text are one value, and the same on every device, since the text never depends on key order.
+// the settings merge decides a tie at two zeros by (v1.414.1, `_mergeProgressFields`): total on every value a setting can hold,
+// since two such values with one text are one value, and the same on every device, since the text never depends on key order
+// and is compared by code unit. An own `__proto__` key is dropped (`out[k] =` sets a prototype there, not a key), as in the
+// cloud key since before v1.414.1, and no writer of settings can build one; `sorted` stays as it is, so no stored copy moves.
 export function ngProgressCanon(value) {
   const sorted = (v) => Array.isArray(v) ? v.map(sorted)
     : ngProgressObject(v) ? Object.keys(v).sort().reduce((out, k) => { out[k] = sorted(v[k]); return out; }, {}) : v;

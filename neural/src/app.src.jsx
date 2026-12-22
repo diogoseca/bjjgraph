@@ -9710,6 +9710,7 @@ class Component extends DCLogic {
             // browser with two tabs on its own, and every pull pushed again. An order on the values gives every caller one
             // answer. Which guest's choice wins is arbitrary; the account's own stamped choice beats both, always. Only a STORED
             // 0 counts: a missing stamp's fall-back (a 0 when its blob's time is missing too) stays as it was.
+            // The order is code-unit order on the canonical text (string `<`), never a locale's, which differs between devices.
             // tests/settings_zero_tie.test.mjs.
             if (!(sk in merged) || ct > lt || (ct === lt && (sk.startsWith(NG_MOD_PREFIX) ? ngModTieTakes(merged[sk], cloud.settings[sk])
               : cAt[sk] === 0 && lAt[sk] === 0 && ngProgressCanon(cloud.settings[sk]) < ngProgressCanon(merged[sk])))) { merged[sk] = cloud.settings[sk]; mAt[sk] = ct; }
