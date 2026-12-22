@@ -31,7 +31,12 @@
 //      minutes apart, and the same value however the choices were dealt;
 //   9. an order fuzz over two browsers of two tabs and one device: pulls and pushes that land late, failed pushes, the account's
 //      writes between a pull and its push, clock jumps: every seed converges and goes quiet, and every seed with the account's own
-//      choice of the tied key ends on it.
+//      choice of the tied key ends on it;
+//  10. THE ORDER ITSELF (round 3, the reader's N1): code-unit order on the canonical text, never a locale's. Symmetry cannot pin
+//      it, since a locale's comparison is symmetric too within one locale, and would part two devices of different locales:
+//      two zeros holding "B" and "a" end on "B" (the code-unit least) on every tab, stored copy and the cloud, from either side;
+//  11. two strings a locale calls equal and code units do not (é precomposed, and e with a combining accent): one value
+//      everywhere, and the pushes end.
 // RED ON ROUND 1 (30280a6d8, the cloud's value at two zeros): 1, 2, 6, 7, all three of 8, and 9; 3, 4 and 5 green there (they pin
 // what must not move). Test 9 needed the swapped deal: on round 1 every seed settles and goes quiet, but on the value its deal
 // put on the side that wins (seed 5740002 ends 35 one way and 50 the other), as the reader's own order fuzz also passed on round 1.
@@ -47,6 +52,8 @@
 //   two equal REAL stamps decided by the order too                   → 4, 6
 //   a 0 on the local side alone / on the cloud side alone            → 4, 6 (each)
 //   the taken value stamped with the clock, not 0                    → 5, 6, 7, 8 1x1x1, 9
+// ROUND 3 (the reader's N1), a 13th: a locale's order (`localeCompare` on the two canonical texts) passed all of 1-9 above, being
+// symmetric within one locale; cases 10 and 11 were added for it, green on bb8c0730e, and it goes red at  → 10, 11
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -369,4 +376,25 @@ test("9. the order fuzz: two browsers of two tabs and one device; late pulls and
   }
   assert.ok(own >= 2 && dealt >= 5, "coverage: seeds with the account's own choice of the tied key " + own + ", without " + dealt);
   assert.deepEqual(fails, [], pass + " of 8 seeds converged, went quiet and ended alike both ways");
+});
+
+// ── the order itself: code units on the canonical text, never a locale's (round 3, the reader's N1) ──
+test("10. code-unit order, not a locale's: two zeros holding \"B\" and \"a\" end on \"B\" on every tab, stored copy and the cloud, from either side", async (t) => {
+  assert.ok('"a"'.localeCompare('"B"') < 0 && '"B"' < '"a"', "premise: a locale puts a first, code units put B first");
+  for (const [l, c] of [["B", "a"], ["a", "B"]]) assert.equal(tie(l, c).settings.x, "B", "the merge alone, " + l + " local");
+  for (const deal of [["B", "a"], ["a", "B"]]) {
+    const r = await play(t, [2, 2], [{ dailyGoal: 50, word: deal[0] }, { dailyGoal: 35, word: deal[1] }]);
+    assert.ok(one(r.e.word) && r.e.word.cloud === canon("B"), deal + ": " + JSON.stringify(r.e.word));
+    assert.equal(r.tail, 0, deal + ": quiet (" + r.per + ")");
+  }
+});
+
+test("11. two strings a locale calls equal and code units do not (é precomposed, and e with a combining accent): one value everywhere, and the pushes end", async (t) => {
+  const NFC = "\u00e9", NFD = "e\u0301";
+  assert.ok(NFC !== NFD && NFC.localeCompare(NFD) === 0 && NFC.normalize("NFD") === NFD, "premise: one letter to a locale, two strings to code units");
+  for (const deal of [[NFC, NFD], [NFD, NFC]]) {
+    const r = await play(t, [2, 2], [{ dailyGoal: 50, word: deal[0] }, { dailyGoal: 35, word: deal[1] }]);
+    assert.ok(r.converged, JSON.stringify(deal) + ": one value per key: " + JSON.stringify(r.e.word));
+    assert.equal(r.tail, 0, JSON.stringify(deal) + ": quiet (" + r.per + ")");
+  }
 });
