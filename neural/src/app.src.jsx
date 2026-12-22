@@ -19490,6 +19490,18 @@ class Component extends DCLogic {
     // before the click that takes the question up.
     this._reader?.layoutNow();
     this._dockLandCard(el);
+    // G1 (v1.416.3): ON A SHORT PHONE THE PANE GOES TO THE CARD, IN THIS SAME PRESS. The card opens at y 514 on every phone and its
+    // answers end at 716 to 895 (48 landings), so at 390x631 one answer of three was on the screen, and nothing said there were
+    // more. Where an answer would open off the pane, the pane scrolls until the whole card shows, or until its top is at the pane's
+    // top where the pane is too short for it (6 px, as a new page of the deck, reader.src.js). One write, before the first paint: no
+    // motion, and nothing moves under a finger once the guard on the answers lifts. UNDER 844 px ONLY, by the ruling: a phone of 844
+    // and a computer keep the screen they had, where 2 of those 48 cards (the highest) still end below the fold. The app's own
+    // short-phone line (700, `_fitAskLine`) is too low for this: at 700 to 715 px all 48 ended off the pane, at 740 four.
+    const root = this._reader?.root;
+    if (root && this.isMobile() && innerHeight < 844) {
+      const v = root.getBoundingClientRect(), c = el.getBoundingClientRect(), end = Math.min(innerHeight, v.bottom);
+      if (block.getBoundingClientRect().bottom > end) root.scrollTop += Math.min(c.bottom - end + 8, c.top - v.top - 6);
+    }
     block.querySelector("button")?.focus({ preventScroll: true });
   }
   /** U52 b: on a phone the asking line is at most two lines, with "Answer for Points" at its end:

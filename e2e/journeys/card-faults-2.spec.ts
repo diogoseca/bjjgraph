@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
+import { stopQuestionScroll, watchQuestionScroll } from "../fixtures/question-geometry"
 
 /**
  * FIVE MORE FAULTS OF THE ROLL AND THE PRACTICE CARD, found by pressing today's app (v1.416.3)
@@ -8,6 +9,10 @@ import { journey } from "../dsl"
  *     article is laid out (`data-reader-pending`, app.src.jsx `_readerHold`). Hidden, it takes no press: the press went to the
  *     map behind it, where one press closes the page and files the roll. While the hand is held a press on the map or on a place
  *     does nothing, judged at both ends of the press (`_mapWaits`). A drag pans, a pinch zooms, Esc closes, as ever.
+ * G1. On a phone shorter than 844 px every answer of a question just taken up is on the screen, or, where the pane cannot hold the
+ *     card, the card's top is at the pane's top. The card opened from y 514 whatever the phone, and its answers end at 716 to 895:
+ *     at 390x631 only the first showed. The pane goes to the card in the press itself, so nothing moves afterwards. A phone of 844
+ *     and a computer are as they were (`_landReveal`).
  * G2. A second click on "Answer for Points" never loses the question. The button stands right of the open card at a computer's
  *     size, so the second click of a double click met the bare map, which closes the page. For as long as the answers are guarded
  *     after the take-up (`_landTapGuard`, 500 ms) a press on the map or on a place does nothing: the same `_mapWaits`.
@@ -331,5 +336,115 @@ for (const size of SIZES) test.describe(`G4, ${size.name}`, () => {
         expect(p.at.filter((b: B) => meet(b, got.number)), `${got.text}: "${p.text}" does not cover the number ${JSON.stringify(got.number)}`).toEqual([])
       }
     }
+  })
+})
+
+test.describe("G1", () => {
+  type B = { l: number; t: number; r: number; b: number }
+  const look = (page: Page) => page.evaluate(() => {
+    const a = (window as W).__neural, el = a._landEl as HTMLElement, v = a._reader.root.getBoundingClientRect(), R = (e: Element) => { const r = e.getBoundingClientRect(); return { l: r.left, t: r.top, r: r.right, b: r.bottom } }
+    const opts = [...el.querySelectorAll("[data-land-mc-opt]")] as HTMLElement[]
+    return { asking: el.hasAttribute("data-land-ask"), pane: { t: Math.max(0, v.top), b: Math.min(innerHeight, v.bottom) }, card: R(el), scroll: a._reader.root.scrollTop as number, row: R(a.optionsRef.current),
+      answers: opts.map(R),
+      // four corners of each answer, 6 px in (its corners are round): how many of them a finger there would press
+      seen: opts.map((o) => { const r = o.getBoundingClientRect(); return [[r.left + 6, r.top + 6], [r.right - 6, r.top + 6], [r.left + 6, r.bottom - 6], [r.right - 6, r.bottom - 6]].filter(([x, y]) => o.contains(document.elementFromPoint(x, y))).length }) }
+  })
+  /** a fresh guest's landing, its question asking; then a real press on Answer for Points, the guard's clock standing still from before it */
+  async function takeUp(page: Page, seat: string | null, touch: boolean, at = "/", booted?: () => Promise<void>) {
+    const j = journey(page)
+    await j.boot(at); await j.rig("mc-pick", Array(40).fill(0)); await j.rig("mc-shuffle", Array(40).fill(0))   // the same card and answers every run
+    await booted?.()
+    if (seat) await j.land(seat)
+    await until(page, j, false, "premise: the hand is shown"); await j.advance(1200); await j.readerLayoutSettled()
+    const was = await look(page), h = await hand(page, touch)
+    expect(was.asking, "premise: the question is asking").toBe(true)
+    expect(was.scroll, "premise: an arrival, nothing scrolled").toBe(0)
+    const go = await page.evaluate(() => { const b = document.querySelector("[data-land-ask-go]") as HTMLElement, r = b.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return { x, y, hit: b.contains(document.elementFromPoint(x, y)) } })
+    expect(go.hit, "premise: Answer for Points is on the screen, under the press").toBe(true)
+    await page.evaluate(() => {
+      const w = window as W, t = performance.now(); let d = 0; performance.now = () => t + d; w.__to = (ms: number) => { d = ms }
+      // the first frame the card's answers are painted in, whatever painted it
+      w.__first = null; const see = () => { const el = w.__neural._landEl; if (el && !el.hasAttribute("data-land-ask")) w.__first = [...el.querySelectorAll("[data-land-mc-opt]")].map((e: any) => Math.round(e.getBoundingClientRect().top)); else requestAnimationFrame(see) }
+      requestAnimationFrame(see)
+    })
+    await watchQuestionScroll(page)
+    await h.down(go); await h.up()
+    await expect.poll(async () => (await look(page)).asking, { message: "premise: the press took the question up" }).toBe(false)
+    await expect.poll(() => page.evaluate(() => (window as W).__first)).not.toBeNull()
+    return { j, was, first: await page.evaluate(() => (window as W).__first as number[]), to: (ms: number) => page.evaluate((ms) => (window as W).__to(ms), ms) }
+  }
+  const tops = (s: { answers: B[] }) => s.answers.map((b) => Math.round(b.t))
+
+  // the usual card (236 px high) and the highest of the 48 landings measured (400 px)
+  for (const [w, h] of [[390, 631], [390, 691], [390, 740]] as const) for (const seat of ["Mount Top", "Guillotine Control Top"]) test.describe(`${w}x${h}, ${seat}`, () => {
+    test.use({ viewport: { width: w, height: h }, hasTouch: true })
+    test("a question taken up shows every answer whole, and no answer moves after the first frame", async ({ page }) => {
+      const { j, first, to } = await takeUp(page, seat, true)
+      await to(499); await j.readerLayoutSettled()
+      const s = await look(page)
+      expect(s.answers.length, "premise: three answers").toBe(3)
+      expect(s.card.b - s.card.t, "premise: the pane can hold the card").toBeLessThan(s.pane.b - s.pane.t)
+      expect(s.seen, `each answer's four corners are on the screen: ${JSON.stringify(s.answers)} in ${JSON.stringify(s.pane)}`).toEqual([4, 4, 4])
+      expect(s.card.t, "the question is on the screen too").toBeGreaterThanOrEqual(s.pane.t - 0.5)
+      expect(tops(s), "the answers stand where they were first painted").toEqual(first)
+      await to(3000); await j.advance(3000); await j.readerLayoutSettled()
+      expect(tops(await look(page)), "no answer moves after the guard on them has lifted").toEqual(first)
+    })
+  })
+
+  test.describe("390x631, the other ways in", () => {
+    test.use({ viewport: { width: 390, height: 631 }, hasTouch: true })
+    test("a visitor who came by a page's own link sees every answer too, and the roll still waits for them", async ({ page }) => {
+      const { j, first, to } = await takeUp(page, null, true, "/Positions/Mount/Top")
+      await to(3000); await j.advance(3000); await j.readerLayoutSettled()
+      const s = await look(page)
+      expect(s.seen, "each answer's four corners are on the screen").toEqual([4, 4, 4])
+      expect(tops(s), "and none has moved").toEqual(first)
+      expect(await page.evaluate(() => { const a = (window as W).__neural; return [!!a._readerIntent, !!a._played, a._decision?.remaining ?? null] }), "the scroll is not a reader's: nothing started").toEqual([true, false, null])
+    })
+    test("with the article still on its way every answer shows, and none moves when it comes", async ({ page }) => {
+      let free!: () => void; const gate = new Promise<void>((r) => { free = r }); let kept = 0
+      const { j, first, to } = await takeUp(page, "Mount Top", true, "/", () => page.route((u) => /^\/(Positions|Transitions|Submissions)\/.+\/(Top|Bottom|Attacker|Defender)$/.test(u.pathname), async (route) => {
+        if (route.request().resourceType() === "fetch") { kept++; await gate }
+        await route.continue().catch(() => {})
+      }))
+      const ends = () => page.evaluate(() => (window as W).__neural._reader.root.scrollHeight as number)
+      const short = await ends(); expect(kept, "premise: an article is kept back").toBeGreaterThan(0)
+      await to(499); await j.readerLayoutSettled()
+      expect((await look(page)).seen, "each answer's four corners are on the screen").toEqual([4, 4, 4])
+      free(); await expect.poll(async () => { await j.advance(100); return ends() }, { message: "premise: the article came" }).toBeGreaterThan(short + 500)
+      await to(3000); await j.advance(1000); await j.readerLayoutSettled()
+      expect(tops(await look(page)), "no answer moved").toEqual(first)
+    })
+  })
+
+  test.describe("390x430, Guillotine Control Top", () => {
+    test.use({ viewport: { width: 390, height: 430 }, hasTouch: true })
+    test("a card the pane cannot hold opens with its top at the pane's top, and stays there", async ({ page }) => {
+      const j = journey(page)
+      await j.boot("/"); await j.land("Guillotine Control Top"); await until(page, j, false, "premise: the hand is shown"); await j.advance(1200); await j.readerLayoutSettled()
+      // so short a phone does not show the asking line at arrival: the player's own scroll brings it in
+      await page.locator("[data-land-ask-go]").evaluate((e) => e.scrollIntoView({ block: "center", behavior: "instant" })); await j.readerLayoutSettled()
+      await j.clickByMouse("[data-land-ask-go]", "Answer for Points"); await j.readerLayoutSettled()
+      const s = await look(page)
+      expect(s.card.b - s.card.t, "premise: the card is higher than the pane").toBeGreaterThan(s.pane.b - s.pane.t)
+      expect(Math.abs(s.card.t - s.pane.t), `the card's top is at the pane's top: ${s.card.t}, ${s.pane.t}`).toBeLessThanOrEqual(6)
+      await j.advance(3000)
+      expect(tops(await look(page)), "and stays").toEqual(tops(s))
+    })
+  })
+
+  // where today's screen stands: a take-up writes no scroll at all, though the highest card's last answer runs off at both sizes
+  for (const [w, h, touch] of [[390, 844, true], [1440, 900, false]] as const) for (const seat of ["Mount Top", "Guillotine Control Top"]) test.describe(`${w}x${h}, ${seat}`, () => {
+    test.use({ viewport: { width: w, height: h }, hasTouch: touch })
+    test("a tall screen is as it was: the card opens in place, and nothing scrolls", async ({ page }) => {
+      const { j, was, to } = await takeUp(page, seat, touch)
+      await to(499); await j.readerLayoutSettled(); await to(3000); await j.advance(1000)
+      const s = await look(page), audit = await stopQuestionScroll(page)
+      expect(audit.writes, "nothing writes a scroll").toEqual([])
+      expect(s.scroll, "the pane has not scrolled").toBe(0)
+      expect([s.card.t, s.row.t], "the card opens one deck step under the row of moves, which has not moved").toEqual([s.row.b + 16, was.row.t])
+      if (seat !== "Mount Top") expect(s.answers[2].b, "premise: this card's last answer runs off here, as it did").toBeGreaterThan(s.pane.b)
+    })
   })
 })
