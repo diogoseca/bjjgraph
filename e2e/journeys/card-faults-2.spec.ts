@@ -22,6 +22,18 @@ import { stopQuestionScroll, watchQuestionScroll } from "../fixtures/question-ge
  *
  * THE HOLD IS MADE LONG BY THE TEST, never by a wait: every article asked for after the first landing is kept back, and the clock
  * the hold counts with (`performance.now`) stands still from the moment the hand is held (`letGo` starts it again).
+ *
+ * MUTANTS (tests/artifacts/neural_app_mutants.mjs, `fault2-*`), each red at its own claim:
+ *   G0 hold-not-asked, at both sizes, and press-down-not-judged, lift-not-judged  → "the roll is still on, at its place and address"
+ *      map-deaf-with-no-hand (the hold's mark alone asked, no card)               → "a press on a place opens it", the Principle
+ *      finger-plays-the-hidden-card · enter-refused                               → "and no card was played by it" · "Enter on a card then plays it"
+ *   G1 take-up-stays-put, take-up-by-the-700-line                                 → "each answer's four corners are on the screen"
+ *      take-up-after-the-paint (the same scroll two frames late)                  → "the answers stand where they were first painted"
+ *      high-card-from-its-end · tall-phone-scrolls, computer-scrolls              → "the card's top is at the pane's top" · "nothing writes a scroll"
+ *      scrolls-with-all-in-view                                                   → covered-card.spec.ts, D-433 at 390x631
+ *   G2 take-up-not-asked · hand-waits-too                                         → "the question is still open, …" · "the move is played"
+ *   G4 pop-left-of-its-number · pop-over-its-number                               → "stays inside its own card" · "does not cover the number"
+ * NOT PINNED: a take-up at 641 to 1023 px wide, or on a phone on its side: nothing changed there, and nothing here says so.
  */
 
 type W = any

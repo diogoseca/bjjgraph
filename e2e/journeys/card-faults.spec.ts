@@ -493,7 +493,11 @@ test("F5: once the legend's key is gone, a frame no longer measures for it; whil
 })
 
 /** G3 (v1.416.3): ‹ AND ← GIVE ONE ANSWER. On the first place's first card ‹ was off while ← stepped back onto that place's "Guess the
- *  moves" card. ‹ is on whenever ← would step, off when it would not: one function, `_masterBack`, read by the key and the button. */
+ *  moves" card. ‹ is on whenever ← would step, off when it would not: one function, `_masterBack`, read by the key and the button.
+ *  MUTANTS (`fault2-back-*`): back-by-the-old-rule, back-forgets-the-moves → "‹ is on where ← steps"; back-always-on → "‹ off, and ←
+ *  does nothing". By hand, in gameplan.js (that runner does not serve it mutated): the moves asked by TAKING the step → "premise: the
+ *  session's first card, no moves open" and "→ comes back". NOT KILLED, equivalent: ← not asking `_masterBack`; where it says no, ← has
+ *  nowhere to go, and did nothing before it was asked. */
 for (const V of SIZES) test.describe(`G3, ${V.w}x${V.h}, ${V.touch ? "touch" : "mouse"}`, () => {
   test.use({ viewport: { width: V.w, height: V.h }, ...(V.touch ? { hasTouch: true, isMobile: true } : {}) })
 
