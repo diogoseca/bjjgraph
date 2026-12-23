@@ -66,7 +66,7 @@ No `cache: "no-cache"` anywhere — the edge serves these with real Cache-Contro
 footer, name or side. Top-right: card-layer ✕, then noninteractive grey `done/total` text.
 
 The star beside each graph seat label opens the list picker: outline if unsaved, gold if listed.
-It remains after card dismissal. Lists save whole techniques across both seats.
+With no list and no account: `_listDoor` (lists need one). It remains after card dismissal. Lists save whole techniques across both seats.
 
 Three modes share `renderLandCard`: `land` for a position, `attempt` for a technique or
 staged exchange, and `defense` above the escape hand. Every defending half owns its deck,
@@ -682,17 +682,17 @@ drawn inside a node at any zoom; zoom changes how many nodes you can see, never 
 
 ## 7. The pane
 
-One pane, anchored left, 360px: **the drawer** (v1.242.0, owner A5 / E1 / T-b), opened by one
+One pane, anchored left, 360px: **the drawer** (v1.242.0), opened by one
 drawer icon with no label (an amber dot while reviews are owed). It is ONE list, in the owner's
 order: Search, **Explore** (an expandable list: Positions, Transitions, Submissions, Systems,
-Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (v1.401.0; drawn at once, belt later): the goal
+Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (drawn at once, belt later): the goal
 slab (Master the game's door, with days to the next step) over the **badge**
 (not on a short phone, card up), a belted avatar (the map's, black's numbered), a cog (Settings); the badge opens
-Account (v1.409.0); under: Feedback, Terms, Privacy, GitHub. A card or a settled hover is the map's one look (`_lookAt`).
+Account; under: Feedback, Terms, Privacy, GitHub. A guest's (`data-guest`): Create account, Log in, avatar, goal. A card or a settled hover is the map's one look (`_lookAt`).
 Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game
 (`openCorridor`), and a stored `challenges` lands on the list, not written back. A lit page fades the rest of the
-map to 20%, easing on the wall clock. The icon stays reachable during a catch (U16 b, U66 a);
+map to 20%, easing on the wall clock. The icon stays reachable during a catch;
 opening the drawer pauses the roll through the same pane law.
 
 Desktop opening, "/" and the search icon under it (`openSearchPane`, phones too) focus Search. Cold index arrivals

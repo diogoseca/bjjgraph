@@ -150,7 +150,7 @@ async function story(page: Page, touch: boolean) {
     const row = document.querySelector('[data-explore-stats] [data-b="due"]') as HTMLElement
     return { h: Math.round(row.getBoundingClientRect().height), title: row.title }
   })
-  expect(hit.h, "the slab is its 44px door").toBe(44)
+  expect(hit.h, "a guest's goal is a door as tall as the badge's row (v1.418.0; the 44 px slab signed in: guest-foot.spec.ts 4)").toBe(48)
   expect(hit.title, "its tooltip says what a tap does").toMatch(/^Start today's session · /)
   await press(page, '[data-explore-stats] [data-b="due"]', "the goal slab", touch)
   await expect(page.locator(".ng-drill[data-practice-page]"), "a tap opens today's session (before: the brand read ‹ Master the game; v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)

@@ -173,10 +173,13 @@
          privacy, stars, and feedback should be a final line under the user card"). Its home is inside `.ng-you`, so the rules
          that hide you on a short phone hide it too. The badge's menu (v1.94.0 to v1.408.x) is gone (app.src.jsx `_footPress`).
          The slab keeps the old row's handles (`data-explore-stats`, `data-b="due"`): it IS that row, moved to the foot. -->
+    <!-- A GUEST'S FOOT (v1.418.0) is these same parts in another order (helmet.html, `[data-guest]`): "Create account" with the
+         log-in link beside it, then the avatar with the day's goal in the place of the name, then the last line. -->
     <div ref="{{ accountRef }}" class="ng-acctwrap">
+      <button type="button" class="ng-join" onClick="{{ openJoin }}">Create account</button>
       <div ref="{{ goalSlabRef }}" class="ng-goal" data-goal-slab="1" data-explore-stats="1">
         <button type="button" class="ng-goal-go ngStat" data-b="due" onClick="{{ openGoal }}" style="pointer-events:auto;">
-          <span class="ng-goal-txt"><span class="ng-goal-line" data-goal-line="1"></span><span class="ng-goal-thr" aria-hidden="true"><i></i></span></span>
+          <span class="ng-goal-txt"><span class="ng-goal-line" data-goal-line="1"></span><span class="ng-goal-thr" aria-hidden="true"><i></i></span><small data-goal-kept="1"></small></span>
           <span class="ng-goal-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"></path></svg></span>
         </button>
       </div>

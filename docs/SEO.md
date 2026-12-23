@@ -210,6 +210,9 @@ drawer shut, the Path open), and a page closed before it lands send nothing. Pin
 
 ### The allowance's wall (v1.404.0, WALLEV1)
 
+**Since v1.418.0 the app no longer talks to the edge's hold** (`neural/src/meter.src.js`): `METER_HOLD` must not be switched on with
+this app. The app's own wall, and the events below, are as they were.
+
 While a monthly allowance of new pages is held (the app's own, `NG_METER` in `neural/src/meter.src.js`, or the edge's,
 `METER_HOLD` in `site/allowance-edge.mjs`; both off today), the wall says what happens at it. Sent by the reader
 (`wallSeen`, `wallPress` in `neural/src/reader.src.js`) through `app.track()`; with both holds off nothing is sent.
@@ -227,6 +230,15 @@ which the edge writes on its wall; null when not a whole number), and `variant: 
 and `link` (a link in the wall's opening paragraph). `section_toggle`, `section_undo` and `section_settings` were sent in
 v1.404.0 only: since v1.405.0 the reader's tile that holds the edge's wall always shows and carries no ✕, so they cannot
 happen. No page text, address or account id. Pinned by `e2e/journeys/wall-events.spec.ts` and `tests/meter.test.mjs`.
+
+### Lists and the free account (v1.418.0)
+
+`neural_list_picker_opened` (the list menu opens) carries `door`: true when a guest with no list met "Lists are kept in a free
+account." in its place, false when the menu itself opened. The door has two `surface` values of its own, `lists-head` (the + beside Your
+lists) and `shared-save` (Save on a received class): there the menu never opens, so both are always `door: true`. `signin` is the
+menu opening by itself after a sign-in made from the door. For the old series, count `door: false` and leave `signin` out.
+The save line on a guest's first list is gone, so `neural_save_line_shown`, `_saved` and `_hidden` say `line: belt` or `done` only.
+A guest's "Create account" in the sidebar's foot has no event of its own: its press is `button.ng-join` in the automatic capture.
 
 ### Settings and the sidebar's foot (v1.409.0, SIDE2)
 

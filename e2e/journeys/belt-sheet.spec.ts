@@ -183,7 +183,10 @@ test("D1: with the drawing held, nothing it styles is on screen before its sheet
 // the drawer straight on the practice card) the sheet gives the slab the card's lower corners only (v1.401.0, LAB PARITY: the
 // owner's lab #38, #58, belt-art.css): that look is the sheet's too, and still not the browser's default (0px). STALE SPEC: the
 // one-look claim ran first on the build with the slab joined to the card, red at "the map's play" (radius "0px 0px 12px 12px")
-const STYLED_LOOKS = ["column|44px|12px|flex|48px|34px|block", "column|44px|0px 0px 12px 12px|flex|48px|34px|block"]
+// A GUEST'S FOOT (v1.418.0) has the goal on the badge's row, 48 px: the third look, and the one these guests rest on. The first is the
+// signed-in foot's now, so a guest shown it, for a frame, saw the foot change under the eye: claimed below, never.
+const SIGNED_IN_LOOK = "column|44px|12px|flex|48px|34px|block"
+const STYLED_LOOKS = [SIGNED_IN_LOOK, "column|44px|0px 0px 12px 12px|flex|48px|34px|block", "column|48px|12px|flex|48px|34px|block"]
 const STYLED = { has: (look: string) => STYLED_LOOKS.includes(look) }
 /** sampled on every animation frame and every DOM change from now: is the foot on screen (a box, nothing over it hiding it,
  *  no ancestor at opacity 0), and does it wear the sheet's look; the drawer's state beside it */
@@ -228,6 +231,7 @@ async function drawnAtOnce(page: Page, j: ReturnType<typeof journey>, how: strin
   const bad = S.filter((s) => s.shown && !STYLED.has(s.styled))
   expect(bad.slice(0, 3), `${how}: the foot is never on screen unstyled, from the press to the drawing landed (${S.length} frames and changes sampled)`).toEqual([])
   expect(S.some((s) => s.shown), `${how}: premise, the foot was seen on screen`).toBe(true)
+  expect(S.filter((s) => s.shown && s.styled === SIGNED_IN_LOOK).slice(0, 3), `${how}: a guest is never shown the signed-in foot first, not for a frame`).toEqual([])
   expect(S.filter((s) => s.open && !s.shown).slice(0, 3), `${how}: shown on the press: no frame or change open and not shown, from the press to the drawing landed`).toEqual([])
 }
 const HELD = { "app/belt-art.js": { never: true } }
@@ -323,7 +327,7 @@ test("D2: a failed load touches nothing: the drawer opens at once, styled; the n
   const t0 = Date.now()
   await j.clickByMouse(".ng-logo", "the drawer icon")
   expect(await shownNow(page), "shown at once, while the load is under way").toBe(true)
-  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-goal-go")!).height), "styled at once, before any load lands").toBe("44px")
+  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-goal-go")!).height), "styled at once, before any load lands (a guest's, 48 px)").toBe("48px")
   expect(Date.now() - t0, "at once").toBeLessThan(2_000)
   await expect.poll(() => page.evaluate(() => ((window as W).__neural._beltArtTries || 0) >= 1), { message: "premise: the first load failed" }).toBe(true)
   expect(await shownNow(page), "the failure leaves the drawer as it was: shown").toBe(true)
@@ -333,7 +337,7 @@ test("D2: a failed load touches nothing: the drawer opens at once, styled; the n
   await expect.poll(() => urls.length, { message: "asked again by the next open at the latest, under its own URL" }).toBe(2)
   expect(new URL(urls[1]).searchParams.get("retry")).toBe("1")
   await expect(page.locator(".ngAcctChip .ng-you-av .ng-belt-art"), "the retry lands: the belt is drawn").toHaveCount(1, { timeout: 30_000 })
-  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-goal-go")!).height), "still styled").toBe("44px")
+  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-goal-go")!).height), "still styled").toBe("48px")
 })
 
 /** ABORTED (M2): every request for the module aborted, the foot measured and pressed as a player presses it */
@@ -369,8 +373,10 @@ for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, hei
           disc: box(".ngAcctChip .ng-badge-av"), discShown: getComputedStyle(disc).visibility !== "hidden" && getComputedStyle(disc).display !== "none",
           belt: document.querySelectorAll(".ng-you-av .ng-belt-art").length, landed: !!(window as W).__neural._beltArt }
       })
-      expect([look.play, look.cog], "the foot's icons are their intended size: the slab's play 20 px, the cog 18 px").toEqual([[20, 20], [18, 18]])
-      expect([look.slab, look.chip], "the foot is laid out: the slab 44 px, you 48 px").toEqual([44, 48])
+      // a guest's foot since v1.418.0: the goal stands on the you row, as tall as it, its play 18 px (until then the slab over the row,
+      // 44 px with a 20 px play, which it still is signed in: guest-foot.spec.ts claim 4)
+      expect([look.play, look.cog], "the foot's icons are their intended size: the goal's play and the cog, 18 px").toEqual([[18, 18], [18, 18]])
+      expect([look.slab, look.chip], "the foot is laid out: the goal and you, one row of 48 px").toEqual([48, 48])
       expect({ disc: look.disc, shown: look.discShown, belt: look.belt, landed: look.landed }, "the avatar shows its disc without its belt").toEqual({ disc: [38, 38], shown: true, belt: 0, landed: false })
       // every control of the foot takes a press
       await press(".ng-you-cog", "the cog")
