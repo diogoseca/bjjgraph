@@ -78,7 +78,7 @@ export function ngBeltNextStep(row, ids) {
  * On the plan as it deals, most answers are reviews and a new thing is worth about a third of his average, so that line read 3
  * to 10 times too short (a replay of the plan on the built wire: "16 days" where 170 remain at 20 a day), and it punished
  * learning on a small record (280 days became 366 after six right answers). What replaces it, in order:
- *   the pace      `ngBeltPace`: a week's memory of his answers a day, never under today's goal
+ *   the pace      `ngBeltPace`: a few days' memory of his answers a day, never under today's goal
  *   the reviews   `ngBeltDue`: what he already holds comes due on the schedule's ladder, whatever he learns next
  *   the days      `ngBeltForecast`: the first day by which that pace covers those reviews, the new things and their reviews
  * THE FIVE CONSTANTS BELOW ARE THE RULE'S DIALS, each one line here and one line in tests/belt_avatar.test.mjs. The two
@@ -86,11 +86,11 @@ export function ngBeltNextStep(row, ids) {
  * tests/artifacts/_forecast_measure.mjs: run it when the plan's order, the rating or the schedule changes.
  */
 
-/** HOW FAST THE PACE FOLLOWS HIM: a day moves the average this share of the way to that day's answers. A seventh is a week's
- *  memory: half of a change is taken in 4.5 days, the last seven days carry 66% of it, and the days the store no longer keeps
- *  (31 and older) under 1%. A quarter reacts like a plain 7-day mean (one day of 100 after weeks of 20 reads 40 a day, not 31,
- *  and the line drops from 144 days to 56, not 78); a fourteenth leaves 11% of the weight on days nobody stored. */
-export const NG_BELT_PACE_SHARE = 1 / 7;
+/** HOW FAST THE PACE FOLLOWS HIM: a day moves the average this share of the way to that day's answers. A fifth (v1.419.0; a seventh
+ *  until then): half of a change is taken in 3.1 days, the last seven days carry 79% of it, and the days the store no longer keeps
+ *  (31 and older) 0.1%. One day of 100 after three weeks of 20 reads 37 a day that evening, and the line drops from 135 days to 67;
+ *  after two more weeks of 20 it holds at the goal again (138 days). `_forecast_measure.mjs --big 100` prints these. */
+export const NG_BELT_PACE_SHARE = 0.2;
 /** THE COMPLETED DAYS IT IS READ OVER: as many as the progress blob's `days` keeps. */
 export const NG_BELT_PACE_WINDOW = 30;
 /** NO DAYS BEFORE HE HOLDS THIS MANY THINGS: a first day's record swings the number by half with every answer (26, 33, 12 and 9
@@ -118,22 +118,19 @@ export const NG_BELT_DAYS_MAX = 3650;
  *   past   the keys of the completed days before today, oldest first
  *   goal   today's goal; `today` his answers so far today (the goal's own count: cards, moves and misses)
  *   mix    answers a stored card stands for (the store counts right cards only; half of a default day's answers are moves)
- * The days before his first stored one are not missed days; from it on a day with nothing stored counts as 0. TODAY ENTERS ONLY
- * ONCE IT PASSES THE AVERAGE, so the pace can rise during a session and never falls. Never under the goal: for a player under it
- * the days are the days if he meets it, and the line says so ("a day" after the goal).
- * Returns {pace, own, source}: `own` the average of his completed days alone; `source` "own" when his pace is over the goal,
- * else "goal". NOT COVERED: a miss is not stored, so at nine in ten right his own pace reads a tenth low, above the goal only.
+ * A day with nothing stored enters as 0 and eats up what was above the goal. THE FLOOR IS IN THE MEMORY, not only in the number
+ * shown (v1.419.0): the average never sinks under the goal, so a break builds no debt (with the floor on the shown number alone,
+ * two weeks away hid the next four days of 40), and the days before his first need no rule of their own. TODAY ENTERS ONLY ONCE
+ * IT PASSES THE AVERAGE, so the pace can rise during a session and never falls. For a player under the goal the days are the days
+ * if he meets it, and the line says so ("a day" after the goal).
+ * Returns {pace, source}: `source` "own" when his pace is over the goal, else "goal". NOT COVERED: a miss is not stored, so at
+ * nine in ten right his own pace reads a tenth low, above the goal only.
  */
 export function ngBeltPace({ days, past, goal, today, mix }) {
-  let pace = goal, started = false;
-  for (const k of past) {
-    const cards = days[k] || 0;
-    started = started || cards > 0;
-    if (started) pace += NG_BELT_PACE_SHARE * (cards * mix - pace);
-  }
-  const own = pace;
+  let pace = goal;
+  for (const k of past) pace = Math.max(goal, pace + NG_BELT_PACE_SHARE * ((days[k] || 0) * mix - pace));
   if (today > pace) pace += NG_BELT_PACE_SHARE * (today - pace);
-  return { pace: Math.max(goal, pace), own, source: pace > goal ? "own" : "goal" };
+  return { pace, source: pace > goal ? "own" : "goal" };
 }
 
 /**
