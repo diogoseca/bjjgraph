@@ -288,6 +288,7 @@ for (const v of VIEWS) test.describe(v.name, () => {
     await press(page, "[data-shared-save]", "Save again", v.touch)
     await logInFromDoor(page, v.touch)
     expect((await received()).class, "signed in: the class is still there").toEqual([...want].sort())
+    expect(await lists(page), "and not kept by the sign-in: Save is asked again").toEqual([])
     if (!(await page.locator("[data-shared-save]").isVisible())) await press(page, "[data-share-open]", "the class's cue", v.touch)
     await press(page, "[data-shared-save]", "Save, signed in", v.touch)
     await expect.poll(async () => (await lists(page)).map((l: W) => [...l.items].sort()), { message: "kept" }).toEqual([[...want].sort()])

@@ -587,7 +587,7 @@ test("INSTALLS: both deploys install with `npm ci --ignore-scripts` on the comma
 // before the build; a job that runs Playwright installs Chromium by its own step first. Across EVERY workflow: no
 // `npm install|i|add|update`, every `npm ci` carries the flag on its own command line, and the flag appears nowhere else
 // (a run line or an env value would reach `npm run` and skip its post hooks). Zero installs read is red.
-const CI_WORKFLOWS = { "e2e-full.yml": 5, "e2e-gen.yml": 2, "ci-validate.yml": 1 }; // the npm ci lines each holds: build 2, shards 2, gen 1
+const CI_WORKFLOWS = { "e2e-full.yml": 6, "e2e-gen.yml": 2, "ci-validate.yml": 1 }; // the npm ci lines each holds: build 2, shards 2, gen 2
 const PLAYWRIGHT_RUNS = /^npm (test|run (e2e:gen|test:curated|e2e))\b/;
 const BUILDS = /^npm run (build|regenerate:neural)\b/;
 function shellParts(run) {
@@ -761,6 +761,23 @@ test("e2e-full: every push to dev runs the full suite, one run per burst, and ch
   assert.match(wf.concurrency.group, /github\.ref/);
   const listed = Object.values(wf.jobs).flatMap((j) => j.steps || []).filter((s) => /node scripts\/deploy_gate\.mjs check --listed/.test(s.run || ""));
   assert.equal(listed.length, 1, "exactly one step checks Playwright's own selection against the rows");
+});
+
+// v1.418.1: a deploy is keyed and a pull request's build is not, so v1.418.0 was green on its pull request and red in the
+// deploy's own gate. The gen job runs that gate on a copy keyed by the real emitter, after the generated suite has read the
+// site as it was built. That no step here may be conditional or tolerated is the test below's.
+test("e2e-full: the deploy's own gate also runs on a site keyed as a deploy is, after the suite that reads the unkeyed one", () => {
+  const steps = workflow("e2e-full.yml").jobs.gen.steps, at = (run) => steps.map((s, i) => ((s.run || "").trim() === run ? i : -1)).filter((i) => i >= 0);
+  const [gen, key, gate] = ["npm run e2e:gen", "node scripts/key_tested_site.mjs source/public", "npm run test:curated"].map((run) => {
+    const found = at(run); assert.equal(found.length, 1, `exactly one step runs \`${run}\``); return found[0];
+  });
+  assert.ok(gen < key, "the generated suite reads the site before it is keyed");
+  assert.equal(gate, key + 1, "the gate runs right after the keying");
+  const src = steps.findIndex((s) => s["working-directory"] === "source" && /^npm ci/.test(s.run || ""));
+  assert.ok(src >= 0 && src < key, "the emitter that writes the key is installed before it");
+  assert.equal(steps.find((s) => /actions\/checkout@/.test(s.uses || ""))?.with?.["fetch-depth"], 0, "the publication journeys read complete history");
+  // ...and nothing before the gate cuts it: Playwright's diff capture fetches a pull request's base with --depth=1, which leaves the checkout shallow
+  for (const config of ["playwright.gen.config.ts", "playwright.config.ts"]) assert.match(readFileSync(new URL(`../e2e/${config}`, import.meta.url), "utf8"), /^  captureGitInfo: \{ commit: true, diff: false \},$/m, `${config}: no diff capture, or the history is cut before the gate reads it`);
 });
 
 // v1.263.3 (GATE6 part 5, the reviewer's finding 5 on #388): the promotion rule relies on the push-run being the WHOLE
