@@ -54,6 +54,11 @@ async function service(page: Page) {
     w.supabase = { createClient: (...args: W[]) => {
       const client = real.createClient(...args), auth = client.auth, read = auth.getSession
       const who = { email: "player@example.com", name: "Player" }
+      // a network's order, on request (`__late`): the account's lists arrive after its own page has read the class's link
+      const from = client.from
+      client.from = (table: string) => { const q = from(table), ask = q.maybeSingle
+        q.maybeSingle = async () => { for (let i = 0; w.__late && i < 400; i++) { if (w.__neural?.user && w.__neural._idIndex && w.__neural._sharedIncoming) { w.__late = 0; w.__cameLate = 1 } else await new Promise((r) => setTimeout(r, 25)) } return ask() }
+        return q }
       auth.signInWithPassword = async () => { w.__authOwnerFixture.emit("SIGNED_IN", "list-door-a", who); return { data: {}, error: null } }
       auth.signUp = async () => ({ data: { user: { id: "list-door-a" }, session: null }, error: null })   // the confirmation is in the mail
       auth.signInWithOAuth = async ({ options }: W) => {
@@ -328,8 +333,9 @@ for (const v of VIEWS) test.describe(v.name, () => {
     const row = await page.evaluate((id) => (window as W).__authOwnerFixture.cloudOf(id), A)
     expect(Object.keys(row.lists), "premise: the account holds the class").toHaveLength(1)
     await classArrives(page, before.code)
-    await page.evaluate(([id, r]) => (window as W).__authOwnerFixture.seedCloud(id, r), [A, row] as const)
+    await page.evaluate(([id, r]) => { const w = window as W; w.__authOwnerFixture.seedCloud(id, r); w.__late = 1 }, [A, row] as const)
     await saveAtTheDoor(page, v.touch); await logInFromDoor(page, v.touch)
+    expect(await page.evaluate(() => (window as W).__cameLate), "premise: the class was on offer in the account when its lists arrived").toBe(1)
     await keptOnce(page, [want], "the account holds it already: no second copy")
   })
 
