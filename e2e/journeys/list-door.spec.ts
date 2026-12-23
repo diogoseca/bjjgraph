@@ -81,19 +81,22 @@ async function guest(page: Page, path = "/", blob: W = PRACTISED, payloads?: Rec
   await waitNeuralAuthOwner(page, null, { decksHeld: !!payloads })
   return j
 }
-/** a press where a player presses: the first match on the screen that answers at its own centre */
+/** a press where a player presses: the first match on the screen that answers at its own centre, once it has come to rest. The sign-in
+ *  form rises 8 px in its first 0.28 s, from invisible: "Log in", 14 px tall, was measured as that began, and by the click it had risen
+ *  off the point, so the press did nothing (2 of 40 fresh browsers, 23 Dec 2026). What moves for ever is taken as it is. */
 async function press(page: Page, sel: string, what: string, touch: boolean) {
   await barTakes(page)
   let at: { x: number; y: number } | null = null
   await expect.poll(async () => (at = await page.evaluate((s) => {
+    const moving = (e: Element | null): boolean => !!e && (e.getAnimations().some((a) => a.playState === "running" && a.effect?.getComputedTiming().endTime !== Infinity) || moving(e.parentElement))
     for (const el of document.querySelectorAll(s)) {
-      if (!el.getClientRects().length) continue
+      if (!el.getClientRects().length || moving(el)) continue
       el.scrollIntoView({ block: "nearest" })
       const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y)
       if (top && (top === el || el.contains(top))) return { x, y }
     }
     return null
-  }, sel)), { message: `${what}: on the screen, and what a press at its centre reaches` }).not.toBeNull()
+  }, sel)), { message: `${what}: on the screen, at rest, and what a press at its centre reaches` }).not.toBeNull()
   if (touch) await page.touchscreen.tap(at!.x, at!.y); else await page.mouse.click(at!.x, at!.y)
 }
 const lists = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return a.listsArray().map((id: string) => ({ name: a.lists[id].name, items: [...a.lists[id].items] })) })
