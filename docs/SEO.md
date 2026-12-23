@@ -375,7 +375,7 @@ links point to the ordinary human-facing article. The API describes anonymous
 
 `npm run regenerate:sitemaps` runs right after the export and publishes the sitemap a
 second time: `sitemap-index.xml` and the ten files it names, one per family (the home,
-privacy and terms pages; learning; principles; systems; positions; transitions;
+privacy, terms and contact pages; learning; principles; systems; positions; transitions;
 submissions), with the Top/Bottom and Attacker/Defender pages in files of their own. A
 search engine reports its indexing per sitemap file, so the families can be read apart.
 `sitemap.xml` is unchanged and stays the full list every script and gate reads.

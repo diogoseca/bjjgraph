@@ -226,7 +226,7 @@ let ngBoots = 0;
 // mounts another owner's instance, which takes nothing: the shelf is lost there exactly as before (the host replaced the
 // instance then too). Document memory only, never storage: a reload empties it, as before; nothing is stored or synced.
 let ngShelf = null;
-const NG_LEGAL_PAGE = /^\/(privacy|terms)(?:\.html|\/)?$/;
+const NG_LEGAL_PAGE = /^\/(privacy|terms|contact)(?:\.html|\/)?$/;
 const NG_LAYER_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const NG_LAYER_ORDER = ["film", "card", "hand"];
 // THE CAMERA'S MOTION (v1.219.0; see `_camStep`). Module scope, so an app built without its
@@ -1885,7 +1885,7 @@ class Component extends DCLogic {
     this._initAuth();     // signed-in? real identity + merge-on-pull cloud sync (facade-gated)
     this.paused = false;
     this.applyFont();
-    // LEGAL3: on /privacy or /terms the box is the page. It opens here, from the article the server sent, before the graph is fetched.
+    // LEGAL3: on /privacy, /terms or /contact the box is the page. It opens here, from the article the server sent, before the graph is fetched.
     { const k = NG_LEGAL_PAGE.exec(location.pathname); if (k) { this._legalHold = true; this.openLegal(k[1], { arrival: true, hash: location.hash }); } }
     let data = null, graphBytes = null;
     for (let attempt = 0; attempt < 5 && !data; attempt++) {
@@ -6943,9 +6943,10 @@ class Component extends DCLogic {
     const kids = [...art.children], date = kids.find((n) => n.tagName === "P" && /^effective date/i.test(at(n)));
     let i = kids.findIndex((n) => n.tagName === "H2" && /^in short$/i.test(at(n))), short = [];
     if (i >= 0) { kids[i].remove(); while (kids[++i] && kids[i].tagName !== "H2") short.push(kids[i]); }
-    // no "In short" yet: the page's first section, heading and all. Never its opening paragraphs, which name the operator (the owner's
-    // note on U150, 12 Nov: the short box never prints that name or "an individual"; legal-pages.spec.ts derives the name and pins it)
-    else if ((i = kids.findIndex((n) => n.tagName === "H2")) >= 0) do short.push(kids[i]); while (kids[++i] && kids[i].tagName !== "H2");
+    // no "In short": the page's first section, heading and all. Never its opening paragraphs, which name the operator (the owner's
+    // note on U150, 12 Nov: the short box never prints that name or "an individual"; legal-pages.spec.ts derives the name and pins it).
+    // A page with no section at all (Contact, v1.419.0) is short already: all of it, and no "Extended version" (`_legalFill`: no rest).
+    else if (kids[0]) { i = Math.max(0, kids.findIndex((n) => n.tagName === "H2")); do short.push(kids[i]); while (kids[++i] && kids[i].tagName !== "H2"); }
     // an item that OPENS with a bold phrase ("**What we keep.** ...") shows it as the item's heading; a bold word inside a sentence stays
     short.forEach((n) => { n.remove(); n.querySelectorAll(":scope>li").forEach((li) => { const f = [...li.childNodes].find((c) => c.nodeType == 1 || at(c)); if (f?.tagName == "STRONG") f.dataset.lead = ""; }); });
     date?.remove();

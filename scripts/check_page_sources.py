@@ -45,6 +45,7 @@ HAND_WRITTEN = {
     "index.md": "the home page, an authored root page with no JSON generator (docs/SEO.md)",
     "privacy.md": "the privacy policy, a legal text",
     "terms.md": "the terms of use, a legal text",
+    "contact.md": "the contact page: where to write, a few lines and no data behind them",
     "Game Over.md": "the terminal state: frontmatter only, and its alias makes [[game-over]] resolve",
     "Tree.md": "frontmatter only, the retired tree page's address (/Tree redirects home)",
 }

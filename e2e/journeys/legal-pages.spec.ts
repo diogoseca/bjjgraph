@@ -25,6 +25,9 @@ import { journey, type Journey } from "../dsl"
  *   6. From Settings reached through a hidden section's message (drawer shut), the box changes nothing about the roll either, its pause
  *      included: that press on the article is reading, and reading already holds the roll. Every way to the box from a roll is held
  *      before the box opens, so the box has no pause of its own (one was built and could not be reached by any press).
+ *   7. /contact (v1.419.0) is held to claim 1 as the two legal pages are, except that it has no section: the box shows the whole page and
+ *      no "Extended version" row. Its Privacy Policy link opens the privacy box in place and the address follows; its two links to the
+ *      project open a new tab and its address to write to does not. It is pressed for real, at the three sizes.
  *
  * DRAWN and OWNS are polled for up to 5 s: the modal card enters with a 0.28 s fade (ngCardIn), and a single sample taken as the box
  * appears reads it half transparent (measured: opacity 0.51). The claim is about the box once it has settled.
@@ -49,7 +52,7 @@ const BOX = (kind: string) => `.ng-legal[data-legal="${kind}"]`
 const TICK = 1000 / 60 + 1
 
 /** The page as the server sent it, split the way the claim reads it: the "In short" section, else the page's first section (heading and
- *  all). `controller` is the name the privacy page itself prints as its data controller ("The data controller is **...**", the owner's U151 a),
+ *  all), else, for a page with no section (Contact), all of it. `controller` is the name the privacy page itself prints as its data controller ("The data controller is **...**", the owner's U151 a),
  *  never typed here: the one name the short boxes must never print, on either page. */
 async function served(page: Page, path: string) {
   const html = await (await page.request.get(path)).text()
@@ -61,7 +64,7 @@ async function served(page: Page, path: string) {
     const at = kids.findIndex((n) => n.tagName === "H2" && /^in short$/i.test(norm(n.textContent!)))
     const short: Element[] = []
     if (at >= 0) for (let i = at + 1; kids[i] && kids[i].tagName !== "H2"; i++) short.push(kids[i])
-    else { let i = kids.findIndex((n) => n.tagName === "H2"); if (i >= 0) do short.push(kids[i]); while (kids[++i] && kids[i].tagName !== "H2") }
+    else { let i = Math.max(0, kids.findIndex((n) => n.tagName === "H2")); do short.push(kids[i]); while (kids[++i] && kids[i].tagName !== "H2") }
     const blocks = (els: Element[]) => els.flatMap((e) => e.matches("p,li") ? [e] : [...e.querySelectorAll("p,li")]).map((e) => norm(e.textContent!)).filter(Boolean)
     const rest = kids.filter((n) => n !== date && !short.includes(n) && !(at >= 0 && n === kids[at]))
     const words = (s: string) => s.split(" ").slice(0, 4).join(" ")
@@ -129,7 +132,7 @@ const sameClocks = (a: { timers: number[], decision: number | null }, b: { timer
 /** Claim 1's checks on an open box: the page's title, date and words, all of the page inside, its two controls owning their centres. */
 async function expectPageBox(page: Page, path: string, label: string) {
   const s = await served(page, path), kind = path.slice(1).replace(/#.*/, "")
-  expect(s.allBlocks.length, `premise: ${path} has paragraphs`).toBeGreaterThan(5)
+  expect(s.allBlocks.length, `premise: ${path} has paragraphs`).toBeGreaterThan(path === "/contact" ? 3 : 5)
   const box = page.locator(BOX(kind))
   await expect(box.locator("#ng-legal-h"), `${label}: the page's own title (the box head; the extended text has h2s of its own)`).toHaveText(s.title, { timeout: 30_000 })
   await expect(box.locator("[data-legal-sub]"), `${label}: the page's own date`).toContainText(s.date)
@@ -146,7 +149,9 @@ async function expectPageBox(page: Page, path: string, label: string) {
     `${label}: the short part's headings are the page's (no "In short" label)`).toEqual(s.shortHeads)
   expect(s.allBlocks.filter((b) => !text.includes(b)), `${label}: every paragraph and list item of the page is in the box`).toEqual([])
   await expect.poll(() => drawn(page, s.shortFirst, BOX(kind) + " [data-legal-short]"), { message: `${label}: "${s.shortFirst}" is drawn`, timeout: 5000 }).toBe("")
-  for (const [sel, what] of [["[data-legal-close]", "the ✕"], ["[data-legal-more]", "Extended version"]])
+  // a page that is all short has no longer version to offer (Contact): its row is not drawn
+  if (!s.restFirst) await expect(box.locator("[data-legal-more]"), `${label}: nothing more, so no "Extended version"`).toBeHidden()
+  for (const [sel, what] of [["[data-legal-close]", "the ✕"], ...(s.restFirst ? [["[data-legal-more]", "Extended version"]] : [])])
     await expect.poll(async () => (await owns(page, BOX(kind) + " " + sel)).why, { message: `${label}: ${what} is on screen and owns its centre`, timeout: 5000 }).toBe("")
   return s
 }
@@ -174,6 +179,24 @@ for (const vp of VIEWPORTS) {
         expect((await j.beats()).map((b) => b.beat).filter((b) => b === "options_dealt" || b === "roll_staged"), `${path}: no hand, nothing staged`).toEqual([])
         await expect(page.locator(BOX(path.slice(1))), `${path}: the box is still up`).toBeVisible()
       }
+      expect(errors, "no page error").toEqual([])
+    })
+
+    test(`arriving on /contact opens the whole page in the box, with no "Extended version", and its Privacy link opens that box (${vp.width}x${vp.height})`, async ({ page }) => {
+      const errors: string[] = []; page.on("pageerror", (e) => errors.push(String(e)))
+      const j = journey(page)
+      await j.boot("/contact"); await j.advance(4000)
+      const s = await expectPageBox(page, "/contact", "/contact")
+      expect(s.restFirst, "premise: the page has no section, so nothing is left for a longer version").toBe("")
+      await expect(page.locator(BOX("contact") + " [data-legal-sub]"), "no date on this page").toHaveText("bjjgraph.org")
+      const r = await roll(page)
+      expect({ path: r.path, title: r.title, hold: r.hold, pos: r.pos, hand: r.hand }, "its own address and title, and nothing dealt").toEqual({ path: "/contact", title: s.tab, hold: true, pos: null, hand: "" })
+      const links = await page.locator(BOX("contact") + " [data-legal-short] a").evaluateAll((as) => (as as HTMLAnchorElement[]).map((a) => [a.protocol, a.host, a.target]))
+      expect(links, "write to us in place, the project in a new tab, the privacy page in the box")
+        .toEqual([["mailto:", "", ""], ["https:", "github.com", "_blank"], [new URL(page.url()).protocol, new URL(page.url()).host, ""], ["https:", "github.com", "_blank"]])
+      await press(page, j, BOX("contact") + ' [data-legal-link="privacy"]', vp.touch, "the Privacy Policy link")
+      await expectPageBox(page, "/privacy", "privacy from the contact box")
+      expect(new URL(page.url()).pathname, "the arrival's address follows the box").toBe("/privacy")
       expect(errors, "no page error").toEqual([])
     })
 

@@ -3773,6 +3773,21 @@
    "url": "/privacy"
   },
   {
+   "id": "contact-static",
+   "area": "Legal",
+   "name": "Contact, static view",
+   "reach": "bjjgraph.org/contact; the foot of every page links it",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "content/contact.md (authored)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "One paragraph and three points, no section.",
+   "proof": "body[data-slug=\"contact\"] h1 \"Contact\" + a[href=\"mailto:support@bjjgraph.org\"]",
+   "url": "/contact"
+  },
+  {
    "id": "terms-box",
    "area": "Legal",
    "name": "Terms box over the app (short version)",
@@ -3808,6 +3823,23 @@
    "notes": "",
    "proof": ".ng-legal[data-legal=\"privacy\"] [data-legal-short]",
    "url": "/privacy"
+  },
+  {
+   "id": "contact-box",
+   "area": "Legal",
+   "name": "Contact box over the app",
+   "reach": "Open /contact with JS",
+   "needs": "JS on, app working",
+   "drawnBy": "neural/src/app.src.jsx openLegal('contact') (reads the page's own article)",
+   "openers": [
+    "URL /contact"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "The whole page: it has no section, so there is no 'Extended version'.",
+   "proof": ".ng-legal[data-legal=\"contact\"] [data-legal-short]",
+   "url": "/contact"
   },
   {
    "id": "legal-box-extended",
