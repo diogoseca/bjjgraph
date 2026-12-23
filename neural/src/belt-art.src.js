@@ -96,11 +96,13 @@ export const NG_BELT_PACE_WINDOW = 30;
 /** NO DAYS BEFORE HE HOLDS THIS MANY THINGS: a first day's record swings the number by half with every answer (26, 33, 12 and 9
  *  days over a first session, on the old rule), and 20 things is the end of a first goal. */
 export const NG_BELT_MIN_THINGS = 20;
-/** WHAT A NEW THING COSTS: this many are needed for the points one held thing brings, so a new thing counts a third of a held
- *  one. MEASURED, not chosen: a new player's road to the first stripe on the plan's own order took, at the median morning, 3.30,
- *  3.01 and 2.47 times the things his average predicts, at 20, 50 and 100 answers a day (the probe above prints these). The plan
- *  goes broad (by win chance) where the rating pays for depth, so it is a property of the plan's order and moves with it. */
-export const NG_BELT_NEW_COST = 3;
+/** WHAT A NEW THING COSTS: this many are needed for the points one held thing brings, so a new thing counts half a held one.
+ *  MEASURED, not chosen, and again for v1.421.0's order (the plan goes deeper, so a new thing is worth more; 3 until then), on eleven
+ *  simulated roads to the first stripe at 20 answers a day and four at 50. ONE NUMBER CANNOT FIT EVERY PLAYER: the line does not know
+ *  how often he is wrong (a miss is not stored). At 20 a day, the forecast over the days truly left, at the middle morning: 1.19 (gi)
+ *  and 1.30 (no-gi) with every answer right, 0.75 to 0.97 (five roads) with nine in ten right. 1.6 would fit the first and 2.3 the
+ *  second; 2 leaves nobody more than about a third off. The probe above prints these. */
+export const NG_BELT_NEW_COST = 2;
 /** WHAT A HELD THING READS ON AVERAGE while its reviews are done on time: its recall falls from 1 to 0.9 between two reviews,
  *  and the mean of that fall is (1 - 0.9) / -ln 0.9. It keeps a break from blowing the days up: faded things need their review
  *  (which `ngBeltDue` owes), not that many new things learned. */

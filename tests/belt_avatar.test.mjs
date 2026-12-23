@@ -270,28 +270,31 @@ test("a row nothing can read is owed nothing, and never stops the walk", () => {
 });
 
 // ── THE DAYS (v1.413.0): the answers the step still needs, at that pace ─────────────────────────────────────────────────────
-// U1: 100 things hold 100 points, so a held one is worth 1; 20 points to go is 20 held things' worth, which is 60 new ones
+// U1: 100 things hold 100 points, so a held one is worth 1; 20 points to go is 20 held things' worth, which is 40 new ones
 const U1 = { to: 20, points: 1100, kept: 1100, items: 100, pace: 20, due: [] };
 const forecast = (input) => ngBeltForecast({ ...U1, ...input });
 /** U4's and U7's record: 100 things that held 100 points when just answered, faded to 50 after a break. */
 const LAPSED = { points: 1050, kept: 1100 };
 
-test("the dials of the answers needed: a new thing takes three, held things read as reviewed on time", () => {
-  assert.equal(NG_BELT_NEW_COST, 3);
+test("the dials of the answers needed: a new thing takes two, held things read as reviewed on time", () => {
+  assert.equal(NG_BELT_NEW_COST, 2);
   assert.ok(Math.abs(NG_BELT_KEPT - (1 - 0.9) / -Math.log(0.9)) < 5e-5, "the mean of a recall falling from 1 to 0.9 between two reviews");
 });
 
-test("U1 a new thing is a third of a held one, and its own reviews are answers too", () => {
-  // 60 new things in 7 days: each day's share is reviewed 1 and 4 days on, so (6 + 3) / 7 reviews each: 60 × 16 / 7 = 137.1 of 140
+test("U1 a new thing is half a held one, and its own reviews are answers too", () => {
+  // 40 new things in 4 days: each day's share is reviewed 1 day on, so 3 / 4 reviews each: 40 × 7 / 4 = 70 of 80
+  assert.ok(20 * 4 >= 40 * (1 + 3 / 4) && 20 * 3 < 40 * (1 + 2 / 3), "premise: the fourth day is the first that holds them");
+  assert.equal(forecast(), 4);
+  // 30 points to go, 60 new things in 7 days: reviewed 1 and 4 days on, so (6 + 3) / 7 reviews each: 60 × 16 / 7 = 137.1 of 140
   assert.ok(20 * 7 >= 60 * (1 + (6 + 3) / 7) && 20 * 6 < 60 * (1 + (5 + 2) / 6), "premise: the seventh day is the first that holds them");
-  assert.equal(forecast(), 7);
+  assert.equal(forecast({ to: 30 }), 7);
 });
 
 test("U2 the days are whole, and never none: a step inside today's pace is one day", () => assert.equal(forecast({ pace: 60 }), 1));
 
-test("U3 the reviews he owes come out of the same answers", () => assert.equal(forecast({ due: [40, 0, 0, 20] }), 11));
+test("U3 the reviews he owes come out of the same answers", () => assert.equal(forecast({ due: [40, 0, 0, 20] }), 8));
 
-test("U4 after a break the held things read as recalled: the faded points are not new things to learn", () => assert.equal(forecast({ ...LAPSED, to: 70 }), 10));
+test("U4 after a break the held things read as recalled: the faded points are not new things to learn", () => assert.equal(forecast({ ...LAPSED, to: 70 }), 6));
 
 test("U5 the dial of the gate: no days before he holds 20 things", () => {
   assert.equal(NG_BELT_MIN_THINGS, GATE);

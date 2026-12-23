@@ -3,7 +3,7 @@
 // The goal slab's days (neural/src/belt-art.src.js, `ngBeltForecast`) rest on one constant measured on today's plan,
 // NG_BELT_NEW_COST: how many new things bring the points one held thing brings. It moves when the plan's order, the rating or the
 // schedule's ladder changes, and nothing in the unit suite can see that. RUN THIS THEN, and set the constant from its `new cost`
-// column if the middle of it has left 3.
+// column if the middle of it has left 2, and from `forecast ÷ truth`, all right and nine in ten right alike.
 //
 // WHAT IT DOES: a new player answers N a day, all right (or a share of them, seeded), on the app's own planner, schedule and
 // rating, built from the emitted wire in node (no browser), day after day until the first stripe is his. Each morning it asks the
