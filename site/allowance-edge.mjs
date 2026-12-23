@@ -8,6 +8,10 @@
 // Response object the site serves today, with no store read, no subrequest and no log line
 // (tests/allowance_edge.test.mjs proves all three). Turning it on is a Pages variable.
 //
+// THE APP NO LONGER TELLS IT WHO IS READING (v1.418.0): `X-Bjj-Free`, `X-Bjj-Device` and the token below were
+// sent by the reader from v1.410.0 to v1.417.x only, and it does not read `X-Bjj-Allowance`. SO NEVER SWITCH THE HOLD ON
+// WITH THIS APP: a signed-in reader, and a page whose questions are answered, would be held as any visitor's.
+//
 // ON, for a GET of a Positions, Transitions or Submissions article that the site serves as HTML,
 // one verdict per response:
 //   · A PREFETCH is never counted and never served: a request whose `Sec-Purpose`, `Purpose` or

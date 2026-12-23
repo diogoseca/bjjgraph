@@ -156,6 +156,24 @@
      `data-master-card`, PUX1's `ngMasterCard`; its list behind ≡ is no card), and you come back when it folds (≡, or the
      slab's press, which is the practice branch's) */
   @media (max-width:640px) and (max-height:699px){[data-practice-page]:has([data-master-card]) [data-you-row]{display:none;}}
+  /* A GUEST'S FOOT (v1.418.0, the owner's pick of three drawings, 23 Dec 2026): the button on top with "Log in" beside it, the day's
+     goal in the place of the word "Guest", then the last line, under the goal and out to the foot's right edge. The same parts, moved by these rules alone while the
+     foot wears `data-guest` (app.src.jsx `_paintBadgeCta`: nobody signed in, Master the game shut), so a signed-in foot, and any
+     foot under the practice card, is what it was to the pixel. The avatar keeps its spot (the map's player stands on it: the
+     tokens above are not touched). 61 px beside the button = 14, the link's 39, and 8; 70 and 56 = the foot's side padding,
+     the avatar or the cog, and a gap. White on the button is 5.0 to 1 at its palest, on the blue it replaces 4.3. The white belt's
+     thread is a quieter grey here; every other belt keeps its colour. */
+  .ng-join{height:44px;padding:0 13px;border:0;border-radius:12px;background:linear-gradient(135deg,#4763ee,#6a4cf0);box-shadow:inset 0 1px 0 rgba(255,255,255,.18);font:700 14px/18px "Plus Jakarta Sans",sans-serif;color:#fff;cursor:pointer;}
+  .ng-acctwrap:not([data-guest])>.ng-join{display:none;}
+  .ng-acctwrap[data-guest]{position:relative;gap:10px;}
+  [data-guest]>.ng-join{margin-right:61px;}
+  [data-guest] .ng-goal{position:absolute;z-index:1;left:70px;right:56px;bottom:var(--ng-you-pb);}
+  [data-guest] .ng-goal .ng-goal-go{height:var(--ng-you-row);padding:0;align-items:center;gap:6px;border:0;background:none;}
+  [data-guest] .ng-goal-txt{gap:0;}
+  [data-guest] .ng-goal-line{font-size:14px;line-height:18px;}
+  [data-guest] .ng-goal-thr{margin:5px 0 3px;}
+  [data-guest] [data-belt=white] .ng-goal-thr>i{--belt:#a9b0c4;}
+  [data-guest] .ng-goal-play svg{width:18px;height:18px;}
   /* you, the drawer's last row: the badge (the belted avatar, the name and what you know; it opens Settings on Account), the guest's
      link, the cog (Settings, on General), and the last line under it (SIDE2, v1.409.0) */
   .ng-you{position:relative;display:flex;align-items:center;gap:10px;height:var(--ng-you-row);min-width:0;}
@@ -170,11 +188,15 @@
   .ngSignupCta:hover{text-decoration:underline;}
   .ngSignupCta[data-cta="save"]{color:#e9cf98;}
   .ngSignupCta::after{content:"";position:absolute;left:50%;top:50%;width:max(calc(100% + 8px),44px);height:44px;transform:translate(-50%,-50%);}
+  [data-guest] .ngSignupCta{left:auto;right:8px;top:-41px;height:18px;font-size:13px;line-height:18px;color:#c4cbdd;}
+  [data-guest] .ngAcctChip{flex:none;width:var(--ng-you-row);}
   .ng-you-cog{position:relative;flex:none;width:34px;height:34px;display:grid;place-items:center;padding:0;border:0;border-radius:10px;background:none;color:#c7cde0;cursor:pointer;transition:background-color .15s,color .15s;}
   .ng-you-cog::after{content:"";position:absolute;inset:-5px;}
   .ng-you-cog:hover{background:rgba(255,255,255,.06);color:#f0f2fa;}
   .ng-you-cog svg{width:18px;height:18px;display:block;}
-  :is(.ng-goal-go,.ngAcctChip,.ngSignupCta,.ng-you-cog,.ng-last>*):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
+  [data-guest] .ng-you-cog{margin-left:auto;}
+  [data-guest] :is(.ng-goal-play,.ng-you-cog){color:#aab3ca;}
+  :is(.ng-join,.ng-goal-go,.ngAcctChip,.ngSignupCta,.ng-you-cog,.ng-last>*):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
   /* THE LAST LINE (SIDE2, v1.409.0; the owner, 17 Dec: "the terms, privacy, stars, and feedback should be a final line under the
      user card"): Feedback, Terms, Privacy, GitHub ★ N, under the name's column, in the foot's 48 px bottom padding, 12 px under
      the row. Each target is the word and 6 px either side, down to the foot's edge (`::after`: 36 px tall, 24 of line and the 12
@@ -189,12 +211,14 @@
   .ng-last>:after{content:"";position:absolute;inset:0 -6px -12px;}
   .ng-last>:hover{color:#cbd4e6;}
   .ng-last i{font-style:normal;}
+  [data-guest] .ng-last{max-width:none;}
   @media (max-width:379px){.ng-last a>i{display:none;}}
   @media (max-width:640px) and (max-height:699px){[data-practice-page]:has([data-master-card]) .ng-acctwrap{padding-bottom:12px;}}
-  /* what you know, under your name (`_paintKnown`): "N mastered · N moves", nothing for a new player, amber while nothing saves */
-  .ng-badge-who small{display:block;margin-top:1px;font:500 12px/16px "Plus Jakarta Sans",sans-serif;color:#9aa2bd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-  .ng-badge-who small:empty{display:none;}
-  .ng-badge-who small[data-err]{color:#e9bd70;}
+  /* what you know, under your name (`_paintKnown`): "N mastered · N moves", nothing for a new player, amber while nothing saves;
+     and where a guest's cards are kept, under the thread (`data-goal-kept`, `_paintBadgeCta`) */
+  .ng-acctwrap small{display:block;margin-top:1px;font:500 12px/16px "Plus Jakarta Sans",sans-serif;color:#9aa2bd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .ng-acctwrap small:empty{display:none;}
+  .ng-acctwrap small[data-err]{color:#e9bd70;}
   .ng-you[data-cta] .ng-badge-who:has(small:not(:empty)){padding-bottom:0;}
   .ng-you[data-cta] small{padding-left:36px;}
   .ng-mapyou-play path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;}
@@ -206,6 +230,7 @@
      belt and the tag are belt-art.css's, written when the drawing lands (D1: nothing they style exists before). */
   .ng-you-av{position:relative;flex:none;display:block;width:var(--ng-you-row);height:var(--ng-you-row);}
   .ng-you-av .ng-badge-av{position:absolute;z-index:2;left:5px;top:0;width:38px;height:38px;padding-bottom:6px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#4a6cff,#9a5cff);color:#fff;font:700 15px/1 "Plus Jakarta Sans",sans-serif;box-shadow:0 0 0 1px rgba(0,0,0,.32),0 0 3px 1px rgba(0,0,0,.3);transition:filter .15s;}
+  [data-guest] .ng-you-av .ng-badge-av{background:#262d44;color:#c7cde0;box-shadow:inset 0 0 0 1px rgba(150,170,210,.2);}
   /* THE MAP'S PLAYER AND PLAY (#11, #13, #26, #29, #30): the corner's seat (`[data-map-you]`, its box kept whether it shows or not),
      under the drawer (z 7 < 8), the play an outline glyph like the map icons' (#29). `data-crowd`: something else holds the corner
      (`_paintMapYou`). LAB PARITY at 390x631 (v1.401.0, the lab's computed values): the play has no shadow under its glyph (the
@@ -226,8 +251,8 @@
   .ng-mapyou-play:hover{background:rgba(255,255,255,.06);color:#fff;}
   .ng-mapyou-play:active{transform:scale(.95);}
   /* SAVE1 (v1.301.3): THE SAVE LINES (`_saveLineFor`). One quiet line, a faint weave for texture, its Save and its ✕ each a
-     44 px target. In the foot the belt's line stands over the badge's row (`.ng-acctwrap>[data-save-line]`); the badge's own line
-     went with UXLAB #81 (v1.401.0 here, as the reader's v1.390.0). */
+     44 px target. None stands in the foot: the badge's own line went with UXLAB #81 (v1.401.0 here, as the reader's v1.390.0), the
+     belt's with the guest's button (v1.418.0). */
   .ng-saveln{display:flex;align-items:center;gap:0;min-height:44px;padding:0 0 0 12px;box-sizing:border-box;border-radius:11px;border:1px solid rgba(140,165,255,.17);background:repeating-linear-gradient(135deg,rgba(160,180,255,.05) 0 1px,transparent 1px 6px),linear-gradient(180deg,rgba(64,82,160,.16),rgba(40,52,110,.12));font:500 12px/1.4 "Plus Jakarta Sans",sans-serif;color:#b6bfd8;text-align:left;}
   .ng-saveln-t{flex:1;min-width:0;padding:7px 4px 7px 0;text-wrap:pretty;}
   .ng-saveln button{flex:none;min-width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;cursor:pointer;font-family:inherit;color:inherit;}
@@ -236,9 +261,7 @@
   @media (hover:hover){.ng-saveln [data-save-line-save]:hover>span{background:rgba(110,140,255,.26);}.ng-saveln [data-save-line-x]:hover{color:#dbe2f0;}}
   .ng-saveln button:focus-visible{outline:2px solid #9ab0e0;outline-offset:-5px;border-radius:12px;}
   [data-save-line="belt"]{margin:0 12px 10px 41px;}
-  [data-save-line="list"]{margin:2px 12px 8px 22px;}
   [data-save-line="done"]{margin:0 0 14px;}
-  .ng-acctwrap>[data-save-line]{margin:0;}
   /* LEGAL3 (v1.264.0): the legal boxes (openLegal). Head, text, footer: the text scrolls between them, so "Extended version" and the
      close stay on screen on any phone (390x631 pinned). Every rule names its element under .ng-legal, because Quartz styles bare
      h2/p/ul/table site-wide (CLAUDE.md 6.1) and these come from the page's own article. */
@@ -737,6 +760,10 @@
   .ng-listpicker-input{flex:1;min-width:0;min-height:40px;pointer-events:auto;font-family:inherit;font-size:12.5px;font-weight:600;color:#eef1f6;background:rgba(255,255,255,.06);border:1px solid rgba(150,180,255,.55);border-radius:9px;padding:0 9px;outline:none;}
   .ng-listpicker-go{flex:none;min-height:40px;padding:0 12px;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:800;color:#fff;border:none;border-radius:9px;background:linear-gradient(135deg,#4a6cff,#7a4cff);}
   .ng-listpicker-go:focus-visible{outline:2px solid rgba(160,185,255,.85);outline-offset:2px;}
+  /* THE LIST DOOR (v1.418.0, `_listDoor`): the menu's own box, one line and two answers. Quartz styles a bare `p` (6.1). */
+  .ng-listpicker[data-list-door]{width:auto;padding:14px;white-space:nowrap;}
+  [data-list-door] p{margin:0 0 12px;font:600 14px/20px "Plus Jakarta Sans",sans-serif;color:#eef1f6;}
+  [data-list-door] .ng-join+button{height:44px;padding:0 12px;border:0;background:none;font:500 14px/18px "Plus Jakarta Sans",sans-serif;color:#a9b6ff;text-decoration:underline;text-underline-offset:3px;cursor:pointer;}
   .ng-clip{isolation:isolate;}
   .ng-clip::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.13) 50%,transparent 58%);background-size:230% 100%;background-position:120% 0;animation:ngShimmer 2.2s ease-out .4s 2;pointer-events:none;}
   @keyframes ngShimmer{to{background-position:-130% 0}}

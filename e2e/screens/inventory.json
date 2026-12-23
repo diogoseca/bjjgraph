@@ -2069,7 +2069,7 @@
   {
    "id": "badge-guest",
    "area": "Account and sign-in",
-   "name": "Badge at the drawer foot, guest: 'Guest', today's cards and rolls, Save pill",
+   "name": "The drawer foot, guest: 'Create account' with 'Log in' beside it, the day's goal in the name's place, the links",
    "reach": "Open the drawer as a guest.",
    "needs": "Signed out.",
    "drawnBy": "app.src.jsx:_paintBadge",
@@ -2077,10 +2077,10 @@
     "app.src.jsx:openPane"
    ],
    "route": "visible",
-   "routeNote": "[data-badge-save] (Save) is displayed only for a guest; it opens auth-create.",
+   "routeNote": ".ng-join opens auth-create, [data-badge-save] (Log in) auth-login; the avatar opens Settings on Account.",
    "viewport": "both",
-   "notes": "updateAccountUI writes name/avatar; the line reads 'Today: N of G cards · R rolls'.",
-   "marker": ".ngAcctChip [data-badge-today]"
+   "notes": "`data-guest` on the foot is the whole switch (_paintBadgeCta, v1.418.0): nobody signed in, Master the game shut.",
+   "marker": ".ng-acctwrap[data-guest] .ng-join"
   },
   {
    "id": "badge-signed-in",
@@ -2117,16 +2117,15 @@
   {
    "id": "save-lines",
    "area": "Account and sign-in",
-   "name": "Guest save line (SAVE1) under the belt row, a list, or the done card",
+   "name": "Guest save line (SAVE1) under Master the game's belt row, or the done card",
    "reach": "Play as a guest; the line appears once a day.",
    "needs": "Guest; not dismissed this week (✕ hides it for a week).",
    "drawnBy": "app.src.jsx:_saveLineBuild",
    "openers": [
-    "app.src.jsx:_renderTrain",
-    "app.src.jsx:renderLists"
+    "app.src.jsx:_renderTrain"
    ],
    "route": "visible",
-   "routeNote": "Kinds: data-save-line=\"belt\" | \"list\" | \"done\". Its Save [data-save-line-save] opens auth-create.",
+   "routeNote": "Kinds: data-save-line=\"belt\" | \"done\". Its Save [data-save-line-save] opens auth-create.",
    "viewport": "both",
    "notes": "",
    "marker": ".ng-saveln[data-save-line]"
@@ -2141,6 +2140,7 @@
    "openers": [
     "app.src.jsx:openAuth",
     "[data-account=\"create\"] in Settings › Account",
+    ".ng-join (openJoin)",
     "[data-badge-save] (openSignup)",
     "[data-save-line-save]",
     "app.src.jsx:openModal",
@@ -3196,6 +3196,22 @@
    "marker": ".ng-listpicker[data-list-item-menu-open]"
   },
   {
+   "id": "list-door",
+   "area": "Menus and dialogs",
+   "name": "Lists are kept in a free account: Create a free account, Not now",
+   "reach": "As a guest with no list on the device, press a star, the + beside Your lists, or Save on a received class.",
+   "needs": "Signed out; no list on this device; a build with accounts.",
+   "drawnBy": "app.src.jsx:renderListPicker",
+   "openers": [
+    "app.src.jsx:openListPicker"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "_listDoor says who meets it (v1.418.0). Signing in from it opens list-picker-add for the same technique.",
+   "marker": ".ng-listpicker[data-list-door]"
+  },
+  {
    "id": "list-picker-add",
    "area": "Menus and dialogs",
    "name": "Add to list picker (with inline new-list name)",
@@ -3953,7 +3969,7 @@
    "route": "none",
    "routeNote": "Switched off unless METER_HOLD is 'on'",
    "viewport": "both",
-   "notes": "Keeps the title and the article's first 80+ character paragraph, then 'New pages open again on <d Month yyyy>. …'; TOC emptied, structured data stripped. The app reads X-Bjj-Allowance and may draw its own state.",
+   "notes": "Keeps the title and the article's first 80+ character paragraph, then 'New pages open again on <d Month yyyy>. …'; TOC emptied, structured data stripped. The app shows the wall it carries and tells the edge nothing (v1.418.0).",
    "proof": "section.bjj-allowance-wall[data-allowance-wall] + article.bjj-metered",
    "url": "/Positions/Mount"
   },

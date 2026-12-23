@@ -1,0 +1,179 @@
+// LISTS ARE KEPT IN A FREE ACCOUNT, THE RULES (v1.418.0; `_listDoor`, `_listBack`, `_paintBadgeCta` in app.src.jsx). What a player
+// sees and presses is e2e/journeys/list-door.spec.ts and guest-foot.spec.ts; what no journey there meets is here, on the REAL app
+// class, the real progress host and the real wire (signin_return.test.mjs's way):
+//   1  who meets the door: a definite guest whose device holds no list, on a build with accounts; each other case, one at a time;
+//   2  the sign-in's note carries the technique, and only the door's own opening of the form puts one in it;
+//   3  where the menu opens again: the tab that came back to the front door, and the page the door was opened on; no other tab;
+//   4  (and 4b) it waits for the graph and the account's first pull, takes a star of that technique if one is drawn, else the middle, and
+//      gives up on a technique the graph does not know, a menu the player opened meanwhile, and an app taken down;
+//   4b a payload that lands leaves the menu up; everything else that shut it shuts it (list-door.spec.ts 6 has the landing itself);
+//   5  the guest's foot: a definite guest with Master the game shut, and nobody else; an account still being verified is no guest.
+// MUTANTS: see the table at the end of this file.
+// Run: node --test tests/list_door.test.mjs
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
+
+const rd = (p) => readFileSync(new URL("../" + p, import.meta.url), "utf8");
+const strip = (t) => t.replace(/^export (function|const|let|var|class) /gm, "$1 ");
+const SOURCE = [knowledgeSource, strip(rd("neural/src/progress-owner.src.js")), strip(rd("neural/src/lists-codec.src.js")), strip(rd("neural/src/lists.src.js")),
+  rd("neural/src/challenge-definitions.src.js"), rd("neural/src/challenge-engine.src.js"), rd("neural/src/app.src.jsx"), rd("neural/src/challenge-ui.src.js")].join("\n");
+const { Component } = new Function("DCLogic", "React", SOURCE + "\nreturn { Component };")(class DCLogic {}, { createRef: () => ({ current: null }) });
+const KEY = "bjj-neural-signin-intent", MIN = 60 * 1000;
+
+/** run with a browser's globals: an address, a page load's birth, storage, and what the page draws */
+async function browser({ at = "/", born = Date.now() - 60 * MIN, url = "https://accounts.example", stars = [] } = {}, run) {
+  const rows = new Map(), u = new URL(at, "https://site.example"), timers = [];
+  const world = { location: { origin: u.origin, pathname: u.pathname, search: u.search, hash: u.hash }, performance: { timeOrigin: born, now: () => 0 },
+    localStorage: { getItem: (k) => rows.get(k) ?? null, setItem: (k, v) => rows.set(k, String(v)), removeItem: (k) => rows.delete(k) },
+    document: { querySelectorAll: () => stars }, setTimeout: (fn, ms) => { timers.push({ fn, ms }); return timers.length; } };
+  world.window = { __SUPABASE_URL: url, location: world.location };
+  const old = {}; for (const k in world) { old[k] = Object.getOwnPropertyDescriptor(globalThis, k); Object.defineProperty(globalThis, k, { configurable: true, writable: true, value: world[k] }); }
+  try { return await run({ ...world, rows, timers }); }
+  finally { for (const k in world) { if (old[k]) Object.defineProperty(globalThis, k, old[k]); else delete globalThis[k]; } }
+}
+const app = (auth, more = {}) => Object.assign(Object.create(Component.prototype), { lists: {}, user: null, _progressLocalOnly: false, _auth: () => auth, track() {}, openModal() {}, renderAuth() {} }, more);
+const GUEST = { isAuthenticated: () => false }, HELD = { isAuthenticated: () => true };
+
+test("1. the door is for a definite guest with no list, on a build with accounts; every other case goes on as before", () => browser({}, async ({ window, location }) => {
+  const list = { l1: { name: "Mine", t: 1, items: [] } };
+  assert.equal(app(GUEST)._listDoor(), true, "a guest, no list, accounts");
+  assert.equal(app(GUEST, { lists: list })._listDoor(), false, "a device that holds a list, an empty one too: nobody is asked");
+  assert.equal(app(GUEST, { user: { name: "P" } })._listDoor(), false, "an account");
+  assert.equal(app(GUEST, { _progressLocalOnly: true })._listDoor(), false, "an account played offline: its lists are on the device or in the cloud");
+  assert.equal(app(HELD)._listDoor(), false, "a stored session still being verified: its lists are not in yet");
+  assert.equal(app(null)._listDoor(), false, "no accounts code on the page: nobody can tell who this is");
+  location.search = "?code=x";
+  assert.equal(app(GUEST)._listDoor(), false, "a sign-in on its way back");
+  location.search = "";
+  for (const none of [undefined, ""]) { window.__SUPABASE_URL = none; assert.equal(app(GUEST)._listDoor(), false, "a build with no accounts (" + JSON.stringify(none) + "): a door that opens on nothing is not drawn"); }
+}));
+
+test("2. the note carries the door's technique, and a form opened from anywhere else carries none", () => browser({ at: "/Positions/Mount/Top" }, async ({ rows }) => {
+  const a = app(GUEST), note = () => { a._signinIntent("google", "create"); return JSON.parse(rows.get(KEY)); };
+  a.openAuth("create", "Transitions/Knee-Slice-Pass");
+  assert.equal(note().list, "Transitions/Knee-Slice-Pass");
+  a._authMode = "login";   // the form's own switch between the two: the technique stays owed
+  assert.equal(note().list, "Transitions/Knee-Slice-Pass");
+  a.openAuth("create");
+  assert.deepEqual(Object.keys(note()).sort(), ["at", "method", "mode", "page"], "the next opening, from elsewhere: the note of v1.414.0");
+  a.openAuth("create", "");
+  assert.equal("list" in note(), false, "the + and a received class's Save name no technique");
+}));
+
+test("3. where the menu opens again: the page the door was opened on, or the front door of a later page load; no other tab", async () => {
+  const T = "Transitions/Knee-Slice-Pass", page = "/Positions/Mount/Top", now = Date.now();
+  const cases = [
+    [{ at: page, born: now - 60 * MIN }, page, 1, "logged in by email, never left"],
+    [{ at: "/", born: now - 60 * MIN }, undefined, 1, "the same, at the front door"],
+    [{ at: "/", born: now }, page, 1, "back from Google at the front door"],
+    [{ at: page, born: now }, page, 1, "the page reloaded while the email was out"],
+    [{ at: "/", born: now - 60 * MIN }, page, 0, "an older tab at the front door"],
+    [{ at: "/Principles/Frames", born: now }, page, 0, "a later tab the player opened on another page"],
+    [{ at: "/Principles/Frames", born: now - 60 * MIN }, page, 0, "the asking tab, played on since"],
+    [{ at: "/Principles/Frames", born: now }, undefined, 0, "asked at the front door, heard on a page"],
+  ];
+  for (const [where, from, opens, what] of cases) await browser(where, async ({ rows }) => {
+    const back = [], a = app(GUEST, { _listBack: (id) => back.push(id), _openReturn() {} }); a._progressHost = { live: () => a };
+    rows.set(KEY, JSON.stringify({ method: "email", mode: "login", at: now - MIN, page: from, list: T }));
+    a._signinCompleted();
+    assert.deepEqual(back, opens ? [T] : [], what); assert.equal(rows.has(KEY), false, what + ": the note is spent either way");
+  });
+  await browser({ at: page }, async ({ rows }) => {
+    const back = [], a = app(GUEST, { _listBack: (id) => back.push(id), _openReturn() {} });
+    rows.set(KEY, JSON.stringify({ method: "email", mode: "login", at: now - MIN, page })); a._progressHost = { live: () => a }; a._signinCompleted();
+    rows.set(KEY, JSON.stringify({ method: "email", mode: "login", at: now - MIN, page, list: T })); a._progressHost = { live: () => null }; a._signinCompleted();
+    assert.deepEqual(back, [], "a note with no technique, and a browser with no live app: nothing opens");
+  });
+});
+
+test("4. it waits for the graph and the first pull, then for a star of the technique; with none it opens in the middle, once", async () => {
+  const T = "Transitions/Knee-Slice-Pass", star = (id, drawn) => ({ getAttribute: () => id, getClientRects: () => (drawn ? [1] : []) });
+  /** run the waits: `on` is called before each one */
+  const wait = async (a, timers, on = () => {}) => { let n = 0; while (timers.length && n < 200) { on(n++); timers.shift().fn(); } return n; };
+  const made = (more = {}) => { const opened = [], a = app(GUEST, { openListPicker: (id, from, at) => opened.push([id, from, at]), nodes, ...more }); return { a, opened }; };
+  // the graph as the app holds it: a technique, and a position's two seats, the partner carrying its own id and its hub's index (`pi`)
+  const P = "Positions/Closed-Guard", nodes = [{ id: P, rep: 1, pi: 1 }, { id: P + "/Bottom", pi: 0 }, { id: T }];
+  const drawn = star(T, true), known = new Map([[P, 0], [P + "/Bottom", 1], [T, 2]]);
+  await browser({ stars: [star("Positions/Mount", true), star(T, false), drawn] }, async ({ timers }) => {
+    const { a, opened } = made();
+    a._listBack(T); assert.equal(opened.length, 0, "no graph, no pull: it waits, whatever stars are drawn");
+    await wait(a, timers, (n) => { if (n === 3) a._idIndex = known; if (n === 6) { assert.equal(opened.length, 0, "the graph alone is not enough: the account's own lists are not in"); a._pulled = true; } });
+    assert.deepEqual(opened, [[T, "signin", drawn]], "then at once, hung from the star that is drawn, once");
+  });
+  await browser({ stars: [drawn, star(P + "/Bottom", true)] }, async ({ timers }) => {
+    const { a, opened } = made({ _idIndex: known, _pulled: true });
+    a._listBack(P); assert.equal(timers.length, 0, "a seat's star is its site's, under the partner's own id too: no wait");
+    assert.deepEqual(opened.map(([id, from, at]) => [id, from, at?.getAttribute()]), [[P, "signin", P + "/Bottom"]], "and the menu hangs from it");
+  });
+  await browser({}, async ({ timers }) => {
+    const { a, opened } = made({ _idIndex: known, _pulled: true });
+    a._listBack(T); const n = await wait(a, timers);
+    assert.deepEqual(opened, [[T, "signin", null]], "no star drawn: the middle of the screen"); assert.ok(n * 250 <= 3500, "after 3 s, not 10 (" + n + " waits)");
+  });
+  await browser({}, async ({ timers }) => {
+    const { a, opened } = made({ _pulled: true, _idIndex: known });
+    a._listBack("Transitions/No-Such-Pass"); await wait(a, timers);
+    assert.deepEqual(opened, [], "a technique the graph does not know opens nothing");
+  });
+  await browser({}, async ({ timers }) => {
+    const { a, opened } = made({ _idIndex: known, _pulled: true });
+    a._listBack(T); await wait(a, timers, (n) => { if (n === 1) a._pickEl = {}; });
+    assert.deepEqual(opened, [], "a menu the player opened meanwhile is left alone");
+    const { a: b, opened: o2 } = made({ _idIndex: known, _pulled: true });
+    b._listBack(T); await wait(b, timers, (n) => { if (n === 1) b.__ngDestroyed = true; });
+    assert.deepEqual(o2, [], "an app taken down opens nothing");
+  });
+  await browser({ stars: [drawn] }, async ({ timers }) => {
+    const { a, opened } = made({ _idIndex: known });
+    a._listBack(T); await wait(a, timers);
+    assert.deepEqual(opened, [[T, "signin", null]], "a pull that never lands holds it 10 s at most: the player is signed in, and the menu is theirs");
+  });
+});
+
+test("4b. the panel built again for the state on screen leaves a menu up; a landing, a drawer that opens or shuts, and a star that has gone shut it", () => browser({}, async () => {
+  const left = (anchor, { refresh, ready = true, open = false, shown = false } = {}) => {
+    let shut = 0; const a = app(GUEST, { _pickEl: {}, _pickAnchor: anchor, deckReady: ready, deckOpen: open, deckShown: shown, closeListPicker() { shut++; throw STOP; } });
+    try { a.applyDeckVisibility(false, refresh); } catch (e) { /* only what it does to the menu is asked: the drawer it would draw is not here */ }
+    return shut === 0;
+  }, STOP = new Error("shut"), on = { isConnected: true }, gone = { isConnected: false };
+  assert.equal(left(on, { refresh: true }), true, "the drawer shut, the star there");
+  assert.equal(left(on, { refresh: true, open: true, shown: true }), true, "the drawer open, the star there");
+  assert.equal(left(null, { refresh: true }), true, "a menu in the middle has no star to lose");
+  assert.equal(left(gone, { refresh: true }), false, "its star has left the page");
+  assert.equal(left(on, { refresh: true, open: true }), false, "the drawer opens with it");
+  assert.equal(left(on, { refresh: true, shown: true }), false, "the drawer shuts with it");
+  for (const [at, what] of [[on, "its star still there"], [null, "no star"]]) assert.equal(left(at), false, "every other caller (a landing, a catch, a round's end): " + what);
+  // and who the refresh is: the payload hook alone, never the landing
+  const asked = []; const a = app(GUEST, { currentPos: 3, _paneStudyActive: () => false, _listsCatchUp() {}, refreshOptionOdds() {}, _landBackfill() {}, _refreshChallengeEvidence() {}, _knowledgeEffect() {}, buildDrillPanel: (...x) => asked.push(x) });
+  a.onFlashcardsReady(); assert.deepEqual(asked, [[3, undefined, undefined, true]], "the payload hook says it is a refresh");
+}));
+
+test("5. the guest's foot is a definite guest's, Master the game shut; an account being verified, offline or signed in has none", () => browser({}, async () => {
+  const foot = (auth, more = {}, on = false) => {
+    const flags = (name) => ({ name, set: new Set(), attrs: {}, style: {}, textContent: "", toggleAttribute(k, v) { v ? this.set.add(k) : this.set.delete(k); }, setAttribute(k, v) { this.attrs[k] = v; }, getAttribute(k) { return this.attrs[k] ?? null; } });
+    const kept = flags("kept"), wrap = Object.assign(flags("foot"), { querySelector: () => kept }), row = Object.assign(flags("row"), { parentNode: wrap }), cta = Object.assign(flags("cta"), { closest: () => row });
+    const a = app(auth, { acctCtaRef: { current: cta }, srs: {}, moves: {}, ...more }), says = a._paintBadgeCta({ done: 0, goal: 20 }, on);
+    assert.equal(says, wrap.set.has("data-guest"), "it answers what it painted");
+    return [wrap.set.has("data-guest"), cta.style.display === "none" ? null : cta.textContent, kept.textContent, kept.set.has("data-err"), row.set.has("data-cta")];
+  };
+  const some = { srs: { "Mount|Top": { k: [1, 1, 1] } } };
+  assert.deepEqual(foot(GUEST), [true, "Log in", "", false, false], "a new guest");
+  assert.deepEqual(foot(GUEST, some), [true, "Log in", "Kept in this browser only", false, false], "a guest with a card stored: the button is the save, the link stays the log-in");
+  assert.deepEqual(foot(GUEST, { ...some, _progressStorageError: "storage-unwritable" }), [true, "Log in", "Not saving on this device", true, false], "nothing is being saved: said instead, never both");
+  assert.deepEqual(foot(GUEST, some, true), [false, "Save", "", false, true], "under the practice card: the foot of v1.409.0");
+  assert.deepEqual(foot(HELD, some), [false, "Save", "", false, true], "a stored session being verified: no button that would make a second account");
+  assert.deepEqual(foot(GUEST, { ...some, user: { name: "P" } }), [false, null, "", false, false], "signed in: no link, no button, nothing said");
+  assert.deepEqual(foot(GUEST, { ...some, _progressLocalOnly: true }), [false, null, "", false, false], "an account played offline");
+}));
+
+// MUTANTS (app.src.jsx, in a scratch copy; 30 of 30 red, each at its own test and nowhere else; the clean file green before and after):
+//   1  _listDoor without: the lists · __SUPABASE_URL · _progressLocalOnly · ngAuthIsGuest · the user (five)
+//   2  openAuth keeps the last technique · the note leaves it out
+//   3  _signinCompleted reopens in any tab · a later load on any page · any tab at the front door · only at the front door
+//   4  _listBack does not wait for the pull · takes a star not drawn · opens over a menu · for an app taken down · for a technique
+//      the graph does not know · waits 10 s for a star · looks for the star by its own id
+//   4b the refresh shuts it too · any caller leaves it · with the drawer moving · with its star gone · with no star · the hook not a refresh
+//   5  _paintBadgeCta: a guest under the practice card · an account being verified · an account · the error not said · "Kept…" to a
+//      new guest · the link "Save" beside the button
