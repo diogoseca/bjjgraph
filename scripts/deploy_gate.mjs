@@ -15,7 +15,7 @@
 //   fixture supplies the Supabase config, or they stub PostHog after boot), so v1.263.3 moved them to S with reasons
 //   that say what they check, and dropped "the affiliate stamp" from D: no row reads a stamped link, which the static
 //   deploy gates (check_affiliate_surface.py --built, check_systems_payload.py) check instead.
-// Every other journey still runs, unchanged, in e2e-full.yml's four core shards: on every PR into dev and main, and
+// Every other journey still runs, unchanged, in e2e-full.yml's five core shards: on every PR into dev and main, and
 // since this change on every push to dev (one concurrency group, so a burst of merges costs one run). A promotion
 // to production takes only a commit whose push-run e2e-full is green (CLAUDE.md, Shipping).
 //
