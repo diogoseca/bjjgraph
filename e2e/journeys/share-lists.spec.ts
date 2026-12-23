@@ -2,7 +2,7 @@ import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { journey } from "../dsl";
-import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk";
+import { beforeNeuralAuthNavigate, installNeuralAuthSDK, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk";
 
 /**
  * THE GYM-WHATSAPP SHARE LINK.
@@ -465,9 +465,12 @@ test("a student opens the WhatsApp link with NO Function deployed and the graph 
     picks.map((p) => p.id),
   );
 
-  // recipient half — a stranger, storage wiped by boot(), arriving on the STATIC SHELL only
+  // recipient half — a stranger, storage wiped by boot(), arriving on the STATIC SHELL only. A GUEST, on a site WITH ACCOUNTS
+  // whatever this build is (v1.418.1): a deploy is keyed and a pull request's build is not, and keeping the class, the last step
+  // here, is not the same act on the two (the list door, v1.418.0). The fixture stands for the accounts; nothing leaves the origin.
   await serveShellWithoutFunction(page);
-  await j.boot(`/l/${code}`);
+  await j.boot(`/l/${code}`, { beforeNavigate: installNeuralAuthSDK });
+  await waitNeuralAuthOwner(page, null);
 
   expect(
     await page.evaluate(() =>
@@ -561,24 +564,30 @@ test("a student opens the WhatsApp link with NO Function deployed and the graph 
     "Drill these can still ask every card whatever is due",
   ).toHaveCount(1, { timeout: 20_000 });
 
-  // keeping it is one deliberate click, and then it is an ordinary list of theirs
+  // keeping it is one deliberate click. A guest's first list is kept in a free account (v1.418.0), so the click asks for one:
+  // nothing is written, and the class stays (the door itself, and the sign-in made from it: list-door.spec.ts, test 5)
+  const held = () => page.evaluate(() => {
+    const a = (window as any).__neural;
+    return { lists: a.listsArray().map((id: string) => a.lists[id].items.length), offered: a._sharedIncoming ? a._sharedIncoming.ids.length : 0 };
+  });
   await page.evaluate(() => (window as any).__neural.openPane("explore"));
   await page.locator("[data-shared-save]").click();
-  const saved = await page.evaluate(() => {
-    const a = (window as any).__neural;
-    const id = Object.keys(a.lists)[0];
-    return {
-      count: Object.keys(a.lists).length,
-      items: a.lists[id].items.length,
-      blob: !!JSON.parse(window.__ngGuestProgressRaw() || "{}")
-        .lists,
-    };
-  });
-  expect(saved, "saved once, persisted, still five techniques").toMatchObject({
-    count: 1,
-    items: 5,
-    blob: true,
-  });
+  await expect(page.locator("[data-list-door]"), "a guest's Save asks for the account").toBeVisible();
+  expect(await held(), "nothing kept, the class still offered").toEqual({ lists: [], offered: 5 });
+  await page.locator("[data-list-door]").getByText("Not now").click();
+  await expect(page.locator("[data-list-door]")).toHaveCount(0);
+  expect(await held(), "Not now: the same").toEqual({ lists: [], offered: 5 });
+
+  // …and in an account it is one click, and then an ordinary list of theirs
+  await signInNeuralAuthSDK(page, "share-lists-student", { email: "player@example.com", name: "Student" });
+  expect(await held(), "signed in: the class is still offered").toEqual({ lists: [], offered: 5 });
+  await page.evaluate(() => (window as any).__neural.openPane("explore"));
+  await page.locator("[data-shared-save]").click();
+  expect((await held()).lists, "saved once, still five techniques").toEqual([5]);
+  await expect.poll(
+    () => page.evaluate(() => Object.values((window as any).__authOwnerFixture.cloudOf("share-lists-student")?.lists || {}).map((l: any) => l.items.length)),
+    { message: "persisted, in the account", timeout: 20_000 },
+  ).toEqual([5]);
 });
 
 /** The creator half, factored out: build a class from `picks` and return the real share code. */
