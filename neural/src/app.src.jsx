@@ -10825,13 +10825,15 @@ class Component extends DCLogic {
     // EVERYTHING OPENS (U163 c, v1.270.0). `openAt` is the moment the open rule first ran for this account: stamped once
     // the grandfather has run and AFTER any promotion this call made (that belt's evidence is older than the rule), merged
     // as the EARLIER of two devices (`_mergeProgressFields`), and it rides the next save as the grandfather's mark does.
-    if (this.belts.gf && !(this._openAt > 0)) this._openAt = Date.now();
+    // ONE READING OF THE CLOCK for the stamp and for the clamp below (v1.419.0): two, a millisecond apart, read a belt held "now" as after it.
+    const now = Date.now();
+    if (this.belts.gf && !(this._openAt > 0)) this._openAt = now;
     // The carry-over, kept as its own fact (`recallCarry`, an added top-level `true`, OR across devices), NEVER written
     // into the switch: the only writer of `recallInPlay` is the player's press, so no carry can beat a choice, in any
     // order, on any device. (PR #404's first version wrote `recallInPlay: true` stamped at this device's `openAt`; a device
     // that ran this before its pull then beat another device's later Off and pushed it back: the read of PR #404, finding
     // 1, OPEN2.) It rides the next save, as the stamp above does. See `_recallCarryLive`; since v1.282.0 the fact is kept and read by nothing.
-    if (!this._recallCarry && this._openAt > 0 && this._recallCarryLive()) this._recallCarry = true;
+    if (!this._recallCarry && this._openAt > 0 && this._recallCarryLive(now)) this._recallCarry = true;
     // THE HELD LEVEL RISES TO THE PATH'S (v1.276.0, ruled STAGE2-GO 1), read now, AFTER any belt raised above: so a
     // stripe the Path gives today is held, and neither a ruleset flip nor a curriculum edit lowers what the drawer row
     // wears. It seeds the value on the first run and RIDES THE NEXT SAVE, as `gf` does (a passive boot writes nothing it
@@ -19172,10 +19174,10 @@ class Component extends DCLogic {
   // the earlier stamp and not carried; a blue re-stamped purple on an old client, on an account whose only new-code device
   // ran first offline without that blue, is not carried (the fact was never set).
   // (`_recallCarried`, the fact's reading for the switch, went with `_recallInPlayNow` in v1.282.0: its one reader.)
-  _recallCarryLive() {
+  _recallCarryLive(now = Date.now()) {
     const h = this.belts && this.belts.held, at = this._openAt || 0;
     if (!h || ngBeltRank(h.id) < 1) return false;
-    return !(at > 0 && Math.min(Number(h.t) || 0, Date.now()) > at);
+    return !(at > 0 && Math.min(Number(h.t) || 0, now) > at);
   }
   /** done/total for one deck, the manifest `n` standing in until the chunk lands (see above).
    *  ONE reader for the node card's chip and the landing card's corner count (v1.175.0). */
