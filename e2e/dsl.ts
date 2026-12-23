@@ -805,12 +805,18 @@ export class Journey {
   }
 
   /** Observe native reader layout and finite entry/resize animations settling.
-   * No elapsed-time readiness guess, camera pumping, or geometry assertion here.
+   * No elapsed-time readiness guess, camera pumping, or geometry assertion here, with one exception (v1.419.0): a FIRST OPENING'S
+   * board stays out of sight and out of reach until it is whole (`_openingBoard`), and only frames bring it in. A page draws them by
+   * itself; here the clock stands between two pumps, so once the reader is in, frames are pumped until that board has come. A spec
+   * that looks at the opening itself must not call this in the middle of it.
    * Two matching publications let ResizeObserver enqueue its coalesced frame. */
   async readerLayoutSettled() {
     await this.page.evaluate(async () => {
       const a = (window as W).__neural, r = a._reader;
       if (!r) throw Error("Reader must be ready before waiting for layout");
+      const coming = () => { const op = a._camOpen; return !!op && !op.restart && !op.boardDone && r.root.dataset.readerReady === "true"; };
+      for (let n = 0; n < 300 && coming(); n++) { a.advance(1000 / 60); await new Promise(requestAnimationFrame); }
+      if (coming()) throw Error("The opening's board never came: " + JSON.stringify({ E: a._camOpen.E, still: a._camOpen.still, mounted: a._camOpen.mounted }));
       let previous = "";
       for (;;) {
         await new Promise(requestAnimationFrame);

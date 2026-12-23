@@ -393,7 +393,10 @@ test.describe(`the directed arrival, Book ${book}`, () => {
     const pick = S.find((f) => f.pick != null)!.pick!, named = S.filter((f) => f.t >= pick + 0.1);
     expect(named.length, "premise: named frames").toBeGreaterThan(40);
     expect(S.filter((f) => f.tv).length, "STILL: under reduced motion the name never flies").toBe(0);
-    expect(named.filter((f) => f.copies !== 1).map((f) => `+${(f.t - pick).toFixed(3)}s: ${f.copies}, the centre's at ${f.domName.toFixed(2)}`), `STILL: ...and it is one name on every frame, the label (${S.at(-1)!.name})`).toEqual([]);
+    // ...but where the PREVIOUS board's article is still up over its place: reduced motion leaves that board standing until the new one
+    // is dealt, and the map writes no name under paint (POSNAME). Seen in 4 of 6 runs of this test
+    const kick = S.find((f) => f.kick != null)!.kick!, under = (f: F) => f.copies === 0 && f.article != null && f.t < pick + kick + 1 / 60;
+    expect(named.filter((f) => f.copies !== 1 && !under(f)).map((f) => `+${(f.t - pick).toFixed(3)}s: ${f.copies}`), "STILL: ...and it is one name on every frame, the label").toEqual([]);
   });
 });
 }

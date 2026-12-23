@@ -161,3 +161,13 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`${path
     expect(F.filter((f) => Math.abs(f.cam!.vw / z.cam!.vw - 1) > 0.001 || Math.hypot(f.cam!.cx - z.cam!.cx, f.cam!.cy - z.cam!.cy) > 0.002 * z.cam!.vw).map((f) => [f.t, Math.round(f.cam!.vw)]).slice(0, 4), "CALM: the camera stands at its rest on every frame that shows the map").toEqual([])
   })
 })
+
+// A SUBMISSION'S PAGE LANDS IN TWO STEPS: its choices are a file of their own, and the landing goes on once they are in. That second
+// step is still the page's own arrival (`_ownSeat`): until v1.419.0's review it ended the opening, and the camera and the board jumped
+for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`, () => {
+  test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
+  for (const seat of ["Attacker", "Defender"]) test(`${seat}: the hand, the film and the article come once, whole, at their place, and the zoom turns about the named place`, async ({ page }) => {
+    const r = await open(page, "/Submissions/Triangle-Choke/from-Triangle-Control/" + seat)
+    comesOnce(r); turns(r)
+  })
+})

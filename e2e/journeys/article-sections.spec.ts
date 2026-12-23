@@ -912,11 +912,14 @@ test('D-352: at arrival Home and PageUp never move the reader down, and Moves pr
 // retry it. When the hand published after the last of those, the Win chance never started. Publication
 // now starts it. (choice-value.spec.ts refuses a mutated bundle, so the gate lives here.) Mount Top's role page is held past the 800ms ceiling, so the activation meets the held
 // hand; the claim reads the publication frame itself, before any later refresh could rescue it.
+// FROM A PAGE WITHOUT AN OPENING (v1.419.0; it was the front page's first landing): an opening keeps its board out of sight past the
+// publication and asks for the values itself the frame it shows, which would hide the very fault this holds.
 test('D-354: a hand the reader held starts its Win chance once it publishes', async ({ page }) => {
   const requested: string[] = []
   page.on('request', request => { if (/\/app\/game-values\.js(?:\?|$)/.test(request.url())) requested.push(request.url()) })
   const j = journey(page)
-  await j.boot('/')
+  await j.boot('/Principles/Frames')
+  await expect(page.locator(READY)).toBeVisible()
   const held: string[] = []
   await page.route(url => url.pathname === '/Positions/Mount/Top', async route => {
     if (route.request().resourceType() === 'fetch') { held.push(route.request().url()); await new Promise(r => setTimeout(r, 1500)) }
@@ -933,7 +936,10 @@ test('D-354: a hand the reader held starts its Win chance once it publishes', as
     requestAnimationFrame(tick)
   })
   const before = requested.length
-  await j.land('Mount Top')
+  await j.rig('ai-skill', [0.5]); await j.rig('max-moves', [0.5])
+  await page.evaluate(() => { const a = (window as any).__neural; a.rollFromPosition(a.nodes.findIndex((n: any) => n.ty === 'positions' && n.t === 'Mount Top'), 'top') })
+  for (let i = 0; i < 100 && !(await page.evaluate(() => ((window as any).__neural.optionIdxs || []).length > 0)); i++) await j.advance(100)
+  expect(await page.evaluate(() => (window as any).__neural._camOpen), 'premise: no opening holds this hand').toBeNull()
   await expect.poll(() => page.evaluate(() => { const t = (window as any).__d354gv as any[]; return t.some(x => x.pending) && !t[t.length - 1].pending }),
     { message: 'premise: the hand was held pending, then published', timeout: 10_000 }).toBe(true)
   const S: any[] = await page.evaluate(() => (window as any).__d354gv)

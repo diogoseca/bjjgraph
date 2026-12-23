@@ -237,7 +237,9 @@ for (const touch of [false, true]) {
           await press(p, "[data-pane-back]", "the session's Back", touch)
           await expect.poll(() => p.evaluate(() => !!(window as W).__neural._session), { message: "premise: Back ends the session" }).toBe(false)
           if (touch) { await press(p, ".ng-explorer-close", "the panel's ✕", touch); await expect.poll(() => p.evaluate(() => !!(window as W).__neural.deckShown)).toBe(false) }
-          await p.evaluate(() => (window as W).__neural.advance(34))
+          // the page's own opening names its place 0.9 s in (v1.419.0, NG_CAM_OPEN_GLIDE), and here the clock stands: played to its end
+          await p.evaluate(() => { const a = (window as W).__neural; a.advance(34); for (let n = 0; n < 600 && a._camOpen; n++) a.advance(17) })
+          expect(await p.evaluate(() => !!(window as W).__neural._camOpen), "premise: the page's opening is over").toBe(false)
           return p.evaluate(() => { const a = (window as W).__neural, id = (i: any) => (i != null && i >= 0 && a.nodes[i] ? a.nodes[i].id : null)
             return { selected: id(a.focusIdx), richLabel: id(a._lastRichLabel?.idx), pairLabel: id(a._lastPairLabel?.idx), address: location.pathname } })
         }
@@ -372,7 +374,9 @@ for (const touch of [false, true]) {
       const errors: string[] = []
       page.on("pageerror", (e) => errors.push(e.message))
       const j = journey(page)
-      await j.boot("/")
+      // The first roll is dealt on the first frame that holds curriculum.json, 1.3 s in at the latest (v1.419.0): that file never
+      // comes here, so there is a time before the deal to press in, as on a slow link
+      await j.boot("/", { payloads: { "curriculum.json": { never: true } } })
       // One frame first, as a real clock has always ticked by the time the data lands: in test mode `this.now` is unset until
       // the first `advance`, so a node lit before it (opening Master the game lights its position) keeps a glow time that is
       // not a number and the next draw throws (`createRadialGradient` non-finite). Diagnosed under dev's own reset too, so it

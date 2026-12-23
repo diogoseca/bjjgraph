@@ -15982,7 +15982,7 @@ class Component extends DCLogic {
       // `readingFocus` is no longer read (D-338 retired Focus on reading; the key stays, §6.6).
       const hit = this._nodeAndRoleForPath(location.pathname);
       this._readArticle(this._readerInitialPath, true, false);
-      // a place is no reference page: its band is the reader's from the first frame, and its film's file is asked for now (`_askAhead`)
+      // a place is no reference page: its band is the reader's from the first frame, and its film's file is asked for now (as in `startRoll`)
       if (hit.idx >= 0) { this.introDone = true; this._refPage = false; this.ngContentFor(this.nodes[hit.idx]); }
       // the page's own opening (NG_CAM_OPEN_GLIDE), after the reading intent, which ends whatever arrival was under way
       if (hit.idx >= 0 && this.rsAllowsIdx(hit.idx)) { this._camOpenChecked = true; this._camOpen = { url: true, idx: hit.idx, pick: null, cancelled: false }; }
@@ -17666,6 +17666,7 @@ class Component extends DCLogic {
       el.innerHTML = '<div role="status" style="color:#b7c5dc;padding:18px;">' +
         (failed ? 'Choices could not load. <button data-retry-choices>Retry</button>' : 'Loading submission choices…') + '</div>';
       const retry = el.querySelector("[data-retry-choices]");
+      if (failed && this._camOpen && !this._camOpen.restart) this._endArrival();   // an opening's board would keep Retry out of sight and reach
       if (retry) retry.onclick = () => this.waitForSubmissionChoices(sub, ready);
     };
     this._optPick = null; this._optList = null; this._decision = null;
@@ -22692,7 +22693,7 @@ class Component extends DCLogic {
     if (start.pairId && start.role !== this.playerRole && start.pi >= 0) this.currentPos = start.pi;
     this._prefetchLandDeck(this.currentPos); // the intro is the deck's runway (v1.106.6)
     const once = !!opening && !opening.restart;   // the first opening (NG_CAM_OPEN_GLIDE)
-    if (once) this._askAhead(this.nodes[this.currentPos]);
+    if (once) this.ngContentFor(this.nodes[this.currentPos]);   // its film's file: one that comes 0.8 s after the board was laid out is left out (D-352 S2)
     const lad = this.ladderState();
     this.fx("stakes", { rank: lad.rank, opponent: lad.opponent });
     // THE STAGED ARRIVAL (v1.168.0) — see the NG_ARRIVE_* block for the design. Three beats:
@@ -22756,6 +22757,7 @@ class Component extends DCLogic {
       // reveal (re-review F4: 2 of 16 first openings painted Moves and Videos at full opacity for 52 and 82ms). The
       // board is styled here, at the mount, and holds faint until the clock's rise begins.
       if (opening && this._camOpen === opening && (once || !opening.cancelled)) { opening.mounted = true; this._openingBoard(opening); }
+      if (once) this.after(0, () => this._askAhead(this.nodes[this.currentPos]));
       if (once) this.hideCenter();   // the kicker leaves where it stood: it is never carried into the map's band
     });
     if (opening) opening.reveal = reveal;   // the mount's own timer: a spec fires it early (opening-camera, MOUNT)
@@ -22805,7 +22807,13 @@ class Component extends DCLogic {
     const pos = this.nodes[this.currentPos];
     if (pos.ty === "submissions") {
       const sub = this.submissionNode(pos);
-      if (this.waitForSubmissionChoices(sub, () => this.enterLand(first, arriving, catchArrival))) return;
+      // a page's own seat (`_ownSeat`) is not over while its submission's choices load: the landing that goes on then is still its own
+      const own = this._ownSeat() && this._camOpen;
+      if (this.waitForSubmissionChoices(sub, () => {
+        if (own) own.mine = true;
+        this.enterLand(first, arriving, catchArrival);
+        if (own) own.mine = false;
+      })) return;
       if (this.playerRole !== sub.fromRole) {
         // ── A STAGED TRANSITION KEEPS ITS OWN LANDING (v1.212.3, OCSTAR1) ─────────────────────
         // A transition authored from a CONTROL ALIAS (Gogoplata Control, Darce Control, …: 12
@@ -25033,7 +25041,8 @@ class Component extends DCLogic {
       }, NG_CAM_OPEN_STALL_MS);
     }
   }
-  /** A first opening's board has everything it will show, where it will stand: its rows are mounted, the reader has placed them and
+  /** A first opening's board has everything it will show, where it will stand: its rows are mounted (a submission's
+   *  come with its choices, a file of their own), the reader has placed them and
    *  published them (D-351), the article is in and so is its question's file (`due`: a question that comes as a deck stands 8 px further
    *  from the band than none, so a late one moved the whole board, reader.src.js `step`). A placed board waits NG_CAM_OPEN_HOLD for the
    *  two; past it it shows, the article's room empty.
@@ -25041,23 +25050,23 @@ class Component extends DCLogic {
    *  the eye. One that failed is not, and one that is in and places nothing for NG_CAM_OPEN_LAND shows the rows as they are. */
   _boardWhole(op) {
     const r = this._reader, t = this.now;
-    if (!op.mounted && !(op.url && this._readerFailed)) return false;
+    if (this._waitingSubmission || !op.mounted && !(op.url && this._readerFailed)) return false;
     if (r) op.askT ??= t;
     if (!this._rowsPlaced()) return t - op.askT > NG_CAM_OPEN_LAND && (this._rowsLate = true);
     op.placedT ??= t;
     const n = this.nodes[this._landIdx], due = !this.flashcards || n && /ding$/.test(this.deckStatus(this.deckKeyFor(n).key));   // pending, loading; never "missing"
     return this._readerFailed || (r.root.dataset.readerReady === "true" && !due || t - op.placedT > NG_CAM_OPEN_HOLD) && !this.optionsRef?.current?.hasAttribute("data-reader-pending");
   }
-  /** What the front page's board is made of, asked for the moment its place is drawn and not once its hand is up: the reader, its
-   *  styles, the place's two article pages, as the very requests the reader makes for them, and the file its film is in (a film that
-   *  comes 0.8 s after the board was laid out is left out until the next landing, D-352 S2). */
+  /** What the front page's board waits for, asked for together the moment its hand is dealt: the reader, its styles and the place's two
+   *  article pages, as the very requests the reader makes for them once it runs. Never before the hand: the first hand's bytes are a
+   *  budget of their own, and the reader is not in it (payload-first-hand.spec.ts, BANNED_ON_BOOT). */
   _askAhead(n) {
     const page = this._articlePath(n), ask = (rel, href, as) => {
       const l = document.createElement("link"); l.rel = rel; l.href = href;
       if (as) { l.as = as; l.crossOrigin = ""; }
       document.head.append(l);
     };
-    this.ngContentFor(n); ask("modulepreload", this._appAsset("reader.js")); this._ensureReadCSS();
+    ask("modulepreload", this._appAsset("reader.js")); this._ensureReadCSS();
     if (page) for (const p of [page, page.replace(/\/[^/]*$/, "")]) ask("preload", p, "fetch");
   }
   /** The board's two values on the elements that read them (NG_CAM_OPEN_CSS registers both as not inherited): the

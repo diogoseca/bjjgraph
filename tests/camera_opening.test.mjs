@@ -334,6 +334,25 @@ test("a place's own page: its seat is part of its opening, and the next one ends
   });
 });
 
+test("a submission's page: the board waits for its choices, a file of their own, and choices that never load end the opening", async () => {
+  await withDocument(async () => {
+    const page = (load) => {
+      const b = firstBoard({ url: true, idx: 0, mounted: true }), { a, hand } = b; a._placed = true; a._reader.root.dataset.readerReady = "true";
+      Object.assign(hand, { innerHTML: "", retry: {}, querySelector: (q) => (q === "[data-retry-choices]" && hand.innerHTML.includes("data-retry-choices") ? hand.retry : null) });
+      Object.assign(a, { clearOptions() {}, loadSubmissionChoices: () => load }); return b;
+    };
+    let come; const { a, op, steps } = page(new Promise((r) => { come = r; }));
+    let landed = 0; assert.equal(a.waitForSubmissionChoices({ cal: {} }, () => { landed++; }), true);
+    steps(0.2); assert.equal(op.E, undefined, "the choices on their way: no board, and no loading line");
+    come(); await new Promise((r) => setTimeout(r)); assert.equal(landed, 1, "premise: they came");
+    steps(0.3); assert.equal(op.E, 0.302, "in: the board comes"); assert.equal(a._camOpen, op, "in the same opening");
+    const bad = page(Promise.reject(new Error("offline"))); bad.a.waitForSubmissionChoices({ cal: {} }, () => {});
+    await new Promise((r) => setTimeout(r));
+    assert.match(bad.hand.innerHTML, /data-retry-choices/, "premise: the page offers Retry"); assert.equal(typeof bad.hand.retry.onclick, "function");
+    assert.equal(bad.a._camOpen, null, "...and no opening keeps it out of sight");
+    clearTimeout(a._openStall); clearTimeout(bad.a._openStall);
+  });
+});
 test("retiring the arrival also ends beat 1's wide view (re-review m-a)", () => {
   withDocument(() => {
     const { a } = boardApp();
