@@ -44,7 +44,7 @@ const controls = [
   ['open-rows-shown-unplaced', 'opening-rows-wait.spec.ts', 'W1 the reader arrives 4.2 s in.*390',
     [['t.still=this._boardWhole(t)?', 't.still=t.mounted?']], 'no part of the board shows'],
   ['open-question-not-waited', 'opening-once.spec.ts', 'place.s own page, phone a slow question',
-    [['readerReady==="true"&&!n||', 'readerReady==="true"||']], 'ONCE'],
+    [['readerReady==="true"&&!r||', 'readerReady==="true"||']], 'ONCE'],
   ['open-glide-as-long-as-the-zoom', 'opening-once.spec.ts', 'the front page, phone the hand, the film and the article come once',
     [['let T=r((i-t.pick)/qi)', 'let T=r((i-t.pick)/us)']], 'TURN'],
   ['open-named-at-the-end', 'opening-once.spec.ts', 'place.s own page, phone the hand, the film and the article come once',

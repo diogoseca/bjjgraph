@@ -13,10 +13,13 @@ import { journey } from "../dsl"
  * The reader module is held through `page.route`, so these are a slow device by construction, on the game clock:
  *   W1  the reader arrives late, or very late: the camera lands on time, not one part of the board shows and a tap where it will stand
  *       plays nothing until it is in; then it comes whole, nothing of it moves, and a tap picks the move under it;
- *   W2  the reader FAILS: the hand is not held for it, and a tap picks the move under it.
+ *   W2  the reader FAILS: the hand is not held for it, and a tap picks the move under it;
+ *   W3  the reader NEVER ANSWERS: the hand shows 8 s after it was dealt (NG_CAM_OPEN_LOST), refuses a tap, and takes one once placed.
  * What went with the old law, each with what replaces it: the easing landing (its rate under 1, its bound at 1.5 s, no stop and start)
- * -> the camera's own clock here and in tests/camera_opening.test.mjs; "late rows refuse a tap" -> a hidden board refuses it (W1).
- * Mutants (v1.419.0): the board not waiting for placed rows -> W1; a failed reader waited for -> W2.
+ * -> the camera's own clock here and in tests/camera_opening.test.mjs. "Late rows refuse a tap" is W3's: a hidden board refuses it (W1),
+ * and so do rows that show unplaced (v1.419.0).
+ * Mutants (v1.419.0): the board not waiting for placed rows -> W1; a failed reader waited for -> W2. v1.419.0: no limit, or late rows
+ * that take taps -> W3.
  */
 
 type W = any
@@ -133,6 +136,33 @@ for (const size of SIZES) {
       await press(page, size.touch, m)
       await j.advance(100)
       expect(await executing(page), "the tap picks the move under it").toEqual({ executing: true, tech: m.tech })
+    })
+
+    test(`W3 the reader never answers: the hand shows after 8 s and refuses a tap, until the reader has placed it; then a tap picks the move under it (${size.width})`, async ({ page }) => {
+      const { j, release } = await bootHeld(page), S: Awaited<ReturnType<typeof sample>>[] = []
+      for (let k = 0; k < 400 && !S.at(-1)?.over; k++) { await j.advance(50); S.push(await sample(page)) }
+      const dealt = S.find((s) => s.dealt)!, seen = S.find((s) => s.hand), rest = S.at(-1)!
+      expect(seen, "LIMIT: the hand shows without the reader").toBeTruthy()
+      expect(seen!.now - dealt.now, "...no sooner than a slow reader needs").toBeGreaterThan(7.9)
+      expect(seen!.now - dealt.now).toBeLessThan(8.6)
+      expect([rest.over, rest.reader, rest.placed, rest.late], "at rest, the rows not placed: late").toEqual([true, false, false, true])
+      const m = await firstMove(page), card = await page.evaluateHandle(() => (window as W).__neural._landEl)
+      expect(m.hit, "premise: the move's press point is the move").toBe(true)
+      await press(page, size.touch, m)
+      await j.advance(100)
+      expect(await executing(page), "a late row refuses the tap: no move picked").toEqual({ executing: false, tech: null })
+      // (the card itself is not painted before the reader has placed it: `data-reader-pending`, D-351)
+      expect(await page.evaluate((c) => !!c?.isConnected && (window as W).__neural._landEl === c, card), "...and the press closed nothing: the question card stands").toBe(true)
+      release()
+      await expect.poll(async () => { await j.advance(16); return (await sample(page)).placed }, { message: "premise: the reader arrives and places the rows", timeout: 20_000 }).toBe(true)
+      await j.advance(50)
+      expect((await sample(page)).late, "placed rows take taps again").toBe(false)
+      await j.readerLayoutSettled()
+      const m2 = await firstMove(page)
+      expect(m2.hit, "premise: the move's press point is the move").toBe(true)
+      await press(page, size.touch, m2)
+      await j.advance(100)
+      expect(await executing(page), "the tap picks the move under it").toEqual({ executing: true, tech: m2.tech })
     })
   })
 }

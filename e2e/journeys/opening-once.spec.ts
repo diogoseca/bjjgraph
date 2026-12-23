@@ -14,6 +14,10 @@ import { test, expect, type Page } from "@playwright/test"
  *           names of the dealt moves, the place's own among them on a submission's page, may not show during the glide either)
  *   NAMED   ...every one of those frames names it, and the camera only ever comes closer
  *   STEADY  ...and the name stands beside its dot in one layout: it never jumps (it moves only as its orbs grow)
+ *   LIMIT   no wait is without an end (v1.419.0): choices that do not come leave the article and the line that says so on the screen
+ *   FOCUS   a section named in the address takes the keyboard's focus with the board, unless the player has pressed something by then
+ *   SAID    ...and the loading line, not painted, is said to a screen reader while the board is hidden
+ *   LINE    the line under "Your moves" says the win chances are being prepared until they have failed; then it offers Retry
  *   SOON    it is named with more than half of the zoom still to come (read on the last frame that does not name it yet)
  *   EARLY   the film's file is asked for before the reader is in: a film whose file comes 0.8 s after the board was laid out is left out
  *           until the next landing (D-352 S2), and asked for only once the place was seated it was so in 2 of 24 runs on a busy machine
@@ -27,7 +31,8 @@ import { test, expect, type Page } from "@playwright/test"
  * `open-*` of tests/artifacts/neural_app_mutants.mjs): the board let in unplaced (ONCE), its question's file not waited for (ONCE), the
  * glide as long as the zoom (TURN), the moves named in the glide (TURN), the place named at its end (SOON), the film's file asked late
  * (EARLY), reduced motion ignored (CALM), a submission's second step ending the opening; by hand in
- * reader.js, the loading line drawn (WORDS).
+ * reader.js, the loading line drawn (WORDS); by hand in neural.js, a focus taken whoever holds it (FOCUS). LIMIT, FOCUS, SAID and LINE
+ * were red on this change's first head.
  * NOT HELD HERE: the article not waited for (in this suite it is in before the board is placed) and a failed reader waited for, both red
  * in tests/camera_opening.test.mjs; the label's layout switched in flight (4 to 10 px, inside STEADY's 12, which a busy machine's frames
  * need).
@@ -183,6 +188,39 @@ test("a place's own page: a hand dealt before the app's first frame is out of si
   await expect.poll(() => page.evaluate(() => getComputedStyle((window as W).__neural.optionsRef.current).visibility), { message: "...and comes with its board", timeout: 20_000 }).toBe("visible")
 })
 
+test("an address with a section: its heading takes the keyboard's focus when the board comes, and the loading line is said while it is hidden", async ({ page }) => {
+  await page.route(/\/Positions\/[^.]*$/, async (r) => { if (r.request().resourceType() !== "document") await new Promise((d) => setTimeout(d, 1200)); await r.continue() })
+  await page.goto(PLACE + "#key-offensive-principles", { waitUntil: "commit" })
+  // (by role: what a screen reader can reach, so not what is hidden with the board)
+  await expect(page.locator("[data-ng-open=faint]").getByRole("status").filter({ hasText: "Loading the complete article" }), "SAID: the line is there for a screen reader while the board is hidden").toHaveCount(1, { timeout: 30_000 })
+  await page.waitForFunction(() => { const a = (window as W).__neural; return a?._reader?.root.dataset.readerReady === "true" && !a._camOpen }, undefined, { timeout: 30_000 })
+  await expect(page.getByRole("status").filter({ hasText: "Loading the complete article" }), "...and gone once the article is in").toHaveCount(0)
+  expect(await page.evaluate(() => { const f = document.activeElement as HTMLElement; return [f.closest(".ng-section-card")?.querySelector("[data-source-id=key-offensive-principles]") != null, f.checkVisibility()] }), "FOCUS: the section named in the address has it").toEqual([true, true])
+})
+
+// THE LINE UNDER "YOUR MOVES" is painted with the hand, out of sight, before the win chances may be asked for: shown like that it said
+// "Win chance unavailable", with no Retry, of a file nobody had asked for yet (0.1 to 0.3 s; as long as decks were landing, 1.5 s, since
+// nothing repaints it meanwhile, `_residencyHold`)
+for (const size of SIZES) test.describe(`a place's own page, ${size.name}`, () => {
+  test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
+  test("LINE: the win chances are called unavailable only once they are, and then Retry stands beside it", async ({ page }) => {
+    await page.route(/\/app\/game-values\.js(?:\?|$)/, (r) => r.abort("failed"))
+    await page.addInitScript(() => {
+      const L: string[] = ((window as W).__line = []); let n = 0, t0 = 0
+      const tick = () => {
+        const a = (window as W).__neural, title = document.querySelector('[data-choice-group="you"] > div'), said = title?.querySelector("[data-choice-value-status]"), press = title?.querySelector<HTMLElement>("[data-choice-value-press]")
+        if (a?._optionCards?.length && n < 14) { t0 ||= performance.now(); if (performance.now() - t0 > n * 200) { n++; a._residencyChanged() } }   // a deck lands every 0.2 s, for 2.8 s from the deal
+        const now = said && press && getComputedStyle(said).visibility === "visible" ? said.textContent + (press.style.display === "none" ? "" : " · " + press.getAttribute("aria-label")) : ""
+        if (now && now !== L.at(-1)) L.push(now)
+        requestAnimationFrame(tick)
+      }; tick()
+    })
+    await page.goto(PLACE, { waitUntil: "commit" })
+    await expect.poll(() => page.evaluate(() => (window as W).__line.at(-1)), { message: "LINE: it ends with Retry", timeout: 20_000 }).toBe("Win chance unavailable · Retry win chances")
+    expect(await page.evaluate(() => (window as W).__line), "LINE: every text it has shown").toEqual(["Preparing win chances…", "Win chance unavailable · Retry win chances"])
+  })
+})
+
 // A SUBMISSION'S PAGE HAS ONE FILE MORE, its choices. They are asked for with the page, so that its landing need not wait for them.
 // Where they come late the landing goes on once they are in, and that second step is still the page's own arrival (`_ownSeat`,
 // enterLand): taken for another's, it ended the opening half way
@@ -194,9 +232,25 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
     comesOnce(r); turns(r)
   })
   test("late choices: the opening goes on until they are in, and the board comes once with them", async ({ page }) => {
-    const r = await open(page, at + "Attacker", { choices: 2500 }), i = r.frames.findIndex((f) => f.hand)
+    // held 1.5 s: well inside the board's own limit (2.4 s after the reader is in; at 2.5 s a busy machine reached the limit first)
+    const r = await open(page, at + "Attacker", { choices: 1500 }), i = r.frames.findIndex((f) => f.hand)
     comesOnce(r)   // (not `turns`: on a computer the name steps 14 px once, as the choices come and the place is seated)
     expect(r.frames[i].opening, "the opening is still on when its hand is first seen").toBe(true)
+  })
+  test("choices that do not come: the article and the line that says what is missing show all the same, and a key pressed meanwhile keeps the focus; then the hand comes", async ({ page }) => {
+    let release!: () => void; const held = new Promise<void>((r) => { release = r })
+    await page.route("**/submission-details/*.json*", async (r) => { await held; await r.continue() })
+    await page.goto(at + "Attacker#key-attacking-principles", { waitUntil: "commit" })
+    await page.waitForFunction(() => (window as W).__neural?._reader?.root.dataset.readerReady === "true", undefined, { timeout: 30_000, polling: 50 })
+    expect(await page.evaluate(() => document.querySelector("[data-ng-open]")?.getAttribute("data-ng-open")), "premise: the article is in, and the board still hidden").toBe("faint")
+    await page.keyboard.press("Tab")
+    const own = await page.evaluateHandle(() => document.activeElement)
+    await expect(page.getByText("Loading submission choices"), "LIMIT: the board comes without them").toBeVisible({ timeout: 15_000 })
+    await expect(page.locator(".ng-reader article :is(h2,h3,p)").filter({ visible: true }).first()).toBeAttached()
+    await page.waitForFunction(() => !(window as W).__neural._camOpen, undefined, { timeout: 15_000 })
+    expect(await page.evaluate((e) => document.activeElement === e, own), "FOCUS: not taken from a player who has pressed a key").toBe(true)
+    release()
+    await expect(page.locator("[data-tech]").first(), "...and the hand is there once they are in").toBeVisible({ timeout: 20_000 })
   })
   test("EARLY: the choices are asked for before the reader is in", async ({ page }) => {
     let asked!: () => void, first = ""; const choices = new Promise<void>((r) => { asked = r })

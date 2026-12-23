@@ -20,7 +20,7 @@ import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 const source = readFileSync(new URL("../neural/src/app.src.jsx", import.meta.url), "utf8");
 const evalApp = (tail) => new Function("DCLogic", "React", `${knowledgeSource}\n${source}\n${tail}`)(class {}, { createRef: () => ({ current: null }) });
 const Component = evalApp("return Component;");
-const K = evalApp("return { ngOpenZoom, ngBezier, NG_CAM_OPEN_EASE, NG_CAM_OPEN_LAND, NG_CAM_OPEN_RISE, NG_CAM_OPEN_GLIDE, NG_CAM_OPEN_HOLD, NG_CAM_OPEN_V0, NG_CAM_OPEN_OUT, NG_CAM_OPEN_OUT_SPEED, NG_CAM_OPEN_PICK, NG_CAM_OPEN_STALL_MS, NG_CAM_OPEN_FAINT, NG_READER_FIRST_LAYOUT_MS };");
+const K = evalApp("return { ngOpenZoom, ngBezier, NG_CAM_OPEN_EASE, NG_CAM_OPEN_LAND, NG_CAM_OPEN_RISE, NG_CAM_OPEN_GLIDE, NG_CAM_OPEN_HOLD, NG_CAM_OPEN_LOST, NG_CAM_OPEN_V0, NG_CAM_OPEN_OUT, NG_CAM_OPEN_OUT_SPEED, NG_CAM_OPEN_PICK, NG_CAM_OPEN_STALL_MS, NG_CAM_OPEN_FAINT, NG_READER_FIRST_LAYOUT_MS };");
 // the app's own kicker (an instance field, which Object.create skips): the reveal is this long after the pick (OPEN1: 0.8 s)
 const KICK = Number(/\n  NG_ARRIVE_KICKER = ([\d.]+);/.exec(source)[1]);
 const make = () => Object.assign(Object.create(Component.prototype), {
@@ -222,7 +222,7 @@ const withDocument = (fn) => {
 };
 const boardApp = (state = {}) => {
   const a = make(), wrap = stubWrap();
-  Object.assign(a, { wrapRef: { current: wrap }, _reducedMotion: () => false, get: (k, d) => (k in state ? state[k] : d) });
+  Object.assign(a, { wrapRef: { current: wrap }, _reducedMotion: () => false, get: (k, d) => (k in state ? state[k] : d), paintChoiceValues() {} });
   return { a, wrap };
 };
 
@@ -354,6 +354,35 @@ test("a submission's page: the board waits for its choices, a file of their own,
     clearTimeout(a._openStall); clearTimeout(bad.a._openStall);
   });
 });
+test("no board stays out of sight without a limit: choices held, a seat refused, a reader that never answers (v1.419.0)", async () => {
+  await withDocument(async () => {
+    const LAND = K.NG_CAM_OPEN_LAND, LOST = K.NG_CAM_OPEN_LOST, all = [];
+    const at = (b, from, limit, why) => {
+      all.push(b.a); b.steps(from); b.steps(from + limit - 0.05); assert.equal(b.op.E, undefined, why + ": not yet");
+      b.steps(from + limit + 0.05); assert.ok(b.op.E > from + limit - 0.01, why + ": the board comes at its limit");
+    };
+    const page = (load, o = {}) => {
+      const b = firstBoard({ url: true, idx: 0, mounted: true, ...o }); b.a._placed = true; b.a._reader.root.dataset.readerReady = "true";
+      Object.assign(b.hand, { innerHTML: "", retry: {}, querySelector: (q) => (q === "[data-retry-choices]" && b.hand.innerHTML.includes("data-retry-choices") ? b.hand.retry : null) });
+      Object.assign(b.a, { clearOptions() {}, loadSubmissionChoices: () => load }); return b;
+    };
+    let fail; const held = page(new Promise((_, r) => { fail = r; })); held.a.waitForSubmissionChoices({ cal: {} }, () => {});
+    at(held, 0.2, LAND, "a submission's choices held");
+    assert.match(held.hand.innerHTML, /Loading submission choices/, "...with the line that says what is missing");
+    fail(new Error("offline")); await new Promise((r) => setTimeout(r));
+    assert.match(held.hand.innerHTML, /data-retry-choices/, "choices that fail after the limit offer Retry"); assert.equal(held.a._camOpen, null, "...in reach");
+    // choices that come before the limit do not use up the time the reader has to place their rows
+    let come; const slow = page(new Promise((r) => { come = r; })); slow.a.waitForSubmissionChoices({ cal: {} }, () => { slow.a._placed = false; });
+    slow.steps(0.2); slow.steps(2); come(); await new Promise((r) => setTimeout(r));
+    at(slow, 2.02, LAND, "rows that come late");
+    at(page(null, { mounted: false }), 0.2, LAND, "a seat refused");
+    const front = firstBoard({ mounted: true }); front.a._reader = null; at(front, 1, LOST, "the front page's reader never answers");
+    assert.equal(front.a._rowsLate, true, "...and its rows refuse taps, as nobody has placed them");
+    const own = firstBoard({ url: true, idx: 0 }); own.a._reader = null; at(own, 0.2, LOST, "a place's page whose reader never answers");
+    const dark = firstBoard({}); dark.a._reader = null; dark.steps(0.2); dark.steps(3 * LOST); assert.equal(dark.op.E, undefined, "a front page with no hand yet has nothing to show");
+    for (const a of [...all, dark.a]) clearTimeout(a._openStall);
+  });
+});
 test("retiring the arrival also ends beat 1's wide view (re-review m-a)", () => {
   withDocument(() => {
     const { a } = boardApp();
@@ -425,7 +454,7 @@ test("the last resort: a faint board whose clock stops brings its rows back; a l
 
 test("the Win chance is asked again when the board shows and when it ends: a refusal while faint is never final (D-354)", () => {
   withDocument(() => {
-    const { a, wrap } = boardApp(); let asked = 0; a._ensureGameValues = () => { asked++; };
+    const { a, wrap } = boardApp(); let asked = 0; const said = []; a._ensureGameValues = () => { asked++; }; a.paintChoiceValues = () => said.push(asked);
     const op = a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.05, riseDy: 200 };
     a.now = 2.05; a._openingBoard(op);
     assert.equal(wrap.dataset.ngOpen, "faint"); assert.equal(asked, 0, "a faint board's hand is hidden: nothing to ask yet");
@@ -435,6 +464,7 @@ test("the Win chance is asked again when the board shows and when it ends: a ref
     op.rise = 0.4; a.now = 2.4; a._openingBoard(op); assert.equal(asked, 1, "once, on the transition");
     a._openBoardEnd(false);
     assert.equal(asked, 2, "and when the board is the player's");
+    assert.deepEqual(said, [1, 2], "each time its line is painted after the asking: painted while hidden, it says a file nobody asked for is unavailable (v1.419.0)");
     clearTimeout(a._openStall);
   });
 });

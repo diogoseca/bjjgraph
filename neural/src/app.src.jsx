@@ -283,6 +283,9 @@ const NG_CAM_OPEN_GLIDE = 0.9;     // s
 // ...AND ITS BOARD COMES ONCE (`_openingBoard`): the hand, the film and the article together, when the reader has placed them and the
 // article is in. s: how long a placed board waits for its article; past it the board shows, the article's room left empty.
 const NG_CAM_OPEN_HOLD = 0.8;
+// s: ...and how long it waits for a reader whose script never answers (v1.419.0): then the hand shows as it stands and refuses taps
+// (`_rowsLate`). Long, because a reader that comes after it moves what the player already sees.
+const NG_CAM_OPEN_LOST = 8;
 // s: a restart's breath out to the overview, rest to rest (sine). NOT ALWAYS ITS TIME: a long one is held to the zoom speed
 // NG_CAM_OPEN_OUT_SPEED, which keeps every frame inside camera-continuity's zoom bound (1.07 a frame); from a landing it
 // needs ~1.2 s, more than the kicker, so a restart's board waits for it (`_openRestartPath`, `op.kick`)
@@ -334,6 +337,8 @@ const NG_CAM_OPEN_CSS = "@property --ng-open-o{syntax:'<number>';inherits:false;
   // the index was not faded at all, and either still takes the wheel, which pauses the game as reading (v1.280.3, STAR1: a
   // round's end board held so under its verdict); hidden, the map takes it
   + "[data-ng-open=faint] :is(.ng-reader,.ng-reader-toc){visibility:hidden}"
+  // ...but the line that says the first article is loading (opacity 0, `load` in reader.src.js) stays in a screen reader's reach
+  + "[data-ng-open=faint] .ng-reader-article>p{visibility:visible;pointer-events:none}"
   + "[data-ng-open=release] :is(.ng-reader," + NG_CAM_OPEN_ROWS + "){transition:opacity .2s ease,translate .2s ease}"
   // THE CENTRE BLOCK NAMES NOTHING DURING AN ARRIVAL (OPEN1, `data-ng-name` on the block, set by startRoll, released by
   // showCenter): its name and role lines keep their text and their layout, the places the map's label sets out from, and
@@ -25033,15 +25038,23 @@ class Component extends DCLogic {
     const was = wrap.dataset.ngOpen, state = o < NG_CAM_OPEN_FAINT ? "faint" : "board";
     if (was !== state) wrap.dataset.ngOpen = state;
     // a hand refused while faint (hidden, `_gameValuePlayable`) is asked again the frame it shows: nothing else would
-    if (was === "faint" && wrap.dataset.ngOpen === "board") this._ensureGameValues();
+    if (was === "faint" && wrap.dataset.ngOpen === "board") this._boardShown(op);
     this._openO = o; this._openY = y;   // what the board shows: `_viewRect` reads the ride, a restart inherits both
     if (t >= E && o >= 1) { op.boardDone = true; this._openBoardEnd(false); return; }
     if (op.stallAt !== t) {   // the last resort (NG_CAM_OPEN_STALL_MS), re-armed by every frame that moves the clock
       op.stallAt = t; clearTimeout(this._openStall);
       if (wrap.dataset.ngOpen === "faint") this._openStall = setTimeout(() => {
-        if (this._camOpen === op && op.stallAt === t && wrap.dataset.ngOpen === "faint") { wrap.dataset.ngOpen = "board"; this._ensureGameValues(); }
+        if (this._camOpen === op && op.stallAt === t && wrap.dataset.ngOpen === "faint") { wrap.dataset.ngOpen = "board"; this._boardShown(op); }
       }, NG_CAM_OPEN_STALL_MS);
     }
+  }
+  /** The board has just come into sight, and is the player's: what was refused while it was hidden is asked again. The win chances
+   *  (`_gameValuePlayable`), whose line was painted unasked for and would show as "unavailable", and on a page's own opening the focus of the section its address names, which a hidden heading cannot take:
+   *  not from a player who has taken the camera or put the focus somewhere meanwhile. (An address the reader could not read threw there
+   *  too, and said so; here it must not stop the frame.) */
+  _boardShown(op) {
+    this._ensureGameValues(); this.paintChoiceValues();
+    if (op?.url && !op.cancelled && document.activeElement === document.body) try { this._reader?.anchor(location.hash); } catch {}
   }
   /** A first opening's board has everything it will show, where it will stand: its rows are mounted (a submission's
    *  come with its choices, a file of their own), the reader has placed them and
@@ -25049,15 +25062,16 @@ class Component extends DCLogic {
    *  from the band than none, so a late one moved the whole board, reader.src.js `step`). A placed board waits NG_CAM_OPEN_HOLD for the
    *  two; past it it shows, the article's room empty.
    *  A reader still on its way is waited for: rows it has not placed refuse taps anyway (`_rowsLate`), and it would move them under
-   *  the eye. One that failed is not, and one that is in and places nothing for NG_CAM_OPEN_LAND shows the rows as they are. */
+   *  the eye. One that failed is not, and one that is in and places nothing for NG_CAM_OPEN_LAND shows the rows as they are.
+   *  NO WAIT IS WITHOUT A LIMIT (v1.419.0), each on its own clock: a submission's choices, or a seat the ruleset refuses, for as long
+   *  as rows nobody places (the article is in by then, and is hidden with the hand); a reader that never answers, NG_CAM_OPEN_LOST. */
   _boardWhole(op) {
-    const r = this._reader, t = this.now;
-    if (this._waitingSubmission || !op.mounted && !(op.url && this._readerFailed)) return false;
-    if (r) op.askT ??= t;
-    if (!this._rowsPlaced()) return t - op.askT > NG_CAM_OPEN_LAND && (this._rowsLate = true);
-    op.placedT ??= t;
+    const r = this._reader, t = this.now, late = (k) => t - (op[r ? k : "lost"] ??= t) > (r ? NG_CAM_OPEN_LAND : NG_CAM_OPEN_LOST);
+    if (this._waitingSubmission || !op.mounted && !(op.url && this._readerFailed)) return (r || op.url) && late("seat");
+    if (!this._rowsPlaced()) return late("ask") && (this._rowsLate = true);
+    op.placed ??= t;
     const n = this.nodes[this._landIdx], due = !this.flashcards || n && /ding$/.test(this.deckStatus(this.deckKeyFor(n).key));   // pending, loading; never "missing"
-    return this._readerFailed || (r.root.dataset.readerReady === "true" && !due || t - op.placedT > NG_CAM_OPEN_HOLD) && !this.optionsRef?.current?.hasAttribute("data-reader-pending");
+    return this._readerFailed || (r.root.dataset.readerReady === "true" && !due || t - op.placed > NG_CAM_OPEN_HOLD) && !this.optionsRef?.current?.hasAttribute("data-reader-pending");
   }
   /** What the front page's board waits for, asked for together the moment its hand is dealt: the reader, its styles and the place's two
    *  article pages, as the very requests the reader makes for them once it runs. Never before the hand: the first hand's bytes are a
@@ -25105,7 +25119,7 @@ class Component extends DCLogic {
       delete wrap.dataset.ngOpen;
       this._openUnstamp();
       this._openO = 1; this._openY = 0;
-      this._ensureGameValues();   // the board is the player's now: a refusal during the entrance is asked again
+      this._boardShown(op);
     };
     // a release needs something actually fading, or no transitionend would ever come to clear it
     const fading = [...wrap.querySelectorAll(".ng-reader," + NG_CAM_OPEN_ROWS)]

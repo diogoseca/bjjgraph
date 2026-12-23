@@ -447,6 +447,21 @@ test.describe("the directed arrival: what it hands back", () => {
     expect(S.filter((f) => f.copies !== 1).map((f) => +f.el.toFixed(3)), "EXIT: ...and it is one name on every frame").toEqual([]);
   });
 
+  test("a pause while a restart's name travels ends its flight for good (v1.419.0: the case above is the first opening's, whose name never flies)", async ({ page }) => {
+    await restartOn(page, "Mount Top", true);
+    await again(page);
+    const before = await recordUntil(page, (f) => (f.tv?.p ?? 0) > 0.3, 200);
+    expect(before.at(-1)!.tv?.p, "premise: the name is on its way").toBeGreaterThan(0.3);
+    await page.evaluate(() => (window as any).__neural.setPaused(true));
+    await record(page, 60);
+    await page.evaluate(() => (window as any).__neural.setPaused(false));
+    const S = await record(page, 200);
+    expect(S.filter((f) => f.tv).length, "EXIT: after a pause mid-flight the name never flies again").toBe(0);
+    // (none for the first 0.35 s, on v1.417.0 too: the board let in by the pause passes over the label, and the map names nothing under paint)
+    expect(S.filter((f) => f.copies > 1).map((f) => +f.el.toFixed(3)), "EXIT: ...it is never there twice").toEqual([]);
+    expect(S.slice(40).filter((f) => f.copies !== 1).map((f) => +f.el.toFixed(3)), "EXIT: ...and it is the label, once, from then on").toEqual([]);
+  });
+
   test("rows whose reveal timer fires before the clock reaches the reveal are styled at once, never shown unstyled", async ({ page }) => {
     await bootTo(page, "Mount Top");
     await recordToPick(page, 0.72);   // a few frames short of the reveal (NG_ARRIVE_KICKER 0.8 s)

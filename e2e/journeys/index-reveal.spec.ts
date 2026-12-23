@@ -92,6 +92,7 @@ for (const width of [1152, 1440]) {
     const j = journey(page)
     await j.boot(PATH, { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
     await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible(); await j.readerLayoutSettled()
+    await j.advance(4000)   // the page's own opening to its end (3.7 s): in its zoom the point below may be a node, and a press picks it
     await wheelThenTap(page, j)
     await j.advance(300); await j.readerLayoutSettled()
     expect(await page.evaluate(() => !!(window as any).__neural._roam), "premise: one press is free roam").toBe(true)
