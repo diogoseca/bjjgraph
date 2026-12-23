@@ -952,7 +952,7 @@ def load_schema(category, json_path=None, data=None):
 
 
 def pages_written_for(category, json_path, data):
-    """Every page one source writes, its hub first. The ONE statement of that rule (v1.416.4): process_json_file
+    """Every page one source writes, its hub first. The ONE statement of that rule (v1.419.0): process_json_file
     writes to these paths, and scripts/check_page_sources.py calls a page that no source names an orphan. This
     script never deletes a page, so a renamed or removed source leaves its old pages behind."""
     json_path = Path(json_path)

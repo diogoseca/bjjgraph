@@ -166,7 +166,7 @@
 /Positions/Z-Guard/bottom /Positions/Z-Guard/Bottom 301
 /positions/z-guard/bottom /Positions/Z-Guard/Bottom 301
 
-# v1.416.4 — a page left behind by a rename. v1.17.17 (d7eafb91c) wrote one technique's pages twice, as
+# v1.419.0 — a page left behind by a rename. v1.17.17 (d7eafb91c) wrote one technique's pages twice, as
 # Cross Collar Choke/Finish and as Cross Collar Choke/from Invisible Collar, and only the second kept a
 # JSON source. The three pages without one are deleted; their addresses lead to the page that replaced them.
 # Splat first, then the exact rules. The lowercase one is by hand too: regenerate_redirects.py wrote it from

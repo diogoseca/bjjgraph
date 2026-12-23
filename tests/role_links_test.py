@@ -92,7 +92,7 @@ class RoleLinks(unittest.TestCase):
         return pages
 
     def test_every_committed_role_page_links_its_hub_and_its_other_role(self):
-        # every role page has a source, so the sources name them all (scripts/check_page_sources.py, v1.416.4)
+        # every role page has a source, so the sources name them all (scripts/check_page_sources.py, v1.419.0)
         written = {(hub, role, other) for hub, roles in hubs() for role, other in (roles, roles[::-1])}
         wrong = []
         for hub, role, other in sorted(written):

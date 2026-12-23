@@ -89,11 +89,18 @@
           "reason": "TWA phase 1 (feat/twa-android, rescue f71002c35 reconciled with dev 2026-10-06): the shared head gains the install metadata, a <link rel=manifest> to /manifest.webmanifest, a theme-color meta read from pwa/manifest.json (#1a1a2e, the app's own background), and an apple-touch-icon (/static/pwa/icon-192.png). All three are ROOT-ABSOLUTE via the site root, the CONSOLE0 rule, because a page-relative href breaks after the app's history.pushState. Nothing else in the component changes. Gated by tests/pwa.test.mjs and scripts/check_pwa.py.",
           "scope": "keeplist",
           "to": "5c6c5aad6d4c7a69fbb9218aac4206f5eff47740d10ebe0ee8028f49aa0f4e1c"
+        },
+        {
+          "date": "2026-12-23",
+          "from": "5c6c5aad6d4c7a69fbb9218aac4206f5eff47740d10ebe0ee8028f49aa0f4e1c",
+          "reason": "the site names its new icons and share pictures, approved by the owner on 23 December 2026",
+          "scope": "keeplist",
+          "to": "2a06cc93f8788a7d9c07d19f221c45141a52cda506f46e0df9e74157eed1f355"
         }
       ],
-      "bytes": 7896,
+      "bytes": 9321,
       "scope": "keeplist",
-      "sha256": "5c6c5aad6d4c7a69fbb9218aac4206f5eff47740d10ebe0ee8028f49aa0f4e1c"
+      "sha256": "2a06cc93f8788a7d9c07d19f221c45141a52cda506f46e0df9e74157eed1f355"
     },
     "source/quartz/components/Header.tsx": {
       "bytes": 470,

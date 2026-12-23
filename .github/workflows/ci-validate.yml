@@ -17,7 +17,10 @@ on:
       - "site/**"
       # PWA artifact, rendered Head and deploy-chain unit tests read these inputs.
       - "pwa/**"
-      - "branding/icon.svg"
+      - "branding/**"
+      - "source/quartz/static/icon*.png"
+      - "source/quartz/static/og-image.png"
+      - "source/quartz/static/og/**"
       - ".github/workflows/deploy.yaml"
       - ".github/workflows/deploy-dev.yaml"
       - "functions/**"
@@ -237,7 +240,7 @@ jobs:
       - name: Category index pages match their generator (hard gate)
         run: python3 scripts/check_category_hubs.py
 
-      # A PAGE WHOSE SOURCE IS GONE (v1.416.4). regenerate:md writes pages and never deletes one, so a renamed or
+      # A PAGE WHOSE SOURCE IS GONE (v1.419.0). regenerate:md writes pages and never deletes one, so a renamed or
       # removed JSON leaves its old pages behind, built and in the sitemap. The next step cannot see one: no source
       # writes the page, so no run changes it. Every content/*.md is a page the generator writes for a JSON that
       # exists (its own rule, imported), a category index, or named in the script as written by hand, with a reason.

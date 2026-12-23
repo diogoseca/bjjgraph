@@ -173,7 +173,7 @@ test("the middleware answers every category rule BEFORE any page lookup, and say
   console.log(`redirect fallback: ${served} category rules answered before any page lookup`);
 });
 
-// v1.416.4: three pages left behind by a rename were deleted, and their published addresses lead to the pages that
+// v1.419.0: three pages left behind by a rename were deleted, and their published addresses lead to the pages that
 // replaced them. A deleted page can write no rule, so these are authored by hand and nothing else would miss one.
 // Mutant: any of the three lines removed from source/quartz/static/_redirects.
 test("the three pages without a source land on their replacements in one hop, with and without the slash", async () => {

@@ -486,7 +486,10 @@ const NG_IC = {
   // (`practice`, the Practice row's glyph, left with that row in v1.401.0: Master the game's door is the foot's goal slab)
 };
 function ngIcon(d) { return '<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>'; }
-const NG_DRAWER_LOGO = '<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M6.5 16.5l5-9 6 7" stroke="#9ea3ff" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="6.5" cy="16.5" r="2.6" fill="#9ea3ff"/><path d="M11.5 4.6l2.6 2.9-2.6 2.9-2.6-2.9z" fill="#d5d9ea"/><path d="M17.5 11.9l3 5.1h-6z" fill="#e8c070"/></svg>';
+// The site's mark (scripts/render_brand_marks.py), at the head of the drawer. `lazy` is load-bearing: the drawer is closed at
+// boot, and a lazy picture in a closed drawer is not fetched, so the first download carries this tag and not the picture.
+// The margin undoes the static site's bare `img` rule (base.scss: 1rem above and below), which reaches this page too.
+const NG_DRAWER_LOGO = '<img src="/static/icon-96.png" width="32" height="32" alt="" loading="lazy" style="margin:0">';
 // Owner, 2026-10-15: always mix both halves in the overview, even with mastery
 // gold off. Opposite technique poles therefore share a purple-grey site colour.
 const NG_MIX_SITES_BY_DEFAULT = true;
