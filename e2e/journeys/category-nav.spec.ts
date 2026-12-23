@@ -87,14 +87,14 @@ import { test, expect, type Browser } from "@playwright/test"
  * ASSERTED: that the nav exists, sits outside `<article>` inside `#sidebar-overlay[data-persist]`,
  * carries the six categories in order, lays out at desktop, is still IN THE HTML at widths where
  * `desktop-only` hides it (a crawler has no viewport — hidden must never become removed), and
- * that all six of its links RESOLVE.
+ * that all six of its links are the hubs' OWN addresses and RESOLVE.
  *
- * NOT ASSERTED — the trailing-slash FORM of the hrefs. `CategoryNav.tsx:24` builds
- * `resolveRelative(slug, cat + "/")`, so the links point at `../Learning/` rather than
- * `../Learning`. Measured against production (D-04): where both `X.html` and `X/index.html`
- * exist — which is the case for all six categories — Cloudflare Pages serves 200 for BOTH
- * forms with no redirect. So the form is not load-bearing and pinning it would redden a
- * correct change. What matters is that the target resolves, which test 3 checks by fetching it.
+ * THE TRAILING SLASH IS ASSERTED, and it was deliberately not before. The nav used to
+ * link `../Learning/`, and Cloudflare Pages served 200 for both forms of a hub (D-04), so the
+ * form was not load-bearing. Since v1.410.5 the edge answers `/Learning/` with a redirect to
+ * `/Learning` (site/agent-response.mjs), so a slash here costs every click and every crawl a
+ * hop, on every page. This server runs no Function and serves 200 for both, so fetching the link
+ * cannot see that hop: test 3 reads the FORM first, then fetches.
  *
  * ── WHY EACH TEST EARNS ITS PLACE (mutants in tests/artifacts/_presentation_mutants.sh) ──
  *
@@ -105,10 +105,11 @@ import { test, expect, type Browser } from "@playwright/test"
  *   M8  `class="category-nav"` renamed by a replacement     → 1,2,3,4 RED
  *   M9  the six hrefs point at a path that does not exist   → 3 RED · 1,2,4 GREEN
  *   M10 the nav emitted but display:none at desktop         → 1 RED · 2,3,4 GREEN
+ *   M15 the slash is put back on the six hrefs              → 3 RED · 1,2,4 GREEN
  *
  * M9 IS WORTH READING BEFORE YOU WRITE A SIMILAR MUTANT. The obvious version — prefixing the
- * existing href with a junk segment — SURVIVED, because the hrefs are `../../../Learning/` and
- * `__gone__/../../../Learning/` normalises straight back to a real page. The mutant has to
+ * existing href with a junk segment — SURVIVED, because the hrefs are `../../../Learning` and
+ * `__gone__/../../../Learning` normalises straight back to a real page. The mutant has to
  * replace the href, not decorate it. A self-cancelling mutant reads exactly like a missing gate.
  *
  * ── NON-KILLS (CLAUDE.md §6.9) ──────────────────────────────────────────────────────────
@@ -305,8 +306,8 @@ test("@curated every category link resolves from the depth it is rendered at", a
   baseURL,
   request,
 }) => {
-  // resolveRelative() produces a DIFFERENT href per URL depth (`../Learning/` from the root,
-  // `../../../Learning/` from a role page). A scaffold of six links that 404 is worse than no
+  // resolveRelative() produces a DIFFERENT href per URL depth (`../Learning` from the root,
+  // `../../../Learning` from a role page). A scaffold of six links that 404 is worse than no
   // scaffold, and nothing else in the suite resolves them. This fetches each one for real.
   let fetched = 0
 
@@ -316,6 +317,12 @@ test("@curated every category link resolves from the depth it is rendered at", a
 
     for (let i = 0; i < m.hrefs.length; i++) {
       const target = new URL(m.hrefs[i], baseURL + route).toString()
+      // The hub's OWN address, read before it is fetched: this server answers 200 to the slash form too.
+      expect(
+        new URL(target).pathname,
+        `${route}: the ${CATEGORIES[i]} link (${m.hrefs[i]}) is not the hub's own address. No nav link ends in ` +
+          `a slash: the edge answers /${CATEGORIES[i]}/ with a redirect, one extra hop on every click and crawl`,
+      ).toBe(`/${CATEGORIES[i]}`)
       const res = await request.get(target)
       expect(
         res.status(),

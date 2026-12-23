@@ -9,7 +9,7 @@
 #   npm run build            # or any built site at $SITE_DIR
 #   bash tests/artifacts/_presentation_mutants.sh
 #
-# 13 mutants on a keyless build; 14 on a KEYED one (M14 needs the injection a keyless build
+# 14 mutants on a keyless build; 15 on a KEYED one (M14 needs the injection a keyless build
 # never emits, and says so when it skips).
 #
 # WHY THIS ONE MUTATES THE BUILT ARTIFACT, NOT THE SOURCE.
@@ -308,12 +308,12 @@ echo "── M14: a KEYED build's config injection lands after the first nav (ke
 # No real visitor of that deploy would get a client. The spec's fallback config keeps every
 # client-count assertion green under this mutant, so only its ordering check can kill it.
 # Only a KEYED build emits an injection to move. On a keyless build this mutant is SKIPPED,
-# loudly, and the expected count stays 13. Measured shape (keyed build of 6469abc49, values
+# loudly, and the expected count stays 14. Measured shape (keyed build of 6469abc49, values
 # elided): `(function(){window.__SUPABASE_URL="…",window.__SUPABASE_ANON_KEY="…"})(),` inside
 # the comma sequence of IIFEs, before the router's `new CustomEvent("nav"`.
-EXPECTED=13
+EXPECTED=14
 if grep -q 'window\.__SUPABASE_URL=' "$SITE_DIR/postscript.js"; then
-  EXPECTED=14
+  EXPECTED=15
   python3 - "$SITE_DIR/postscript.js" <<'PY'
 import re, sys
 p = sys.argv[1]; s = open(p, encoding="utf8").read()
@@ -333,7 +333,7 @@ fi
 # ═══════════════════════════════════════════════════════════════════════════════════════════
 # CATEGORY NAV: emitted into every page's #sidebar-overlay by renderPage.tsx.
 # Shipped shape: <nav class="category-nav desktop-only" aria-label="Categories"><ul><li>
-#                <a href="../../../Learning/" data-cat="Learning">Learning</a></li>…</ul></nav>
+#                <a href="../../../Learning" data-cat="Learning">Learning</a></li>…</ul></nav>
 # ═══════════════════════════════════════════════════════════════════════════════════════════
 
 HTML=(index.html Systems.html Systems/index.html Positions/Mount.html Positions/Mount/index.html Positions/Mount/Top.html)
@@ -383,8 +383,8 @@ run M8 "$NAV_SPEC" 'category nav is emitted|carries all six|every category link 
 
 echo "── M9: the six links still SAY the right thing and point at a page that is not emitted ──"
 # NOTE: the obvious mutation — prefixing the existing href — is SELF-CANCELLING. The hrefs are
-# `../../../Learning/`, so `__no_such_hub__/../../../Learning/` normalises straight back to
-# /Learning/ and resolves 200. Measured: that version of M9 survived. The href is replaced
+# `../../../Learning`, so `__no_such_hub__/../../../Learning` normalises straight back to
+# /Learning and resolves 200. Measured: that version of M9 survived. The href is replaced
 # outright instead, keeping the category name so the scaffold test (which matches on the name)
 # legitimately stays green and only the RESOLUTION test goes red.
 nav_patch M9 <<'PY'
@@ -403,6 +403,14 @@ assert s2 != s
 s = s2
 PY
 run M10 "$NAV_SPEC" 'category nav is emitted' 'carries all six|every category link resolves|still in the HTML'
+
+echo "── M15: the slash is put back on the six links (every click and crawl costs a redirect again) ──"
+nav_patch M15 <<'PY'
+s2 = re.sub(r'<a href="([^"]*[^"/])" data-cat="', r'<a href="\1/" data-cat="', s)
+assert s2 != s
+s = s2
+PY
+run M15 "$NAV_SPEC" 'every category link resolves' 'category nav is emitted|carries all six|still in the HTML'
 
 echo
 # ===========================================================================================

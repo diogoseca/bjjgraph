@@ -1343,6 +1343,48 @@ test("FolderPage mints one index per folder, and keeps the authored slug on a pa
 })
 
 // ---------------------------------------------------------------------------------------------
+// CategoryNav's six links, as the two page emitters render them
+// ---------------------------------------------------------------------------------------------
+
+// The nav is the only link scaffold outside the article, on every page. It used to link each hub's
+// slash form, which since v1.410.5 costs every click and every crawl a redirect. This reads the EMITTED links and
+// resolves each from the page's own address, so a wrong depth fails as well as a slash;
+// e2e/journeys/category-nav.spec.ts asks the same of the built site.
+// Mutants, each red here: the slash put back; a link one level too shallow; one category dropped.
+test("the category nav links each hub's own address, from every depth and from a folder listing", () => {
+  const root = tmp("bjj-categorynav-")
+  const page = (slug) => ({ slug, frontmatter: { title: slug, tags: [] } })
+  const emit = (kind, pages) => {
+    const output = path.join(root, kind)
+    probe(SNIPPET, { env: { BJJ_PROBE_ARGS: JSON.stringify({ kind, root, output, pages }) } })
+    return (file) => fs.readFileSync(path.join(output, file), "utf8")
+  }
+  const flat = emit("contentpage", ["index", "Systems", "Positions/Mount", "Positions/Mount/Top"].map(page))
+  const listing = emit("folderpage", [page("Submissions/Neck-Crank/from-Turtle")])
+
+  const HUBS = ["Learning", "Principles", "Positions", "Transitions", "Submissions", "Systems"]
+  let read = 0
+  for (const [address, html] of [
+    ["/", flat("index.html")],
+    ["/Systems", flat("Systems.html")],
+    ["/Positions/Mount", flat("Positions/Mount.html")],
+    ["/Positions/Mount/Top", flat("Positions/Mount/Top.html")],
+    ["/Submissions/Neck-Crank/", listing("Submissions/Neck-Crank/index.html")],
+  ]) {
+    const nav = html.match(/<nav class="category-nav[^"]*"[^>]*>.*?<\/nav>/s)?.[0] ?? ""
+    const hrefs = [...nav.matchAll(/<a href="([^"]*)"/g)].map((m) => m[1])
+    assert.deepEqual(
+      hrefs.map((href) => new URL(href, "https://bjjgraph.org" + address).pathname),
+      HUBS.map((hub) => "/" + hub),
+      `${address}: the nav's links do not land on the six hubs' own addresses (links as written: ${JSON.stringify(hrefs)})`,
+    )
+    read += hrefs.length
+  }
+  assert.equal(read, 30, "five pages of six links each were not read")
+  console.log(`  [coverage] CategoryNav: ${read} links read from 5 emitted pages at 4 depths`)
+})
+
+// ---------------------------------------------------------------------------------------------
 // TagPage
 // ---------------------------------------------------------------------------------------------
 
