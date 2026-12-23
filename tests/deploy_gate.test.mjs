@@ -784,9 +784,9 @@ test("e2e-full: nothing narrows the push-run: no path filter, no job condition b
   assert.equal(wf.jobs.build.outputs?.site, "${{ steps.upload-site.outcome }}", "the output the shards wait on is the tested site's upload");
   assert.equal(upload?.if, "${{ !cancelled() && steps.site-build.outcome == 'success' }}");
   assert.equal(upload?.with?.["if-no-files-found"], "error", "nothing packaged fails the upload, so outputs.site is not success and the shards skip (GATE7)");
-  const shard = wf.jobs.test.steps.filter((s) => /npm test -- --shard=\$\{\{ matrix\.shard \}\}\/4/.test(s.run || ""));
+  const shard = wf.jobs.test.steps.filter((s) => /npm test -- --shard=\$\{\{ matrix\.shard \}\}\/5/.test(s.run || ""));
   const gen = wf.jobs.gen.steps.filter((s) => /npm run e2e:gen/.test(s.run || ""));
-  assert.equal(shard.length, 1, "each shard runs its quarter of the core suite");
+  assert.equal(shard.length, 1, "each shard runs its fifth of the core suite");
   assert.equal(gen.length, 1, "gen runs the generated suite");
   assert.ok(![...shard, ...gen].some((s) => "if" in s || s["continue-on-error"]), "the suite commands themselves are unconditional and blocking");
   const ALLOWED = { "steps.pw-cache.outputs.cache-hit != 'true'": "Install Chromium", "steps.pw-cache.outputs.cache-hit == 'true'": "Install Chromium OS deps (cache hit)", "failure()": "Upload failure artifacts" };
@@ -797,5 +797,6 @@ test("e2e-full: nothing narrows the push-run: no path filter, no job condition b
     if ("if" in st) assert.equal(ALLOWED[st.if], st.name, `${j}: "${st.name || st.uses}" carries the condition ${st.if}, which could skip it on a push`);
   }
   assert.ok(pinned >= 20, `positive coverage: every step of test and gen was read (${pinned})`);
-  assert.deepEqual(wf.jobs.test.strategy?.matrix?.shard, [1, 2, 3, 4], "all four shards");
+  assert.deepEqual(wf.jobs.test.strategy?.matrix?.shard, [1, 2, 3, 4, 5], "all five shards");
+  assert.equal(wf.jobs.test.name, "E2E shard ${{ matrix.shard }}/5", "and each names itself by the same count");
 });
