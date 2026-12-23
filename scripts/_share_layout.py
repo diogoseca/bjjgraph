@@ -3,9 +3,16 @@
 ONE RULE FOR EVERY PLACE. The place is in the centre. `choose` tries 13 zooms and the four corners for the words, and keeps the
 layout that names the most of the place's strength. A layout with a lit orb under the words or the signature is refused.
 
-A NAME BELONGS TO THE ORB IT STANDS NEAREST. A spot where another lit orb is nearer than the name's own is refused. When a move
-has no other spot, the orb that is nearest there is named in its place (it speaks for the group), and only when that has no spot
-either is the name given up. Orbs that COVER each other read as one, so they are one: it bears the name of its strongest, and a
+A NAME BELONGS TO THE ORB IT STANDS NEAREST, OR TO THE ONE ITS OWN LINE ENDS ON. A spot where another lit orb is nearer is allowed
+only with a line that ends on the name's orb and passes over no other orb and no other name. When a move has no such spot, the
+orb that is nearest there is named in its place (it speaks for the group), and only when that has no spot either is the name
+given up.
+
+THE TWO LIKELIEST ARE NAMED FIRST (`leads`): a position's two strongest moves, a technique's two likeliest landings. A layout that
+leaves one of them out loses to any that does not. Where no layout names both, `missing` counts it. Of moves equally likely, any
+one will do.
+
+Orbs that COVER each other read as one, so they are one: it bears the name of its strongest, and a
 weaker orb under the same name is no rival. The faint orbs of the map behind are not asked: nothing on them is lit.
 
 `faults` measures a finished layout from its boxes and points alone. It shares no loop with `choose`, so the check is not the
@@ -21,6 +28,7 @@ import re
 W, H, TOKEN = 1200, 630, 30
 SEAT_PX = 25                                                     # the place's orb, its half width
 MAX_NAMES, NAME = 5, (27, 650)
+LINE = 14                                                        # px between an orb and its name from which a line ties the two
 SIGNATURE = ("BJJ Graph", ".org")
 ZOOMS = [round(150 * 1.215 ** i) for i in range(13)]             # 150 .. 1552 map units across
 # where a name may stand round its orb: (across, down) from the orb, and the share of the name that lies left of that point
@@ -67,6 +75,24 @@ def crosses(p, q, box):
         else:
             t1 = min(t1, c / a)
     return t0 < t1
+
+
+def line_of(at, r, box):
+    """The line from a name to its orb, (name's end, orb's end), or None when the name stands close enough to need none."""
+    q = nearest(at, box)
+    far = math.dist(at, q)
+    if far <= r + LINE:
+        return None
+    ux, uy = (q[0] - at[0]) / far, (q[1] - at[1]) / far
+    return (q[0] - ux * 3, q[1] - uy * 3), (at[0] + ux * (r + 1), at[1] + uy * (r + 1))
+
+
+def off_line(p, line):
+    """How far a point is from a line."""
+    (ax, ay), (bx, by) = line
+    dx, dy = bx - ax, by - ay
+    t = max(0, min(1, ((p[0] - ax) * dx + (p[1] - ay) * dy) / (dx * dx + dy * dy)))
+    return math.dist(p, (ax + t * dx, ay + t * dy))
 
 
 class Layouts:
@@ -133,6 +159,15 @@ class Layouts:
         return (x, y, x + wide, y + high), (sx, sy, sx + sw, sy + sh)
 
     # ── the orbs ──
+    def leads(self, place):
+        return [(i, w) for i, w, kind in self.places[place]["lit"] if kind != "start"][:2]
+
+    def missing(self, place, layout):
+        """How many of the two likeliest have no name. One exactly as likely may stand in."""
+        named = {n["id"] for n in layout["names"]} if layout else set()
+        strengths = [w for i, w, kind in self.places[place]["lit"] if i in named and kind != "start"]
+        return max([0] + [k + 1 - sum(s >= w for s in strengths) for k, (_, w) in enumerate(self.leads(place))])
+
     def points(self, place, vw):
         """Where the app will put each lit orb, in picture px, and the place's other seat. The place itself is the centre."""
         f, q = self.nodes[place], W / vw
@@ -147,7 +182,8 @@ class Layouts:
             at[i] = (W / 2 + (m["x"] - f["x"]) * q, H / 2 + (m["y"] + m["z"] * m["h"] - m["z"] * h * shrink - fy) * q)
         return at, (W / 2, H / 2 + 2 * f["z"] * lift * shrink * q)
 
-    def layout(self, place, vw, side, vert, size):
+    def layout(self, place, vw, side, vert, size, early=()):
+        """One zoom and one corner. Names are placed one after the other, so `early` moves get theirs first."""
         lit, seat = self.places[place]["lit"], (W / 2, H / 2)
         at, twin = self.points(place, vw)
         title, signature = self.blocks(side, vert, *size)
@@ -175,6 +211,7 @@ class Layouts:
                 if inside(p, grow(title, 20)) or inside(p, grow(signature, 14)):
                     return None, None
             rivals = [(o, q, j) for o, q, j in orbs if j != i and not (i in seen and rank.get(j, -1) > rank[i] and covers(o, q, p, own))]
+            blocks = [n["box"] for n in names] + [title, signature]
             best = other = None
             for gap in gaps:
                 if best and 0.3 * gap >= best["cost"]:
@@ -188,19 +225,21 @@ class Layouts:
                     tie = nearest(p, b)
                     through = sum(crosses(p, tie, n["box"]) for n in names) + sum(crosses(n["at"], nearest(n["at"], n["box"]), b) for n in names)
                     cost = 45 * through + 40 * sum(inside(o, grow(b, q + 3)) for o, q, _ in orbs) + 9 * sum(crosses(seat, at[j], b) for j in at) + 0.3 * gap
-                    if cost >= (best["cost"] if best else 60):
+                    if cost >= (best["cost"] if best else 60) or any(n["line"] and not n["near"] and crosses(*n["line"], b) for n in names):
                         continue
                     near = min(((math.dist(o, nearest(o, b)) - q, j) for o, q, j in rivals), default=(9e9, None))
-                    if near[0] <= math.dist(p, tie) - own:         # it would read as that orb's name
+                    line = line_of(p, own, b)
+                    if near[0] <= math.dist(p, tie) - own and not (line and all(off_line(o, line) > q + 3 for o, q, _ in rivals) and not any(crosses(*line, u) for u in blocks)):
                         if other is None or cost < other[0]:
                             other = (cost, near[1])
                     else:
-                        best = dict(cost=cost, id=i, text=t, box=b, at=p, r=own, seen=i in seen)
+                        best = dict(cost=cost, id=i, text=t, box=b, at=p, r=own, seen=i in seen, line=line, near=near[0] > math.dist(p, tie) - own)
             return best, other and other[1]
 
         kinds, strength, said, done = {i: k for i, _, k in lit}, {i: w for i, w, _ in lit}, set(), set()
         score = 0.0
-        for i, _, _ in lit:
+        first = [*early, *(i for i, _ in self.leads(place) if i not in early)]
+        for i in first + [i for i, _, _ in lit if i not in first]:
             if len(names) == MAX_NAMES:
                 break
             tried = set()
@@ -217,6 +256,7 @@ class Layouts:
         value -= 0.06 * min(3, sum(i not in seen and inside(at[i], (-r[i], -r[i], W + r[i], H + r[i])) for i in at))   # an orb cut by the picture's edge
         shown = [n["id"] for n in names if n["seen"]]              # two named orbs that cover each other read as one
         value -= 0.30 * sum(covers(at[a], r[a], at[b], r[b]) for k, a in enumerate(shown) for b in shown[k + 1:])
+        value -= 2 * self.missing(place, dict(names=names))
         value += 0.06 * (vert == "bottom") + 0.10 * math.log(vw / ZOOMS[0]) / math.log(ZOOMS[-1] / ZOOMS[0])    # ties: the words at the foot, more of the map
         return dict(value=value, vw=vw, side=side, vert=vert, names=names, hidden=sorted(hidden), title=title, signature=signature, at=at, twin=twin)
 
@@ -224,13 +264,21 @@ class Layouts:
         """The best allowed layout, or None. The first of equals wins, so one scene always gives one answer."""
         if not self.places[place]["lit"]:
             return None
-        size, best = self.words(place)[1:], None
-        for vw in ZOOMS:
-            for side in ("right", "left"):
-                for vert in ("bottom", "top"):
-                    got = self.layout(place, vw, side, vert, size)
-                    if got and (best is None or got["value"] > best["value"]):
-                        best = got
+        size = self.words(place)[1:]
+        found = [self.layout(place, vw, side, vert, size) for vw in ZOOMS for side in ("right", "left") for vert in ("bottom", "top")]
+        best = max((c for c in found if c), key=lambda c: c["value"], default=None)
+        # a name placed early can have taken the only spot of a likelier move: that move goes first, and the better layout stays
+        lit = {i: w for i, w, _ in self.places[place]["lit"]}
+        for _ in range(3 if best else 0):
+            named = {n["id"] for n in best["names"]}
+            least = min((lit[i] for i in named), default=0) if len(named) == MAX_NAMES else 0
+            tries = [self.layout(place, best["vw"], best["side"], best["vert"], size, early)
+                     for i in [i for i in lit if i not in named and lit[i] > least][:3]
+                     for early in ((i,), (*(j for j, _ in self.leads(place) if j != i), i))]
+            better = max(tries, key=lambda t: t["value"], default=best)
+            if better["value"] <= best["value"]:
+                break
+            best = better
         return best
 
     def faults(self, place, c):
@@ -254,7 +302,19 @@ class Layouts:
             under = {i for i, p in orbs.items() if n["seen"] and order.index(i) > order.index(n["id"]) and covers(p, orb_px(strength[i]), n["at"], n["r"])}
             rivals = [(gap(p, orb_px(strength[i])), i) for i, p in orbs.items() if i != n["id"] and i not in under] + [(gap(p, SEAT_PX), place) for p in ((W / 2, H / 2), c["twin"])]
             if (near := min(rivals))[0] <= own:
-                out.append(f"\"{n['text']}\" stands nearer {near[1]} ({near[0]:.0f} px) than its own orb ({own:.0f} px)")
+                says = f"\"{n['text']}\" stands nearer {near[1]} ({near[0]:.0f} px) than its own orb ({own:.0f} px)"
+                if not n["line"]:
+                    out.append(says)
+                    continue
+                (x0, y0), end = n["line"]                          # walked in steps, so that it is not the rule's own arithmetic
+                walk = [(x0 + (end[0] - x0) * k / 200, y0 + (end[1] - y0) * k / 200) for k in range(201)]
+                discs = [(p, orb_px(strength[i])) for i, p in orbs.items() if i != n["id"] and i not in under] + [(p, SEAT_PX) for p in ((W / 2, H / 2), c["twin"])]
+                if math.dist(end, n["at"]) > n["r"] + 2:
+                    out.append(says + ", and its line ends elsewhere")
+                elif any(math.dist(s, p) < r for s in walk for p, r in discs):
+                    out.append(says + ", and its line passes over another orb")
+                elif any(inside(s, u) for s in walk for u in (c["title"], c["signature"], *(m["box"] for m in c["names"] if m is not n))):
+                    out.append(says + ", and its line passes over other words")
         return out
 
 
@@ -267,16 +327,20 @@ def places_of(wire):
 
 
 def verdict(wire, results):
-    """`results`: {place: (names, [fault])}. Returns (problems, summary). Red on zero places, on one the check did not reach, on any fault."""
+    """`results`: {place: (names, [fault], how many of its two likeliest have no name)}. Returns (problems, summary). Red on zero
+    places, on one the check did not reach, on any fault, and when 1 place in 50 or more leaves one of its two likeliest unnamed."""
     want = places_of(wire)
     problems = [] if want else ["the map holds no place: nothing was checked"]
     if lost := [p for p in want if p not in results]:
         problems.append(f"{len(lost)} of {len(want)} places were not checked, {', '.join(lost[:3])} first")
-    faulty = {p: f for p, (_, f) in results.items() if f}
+    faulty = {p: f for p, (_, f, _) in results.items() if f}
     problems += [f"{p}: {'; '.join(f)}" for p, f in sorted(faulty.items())]
-    counts = [n for n, _ in results.values()]
+    short = sorted(p for p, (_, _, missing) in results.items() if missing)
+    if len(short) * 50 >= max(1, len(want)):
+        problems.append(f"{len(short)} of {len(want)} places leave one of their two likeliest without a name, {', '.join(short[:3])} first")
+    counts = [n for n, _, _ in results.values()]
     spread = ", ".join(f"{counts.count(k)} with {k}" for k in sorted(set(counts), reverse=True))
-    return problems, f"{len(results)} of {len(want)} places checked, {len(results) - len(faulty)} without a fault; {sum(counts)} names ({spread})"
+    return problems, f"{len(results)} of {len(want)} places checked, {len(results) - len(faulty)} without a fault; {sum(counts)} names ({spread}); one of the two likeliest has no name on {len(short)}{': ' + ', '.join(short[:8]) if short else ''}"
 
 
 def load(path):

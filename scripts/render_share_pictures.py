@@ -31,7 +31,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _share_layout import H, NAME, SEAT_PX, SIGNATURE, W, Layouts, load, nearest, orb_px, verdict  # noqa: E402
+from _share_layout import H, NAME, SEAT_PX, SIGNATURE, W, Layouts, load, orb_px, verdict  # noqa: E402
 from render_brand_marks import BG, ROOT, STATIC, expose, face, replay  # noqa: E402
 
 WIRE = ROOT / STATIC / "neural/graph-data.json"
@@ -116,11 +116,9 @@ def write_names(img, names):
     marks = Image.new("RGBA", (W * 3, H * 3), (0, 0, 0, 0))
     d = ImageDraw.Draw(marks)
     for n in names:
-        p, q = n["at"], nearest(n["at"], grown(n["box"]))
-        far = math.dist(p, q)
-        if far > n["r"] + 14:                                      # a name that stands off its orb is tied to it
-            ux, uy = (q[0] - p[0]) / far, (q[1] - p[1]) / far
-            d.line([3 * (p[0] + ux * (n["r"] + 1)), 3 * (p[1] + uy * (n["r"] + 1)), 3 * (q[0] - ux * 3), 3 * (q[1] - uy * 3)], fill=(236, 240, 250, 190), width=5)
+        p = n["at"]
+        if n["line"]:
+            d.line([3 * v for end in n["line"] for v in end], fill=(236, 240, 250, 190), width=5)
         if not n["seen"]:                                          # a place past the edge: an arrow where its line leaves the picture
             a = math.atan2(p[1] - H / 2, p[0] - W / 2)
             d.polygon([(3 * (p[0] + 9 * math.cos(a + t)), 3 * (p[1] + 9 * math.sin(a + t))) for t in (0, 2.5, -2.5)], fill=(236, 240, 250, 255))
@@ -128,10 +126,6 @@ def write_names(img, names):
     d = ImageDraw.Draw(img)
     for n in names:
         d.text((n["box"][0], (n["box"][1] + n["box"][3]) / 2), n["text"], font=f, fill=(236, 240, 250), anchor="lm")
-
-
-def grown(box):
-    return (box[0], box[1] - 1, box[2], box[3] + 1)
 
 
 def picture(layouts, place, layout, folder, shot):
@@ -171,7 +165,7 @@ def begin(scene):
 
 def measured(place):
     c = LAYOUTS.choose(place)
-    return place, (len(c["names"]) if c else 0, LAYOUTS.faults(place, c))
+    return place, (len(c["names"]) if c else 0, LAYOUTS.faults(place, c), LAYOUTS.missing(place, c))
 
 
 def check(wire, folder):
