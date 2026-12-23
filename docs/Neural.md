@@ -393,12 +393,13 @@ an open card's ✕ folds to it (U136). Answer for Points (Tab + Enter too), or a
 `_landReveal`: the card opens in place as today's card (multiple choice, or the recall flashcard)
 for the rest of that landing; paging and backfill keep it shown, each card keeps its own window.
 A take-up moves nothing above the card: the line keeps the deck's step (only its width differs) and the
-reader lays out at once, so the answers paint first at their final rect (D-351). After one take-up, later landings show the full card directly (`NG_LAND_ASK_MEMORY`, "session":
+reader lays out at once, so the answers paint first at their final rect (D-351); on a phone under
+844px the pane goes to the card in that press. After one take-up, later landings show the full card directly (`NG_LAND_ASK_MEMORY`, "session":
 this browser tab), and a landing rendered while the pane is open (Study, Challenges, Last rolls,
 Explore) is always the full card. Study keeps its own arrows: ↑/↓ the node (lesson, roll,
 technique), ←/→ the card. In a roll the take-up starts the question clock; a reading (URL) arrival
 stays dormant "as it already works" — the answer starts play. For 500 ms after a take-up, clicks
-on land/panic answers are ignored (`NG_LAND_TAP_GUARD_MS`). Each take-up emits `land_q_taken_up`
+on land/panic answers and the map are ignored (`NG_LAND_TAP_GUARD_MS`). Each take-up emits `land_q_taken_up`
 (funnel side mark `question_taken_up`). An asking question is pending: committing past
 it emits `land_q_ignored`, and an article link, Learn, the pane, ✕ or a background tap decline it
 (`land_q_declined`); a wheel or touch scroll never does, nor one reaching a taken-up card's hidden answer.

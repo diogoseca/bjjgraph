@@ -191,6 +191,7 @@ test.describe("1440 by mouse", () => {
 
     // every card anyway, whatever is due: the whole list, Americana's learned cards included
     await page.locator("[data-list-deck-all]").scrollIntoViewIfNeeded()
+    await barTakes(page)   // (the list drew itself again under the last "Got it": it takes no press for the bar's own 400 ms, v1.416.3)
     await j.clickByMouse("[data-list-deck-all]", "Go through every card")
     await expect.poll(() => session(page).then((x) => x && x.keys.join()), { timeout: 10_000 }).toBe(L.keys.join())
     expect(await page.evaluate(() => { const s = (window as W).__neural._session; return [s.review, s.drillAll] }), "every card, no obligation").toEqual([null, true])
