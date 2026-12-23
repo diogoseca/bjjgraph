@@ -17,6 +17,29 @@ test('bounded primary suggestion does not claim verified secondary optimum or re
   assert.ok(!v.detail.includes('best legal'));assert.ok(!v.notes.some(x=>x.includes('favoring wins, then')));
   assert.deepEqual(ngChoiceValueOrder(['b','a'],s),['b','a']);
 });
+test('an exact tie: the badge is on the card he has played, and only then',()=>{
+  // `a` is the solver's pick, `b` has the same figures bit for bit; ordinals 11 and 22 (v1.421.0, THE DEEPER PLAN)
+  const bind=[{actionId:'a',opt:{node:{o:11}}},{actionId:'b',opt:{node:{o:22}}}],badge=(f,rolled,b=bind)=>{
+    assert.equal(f.c.accept(f.token,f.response),true);const s=f.c.snapshot();
+    assert.deepEqual(ngChoiceValueOrder(['a','b'],s),['a','b'],'the order of the cards never reads it');
+    return s.actions.filter(r=>ngChoiceValueView(r,s,b,rolled&&(()=>rolled)).recommended).map(r=>r.actionId);
+  };
+  const played=(...o)=>({'Mount|Top':Object.fromEntries(o.map(x=>[x,[1,0]]))});
+  assert.deepEqual(badge(fixture(),{}),['a'],'neither played');
+  assert.deepEqual(badge(fixture(),undefined,undefined),['a'],'no ledger');
+  assert.deepEqual(badge(fixture(),played(22)),['b'],'only the other one played');
+  assert.deepEqual(badge(fixture(),played(11,22)),['a'],'both played');
+  assert.deepEqual(badge(fixture(),played(33)),['a'],'another move played');
+  // a hair apart, both read 50%: no tie
+  const near=fixture(),b=near.response.actions[1];b.outcomes.win-=1e-6;b.outcomes.loss+=1e-6;
+  assert.deepEqual(badge(near,played(22)),['a'],'two that only round to the same percent');
+  const wide=fixture();wide.response.actions[1].outcomeBounds.loss=[.49998,.50001];
+  assert.deepEqual(badge(wide,played(22)),['a'],'the same middle with other bounds');
+  // the exact solver's own pick says which move its future play starts with, so it stays
+  const ex=fixture();ex.response.quality={numericalStatus:'exact-rational',maxWinError:0};
+  for(const r of [ex.response.root,...ex.response.actions]) {r.status='ready';delete r.winBounds;delete r.outcomeBounds;}
+  assert.deepEqual(badge(ex,played(22)),['a'],'an exact solve');
+});
 test('missing, NaN, excess regret or wrong certificate cannot produce a suggested card',()=>{
   for(const mutate of [r=>delete r.quality.policyRegretBound,r=>r.quality.policyRegretBound=NaN,r=>r.quality.policyRegretBound=.01,r=>r.diagnostics.certificate='other']) {
     const {response,c,token}=fixture();mutate(response);c.accept(token,response);

@@ -18002,7 +18002,7 @@ class Component extends DCLogic {
     }
     // waiting for the reader's first layout (`_readerAwaited`) is preparing too, never "unavailable" (re-review m-c)
     const preparing = ["scheduled", "loading", "preparing"].includes(this._gameValueState) || this._readerAwaited();
-    if (runtime && !preparing) return runtime.ngChoiceValueView(record, this._choiceValues && this._choiceValues.snapshot());
+    if (runtime && !preparing) return runtime.ngChoiceValueView(record, this._choiceValues && this._choiceValues.snapshot(), this._choiceValueBindings, () => this.flowCounts());
     const p = record.immediateExecutionChance, loading = preparing || this._choiceRuntimeState === "loading", error = this._choiceRuntimeState === "error";
     return { label: "Win chance", value: "—", status: loading ? "pending" : error ? "error" : "unavailable",
       state: loading ? "Preparing…" : error ? "Could not calculate" : "Unavailable", recommended: false,

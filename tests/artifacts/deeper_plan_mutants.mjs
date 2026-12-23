@@ -1,4 +1,4 @@
-// THE DEEPER PLAN'S MUTANTS (v1.421.0): each claim of tests/plan_deeper.test.mjs mutated at its source, IN A COPY of the tree (never
+// THE DEEPER PLAN'S MUTANTS (v1.421.0): each claim of tests/plan_deeper.test.mjs (the badge's: tests/choice_certified.test.mjs) mutated at its source, IN A COPY of the tree (never
 // this one, so nothing is ever restored), the NAMED test run alone and required red on an assertion. A clean copy runs first: every
 // named test green. A target must be found exactly once, or the mutant is refused (a mutant that edits nothing is a check that
 // never ran). Three copies side by side, about a minute; run it under the units lock:
@@ -7,9 +7,10 @@ import { cpSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync, 
 import { spawn } from "node:child_process";
 import { tmpdir } from "node:os";
 import { resolve } from "node:path";
-const ROOT = resolve(import.meta.dirname, "../.."), PQ = "neural/src/practice-queue.src.js", GP = "neural/src/gameplan.src.js", APP = "neural/src/app.src.jsx";
+const ROOT = resolve(import.meta.dirname, "../.."), PQ = "neural/src/practice-queue.src.js", GP = "neural/src/gameplan.src.js", APP = "neural/src/app.src.jsx", CV = "neural/src/choice-value.src.js";
 const PRICE = "a new thing's price", HAND = "the app's order is the rule", NEAR = "a tenth, no wider", SEATS = "met first, at a position", DUE = "what is due reads neither",
-  WHAT = "what counts as met", REACH = "a technique played in a roll", SINCE = "a place met since the last plan", MORE = "More new cards and the study comparison", DAY = "in the middle of his day";
+  WHAT = "what counts as met", REACH = "a technique played in a roll", SINCE = "a place met since the last plan", MORE = "More new cards and the study comparison", DAY = "in the middle of his day",
+  TIE = "an exact tie: the badge";
 const MUTANTS = [
   ["D1", PQ, "export const NG_PQ_SHARE = 0.5;", "export const NG_PQ_SHARE = 0;", PRICE],
   ["D2", PQ, "export const NG_PQ_SHARE = 0.5;", "export const NG_PQ_SHARE = 1;", PRICE],
@@ -28,6 +29,10 @@ const MUTANTS = [
   ["D14", PQ, "for (const [k, L] of owed) score.set(k, L.map(W)", "for (const [k, L] of owed) score.set(k, L.map((it) => W(it) * (met && met(it) ? 9 : 1))", DUE],
   ["D15", APP, "if (old && old.order === \"worth\" && !round && !(chosen && chosen.length)) {", "if (false) {", DAY],
   ["D16", PQ, "return ngPqNum(w) ? v + all * w : v;", "return ngPqNum(w) ? Math.max(0, v) + all * w : v;", PRICE],
+  ["D17", CV, "figures(r) === figures(top) && ", "", TIE],
+  ["D18", CV, "r.outcomes.win === top.outcomes.win && figures(r) === figures(top)", "ngChoiceValuePercent(r.outcomes.win) === ngChoiceValuePercent(top.outcomes.win)", TIE],
+  ["D19", CV, "other && !played(id)", "other", TIE],
+  ["D20", CV, " && played(r.actionId));", ");", TIE],
 ];
 const base = mkdtempSync(resolve(process.env.TMPDIR || tmpdir(), "deeper-mutants-"));
 function copy(name) {
@@ -37,16 +42,16 @@ function copy(name) {
   return d;
 }
 const run = (d, names) => new Promise((done) => {
-  const p = spawn(process.execPath, ["--test", "--test-reporter=tap", ...names.map((n) => "--test-name-pattern=" + n), "tests/plan_deeper.test.mjs"], { cwd: d }); let out = "";
+  const p = spawn(process.execPath, ["--test", "--test-reporter=tap", ...names.map((n) => "--test-name-pattern=" + n), ...new Set(names.map((n) => (n === TIE ? "tests/choice_certified.test.mjs" : "tests/plan_deeper.test.mjs")))], { cwd: d }); let out = "";
   p.stdout.on("data", (x) => (out += x)); p.stderr.on("data", (x) => (out += x));
   p.on("close", () => { const n = (k) => Number((out.match(new RegExp("^# " + k + " (\\d+)", "m")) || [])[1] || 0); done({ pass: n("pass"), fail: n("fail"), assertion: /ERR_ASSERTION/.test(out), out }); });
 });
 let bad = 0;
 try {
   const only = (process.env.ONLY || "").split(",").filter(Boolean), list = MUTANTS.filter((m) => !only.length || only.includes(m[0])), named = [...new Set(list.map((m) => m[4]))];
-  const clean = await run(copy("clean"), named);
-  console.log(`clean: ${clean.pass} of ${named.length} named tests green`);
-  if (clean.pass !== named.length || clean.fail) { console.log(clean.out.slice(-3000)); bad++; }
+  const clean = await run(copy("clean"), named), green = named.filter((n) => clean.out.split("\n").some((l) => /^ok \d+ - /.test(l) && l.includes(n))).length;
+  console.log(`clean: ${green} of ${named.length} named tests green`);
+  if (green !== named.length || clean.fail) { console.log(clean.out.slice(-3000)); bad++; }
   const todo = bad ? [] : list.slice(), one = async () => {
     for (let m; (m = todo.shift());) {
       const [id, file, from, to, test] = m, d = copy(id), text = readFileSync(resolve(d, file), "utf8"), n = text.split(from).length - 1;
