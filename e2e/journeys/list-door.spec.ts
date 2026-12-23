@@ -342,6 +342,8 @@ for (const v of VIEWS) test.describe(v.name, () => {
     await press(page, star.sel, "the technique's star", v.touch); await doorUp(page, "the star")
     await page.evaluate(() => { const w = window as W; w.__menu = w.__neural._pickEl; w.__star = w.__neural._pickAnchor })
     j.releasePayload(ALIASES)
+    // a mouse on the list holds the list as it is (`_afterPress`): on its way to the door it leaves it, and the list is built again
+    if (!v.touch) { const d = (await page.locator("[data-list-door]").boundingBox())!; await page.mouse.move(d.x + d.width / 2, d.y + 8, { steps: 4 }) }
     await expect.poll(() => page.evaluate(() => (window as W).__star.isConnected), { message: "premise: the list was built again, with a new star" }).toBe(false)
     const cards = await page.evaluate(async () => { const a = (window as W).__neural, d = a.flashcards.decks, k = Object.keys(d).find((x) => d[x].n > 0 && !a._deckResident(x))!; let n = 0
       const b = a.buildDrillPanel; a.buildDrillPanel = function (...x: W[]) { n++; return b.apply(this, x) }; await a.hydrateDeck(k); await new Promise((r) => setTimeout(r, 400)); return { in: a._deckResident(k), rebuilt: n > 0 } })
