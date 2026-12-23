@@ -29056,6 +29056,10 @@ Found by pressing today's app. Nothing about what is graded, when, or how often 
 
 **Payload.** Clean served app folders, same machine. First download 398,811 → 399,164 B gzip (+353: G0 to G4 about 232, G6 1, the reader's three 120; gate 400,000), 1,521,699 → 1,522,857 B raw; later downloads 599,359 → 599,583 B raw (gate 599,944). No ceiling, baseline or policy figure moves.
 
+## v1.416.4 — The full browser suite runs in five parts (FIVE SHARDS; the orchestrator's brief, 23 Dec 2026)
+
+Part 3 of 4 took 44 of its 45 minutes on dev's last two green runs, so any slow download cancelled it: `e2e-full.yml` splits the same 2,795 tests into five parts under the same limit, each test in exactly one part (the lists compared by title). The 22 MB of font packages that Ubuntu's mirror served at 25 kB/s, up to 15 minutes of a part, are kept in the cache that already holds the browser.
+
 ## v1.417.0 — The map shows which ways lead out and which lead in (MAPL1, 23 Dec 2026)
 
 **What a player sees.** From the place you stand on the map draws a line to every neighbour, and until now nothing on a line said whether you can go there or come from there. Small lights run along them now: outward on the ways out, inward on the ways in, more of them on a way that is likelier. After 45 seconds with nothing touched, under reduced motion, in a window that is not in front and with the page scrolled over the place, one larger arrowhead stands still on each of those lines instead, at once, so the direction is never gone. While a move travels there is neither: the move is the only thing that moves. A line that is no way out or in (the opponent's half, a finish played from elsewhere) carries nothing, nor does a move the gi or no-gi game does not have. A page that lights a set fades them with the rest of the map.
