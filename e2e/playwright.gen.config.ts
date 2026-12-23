@@ -29,6 +29,9 @@ export default defineConfig({
   // ledger does not name fails the run, and so does a named known-red that passed (v1.206.3 —
   // until then the known-red set was prose, and it grew 13 → 40 with nothing failing).
   reporter: [["list"], ["html", { outputFolder: "report-gen", open: "never" }], ["./gen-ledger-reporter.ts"]],
+  // No git diff capture, as in the core config and for its reason: on a pull request it fetches the base with --depth=1 and leaves
+  // the checkout shallow. e2e-full runs the deploy gate in this same checkout afterwards, and that gate reads complete history.
+  captureGitInfo: { commit: true, diff: false },
   use: {
     baseURL: "http://localhost:8127",
     viewport: { width: 1440, height: 900 },
