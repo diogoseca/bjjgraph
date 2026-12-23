@@ -26,7 +26,7 @@ const MUTANTS = [
   ["D12", GP, "input.rolled, input.stood && input.stood.size,", "input.rolled,", SINCE],
   ["D13", PQ, "if (!memo || memo.whole !== (met ? met.n : 0)) {", "if (!memo || memo.whole == null) {", SINCE],
   ["D14", PQ, "for (const [k, L] of owed) score.set(k, L.map(W)", "for (const [k, L] of owed) score.set(k, L.map((it) => W(it) * (met && met(it) ? 9 : 1))", DUE],
-  ["D15", APP, "if ((!old || !s.keys.length) && !engaged) {", "if (true) {", DAY],
+  ["D15", APP, "if (old && old.order === \"worth\" && !round && !(chosen && chosen.length)) {", "if (false) {", DAY],
   ["D16", PQ, "return ngPqNum(w) ? v + all * w : v;", "return ngPqNum(w) ? Math.max(0, v) + all * w : v;", PRICE],
 ];
 const base = mkdtempSync(resolve(process.env.TMPDIR || tmpdir(), "deeper-mutants-"));

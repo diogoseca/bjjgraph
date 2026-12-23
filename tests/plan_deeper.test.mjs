@@ -12,6 +12,7 @@
 //   D4  met first at any worth (NG_PQ_NEAR 0)                                → "a tenth, no wider", "at a position, and between positions"
 //   D5  met never first (NG_PQ_NEAR above 1)                                 → the same two
 //   D6  met first at a position only, not between positions                  → "at a position, and between positions"
+//   D6b between positions, one met thing worth as much as two                → the same
 //   D7  the ledger not handed to the plan                                    → "a technique played in a roll…"
 //   D8  the places not handed to the plan                                    → the same
 //   D9  the defending half of a played technique not met                     → "what counts as met"
@@ -20,7 +21,8 @@
 //   D12 a place met since the last plan not noticed (the order's key)        → "a place met since the last plan…"
 //   D13 the warm-up not walked again after a place is met (`memo.whole`)     → the same
 //   D14 what is due put in met order too                                     → "what is due reads neither"
-//   D15 an open session takes the new order                                  → "in the middle of his day…"
+//   D15 a new plan takes the place of the one he is in the middle of         → "in the middle of his day…"
+//   D16 a new thing that takes from winning priced as if it took nothing     → "a new thing's price…"
 // NOT COVERED here: the days to a stripe (tests/artifacts/_forecast_measure.mjs prints them), and the page in a browser.
 //
 // Run: node --test tests/plan_deeper.test.mjs
@@ -149,14 +151,15 @@ const inputs = (a) => { const game = a._ratingGame(a._giMode); return { day: a._
 test("a new thing's price is what it adds to winning plus half its share of the game", () => {
   assert.equal(NG_PQ_SHARE, 0.5);
   for (const frame of ["gi", "nogi"]) {
-    const a = app(frame), I = inputs(a), items = ngPracticeItems(I).items, of = (o) => ngPracticeValue({ items, ...I, ...o });
+    // a strong player: for him some new things take from winning, and the share is added to those as well
+    const a = app(frame, records(app(frame))["a top player"]), I = inputs(a), items = ngPracticeItems(I).items, of = (o) => ngPracticeValue({ items, ...I, ...o });
     const full = of({}), win = of({ share: 0 }); let read = 0, far = 0;
     for (const it of items) {
       const want = win.g.get(it.id) + it.w / I.game.total / 2;
       if (Math.abs(full.g.get(it.id) - want) > 1e-15) far++;
       read++;
     }
-    assert.ok(read > 4000, `${frame}: ${read} things read`);
+    assert.ok(read > 4000 && [...win.g.values()].some((v) => v < 0), `${frame}: ${read} things read, some that take from winning`);
     assert.equal(far, 0, `${frame}: ${far} of ${read} not at that price`);
     assert.deepEqual(full.counts, win.counts, "what it adds to winning is still counted on its own");
     // a deck past its cap adds nothing to winning and still has its share: that is what sends the plan deeper
@@ -249,10 +252,14 @@ test("a place met since the last plan is noticed, its solves kept, and the plan 
   a._exploredKeys.add("Half Guard|Bottom");       // a landing: no answer, so no new revision
   const p = await settled(a);
   assert.ok(p.counts.law.met > 0, "the order was built again");
-  a._exploredKeys.add("Mount|Bottom"); a.planSummary(1);   // the drawer row's count sees to it that the next open is priced
+  // a place that turns the order needs solves nobody has made (found on a player apart, whose solves are his own)
+  const b = app("gi"), I = inputs(b), order = (...k) => ngPracticeOrder({ ...I, rolled: {}, stood: new Set(["Half Guard|Bottom", ...k]) }).law.asked.join(), was = order();
+  const place = [...new Set(Object.values(b._practiceSeatsAt.mseats))].find((k) => order(k) !== was);
+  assert.ok(place, "premise: a place that turns the order");
+  a._exploredKeys.add(place); a.planSummary(1);   // the drawer row's count sees to it that the next open is priced
   for (let i = 0; i < 4000 && C().pending; i++) await new Promise((r) => setTimeout(r, 0));
   const s = C().solves, q = a.planSummary();
-  assert.equal(q.value.status, "ok", "priced already"); assert.equal(C().solves, s); assert.ok(q.counts.law.met > p.counts.law.met);
+  assert.equal(q.value.status, "ok", "priced already"); assert.equal(C().solves, s); assert.notDeepEqual(q.visits, p.visits, "and it is the new order");
   a.planSummary(1); assert.equal(C().pending, false, "and not walked again when nothing new was met");
 });
 
