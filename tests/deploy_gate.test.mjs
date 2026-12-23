@@ -776,6 +776,8 @@ test("e2e-full: the deploy's own gate also runs on a site keyed as a deploy is, 
   const src = steps.findIndex((s) => s["working-directory"] === "source" && /^npm ci/.test(s.run || ""));
   assert.ok(src >= 0 && src < key, "the emitter that writes the key is installed before it");
   assert.equal(steps.find((s) => /actions\/checkout@/.test(s.uses || ""))?.with?.["fetch-depth"], 0, "the publication journeys read complete history");
+  // ...and nothing before the gate cuts it: Playwright's diff capture fetches a pull request's base with --depth=1, which leaves the checkout shallow
+  for (const config of ["playwright.gen.config.ts", "playwright.config.ts"]) assert.match(readFileSync(new URL(`../e2e/${config}`, import.meta.url), "utf8"), /^  captureGitInfo: \{ commit: true, diff: false \},$/m, `${config}: no diff capture, or the history is cut before the gate reads it`);
 });
 
 // v1.263.3 (GATE6 part 5, the reviewer's finding 5 on #388): the promotion rule relies on the push-run being the WHOLE
