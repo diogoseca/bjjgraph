@@ -15984,6 +15984,8 @@ class Component extends DCLogic {
       this._readArticle(this._readerInitialPath, true, false);
       // a place is no reference page: its band is the reader's from the first frame, and its film's file is asked for now (as in `startRoll`)
       if (hit.idx >= 0) { this.introDone = true; this._refPage = false; this.ngContentFor(this.nodes[hit.idx]); }
+      // ...and a submission's choices, which its landing waits for: asked for by the landing itself, they came one request after the reader
+      if (this.nodes[hit.idx]?.ty === "submissions") this.loadSubmissionChoices(this.nodes[hit.idx]).catch(() => {});   // one that failed is asked for again by the landing
       // the page's own opening (NG_CAM_OPEN_GLIDE), after the reading intent, which ends whatever arrival was under way
       if (hit.idx >= 0 && this.rsAllowsIdx(hit.idx)) { this._camOpenChecked = true; this._camOpen = { url: true, idx: hit.idx, pick: null, cancelled: false }; }
       this._readerInitialPath = null;
@@ -21941,7 +21943,7 @@ class Component extends DCLogic {
       // from another state may enable pressure. Play/answer alone cannot do it.
       this.camTarget = this.rollCamTarget(this.camFocus, false, chosen);
     }
-    if (page) { page.mine = false; page.mounted = true; }
+    if (page) { page.mine = false; page.mounted = true; this._openingBoard(page); }   // out of sight as they mount: a frame may be painted before the next tick
     // THE KEPT SESSION REMEMBERS THE PAGE IT NOW STANDS ON (REFSEARCH-R1; the reader of #436, finding 2). A session's Back
     // restores where it was opened from (`origin`, `_exitStudyTo`); one opened before the page's own landing remembered
     // "no node selected", and its Back put that over the landing: the map's selection gone, 6 of 6, where a late
@@ -26621,7 +26623,8 @@ class Component extends DCLogic {
     // ...and once an arrival has named its state (`_arriveLabelT`, OPEN1), whatever ends its flight before the board (a drag, a
     // pause) leaves the state named: its label, at rest; the reveal then sets the same focus
     // ...A FIRST OPENING LIGHTS NOTHING UNTIL ITS PLACE IS WHERE IT STAYS (NG_CAM_OPEN_GLIDE); a page's place is known before its seat
-    const dop = this._camOpen, drawFocus = dop && !dop.restart && this._arriveLabelT != null && this._before(this._arriveLabelT) ? -1
+    // (`hush`: nor names anything: the hand may be dealt by then, and its moves have room for their names on a submission's page)
+    const dop = this._camOpen, hush = dop && !dop.restart && this._arriveLabelT != null && this._before(this._arriveLabelT), drawFocus = hush ? -1
       : dop?.url ? (this.focusIdx < 0 ? dop.idx : this.focusIdx)
       : dop && !dop.cancelled && dop.pick != null
       || this.focusIdx < 0 && this._arriveLabelT != null && this.now >= this._arriveLabelT && this.currentPos != null ? this.currentPos : this.focusIdx;
@@ -27741,6 +27744,7 @@ class Component extends DCLogic {
       const hovd = (n) => _hovNode && (n.idx === _hovNode.idx || n.pi === _hovNode.idx) && claims.some((q) => q.w === "hover");
       // plan one pass (`_planNames`, keyed on everything its answer depends on) and write what it placed
       const write = (pass, cands, col) => {
+        if (hush) cands = [];
         ctx.textBaseline = "bottom"; ctx.font = "600 12px 'Plus Jakarta Sans', sans-serif";
         const plan = this._planNames(pass, ctx, cands, claims, orbs, [Math.round(zk * 1e3), Math.round(this.cam.cx * scale * 2), Math.round(this.cam.cy * scale * 2), W, H, orbs.length, drawFocus, still || pass, cands.map((c) => c.i + (c.act ? "*" : "")), claims.map((q) => [q.l, q.t, q.r].map(Math.round))].join("|"), still || pass === "lit", NB);
         ctx.shadowColor = "rgba(0,0,0,0.85)"; ctx.shadowBlur = 6;

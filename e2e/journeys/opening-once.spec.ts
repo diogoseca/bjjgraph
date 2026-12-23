@@ -10,21 +10,27 @@ import { test, expect, type Page } from "@playwright/test"
  *           grow fainter
  *   WHOLE   they are first seen together (a slow article comes later, alone, and moves nothing)
  *   WORDS   "Loading the complete article…" is on screen in no frame
- *   TURN    from the first frame that names the place to the last, its dot stands within 2% of the screen of where it ends
+ *   TURN    from the first frame that names the place to the last, its dot stands within 2% of the screen of where it ends (so the map's
+ *           names of the dealt moves, the place's own among them on a submission's page, may not show during the glide either)
  *   NAMED   ...every one of those frames names it, and the camera only ever comes closer
  *   STEADY  ...and the name stands beside its dot in one layout: it never jumps (it moves only as its orbs grow)
  *   SOON    it is named with more than half of the zoom still to come (read on the last frame that does not name it yet)
  *   EARLY   the film's file is asked for before the reader is in: a film whose file comes 0.8 s after the board was laid out is left out
  *           until the next landing (D-352 S2), and asked for only once the place was seated it was so in 2 of 24 runs on a busy machine
  *   CALM    under reduced motion the camera stands at its rest on every frame that shows the map
- * and ONCE and WHOLE again with one file late: the article (6 s), the reader (3 s), and the place's question (0.7 s: a card that becomes
- * a deck after the board was laid out moved it 8 px on a phone, 4 px on a computer).
+ * and ONCE and WHOLE again with one file late: the article (6 s), the reader (3 s), and the place's question (0.5 s: a card that becomes
+ * a deck after the board was laid out moved it 8 px on a phone, 4 px on a computer). A submission's own page, whose choices are one more
+ * file, is held to the first test's claims at the foot of this file.
  *
- * RED BEFORE: all 16 of the first four tests on v1.417.0's app, the slow question on both place pages. MUTANTS of the served bundle, each
- * red at the claim named here (rows `open-*` of tests/artifacts/neural_app_mutants.mjs): the board let in unplaced (ONCE), its article
- * (WHOLE) or its question's file (ONCE) not waited for, the glide as long as the zoom (TURN), the place named at its end (SOON), the
- * label's layout switched in flight (STEADY), the film's file asked late (EARLY), reduced motion ignored (CALM); by hand in reader.js,
- * the loading line drawn (WORDS).
+ * RED BEFORE: all 16 of the first four tests on v1.417.0's app, the slow question on both place pages, the attacker's page and the
+ * hand dealt before the first frame on this change's own drafts. MUTANTS of the served bundle, each red at the claim named here (rows
+ * `open-*` of tests/artifacts/neural_app_mutants.mjs): the board let in unplaced (ONCE), its question's file not waited for (ONCE), the
+ * glide as long as the zoom (TURN), the moves named in the glide (TURN), the place named at its end (SOON), the film's file asked late
+ * (EARLY), reduced motion ignored (CALM), a submission's second step ending the opening; by hand in
+ * reader.js, the loading line drawn (WORDS).
+ * NOT HELD HERE: the article not waited for (in this suite it is in before the board is placed) and a failed reader waited for, both red
+ * in tests/camera_opening.test.mjs; the label's layout switched in flight (4 to 10 px, inside STEADY's 12, which a busy machine's frames
+ * need).
  */
 
 type W = any
@@ -32,7 +38,7 @@ const SIZES = [{ name: "phone", width: 390, height: 691, touch: true }, { name: 
 const PLACE = "/Positions/Mount/Top"
 
 type Part = { o: number; x: number; y: number } | null
-type Frame = { t: number; hand: Part; film: Part; article: Part; words: boolean; cam: { cx: number; cy: number; vw: number; a: number; now: number } | null; said: { a: number; text: string; x: number; y: number }[] }
+type Frame = { t: number; opening: boolean; hand: Part; film: Part; article: Part; words: boolean; cam: { cx: number; cy: number; vw: number; a: number; now: number } | null; said: { a: number; text: string; x: number; y: number }[] }
 
 /** Runs before any script of the page: one entry a frame, what a person sees of each part and what the map's canvas wrote. */
 const LOG = () => {
@@ -50,7 +56,7 @@ const LOG = () => {
   const look = () => {
     const a = w.__neural, art = a?._reader?.articleEl as HTMLElement | undefined, ready = a?._reader?.root?.dataset.readerReady === "true"
     const line = art?.querySelector("[role=status]") as HTMLElement | null
-    L.push({ t: Math.round(performance.now() - t0), hand: a?.optionsRef?.current?.querySelector("[data-tech]") ? part(a.optionsRef.current) : null, film: part(a?._landFilmEl),
+    L.push({ t: Math.round(performance.now() - t0), opening: !!a?._camOpen, hand: a?.optionsRef?.current?.querySelector("[data-tech]") ? part(a.optionsRef.current) : null, film: part(a?._landFilmEl),
       // the article's first part, wherever it is laid: on a phone it starts under the fold
       article: ready ? part([...art!.querySelectorAll("h2,h3,p")].find((e) => (e as HTMLElement).offsetHeight) as HTMLElement, true) : null, words: !!line && !!part(line, true),
       cam: a?.cam && a._fr?.drawn ? { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, a: a.alpha, now: a.now } : null, said: said.splice(0) })
@@ -59,7 +65,7 @@ const LOG = () => {
   requestAnimationFrame(look)
 }
 
-type Hold = { article?: number; reader?: number; deck?: number }
+type Hold = { article?: number; reader?: number; deck?: number; choices?: number }
 /** The page opened and logged to its rest: the hand, the film and the article up, and nothing moving for 40 frames. */
 async function open(page: Page, path: string, hold: Hold = {}) {
   await page.addInitScript(LOG)
@@ -67,6 +73,7 @@ async function open(page: Page, path: string, hold: Hold = {}) {
   const late = (ms: number) => new Promise((r) => setTimeout(r, ms))
   if (hold.reader) await page.route("**/static/neural/app/reader.js*", async (r) => { await late(hold.reader!); await r.continue() })
   if (hold.deck) await page.route(/\/flashcards\/[0-9a-f]+\.json/, async (r) => { await late(hold.deck!); await r.continue() })
+  if (hold.choices) await page.route("**/submission-details/*.json*", async (r) => { await late(hold.choices!); await r.continue() })
   if (hold.article) await page.route(/\/(Positions|Transitions|Submissions)\/[^.]*$/, async (r) => { if (r.request().resourceType() !== "document") await late(hold.article!); await r.continue() })
   await page.goto(path, { waitUntil: "commit" })
   await page.waitForFunction(() => {
@@ -139,7 +146,7 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`${path
   })
 
   test("a slow question: its file comes after the hand was placed, and the board waits for it", async ({ page }) => {
-    const r = await open(page, path, { deck: 700 })
+    const r = await open(page, path, { deck: 500 })   // (inside the board's bound of 0.8 s, with room for a busy machine)
     comesOnce(r)
   })
 
@@ -162,12 +169,41 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`${path
   })
 })
 
-// A SUBMISSION'S PAGE LANDS IN TWO STEPS: its choices are a file of their own, and the landing goes on once they are in. That second
-// step is still the page's own arrival (`_ownSeat`): until v1.419.0's review it ended the opening, and the camera and the board jumped
+test("a place's own page: a hand dealt before the app's first frame is out of sight from the start", async ({ page }) => {
+  // every frame is kept back until the reader has seated the place, as on a machine too busy to draw
+  await page.addInitScript(() => {
+    const w = window as any, real = w.requestAnimationFrame.bind(w), kept: FrameRequestCallback[] = []; let go = false
+    w.requestAnimationFrame = (cb: FrameRequestCallback) => (go ? real(cb) : (kept.push(cb), 0))
+    w.__letGo = () => { go = true; kept.splice(0).forEach((cb) => real(cb)) }
+  })
+  await page.goto(PLACE, { waitUntil: "commit" })
+  await page.waitForFunction(() => (window as W).__neural?.optionsRef?.current?.querySelector("[data-tech]"), undefined, { timeout: 30_000, polling: 50 })
+  expect(await page.evaluate(() => getComputedStyle((window as W).__neural.optionsRef.current).visibility), "the hand is not to be seen yet").toBe("hidden")
+  await page.evaluate(() => (window as W).__letGo())
+  await expect.poll(() => page.evaluate(() => getComputedStyle((window as W).__neural.optionsRef.current).visibility), { message: "...and comes with its board", timeout: 20_000 }).toBe("visible")
+})
+
+// A SUBMISSION'S PAGE HAS ONE FILE MORE, its choices. They are asked for with the page, so that its landing need not wait for them.
+// Where they come late the landing goes on once they are in, and that second step is still the page's own arrival (`_ownSeat`,
+// enterLand): taken for another's, it ended the opening half way
 for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`, () => {
   test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
+  const at = "/Submissions/Triangle-Choke/from-Triangle-Control/"
   for (const seat of ["Attacker", "Defender"]) test(`${seat}: the hand, the film and the article come once, whole, at their place, and the zoom turns about the named place`, async ({ page }) => {
-    const r = await open(page, "/Submissions/Triangle-Choke/from-Triangle-Control/" + seat)
+    const r = await open(page, at + seat)
     comesOnce(r); turns(r)
+  })
+  test("late choices: the opening goes on until they are in, and the board comes once with them", async ({ page }) => {
+    const r = await open(page, at + "Attacker", { choices: 2500 }), i = r.frames.findIndex((f) => f.hand)
+    comesOnce(r)   // (not `turns`: on a computer the name steps 14 px once, as the choices come and the place is seated)
+    expect(r.frames[i].opening, "the opening is still on when its hand is first seen").toBe(true)
+  })
+  test("EARLY: the choices are asked for before the reader is in", async ({ page }) => {
+    let asked!: () => void, first = ""; const choices = new Promise<void>((r) => { asked = r })
+    page.on("request", (r) => { if (/\/submission-details\/[0-9a-f]+\.json/.test(r.url())) { first ||= "choices"; asked() } })
+    await page.route(/\/app\/reader\.js/, async (route) => { await Promise.race([choices, new Promise((r) => setTimeout(r, 6000))]); first ||= "reader"; await route.continue() })
+    await page.goto(at + "Attacker", { waitUntil: "commit" })
+    await expect.poll(() => first, { message: "one of the two went first", timeout: 30_000 }).not.toBe("")
+    expect(first, "the choices did not wait for the reader").toBe("choices")
   })
 })

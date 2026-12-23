@@ -6,11 +6,12 @@
 // whole map once and then turns about its lit place, and its board comes once, whole, where it stands (NG_CAM_OPEN_GLIDE), read frame
 // by frame on the real pages by e2e/journeys/opening-once.spec.ts. Gone with the old first law, and not only from here: the anchor on
 // the node's drift, the node's rise, and the landing that slowed down for its rows (OPEN2; the board waits by itself now, below).
-// MUTANTS (v1.419.0, 23 Dec 2026), 22 of the source, each red here at the claim it breaks: a linear glide, the place 3% off its point,
+// MUTANTS (v1.419.0, 23 Dec 2026), 24 of the source, each red here at the claim it breaks: a linear glide, the place 3% off its point,
 // a flight a second longer; a stall skipped, one that ends on the pick's own frame, the light not moved on with it; the board let in as
 // soon as its rows are mounted, whole for one frame only, the count not started again, its article, its question's file, that file's
-// list or the hand's own hold not waited for, a file waited for only once it is asked for, a place with no questions waited for, no bound to the wait, a failed reader waited for (front page, own page), late rows that
-// take taps; reduced motion ignored; the own page's seat ending its own opening; a drag that drops a board not up yet.
+// list or the hand's own hold not waited for, a file waited for only once it is asked for, a place with no questions waited for, no
+// bound to the wait, a failed reader waited for (front page, own page), late rows that take taps; a submission's choices not waited
+// for, or choices that failed keeping Retry out of sight; reduced motion ignored; the own page's seat ending its own opening; a drag that drops a board not up yet.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
