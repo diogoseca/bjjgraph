@@ -13280,10 +13280,22 @@ class Component extends DCLogic {
    * account's first pull (its own lists are then in the menu), 10 s at most, and then up to 3 s for a star of that technique on
    * screen (by its SITE, as the note has it: half the seats' stars carry the partner's own id, `Closed-Guard/Bottom`); with none (the star was a row of a drawer now shut) it opens in the middle, and names the technique in full. `id`
    * comes from localStorage: only an id the graph knows opens anything. A menu the player opened meanwhile is left alone.
+   * A CLASS THEY WERE SENT (v1.418.2): Save asked for the account, so `id` is that class's code (a technique's id holds a "/", a code
+   * never), and the class is kept as a second press on Save would, once, by the same function. AFTER THE FIRST PULL, never before: the
+   * account's own lists are in, and what it answered of this link before. If the list it kept then still has EVERY technique of this
+   * class, it is told so, as the link opened again tells it, and gets no second copy (an answer is remembered by the code's first 12
+   * characters, which another class can share, so the list is asked). Only the class on offer here, by its whole code. A pull that fails keeps
+   * nothing: the class stays on offer. ONCE: the note is taken by one tab and is gone (`_signinCompleted`), so neither a reload nor
+   * another tab keeps it again. Not now, Escape and a closed form write no note.
    */
   _listBack(id, n = 40) {
-    if (this.__ngDestroyed || this._pickEl) return;
-    const on = this._idIndex && this._pulled;
+    const on = this._idIndex && this._pulled, inc = this._sharedIncoming;
+    if (this.__ngDestroyed || (this._pickEl && /\//.test(id))) return;
+    if (on && inc && inc.code === id) {
+      const held = this._listsMap()[this._shareSeen()[inc.shareId]?.listId];
+      if (held && inc.ids.every((x) => held.items.includes(x))) this._openSharedListFromUrl(); else this.saveSharedList();
+      return;
+    }
     const at = on && [...document.querySelectorAll("[data-list-add]")].find((b) => this.siteIdOf(b.getAttribute("data-list-add")) === id && b.getClientRects().length);
     if (!at && n > 0) { setTimeout(() => this._listBack(id, (on ? Math.min(n, 12) : n) - 1), 250); return; }
     if (this._idIndex?.has(id)) this.openListPicker(id, "signin", at || null);
@@ -14269,7 +14281,7 @@ class Component extends DCLogic {
     save.setAttribute("data-shared-save", "1");
     save.textContent = "Save";
     save.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:8px;border:1px solid rgba(126,224,168,.4);background:rgba(126,224,168,.12);color:#cdebd9;";
-    save.addEventListener("click", () => { if (this._listDoor()) this.openListPicker("", "shared-save", save); else this.saveSharedList(); });
+    save.addEventListener("click", () => { if (this._listDoor()) this.openListPicker(inc.code, "shared-save", save); else this.saveSharedList(); });
     acts.appendChild(save);
     box.appendChild(acts);
     for (const id of inc.ids) {
