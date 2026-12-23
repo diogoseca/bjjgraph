@@ -24,7 +24,10 @@ import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-au
  *   8. the class of 5 through Google, beside the account's own two lists, and the link loaded again after;
  *   9. the same by a sign-up whose mail is answered on a page loaded since; Not now, a form closed and a pull that fails keep nothing;
  *  10. the form's own small controls take a press over 44 px (390x631, 320x568, 1280x800);
- *  11. the first search builds its list again when the alias file lands, and the door opened before that stays as the next cards land.
+ *  11. the first search builds its list again when the alias file lands, and the door opened before that stays as the next cards land,
+ *      moved to its star's new place, the star saying that its menu is open;
+ *  12. a class refused while the mail of a sign-up is out is not kept by the confirmation;
+ *  13. the door of 5 stays too when the drawer's list is built again under it (the concepts' index lands) and the next cards land.
  * WHO MEETS IT (a build with no accounts, an account played offline, a sign-in being verified) and which tab the menu opens in are
  * rules, in tests/list_door.test.mjs.
  *
@@ -179,7 +182,7 @@ const signIn = (page: Page) => page.evaluate(async (id) => { const w = window as
 const techniques = (page: Page, at: number[]) => page.evaluate((at) => { const a = (window as W).__neural, ns = a.nodes.filter((n: W) => n.ty === "transitions" && typeof n.o === "number").sort((p: W, q: W) => p.o - q.o); return at.map((i) => ns[i].id as string) }, at)
 const onOffer = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return { class: [...(a._sharedIncoming?.ids || [])].sort(), lit: a._focusIdxSet ? a._focusIdxSet.size : 0 } })
 /** a guest on the link of a class of three techniques; with a `code`, on that very link */
-async function classArrives(page: Page, code?: string) {
+async function classArrives(page: Page, code?: string, payloads?: Record<string, PayloadRule>) {
   let want: string[] = []
   if (!code) {
     await guest(page); want = await techniques(page, [10, 200, 600])
@@ -187,13 +190,39 @@ async function classArrives(page: Page, code?: string) {
     const shell = readFileSync(resolve(PUBLIC, "l.html"))
     await page.route("**/l/*", (r) => r.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: shell }))
   }
-  await journey(page).boot(`/l/${code}`, { initialState: PRACTISED })
+  await journey(page).boot(`/l/${code}`, { initialState: PRACTISED, payloads })
   await waitNeuralAuthOwner(page, null)
   return { want, blob: { code } }
 }
 async function saveAtTheDoor(page: Page, touch: boolean) {
   if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, "[data-share-open]", "the class's cue", touch)
   await press(page, "[data-shared-save]", "Save, on the class", touch); await doorUp(page, "Save on a received class")
+}
+/** frames until a hand is on the board, as every player has it: the panel is built again under an open menu only then */
+async function handUp(page: Page) {
+  const at = () => page.evaluate(() => (window as W).__neural.currentPos ?? -1)
+  for (let i = 0; i < 60 && (await at()) < 0; i++) { await journey(page).advance(250); await page.waitForTimeout(30) }
+  expect(await at(), "premise: a hand is on the board").toBeGreaterThanOrEqual(0)
+}
+/** the door is up: `payload` lands and the drawer's list is built again under it, then a deck's cards land. The same door must still be
+ *  there, at the new copy of what it was asked from, which says that its menu is open */
+async function builtAgain(page: Page, payload: string, touch: boolean) {
+  const from = () => page.evaluate(() => { const a = (window as W).__neural, b = a._pickAnchor.getBoundingClientRect(), m = a._pickEl.getBoundingClientRect()
+    return { on: a._pickAnchor.isConnected, top: Math.round(b.top), gap: Math.round(Math.max(b.top - m.bottom, m.top - b.bottom)), says: a._pickAnchor.getAttribute("aria-expanded") } })
+  await page.evaluate(() => { const w = window as W; w.__menu = w.__neural._pickEl; w.__from = w.__neural._pickAnchor })
+  const before = await from(); expect(before, "premise: the door hangs from what was pressed").toMatchObject({ on: true, says: "true" })
+  journey(page).releasePayload(payload)
+  // a mouse on the list holds the list as it is (`_afterPress`): on its way to the door it leaves it, and the list is built again
+  if (!touch) { const d = (await page.locator("[data-list-door]").boundingBox())!; await page.mouse.move(d.x + d.width / 2, d.y + 8, { steps: 4 }) }
+  await expect.poll(() => page.evaluate(() => (window as W).__from.isConnected), { message: "premise: the list was built again, with a new copy" }).toBe(false)
+  const cards = await page.evaluate(async () => { const a = (window as W).__neural, d = a.flashcards.decks, k = Object.keys(d).find((x) => d[x].n > 0 && !a._deckResident(x))!; let n = 0
+    const b = a.buildDrillPanel; a.buildDrillPanel = function (...x: W[]) { n++; return b.apply(this, x) }; await a.hydrateDeck(k); await new Promise((r) => setTimeout(r, 400)); return { in: a._deckResident(k), rebuilt: n > 0 } })
+  expect(cards, "premise: a deck's cards landed, and the panel was built again under the door").toEqual({ in: true, rebuilt: true })
+  expect(await page.evaluate(() => { const w = window as W; return w.__menu.isConnected && w.__neural._pickEl === w.__menu }), "the same door is still there").toBe(true)
+  const after = await from()
+  expect(after, "what it hangs from now says that its menu is open").toMatchObject({ on: true, says: "true" })
+  expect(after.gap, "the door stands beside it, as it stood before").toBe(before.gap)
+  return after.top - before.top
 }
 /** exactly these lists, on the device and in the account's cloud, a while after too; the class no longer on offer, no menu open, no note left */
 async function keptOnce(page: Page, want: string[][], what: string) {
@@ -340,21 +369,40 @@ for (const v of VIEWS) test.describe(v.name, () => {
   })
 
   test(`11. a door opened before the first search's alias file is in: the list is built again under it, a deck's cards land, and it stays (${v.name})`, async ({ page }) => {
-    const ALIASES = "aliases.json", j = await guest(page, "/", PRACTISED, { [ALIASES]: { never: true } })
-    const at = () => page.evaluate(() => (window as W).__neural.currentPos ?? -1)
-    for (let i = 0; i < 60 && (await at()) < 0; i++) { await j.advance(250); await page.waitForTimeout(30) }
-    expect(await at(), "premise: a hand is on the board, as every player has it").toBeGreaterThanOrEqual(0)
+    const ALIASES = "aliases.json"; await guest(page, "/", PRACTISED, { [ALIASES]: { never: true } }); await handUp(page)
     const star = await aStar(page, v.touch)
     await press(page, star.sel, "the technique's star", v.touch); await doorUp(page, "the star")
-    await page.evaluate(() => { const w = window as W; w.__menu = w.__neural._pickEl; w.__star = w.__neural._pickAnchor })
-    j.releasePayload(ALIASES)
-    // a mouse on the list holds the list as it is (`_afterPress`): on its way to the door it leaves it, and the list is built again
-    if (!v.touch) { const d = (await page.locator("[data-list-door]").boundingBox())!; await page.mouse.move(d.x + d.width / 2, d.y + 8, { steps: 4 }) }
-    await expect.poll(() => page.evaluate(() => (window as W).__star.isConnected), { message: "premise: the list was built again, with a new star" }).toBe(false)
-    const cards = await page.evaluate(async () => { const a = (window as W).__neural, d = a.flashcards.decks, k = Object.keys(d).find((x) => d[x].n > 0 && !a._deckResident(x))!; let n = 0
-      const b = a.buildDrillPanel; a.buildDrillPanel = function (...x: W[]) { n++; return b.apply(this, x) }; await a.hydrateDeck(k); await new Promise((r) => setTimeout(r, 400)); return { in: a._deckResident(k), rebuilt: n > 0 } })
-    expect(cards, "premise: a deck's cards landed, and the panel was built again under the door").toEqual({ in: true, rebuilt: true })
-    expect(await page.evaluate(() => { const w = window as W; return w.__menu.isConnected && w.__neural._pickEl === w.__menu }), "the same door is still there").toBe(true)
+    const moved = await builtAgain(page, ALIASES, v.touch); console.log(`the star moved ${moved} px`)
+    await doorUp(page, "still"); await notNow(page, v.touch)
+  })
+
+  test(`12. a class received, Save, a sign-up, then "Not for me" while the mail is out: the confirmation, at the front door, keeps nothing (${v.name})`, async ({ page }) => {
+    journey(page).allowNavigation(/^http:\/\/localhost:\d+\/(l\/[\w-]+)?$/, "a reload of the class's link, and the mail's own link")
+    const { want } = await classArrives(page), note = () => page.evaluate(() => JSON.parse(localStorage.getItem("bjj-neural-signin-intent") || "null"))
+    await saveAtTheDoor(page, v.touch); await press(page, "[data-list-door] .ng-join", "Create a free account", v.touch)
+    await press(page, '.ng-modal input[type="email"]', "the email field", v.touch); await page.keyboard.type("player@example.com")
+    await press(page, '.ng-modal input[type="password"]', "the password field", v.touch); await page.keyboard.type("not-a-real-password")
+    await page.evaluate(() => [...document.querySelectorAll(".ng-modal button")].find((b) => b.textContent === "Create account")!.setAttribute("data-spec-create", ""))
+    await press(page, "[data-spec-create]", "Create account", v.touch)
+    await expect.poll(async () => (await note())?.list?.length, { message: "premise: the note names the class" }).toBeGreaterThan(5)
+    await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1")); await page.reload(); await waitNeuralAuthOwner(page, null)
+    expect((await onOffer(page)).class, "premise: the class is on offer").toEqual([...want].sort())
+    if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, "[data-share-open]", "the class's cue", v.touch)
+    await press(page, "[data-shared-dismiss]", "Not for me", v.touch)
+    expect((await onOffer(page)).class, "refused: off the page").toEqual([])
+    expect(await note(), "premise: the sign-up itself is still waited for").toMatchObject({ method: "email", mode: "create" })
+    // the mail's link opens the front door, which goes back to the page the sign-up was asked on
+    await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1")); await page.goto("/"); await waitNeuralAuthOwner(page, null)
+    await signIn(page); await waitNeuralAuthOwner(page, A)
+    await expect.poll(() => page.evaluate(() => location.pathname.startsWith("/l/") && !!(window as W).__neural._pulled), { message: "premise: back on the class's page, the account's lists in", timeout: 20_000 }).toBe(true)
+    await page.waitForTimeout(1500)
+    expect(await lists(page), "a class refused is not kept").toEqual([]); expect((await cloud(page))?.lists || [], "nor written to the account").toEqual([])
+  })
+
+  test(`13. a class received, Save pressed before the drawer's last list is in: the list is built again under the door, a deck's cards land, and it stays (${v.name})`, async ({ page }) => {
+    const CONCEPTS = "concepts.json", { blob } = await classArrives(page)
+    await classArrives(page, blob.code, { [CONCEPTS]: { never: true } }); await handUp(page)
+    await saveAtTheDoor(page, v.touch); await builtAgain(page, CONCEPTS, v.touch)
     await doorUp(page, "still"); await notNow(page, v.touch)
   })
 
@@ -498,6 +546,9 @@ for (const [w, h] of [[390, 631], [320, 568], [1280, 800]]) test(`10. the sign-i
  *   class-kept-second-copy  kept without asking whether the account holds it                 5  "no second copy"
  *   class-kept-no-pull  kept before the account's lists are in                               9  "the pull failed: nothing is kept"
  *   list-door-rebuilt   a star built again is no longer the menu's star: v1.418.1's app      11 "the same door is still there"
+ *   list-door-rebuilt-says · -moves   the new star says its menu is shut · the menu stays where it was   11 "… says that its menu is open" · "the door stands beside it …"
+ *   class-kept-refused  Dismiss leaves the class in the sign-in's note                       12 "a class refused is not kept"
+ *   list-door-save-rebuilt  a class's Save built again is not looked for                     13 "the same door is still there"
  *   form-link-area      the link is its words again, 14 px tall                              10 "44 px tall, 8 px past the words …"
  *   form-link-area-moves   its room is not given back                                        10 "nothing drawn moves for it"
  *   form-link-area-greedy  its room lies over the button above                               10 "every other control keeps its own …"

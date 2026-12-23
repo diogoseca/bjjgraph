@@ -4302,8 +4302,8 @@ class Component extends DCLogic {
     // A STAR BUILT AGAIN IS STILL ITS STAR (v1.418.2): the first search builds its list a second time when the alias file lands, so a
     // menu opened before that hung from an element that had left the page, and the next deck's cards shut it (forced: 2 of 2). The
     // star is looked for by its technique and its surface, and the menu hangs from the new one; with none on screen it shuts, as
-    // before. list-door.spec.ts 11.
-    if (this._pickEl && !(refresh && !open === !wasShown && (!this._pickAnchor || this._pickAnchor.isConnected || (this._pickAnchor = this._starOf(this._pickNode, this._pickAnchor))))) this.closeListPicker();
+    // before (`_pickHeld`). list-door.spec.ts 11 and 13.
+    if (this._pickEl && !(refresh && !open === !wasShown && this._pickHeld())) this.closeListPicker();
     this.deckShown = open;
     if (open !== wasShown) this._seatReplayBar();   // a film's bar stands in the drawer where it cannot stand whole beside it, on the map otherwise (FOLLOW1; FOLLOW2-R1)
     if (!open) this._searchAsked = false;   // the search row's "asked for" ends with the panel (`_syncExploreTools`)
@@ -13304,9 +13304,19 @@ class Component extends DCLogic {
     if (!at && n > 0) { setTimeout(() => this._listBack(id, (on ? Math.min(n, 12) : n) - 1), 250); return; }
     if (this._idIndex?.has(id)) this.openListPicker(id, "signin", at || null);
   }
-  /** the first star of this technique on the screen, by its SITE; with `from`, only one of the same surface (a technique can carry a star on a
+  /** the first star of this technique on the screen, by its SITE, or the Save of the received class with this code; with `from`, only one of the same surface (a technique can carry a star on a
    *  row, on a card and in the reader at once). What is no star (an item's "Move to…") has no surface, and no star answers for it. */
-  _starOf(id, from) { return [...document.querySelectorAll("[data-list-add]")].find((b) => this.siteIdOf(b.getAttribute("data-list-add")) === id && b.getClientRects().length && (!from || b.getAttribute("data-list-surface") === from.getAttribute("data-list-surface"))); }
+  _starOf(id, from) { return [...document.querySelectorAll("[data-list-add],[data-shared-save]")].find((b) => this.siteIdOf(b.getAttribute("data-list-add") || b.getAttribute("data-shared-save")) === id && b.getClientRects().length && (!from || b.getAttribute("data-list-surface") === from.getAttribute("data-list-surface"))); }
+  /** has the open menu still what it hangs from? One built again is taken in the old one's place: the menu MOVES to it (the list may have
+   *  shifted: by 30 px when the alias file landed, and the menu covered its own star), and it says that its menu is open. A menu in the
+   *  middle of the screen hangs from nothing and has nothing to lose. */
+  _pickHeld() {
+    const was = this._pickAnchor;
+    if (!was || was.isConnected) return true;
+    const at = this._pickAnchor = this._starOf(this._pickNode, was);
+    if (at) { at.setAttribute("aria-expanded", "true"); this._placeListPicker(this._pickEl, at); }
+    return at;
+  }
   openListPicker(nodeId, surface, anchor, opts) {
     nodeId = this.siteIdOf(nodeId);   // the picker's ✓ must read the id the list will hold
     this.closeListPicker();
@@ -14285,7 +14295,7 @@ class Component extends DCLogic {
     acts.appendChild(drill);
     const save = document.createElement("button");
     save.type = "button";
-    save.setAttribute("data-shared-save", "1");
+    save.setAttribute("data-shared-save", inc.code);   // its class, as a star's `data-list-add` is its technique (`_starOf`)
     save.textContent = "Save";
     save.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:8px;border:1px solid rgba(126,224,168,.4);background:rgba(126,224,168,.12);color:#cdebd9;";
     save.addEventListener("click", () => { if (this._listDoor()) this.openListPicker(inc.code, "shared-save", save); else this.saveSharedList(); });
@@ -14433,6 +14443,10 @@ class Component extends DCLogic {
   }
   dismissSharedList() {
     if (!this._sharedIncoming) return;
+    // a sign-up from Save may be waiting for its mail: a class refused since is not owed (`_listBack`; list-door.spec.ts 12). The rest of
+    // the note stays, for the sign-in it counts and the page it goes back to. In quotes the code can only be the note's `list`: its
+    // `page` has "/l/" before the code.
+    try { localStorage.setItem(NG_SIGNIN_INTENT_KEY, localStorage.getItem(NG_SIGNIN_INTENT_KEY).replace('"' + this._sharedIncoming.code + '"', "0")); } catch (e) { /* no note, or private mode */ }
     this._arrivalSay = null; // they answered the offer; a held sentence about it is now stale
     this._markShareSeen(this._sharedIncoming.shareId, "dismissed");
     this._sharedIncoming = null;
