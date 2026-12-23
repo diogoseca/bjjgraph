@@ -175,11 +175,19 @@ test("4b. the panel built again for the state on screen leaves a menu up; a land
     let shut = 0; const a = app(GUEST, { _pickEl: {}, _pickAnchor: anchor, deckReady: ready, deckOpen: open, deckShown: shown, closeListPicker() { shut++; throw STOP; } });
     try { a.applyDeckVisibility(false, refresh); } catch (e) { /* only what it does to the menu is asked: the drawer it would draw is not here */ }
     return shut === 0;
-  }, STOP = new Error("shut"), on = { isConnected: true }, gone = { isConnected: false };
+  }, STOP = new Error("shut"), on = { isConnected: true }, gone = { isConnected: false, getAttribute: (k) => (k === "data-list-surface" ? "explore" : null) }, item = { isConnected: false, getAttribute: () => null };
   assert.equal(left(on, { refresh: true }), true, "the drawer shut, the star there");
   assert.equal(left(on, { refresh: true, open: true, shown: true }), true, "the drawer open, the star there");
   assert.equal(left(null, { refresh: true }), true, "a menu in the middle has no star to lose");
   assert.equal(left(gone, { refresh: true }), false, "its star has left the page");
+  // the list built again (v1.418.2): the same technique's star, a new element
+  const T = "Transitions/Knee-Slice-Pass", star = (id, drawn, on = "explore") => ({ isConnected: true, getAttribute: (k) => (k === "data-list-surface" ? on : id), getClientRects: () => (drawn ? [1] : []) });
+  for (const [stars, stays, what, was = gone] of [[[star(T, true, "reader"), star(T, true)], true, "its star was built again: it hangs from the new one, not from the reader's, which comes first"], [[star(T, false)], false, "built again, but not drawn"],
+    [[star(T, true, "reader")], false, "the same technique's star on another surface"], [[star("Positions/Mount", true)], false, "another technique's star"], [[star(T, true)], false, "a menu that hung from no star (an item's Move to…)", item]]) await browser({ stars }, async () => {
+    let shut = 0; const a = app(GUEST, { _pickEl: {}, _pickNode: T, _pickAnchor: was, deckReady: true, deckOpen: true, deckShown: true, nodes: [{ id: T }], _idIndex: new Map([[T, 0]]), closeListPicker() { shut++; throw STOP; } });
+    try { a.applyDeckVisibility(false, true); } catch (e) { /* as above */ }
+    assert.equal(shut === 0, stays, what); if (stays) assert.equal(a._pickAnchor, stars[1], what);
+  });
   assert.equal(left(on, { refresh: true, open: true }), false, "the drawer opens with it");
   assert.equal(left(on, { refresh: true, shown: true }), false, "the drawer shuts with it");
   for (const [at, what] of [[on, "its star still there"], [null, "no star"]]) assert.equal(left(at), false, "every other caller (a landing, a catch, a round's end): " + what);

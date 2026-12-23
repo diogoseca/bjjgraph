@@ -23,7 +23,8 @@ import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-au
  *   7. with no star of the technique on screen it opens in the middle;
  *   8. the class of 5 through Google, beside the account's own two lists, and the link loaded again after;
  *   9. the same by a sign-up whose mail is answered on a page loaded since; Not now, a form closed and a pull that fails keep nothing;
- *  10. the form's own small controls take a press over 44 px (390x631, 320x568, 1280x800).
+ *  10. the form's own small controls take a press over 44 px (390x631, 320x568, 1280x800);
+ *  11. the first search builds its list again when the alias file lands, and the door opened before that stays as the next cards land.
  * WHO MEETS IT (a build with no accounts, an account played offline, a sign-in being verified) and which tab the menu opens in are
  * rules, in tests/list_door.test.mjs.
  *
@@ -332,6 +333,23 @@ for (const v of VIEWS) test.describe(v.name, () => {
     await keptOnce(page, [want], "the account holds it already: no second copy")
   })
 
+  test(`11. a door opened before the first search's alias file is in: the list is built again under it, a deck's cards land, and it stays (${v.name})`, async ({ page }) => {
+    const ALIASES = "aliases.json", j = await guest(page, "/", PRACTISED, { [ALIASES]: { never: true } })
+    const at = () => page.evaluate(() => (window as W).__neural.currentPos ?? -1)
+    for (let i = 0; i < 60 && (await at()) < 0; i++) { await j.advance(250); await page.waitForTimeout(30) }
+    expect(await at(), "premise: a hand is on the board, as every player has it").toBeGreaterThanOrEqual(0)
+    const star = await aStar(page, v.touch)
+    await press(page, star.sel, "the technique's star", v.touch); await doorUp(page, "the star")
+    await page.evaluate(() => { const w = window as W; w.__menu = w.__neural._pickEl; w.__star = w.__neural._pickAnchor })
+    j.releasePayload(ALIASES)
+    await expect.poll(() => page.evaluate(() => (window as W).__star.isConnected), { message: "premise: the list was built again, with a new star" }).toBe(false)
+    const cards = await page.evaluate(async () => { const a = (window as W).__neural, d = a.flashcards.decks, k = Object.keys(d).find((x) => d[x].n > 0 && !a._deckResident(x))!; let n = 0
+      const b = a.buildDrillPanel; a.buildDrillPanel = function (...x: W[]) { n++; return b.apply(this, x) }; await a.hydrateDeck(k); await new Promise((r) => setTimeout(r, 400)); return { in: a._deckResident(k), rebuilt: n > 0 } })
+    expect(cards, "premise: a deck's cards landed, and the panel was built again under the door").toEqual({ in: true, rebuilt: true })
+    expect(await page.evaluate(() => { const w = window as W; return w.__menu.isConnected && w.__neural._pickEl === w.__menu }), "the same door is still there").toBe(true)
+    await doorUp(page, "still"); await notNow(page, v.touch)
+  })
+
   test(`8. a class received, Save, then Google: kept beside the account's two lists, once, whatever is loaded again (${v.name})`, async ({ page }) => {
     journey(page).allowNavigation(/^http:\/\/localhost:\d+\/(\?code=synthetic-code|l\/[\w-]+)?$/, "Google's round trip, and a reload of the class's link")
     const { want } = await classArrives(page), mine = await techniques(page, [20, 40, 60, 80])
@@ -471,6 +489,7 @@ for (const [w, h] of [[390, 631], [320, 568], [1280, 800]]) test(`10. the sign-i
  *   class-kept-note-*   the note carries no class: v1.418.1's app                            5  "logged in by email: kept" · 8  "back from Google: kept"
  *   class-kept-second-copy  kept without asking whether the account holds it                 5  "no second copy"
  *   class-kept-no-pull  kept before the account's lists are in                               9  "the pull failed: nothing is kept"
+ *   list-door-rebuilt   a star built again is no longer the menu's star: v1.418.1's app      11 "the same door is still there"
  *   form-link-area      the link is its words again, 14 px tall                              10 "44 px tall, 8 px past the words …"
  *   form-link-area-moves   its room is not given back                                        10 "nothing drawn moves for it"
  *   form-link-area-greedy  its room lies over the button above                               10 "every other control keeps its own …"

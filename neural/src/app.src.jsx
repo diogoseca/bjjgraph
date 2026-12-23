@@ -4299,7 +4299,11 @@ class Component extends DCLogic {
     // manifest arrives: 15 of 33 returns lost it. So a refresh leaves a menu up while the drawer stays as it was and the menu's
     // star is still on the page (a menu with no star has none to lose). Every other caller shuts it as before: a landing, a catch
     // and a round's end change what is under it. list-door.spec.ts 6, tests/list_door.test.mjs 4b.
-    if (this._pickEl && !(refresh && !open === !wasShown && (this._pickAnchor?.isConnected ?? true))) this.closeListPicker();
+    // A STAR BUILT AGAIN IS STILL ITS STAR (v1.418.2): the first search builds its list a second time when the alias file lands, so a
+    // menu opened before that hung from an element that had left the page, and the next deck's cards shut it (forced: 2 of 2). The
+    // star is looked for by its technique and its surface, and the menu hangs from the new one; with none on screen it shuts, as
+    // before. list-door.spec.ts 11.
+    if (this._pickEl && !(refresh && !open === !wasShown && (!this._pickAnchor || this._pickAnchor.isConnected || (this._pickAnchor = this._starOf(this._pickNode, this._pickAnchor))))) this.closeListPicker();
     this.deckShown = open;
     if (open !== wasShown) this._seatReplayBar();   // a film's bar stands in the drawer where it cannot stand whole beside it, on the map otherwise (FOLLOW1; FOLLOW2-R1)
     if (!open) this._searchAsked = false;   // the search row's "asked for" ends with the panel (`_syncExploreTools`)
@@ -13296,10 +13300,13 @@ class Component extends DCLogic {
       if (held && inc.ids.every((x) => held.items.includes(x))) this._openSharedListFromUrl(); else this.saveSharedList();
       return;
     }
-    const at = on && [...document.querySelectorAll("[data-list-add]")].find((b) => this.siteIdOf(b.getAttribute("data-list-add")) === id && b.getClientRects().length);
+    const at = on && this._starOf(id);
     if (!at && n > 0) { setTimeout(() => this._listBack(id, (on ? Math.min(n, 12) : n) - 1), 250); return; }
     if (this._idIndex?.has(id)) this.openListPicker(id, "signin", at || null);
   }
+  /** the first star of this technique on the screen, by its SITE; with `from`, only one of the same surface (a technique can carry a star on a
+   *  row, on a card and in the reader at once). What is no star (an item's "Move to…") has no surface, and no star answers for it. */
+  _starOf(id, from) { return [...document.querySelectorAll("[data-list-add]")].find((b) => this.siteIdOf(b.getAttribute("data-list-add")) === id && b.getClientRects().length && (!from || b.getAttribute("data-list-surface") === from.getAttribute("data-list-surface"))); }
   openListPicker(nodeId, surface, anchor, opts) {
     nodeId = this.siteIdOf(nodeId);   // the picker's ✓ must read the id the list will hold
     this.closeListPicker();
