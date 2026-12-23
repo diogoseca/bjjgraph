@@ -1390,6 +1390,12 @@ class Component extends DCLogic {
     } catch (e) { /* a malformed rig must never stop the app booting */ }
     this.canvas = this.canvasRef.current;
     this.ctx = this.canvas.getContext("2d");
+    // THE LIGHTS' OWN LAYER (MAPL1, v1.417.0; painted at the end of `draw()`): a canvas like the map's, right over it and under
+    // everything else, so the map keeps sleeping while the lights run. It takes no press and no drag, and `_nameBlocks` leaves it
+    // out: a child of the map's box the size of the screen counts there as a control every name must keep off, and all the names go
+    // without an error
+    const lights = this.canvas.cloneNode(); lights.style.pointerEvents = "none";
+    this.canvas.after(lights); this._wayG = lights.getContext("2d");
     this._ro = new ResizeObserver(() => this.resize());
     this._ro.observe(this.wrapRef.current);
     // a font that lands changes every map name's width (`_planNames`), and its face (SLEEP1: a waker). AND THE WIDTHS `_labelWidthPx`
@@ -25655,7 +25661,8 @@ class Component extends DCLogic {
     // ngPop 1.1 s), so a name can sit on a still-rising pop for up to 0.7 s, until its end wakes the map. Kept at 0.6 s: the
     // window keeps the WHOLE map drawing, so 1.4 s would draw ~48 more frames (0.8 s at 60 a second) after every transition
     // or animation that starts, the hover's and the cards' included, to spare a name a moment over a rising pop.
-    const wake = () => this.requestFrame("input"), css = (e) => { if (/run|start/.test(e.type)) this._cssT = this.now + 0.6; this.requestFrame("css"); };
+    // (`_touchT`: the last touch of the page, from which the lights' 45 seconds count)
+    const wake = () => { this._touchT = this.now; this.requestFrame("input"); }, css = (e) => { if (/run|start/.test(e.type)) this._cssT = this.now + 0.6; this.requestFrame("css"); };
     // (no touch events: a touch fires the pointer events too, and a pan the browser takes over ends in pointercancel, then scroll.
     // `pointerout`: a pointer leaving the window moves nothing else, and the hover look's leave wait starts there:
     // master-list.src.js's own `pointerout` listener, the reader of PR #518)
@@ -25666,7 +25673,7 @@ class Component extends DCLogic {
     // focus back counts nothing until the next move (a new rest starts the pulses again). `blur`: the window's own, not an
     // element's (those do not bubble to a listener on the window outside the capture phase)
     this._on(window, "blur", (e) => { if (e.target === window) { this._winBlur = true; wake(); } });
-    this._on(window, "focus", (e) => { if (e.target === window) this._winBlur = false; });
+    this._on(window, "focus", (e) => { if (e.target === window) { this._winBlur = false; wake(); } });
     // a 2D canvas whose context the GPU lost is blank when it comes back, until a frame draws it (the reader of PR #518)
     if (this.canvas) this._on(this.canvas, "contextrestored", () => this.requestFrame("context"));
     this._on(document, "visibilitychange", () => this.requestFrame("shown"));
@@ -25753,7 +25760,8 @@ class Component extends DCLogic {
     if (this._pickEl && phone !== this.isMobile()) this.closeListPicker();
     this._seatReplayBar();   // ...and a film's bar changes seat with the room beside the drawer, at any width (FOLLOW1; FOLLOW2-R1)
     this.dpr = Math.min(window.devicePixelRatio || 1, 2);
-    this.canvas.width = this.W * this.dpr; this.canvas.height = this.H * this.dpr;
+    // (the lights' layer is given the same size: a light stands on the line it runs along)
+    for (const g of [this.ctx, this._wayG]) { g.canvas.width = this.W * this.dpr; g.canvas.height = this.H * this.dpr; }
     this._applyTypeScale();
     this.fitChoiceTitles();
     this.updateUiShift(0);
@@ -26394,7 +26402,7 @@ class Component extends DCLogic {
   _nameBlocks() {
     const wrap = this.wrapRef.current, root = this.__ngRoot, rd = this._reader, cv = this.canvas.getBoundingClientRect(), blocks = [];
     for (const el of [...wrap.children, ...(root && root !== wrap ? root.children : []), ...(rd && this._readerEl?.isConnected ? [...rd.game.children, rd.articleEl, ...rd.articleEl.children] : [])]) {
-      if (el === this.canvas || el === this._readerEl || el === wrap || el.hidden || el.hasAttribute("data-seat-star")) continue;
+      if (el === this.canvas || el === this._wayG?.canvas || el === this._readerEl || el === wrap || el.hidden || el.hasAttribute("data-seat-star")) continue;
       const r = el.getBoundingClientRect(), cs = getComputedStyle(el);
       const o = +(el.style.opacity || cs.opacity);
       // A PICKER KEEPS WHAT IT IS ANCHORED TO (v1.280.4, STAR2, ruled): the list menu opened from a seat's star is tagged `pick`, and
@@ -26742,6 +26750,7 @@ class Component extends DCLogic {
     // brightness scaled by the PRECOMPUTED likelihood of actually taking that edge (occurrence% ×
     // success% for a position's moves; outcome% for a technique's landings) relative to the
     // node's strongest edge — the probable paths read instantly, the unlikely ones stay whisper-faint.
+    const ways = this._ways = [];   // the ways out of the place you stand on and into it, for the lights (the end of this pass)
     if (this.adj && this.alpha > 0.05) {
       const NN = this.nodes.length;
       const lit = [];
@@ -26753,6 +26762,16 @@ class Component extends DCLogic {
           const o = this.nodes[k2]; if (!o || !rsOk[k2]) continue;
           const w = (this._edgeW && this._edgeW.get(li * NN + k2)) || 0;
           const rel = mw > 0 ? w / mw : 0, oy = LY(o);
+          // THE WAYS OUT AND THE WAYS IN (MAPL1, v1.417.0): read off the edges' own direction in the graph's data for the member
+          // stood on, never off the drawing, among the lines drawn this frame (so what the ruleset hides has none). A line that is
+          // neither (the opponent's half, a finish played from elsewhere) says nothing. An edge that runs both ways is a move and
+          // the place it is played from, where a miss leads back to: it runs from the place, whichever end you stand on. None while
+          // a move travels (`activeMove`), so that the move is the only thing that moves.
+          // `k`: 1 out, -1 in. `r`, how busy, 0 to 1: a way out by its share against the likeliest one (as the lines' own
+          // strength); a way in by how often the move that leads here does lead here, a ninth of it, because a place can have over
+          // two hundred of them (Side Control Top: 24 out, 211 in)
+          const q = (this._edgeW && this._edgeW.get(k2 * NN + li)) || 0, out = w > 0 && (cn.ty === "positions" || !q);
+          if (li === this.focusIdx && !this.activeMove && w + q > 0) ways.push({ n: o, k: out ? 1 : -1, r: out ? Math.sqrt(rel) : q / 9 });
           ctx.lineWidth = (0.8 + 1.4 * rel) / scale;
           const g2 = ctx.createLinearGradient(cn.x, cy, o.x, oy);
           g2.addColorStop(0, this.rgba(this._mapColor(o), (0.04 + 0.06 * rel) * A * dim));
@@ -27185,6 +27204,7 @@ class Component extends DCLogic {
     // labels — none while a phone's drawer is open: it takes the screen (`applyDeckVisibility`), and a name under it cannot be
     // read, the position's own included (v1.275.0; measured: 343 of 390 px, the rest too narrow for any name)
     const covered = cfg.showLabels && this.deckShown && this.isMobile();
+    let nb;
     if (covered) this._lastPairLabel = this._lastRichLabel = this._lastHoverLabel = this._lastOptLabels = this._lastOptBoxes = null, this._lastNameBoxes = [];
     if (cfg.showLabels && !covered) {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -27776,8 +27796,51 @@ class Component extends DCLogic {
         this._lastOptBoxes = this._lastOptLabels.map((idx) => { const b = plan.get(idx); return { idx, l: b.l, r: b.r, t: b.t, b: b.b }; });
       }
       if (trail.length && !czLit) write("lit", chK > 0 ? trail.filter((c) => !czNamed.has(c.i)) : trail, litCol);
-      this._lastNameBoxes = claims;
+      this._lastNameBoxes = claims; nb = NB;
     }
     this._syncSeatStars(seatStars);
+    // ── THE LIGHTS THAT SHOW DIRECTION (MAPL1, v1.417.0) ──────────────────────────────────────────────────────────────────────
+    // Small arrowheads run outward on the ways out and inward on the ways in, more of them on a way often taken. When they rest,
+    // one larger arrowhead stands still on each way, at once: direction is never gone. They rest 45 s after the last touch, under
+    // reduced motion, in a window that is not in front, and with the page scrolled over the place.
+    // PAINTED WITH EVERY FRAME OF THE MAP (same transform, same `LY`: line, dot, press and light share one point) and, between
+    // them, by a loop of its own that asks the map for nothing: at most 30 pictures a second, none once they rest, none where no
+    // way leads. `_fr` is null in test mode and after unmount: no loop there. `still` starts true: nothing to show asks for nothing.
+    // THE STRETCH A LIGHT RUNS ALONG is what a player can see of the line: from the place's rim to the other dot, the screen's
+    // edge, the left pane (`nb.l`) or the first thing the page puts below the place (`foot`, the cards), whichever is first. A line
+    // to a far move is thousands of px long on a phone that shows a hundred, and three lights spread over all of it are none.
+    // Within it, distances are px from the rim and the gap is a power of two: a pan or a zoom, which changes the stretch in every
+    // frame, then moves the lights with the map instead of dealing them out anew. At least 2.5 a stretch (2.5 to 5 on the rarest),
+    // a little uneven, each line at its own pace (20 to 32 px a second): in any one second some light is seen to run on every way
+    // (e2e/journeys/map-lights.spec.ts measures it in pixels).
+    // NOTHING UNDER A NAME OR A CONTROL (`taken`): a light passing one goes out and comes back behind it; a resting arrowhead
+    // looks for the free spot nearest its own, which differs from line to line, or two hundred of them stand in a ring.
+    const g = this._wayG, c = this.nodes[this.focusIdx];
+    let last = 0, still = true;
+    const paint = (t) => {
+      if (t - last > 31) {
+        last = t; g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);   // (the scale each time, as the map's: a canvas the GPU lost comes back without one)
+        if (nb && ways.length) {
+          const x = c.x * scale + ox, y = LY(c) * scale + oy, a = c.r * nodeK * scale, taken = [...nb.blocks, ...this._lastNameBoxes]; let foot = H;
+          still = this._reducedMotion() || this._winBlur || this.now - (this._touchT || 0) > 45;
+          for (const b of nb.blocks) if (b.l < x && b.r > x && b.b > y) if (b.t > y) foot = Math.min(foot, b.t); else still = true;   // (over the place itself: the page is scrolled over the map)
+          for (const { n, k, r } of ways) {
+            const dx = n.x * scale + ox - x, dy = LY(n) * scale + oy - y, L = Math.hypot(dx, dy), own = Math.sin(n.idx),
+              len = L * Math.min(1, ((dx < 0 ? nb.l : W) - x) / dx, ((dy < 0 ? 0 : foot) - y) / dy) - a, put = (u) => {   // one arrowhead `u` px along the stretch, in the line's own axes; it grows from nothing at the stretch's ends
+                const h = k * Math.min(still ? 2 : 1.2, u / 5, (len - u) / 5), v = u + a, px = x + dx / L * v, py = y + dy / L * v;
+                return h * k > still && !taken.some((b) => px > b.l && px < b.r && py > b.t && py < b.b) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
+              };
+            g.save(); g.translate(x, y); g.rotate(Math.atan2(dy, dx));
+            g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow);   // (a lit page fades them with the rest of the map)
+            g.beginPath();
+            if (still) for (let d = 0, u = len * (0.5 + 0.3 * own); d < len && !put(u + d) && !put(u - d); d += 4);
+            else for (let gap = 1 << Math.max(3, Math.log2(len / (2.5 + 12 * r))), from = k * this.now * (26 + 6 * own), m = (-from / gap | 0) - 1, u; (u = from + (m + Math.sin(m) / 6) * gap) < len; m++) put(u);
+            g.fill(); g.restore();
+          }
+        }
+      }
+      if (!still && this._fr) this._wayRaf = requestAnimationFrame(paint);
+    };
+    if (g) { cancelAnimationFrame(this._wayRaf); paint(performance.now()); }
   }
 }
