@@ -527,12 +527,14 @@ test("D1, PLAN2: a new player with no comparison still gets a plan, its new rows
   const got = await page.evaluate(() => {
     const a = (window as any).__neural, s = a._session;
     return { status: s.plan.status, order: s.plan.order, value: s.plan.value && [s.plan.value.status, s.plan.value.start], comparison: s.plan.comparison,
-      fresh: s.plan.fresh.map((r: any) => r.key), first: s.plan.visits[0] && s.plan.visits[0].seat };
+      fresh: s.plan.fresh.map((r: any) => r.key), first: s.plan.visits.slice(0, 2).map((v: any) => v.seat) };
   });
   expect(got.status, "no comparison: the ranking the plan holds is the weak spots").toBe("weak-spots");
   expect([got.order, got.value], "its new things by value, from standing").toEqual(["worth", ["ok", "standing-position"]]);
   expect(got.fresh.length, "a new player is dealt new techniques").toBeGreaterThan(0);
-  expect(got.first, "standing first").toMatch(/^Standing Position\|(Top|Bottom)$/);
+  // first of all until v1.421.0; now a place as good to win from, and more often met, can come just before it (plan-start-standing.spec.ts
+  // pins the whole order)
+  expect(got.first, "standing among the first two places").toContainEqual(expect.stringMatching(/^Standing Position\|/));
   await expect(page.locator("[data-plan-more]"), "More new cards, by the same rule").toHaveText("More new cards \u00b7 for rolls that start standing");
   // the cell is painted by `_refreshGameplanUI`'s zero-delay timer (`_paintTrain`), so it is waited on, not read once
   // (FLAKE1: green as a one-shot read even under a 60 ms repaint delay, the plan landing before the press; nothing promises it)
