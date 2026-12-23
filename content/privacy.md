@@ -39,7 +39,7 @@ The data controller is **Diogo Seca**, reachable at **[support@bjjgraph.org](mai
 
 Signing in is optional. We offer sign-in with **Google (SSO)** and with **email and password**, handled through our authentication provider, [Supabase](https://supabase.com).
 
-- **If you sign in with Google**, we receive from your Google account: your **email address**, your **name**, your **profile picture**, and your **Google account identifier**. We use these only to identify your account and display your name in the interface; your profile picture is received and stored with your account, but it is not shown.
+- **If you sign in with Google**, we receive from your Google account: your **email address**, your **name**, your **profile picture**, and your **Google account identifier**. We use these to identify your account and display your name in the interface; your profile picture is received and stored with your account, but it is not shown.
 - **If you sign in with email and password**, Supabase stores your **email address** and a securely hashed password, and sends the email that confirms your address when you create an account. We never see or store your password in plain text.
 - In all cases, Supabase assigns your account a **unique user identifier (UUID)**, which we use as the key to store and sync your data.
 
