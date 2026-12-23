@@ -4299,7 +4299,11 @@ class Component extends DCLogic {
     // manifest arrives: 15 of 33 returns lost it. So a refresh leaves a menu up while the drawer stays as it was and the menu's
     // star is still on the page (a menu with no star has none to lose). Every other caller shuts it as before: a landing, a catch
     // and a round's end change what is under it. list-door.spec.ts 6, tests/list_door.test.mjs 4b.
-    if (this._pickEl && !(refresh && !open === !wasShown && (this._pickAnchor?.isConnected ?? true))) this.closeListPicker();
+    // A STAR BUILT AGAIN IS STILL ITS STAR (v1.418.2): the first search builds its list a second time when the alias file lands, so a
+    // menu opened before that hung from an element that had left the page, and the next deck's cards shut it (forced: 2 of 2). The
+    // star is looked for by its technique and its surface, and the menu hangs from the new one; with none on screen it shuts, as
+    // before (`_pickHeld`). list-door.spec.ts 11 and 13.
+    if (this._pickEl && !(refresh && !open === !wasShown && this._pickHeld())) this.closeListPicker();
     this.deckShown = open;
     if (open !== wasShown) this._seatReplayBar();   // a film's bar stands in the drawer where it cannot stand whole beside it, on the map otherwise (FOLLOW1; FOLLOW2-R1)
     if (!open) this._searchAsked = false;   // the search row's "asked for" ends with the panel (`_syncExploreTools`)
@@ -10051,7 +10055,7 @@ class Component extends DCLogic {
     const b = document.createElement("div");
     b.style.cssText = "padding:26px 26px 28px;";
     b.innerHTML =
-      '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;"><div style="display:flex;align-items:center;gap:9px;">' + this.iconStack("#7e9bff") + '<span style="font-size:17px;font-weight:700;color:#eef1f6;font-family:\'Space Grotesk\',sans-serif;">bjjgraph<span style="color:#7b8aa8;">.org</span></span></div><span class="x" style="cursor:pointer;color:#8b97b0;font-size:20px;">&times;</span></div>' +
+      '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;"><div style="display:flex;align-items:center;gap:9px;">' + this.iconStack("#7e9bff") + '<span style="font-size:17px;font-weight:700;color:#eef1f6;font-family:\'Space Grotesk\',sans-serif;">bjjgraph<span style="color:#7b8aa8;">.org</span></span></div><span class="x" style="cursor:pointer;color:#8b97b0;font-size:20px;padding:12px 16px;margin:-12px -16px;">&times;</span></div>' +
       '<div style="font-size:21px;font-weight:700;color:#eef1f6;letter-spacing:-.01em;margin-top:14px;">' + (mode === "create" ? "Create your account" : "Welcome back") + '</div>' +
       '<div style="font-size:13px;color:#93a0bd;margin-top:6px;line-height:1.5;">' + (mode === "create" ? "Keep your drilled reps, progress and rolling stats across sessions." : "Log back in and pick up where you left off.") + '</div>';
     // email + password (real Supabase auth via the page facade; guest-only when unconfigured)
@@ -10106,9 +10110,12 @@ class Component extends DCLogic {
       });
       b.appendChild(sb);
     }
+    // ITS HIT AREA (v1.418.2): the words are 14 px tall, so the link carries its own room, 44 px high and 8 px past its words on each
+    // side, given back by an equal negative margin: nothing drawn moves. The close at the top has the same. Neither reaches another
+    // control (list-door.spec.ts 10: both forms, with the error line and without, 390x631, 320x568, 1280x800).
     const sw = document.createElement("div");
     sw.style.cssText = "text-align:center;margin-top:14px;font-size:12.5px;color:#93a0bd;";
-    sw.innerHTML = (mode === "create" ? "Already have an account? " : "New here? ") + '<span class="sw" style="cursor:pointer;color:#9ab0e0;font-weight:600;">' + (mode === "create" ? "Log in" : "Create account") + '</span>';
+    sw.innerHTML = (mode === "create" ? "Already have an account? " : "New here? ") + '<span class="sw" style="cursor:pointer;color:#9ab0e0;font-weight:600;padding:16px 8px;margin:-16px -8px;">' + (mode === "create" ? "Log in" : "Create account") + '</span>';
     sw.querySelector(".sw").addEventListener("click", () => { this._authMode = mode === "create" ? "login" : "create"; this.renderAuth(); });
     b.appendChild(sw);
     b.querySelector(".x").addEventListener("click", () => this.closeModal());
@@ -13277,13 +13284,38 @@ class Component extends DCLogic {
    * account's first pull (its own lists are then in the menu), 10 s at most, and then up to 3 s for a star of that technique on
    * screen (by its SITE, as the note has it: half the seats' stars carry the partner's own id, `Closed-Guard/Bottom`); with none (the star was a row of a drawer now shut) it opens in the middle, and names the technique in full. `id`
    * comes from localStorage: only an id the graph knows opens anything. A menu the player opened meanwhile is left alone.
+   * A CLASS THEY WERE SENT (v1.418.2): Save asked for the account, so `id` is that class's code (a technique's id holds a "/", a code
+   * never), and the class is kept as a second press on Save would, once, by the same function. AFTER THE FIRST PULL, never before: the
+   * account's own lists are in, and what it answered of this link before. If the list it kept then still has EVERY technique of this
+   * class, it is told so, as the link opened again tells it, and gets no second copy (an answer is remembered by the code's first 12
+   * characters, which another class can share, so the list is asked). Only the class on offer here, by its whole code. A pull that fails keeps
+   * nothing: the class stays on offer. ONCE: the note is taken by one tab and is gone (`_signinCompleted`), so neither a reload nor
+   * another tab keeps it again. Not now, Escape and a closed form write no note.
    */
   _listBack(id, n = 40) {
-    if (this.__ngDestroyed || this._pickEl) return;
-    const on = this._idIndex && this._pulled;
-    const at = on && [...document.querySelectorAll("[data-list-add]")].find((b) => this.siteIdOf(b.getAttribute("data-list-add")) === id && b.getClientRects().length);
+    const on = this._idIndex && this._pulled, inc = this._sharedIncoming;
+    if (this.__ngDestroyed || (this._pickEl && /\//.test(id))) return;
+    if (on && inc && inc.code === id) {
+      const held = this._listsMap()[this._shareSeen()[inc.shareId]?.listId];
+      if (held && inc.ids.every((x) => held.items.includes(x))) this._openSharedListFromUrl(); else this.saveSharedList();
+      return;
+    }
+    const at = on && this._starOf(id);
     if (!at && n > 0) { setTimeout(() => this._listBack(id, (on ? Math.min(n, 12) : n) - 1), 250); return; }
     if (this._idIndex?.has(id)) this.openListPicker(id, "signin", at || null);
+  }
+  /** the first star of this technique on the screen, by its SITE, or the Save of the received class with this code; with `from`, only one of the same surface (a technique can carry a star on a
+   *  row, on a card and in the reader at once). What is no star (an item's "Move to…") has no surface, and no star answers for it. */
+  _starOf(id, from) { return [...document.querySelectorAll("[data-list-add],[data-shared-save]")].find((b) => this.siteIdOf(b.getAttribute("data-list-add") || b.getAttribute("data-shared-save")) === id && b.getClientRects().length && (!from || b.getAttribute("data-list-surface") === from.getAttribute("data-list-surface"))); }
+  /** has the open menu still what it hangs from? One built again is taken in the old one's place: the menu MOVES to it (the list may have
+   *  shifted: by 30 px when the alias file landed, and the menu covered its own star), and it says that its menu is open. A menu in the
+   *  middle of the screen hangs from nothing and has nothing to lose. */
+  _pickHeld() {
+    const was = this._pickAnchor;
+    if (!was || was.isConnected) return true;
+    const at = this._pickAnchor = this._starOf(this._pickNode, was);
+    if (at) { at.setAttribute("aria-expanded", "true"); this._placeListPicker(this._pickEl, at); }
+    return at;
   }
   openListPicker(nodeId, surface, anchor, opts) {
     nodeId = this.siteIdOf(nodeId);   // the picker's ✓ must read the id the list will hold
@@ -14263,10 +14295,10 @@ class Component extends DCLogic {
     acts.appendChild(drill);
     const save = document.createElement("button");
     save.type = "button";
-    save.setAttribute("data-shared-save", "1");
+    save.setAttribute("data-shared-save", inc.code);   // its class, as a star's `data-list-add` is its technique (`_starOf`)
     save.textContent = "Save";
     save.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:8px;border:1px solid rgba(126,224,168,.4);background:rgba(126,224,168,.12);color:#cdebd9;";
-    save.addEventListener("click", () => { if (this._listDoor()) this.openListPicker("", "shared-save", save); else this.saveSharedList(); });
+    save.addEventListener("click", () => { if (this._listDoor()) this.openListPicker(inc.code, "shared-save", save); else this.saveSharedList(); });
     acts.appendChild(save);
     box.appendChild(acts);
     for (const id of inc.ids) {
@@ -14411,6 +14443,10 @@ class Component extends DCLogic {
   }
   dismissSharedList() {
     if (!this._sharedIncoming) return;
+    // a sign-up from Save may be waiting for its mail: a class refused since is not owed (`_listBack`; list-door.spec.ts 12). The rest of
+    // the note stays, for the sign-in it counts and the page it goes back to. In quotes the code can only be the note's `list`: its
+    // `page` has "/l/" before the code.
+    try { localStorage.setItem(NG_SIGNIN_INTENT_KEY, localStorage.getItem(NG_SIGNIN_INTENT_KEY).replace('"' + this._sharedIncoming.code + '"', "0")); } catch (e) { /* no note, or private mode */ }
     this._arrivalSay = null; // they answered the offer; a held sentence about it is now stale
     this._markShareSeen(this._sharedIncoming.shareId, "dismissed");
     this._sharedIncoming = null;
