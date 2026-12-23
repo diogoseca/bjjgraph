@@ -333,8 +333,7 @@ after Space hides it or paging brings it back.
 **Danger animation**, beside Answer time in Rolling, uses permanent boolean `dangerAnimation`
 (default `true`). Off removes pulsing edges and card warnings, retaining static catch status,
 countdown and mechanics. Reduced motion also suppresses frame-driven glow without changing
-the saved key. Pressure, settings, progress receipts and a cached motion-query change listener
-synchronize visuals only when the effective state changes; frame ticks still drive the clock.
+the saved key.
 U36: a catch starts with one full-strength double beat in 1 second, then one
 softer double beat every 30 seconds (peaks .4 and .296 opacity). The question clock cannot
 accelerate it. Reduced motion keeps a static .144-opacity cue. Sound/volume still govern
@@ -636,6 +635,10 @@ nothing; journeys pin the row's absence, draw, reload and default boot bytes.
 **Labels.** `pairGroup` pins name/qualifier at the midline; roles ride their halves except
 qualified lower roles join the subtitle stack. `richLabel` retains name/qualifier at merge;
 `graphName` never bakes in role.
+
+**Direction (v1.417.0).** On the lines of your place, lights run out on its ways out and
+in on its ways in, more where likelier; after 45 s untouched or under reduced motion, still
+arrowheads. None on other lines or while a move travels.
 
 ---
 

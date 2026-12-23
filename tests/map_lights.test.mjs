@@ -1,0 +1,233 @@
+// THE MAP SHOWS ITS DIRECTION (MAPL1, v1.417.0): small lights run outward on the ways out of the place you stand on and inward on
+// the ways in; at rest, under reduced motion and under a page, arrowheads stand on the same lines (the end of `draw()`, app.src.jsx).
+// The real wire through the real ingest and the real `draw()`, the lights' own layer and the map each on a recording context.
+// WHICH ways lead out and in is judged against the WIRE (a place's `ew` for the side its move is played from; a move's outcomes),
+// never against the app's `_edgeW`; WHERE a light stands, against the line the same frame drew on the map; WHICH WAY it runs, by two
+// frames 50 ms apart. What a player sees (pixels, the sleep, the page over the map) is e2e/journeys/map-lights.spec.ts.
+//
+// MUTANTS of the source, each run through MAP_LIGHTS_APP after a neutral control that stayed green, 23 Dec 2026; all 25 RED:
+//   which way: always outward · out and in swapped · a two-way edge read from either end · a light on every line · arrowheads
+//     pointing back
+//   when: lit while a move travels · never at rest · at rest after 40 s · reduced motion ignored · a window not in front ignored ·
+//     a page over the place ignored · not faded with a lit page
+//   where: lines without the lift · the whole line instead of the stretch in view · the cards not its end · under a control · under
+//     a name · arrowheads in a ring · dealt out anew by a drag · as many on every way
+//   the loop: a picture every frame · one loop more for each frame of the map · running with nothing to show · the layer not
+//     wiped · the scale not set
+import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { resolve, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const WIRE = JSON.parse(readFileSync(resolve(HERE, "../source/quartz/static/neural/graph-data.json"), "utf8"));
+const src = readFileSync(process.env.MAP_LIGHTS_APP || resolve(HERE, "../neural/src/app.src.jsx"), "utf8");
+const Component = new Function("DCLogic", "React", `${knowledgeSource}\n${src}\nreturn Component;`)(class DCLogic {}, { createRef: () => ({ current: null }) });
+globalThis.cancelAnimationFrame ??= () => {};   // (no frame loop here: `_fr` is null, as in test mode, so the layer is painted by `draw()` alone)
+const SIZES = [[390, 691], [1280, 800]];
+
+/** a context that keeps every path filled or stroked, and every rect cleared, in order */
+function recorder(log, sets) {
+  let path = [], sub = null, m = [1, 0, 0, 1, 0, 0]; const kept = [], pt = (x, y) => [m[0] * x + m[2] * y + m[4], m[1] * x + m[3] * y + m[5]];   // (corners on the page, through the canvas's own transform)
+  return new Proxy({}, {
+    get(t, key) {
+      if (key in t) return t[key];
+      if (key === "beginPath") return () => { path = []; };
+      if (key === "moveTo") return (x, y) => { path.push((sub = [pt(x, y)])); };
+      if (key === "lineTo") return (x, y) => { sub.push(pt(x, y)); };
+      if (sets && key === "setTransform") return (...q) => { m = q; };   // (the lights' layer; the map's own is kept in the world's units)
+      if (key === "save") return () => { kept.push(m); };
+      if (key === "restore") return () => { m = kept.pop() || m; };
+      if (key === "translate") return (x, y) => { m = [m[0], m[1], m[2], m[3], ...pt(x, y)]; };
+      if (key === "rotate") return (r) => { const c = Math.cos(r), s = Math.sin(r), [a, b, d, e] = m; m = [a * c + d * s, b * c + e * s, d * c - a * s, e * c - b * s, m[4], m[5]]; };
+      if (key === "fill" || key === "stroke") return () => { log.push({ op: key, path: path.slice(), style: t[key + "Style"] }); };
+      if (key === "clearRect") return (...box) => { log.push({ op: "clear", box }); };
+      if (key === "measureText") return (s) => ({ width: String(s).length * 6, actualBoundingBoxLeft: 0, actualBoundingBoxRight: String(s).length * 6, actualBoundingBoxAscent: 9, actualBoundingBoxDescent: 3 });
+      if (key === "createLinearGradient") return (...ends) => ({ ends, addColorStop() {} });
+      if (key === "createRadialGradient") return () => ({ addColorStop() {} });
+      return () => {};
+    },
+    set(t, key, v) { t[key] = v; return true; },
+  });
+}
+
+const place = (a, slug, role) => a.nodes.find((n) => n.ty === "positions" && n.role === role && String(n.posId).toLowerCase() === slug);
+/** the app standing on a node; `at(now)` draws a frame and gives back what the map and the lights' layer were told */
+function stand(pick, [W, H] = SIZES[1], more = () => {}) {
+  const a = new Component({}), map = [], lights = [];
+  Object.assign(a, { W, H, props: {}, settings: {}, beats: [], track() {}, _saveProgress() {}, get: (_k, f) => f, set() {}, anim: (_k, f) => f, _syncSeatStars() {}, _reducedMotion: () => false });
+  a._hides = () => false;   // (no DOM: `covers` stand over the map as boxes only)
+  a._nameBlocks = () => ({ blocks: a.covers || [], l: 0, r: a.W, b: a.H, v: "" });
+  a.ingest(structuredClone(WIRE));
+  const n = pick(a); assert.ok(n, "premise: the place is in the wire");
+  Object.assign(a, { ctx: recorder(map), _wayG: recorder(lights, true), dpr: 1, alpha: 1, now: 10, startTime: 0, focusIdx: n.idx, currentPos: n.idx, playerRole: "top", paused: true, pulse: null, activeMove: null, optionIdxs: [], trail: [], ripples: [] });
+  const vw = a.graphW * a.ROLL_ZOOM;
+  a.cam = { cx: n.x, cy: n.y, vw };
+  more(a, n);
+  const at = (now) => { a.now = now; map.length = lights.length = 0; a.draw(); return { map: map.slice(), lights: lights.slice() }; };
+  return { a, n, at };
+}
+/** what the wire says of a place and a side: the moves played from it, and the moves that land on it */
+function wire(a, slug, role) {
+  const rs = a._rulesetMask(), src = WIRE.nodes, at = new Map(a.nodes.map((n) => [n.id, n])), out = new Set(), into = new Set();
+  const hub = src.find((h) => h.ty === "positions" && String(h.posId || "").toLowerCase() === slug);
+  for (const [i] of hub.cal.ew) if ((src[i].fromRole === "bottom" ? "bottom" : "top") === role && rs[at.get(src[i].id).idx]) out.add(src[i].id);
+  for (const h of src) for (const o of h.cal?.outcomes || []) if (o[1] > 0 && WIRE.toTab[o[0]] === slug + "/" + role && rs[at.get(h.id).idx] && !out.has(h.id)) into.add(h.id);
+  return { out, into };
+}
+/** the neighbours the map drew a lit line to this frame (419 of the graph's 6,089 directed edges have no line on the map, 7 of them ways
+ *  into Side Control Top: a line that is not drawn carries nothing) */
+const drawn = (f, frame) => { const ends = frame.map.filter((d) => d.op === "stroke" && d.style?.ends).map((d) => d.path[0][1]);
+  return new Set(f.a.adj[f.n.idx].map((i) => f.a.nodes[i]).filter((m) => ends.some((e) => e[0] === m.x && e[1] === f.a._LY(m))).map((m) => m.id)); };
+/** each way's shapes on the layer: the fills in order against the ways in order (one fill a way; a way too short to see has none),
+ *  each shape by its middle's distance along the line THE MAP drew this frame to that neighbour, and where its point points */
+function along(f, frame) {
+  const { a, n } = f, sc = a.W / a.cam.vw, px = ([x, y]) => [(x - a.cam.cx) * sc + a.W / 2, (y - a.cam.cy) * sc + a.H / 2];
+  const lit = frame.map.filter((d) => d.op === "stroke" && d.style?.ends), fills = frame.lights.filter((d) => d.op === "fill"), got = new Map();
+  let w = 0;
+  for (const d of fills) {
+    let hit = null;
+    for (; w < a._ways.length && !hit; w++) {
+      const m = a._ways[w].n, line = lit.map((l) => l.path[0]).find(([, q]) => q[0] === m.x && q[1] === a._LY(m));
+      if (!line) continue;
+      const [p, q] = line.map(px), L = Math.hypot(q[0] - p[0], q[1] - p[1]), ux = (q[0] - p[0]) / L, uy = (q[1] - p[1]) / L;
+      const marks = d.path.map((s) => { const cx = (s[0][0] + s[1][0] + s[2][0]) / 3 - p[0], cy = (s[0][1] + s[1][1] + s[2][1]) / 3 - p[1];
+        return { d: cx * ux + cy * uy, off: Math.abs(cx * uy - cy * ux), tip: Math.sign((s[0][0] - p[0]) * ux + (s[0][1] - p[1]) * uy - (cx * ux + cy * uy)), x: p[0] + cx, y: p[1] + cy }; });
+      if (marks.every((k) => k.off < 1e-6 && k.d > 0 && k.d < L)) hit = { L, ux, uy, marks };
+    }
+    assert.ok(hit, "every shape on the layer stands on a line the map drew to one of the ways");
+    got.set(a._ways[w - 1].n.id, { ...hit, out: a._ways[w - 1].k > 0 });
+  }
+  return got;
+}
+/** +1 when the shapes of a way moved away from the place between two frames, -1 toward it, 0 when nothing moved, NaN when unclear */
+function ran(p, q) {
+  const s = p.marks.map((k) => { const b = q.marks.reduce((m, o) => (Math.abs(o.d - k.d) < Math.abs(m.d - k.d) ? o : m)); return b.d - k.d; }).filter((d) => Math.abs(d) < 2);
+  const dirs = new Set(s.map((d) => (Math.abs(d) < 1e-6 ? 0 : Math.sign(d))));
+  return dirs.size === 1 ? [...dirs][0] : NaN;
+}
+
+for (const size of SIZES) for (const [slug, role] of [["rubber-guard", "bottom"], ["side-control", "top"], ["mount", "bottom"]])
+  test(`${size.join("x")}, ${slug} ${role}: lights run out on the wire's ways out, in on its ways in, and stand on no other line`, () => {
+    const f = stand((a) => place(a, slug, role), size), want = wire(f.a, slug, role), one = f.at(10), lines = drawn(f, one);
+    for (const k of ["out", "into"]) want[k] = new Set([...want[k]].filter((id) => lines.has(id)));
+    assert.ok(want.out.size && want.into.size, "premise: the wire has ways out and ways in here, and the map draws them");
+    const p = along(f, one), q = along(f, f.at(10.05));
+    assert.deepEqual([...f.a._ways.filter((w) => w.k > 0).map((w) => w.n.id)].sort(), [...want.out].sort(), "the ways out");
+    assert.deepEqual([...f.a._ways.filter((w) => w.k < 0).map((w) => w.n.id)].sort(), [...want.into].sort(), "the ways in");
+    for (const id of new Set([...want.out, ...want.into])) {
+      const s = p.get(id); if (!s) continue;
+      assert.ok(q.has(id), "it is lit on the next frame too");
+      if (s.L > 60) assert.equal(ran(s, q.get(id)), want.out.has(id) ? 1 : -1, `${id}: the lights run ${want.out.has(id) ? "out" : "in"}`);
+    }
+    // every way whose line shows at least 60 px of the canvas is lit
+    const missing = f.a._ways.filter((w) => !p.has(w.n.id)).map((w) => w.n.t);
+    assert.deepEqual(missing, [], "a way drawn on the map with no light on it");
+    assert.ok(f.a.adj[f.n.idx].length > want.out.size + want.into.size, "premise: some lines are neither, and none of those is in the ways");
+  });
+
+/** how far along a way, from the place, the screen goes (or the line ends) */
+const reach = (f, s) => Math.min(s.L, ...[[s.ux, f.a.W / 2], [s.uy, f.a.H / 2]].map(([u, half]) => half / Math.abs(u)));
+const RUBBER = (a) => place(a, "rubber-guard", "bottom"), SIDE = (a) => place(a, "side-control", "top");
+/** arrowheads: on every way, pointing the way it runs, and the same two seconds later */
+function stands(f, now, why) {
+  const p = along(f, f.at(now)), q = along(f, f.at(now + 2));
+  assert.ok(f.a._ways.length && p.size === f.a._ways.length, `${why}: an arrowhead stands on every way (${p.size} of ${f.a._ways.length})`);
+  for (const [id, s] of p) {
+    assert.ok(s.marks.every((m) => m.tip === (s.out ? 1 : -1)), `${why}: ${id} points ${s.out ? "out" : "in"}`);
+    assert.deepEqual(q.get(id).marks, s.marks, `${why}: nothing moves`);
+  }
+  return p;
+}
+/** every way with room for it (its line longer than 60 px; five at least) runs its own way */
+const runs = (f, now) => { const p = along(f, f.at(now)), q = along(f, f.at(now + 0.05)); const far = [...p].filter(([, s]) => s.L > 60); return far.length >= 5 && far.every(([id, s]) => ran(s, q.get(id)) === (s.out ? 1 : -1)); };
+
+for (const [name, pick] of [["Rubber Guard bottom", RUBBER], ["Side Control top", SIDE]]) for (const size of SIZES) {
+  test(`${name}, ${size.join("x")}: 45 s after the last touch arrowheads stand on every way, at once, and a touch sets the lights off again`, () => {
+    const f = stand(pick, size); f.a._touchT = 10;
+    assert.ok(runs(f, 54.9), "44.9 s after the last touch the lights run");
+    stands(f, 55.01, "45 s untouched");
+    f.a._touchT = 60; assert.ok(runs(f, 60), "touched: they run");
+  });
+  test(`${name}, ${size.join("x")}: arrowheads under reduced motion, and in a window that is not in front`, () => {
+    const f = stand(pick, size); f.a._reducedMotion = () => true; stands(f, 10, "reduced motion");
+    f.a._reducedMotion = () => false; assert.ok(runs(f, 12)); f.a._winBlur = true; stands(f, 13, "not in front");
+  });
+}
+test("a page over the place: arrowheads, nothing moves; a page below it: the lights keep to the map above it", () => {
+  const f = stand(SIDE, SIZES[0]); f.a.covers = [{ l: 12, r: 378, t: 90, b: 7000 }]; stands(f, 10, "covered");
+  const foot = f.a.H / 2 + 60; f.a.covers = [{ l: 12, r: 378, t: foot, b: 7000 }];
+  assert.ok(runs(f, 12), "the lights run");
+  for (const [id, s] of along(f, f.at(14))) for (const m of s.marks) assert.ok(m.y <= foot, `${id}: a light under the page's edge`);
+  const button = { l: 240, r: 288, t: 300, b: 348 }, under = (now) => [...along(f, f.at(now)).values()].flatMap((s) => s.marks).filter((m) => m.x > button.l && m.x < button.r && m.y > button.t && m.y < button.b).length;
+  f.a.covers = []; const lights = under(18); f.a._touchT = -99; const heads = under(18); assert.ok(lights > 3 && heads > 0, `premise: without the button lights (${lights}) and arrowheads (${heads}) stand there`);
+  f.a.covers = [button]; assert.equal(under(18), 0, "no arrowhead under a control"); assert.equal(along(f, f.at(18)).size, f.a._ways.length, "its way has one beside it");
+  f.a._touchT = 0; assert.equal(under(18), 0, "no light under a control"); assert.ok(runs(f, 16), "a control that does not stand over the place stops nothing");
+});
+test("while a move travels there is neither light nor arrowhead, and the layer is wiped", () => {
+  const f = stand(RUBBER); assert.ok(runs(f, 10)); f.a.activeMove = { idx: f.a._ways[0].n.idx, col: { r: 1, g: 1, b: 1 } };
+  const d = f.at(11).lights; assert.deepEqual(d.map((x) => x.op), ["clear"]); assert.deepEqual(d[0].box, [0, 0, f.a.W, f.a.H]);
+});
+for (const size of SIZES) {
+  test(`${size.join("x")}: no light and no arrowhead stands on a name`, () => {
+    const f = stand(SIDE, size), on = (now) => { const p = along(f, f.at(now)), B = f.a._lastNameBoxes; assert.ok(B.length >= 2, "premise: names are written"); return [...p.values()].flatMap((s) => s.marks).filter((m) => B.some((b) => m.x > b.l && m.x < b.r && m.y > b.t && m.y < b.b)).length; };
+    for (const now of [10, 11.3, 12.9]) assert.equal(on(now), 0, "lights"); f.a._touchT = -99; assert.equal(on(13), 0, "arrowheads");
+  });
+  test(`${size.join("x")}: a way often taken carries more lights than a rare one`, () => {
+    const f = stand(SIDE, size), p = along(f, f.at(10)), out = f.a._ways.filter((w) => w.k > 0).sort((u, v) => v.r - u.r), dense = (ws) => { const s = ws.map((w) => p.get(w.n.id)); return s.reduce((n, x) => n + x.marks.length, 0) / s.reduce((n, x) => n + reach(f, x), 0); };
+    assert.ok(out[0].r > 0.99 && out[out.length - 1].r < 0.5, "premise: a likely and a rare way");
+    assert.ok(dense(out.slice(0, 5)) > 1.5 * dense(out.slice(-5)), `lights a px: ${dense(out.slice(0, 5)).toFixed(3)} on the five likeliest, ${dense(out.slice(-5)).toFixed(3)} on the five rarest`);
+  });
+  test(`${size.join("x")}: arrowheads spread along their lines, no ring of them`, () => {
+    const f = stand(SIDE, size); f.a._touchT = -99; const at = [...along(f, f.at(10)).values()].map((s) => s.marks[0].d / reach(f, s)).sort((u, v) => u - v);
+    assert.ok(at[Math.floor(at.length * 0.9)] - at[Math.floor(at.length * 0.1)] > 0.4, `a tenth of them stands before ${at[Math.floor(at.length * 0.1)].toFixed(2)} of its stretch and a tenth past ${at[Math.floor(at.length * 0.9)].toFixed(2)}`);
+  });
+  test(`${size.join("x")}: a drag carries the lights with the map, it does not deal them out anew`, () => {
+    const f = stand(SIDE, size), p = along(f, f.at(10)); f.a.cam.cx += 5 * f.a.cam.vw / f.a.W; const q = along(f, f.at(10)); let all = 0, kept = 0;
+    for (const [id, s] of p) for (const m of s.marks) { all++; if (q.get(id).marks.some((o) => Math.abs(o.d - m.d) < 0.01)) kept++; }
+    assert.ok(all > 300 && kept / all > 0.85, `${kept} of ${all} lights kept their place on the line under a drag of 5 px`);
+  });
+}
+test("a lit page fades the lights with the rest of the map", () => {
+  const f = stand(SIDE), strength = (now) => { const s = f.at(now).lights.filter((x) => x.op === "fill").map((x) => +/,([\d.]+)\)$/.exec(x.style.replace(/\s/g, ""))[1]); return Math.max(...s); };
+  const bare = strength(10); assert.ok(bare > 0.7, `premise: the likeliest way's lights are strong (${bare})`);
+  f.a._focusIdxSet = new Set([f.a._ways[3].n.idx]); f.a._fogMix = 1; const faded = strength(11);
+  assert.ok(faded < 0.25 * bare && faded > 0, `with a set lit they are at a fifth (${bare} to ${faded})`);
+});
+test("each picture sets the layer's scale itself, as the map's frame does: a canvas the GPU lost and gave back has none", () => {
+  const f = stand(RUBBER), corners = (now) => f.at(now).lights.filter((x) => x.op === "fill").flatMap((x) => x.path.flat(2)), one = corners(10);
+  f.a.dpr = 2; const two = corners(10);
+  assert.ok(one.length > 100); assert.deepEqual(two.map((v) => +v.toFixed(3)), one.map((v) => +(2 * v).toFixed(3)), "at two pixels a point every corner is twice as far");
+});
+test("gi and no-gi: a way the ruleset hides has no light", () => {
+  const f = stand((a) => { a._giMode = "gi"; a._hydrateGiMode = () => {}; return place(a, "closed-guard", "bottom"); }), ids = () => { f.at(10); return new Set(f.a._ways.map((w) => w.n.id)); };
+  const gi = ids(); f.a._giMode = "nogi"; const no = ids(), gone = [...gi].filter((id) => !no.has(id));
+  assert.ok(gone.length >= 3, `premise: ways only the gi has (${gone.length})`);
+  for (const id of gone) assert.equal(WIRE.nodes.find((n) => n.id === id).cal.avail.nogi, false, `${id} is not in the no-gi game`);
+  for (const id of no) assert.ok(f.a.rsAllows(f.a.nodes.find((n) => n.id === id)), id);
+});
+test("standing on a move: from the place it is played from, in; to the places it leads to, out", () => {
+  const f = stand((a) => a.nodes.find((n) => n.id === "Transitions/Rubber-Guard-Clear-to-Pass")), p = along(f, f.at(10)), out = (id) => p.get(id)?.out;
+  const from = f.a.nodes[f.a.techniqueOrigin(f.n).idx ?? f.a.techniqueOrigin(f.n)].id;
+  assert.equal(out(from), false, `from ${from}: in, though a miss leads back there`);
+  assert.ok([...p.values()].some((s) => s.out), "and a way out");
+});
+test("the loop: at most 30 pictures a second, none where no way leads or once they rest, and one loop however often the map draws", () => {
+  const f = stand(RUBBER), asked = new Map(); let id = 0, wiped = 0;
+  const g = f.a._wayG; Object.defineProperty(g, "clearRect", { value: (x, y, w) => { if (w === f.a.W) wiped++; }, configurable: true });
+  const was = [globalThis.requestAnimationFrame, globalThis.cancelAnimationFrame];
+  globalThis.requestAnimationFrame = (fn) => { asked.set(++id, fn); return id; }; globalThis.cancelAnimationFrame = (i) => asked.delete(i);
+  try {
+    f.a._fr = {}; const t0 = performance.now(), spin = (ms, hz) => { wiped = 0; for (let t = spin.t; t < spin.t + ms; t += 1000 / hz) { const q = [...asked.values()]; asked.clear(); f.a.now = t / 1000; for (const fn of q) fn(t); } spin.t += ms; return wiped; }; spin.t = t0 + 40;
+    f.a._touchT = t0 / 1000;
+    for (let i = 0; i < 5; i++) f.a.draw();
+    assert.equal(asked.size, 1, "five frames of the map, one loop");
+    for (const hz of [60, 120, 144]) { const n = spin(2000, hz); assert.ok(n >= 48 && n <= 61, `${hz} Hz: ${n} pictures in 2 s (60, and the one it may start with)`); }
+    f.a._touchT = -99; spin(100, 60); assert.equal(asked.size, 0, "at rest: no frame asked for");
+    f.a._touchT = spin.t / 1000; f.a.now = spin.t / 1000; f.a.draw(); assert.equal(asked.size, 1, "touched: it runs");
+    f.a.focusIdx = f.a.nodes.find((n) => n.ty === "submissions" && n.role === "defender").idx; f.a.draw();
+    assert.equal(f.a._ways.length, 0, "premise: no way leads out of a catch or into it"); assert.equal(asked.size, 0, "nothing to show: no frame asked for");
+  } finally { [globalThis.requestAnimationFrame, globalThis.cancelAnimationFrame] = was; }
+});

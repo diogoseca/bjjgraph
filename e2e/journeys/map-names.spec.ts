@@ -205,7 +205,9 @@ const audit = (page: Page) => page.evaluate((NO_GAP) => {
   }
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT)
   for (let node: Node | null = walker.currentNode; node; node = walker.nextNode()) {
-    if (node === cv || node === root || node.contains(cv)) continue
+    // (MAPL1, v1.417.0: the lights' own canvas is glass over the map: it refuses every name's box itself, which map-lights.spec.ts
+    // reads off its pixels and tests/map_lights.test.mjs off its shapes)
+    if (node === cv || node === a._wayG?.canvas || node === root || node.contains(cv)) continue
     const el = (node.nodeType === 3 ? node.parentElement : node) as Element
     if (!el || el.compareDocumentPosition(cv) & Node.DOCUMENT_POSITION_FOLLOWING) continue   // before the canvas: under it
     if (node.nodeType === 3) {
