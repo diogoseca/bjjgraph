@@ -37,6 +37,28 @@ const cssPath = process.env.NEURAL_MUTANT_CSS, cssOriginal = cssPath ? readFileS
 // v1.255.1 (the dossier retired): the minifier renamed locals in four rows' functions; noahead-exchange-1440/-390, ask-fit-late
 // and film-none-close-back are retargeted (f -> m), and replay against the served bundle as before.
 const controls = [
+  // MAPL1 (v1.417.0): the lights that show direction, on their own layer over the map. (What needs no browser: the 25 in the header
+  // of tests/map_lights.test.mjs.)
+  ['lights-layer-a-control', 'map-lights.spec.ts', 'the names stand',
+    [['l===this._wayG?.canvas||', '']], 'the place is named'],
+  ['lights-layer-takes-press', 'map-lights.spec.ts', 'the names stand',
+    [['t.style.pointerEvents="none",this.canvas.after(t)', 'this.canvas.after(t)']], 'what a press at the place meets'],
+  ['lights-wake-the-map', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
+    [['(this._wayRaf=requestAnimationFrame(In))', '(this._wayRaf=requestAnimationFrame(P=>{In(P),this.requestFrame("lights")}))']], 'the map falls asleep, lights or not'],
+  ['lights-no-loop', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
+    [['(this._wayRaf=requestAnimationFrame(In))', '0']], 'pictures in 2 s'],
+  ['lights-whole-line', 'map-lights.spec.ts', '390x691 /Positions/Side-Control/Top: within',
+    [['pt*Math.min(1,((_t<0?rs.l:e)-H)/_t,((ut<0?0:et)-B)/ut)-V,', 'pt-V,']], 'ways on which no light was seen to run'],
+  ['lights-too-few', 'map-lights.spec.ts', '390x691 /Positions/Side-Control/Top: within',
+    [['/(2.5+12*', '/(.7+12*']], 'ways on which no light was seen to run'],
+  ['lights-touch-unheard', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
+    [['this._touchT=this.now,this.requestFrame("input")', 'this.requestFrame("input")']], 'a key: they run again'],
+  ['lights-focus-unheard', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
+    [['"focus",s=>{s.target===window&&(this._winBlur=!1,t())}', '"focus",s=>{s.target===window&&(this._winBlur=!1)}']], 'the window in front again: they run'],
+  ['lights-over-names', 'map-lights.spec.ts', 'the names stand',
+    [['&&!Q.some(Be=>Ae>Be.l&&Ae<Be.r&&Me>Be.t&&Me<Be.b)&&', '&&']], 'pixels of a light on a name'],
+  ['lights-while-travelling', 'map-lights.spec.ts', '390x691: while a move travels',
+    [['B===this.focusIdx&&!this.activeMove&&', 'B===this.focusIdx&&']], 'a light or an arrowhead while the move travels'],
   // D10-N1: a genuinely held deck manifest lands while Watch is open. Suppress only that backfill;
   // the new question-presence claim must fail, rather than passing on an already-mounted card.
   // VID1 (v1.283.0): Watch is the theater, so the suppression keys on `_filmTheater` (WAS `_choiceWatch`, a field VID1
