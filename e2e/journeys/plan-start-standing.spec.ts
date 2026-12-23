@@ -71,7 +71,7 @@ const ROW = "[data-plan-start]";
 const pick = (v: string) => `[data-plan-start-pick="${v}"]`;
 const PANEL = '[role="tabpanel"]';
 const NOTE = "Coming soon. Until then, every new technique is picked for rolls that start standing.";
-const WORTH_WHY = "New cards, picked for how much they raise your chance of winning a roll from standing.";
+const WORTH_WHY = "New cards, picked for how much they help you win and how often they come up in rolls.";
 const MORE = "[data-plan-more]";
 
 /** Hold the planner's chunk (gameplan.js) until `release()`: the warm-up lives in it, so nothing is priced while it is held.
@@ -337,7 +337,7 @@ for (const [w, h, touch] of [
         { timeout: 90_000, message: "the priced plan is the session's" }).toBe("ok");
       const lines: string[] = await page.evaluate(() => (window as W).__countLines);
       expect(lines.some((t) => /new, by how often they come up in your rolls/.test(t)), `premise: it opened on the traffic order, said (${JSON.stringify(lines)})`).toBe(true);
-      await expect(page.locator('[data-practice-details] [data-session-section="Practice"]'), "and now says the value").toContainText("new, by how much they raise your win chance");
+      await expect(page.locator('[data-practice-details] [data-session-section="Practice"]'), "and now says the value").toContainText("new, what helps you win and comes up most");
       const r = await page.evaluate(() => { const a = (window as W).__neural, p = a._session.plan; return { first: p.visits[0] && p.visits[0].seat, start: p.value.start }; });
       expect(r, "its first place is standing, from standing").toEqual({ first: expect.stringMatching(/^Standing Position\|(Top|Bottom)$/), start: "standing-position" });
       await expect(page.locator("[data-master-start]"), "the page's button names it").toContainText("Standing Position");

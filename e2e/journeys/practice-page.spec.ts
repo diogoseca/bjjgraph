@@ -682,7 +682,7 @@ test("P1-F: one owed card, one stripe and an unplanned visit read as plain count
     // to forgetting them")
     await expect(count).toHaveText(p.n + (p.n === 1 ? " position: " : " positions: ") + (p.due ? p.due + (p.due === 1 ? " card" : " cards") + " to review \u00b7 " : "") +
       // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
-      (p.fresh ? p.fresh + (p.byValue ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls") : "new cards come when nothing is due"));
+      (p.fresh ? p.fresh + (p.byValue ? " new, what helps you win and comes up most" : " new, by how often they come up in your rolls") : "new cards come when nothing is due"));
   } finally { release(); }
 });
 

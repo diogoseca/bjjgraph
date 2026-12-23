@@ -105,7 +105,7 @@ async function worthLine(page: any, plan: any) {
     // ANKI1: new cards only when nothing is due, and a day of reviews says so; until then "N new, by how often they come up in
     // your rolls and how close you are to forgetting them"
     // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
-    (plan.newCards ? plan.newCards + (plan.byValue ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls") : "new cards come when nothing is due")));
+    (plan.newCards ? plan.newCards + (plan.byValue ? " new, what helps you win and comes up most" : " new, by how often they come up in your rolls") : "new cards come when nothing is due")));
 }
 // answer every card the session holds, through its own controls: Reveal, then Got it (or Review again for the first, when
 // `again`), the deck's next card, and the queue's own walk to the next unfinished row (`_sessionGraded`, 520 ms). ONE action
@@ -206,8 +206,8 @@ test("dashboard and opened plan share counts, target overrun and keyboard-access
   // value order. Mutant W2 (the words back): red here and in tests/plan_blend.test.mjs
   // v1.402.0 (the reader's M1): the clause says the rule, "first what most improves a roll from standing, the way you play: more
   // wins, fewer losses"; until then "the ones that most raise your chance of winning a roll from standing first", false at a win +1
-  // and a loss -1
-  await expect(reasons, "no loss weight named; the rule said as it is").toContainText("first what most improves a roll from standing, the way you play: more wins, fewer losses; a card due");
+  // and a loss -1. v1.421.0 (the deeper plan): how often it comes up counts too, and what the player has met goes first
+  await expect(reasons, "no loss weight named; the rule said as it is").toContainText("first what helps you win and comes up most, and of two close ones the one you have met; a card due");
   // v1.248.0: the owner's plain copy (item 9) ends on what the ranking is NOT. A compaction once cut it
   // while the sentence above was the only pin, so the caveat carries its own. Mutant: drop that sentence.
   await expect(reasons, "the ranking's own caveat stays").toContainText("that is not a measure of real grappling");
@@ -519,8 +519,8 @@ test("D1, PLAN2: a new player with no comparison still gets a plan, its new rows
     { timeout: 90_000, message: "the value is priced for a player with no answer" }).toBe("ok");
   await openPractice(page, isMobile);
   await inDetails(page, async () => {
-    await expect(page.locator('[data-session-section="Practice"]'), "the count line of a plan by value").toContainText("new, by how much they raise your win chance");
-    await expect(page.locator('[data-gameplan-summary]')).toContainText("new ones by how much they raise your chance of winning from standing");
+    await expect(page.locator('[data-session-section="Practice"]'), "the count line of a plan by value").toContainText("new, what helps you win and comes up most");
+    await expect(page.locator('[data-gameplan-summary]')).toContainText("new ones by how much they help you win and how often they come up");
     // item 9's caveat on the path every first session takes, in the plan's own words: the game is not the mat
     await expect(page.locator('[data-gameplan-summary]'), "the game caveat stays").toContainText("that is not a measure of real grappling");
   });
@@ -542,7 +542,7 @@ test("D1, PLAN2: a new player with no comparison still gets a plan, its new rows
   // dev's D1 read it from the page because the weak spots' first deck had a row. A returning player's plan is the same since
   // v1.340.0
   expect(await page.evaluate(() => (window as any).__neural._session.plan.fresh[0].reason), "one plain sentence: why it is here")
-    .toBe("New cards, picked for how much they raise your chance of winning a roll from standing.");
+    .toBe("New cards, picked for how much they help you win and how often they come up in rolls.");
 });
 
 // P1 deliberately replaces the old completion gate: more work belongs to the same visit.

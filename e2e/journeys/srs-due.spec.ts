@@ -389,7 +389,7 @@ test("the maintenance surfaces: every due figure is the CARD count, and the sess
     // ANKI1: new cards only when nothing is due (until then "N new, by how often they come up in your rolls and how close you
     // are to forgetting them")
     // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
-    (plan.newCards ? plan.newCards + (plan.byValue ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls") : "new cards come when nothing is due"));
+    (plan.newCards ? plan.newCards + (plan.byValue ? " new, what helps you win and comes up most" : " new, by how often they come up in your rolls") : "new cards come when nothing is due"));
   await expect(page.locator("[data-plan-goal-progress]"), "the session heading counts cards too").toContainText("Reviewed 0/");
 
   // (the Challenges band printed today's count here while something was owed, as the Practice row does; it left the drawer
