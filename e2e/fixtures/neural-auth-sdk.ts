@@ -117,13 +117,14 @@ export async function beforeNeuralAuthNavigate(page: Page) {
   await page.route(/\/app\/game-values\.js(?:\?|$)/, route => route.abort('failed'))
 }
 
-export async function waitNeuralAuthOwner(page: Page, id: string | null) {
-  await expect.poll(() => page.evaluate(() => {
+/** `decksHeld`: the boot holds the deck manifest back on purpose, so "ready" is everything but it */
+export async function waitNeuralAuthOwner(page: Page, id: string | null, { decksHeld = false } = {}) {
+  await expect.poll(() => page.evaluate((held) => {
     const a = (window as any).__neural, auth = (window as any).__bjjAuth
     return { version: auth?.neuralSyncVersion, owner: a?._progressOwner?.id || null,
-      kind: a?._progressOwner?.kind, ready: !!a?._progressLoaded && !!a?.nodes?.length && !!a?.flashcards?.decks && !!a?.curriculum,
+      kind: a?._progressOwner?.kind, ready: !!a?._progressLoaded && !!a?.nodes?.length && (held || !!a?.flashcards?.decks) && !!a?.curriculum,
       current: !!a?._progressCurrent?.(), subscribed: !!a?._authSubscribed, user: a?._authUserId || null }
-  }), { timeout: 30_000 }).toEqual({ version: 2, owner: id, kind: id ? 'account' : 'guest', ready: true, current: true, subscribed: true, user: id })
+  }, decksHeld), { timeout: 30_000 }).toEqual({ version: 2, owner: id, kind: id ? 'account' : 'guest', ready: true, current: true, subscribed: true, user: id })
   await expect(page.locator('#neural-progress-recovery')).toHaveCount(0)
 }
 
