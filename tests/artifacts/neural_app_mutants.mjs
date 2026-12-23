@@ -564,6 +564,14 @@ const controls = [
   ['foot-gi-repaint', 'sidebar-foot.spec.ts', 'the flip, made in Settings over the open drawer',
     [['this._refreshHistoryRows(),this._paintKnown();let s=this.explorerListRef', 'this._refreshHistoryRows();let s=this.explorerListRef']],
     "the card counts no-gi"],
+  // CONTACT ON THE LAST LINE (v1.420.0): the word is there; the word GitHub back before the star leaves 3.5 px between two targets at 390
+  // once a count stands there; and 6 px either side at 360 makes them meet
+  ['last-contact', 'sidebar-foot.spec.ts', 'the checklist, guest, 390x631 by touch',
+    [['<button type="button" data-last="contact">Contact</button>', '']], 'data-last="contact"'],
+  ['last-word-github', 'sidebar-foot.spec.ts', "the last line's targets, 390x631.*guest",
+    [['<span data-gh-label="1">', 'GitHub <span data-gh-label="1">']], 'all nine points of its target are its own'],
+  ['last-side-360', 'sidebar-foot.spec.ts', "the last line's targets, 360x640.*guest", [], 'all nine points of its target are its own',
+    [['.ng-last>:after{inset:0 -3px -12px}', '.ng-last>:after{inset:0 -6px -12px}']]],
   // the orchestrator's ruling on the last line's air: the line flush under the row again (the design's first cut), so it takes the
   // guest's Log in / Save's bottom 7.5 px; red at whichever target loses those points first (the line's words or the link)
   // (v1.418.0: a guest's link has the last line under it only with Master the game open, so the claim is read there)

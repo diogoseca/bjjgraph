@@ -6827,7 +6827,7 @@ class Component extends DCLogic {
     this.openModal();
     ta.focus();
   }
-  /** GitHub star chip, the last item of the sidebar's last line ("GitHub ★ N"; SIDE2, v1.409.0, the owner's ruling 1: the live
+  /** GitHub star chip, the last item of the sidebar's last line ("★ N", its tooltip and name GitHub since Contact came, v1.420.0; SIDE2, v1.409.0, the owner's ruling 1: the live
    *  count stays): lazy (asked for when the sidebar opens, `setDeckOpen`), day-cached, asked for ONCE per page (SIDE-R2 M5:
    *  re-asking on every open re-fetched after every miss), and NEVER throwing — the harness aborts non-localhost fetches and at
    *  least one spec collects pageerror. NO REQUEST BEFORE THE PERSON'S FIRST PRESS ON THE PAGE (the rule production holds): boot
@@ -6836,7 +6836,7 @@ class Component extends DCLogic {
    *  control; never a pan, a scroll, a scroll key or a lone modifier). NOT `navigator.userActivation`: Chromium carries it over a
    *  same-origin navigation, so a page reached by a press asked at boot (footer-feedback.spec.ts went red on it). The listeners
    *  are added before boot's first await, so a press made before the data (EARLY1) is seen too. A stored count paints at once
-   *  (storage is no request). Until a count lands, or when none does, the link reads "GitHub ★" (its
+   *  (storage is no request). Until a count lands, or when none does, the link reads "★" (its
    *  label's own "★"); with one, its name says it too. footer-feedback.spec.ts counts the requests (mutants first-press,
    *  first-press-ask, first-press-shut, press-trusted, press-click, press-drag). */
   _refreshGhChip() {
@@ -10023,7 +10023,7 @@ class Component extends DCLogic {
   // menu (v1.94.0 to v1.408.x: Mastered, Moves known, Settings, Feedback, sign in or out, Terms · Privacy · GitHub) is GONE, and
   // nothing it held is lost: the cog opens Settings on General, the badge opens Settings on Account (who you are, sign in or out,
   // Mastered with its list, Moves known: settings-ui.src.js), and the last line under the card holds Feedback, Terms, Privacy and
-  // GitHub ★ N. The card itself says what you know ("N mastered · N moves", `_paintKnown`). The event
+  // GitHub ★ N (Contact came in v1.420.0). The card itself says what you know ("N mastered · N moves", `_paintKnown`). The event
   // `neural_account_menu_opened` ended with the menu; `neural_settings_opened` carries the group (`tab`).
   // The capability checklist, one claim a row, is e2e/journeys/sidebar-foot.spec.ts (account-menu.spec.ts until then).
   _footPress(e, tab) { this._modalBack = e.detail ? null : e.currentTarget; if (this.openSettings(tab, tab ? "account" : "cog") === false) this._modalBack = null; }   // an opening refused keeps no opener for a later, unrelated close (the reader of PR #554)

@@ -3844,10 +3844,11 @@
    "id": "contact-box",
    "area": "Legal",
    "name": "Contact box over the app",
-   "reach": "Open /contact with JS",
+   "reach": "Open /contact with JS, or the sidebar's last line -> Contact",
    "needs": "JS on, app working",
    "drawnBy": "neural/src/app.src.jsx openLegal('contact') (reads the page's own article)",
    "openers": [
+    "[data-last=\"contact\"]",
     "URL /contact"
    ],
    "route": "visible",

@@ -243,7 +243,7 @@ for (const vp of VIEWPORTS) {
       const j = journey(page)
       await j.boot("/"); await j.land("Mount Top")
       const beats0 = (await j.beats()).length
-      for (const [sel, kind] of [['[data-last="privacy"]', "privacy"], ['[data-last="terms"]', "terms"]]) {
+      for (const [sel, kind] of [['[data-last="privacy"]', "privacy"], ['[data-last="terms"]', "terms"], ['[data-last="contact"]', "contact"]]) {
         await j.openFoot()
         const before = await roll(page)
         expect(before.pos, "premise: a roll is standing somewhere").not.toBeNull()
