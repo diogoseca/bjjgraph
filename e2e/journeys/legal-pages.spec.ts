@@ -100,15 +100,24 @@ async function drawn(page: Page, phrase: string, scope: string) {
   }, [phrase, scope] as const)
 }
 
-/** A control on screen, owning its measured centre (the point a finger or the mouse lands on). */
+/** A control on screen, owning its measured centre (the point a finger or the mouse lands on). A link in running text can wrap, and
+ *  the centre of its bounding box is then BETWEEN its pieces, on the text around it (Contact's "Privacy Policy" at 390 wide in the
+ *  runner's fallback font; one piece in the site's own font): so every piece must own its own centre, and the point returned is the
+ *  widest piece's. A control in one piece is measured as before. */
 async function owns(page: Page, sel: string) {
   return page.evaluate((sel) => {
     const el = [...document.querySelectorAll(sel)].find((e) => e.getClientRects().length) as HTMLElement | undefined
     if (!el) return { why: "no " + sel, x: 0, y: 0 }
-    const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
-    if (r.top < 0 || r.bottom > innerHeight || r.left < 0 || r.right > innerWidth) return { why: "off screen " + JSON.stringify(r), x, y }
-    const hit = document.elementFromPoint(x, y)
-    return { why: hit && (hit === el || el.contains(hit)) ? "" : `elementFromPoint is <${hit?.tagName.toLowerCase()} class="${hit?.className}">`, x, y }
+    const pieces = [...el.getClientRects()].filter((r) => r.width > 0 && r.height > 0).sort((a, b) => b.width - a.width)
+      .map((r) => ({ r, x: r.left + r.width / 2, y: r.top + r.height / 2 }))
+    if (!pieces.length) return { why: "no size " + sel, x: 0, y: 0 }
+    const { x, y } = pieces[0]
+    for (const { r, x: px, y: py } of pieces) {
+      if (r.top < 0 || r.bottom > innerHeight || r.left < 0 || r.right > innerWidth) return { why: "off screen " + JSON.stringify(r), x, y }
+      const hit = document.elementFromPoint(px, py)
+      if (!hit || !(hit === el || el.contains(hit))) return { why: `elementFromPoint is <${hit?.tagName.toLowerCase()} class="${hit?.className}">`, x, y }
+    }
+    return { why: "", x, y }
   }, sel)
 }
 async function press(page: Page, j: Journey, sel: string, touch: boolean, what: string) {
