@@ -29129,4 +29129,4 @@ Four parts. Nothing about what is graded, when, or how often moves, and no store
 
 **Payload.** All of it together: first download +224 B gzip, to 400,893 of 404,000.
 
-**Tests.** `list-door.spec.ts` 5 (reversed: v1.418.1 claimed that the log-in keeps nothing), 8 to 13; `tests/list_door.test.mjs` 6, 7 and 4b with 17 mutants; twelve new rows in `neural_app_mutants.mjs`, and three older ones aimed at the lines as they are now.
+**Tests.** `list-door.spec.ts` 5 (reversed: v1.418.1 claimed that the log-in keeps nothing), 8 to 13; `tests/list_door.test.mjs` 6, 7 and 4b with 16 mutants; twelve new rows in `neural_app_mutants.mjs`, and three older ones aimed at the lines as they are now.

@@ -229,7 +229,7 @@ test("5. the guest's foot is a definite guest's, Master the game shut; an accoun
   assert.deepEqual(foot(GUEST, { ...some, _progressLocalOnly: true }), [false, null, "", false, false], "an account played offline");
 }));
 
-// MUTANTS (app.src.jsx, in a scratch copy; 40 of 40 red, each at its own test and nowhere else; the clean file green before and after):
+// MUTANTS (app.src.jsx, in a scratch copy; 30 of 30 red, and the 16 marked v1.418.2, each at its own test and nowhere else; the clean file green before and after):
 //   1  _listDoor without: the lists · __SUPABASE_URL · _progressLocalOnly · ngAuthIsGuest · the user (five)
 //   2  openAuth keeps the last technique · the note leaves it out
 //   3  _signinCompleted reopens in any tab · a later load on any page · any tab at the front door · only at the front door
@@ -239,7 +239,7 @@ test("5. the guest's foot is a definite guest's, Master the game shut; an accoun
 //      account holding it · never when it was once dismissed · not with a menu open · asks the record alone, not the list
 //   7  (v1.418.2, 2 of 2) a refused class stays in the note · any class's note is forgotten
 //   4b the refresh shuts it too · any caller leaves it · with the drawer moving · with its star gone · with no star · the hook not a refresh
-//      (v1.418.2, 8 of 8) a star built again is not looked for · on any surface · though not drawn · is not told its menu is open · the
+//      (v1.418.2, 7 of 7) a star built again is not looked for · on any surface · though not drawn · is not told its menu is open · the
 //      menu is not moved to it · a class's Save is not looked for · any class's Save is taken
 //   5  _paintBadgeCta: a guest under the practice card · an account being verified · an account · the error not said · "Kept…" to a
 //      new guest · the link "Save" beside the button
