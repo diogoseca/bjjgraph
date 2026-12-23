@@ -29056,6 +29056,10 @@ Found by pressing today's app. Nothing about what is graded, when, or how often 
 
 **Payload.** Clean served app folders, same machine. First download 398,811 → 399,164 B gzip (+353: G0 to G4 about 232, G6 1, the reader's three 120; gate 400,000), 1,521,699 → 1,522,857 B raw; later downloads 599,359 → 599,583 B raw (gate 599,944). No ceiling, baseline or policy figure moves.
 
+## v1.416.4 — The full browser suite runs in five parts (FIVE SHARDS; the orchestrator's brief, 23 Dec 2026)
+
+Part 3 of 4 took 44 of its 45 minutes on dev's last two green runs, so any slow download cancelled it: `e2e-full.yml` splits the same 2,795 tests into five parts under the same limit, each test in exactly one part (the lists compared by title). The 22 MB of font packages that Ubuntu's mirror served at 25 kB/s, up to 15 minutes of a part, are kept in the cache that already holds the browser.
+
 ## v1.418.0 — A guest's foot of the sidebar offers the account, lists are kept in a free one, and the app no longer talks to the edge's hold (GUEST-PANEL; the orchestrator's brief, 23 Dec 2026, on the owner's decisions)
 
 Four parts. Nothing about what is graded, when, or how often moves, and no stored key is read differently, renamed or deleted.
