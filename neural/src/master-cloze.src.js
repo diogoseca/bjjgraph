@@ -178,7 +178,7 @@ export function ngClozeLeadsOf(app, opt, s) {
 function ngClozeBuild(app, s, seat) {
   const asks = ngClozeAsks(app, s, seat);
   if (!asks.length) return null;
-  const game = app._ratingGame(app._giMode === "nogi" ? "nogi" : "gi"), ms = (app._practiceSeatsAt && app._practiceSeatsAt.mseats) || {};
+  const game = app._ratingGame(app._giMode === "nogi" ? "nogi" : "gi"), ms = app._practiceSeatsAt?.mseats || {};
   const day = app._epochDay(), hide = new Set(asks.map((m) => m.id)), rows = [];
   for (const [st, hand] of (game && game.seats) || []) {
     if (ms[st] !== seat) continue;
