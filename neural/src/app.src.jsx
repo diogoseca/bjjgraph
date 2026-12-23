@@ -4208,7 +4208,7 @@ class Component extends DCLogic {
     return b;
   }
 
-  buildDrillPanel(posIdx, deckKeyOverride, first) {
+  buildDrillPanel(posIdx, deckKeyOverride, first, refresh) {
     // A ROLL'S FIRST LANDING UNDER A SESSION THE PLAYER HAS OPEN keeps the session (the roll's own start already ended any
     // session it was to end: `_sessionShown`) AND LEAVES THE PAGE AS A SESSION OPENED AFTER THE LANDING FINDS IT
     // (REFSEARCH-R1; the reader of #436, finding 1: the first build returned here at once, so the position's key stayed
@@ -4266,7 +4266,7 @@ class Component extends DCLogic {
     }
     this._lastHomeRollLen = this.rollLog ? this.rollLog.length : 0;
     this.deckReady = true;
-    this.applyDeckVisibility(); // hidden by default; tab invites the user to open it
+    this.applyDeckVisibility(false, refresh); // hidden by default; tab invites the user to open it
   }
 
   // The ONLY way the pane opens or closes is a user action routed through here (or through the
@@ -4284,11 +4284,16 @@ class Component extends DCLogic {
     if (!open && this._session && this._session.cz) this._czSync();   // L2: the map as it is today
     this.lastInteract = this.now;
   }
-  applyDeckVisibility(keepLit) {
-    // an anchored chooser cannot outlive the surface it hangs off (v1.99.5)
-    if (this._pickEl) this.closeListPicker();
+  applyDeckVisibility(keepLit, refresh) {
     const open = this.deckReady && this.deckOpen;
     const wasShown = this.deckShown;
+    // an anchored chooser cannot outlive the surface it hangs off (v1.99.5)...
+    // ...AND A PAYLOAD THAT LANDS IS NOT THE END OF ONE (v1.418.0): `refresh` is `onFlashcardsReady`'s rebuild of the panel for the
+    // state already on screen. It shut the menu given back after a sign-in (`_listBack`), which opens in the second the deck
+    // manifest arrives: 15 of 33 returns lost it. So a refresh leaves a menu up while the drawer stays as it was and the menu's
+    // star is still on the page (a menu with no star has none to lose). Every other caller shuts it as before: a landing, a catch
+    // and a round's end change what is under it. list-door.spec.ts 6, tests/list_door.test.mjs 4b.
+    if (this._pickEl && !(refresh && !open === !wasShown && (this._pickAnchor?.isConnected ?? true))) this.closeListPicker();
     this.deckShown = open;
     if (open !== wasShown) this._seatReplayBar();   // a film's bar stands in the drawer where it cannot stand whole beside it, on the map otherwise (FOLLOW1; FOLLOW2-R1)
     if (!open) this._searchAsked = false;   // the search row's "asked for" ends with the panel (`_syncExploreTools`)
@@ -5751,7 +5756,7 @@ class Component extends DCLogic {
       // — the monolith landing — that was harmless. Now a deck chunk landing calls it, and
       // without this guard an arriving chunk wiped the very deck the user had just opened:
       // the card stayed on screen but `deck` went null, so grading and keyboard nav went dead.
-      if (this.currentPos != null && this.currentPos >= 0 && !this._paneStudyActive()) this.buildDrillPanel(this.currentPos);
+      if (this.currentPos != null && this.currentPos >= 0 && !this._paneStudyActive()) this.buildDrillPanel(this.currentPos, undefined, undefined, true);
       if (this.deckShown && this._viewMode === "history" && this._drillView === "home" && !this._paneStudyActive()) this.renderDrillHome();
       this.refreshOptionOdds();
       this._landBackfill(); // the state on screen right now gets the question it was owed
@@ -13201,7 +13206,7 @@ class Component extends DCLogic {
    */
   _placeListPicker(el, anchor) {
     const vw = window.innerWidth, vh = window.innerHeight;
-    let r = anchor ? anchor.getBoundingClientRect() : { left: vw / 2, right: vw / 2, top: vh / 2, bottom: vh / 2 };
+    let r = anchor ? anchor.getBoundingClientRect() : { left: vw / 2, right: vw / 2, top: vh / 2, bottom: vh / 2, width: 0 };   // (`width`: without it `left` is no number and the menu stands at the edge)
     const w = Math.min(272, vw - 16);
     el.style.width = w + "px";
     const h = el.offsetHeight || 220;
@@ -13253,6 +13258,9 @@ class Component extends DCLogic {
    * WHO NEVER MEETS IT, the complete set: a device that holds one list (it goes on as before, every list, unasked); an account, or
    * one played offline; a sign-in still being verified (`ngAuthIsGuest`), whose lists are not in yet; and a build with no accounts
    * (no `__SUPABASE_URL`: a self-hosted copy, a keyless test build), where a door would open on nothing.
+   * AN EMPTY LIST HOLDS A DEVICE ONLY UNTIL A RELOAD (accepted, 23 Dec 2026): every load drops a list with nothing in it, or whose
+   * items are damaged (`ngListsNormalize`, long before the door), so a device whose only list is empty may be asked after one. It
+   * loses no technique: there was none in it.
    * NOTHING READS LESS: a class they were sent is shown, lit and drilled as before; only keeping it asks.
    * NOTHING SAVED IS LOST: the door takes no write path away from what is stored, and a guest's practice, and any list, joins the
    * account at its first pull (`_joinGuestPractice`). e2e/journeys/list-door.spec.ts, tests/list_door.test.mjs.
@@ -13261,13 +13269,13 @@ class Component extends DCLogic {
   /**
    * SIGNED IN FROM THE DOOR: the menu opens again for the same technique, on the star it hangs from. It waits for the graph and the
    * account's first pull (its own lists are then in the menu), 10 s at most, and then up to 3 s for a star of that technique on
-   * screen; with none (the star was a row of a drawer now shut) it opens in the middle, and names the technique in full. `id`
+   * screen (by its SITE, as the note has it: half the seats' stars carry the partner's own id, `Closed-Guard/Bottom`); with none (the star was a row of a drawer now shut) it opens in the middle, and names the technique in full. `id`
    * comes from localStorage: only an id the graph knows opens anything. A menu the player opened meanwhile is left alone.
    */
   _listBack(id, n = 40) {
     if (this.__ngDestroyed || this._pickEl) return;
     const on = this._idIndex && this._pulled;
-    const at = on && [...document.querySelectorAll("[data-list-add]")].find((b) => b.getAttribute("data-list-add") === id && b.getClientRects().length);
+    const at = on && [...document.querySelectorAll("[data-list-add]")].find((b) => this.siteIdOf(b.getAttribute("data-list-add")) === id && b.getClientRects().length);
     if (!at && n > 0) { setTimeout(() => this._listBack(id, (on ? Math.min(n, 12) : n) - 1), 250); return; }
     if (this._idIndex?.has(id)) this.openListPicker(id, "signin", at || null);
   }

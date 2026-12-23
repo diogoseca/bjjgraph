@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { barTakes, journey } from "../dsl"
+import { barTakes, journey, type PayloadRule } from "../dsl"
 import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk"
 
 /**
@@ -17,7 +17,10 @@ import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-au
  *   4. a device that already holds a list never meets it: the star and the + do what they did, unasked, and the list, its
  *      technique and the practice are all in the account after a sign-in;
  *   5. a class received over a link is shown, whole, to a guest; Save meets the door; "Not now" leaves the class where it is; and
- *      after a log-in from that door the class is still there and Save keeps it, in the account.
+ *      after a log-in from that door the class is still there and Save keeps it, in the account;
+ *   6. the menu given back after a sign-in STAYS when the decks land under it (the reader of #587, fault 1: the panel's rebuild shut
+ *      it in 15 of 33 returns), and hangs from the map's star, which on half the seats carries the seat's own id (fault 2);
+ *   7. with no star of the technique on screen it opens in the middle.
  * WHO MEETS IT (a build with no accounts, an account played offline, a sign-in being verified) and which tab the menu opens in are
  * rules, in tests/list_door.test.mjs.
  *
@@ -37,7 +40,7 @@ const VIEWS = [{ name: "390x631 touch", viewport: { width: 390, height: 631 }, t
 const DAY = 20402
 /** a guest who has practised: one deck recalled, no list */
 const PRACTISED = { v: 2, rec: { "Mount|Top": 3 }, prep: { "Mount|Top": 3 } }
-const LINE = "Lists are kept in a free account."
+const LINE = "Lists are kept in a free account.", MANIFEST = "flashcards/_index.json"
 
 async function service(page: Page) {
   await installNeuralAuthSDK(page)
@@ -71,11 +74,11 @@ async function service(page: Page) {
   })
   await page.route(/\/app\/game-values\.js(?:\?|$)/, (r) => r.abort("failed"))
 }
-async function guest(page: Page, path = "/", blob: W = PRACTISED) {
+async function guest(page: Page, path = "/", blob: W = PRACTISED, payloads?: Record<string, PayloadRule>) {
   await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
   const j = journey(page)
-  await j.boot(path, { initialState: blob, beforeNavigate: service })
-  await waitNeuralAuthOwner(page, null)
+  await j.boot(path, { initialState: blob, beforeNavigate: service, payloads })
+  await waitNeuralAuthOwner(page, null, { decksHeld: !!payloads })
   return j
 }
 /** a press where a player presses: the first match on the screen that answers at its own centre */
@@ -138,7 +141,7 @@ async function notNow(page: Page, touch: boolean) {
   await press(page, "[data-list-door] button:not(.ng-join)", "Not now", touch)
   await expect(page.locator("[data-list-picker]"), "Not now shuts the door").toHaveCount(0)
 }
-async function logInFromDoor(page: Page, touch: boolean) {
+async function logInFromDoor(page: Page, touch: boolean, decksHeld = false) {
   await press(page, "[data-list-door] .ng-join", "Create a free account", touch)
   await expect(page.locator(".ng-modal"), "the sign-in there is").toContainText("Create your account")
   await press(page, ".ng-modal .sw", "Log in instead", touch)
@@ -148,6 +151,14 @@ async function logInFromDoor(page: Page, touch: boolean) {
   await page.keyboard.press("Tab")
   await page.evaluate(() => [...document.querySelectorAll(".ng-modal button")].find((b) => b.textContent === "Log in")!.setAttribute("data-spec-login", ""))
   await press(page, "[data-spec-login]", "Log in", touch)
+  await waitNeuralAuthOwner(page, A, { decksHeld })
+}
+/** the door's button, then Google: the page is left, and loaded again signed in */
+async function throughGoogle(page: Page, touch: boolean) {
+  await press(page, "[data-list-door] .ng-join", "Create a free account", touch)
+  await page.evaluate(() => { (window as W).__beforeGoogle = 1; [...document.querySelectorAll(".ng-modal button")].find((b) => /Continue with Google/.test(b.textContent || ""))!.setAttribute("data-spec-google", "") })
+  await press(page, "[data-spec-google]", "Continue with Google", touch)
+  await page.waitForFunction(() => !(window as W).__beforeGoogle && !!(window as W).__neural, undefined, { timeout: 60_000 })
   await waitNeuralAuthOwner(page, A)
 }
 /** the menu itself, for this technique, with no door in it */
@@ -219,11 +230,7 @@ for (const v of VIEWS) test.describe(v.name, () => {
     const star = await aStar(page, v.touch)
     await press(page, star.sel, "the technique's star", v.touch)
     await doorUp(page, "the star")
-    await press(page, "[data-list-door] .ng-join", "Create a free account", v.touch)
-    await page.evaluate(() => { (window as W).__beforeGoogle = 1; [...document.querySelectorAll(".ng-modal button")].find((b) => /Continue with Google/.test(b.textContent || ""))!.setAttribute("data-spec-google", "") })
-    await press(page, "[data-spec-google]", "Continue with Google", v.touch)
-    await page.waitForFunction(() => !(window as W).__beforeGoogle && !!(window as W).__neural, undefined, { timeout: 60_000 })
-    await waitNeuralAuthOwner(page, A)
+    await throughGoogle(page, v.touch)
     await expect(page.locator(READY), "the page the player left from is open again").toHaveAttribute("data-reader-path", path, { timeout: 30_000 })
     await menuFor(page, star.id, "back from Google")
     expect(await page.evaluate(() => localStorage.getItem("bjj-neural-signin-intent")), "the note is spent").toBeNull()
@@ -286,6 +293,47 @@ for (const v of VIEWS) test.describe(v.name, () => {
     await expect.poll(async () => (await lists(page)).map((l: W) => [...l.items].sort()), { message: "kept" }).toEqual([[...want].sort()])
     await expect.poll(async () => (await cloud(page))?.lists.map((l: W) => [...l.items].sort()), { message: "in the account's cloud", timeout: 20_000 }).toEqual([[...want].sort()])
   })
+
+  // The deck manifest is HELD until the menu is back, then let go: which of the two comes first is this test's to say, not the machine's.
+  // A star on the map is there after the sign-in too; the drawer is shut by it, so a technique starred there has none, and its menu none.
+  for (const from of ["the map", "the drawer"]) test(`6. the decks land after the menu is back: it stays, asked from ${from} (${v.name})`, async ({ page }) => {
+    const site = "Positions/Closed-Guard", path = "/Positions/Closed-Guard/Bottom", seat = `[data-seat-star][data-list-add="${site}/Bottom"]`
+    const j = await guest(page, path, PRACTISED, { [MANIFEST]: { never: true } })
+    await expect(page.locator(READY), "premise: the guest is on the position's page").toHaveAttribute("data-reader-path", path)
+    /** frames, which this harness draws only when asked, until `there` */
+    const drawn = async (there: () => Promise<boolean>) => { for (let i = 0; i < 60 && !(await there()); i++) { await j.advance(250); await page.evaluate(() => document.body.getBoundingClientRect().top); await page.waitForTimeout(50) } }
+    await drawn(async () => await page.locator(seat).count() > 0)
+    const star = from === "the map" ? { id: site, sel: seat } : await aStar(page, v.touch)
+    await press(page, star.sel, `the star, on ${from}`, v.touch)
+    await doorUp(page, "the star")
+    await logInFromDoor(page, v.touch, true)
+    await drawn(async () => await page.locator("[data-list-picker]").count() > 0)
+    await menuFor(page, star.id, "signed in")
+    expect(await page.evaluate(() => (window as W).__neural._pickAnchor?.getAttribute("data-list-add") ?? null), "it hangs from the star on the map, under the seat's own id; with none, from nothing").toBe(from === "the map" ? `${site}/Bottom` : null)
+    await page.evaluate(() => { const a = (window as W).__neural, w = window as W; w.__menu = a._pickEl; w.__rebuilt = 0
+      const b = a.buildDrillPanel; a.buildDrillPanel = function (...x: W[]) { const r = b.apply(this, x); w.__rebuilt++; return r } })
+    expect(await page.evaluate(() => !!(window as W).__neural.flashcards?.decks), "premise: the decks are not in yet").toBe(false)
+    j.releasePayload(MANIFEST)
+    await expect.poll(() => page.evaluate(() => (window as W).__rebuilt), { message: "premise: the decks landed, and the panel was built again under the menu" }).toBeGreaterThan(0)
+    await page.waitForTimeout(400)
+    expect(await page.evaluate(() => { const w = window as W; return w.__menu.isConnected && w.__neural._pickEl === w.__menu }), "the same menu is still there").toBe(true)
+    await press(page, "[data-list-pick-create]", "Create", v.touch)
+    await expect.poll(() => lists(page), { message: "and it files what was starred" }).toEqual([{ name: expect.stringMatching(/^Class · /), items: [star.id] }])
+  })
+
+  test(`7. back from Google at the front door, no star of the technique on screen: the menu opens in the middle (${v.name})`, async ({ page }) => {
+    journey(page).allowNavigation(/^http:\/\/localhost:\d+\/(\?code=synthetic-code)?$/, "Google's round trip")
+    await guest(page)
+    const star = await aStar(page, v.touch)
+    await press(page, star.sel, "the technique's star", v.touch)
+    await doorUp(page, "the star")
+    await throughGoogle(page, v.touch)
+    await menuFor(page, star.id, "back from Google")
+    const at = await page.evaluate((id) => { const a = (window as W).__neural, r = a._pickEl.getBoundingClientRect()
+      return { stars: [...document.querySelectorAll("[data-list-add]")].filter((b) => a.siteIdOf(b.getAttribute("data-list-add")) === id && b.getClientRects().length).length, left: r.left, right: innerWidth - r.right } }, star.id)
+    expect(at.stars, "premise: no star of it is on screen").toBe(0)
+    expect(Math.abs(at.left - at.right), `as far from the left edge as from the right (${at.left}, ${at.right})`).toBeLessThanOrEqual(1)
+  })
 })
 
 /*
@@ -298,5 +346,9 @@ for (const v of VIEWS) test.describe(v.name, () => {
  *   list-door-google    the menu reopens on the page it was left from alone                  3  "back from Google"
  *   list-door-holder    a device that holds a list is asked too                              4  "today's menu, its one list"
  *   list-door-received  Save on a received class keeps it unasked                            5  "Save on a received class: the door is up"
+ *   list-door-decks     the panel's rebuild shuts any menu                                   6  from the map: "the same menu is still there"
+ *   list-door-decks-mid ...and one with no star                                              6  from the drawer: the same
+ *   list-door-seat-id   the star is looked for by its own id, not its site's                 6  from the map: "it hangs from the star …"
+ *   list-door-middle    the middle has no width, so the menu stands at the edge              7  "as far from the left edge as from the right"
  * Who is a guest, which tab reopens the menu and what it waits for are rules, their mutants in tests/list_door.test.mjs.
  */
