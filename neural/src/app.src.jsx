@@ -7342,6 +7342,9 @@ class Component extends DCLogic {
       // for this mastery is the traffic order now, said, and its solves run after the frame; `ready` acts when they are in. PLAN2's
       // first form solved More's one solve inside its press (0.40 to 0.47 s at 4x CPU); round 2 (the reader's M2) made it lazy too
       worth: { game, seats: this._practiceSeats(game), stage: this.stage, live: this._ratingLiveNow(), flow: this.flowScore(), mastery: (k) => this.mastery(k),
+        // WHAT HE HAS MET COMES FIRST among new things of near worth (v1.421.0, practice-queue.src.js): the moves he played himself
+        // in a roll (the ledger's counts) and the places he stood in; both were stored already
+        rolled: this.flowCounts(), stood: this._exploredKeys,
         // `ready`: the solves are in. What reads them: a practice session still empty (repainted); More new cards waiting on its
         // price (`_practiceMoreLanded`); and a session opened while the value was pending that nobody has touched yet, which takes
         // the priced plan (`_practiceValueLanded`, round 2's M1). A touched session keeps its plan; the row's count never reads the
