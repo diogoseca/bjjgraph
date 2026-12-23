@@ -6951,7 +6951,7 @@ class Component extends DCLogic {
     if (i >= 0) { kids[i].remove(); while (kids[++i] && kids[i].tagName !== "H2") short.push(kids[i]); }
     // no "In short": the page's first section, heading and all. Never its opening paragraphs, which name the operator (the owner's
     // note on U150, 12 Nov: the short box never prints that name or "an individual"; legal-pages.spec.ts derives the name and pins it).
-    // A page with no section at all (Contact, v1.419.0) is short already: all of it, and no "Extended version" (`_legalFill`: no rest).
+    // A page with no section at all (Contact, v1.420.0) is short already: all of it, and no "Extended version" (`_legalFill`: no rest).
     else if (kids[0]) { i = Math.max(0, kids.findIndex((n) => n.tagName === "H2")); do short.push(kids[i]); while (kids[++i] && kids[i].tagName !== "H2"); }
     // an item that OPENS with a bold phrase ("**What we keep.** ...") shows it as the item's heading; a bold word inside a sentence stays
     short.forEach((n) => { n.remove(); n.querySelectorAll(":scope>li").forEach((li) => { const f = [...li.childNodes].find((c) => c.nodeType == 1 || at(c)); if (f?.tagName == "STRONG") f.dataset.lead = ""; }); });

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""scripts/check_page_sources.py (v1.419.0): a page whose source is gone fails, by name.
+"""scripts/check_page_sources.py (v1.420.0): a page whose source is gone fails, by name.
 
 The fixtures are small trees written here; one test reads the real content/. What each pins:
   - test_the_real_tree_has_no_orphan: the committed tree, and a floor on how many pages were compared;

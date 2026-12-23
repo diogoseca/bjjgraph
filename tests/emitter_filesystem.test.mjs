@@ -1389,10 +1389,10 @@ test("the category nav links each hub's own address, from every depth and from a
 // ---------------------------------------------------------------------------------------------
 
 // 73 pages in production: 72 tags plus `tags/index.html`, 55 of them listing one page. Their <article> is
-// empty and no page links to one, so since v1.419.0 each says `noindex, follow`, as a folder with no page of
+// empty and no page links to one, so since v1.420.0 each says `noindex, follow`, as a folder with no page of
 // its own does. This test pins the SET, the minting rules and that robots line; the emptiness itself is not
 // asserted in either direction, so filling a tag page later is not reported as a regression.
-// Red-proof (v1.419.0, each mutant applied to tagPage.tsx, run, restored): `noindex: true` removed -> the synthetic
+// Red-proof (v1.420.0, each mutant applied to tagPage.tsx, run, restored): `noindex: true` removed -> the synthetic
 // pages; the authored tuple given `noindex` too -> tags/alpha.
 
 test("TagPage mints a page per tag plus the index, expanding nested tags to every prefix", () => {

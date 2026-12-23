@@ -228,7 +228,7 @@ test("TableOfContents layout:'legacy' renders a DIFFERENT component, not a varia
 })
 
 test("Footer renders its links map, and the SHIPPING call site passes one link, Contact", async () => {
-  // `quartz.layout.ts` passes one link since v1.419.0 (it passed the empty default before), so the NON-EMPTY map is the
+  // `quartz.layout.ts` passes one link since v1.420.0 (it passed the empty default before), so the NON-EMPTY map is the
   // branch every page exercises: the word stands alone in its list, above the copyright line, at the page's own address.
   const layout = fs.readFileSync(path.join(SRC, "quartz.layout.ts"), "utf8")
   const shipping = /Component\.Footer\(\{\s*links: (\{[^}]*\}),\s*\}\)/.exec(layout)

@@ -25,7 +25,7 @@ import { journey, type Journey } from "../dsl"
  *   6. From Settings reached through a hidden section's message (drawer shut), the box changes nothing about the roll either, its pause
  *      included: that press on the article is reading, and reading already holds the roll. Every way to the box from a roll is held
  *      before the box opens, so the box has no pause of its own (one was built and could not be reached by any press).
- *   7. /contact (v1.419.0) is held to claim 1 as the two legal pages are, except that it has no section: the box shows the whole page and
+ *   7. /contact (v1.420.0) is held to claim 1 as the two legal pages are, except that it has no section: the box shows the whole page and
  *      no "Extended version" row. Its Privacy Policy link opens the privacy box in place and the address follows; its two links to the
  *      project open a new tab and its address to write to does not. It is pressed for real, at the three sizes.
  *

@@ -62,7 +62,7 @@ class DiscoveryTest(unittest.TestCase):
             self.assertFalse((public / 'markdown/Positions/Mount.md').exists())
 
     def test_the_root_pages_are_exported_and_routed(self):
-        """v1.419.0: terms, privacy and contact are named by hand in three places (here two; the middleware's is in
+        """v1.420.0: terms, privacy and contact are named by hand in three places (here two; the middleware's is in
         agent_discovery.test.mjs). An unknown root page is neither exported nor routed."""
         roots = ('contact', 'privacy', 'terms')
         with tempfile.TemporaryDirectory() as directory:

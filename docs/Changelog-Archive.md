@@ -29087,7 +29087,7 @@ Read a second time from the pixels' colour alone, with a colour of its own for e
 
 **Payload.** Clean served app folders, same machine. First download +767 B gzip (399,164 → 399,931 B; gate 400,000), +1,687 B raw; later downloads unchanged (599,583 B raw). No ceiling, baseline or policy figure moves.
 
-## v1.419.0 — A page whose source is gone does not stay, and thin tag pages stay out of search (ORPHANS; the orchestrator's brief, 22 Dec 2026)
+## v1.420.0 — A page whose source is gone does not stay, and thin tag pages stay out of search (ORPHANS; the orchestrator's brief, 22 Dec 2026)
 
 **The fault.** `content/Submissions/Cross Collar Choke/Finish.md` and its Attacker and Defender pages were the only 3 of 4,541 Markdown files with no source that no person keeps by hand. They were built, answered 200, stood in the sitemap, and were linked only from each other. `regenerate:md` writes pages and never deletes one, and the step that regenerates `content/` in CI cannot see such a page: no source writes it, so no run changes it.
 
@@ -29105,7 +29105,7 @@ Read a second time from the pixels' colour alone, with a colour of its own for e
 
 **Not covered.** The check compares names, not text: a page whose source moved on without a regeneration is the next step's to find. It does not look for a redirect when a page is deleted; the published-address list is a frozen inventory of an older build, so a page newer than it can still be deleted without one.
 
-## v1.419.0 — The site's own mark, and a share picture for each category (ICONS part 1; the orchestrator's brief, 22 Dec 2026)
+## v1.420.0 — The site's own mark, and a share picture for each category (ICONS part 1; the orchestrator's brief, 22 Dec 2026)
 
 **The mark** replaces the cube everywhere a browser, a phone or a search engine shows an icon: the player's avatar holding one place of the map (Side Control, Bottom: its red seat with every link that leaves it lit) and a white belt tied round it. It is not a second drawing of anything. The map is the app's own `ingest()` and `draw()`, recorded in Node and painted with cairo; the belt is `NG_BELT_KNOT`. Under a 96 px disc 378 links are noise, so the small sizes draw the strongest 6 to 12 by their true direction.
 
@@ -29129,7 +29129,7 @@ Read a second time from the pixels' colour alone, with a colour of its own for e
 
 **Not covered.** How a chat app crops or recompresses a picture, and how a tab bar draws the icon. A committed picture does not follow the map: after a content change its links are a few behind until somebody draws it again.
 
-## v1.419.0 — The menu links each category's own address, and a Contact page (NAV and CONTACT; the orchestrator's brief, 23 Dec 2026)
+## v1.420.0 — The menu links each category's own address, and a Contact page (NAV and CONTACT; the orchestrator's brief, 23 Dec 2026)
 
 **The menu.** `CategoryNav.tsx` linked `Positions/`, with a slash, on every page. Since v1.410.5 the edge answers that form with a redirect to `/Positions`, so each of the six links cost every click and every crawl a second request. They carry the final address now. The file is on the frozen list; its new bytes are recorded there, approved by the owner. `category-nav.spec.ts` reads the form of each link before it fetches it, because the test server answers 200 to both; a unit reads the links the emitters print at four depths and on a folder listing; the slash put back is mutant M15 of `_presentation_mutants.sh`.
 
@@ -29139,6 +29139,6 @@ Read a second time from the pixels' colour alone, with a colour of its own for e
 
 **Tests.** `legal-pages.spec.ts` holds `/contact` to the claim the two legal pages have, at 390x844, 390x631 and 1440x900: its own title and words, nothing dealt behind it, no "Extended version", its links (the address to write to in place, the project in a new tab), and its Privacy Policy link, pressed, which opens that box and takes the address along. That link can wrap: in the runner's fallback font it is two pieces at 390 wide, and the centre of its bounding box lies between them, on the list item, so the spec asks every piece of a control to own its own centre and presses the widest; a cover laid over the narrower piece alone is red at all three sizes. `legal_boxes.test.mjs` holds every word of it to what the box may show and may not name. Mutants, each red at its own test: the footer's list emptied; the address out of the app's pattern, out of the middleware, out of the export, out of its routes, out of the redirect gate's copy; the page's row gone from `check_page_sources.py`.
 
-## v1.419.0 — The five parts of the browser suite, cut by measured time (the orchestrator's brief, 23 Dec 2026)
+## v1.420.0 — The five parts of the browser suite, cut by measured time (the orchestrator's brief, 23 Dec 2026)
 
 Cut by number of tests, part 3 of 5 took 41.5 of its 45 minutes while part 5 took 18.2. `e2e-full.yml` now gives Playwright a weight for each part, and `tests/artifacts/_shard_weights.py` works the five out from the logs of earlier runs. It takes each spec file's median over five runs: GitHub's machines differ so much that the same part 3 took 29.5 minutes of tests on one run and 39.9 on another, and cuts made from a single run made a different part the long one on the next. The weights only move the cuts in Playwright's fixed order of files, so no test is dropped or run twice (2,812 tests, the lists compared by title).

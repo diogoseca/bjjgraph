@@ -18,7 +18,7 @@ export const sharedPageComponents: SharedLayout = {
     Component.NeuralMount(), // boots the Neural app bundle
     Component.SnapshotButton(), // localhost-only dev camera
   ],
-  // Terms and Privacy are linked from the home page; Contact stands in every page's foot (v1.419.0)
+  // Terms and Privacy are linked from the home page; Contact stands in every page's foot (v1.420.0)
   footer: Component.Footer({
     links: { Contact: "/contact" },
   }),

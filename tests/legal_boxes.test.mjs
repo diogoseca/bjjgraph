@@ -1,5 +1,5 @@
 // LEGAL3 (v1.264.0): the legal boxes have ONE source, the pages. Until v1.263 their words were typed into app.src.jsx apart from
-// content/privacy.md and content/terms.md (and content/contact.md since v1.419.0), and drifted ("export or delete ... from Settings", a contact address the pages never
+// content/privacy.md and content/terms.md (and content/contact.md since v1.420.0), and drifted ("export or delete ... from Settings", a contact address the pages never
 // used). The box now reads the page (openLegal: the server's article, or one fetch of the page), so no sentence of either page may
 // live in any app source. This scans every source file under neural/src that a bundle is built from (the build inputs: *.src.js,
 // *.src.jsx, *.css, *.html) for every sentence of both pages, and counts what it scanned, so a scan that read nothing cannot pass

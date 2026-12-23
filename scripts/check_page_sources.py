@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Every page under content/ has a source: a page whose source is gone fails here, by name.
 
-WHY (v1.419.0). `regenerate:md` writes pages and never deletes one, so a renamed or removed JSON leaves its
+WHY (v1.420.0). `regenerate:md` writes pages and never deletes one, so a renamed or removed JSON leaves its
 old pages behind: still built, still in the sitemap, linked by nothing but each other. Three of them lived for
 eight months. The step that regenerates content/ in ci-validate.yml cannot see one: no source writes the page,
 so no run changes it.
