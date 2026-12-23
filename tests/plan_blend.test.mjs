@@ -298,7 +298,7 @@ test("the six players' first 20 new things are frozen; what is due never moves",
   for (const f of ["gi", "nogi"]) assert.deepEqual([got[f + " fresh"].order, got[f + " fresh"].value], ["worth", "ok"], `${f}: day one comes by value from standing`);
   assert.equal(got["gi returning"].value, "unused", "a day of reviews never prices anything");
   if (process.env.PLAN_VALUE_UPDATE) writeFileSync(FIRST20, JSON.stringify({
-    note: "BLEND1 (v1.340.0): the first 20 things Master the game asks PLAN2's six sample players and the owner's chink player, gi and no-gi, under the value order. " +
+    note: "BLEND1 (v1.340.0): the first 20 things Master the game asks PLAN2's six sample players and the owner's chink player, gi and no-gi, under the value order; since v1.421.0 a new thing's price takes in half its share of the game, and of near equals what the player has met comes first. " +
       "Content edits move it: regenerate with PLAN_VALUE_UPDATE=1 node --test tests/plan_blend.test.mjs and say what moved.", players: got }, null, 1) + "\n");
   // a deleted fixture is a red test, never a fresh one written to pass (BLEND1's reader)
   assert.ok(existsSync(FIRST20), "tests/artifacts/plan_value_first20.json is missing: regenerate with PLAN_VALUE_UPDATE=1 and say why");
