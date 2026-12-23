@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { barTakes, journey } from "../dsl"
 
 /**
  * U258 a (owner, 2026-12-07): "during Master the game, a click on the bare map leaves the sidebar alone. It does not close and
@@ -431,6 +431,7 @@ const seedList = (page: Page, listName: string, names: string[], rows: Record<st
   }, { listName, names, rows })
 /** A press at the control's measured centre, the point checked as the control's own (CLAUDE.md §6.1, §6.3): a click, or a tap. */
 async function hit(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
+  await barTakes(page)
   await page.locator(sel).first().scrollIntoViewIfNeeded()
   if (!touch) { await j.clickByMouse(sel, what); return }
   const at = await page.evaluate((sel) => {

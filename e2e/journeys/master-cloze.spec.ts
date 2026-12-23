@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync, readdirSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey, masterListSeam } from "../dsl"
+import { barTakes, journey, masterListSeam } from "../dsl"
 
 /** THE CLOZE (L2, v1.292.0): a position's moves, asked in Master the game's list. The owner's U198 (a cloze, Show then Hide),
  * U200 (six techniques, six points), U201 b (Bars, and where a move takes you once revealed) and U204 a (a quiet second
@@ -98,6 +98,7 @@ const DAY = 20774
 const dot = (seat: string) => seat.replace("|", " · ")
 
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+  await barTakes(page)
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
@@ -480,7 +481,7 @@ for (const touch of [true, false]) {
       await expect.poll(async () => { const s = await state(); return [s.cloze, s.card, s.seat] }, { message: "premise: A's moves answered, its first card is open" }).toEqual([null, true, A])
       // → past A's last card lands on B's deck: B's moves first, never its card
       await expect.poll(async () => (await state()).idx, { message: "premise: the open deck is the one beside B's" }).toBe(i)
-      for (let n = 0; n < 4 && (await state()).seat === A; n++) { await page.keyboard.press("ArrowRight"); await page.waitForTimeout(300) }
+      for (let n = 0; n < 4 && (await state()).seat === A; n++) { await barTakes(page); await page.keyboard.press("ArrowRight"); await page.waitForTimeout(300) }
       await expect(page.locator(`[data-cloze="${B}"]`), "→ onto another place opens its cloze: the moves first").toBeVisible()
       expect((await state()).card, "and no card of it is open").toBe(false)
       expect((await rowsOf(page)).every((r) => r.bar || r.kind === "solid"), "its asked moves are hidden: nothing was shown or answered by the key").toBe(true)
@@ -500,20 +501,19 @@ for (const touch of [true, false]) {
       await expect(page.locator(`[data-cloze="${B}"]`)).toBeVisible()
     })
 
-    // v1.400.0: L2's fade of the second line and the "Had it?" toggle's target are gone (#72, #52): Show takes the blur off,
-    // with a 0.2 s ease, and none under reduced motion; a press on a hidden answer is Show, on a phone too
-    test(`Show takes the blur off: eased, at once under reduced motion; a press on a hidden answer is Show (${tag})`, async ({ page }) => {
+    // v1.400.0: L2's fade of the second line and the "Had it?" toggle's target are gone (#72, #52); a press on a hidden answer is
+    // Show, on a phone too. (Until v1.416.2 this read a 0.2 s ease on the blur off the stylesheet; it never played, the rows being
+    // drawn anew, and is gone: what is on screen, before and after, is card-faults.spec.ts's F4.)
+    test(`a press on a hidden answer is Show, and takes the blur off (${tag})`, async ({ page }) => {
       await setup(page)
       await openMaster(page, touch)
       await openCloze(page, "Mount|Bottom", touch)
-      const tr = () => page.locator("[data-cloze] [data-cz-row] .tw").first().evaluate((el) => { const c = getComputedStyle(el); return [c.transitionProperty, c.transitionDuration] })
-      expect(await tr(), "the blur eases off").toEqual(["filter", "0.2s"])
+      const blur = () => page.locator('[data-cloze] [data-cz-row="ask"] .tw').first().evaluate((el) => getComputedStyle(el).filter)
+      expect(await blur(), "premise: blurred").toBe("blur(5px)")
       await press(page, "[data-cloze] [data-cz-row] .tw", "a hidden answer", touch, false)
       expect((await rowsOf(page)).some((r) => r.bar), "a press on a hidden answer is Show").toBe(false)
+      expect(await blur(), "the blur is off").toBe("none")
       expect((await owned(page)).done, "and writes nothing").toBe(0)
-      await press(page, "[data-master-bar] [data-cz-hide]", "Try again", touch, false)
-      await page.emulateMedia({ reducedMotion: "reduce" })
-      expect((await tr())[1], "no easing under reduced motion").toBe("0s")
     })
   })
 }
@@ -637,7 +637,7 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     expect((await hover()).up, "premise: a hover turns a card up").toBe(1)
     // one card turned up by the keyboard stays up (no pointer leaves it): the state a hidden cloze must not leave on screen
     await page.locator('[data-choice-group="you"] .ng-choice-card [data-choice-execute]').first().focus()
-    await page.keyboard.press("Enter")
+    await barTakes(page); await page.keyboard.press("Enter")
     await j.advance(300)
     expect((await hand()).up, "premise: a card turned up by the keyboard stays up").toBe(1)
     await openMaster(page, false)

@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey, masterListSeam } from "../dsl"
+import { barTakes, journey, masterListSeam } from "../dsl"
 
 /**
  * A ROW LIGHTS ITS WAY (L2b S4, v1.298.0). The orchestrator's ruling (d), 19 Nov 2026: "A lit row moves no camera, ever. It
@@ -67,6 +67,7 @@ const PLACES = ["Mount|Bottom", "Side Control|Bottom", "Closed Guard|Bottom"]
 
 /** `dy`: the press that many px below the control's centre (above, when negative), still inside it */
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true, dy = 0) {
+  await barTakes(page)
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
@@ -328,7 +329,7 @@ test.describe("1440x900, mouse", () => {
     expect(await page.evaluate(() => !!document.querySelector(".ngz:hover")), "premise: the pointer rests over the cloze, where the opening press left it").toBe(true)
     // the keyboard's way: the opened cloze holds the focus, Space shows it, Tab walks its rows' toggles
     expect(await page.evaluate(() => !!document.activeElement?.closest(".ngz")), "premise: the opened cloze holds the focus").toBe(true)
-    await page.keyboard.press("Space")
+    await barTakes(page); await page.keyboard.press("Space")
     await settle(j, page)
     expect(await page.evaluate((seat) => (window as W).__neural._session.cz.get(seat).shown, SEAT), "premise: Space showed it").toBe(true)
     let at = -1
@@ -457,8 +458,9 @@ test.describe("820x1180, touch (a tablet)", () => {
     // v1.400.0 (the owner's lab #77): a card met again is hidden again
     expect(await page.evaluate((seat) => (window as W).__neural._session.cz.get(seat).shown, SEAT), "met again: hidden").toBe(false)
     expect(await way(), "the cloze left and opened again: not lit (W16)").toBeNull()
-    // A FLIP WITHIN 400 MS OF THE LAST IS NONE (H1, below), AND A CLOZE LEFT AND OPENED AGAIN KEEPS ITS LAST FLIP: `flipAt`,
-    // the Show at the top, which "met again" (#77) does not reset (ROWWAY427, 16 Dec 2026). With no wait, this Show came
+    // A FLIP WITHIN 400 MS OF THE LAST IS NONE (H1, below; since v1.416.2 the bar's one hold, `_barTakes`, which counts from the
+    // bar's last change of words), AND A CLOZE LEFT AND OPENED AGAIN KEPT ITS LAST FLIP: `flipAt`, gone in v1.416.2,
+    // the Show at the top, which "met again" (#77) did not reset (ROWWAY427, 16 Dec 2026). With no wait, this Show came
     // 548–665 ms after that one here, and about 300 ms after it on CI, which runs this test about twice as fast. There it
     // was refused: the tap below found the cloze hidden, so no row was tapped, and the tap's own click did the Show (a press
     // on a blurred answer is Show, #50). So "lit again" read null, on #536's and #540's e2e-full (shard 3), and "not lit"
@@ -475,7 +477,7 @@ test.describe("820x1180, touch (a tablet)", () => {
     await tap(again[0])
     expect(await way(), "lit again").toBe(again[0].idx)
     // a flip within 400 ms of the last is none since H1 (the reader of PR #526, Cobbler's ruling, 10 Dec 2026;
-    // master-cloze.src.js `ngClozeFlip`): each flip here a deliberate press, 450 ms after the last. Run first as it
+    // master-cloze.src.js `ngClozeFlip`; now app.src.jsx `_barTakes`): each flip here a deliberate press, 450 ms after the last. Run first as it
     // was, on the fix's build: red at the flip
     await page.waitForTimeout(450)
     await press(page, "[data-master-bar] [data-cz-hide]", "Try again", false, false)

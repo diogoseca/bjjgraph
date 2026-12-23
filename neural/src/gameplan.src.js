@@ -8,7 +8,7 @@ export { ngPracticeCounts } from "./practice-queue.src.js";
 // Master the game's list (L1, v1.290.0) rides this deferred bundle: the runtime the page already waits for
 export { ngMasterRows, ngMasterStart, ngMasterWhen, ngMasterPaint, ngMasterCard, ngCardFlag, ngHoverLook } from "./master-list.src.js";
 // the cloze (L2, v1.292.0): a position's moves, asked in the list; the app calls these through the runtime
-export { ngClozeGo, ngClozeStep, ngClozeClose, ngClozeResume, ngClozeFrame, ngClozeWay, ngClozeLeads, ngClozeAsk, ngClozeLeadsOf } from "./master-cloze.src.js";
+export { ngClozeGo, ngClozeOwed, ngClozeStep, ngClozeClose, ngClozeResume, ngClozeFrame, ngClozeWay, ngClozeLeads, ngClozeAsk, ngClozeLeadsOf } from "./master-cloze.src.js";
 // the light (L2b S1, v1.295.0): what the map shows where; `draw()` calls it through the runtime (`_drawLight`)
 export { ngLightDraw } from "./map-light.src.js";
 // a list studied as a deck (LISTDECK1, v1.383.0): due first, then its new cards; `openListSession` calls these through the runtime

@@ -135,6 +135,15 @@ type PageState = {
 /** One navigation the PAGE started (never the harness's own goto/reload), as the page saw it. */
 type NavEvent = { url: string; type: string; userInitiated: boolean; source: string | null; stack: string; allowed: string | null };
 
+/**
+ * A PERSON'S PRESS ON MASTER THE GAME'S BAR (F6, v1.416.2): once the bar takes one. For 400 ms after a redraw that changed what stands
+ * in it no control of it acts, pointer or key (`_barTakes`, app.src.jsx), so a script that presses Show and › back to back, as no
+ * reader does, would have its second press dropped, on a fast runner only. Returns at once with no bar, or no hold. What a press
+ * INSIDE the hold does is card-faults.spec.ts's (F6) and practice-reader-fixes.spec.ts's (H1, R1), which press without this.
+ */
+export const barTakes = (page: Page) =>
+  page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._barTakes || (a._barTakes(a._session) && !(a._held && a._held(a.drillListRef.current))); });
+
 /** Master the game's list through the app's one seam for it, `_masterList` (no button since v1.400.0, the owner's lab #43):
  *  what the app's own doors call (a corridor door, a place the list does not hold, the last ask graded, the goal met). No press
  *  of the open card leads to it (U280 d, the owner, 10 Dec 2026: route 4's title left). Exported for the journeys whose own
@@ -1353,6 +1362,7 @@ export class Journey {
 
   async clickByMouse(selector: string, what?: string) {
     const label = what || selector;
+    if (/data-master-bar|data-mini-|data-cz-/.test(selector)) await barTakes(this.page);
     const hit = await this.page.evaluate((sel) => {
       const out = { ok: false, x: 0, y: 0, why: "" };
       const el = document.querySelector(sel) as HTMLElement | null;

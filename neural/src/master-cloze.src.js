@@ -236,7 +236,8 @@ function ngClozeTo(app, s, stop, dir) {
   s.moved = true; app._sessionOpeners[stop.i]?.(); app._masterShow(s);
 }
 // ‹ › : true when the step was onto or off a cloze (the cards' own step does the rest)
-export function ngClozeStep(app, s, dir) {
+// (`ask`: only whether it would step; ‹ and ← both read it, G3, `_masterBack`)
+export function ngClozeStep(app, s, dir, ask) {
   if (!app._asksMoves()) return false;
   const c = ngCzNow(s);
   // › GRADES THE CARD IT LEAVES (the owner's lab #52, newer than L2-o's "Hide or Done first"): a card shown at least once and
@@ -245,6 +246,7 @@ export function ngClozeStep(app, s, dir) {
   if (c && dir > 0 && c.showN && !c.done) ngClozeGrade(app, s, c);
   const n = ngClozeNext(app, s), to = dir > 0 ? n.stop : n.prev;
   if (s.czOpen == null && (!to || to.cz == null)) return false;
+  if (ask) return true;
   if (to) ngClozeTo(app, s, to, dir);
   else if (dir > 0 && n.own) app._masterGo(s, n.own, true);   // answered: `ngClozeGo` lets its cards open (`_masterFree`)
   // THE LAST ASK GRADED LEADS ON (the reader of PR #526, M1; Cobbler's ruling, 10 Dec 2026): a cloze that is the session's last
@@ -261,6 +263,13 @@ export function ngClozeGo(app, s, seat, chose) {
   if (chose) s.moved = true;
   ngClozeShow(app, s, seat, true);
   return true;
+}
+// EVERY CARD ANSWERED: the first place of the session whose moves are still owed, by the count its row shows (`ngClozeAsks`), the day's
+// own before what a place owes beyond the day; `go`: opened. (v1.416.3; `_czOwed`, app.src.jsx)
+export function ngClozeOwed(app, s, go) {
+  const at = app._asksMoves() ? ngClozeStops(app, s).filter((x) => x.cz != null && ngClozeAsks(app, s, x.cz).length) : [];
+  const x = at.find((x) => (s.plan?.moves || []).some((m) => m.seat === x.cz && !ngCzToday(app, m))) || at[0];
+  return !!x && (!go || ngClozeGo(app, s, x.cz, true));
 }
 function ngClozeFor(app, s, seat) {
   const C = s.cz || (s.cz = new Map());
@@ -341,13 +350,15 @@ function ngClozeFit(c) {
     if (over()) l.querySelector(".pl").classList.add("cut");
   }
 }
+// (no ease on the blur, F4: a 0.2 s `transition:filter` stood here until v1.416.2 and never played, since Show and "Try again"
+// draw the rows anew (`ngClozeDraw`) and a new node has nothing to ease from)
 // the rows as one block on the dark sheet (#55, #58, #72: 56 px rows, hairlines between), the question (#50, #60), the blur
 const NG_CLOZE_CSS = "[data-master-ask][data-cz]>:not([data-cloze]){display:none !important}" +
   ".ngz{padding:0 10px 6px;outline:none}.ngz .mx-kind{display:flex;align-items:center;justify-content:space-between}" +
   ".ngz .mx-czq{margin:0 0 12px;font-size:18px;font-weight:600;line-height:1.35;letter-spacing:-.01em;color:#f3f5fa}.ngz .mx-where{display:flex;align-items:center;font-weight:500;color:#8f98b5}.ngz .mx-where>span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ngz .mx-where b{font-weight:700;color:#f3f5fa}" +
   ".ngz .cz{position:relative;display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 12px;background:rgba(255,255,255,.045)}.ngz .cz+.cz{box-shadow:inset 0 1px 0 rgba(150,170,210,.08)}" +
   ".ngz .cz:not(.cz+.cz){border-radius:12px 12px 0 0}.ngz .cz:not(:has(+.cz)){border-radius:0 0 12px 12px}.ngz .cz:not(.cz+.cz):not(:has(+.cz)){border-radius:12px}" +
-  ".ngz .cz:focus-visible{outline:2px solid rgba(158,163,255,.7)!important;outline-offset:-2px}.ngz .cz[data-hid] .tw{filter:blur(5px);-webkit-user-select:none;user-select:none;cursor:pointer}.ngz .tw{transition:filter .2s}@media (prefers-reduced-motion:reduce){.ngz .tw{transition:none}}" +
+  ".ngz .cz:focus-visible{outline:2px solid rgba(158,163,255,.7)!important;outline-offset:-2px}.ngz .cz[data-hid] .tw{filter:blur(5px);-webkit-user-select:none;user-select:none;cursor:pointer}" +
   ".ngz .sh{flex:none}.ngz .sh path{fill:none;stroke:rgba(150,170,210,.45);stroke-width:1.2;stroke-linejoin:round}.ngz .sh[data-gold] path{stroke:#f0c05a;stroke-width:1.5;fill:rgba(91,140,255,.55)}.ngz .sh[data-gold=bottom] path{fill:rgba(216,96,122,.55)}" +
   ".ngz .tw{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:2px}" +
   ".ngz .nm{font-size:14px;font-weight:600;line-height:18px;color:#e6e9f2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ngz .cz[data-had] .nm{color:#e9cf98}" +
@@ -379,12 +390,12 @@ function ngClozeBar(app, s, c) {
     : c.shown ? b("cz-b", "Try again <kbd>space</kbd>", "data-cz-hide", () => ngClozeFlip(app, s, false))
       : b("cz-b", "Show <kbd>space</kbd>", "data-cz-show", () => ngClozeFlip(app, s, true));
   if (c.done) mid.setAttribute("aria-pressed", String(!!c.peek));
-  // ONCE "TRY AGAIN" IS PRESSED, › SAYS WHAT IT WILL WRITE (H1, the ruling's (b)): "Not known ›", before the press, so the grade
-  // is never invisible
-  bar.replaceChildren(b("mp cz-b cz-n", "‹", "data-cz-prev", () => app._masterStep(s, -1), !N.prev), mid, b("mn cz-b cz-n", miss ? "Not known ›" : "›", "data-cz-step", () => app._masterStep(s, 1), !(next || N.own || owes)));
+  // › IS A PLAIN ARROW IN EVERY STATE (the owner, 22 Dec 2026, on a phone's screenshot; newer than H1's ruling (b) of 10 Dec, which
+  // wrote "Not known ›" on it once "Try again" was pressed). What it writes has not changed; its accessible name says it
+  bar.replaceChildren(b("mp cz-b cz-n", "‹", "data-cz-prev", () => app._masterStep(s, -1), !N.prev), mid, b("mn cz-b cz-n", "›", "data-cz-step", () => app._masterStep(s, 1), !(next || N.own || owes)));
   bar.lastChild.toggleAttribute("data-lead", c.done ? !!c.peek : c.shown);
-  bar.lastChild.toggleAttribute("data-cz-miss", miss);
   bar.firstChild.setAttribute("aria-label", "Previous"); bar.lastChild.setAttribute("aria-label", miss ? "Next, and mark these moves not known" : owes ? "Next, and grade this card" : "Next");
+  app._barDrawn(bar);
 }
 const ngCzSig = (c) => [c.shown, !!c.done, !!c.peek, ...c.had].join("|");
 function ngClozeDraw(app, s, c) {
@@ -405,12 +416,10 @@ function ngClozeHead(app, s, c) {
 // A FLIP WITHIN 400 MS OF THE LAST IS NONE (the reader of PR #526, H1; Cobbler's ruling, 10 Dec 2026): Show turns into "Try
 // again" in the same box, so a double click, a double tap or a doubled Space marked the card for a "not had" nobody chose; a
 // held Space or ⏎ is never a flip (app.src.jsx, `_keyRepeat`). The owner's rule: a mis-tap must not send a year-old move back
-// to one day with no way back
-const NG_CZ_FLIP_MS = 400;
+// to one day with no way back. Since v1.416.2 the bar's one hold answers it, for every control (app.src.jsx `_barTakes`, F6)
 function ngClozeFlip(app, s, on) {
-  const c = ngCzNow(s), t = performance.now();
-  if (!c || c.done || c.shown === on || t - (c.flipAt || -1e9) < NG_CZ_FLIP_MS) return;
-  c.flipAt = t;
+  const c = ngCzNow(s);
+  if (!c || c.done || c.shown === on || !app._barTakes(s)) return;
   c.shown = on;   // a view, never a grade: nothing is written
   // each Show is its own (a tablet's lit row from an earlier one is not this one's, S4); "Try again" marks the card for another
   // showing, and its grade (at ›) is then not had (#52)
@@ -422,7 +431,7 @@ function ngClozeFlip(app, s, on) {
 // a graded card met again: Show / Hide, a view (#77)
 function ngClozePeek(app, s) {
   const c = ngCzNow(s);
-  if (!c || !c.done) return;
+  if (!c || !c.done || !app._barTakes(s)) return;
   c.peek = !c.peek;
   ngClozeDraw(app, s, c);
 }
@@ -478,9 +487,9 @@ function ngClozeShow(app, s, seat, mine) {
   s.czOpen = seat; s.czHost.hidden = false; s.ask.setAttribute("data-cz", "");
   // Space: Show, then "Try again" (#52); on a graded card Show / Hide (#77). ⏎: Show, then › (which grades). ⏎'S STEP WAITS 400 MS
   // AFTER THE LAST FLIP (the re-check of PR #526, R1): two separate ⏎ presses about 150 ms apart, the first a Show, graded every
-  // asked move "had" after a look nobody had (`NG_CZ_FLIP_MS`, as a flip's own guard; › pressed in the bar is never held back)
+  // asked move "had" after a look nobody had (the key asks the bar's one hold, `_barTakes`, as › in the bar does since v1.416.2)
   s.czReg = { reveal: () => { const o = ngCzNow(s); if (o.done) ngClozePeek(app, s); else ngClozeFlip(app, s, !o.shown); },
-    enter: () => { const o = ngCzNow(s); if (o.shown || o.done) { if (performance.now() - (o.flipAt || -1e9) >= NG_CZ_FLIP_MS) app._masterStep(s, 1); } else ngClozeFlip(app, s, true); },
+    enter: () => { const o = ngCzNow(s); if (o.shown || o.done) app._masterStep(s, 1); else ngClozeFlip(app, s, true); },
     prev: () => app._masterStep(s, -1), next: () => app._masterStep(s, 1), at: () => [0, 1] };
   if (s.list) { s.list = false; app._masterMode(s); }
   ngClozeDraw(app, s, c);

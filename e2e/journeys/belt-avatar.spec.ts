@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey, masterListSeam } from "../dsl"
+import { barTakes, journey, masterListSeam } from "../dsl"
 
 /** YOU AND YOUR BELT (v1.401.0; the owner's design lab "medal", 3-4 Dec 2026: #10, #11, #13, #26, #29, #30, #34, #37, #44, #46, #89).
  *
@@ -508,6 +508,7 @@ test("the belt follows real state: black wears no stripes, and its number on the
 
 /** a press the way a player makes it on a phone: a tap at the measured centre, nothing on top (save-lines.spec.ts' `press`) */
 async function tap(page: Page, sel: string, what: string) {
+  await barTakes(page)
   const at = await page.evaluate((s) => {
     const el = [...document.querySelectorAll(s)].find((e) => e.getClientRects().length) as HTMLElement | undefined
     if (!el) return null
