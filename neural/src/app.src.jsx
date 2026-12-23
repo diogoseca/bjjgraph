@@ -10051,7 +10051,7 @@ class Component extends DCLogic {
     const b = document.createElement("div");
     b.style.cssText = "padding:26px 26px 28px;";
     b.innerHTML =
-      '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;"><div style="display:flex;align-items:center;gap:9px;">' + this.iconStack("#7e9bff") + '<span style="font-size:17px;font-weight:700;color:#eef1f6;font-family:\'Space Grotesk\',sans-serif;">bjjgraph<span style="color:#7b8aa8;">.org</span></span></div><span class="x" style="cursor:pointer;color:#8b97b0;font-size:20px;">&times;</span></div>' +
+      '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;"><div style="display:flex;align-items:center;gap:9px;">' + this.iconStack("#7e9bff") + '<span style="font-size:17px;font-weight:700;color:#eef1f6;font-family:\'Space Grotesk\',sans-serif;">bjjgraph<span style="color:#7b8aa8;">.org</span></span></div><span class="x" style="cursor:pointer;color:#8b97b0;font-size:20px;padding:10px 16px;margin:-10px -16px;">&times;</span></div>' +
       '<div style="font-size:21px;font-weight:700;color:#eef1f6;letter-spacing:-.01em;margin-top:14px;">' + (mode === "create" ? "Create your account" : "Welcome back") + '</div>' +
       '<div style="font-size:13px;color:#93a0bd;margin-top:6px;line-height:1.5;">' + (mode === "create" ? "Keep your drilled reps, progress and rolling stats across sessions." : "Log back in and pick up where you left off.") + '</div>';
     // email + password (real Supabase auth via the page facade; guest-only when unconfigured)
@@ -10106,9 +10106,12 @@ class Component extends DCLogic {
       });
       b.appendChild(sb);
     }
+    // ITS HIT AREA (v1.418.2): the words are 14 px tall, so the link carries its own room, 44 px high and 8 px past its words on each
+    // side, given back by an equal negative margin: nothing drawn moves. The close at the top has the same. Neither reaches another
+    // control (list-door.spec.ts 10: both forms, with the error line and without, 390x631, 320x568, 1280x800).
     const sw = document.createElement("div");
     sw.style.cssText = "text-align:center;margin-top:14px;font-size:12.5px;color:#93a0bd;";
-    sw.innerHTML = (mode === "create" ? "Already have an account? " : "New here? ") + '<span class="sw" style="cursor:pointer;color:#9ab0e0;font-weight:600;">' + (mode === "create" ? "Log in" : "Create account") + '</span>';
+    sw.innerHTML = (mode === "create" ? "Already have an account? " : "New here? ") + '<span class="sw" style="cursor:pointer;color:#9ab0e0;font-weight:600;padding:16px 8px;margin:-16px -8px;">' + (mode === "create" ? "Log in" : "Create account") + '</span>';
     sw.querySelector(".sw").addEventListener("click", () => { this._authMode = mode === "create" ? "login" : "create"; this.renderAuth(); });
     b.appendChild(sw);
     b.querySelector(".x").addEventListener("click", () => this.closeModal());

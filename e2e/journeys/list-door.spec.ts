@@ -20,7 +20,8 @@ import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-au
  *      after a log-in from that door the class is still there and Save keeps it, in the account;
  *   6. the menu given back after a sign-in STAYS when the decks land under it (the reader of #587, fault 1: the panel's rebuild shut
  *      it in 15 of 33 returns), and hangs from the map's star, which on half the seats carries the seat's own id (fault 2);
- *   7. with no star of the technique on screen it opens in the middle.
+ *   7. with no star of the technique on screen it opens in the middle;
+ *  10. the form's own small controls take a press over 44 px (390x631, 320x568, 1280x800).
  * WHO MEETS IT (a build with no accounts, an account played offline, a sign-in being verified) and which tab the menu opens in are
  * rules, in tests/list_door.test.mjs.
  *
@@ -340,6 +341,37 @@ for (const v of VIEWS) test.describe(v.name, () => {
   })
 })
 
+/** THE FORM'S TWO SMALL CONTROLS (v1.418.2): "Log in" / "Create account" under it, 14 px of words, and the × at its top. A thumb's 44 px of
+ *  room each, 8 px past the words at least, all of it theirs; every other control keeps its own; and nothing drawn has moved. */
+for (const [w, h] of [[390, 631], [320, 568], [1280, 800]]) test(`10. the sign-in form's small controls take a press over 44 px, and nothing else loses its own (${w}x${h})`, async ({ page }) => {
+  await page.setViewportSize({ width: w, height: h }); await guest(page)
+  let read = 0
+  for (const mode of ["create", "login"]) for (const error of [false, true]) {
+    const what = `${mode}${error ? ", its error line shown" : ""}`
+    await page.evaluate((m) => { const a = (window as W).__neural; a.openAuth(m); a.modalCardRef.current.getAnimations().forEach((x: Animation) => x.finish()) }, mode)
+    if (error) await page.evaluate(() => { const a = (window as W).__neural; a._auth = () => null; a.renderAuth(); [...a.modalCardRef.current.querySelectorAll("button")][0].click() })
+    const r = await page.evaluate(() => {
+      const card = (window as W).__neural.modalCardRef.current as HTMLElement, q = (x: string) => [...card.querySelectorAll(x)] as HTMLElement[]
+      const words = (el: Node) => { const g = document.createRange(); g.selectNodeContents(el); const b = g.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
+      const drawn = () => { const out: number[][] = [], t = document.createTreeWalker(card, NodeFilter.SHOW_TEXT); while (t.nextNode()) out.push(words(t.currentNode)); for (const el of q("*")) if (!el.matches(".sw, .x")) { const b = el.getBoundingClientRect(); out.push([b.left, b.top, b.width, b.height]) } return JSON.stringify([card.getBoundingClientRect().height, out]) }
+      const own = (el: HTMLElement, inset: number) => { const b = el.getBoundingClientRect(); let n = 0
+        for (const x of [b.left + inset, b.left + b.width / 2, b.right - inset]) for (const y of [b.top + inset, b.top + b.height / 2, b.bottom - inset]) { const t = document.elementFromPoint(x, y); if (t === el || el.contains(t)) n++ }
+        return n }
+      const small = q(".sw, .x").map((el) => { const b = el.getBoundingClientRect(), t = words(el); return { name: el.textContent, tall: b.height >= 44, past: Math.floor(Math.min(t[0] - b.left, b.right - t[0] - t[2]) + 0.01) >= 8, own: own(el, 0.5) } })
+      const rest = q("input, button").map((el) => ({ name: el.textContent || el.getAttribute("type"), own: own(el, 2) }))
+      const said = q("div").some((d) => !d.children.length && getComputedStyle(d).color === "rgb(255, 154, 143)" && d.getClientRects().length > 0), now = drawn()
+      for (const el of q(".sw, .x")) { el.style.padding = "0"; el.style.margin = "0" }
+      return { small, rest, said, still: drawn() === now }
+    })
+    expect(r.said, `${what}: premise`).toBe(error)
+    expect(r.small, `${what}: 44 px tall, 8 px past the words, all nine points its own`).toEqual([{ name: "×", tall: true, past: true, own: 9 }, { name: mode === "create" ? "Log in" : "Create account", tall: true, past: true, own: 9 }])
+    expect(r.rest, `${what}: every other control keeps its own nine points`).toEqual(["email", "password", mode === "create" ? "Create account" : "Log in", "Continue with Google"].map((name) => ({ name, own: 9 })))
+    expect(r.still, `${what}: nothing drawn moves for it`).toBe(true)
+    read++
+  }
+  expect(read, "both forms, with the error line and without").toBe(4)
+})
+
 /*
  * MUTANTS (tests/artifacts/neural_app_mutants.mjs, in the built app; each red at its own claim, against a green run of the same test):
  *   list-door-star      the star opens the list menu for everyone                            1  "the star: the door is up"
@@ -354,5 +386,8 @@ for (const v of VIEWS) test.describe(v.name, () => {
  *   list-door-decks-mid ...and one with no star                                              6  from the drawer: the same
  *   list-door-seat-id   the star is looked for by its own id, not its site's                 6  from the map: "it hangs from the star …"
  *   list-door-middle    the middle has no width, so the menu stands at the edge              7  "as far from the left edge as from the right"
+ *   form-link-area      the link is its words again, 14 px tall                              10 "44 px tall, 8 px past the words …"
+ *   form-link-area-moves   its room is not given back                                        10 "nothing drawn moves for it"
+ *   form-link-area-greedy  its room lies over the button above                               10 "every other control keeps its own …"
  * Who is a guest, which tab reopens the menu and what it waits for are rules, their mutants in tests/list_door.test.mjs.
  */

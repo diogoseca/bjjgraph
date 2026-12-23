@@ -789,6 +789,12 @@ const controls = [
     [['this.siteIdOf(n.getAttribute("data-list-add"))===t', 'n.getAttribute("data-list-add")===t']], 'it hangs from the star on the map'],
   ['list-door-middle', 'list-door.spec.ts', '7\\. back from Google at the front door.*390x631 touch',
     [['bottom:i/2,width:0}', 'bottom:i/2}']], 'as far from the left edge as from the right'],
+  ['form-link-area', 'list-door.spec.ts', '10\\. the sign-in form.*390x631',
+    [['font-weight:600;padding:16px 8px;margin:-16px -8px;', 'font-weight:600;']], '44 px tall, 8 px past the words'],
+  ['form-link-area-moves', 'list-door.spec.ts', '10\\. the sign-in form.*320x568',
+    [['padding:16px 8px;margin:-16px -8px;', 'padding:16px 8px;margin:-16px 0;']], 'nothing drawn moves for it'],
+  ['form-link-area-greedy', 'list-door.spec.ts', '10\\. the sign-in form.*1280x800',
+    [['padding:16px 8px;margin:-16px -8px;', 'padding:40px 8px;margin:-40px -8px;position:relative;']], 'every other control keeps its own'],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
