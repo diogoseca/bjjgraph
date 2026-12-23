@@ -42,16 +42,14 @@ import { ngWireDeckName } from "./wire-keys.src.js";
 // `action`: the wall's one action slot; "play" (Keep playing) is the only one built until the owner rules what else it offers.
 export const NG_METER = { on: false, limit: 30, quiet: 21, countRollLandings: false, action: "play" };
 export const NG_METER_KEY = "bjj_meter";
-// WALL2 (v1.410.0, the orchestrator's brief and the design he approved on 17 Dec 2026): THE APP TELLS THE EDGE WHO IS READING.
-// With `METER_HOLD` on, site/allowance-edge.mjs judges every article GET, and a navigation carries no proof of a device or an
-// account. Once the app knows the edge holds (the page it booted on carries the edge's paywall markup, or a page it fetched
-// answered with `X-Bjj-Allowance`), its own page fetch says the device's count (`X-Bjj-Device`, which can only hold), a free claim
-// when the page is free by this module's rules (`X-Bjj-Free`, which the edge admits into the connection's free list, bounded), and
-// the session's token when signed in (`Authorization`, which the database checks). A page the edge judged is its verdict (ONE
-// JUDGE PER PAGE): the reader shows its wall, with the same events, and this meter only records the page. An unlimited account is
-// never walled by this meter: the database's `allowance_limit` answers, through `allowance_status()`. Every wait on the session or
-// the database is bounded by NG_EDGE_MS; an answer that does not come in time fails open. With the hold off nothing new is sent,
-// read or written. reader.src.js `page`, `proof`, `meter`, `unlimited`.
+// AN UNLIMITED ACCOUNT IS NEVER WALLED BY THIS METER (WALL2, v1.410.0): the database's `allowance_limit` answers, through
+// `allowance_status()`, asked once and bounded by NG_EDGE_MS; an answer that does not come in time fails open (reader.src.js
+// `unlimited`). THE APP NO LONGER TALKS TO THE EDGE'S HOLD (v1.418.0). v1.410.0 had it tell site/allowance-edge.mjs who is
+// reading, on its own page fetch: the device's count (`X-Bjj-Device`), a free claim (`X-Bjj-Free`) and the session's token; and
+// record a page the edge judged. Nothing will use that, so it is gone, 2,259 bytes of the later downloads. SO `METER_HOLD` MUST NOT BE
+// SWITCHED ON WITH THIS APP: the edge would hold a signed-in reader, and a page whose questions are answered, as any visitor.
+// The reader still shows a wall the edge writes, and reports it (`wallSeen`, surface "page"). The removed half is in git at
+// v1.410.0 (reader.src.js `proof`, `fetchPage`, `meterRecord`); the measurements are in docs/Changelog-Archive.md, v1.418.0.
 export const NG_EDGE_MS = 1500;
 export const NG_METER_PAGE = /^\/(Positions|Transitions|Submissions)\//;
 const ROLE = /\/(Top|Bottom|Attacker|Defender)$/i;

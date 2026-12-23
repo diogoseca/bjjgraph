@@ -420,7 +420,7 @@ export const recipes: Record<string, Recipe> = {
 
   // ---- the badge, sign-in --------------------------------------------------------------------------------------------
   // sidebar.spec.ts "a guest's badge offers to save"
-  "badge-guest": { via: "presses", expectText: "Guest", run: async (c) => { await guest(c); await openDrawer(c); await scrollTo(c, ".ngAcctChip") } },
+  "badge-guest": { via: "presses", expectText: "Create account", run: async (c) => { await guest(c); await openDrawer(c); await scrollTo(c, ".ngAcctChip") } },
   "badge-signed-in": { via: "presses", expectText: "Player", run: async (c) => { await account(c); await openDrawer(c); await scrollTo(c, ".ngAcctChip") } },
   // auth-owner.spec.ts "local-only D3": the account's session check fails on the next load, so this device's copy plays
   // unverified and the badge says Offline
@@ -465,6 +465,7 @@ export const recipes: Record<string, Recipe> = {
       }), { timeout: 60_000, message: "graph, decks, curriculum and progress in" }).toBe(true)
       await j.advance(600)
       await openDrawer(c)
+      await tap(c, '[data-goal-slab] [data-b="due"]', "the goal: Master the game, whose belt row carries the line (v1.418.0)")
       await expect(c.page.locator("[data-belt-row]").first()).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
       await expect(c.page.locator('[data-save-line="belt"]'), "his first day's belt line").toBeVisible()
       await scrollTo(c, '[data-save-line="belt"]')
@@ -548,7 +549,7 @@ export const recipes: Record<string, Recipe> = {
       await tap(c, '[data-explore-section="Positions"]', "Positions (its fold is stored)")
       await expect.poll(() => c.page.evaluate(() => (window as W).__neural._progressStorageError || null), { message: "the save failed" }).toBe("storage-unwritable")
       await tap(c, '[data-explore-section="Positions"]', "Positions again, folded")
-      await expect(c.page.locator("[data-you-known][data-err]"), "the card at the foot says so").toHaveText("Not saving on this device")
+      await expect(c.page.locator("[data-goal-kept][data-err]"), "a guest's foot says so").toHaveText("Not saving on this device")
       await tap(c, ".ngAcctChip", "the badge")
       await expect(c.page.locator('[data-settings-group="account"] p[role="status"]')).toContainText("Progress could not be saved on this device")
     },
@@ -641,6 +642,19 @@ export const recipes: Record<string, Recipe> = {
       await expect(c.page.locator(".ng-listpicker[data-list-picker]"), "the + asks which list").toBeVisible()
       await tap(c, "[data-list-pick-new]", "New list")
       await expect(c.page.locator("[data-list-pick-newname]"), "the name field opens in place").toBeVisible()
+    },
+  },
+  // list-door.spec.ts: a guest whose device holds no list, on a build with accounts (the fixture's)
+  "list-door": {
+    via: "presses",
+    run: async (c) => {
+      await boot(c, "/", { beforeNavigate: beforeNeuralAuthNavigate })
+      await waitNeuralAuthOwner(c.page, null)
+      await openDrawer(c)
+      await systemsIn(c)
+      await tap(c, '[data-explore-section="Positions"]', "Positions")
+      await tap(c, '[data-list-add][data-list-surface="explore"]', "a row's star")
+      await expect(c.page.locator("[data-list-door]"), "the door").toBeVisible()
     },
   },
   // lists-move.spec.ts `openMove`: ⋮, then Move to…

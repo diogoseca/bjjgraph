@@ -8611,7 +8611,7 @@
    "route": "none",
    "routeNote": "Switched off unless METER_HOLD is 'on'",
    "viewport": "both",
-   "notes": "Keeps the title and the article's first 80+ character paragraph, then 'New pages open again on <d Month yyyy>. …'; TOC emptied, structured data stripped. The app reads X-Bjj-Allowance and may draw its own state.",
+   "notes": "Keeps the title and the article's first 80+ character paragraph, then 'New pages open again on <d Month yyyy>. …'; TOC emptied, structured data stripped. The app shows the wall it carries and tells the edge nothing (v1.418.0).",
    "journey": {
     "reached": null,
     "by": [],

@@ -1,6 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
 import { barTakes, journey, masterListSeam } from "../dsl"
+import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk"
 
 /** YOU AND YOUR BELT (v1.401.0; the owner's design lab "medal", 3-4 Dec 2026: #10, #11, #13, #26, #29, #30, #34, #37, #44, #46, #89).
  *
@@ -122,8 +123,8 @@ const drawn = (page: Page) => expect(page.locator(".ng-you-av .ng-belt-art"), "t
 test("the player opens the sidebar: on the foot avatar's very spot, and its press opens the drawer", async ({ page }) => {
   const j = journey(page)
   // the belt's drawing held for the whole test (it never lands): the drawer and its foot are read without it
-  await j.boot("/", { payloads: { "app/belt-art.js": { never: true } } })
-  await page.waitForFunction(() => !!(window as W).__neural?._progressLoaded)
+  await j.boot("/", { payloads: { "app/belt-art.js": { never: true } }, beforeNavigate: beforeNeuralAuthNavigate })
+  await waitNeuralAuthOwner(page, null)
   await expect(page.locator("[data-map-player]"), "the player holds the map's corner").toBeVisible()
   const shut = await page.evaluate(() => {
     const r = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
@@ -160,7 +161,16 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   })
   expect(open.disc, "on the very spot of the foot's avatar (#13)").toEqual(shut.disc)
   expect(shut.play[0] + shut.play[2] / 2, "the map's play is centred over the avatar").toBe(shut.disc[0] + shut.disc[2] / 2)
-  expect(shut.play[1] + shut.play[3] / 2, "at the height of the foot's play (#30)").toBe(open.play[1] + open.play[3] / 2)
+  // THE FOOT'S PLAY (#30) stands over the avatar signed in; a guest's goal is on the avatar's own row since v1.418.0, and what the
+  // map's play stands beside there is "Create account"
+  const join = await page.evaluate(() => { const b = document.querySelector(".ng-join")!.getBoundingClientRect(); return [b.top, b.bottom] })
+  const at = shut.play[1] + shut.play[3] / 2
+  expect(at > join[0] && at < join[1], `a guest's: at the height of Create account (${at} in ${join})`).toBe(true)
+  await signInNeuralAuthSDK(page, "belt-avatar-a", { email: "player@example.com", name: "Player" })
+  if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await j.clickByMouse(".ng-logo", "the drawer icon")
+  await expect(page.locator(".ngAcctChip b"), "premise: signed in, the drawer open").toHaveText("Player")
+  await expect.poll(() => page.evaluate(() => { const b = document.querySelector("[data-goal-slab] .ng-goal-play")!.getBoundingClientRect(); return b.top + b.height / 2 }),
+    { message: "signed in: at the height of the foot's play (#30)" }).toBe(at)
 })
 
 test("the player gives way to a hovered pair's name: on Mount's page at 1440, Elbow Escape from Back's name keeps the clear side and its star takes the press", async ({ page }) => {
@@ -347,7 +357,7 @@ test("the play opens Master the game, and the slab says a real practice count", 
   // back to the list: the slab's own words again, with the same count
   await j.clickByMouse(".ng-drawer-brand", "back to the drawer's list")
   await expect(page.locator("[data-goal-slab]")).not.toHaveAttribute("data-practicing", "")
-  await expect(page.locator("[data-goal-line]")).toHaveText((before.done + 1) + " of " + before.goal + " · reach today's goal")
+  await expect(page.locator("[data-goal-line]")).toHaveText((before.done + 1) + " of " + before.goal + " today")   // a guest's words (v1.418.0)
 })
 
 /** Master the game's list open with a number: the slab practising, the belt row's own words read, the deferred pace landed. */
@@ -661,7 +671,9 @@ test.describe("LAB PARITY (v1.401.0): the map's rail and the drawer's foot wear 
     playHover: { bg: "rgba(255, 255, 255, 0.06)", color: "rgb(255, 255, 255)", filter: "none" },
     playPressed: "matrix(0.95, 0, 0, 0.95, 0, 0)",
     mapDisc: "rgba(0, 0, 0, 0.32) 0px 0px 0px 1px",
-    footDisc: "rgba(0, 0, 0, 0.32) 0px 0px 0px 1px, rgba(0, 0, 0, 0.3) 0px 0px 3px 1px",
+    // a guest's disc is the quiet grey of v1.418.0; signed in it keeps the lab's glow (guest-foot.spec.ts claim 4 pins it:
+    // "rgba(0, 0, 0, 0.32) 0px 0px 0px 1px, rgba(0, 0, 0, 0.3) 0px 0px 3px 1px")
+    footDisc: "rgba(150, 170, 210, 0.2) 0px 0px 0px 1px inset",
     mapTag: "rgba(0, 0, 0, 0.55) 0px 1px 3px 0px",
     footTag: "rgba(0, 0, 0, 0.55) 0px 1px 2px 0px, rgba(255, 255, 255, 0.2) 0px 0px 0px 0.5px inset",
     foot: { bg: "rgba(0, 0, 0, 0)", image: "linear-gradient(rgba(15, 17, 30, 0.2), rgba(15, 17, 30, 0.6))" },
@@ -703,7 +715,7 @@ test.describe("LAB PARITY (v1.401.0): the map's rail and the drawer's foot wear 
     else await j.clickByMouse("[data-map-player]", "the player on the map")
     await expect.poll(() => page.evaluate(() => !!(window as W).__neural._beltArt && !!(window as W).__neural.deckShown && !document.querySelector(".ng-drill")!.hasAttribute("data-foot-wait")),
       { message: "premise: the drawer shows, the belt's drawing in (the foot's tag)" }).toBe(true)
-    expect.soft((await style(page, ".ngAcctChip .ng-badge-av")).shadow, "the foot's disc keeps its glow (the lab's #10)").toBe(LOOK.footDisc)
+    expect.soft((await style(page, ".ngAcctChip .ng-badge-av")).shadow, "the foot's disc, a guest's (signed in: the lab's #10)").toBe(LOOK.footDisc)
     expect.soft((await style(page, ".ngAcctChip [data-belt-tag]")).shadow, "the foot's tag keeps its own (the lab's #10)").toBe(LOOK.footTag)
     const wrap = await style(page, ".ng-acctwrap")
     expect.soft({ bg: wrap.bg, image: wrap.image }, "the foot: a band darkening downward (the lab's #2 under #10, #12)").toEqual(LOOK.foot)

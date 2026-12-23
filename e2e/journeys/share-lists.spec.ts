@@ -2,6 +2,7 @@ import { test, expect, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { journey } from "../dsl";
+import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk";
 
 /**
  * THE GYM-WHATSAPP SHARE LINK.
@@ -1016,11 +1017,15 @@ test("/l leaks into NOTHING a crawler reads: not the sitemap, not llms.txt, not 
 
 // ────────────────────────────────────────────── the header + : how a list is born (v1.97.0)
 
+// SIGNED IN SINCE v1.418.0: a guest with no list meets the list door here (list-door.spec.ts), on every build that has accounts, and
+// the deploys, where this one runs, do. So the player is an account with no list; every claim below is what it was.
 test("the + beside Your lists creates a class list — the one deliberate creation control @curated", async ({
   page,
 }) => {
   const j = journey(page);
-  await j.boot("/");
+  await j.boot("/", { beforeNavigate: beforeNeuralAuthNavigate });
+  await waitNeuralAuthOwner(page, null);
+  await signInNeuralAuthSDK(page, "share-lists-coach", { email: "player@example.com", name: "Coach" });
   await j.land("Mount Top");
   await openExplore(page);
 

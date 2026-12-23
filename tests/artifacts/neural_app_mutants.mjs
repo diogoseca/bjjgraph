@@ -572,7 +572,7 @@ const controls = [
   ['foot-focus', 'sidebar.spec.ts', 'a finger on the badge opens Settings on Account',
     [['_footPress(t,e){this._modalBack=t.detail?null:t.currentTarget,', '_footPress(t,e){this._modalBack=t.currentTarget,']],
     "a tap's Settings hands no focus back to the badge"],
-  ['foot-focus-key', 'sidebar.spec.ts', 'keyboard: Tab walks the foot in reading order',
+  ['foot-focus-key', 'sidebar.spec.ts', 'keyboard: Tab walks the foot, every control once',
     [['this._modalBack?.focus({preventScroll:!0}),this._modalBack=null}closeModalIfOpen', 'this._modalBack=null}closeModalIfOpen']],
     'focus is back on the cog'],
   // the foot grew 24 px under the card for the last line (`--ng-you-pb` 12 -> 48: 36 in the design, and 12 of air above the line by the orchestrator's ruling); the map's player must follow it, not keep 12
@@ -588,8 +588,9 @@ const controls = [
     "the card counts no-gi"],
   // the orchestrator's ruling on the last line's air: the line flush under the row again (the design's first cut), so it takes the
   // guest's Log in / Save's bottom 7.5 px; red at whichever target loses those points first (the line's words or the link)
-  ['foot-air', 'sidebar-foot.spec.ts', "the last line's targets, 1440x900", [],
-    'all nine points of its',
+  // (v1.418.0: a guest's link has the last line under it only with Master the game open, so the claim is read there)
+  ['foot-air', 'guest-foot.spec.ts', '5\\. Master the game open: Log in, then Save.*1280x800 mouse', [],
+    'all nine points of its 44 px target',
     [['max-width:260px;top:calc(100% + 12px);height:24', 'max-width:260px;top:100%;height:24']]],
   // the map's player steps aside for a surface that is arriving (its entry starts at opacity 0): read as absent again, the dock's
   // frame, which reads the bar at its entry's first frame, finds the corner free. (Its first row ran "the page closed (631)" and
@@ -609,7 +610,7 @@ const controls = [
     'the account reported again: the field is the same'],
   // ...and the card's "Not saving on this device" waiting for the next badge paint after a write the device refused
   ['foot-err-now', 'sidebar-foot.spec.ts', 'a write that fails says so on the card at once',
-    [['return t!==!!this._progressStorageError&&this._paintKnown(),e}', 'return e}']],
+    [['return t!==!!this._progressStorageError&&this._paintBadge(),e}', 'return e}']],
     'the write refused: the card says so at once'],
   // the PR's e2e-full (the foot 36 px up): the crowd check blind to the card's arrows, which hang outside their nav's box
   ['crowd-arrows', 'card-section.spec.ts', 'its arrows tight in their lanes .1024x768.',
@@ -754,6 +755,62 @@ const controls = [
     [['this.isMobile()&&innerHeight<844){', '!0){']], 'nothing writes a scroll'],
   ['fault2-scrolls-with-all-in-view', 'covered-card.spec.ts', 'U35 D-433 the asking question .*390x631',
     [['i.getBoundingClientRect().bottom>a&&(n.scrollTop', '(n.scrollTop']], 'no automatic scroll writer through Answer for Points'],
+  // GUEST-PANEL (v1.418.0): a guest's foot of the sidebar (`_paintBadgeCta`, helmet.html `[data-guest]`) and the list door (`_listDoor`,
+  // `_listBack`). One row per claim a player can see; who is a guest, which tab reopens the menu and what it waits for are rules, their
+  // mutants in tests/list_door.test.mjs. NOT ROWS, equivalent in a browser: the account's own half of `guest` (a definite guest is never
+  // signed in, so `ngAuthIsGuest` answers it alone), and the wait for the first pull (the fixture's pull lands first).
+  ['guest-foot-join', 'guest-foot.spec.ts', '1\\. the button with Log in beside it.*390x631 touch',
+    [['openJoin:()=>this._saveLineSave()', 'openJoin:()=>this.openAuth("login")']], 'the account form'],
+  ['guest-foot-link-under', 'guest-foot.spec.ts', '1\\. the button with Log in beside it.*390x631 touch', [], 'Log in beside it, on its right',
+    [['right:8px;top:-41px', 'right:72px;top:-41px']]],
+  ['guest-foot-goal-under', 'guest-foot.spec.ts', '1\\. the button with Log in beside it.*1280x800 mouse', [], 'all nine points of its box are its own',
+    [['z-index:1;left:70px;right:56px', 'z-index:1;left:44px;right:56px']]],
+  ['guest-foot-links', 'guest-foot.spec.ts', '1\\. the button with Log in beside it.*1280x800 mouse', [], "to the button row's right edge",
+    [['[data-guest] .ng-last{max-width:none}', '']]],
+  ['guest-foot-avatar', 'guest-foot.spec.ts', '1\\. the button with Log in beside it.*390x631 touch', [], "a guest's avatar is quiet",
+    [['[data-guest] .ng-you-av .ng-badge-av{background:#262d44', '[data-guest] .ng-you-av .ng-badge-av{background-color:#262d44']]],
+  ['guest-foot-kept', 'guest-foot.spec.ts', '2\\. where the cards are kept.*390x631 touch',
+    [['?"Kept in this browser only":""', '?"":""']], 'kept here, the link still Log in, and no save line'],
+  ['guest-foot-refused', 'guest-foot.spec.ts', '2\\. where the cards are kept.*1280x800 mouse',
+    [['return t!==!!this._progressStorageError&&this._paintBadge(),e}', 'return t!==!!this._progressStorageError&&this._paintKnown(),e}']], 'a refused write, said at once in amber'],
+  // the belt's line over the badge again, where v1.401.0 to v1.416 had it with no belt row on screen: its ask and its place, both
+  ['guest-foot-belt-line', 'guest-foot.spec.ts', '2\\. where the cards are kept.*390x631 touch',
+    [['this._paintGoal(),!e.size)return;', 'this._paintGoal(),this._placeBeltLine(),!e.size)return;'],
+      ['.find(s=>s.getClientRects().length);if(!t)return;let e=this._saveLineFor("belt"', '.find(s=>s.getClientRects().length)||this.accountRef.current.firstElementChild;if(!t)return;let e=this._saveLineFor("belt"']],
+    'kept here, the link still Log in, and no save line'],
+  // the number is in before Master the game opens: only the layout's own ask finds the row on screen
+  ['save-line-shown', 'save-lines.spec.ts', 'belt \\(390x631 touch\\): his first number',
+    [['(o.style.display=r?"flex":"none"),s&&this._placeBeltLine();', '(o.style.display=r?"flex":"none");']], 'data-save-line="belt"'],
+  ['guest-foot-practice', 'guest-foot.spec.ts', '3\\. Master the game open.*390x631 touch',
+    [['=!a&&!e&&', '=!a&&']], 'no button, and the slab its full self'],
+  ['guest-foot-signed-button', 'guest-foot.spec.ts', '4\\. signed in.*390x631 touch', [], 'every part of the signed-in foot',
+    [['.ng-acctwrap:not([data-guest])>.ng-join{display:none}', '']]],
+  ['guest-foot-signed-moved', 'guest-foot.spec.ts', '4\\. signed in.*1280x800 mouse', [], 'every part of the signed-in foot',
+    [['[data-guest] .ng-goal-line{font-size:14px', '.ng-goal .ng-goal-line{font-size:14px']]],
+  ['list-door-star', 'list-door.spec.ts', '1\\. no list on the device.*390x631 touch',
+    [['if(t.innerHTML="",this._listDoor()){', 'if(t.innerHTML="",!1){']], 'the star: the door is up'],
+  ['list-door-row', 'list-door.spec.ts', '1\\. no list on the device.*390x631 touch', [], 'the star: the door',
+    [['[data-list-door]{width:auto;padding:14px;white-space:nowrap}', '[data-list-door]{padding:14px}']]],
+  ['list-door-plus', 'list-door.spec.ts', '1\\. no list on the device.*1280x800 mouse',
+    [['if(this._listDoor()){this.openListPicker("","lists-head",o);return}', '']], 'the +: the door is up'],
+  ['list-door-not-now', 'list-door.spec.ts', '1\\. no list on the device.*390x631 touch',
+    [['l.addEventListener("click",()=>this.closeListPicker()),o.focus();return}', 'l.addEventListener("click",()=>{this.closeListPicker(),this.set("listDoor",1)}),o.focus();return}']], "every key of the browser's storage as it was, byte for byte"],
+  ['list-door-forgets', 'list-door.spec.ts', '2\\. logged in from the door by email.*1280x800 mouse',
+    [['this.closeListPicker(),this.openAuth("create",e)', 'this.closeListPicker(),this.openAuth("create")']], 'signed in'],
+  ['list-door-google', 'list-door.spec.ts', '3\\. through Google.*390x631 touch',
+    [['===(i.page||"/")||a&&o==="/")&&', '===(i.page||"/"))&&']], 'back from Google'],
+  ['list-door-holder', 'list-door.spec.ts', '4\\. a device that holds a list.*390x631 touch',
+    [['!!window.__SUPABASE_URL&&!this.listsArray().length&&', '!!window.__SUPABASE_URL&&']], "today's menu, its one list"],
+  ['list-door-received', 'list-door.spec.ts', '5\\. a class received.*1280x800 mouse',
+    [['this._listDoor()?this.openListPicker("","shared-save",a):this.saveSharedList()', 'this.saveSharedList()']], 'Save on a received class: the door is up'],
+  ['list-door-decks', 'list-door.spec.ts', '6\\. the decks land.*from the map \\(390x631 touch',
+    [['&&!(e&&!s==!i&&(this._pickAnchor?.isConnected??!0))&&this.closeListPicker()', '&&this.closeListPicker()']], 'the same menu is still there'],
+  ['list-door-decks-mid', 'list-door.spec.ts', '6\\. the decks land.*from the drawer \\(1280x800 mouse',
+    [['(this._pickAnchor?.isConnected??!0)', '(this._pickAnchor?.isConnected??!1)']], 'the same menu is still there'],
+  ['list-door-seat-id', 'list-door.spec.ts', '6\\. the decks land.*from the map \\(1280x800 mouse',
+    [['this.siteIdOf(n.getAttribute("data-list-add"))===t', 'n.getAttribute("data-list-add")===t']], 'it hangs from the star on the map'],
+  ['list-door-middle', 'list-door.spec.ts', '7\\. back from Google at the front door.*390x631 touch',
+    [['bottom:i/2,width:0}', 'bottom:i/2}']], 'as far from the left edge as from the right'],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
