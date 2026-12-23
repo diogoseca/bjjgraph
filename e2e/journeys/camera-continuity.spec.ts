@@ -125,7 +125,7 @@ const VIEWPORTS = [
 type Sample = {
   t: number; W: number; H: number; cx: number; cy: number; vw: number;
   fi: number; fx: number | null; fy: number | null; lo: number | null; xl: number | null; xr: number | null;
-  rows: number | null; bottom: number; film: number | null; pane: number; evBottom: number; head?: number[] | null; why?: any;
+  rows: number | null; bottom: number; film: number | null; pane: number; evBottom: number; head?: number[] | null; why?: any; unlit?: boolean;
 };
 
 /** One frame: pump 1/60 s, then read what the frame drew. */
@@ -178,7 +178,7 @@ const frame = (page: Page) =>
     const head = hp ? [W / 2 + (hp.x - a.cam.cx) * s, H / 2 + (hp.y - a.cam.cy) * s] : null;
     return { t: a.now, W, H, cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, fi: a.focusIdx, fx, fy, lo, xl, xr,
       rows: rows.length ? Math.min(...rows) : null, bottom: tops.length ? Math.min(...tops) - 12 : H - 16,
-      film, pane, evBottom, head, why } as any;
+      film, pane, evBottom, head, why, unlit: !!a._camOpen && !a._camOpen.restart && a._arriveLabelT != null && a.now < a._arriveLabelT } as any;
   }) as Promise<Sample>;
 
 /** D-354 (B2's class, by mechanism): on CI, roll-execution's identical phone pick was force-scrolled by
@@ -251,9 +251,11 @@ const expectContinuous = (S: Sample[], width: number, what: string, fromRest = t
  *  highest row by 2px — the landing-reveal spec's own test.
  *  D-350b: a pair ENTIRELY off screen covers nothing, so a frame whose whole silhouette (the 1.6r
  *  `lo` uses) lies outside [0, W] is excluded; a partly visible pair stays asserted. Both counts
- *  are reported, and fewer than 31 asserted frames fail, so an all-off-screen run cannot pass. */
+ *  are reported, and fewer than 31 asserted frames fail, so an all-off-screen run cannot pass.
+ *  v1.419.0: a first opening's glide shows the whole map, its place not yet named or lit, and its board may be in by then (the files
+ *  are there on frame one here): those frames have no focus to cover. From the frame that lights the place, all of them count. */
 const expectClearOfRows = (S: Sample[], width: number, what: string) => {
-  const up = S.filter((x) => x.fi >= 0 && x.rows != null && x.lo != null);
+  const up = S.filter((x) => x.fi >= 0 && !x.unlit && x.rows != null && x.lo != null);
   const asserted = up.filter((x) => x.xr! > 0 && x.xl! < x.W);
   const counts = `asserted ${asserted.length}, excluded ${up.length - asserted.length} (whole silhouette off screen)`;
   test.info().annotations.push({ type: "clear-of-rows", description: `${what} @${width}: ${counts}` });
@@ -337,14 +339,14 @@ for (const viewport of VIEWPORTS) {
       const j = journey(page);
       await j.boot("/");
       await j.rig("ai-skill", [0.5]); await j.rig("role", [0]); await j.rig("max-moves", [0.5]);
-      const S = await record(page, 60 * 5);   // the opening to rest, 3.7 s since OPEN1 (was 9.4), + settle
+      const S = await record(page, 60 * 5);   // the opening to rest, 2.4 s from its pick (3.7 s in at the latest), + settle
       const m = expectContinuous(S, W, "roll start");
       expectClearOfRows(S, W, "roll start");
       // v1.237.0: the opening is a directed pose per frame (`_openingPose`), not a flight. Either way a
       // run that drove neither measures only the spring.
       const directed = await page.evaluate(() => (window as any).__neural._camPoses || 0);
-      // ~222 directed frames since OPEN1 (first frame to landing 3.7 s; was ~550)
-      expect(directed, "the arrival was directed (a run with no directed frame measures only the spring)").toBeGreaterThan(180);
+      // 145 directed frames since v1.419.0 (2.4 s from the pick, which comes with the curriculum: on the first frame here; was ~222)
+      expect(directed, "the arrival was directed (a run with no directed frame measures only the spring)").toBeGreaterThan(130);
       test.info().annotations.push({ type: "motion", description: JSON.stringify(m) });
     });
 

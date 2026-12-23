@@ -2,6 +2,15 @@
 // zoom curve, the path (pick hand-over, hold, rise, landing, bounds), the integrator's pose branch, the
 // board, reduced motion and the gesture hand-over. The same claims are measured in a real browser
 // through draw()'s transform by e2e/journeys/opening-camera.spec.ts.
+// Since v1.419.0 two laws: a RESTART keeps the one above; the FIRST opening (the front page's, and a place's own page's) glides the
+// whole map once and then turns about its lit place, and its board comes once, whole, where it stands (NG_CAM_OPEN_GLIDE), read frame
+// by frame on the real pages by e2e/journeys/opening-once.spec.ts. Gone with the old first law, and not only from here: the anchor on
+// the node's drift, the node's rise, and the landing that slowed down for its rows (OPEN2; the board waits by itself now, below).
+// MUTANTS (v1.419.0, 23 Dec 2026), 20 of the source, each red here at the claim it breaks: a linear glide, the place 3% off its point,
+// a flight a second longer; a stall skipped, one that ends on the pick's own frame, the light not moved on with it; the board let in as
+// soon as its rows are mounted, whole for one frame only, the count not started again, its article, its question's file, that file's
+// list or the hand's own hold not waited for, no bound to the wait, a failed reader waited for (front page, own page), late rows that
+// take taps; reduced motion ignored; the own page's seat ending its own opening; a drag that drops a board not up yet.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -10,7 +19,7 @@ import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 const source = readFileSync(new URL("../neural/src/app.src.jsx", import.meta.url), "utf8");
 const evalApp = (tail) => new Function("DCLogic", "React", `${knowledgeSource}\n${source}\n${tail}`)(class {}, { createRef: () => ({ current: null }) });
 const Component = evalApp("return Component;");
-const K = evalApp("return { ngOpenZoom, ngBezier, NG_CAM_OPEN_EASE, NG_CAM_OPEN_LAND, NG_CAM_OPEN_RISE, NG_CAM_OPEN_ANCHOR, NG_CAM_OPEN_OUT, NG_CAM_OPEN_OUT_SPEED, NG_CAM_OPEN_PICK, NG_CAM_OPEN_STALL_MS, NG_CAM_OPEN_FAINT, NG_READER_FIRST_LAYOUT_MS, NG_CAM_OPEN_WAIT_E, NG_CAM_OPEN_WAIT_TAU, NG_CAM_OPEN_WAIT_OUT };");
+const K = evalApp("return { ngOpenZoom, ngBezier, NG_CAM_OPEN_EASE, NG_CAM_OPEN_LAND, NG_CAM_OPEN_RISE, NG_CAM_OPEN_GLIDE, NG_CAM_OPEN_HOLD, NG_CAM_OPEN_V0, NG_CAM_OPEN_OUT, NG_CAM_OPEN_OUT_SPEED, NG_CAM_OPEN_PICK, NG_CAM_OPEN_STALL_MS, NG_CAM_OPEN_FAINT, NG_READER_FIRST_LAYOUT_MS };");
 // the app's own kicker (an instance field, which Object.create skips): the reveal is this long after the pick (OPEN1: 0.8 s)
 const KICK = Number(/\n  NG_ARRIVE_KICKER = ([\d.]+);/.exec(source)[1]);
 const make = () => Object.assign(Object.create(Component.prototype), {
@@ -30,6 +39,10 @@ test("the first opening is directed unless something else owns the board or the 
     a._retireCamOpen();
     assert.equal(a._firstOpening(), null, "never re-enters: later rolls mint their own token in startRoll");
   }
+  const a = Object.assign(make(), { _legalHold: true });
+  assert.equal(a._firstOpening(), null, "a legal page's box is up: not yet");
+  a._legalHold = false;
+  assert.ok(a._firstOpening(), "...and it plays once the box closes");
 });
 
 test("the zoom curve: endpoints, monotone, starts at v0, touches down at rest on its peak", () => {
@@ -95,38 +108,62 @@ const bounds = (live) => {
   return { kick, move, jerk, spike };
 };
 
-test("the first opening: hands over at the pick without a step or a reversal, holds until the board, rises, lands exactly and softly", () => {
-  const { a, q } = world();
-  const op = { pick: null, cancelled: false };
-  const live = fly(a, q, op, 600, 0, (t) => { if (op.pick == null && t - op.t0 > K.NG_CAM_OPEN_PICK) op.pick = t; }).filter(Boolean);
-  const E = op.pick + KICK, last = live.at(-1);
-  assert.ok(last.pose.last && Math.abs(last.t - op.land) < dt, "lands at pick + NG_CAM_OPEN_LAND");
-  assert.ok(Math.abs(op.land - op.t0 - (K.NG_CAM_OPEN_PICK + K.NG_CAM_OPEN_LAND)) < 1e-9 && K.NG_CAM_OPEN_PICK + K.NG_CAM_OPEN_LAND <= 3.75,
-    `OPEN1: first frame to landing is the scaled clock, ${K.NG_CAM_OPEN_PICK + K.NG_CAM_OPEN_LAND} s (was 9.2)`);
-  assert.ok(Math.abs(last.node.x - 163) < 1e-6 && Math.abs(last.node.y - 171) < 1e-6, "lands on the band framing");
-  for (let i = 1; i < live.length; i++) assert.ok(live[i].pose.w <= live[i - 1].pose.w + 1e-9, "the zoom never reverses");
-  assert.ok(Math.log(live[0].pose.w / live[30].pose.w) > 0.01, "the zoom is already moving in the first half-second");
-  const k = live.findIndex((f) => f.t >= op.pick), dv = (i) => ({ x: live[i].node.x - live[i - 1].node.x, y: live[i].node.y - live[i - 1].node.y });
-  const v0 = dv(k), step = (i) => Math.hypot(dv(i).x - dv(i - 1).x, dv(i).y - dv(i - 1).y);
-  // a DIFFERENTIAL (OPEN1): at x0.4 the zoom's own frame-to-frame acceleration is 0.025 px, over the old fixed 0.02; a step
-  // is a change of velocity beyond the one the frame before the pick already had. Read on the pick frame AND the next: the
-  // pick frame's pose is the intro's by construction, so the old check (that frame alone) passed a node that stopped dead at
-  // the pick (mutant U1b, OPEN1: red now on the frame after)
-  for (const i of [k, k + 1])
-    assert.ok(step(i) <= 1.1 * step(k - 1) + 0.005, `no velocity step at the pick (frame ${i - k}: ${step(i).toFixed(4)} against ${step(k - 1).toFixed(4)} before it)`);
-  for (let i = k + 1; live[i].t <= op.pick + K.NG_CAM_OPEN_ANCHOR; i++) assert.ok(dv(i).x * v0.x + dv(i).y * v0.y >= -1e-9, "the drift never reverses");
-  const held = live.filter((f) => f.t >= op.pick + K.NG_CAM_OPEN_ANCHOR && f.t < E);
-  assert.ok(held.length > 20 && held.every((f) => Math.hypot(f.node.x - held[0].node.x, f.node.y - held[0].node.y) < 1e-6), "no rise before the board");
-  const rising = live.filter((f) => f.t >= E && f.t <= E + K.NG_CAM_OPEN_RISE);
-  for (let i = 1; i < rising.length; i++) assert.ok(rising[i].node.y <= rising[i - 1].node.y + 1e-9, "the rise only rises");
-  const tail = live.slice(-3).map((f, i, L) => (i ? Math.abs(Math.log(f.pose.w / L[i - 1].pose.w)) / dt : 0));
-  // against its own peak (OPEN1): at x0.4 the last frame's rate is 0.02 ln-width/s, over the old fixed 0.01, and still
-  // 1.4% of the peak, as 0.01 was 1.8% of the old one
-  const peak = Math.max(...live.map((f, i) => (i ? Math.abs(Math.log(f.pose.w / live[i - 1].pose.w)) / dt : 0)));
-  assert.ok(Math.max(...tail) < 0.02 * peak, `touches down at rest (${tail}, peak ${peak.toFixed(3)})`);
-  const b = bounds(live);
-  assert.ok(b.kick < 6 && b.move < 48, `camera-continuity's phone bounds: kick ${b.kick} move ${b.move}`);
-  assert.ok(b.spike < 0.005, `the zoom rate is continuous frame to frame: no step (${b.spike.toFixed(4)}; its largest change ${b.jerk.toFixed(4)}, braking)`);
+// `at`: when the place is drawn (null: a place's own page, known on its first frame)
+const firstFlight = (at) => {
+  const { a, q } = world(), op = a._camOpen = { pick: null, cancelled: false, ...(at == null && { url: true, idx: 0 }) };
+  if (at == null) { a.currentPos = null; a.focusIdx = -1; }
+  const live = fly(a, q, op, 600, 0, (t) => { if (at != null && op.pick == null && t >= at) op.pick = t; }).filter(Boolean);
+  return { a, op, live, q };
+};
+for (const [name, at] of [["the front page, its place drawn at once", 0], ["the front page, its place drawn late", K.NG_CAM_OPEN_PICK], ["a place's own page", null]])
+  test(`the first opening, ${name}: one glide, then only the distance changes, landing softly on the band framing`, () => {
+    const { op, live } = firstFlight(at), last = live.at(-1), lit = live.filter((f) => f.t >= op.pick + K.NG_CAM_OPEN_GLIDE);
+    assert.ok(last.pose.last && Math.abs(last.t - op.pick - K.NG_CAM_OPEN_LAND) < dt + 1e-9, `lands ${K.NG_CAM_OPEN_LAND} s after the pick (${(last.t - op.pick).toFixed(3)})`);
+    assert.ok(last.t - live[0].t <= 3.75, "and never later than the opening it replaces: 3.7 s from the first frame");
+    assert.ok(Math.abs(last.node.x - 163) < 1e-6 && Math.abs(last.node.y - 171) < 1e-6, "lands on the band framing");
+    assert.ok(lit.length > 60 && lit.every((f) => Math.hypot(f.node.x - 163, f.node.y - 171) < 1e-6), "from the glide's end the place stands at its one point of the screen");
+    for (let i = 1; i < live.length; i++) assert.ok(live[i].pose.w <= live[i - 1].pose.w + 1e-9, "the zoom never reverses");
+    assert.ok(Math.log(lit[0].pose.w / last.pose.w) > 0.6 * Math.log(live[0].pose.w / last.pose.w) - (at || 0) * 0.3, "most of the zoom is still to come when it lights");
+    if (at) for (const f of live.filter((f) => f.t < op.pick)) assert.ok(Math.abs(f.pose.x) < 1e-9 && Math.abs(f.pose.y) < 1e-9, "before there is a place the whole map comes closer about its centre");
+    const dv = (i) => [live[i].node.x - live[i - 1].node.x, live[i].node.y - live[i - 1].node.y], rate = (i) => Math.log(live[i - 1].pose.w / live[i].pose.w) / dt;
+    const k = Math.max(2, live.findIndex((f) => f.t >= op.pick));
+    for (const i of [k, k + 1]) {
+      assert.ok(Math.hypot(dv(i)[0] - dv(i - 1)[0], dv(i)[1] - dv(i - 1)[1]) < 0.6, `the place takes no step at the pick (frame ${i - k}): a glide at one speed would start at 4 px a frame`);
+      assert.ok(Math.abs(rate(i) - rate(i - 1)) < 0.05, `and the zoom none (frame ${i - k}: ${(rate(i) - rate(i - 1)).toFixed(3)})`);
+    }
+    assert.ok(rate(2) > 0.05, "the zoom is already moving on the first frames");
+    const rates = live.slice(1).map((_, i) => rate(i + 1));
+    assert.ok(Math.max(...rates.slice(-3)) < 0.08 * Math.max(...rates), `touches down at rest (its last three frames: ${rates.slice(-3).map((x) => x.toFixed(3))}, its peak ${Math.max(...rates).toFixed(2)})`);
+    const b = bounds(live);
+    assert.ok(b.kick < 6 && b.move < 48, `camera-continuity's phone bounds: kick ${b.kick} move ${b.move}`);
+    assert.ok(b.spike < 0.005, `the zoom rate is continuous frame to frame: no step (${b.spike.toFixed(4)})`);
+  });
+
+test("a frame the machine could not draw is not skipped: the first opening goes on where it stood", () => {
+  // the reader and the article are built on the main thread while the map flies: 1.4 s without a frame, measured on a place's own page
+  const run = (stall) => {
+    const { a, q } = world(), op = a._camOpen = { url: true, idx: 0, pick: null, cancelled: false }; a.currentPos = null; a.focusIdx = -1;
+    const live = fly(a, q, op, 20).concat(fly(a, q, op, 300, 19 * dt + stall)).filter(Boolean);
+    return { a, live, step: Math.log(live[19].pose.w / live[20].pose.w), lasted: live.at(-1).t - live[0].t };
+  };
+  const smooth = run(dt), held = run(1.4);
+  assert.ok(held.step < 0.35 * Math.log(held.live[19].pose.w / held.live.at(-1).pose.w), `the zoom does not jump over the stall (${held.step.toFixed(2)} of the ln-width)`);
+  assert.ok(Math.abs(held.lasted - smooth.lasted - (1.4 - 0.25)) < 2 * dt, `...it plays out after it (${held.lasted.toFixed(2)} s against ${smooth.lasted.toFixed(2)})`);
+  assert.ok(Math.abs(held.a._arriveLabelT - smooth.a._arriveLabelT - 1.15) < 1e-9, "and the place still lights when the glide ends, not before");
+  assert.ok(Math.abs(run(0.2).lasted - smooth.lasted) < 2 * dt, "a merely slow frame stretches nothing");
+  // the front page's place drawn on the very frame that ends a stall: its flight starts there
+  const { a, q } = world(), op = a._camOpen = { pick: null, cancelled: false };
+  fly(a, q, op, 20); const live = fly(a, q, op, 300, 2, (t) => { op.pick ??= t; }).filter(Boolean);
+  assert.ok(live.at(-1).pose.last && Math.abs(live.at(-1).t - 2 - K.NG_CAM_OPEN_LAND) < 2 * dt, `it lands ${K.NG_CAM_OPEN_LAND} s after its pick (${live.at(-1).t - 2})`);
+});
+
+test("a place's own page follows the seat its reader takes: the place it lights is the one the board stands on", () => {
+  const { a, q } = world(), op = a._camOpen = { url: true, idx: 1, pick: null, cancelled: false };
+  a.currentPos = null; a.focusIdx = -1; const asked = []; const target = a.rollCamTarget;
+  a.rollCamTarget = (p, travel, idx) => { asked.push(idx); return target(); };
+  fly(a, q, op, 5); a.focusIdx = 0; fly(a, q, op, 5, 5 * dt);
+  assert.deepEqual([...new Set(asked)], [1, 0], "the address's place, then the seat");
+  assert.ok(Math.abs(a._arriveLabelT - K.NG_CAM_OPEN_GLIDE) < 1e-9, "and its light waits for the glide");
 });
 
 test("a restart breathes out to the overview, dives in from rest, holds until the board, lands exactly", () => {
@@ -200,15 +237,13 @@ test("the board is wrap state the CSS turns into styles; a row is styled by wher
     "and only a faint board, or the arrival's name lines, hide anything: " + hides.join(" | "));
   withDocument((nodes) => {
     const { a, wrap } = boardApp(); a.now = 2.5;
-    const op = a._camOpen = { pick: 0, cancelled: false, rise: 0.4, riseDy: 120 };
+    const op = a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.4, riseDy: 120 };
     a._openingBoard(op);
     assert.ok(nodes["ng-open-css"], "the rule set is injected once");
     // v1.253.0 (U114 a): data-ng-book is gone with the article-away view; its one rule ([data-ng-book=off]) was that view's.
     assert.deepEqual([wrap.dataset.ngOpen, wrap.props["--ng-open-o"], wrap.props["--ng-open-y"], wrap.dataset.ngBook], ["board", "0.4", "120.00px", undefined]);
     op.rise = 0.05; a.now = 2.1; a._openingBoard(op);
     assert.equal(wrap.dataset.ngOpen, "faint", "below NG_CAM_OPEN_FAINT the rows take no tap");
-    wrap.dataset = {}; wrap.props = {}; a.now = KICK / 2; op.rise = 0; a._openingBoard(op);
-    assert.equal(wrap.dataset.ngOpen, undefined, "a first opening holds no board before its reveal: there is none");
     a.now = 4.1; op.rise = 1; op.riseDy = 0; a._openingBoard(op);
     assert.equal(wrap.dataset.ngOpen, undefined); assert.equal(wrap.props["--ng-open-o"], undefined); assert.equal(op.boardDone, true);
     clearTimeout(a._openStall);
@@ -223,7 +258,7 @@ test("the board's two values never inherit: they are stamped on the parts that r
     const { a, wrap } = boardApp(), part = () => { const e = { props: {} }; e.style = { setProperty: (k, v) => { e.props[k] = v; }, removeProperty: (k) => { delete e.props[k]; }, getPropertyValue: (k) => e.props[k] ?? "" }; return e; };
     const sec = part(), shelf = part(), card = part(), hand = part();
     Object.assign(a, { _readerEl: sec, _layerDockEl: shelf, _landEl: card, optionsRef: { current: hand }, _landFilmEl: null });
-    const op = a._camOpen = { pick: 0, cancelled: false, rise: 0.4, riseDy: 120 };
+    const op = a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.4, riseDy: 120 };
     a.now = 2.5; a._openingBoard(op);
     for (const [name, e] of [["section", sec], ["shelf", shelf], ["card", card], ["hand", hand]])
       assert.deepEqual([e.props["--ng-open-o"], e.props["--ng-open-y"]], ["0.4", "120.00px"], name + " reads its own stamp: an inherited value on the wrap restyled its whole subtree every frame");
@@ -233,15 +268,65 @@ test("the board's two values never inherit: they are stamped on the parts that r
   });
 });
 
-test("rows that mount before the clock reaches the reveal are styled at once, faint (re-review F4)", () => {
+// THE FIRST OPENING'S BOARD COMES ONCE, WHOLE, WHERE IT STANDS (v1.419.0; in place of "rows that mount before the clock are faint at
+// once" and of the landing that waited for its rows): faint from the first frame, before there is anything to show, until the rows
+// are mounted, placed by the reader and published, and the article is in; then one fade, with no ride. Each wait has its bound
+const firstBoard = (op = {}) => {
+  const { a, wrap } = boardApp(), hand = { held: false, hasAttribute: (k) => k === "data-reader-pending" && hand.held, style: { setProperty() {}, removeProperty() {} } };
+  Object.assign(a, { flashcards: { decks: {} }, _landIdx: 0, nodes: [{ idx: 0 }], deckKeyFor: () => ({ key: "Mount|Top" }), _placed: false, _rowsPlaced: () => a._placed, optionsRef: { current: hand }, _reader: { root: { dataset: { readerReady: "false" }, style: hand.style } } });
+  a._camOpen = { pick: 0, cancelled: false, ...op };
+  const seen = [], step = (t) => { a.now = t; a._openingBoard(a._camOpen); seen.push([t, wrap.dataset.ngOpen, +(wrap.props["--ng-open-o"] ?? 1), wrap.props["--ng-open-y"]]); return seen.at(-1); };
+  const steps = (t) => { step(t); step(t + 0.001); return step(t + 0.002); };   // three frames of one state: whole on all three, it is let in
+  return { a, wrap, hand, step, steps, op: a._camOpen, seen };
+};
+test("the first opening's board: out of sight from the first frame, then in once, whole, with one fade and no ride", () => {
   withDocument(() => {
-    const { a, wrap } = boardApp(); a.now = KICK - 0.1;   // the pick at 0: the rAF clock has not reached the reveal (KICK)
-    const op = a._camOpen = { pick: 0, cancelled: false, rise: 0, riseDy: 0 };
-    a._openingBoard(op);
-    assert.equal(wrap.dataset.ngOpen, undefined, "no rows yet: nothing to style");
-    op.mounted = true; a._openingBoard(op);   // the reveal's wall-clock timer fired first and mounted them
-    assert.equal(wrap.dataset.ngOpen, "faint", "mounted early, the board is faint at once: never a frame at full opacity");
-    assert.equal(wrap.props["--ng-open-o"], "0");
+    const { a, wrap, hand, step, steps, op } = firstBoard();
+    const waits = [["nothing is mounted yet", () => {}], ["the rows are mounted, not placed", () => { op.mounted = true; }], ["placed, but the article is not in", () => { a._placed = true; }],
+      ["the article in, the hand still held for its film", () => { a._reader.root.dataset.readerReady = "true"; hand.held = true; }],
+      // a question that comes as a deck stands 8 px further from the band than none (reader.src.js `step`): late, it moved the whole board
+      ["published, the question's file on its way", () => { hand.held = false; a._deckWaits = { "Mount|Top": 1 }; }],
+      ["...or not even its list", () => { a._deckWaits = {}; a.flashcards = undefined; }]];
+    waits.forEach(([why, then], i) => { then(); assert.deepEqual(steps(0.1 + i * 0.1).slice(1), ["faint", 0, "0.00px"], why); assert.equal(op.E, undefined, why + ": not allowed in yet"); });
+    a.flashcards = { decks: {} };
+    // the reader lays a card that just became a deck out up to two frames later: whole for one frame, or two, is not yet still
+    step(0.65); step(0.66); assert.equal(op.E, undefined, "whole for two frames"); a._deckWaits = { "Mount|Top": 1 }; step(0.67); a._deckWaits = {};
+    step(0.68); step(0.69); assert.equal(op.E, undefined, "...and the count starts again when it is not");
+    const T = 0.7, up = []; for (let i = 0; i <= 60; i++) up.push(step(T + i * dt));
+    assert.ok(up.every((f, i) => !i || !op.boardDone && f[2] >= up[i - 1][2] || op.boardDone), "then it only grows clearer");
+    assert.ok(up.filter((f) => f[1] === "board").every((f) => f[3] === "0.00px"), "standing still: it rides nothing");
+    assert.equal(op.boardDone, true); assert.equal(wrap.dataset.ngOpen, undefined, "and is the player's when it has come");
+    clearTimeout(a._openStall);
+  });
+});
+test("the first opening's board waits no longer than its bounds: a placed board for its article, mounted rows for the reader", () => {
+  withDocument(() => {
+    const slow = firstBoard({ mounted: true }); slow.a._placed = true;   // the article never comes
+    slow.steps(1); slow.steps(1 + K.NG_CAM_OPEN_HOLD - 0.05); assert.equal(slow.op.E, undefined, "inside the hold: not yet");
+    slow.steps(1 + K.NG_CAM_OPEN_HOLD + 0.05); assert.ok(slow.op.E > 1, "past it the hand comes, the article's room empty");
+    const deck = firstBoard({ mounted: true }); deck.a._placed = true; deck.a._reader.root.dataset.readerReady = "true"; deck.a._deckWaits = { "Mount|Top": 1 };   // the question's file never comes
+    deck.steps(1); deck.steps(1 + K.NG_CAM_OPEN_HOLD - 0.05); assert.equal(deck.op.E, undefined); deck.steps(1 + K.NG_CAM_OPEN_HOLD + 0.05); assert.ok(deck.op.E > 1, "nor is the question's file waited for longer than the article");
+    const none = firstBoard({ mounted: true });   // the reader never comes
+    none.steps(1); none.steps(1 + K.NG_CAM_OPEN_LAND - 0.05); assert.equal(none.op.E, undefined); assert.ok(!none.a._rowsLate);
+    none.steps(1 + K.NG_CAM_OPEN_LAND + 0.05); assert.ok(none.op.E > 1, "rows nobody places show as they are");
+    assert.equal(none.a._rowsLate, true, "...and refuse taps until they are placed (OPEN2)");
+    const fail = firstBoard({ mounted: true }); fail.a._readerFailed = true; fail.a._placed = true;
+    fail.steps(1); assert.equal(fail.op.E, 1.002, "a reader that failed is not waited for");
+    const page = firstBoard({ url: true }); page.a._readerFailed = true; page.a._placed = true;
+    page.steps(1); assert.equal(page.op.E, 1.002, "...nor on a place's own page, which it never seated");
+    for (const b of [slow, deck, none, fail, page]) clearTimeout(b.a._openStall);
+  });
+});
+test("a place's own page: its seat is part of its opening, and the next one ends it", () => {
+  withDocument(() => {
+    const { a, op, step, steps } = firstBoard({ url: true, idx: 0 }); a._placed = true; a._reader.root.dataset.readerReady = "true"; a._arriveLabelT = 0.9;
+    step(0.1); assert.equal(op.E, undefined, "no seat yet: no board");
+    op.mine = true; a._endArrival(); a.clearTimers();   // (`rollFromPosition` marks its own seat; the real one is e2e/journeys/opening-once.spec.ts's)
+    assert.equal(a._camOpen, op, "the reader's own seat clears the timers and ends arrivals, but not the one it is part of");
+    assert.equal(op.cancelled, false); assert.equal(a._arriveLabelT, 0.9, "its light still waits for the glide");
+    op.mine = false; op.mounted = true; steps(0.2); assert.equal(op.E, 0.202, "seated, placed, its article in: the board comes");
+    a._endArrival();
+    assert.equal(a._camOpen, null, "another page's seat ends it");
     clearTimeout(a._openStall);
   });
 });
@@ -269,7 +354,7 @@ test("while the reader is awaited the hand reads preparing, never unavailable (r
 test("a release fades to full in 0.2s and its own transitionend clears it, leaving nothing behind", () => {
   withDocument(() => {
     const { a, wrap } = boardApp(); a.now = 2.5;
-    const op = a._camOpen = { pick: 0, cancelled: false, rise: 0.3, riseDy: 90 };
+    const op = a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.3, riseDy: 90 };
     a._openingBoard(op); wrap.fading = [{ offsetHeight: 300, _opacity: "0.3" }]; a._openBoardEnd(true);
     assert.deepEqual([wrap.dataset.ngOpen, wrap.props["--ng-open-o"], wrap.props["--ng-open-y"]], ["release", "1", "0px"]);
     const fire = (propertyName, target) => (wrap.listeners.transitionend || []).slice().forEach((f) => f({ propertyName, target }));
@@ -285,15 +370,15 @@ test("a release fades to full in 0.2s and its own transitionend clears it, leavi
 test("a staged restart takes the board over where it stands; any other retirement releases it", () => {
   withDocument(() => {
     const { a, wrap } = boardApp(); a.now = 2.5;
-    a._camOpen = { pick: 0, cancelled: false, rise: 0.44, riseDy: 193 };
+    a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.44, riseDy: 193 };
     a._openingBoard(a._camOpen);
     a._openHandOff = true; a._retireCamOpen();
     assert.equal(wrap.dataset.ngOpen, "board", "two quick restarts: the old board is not popped back to full");
     assert.deepEqual([a._openO, a._openY], [0.44, 193], "the new token inherits what the board shows");
     wrap.fading = [{ offsetHeight: 300, _opacity: "0.44" }];
-    a._openHandOff = false; a._camOpen = { pick: 0, cancelled: false }; a._retireCamOpen();
+    a._openHandOff = false; a._camOpen = { pick: 0, restart: true, cancelled: false }; a._retireCamOpen();
     assert.equal(wrap.dataset.ngOpen, "release");
-    wrap.fading = []; a._camOpen = { pick: 0, cancelled: false, rise: 0.5 }; a.now = 2.6; a._openingBoard(a._camOpen); a._retireCamOpen();
+    wrap.fading = []; a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.5 }; a.now = 2.6; a._openingBoard(a._camOpen); a._retireCamOpen();
     assert.equal(wrap.dataset.ngOpen, undefined, "nothing fading: cleared at once, never a release that no transitionend would end");
     clearTimeout(a._openStall);
   });
@@ -302,13 +387,13 @@ test("a staged restart takes the board over where it stands; any other retiremen
 test("the last resort: a faint board whose clock stops brings its rows back; a live clock never trips it", async () => {
   await withDocument(async () => {
     const { a, wrap } = boardApp(); a.now = 2.05;
-    const op = a._camOpen = { pick: 0, cancelled: false, rise: 0.02, riseDy: 200 };
+    const op = a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.02, riseDy: 200 };
     a._openingBoard(op);
     assert.equal(wrap.dataset.ngOpen, "faint");
     await new Promise((r) => setTimeout(r, K.NG_CAM_OPEN_STALL_MS + 150));
     assert.equal(wrap.dataset.ngOpen, "board", "never hidden, only faint");
     assert.equal(wrap.props["--ng-open-o"], "0.02", "and the clock that stopped is not overruled: it shows what it showed");
-    const live = a._camOpen = { pick: 0, cancelled: false, rise: 0.02, riseDy: 200 };
+    const live = a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.02, riseDy: 200 };
     for (let i = 0; i < 4; i++) { a.now = 2.1 + i * 0.01; a._openingBoard(live); await new Promise((r) => setTimeout(r, K.NG_CAM_OPEN_STALL_MS * 0.6)); }
     assert.equal(wrap.dataset.ngOpen, "faint", "frames keep coming: the faint window is the rise's own");
     clearTimeout(a._openStall);
@@ -318,7 +403,7 @@ test("the last resort: a faint board whose clock stops brings its rows back; a l
 test("the Win chance is asked again when the board shows and when it ends: a refusal while faint is never final (D-354)", () => {
   withDocument(() => {
     const { a, wrap } = boardApp(); let asked = 0; a._ensureGameValues = () => { asked++; };
-    const op = a._camOpen = { pick: 0, cancelled: false, rise: 0.05, riseDy: 200 };
+    const op = a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.05, riseDy: 200 };
     a.now = 2.05; a._openingBoard(op);
     assert.equal(wrap.dataset.ngOpen, "faint"); assert.equal(asked, 0, "a faint board's hand is hidden: nothing to ask yet");
     op.rise = 0.06; a.now = 2.06; a._openingBoard(op); assert.equal(asked, 0, "still faint");
@@ -350,36 +435,47 @@ test("a landing's hand waits for the reader's first layout of it, and that layou
   assert.equal(asked, 1, "and asks the Win chance again once that layout has adopted (and held, or not) the hand");
 });
 
-test("reduced motion: the whole graph until the board, then the landing once it holds still, and the board is never styled", () => {
+test("reduced motion: a restart shows the whole graph until its board, one cut; its board is never styled", () => {
   withDocument(() => {
     const { a } = world(); a._reducedMotion = () => true; const wrap = stubWrap(); a.wrapRef = { current: wrap };
-    const op = { pick: null, cancelled: false };
+    const op = { pick: 1.3, restart: true, cancelled: false }; a.now = op.pick + KICK - 0.1;
     assert.deepEqual(a._openingFrame(op), { snap: true, target: { cx: 0, cy: 0, vw: 1724 } });
-    op.pick = 1.3; a.now = op.pick + KICK - 0.1;
-    assert.equal(a._openingFrame(op).target.vw, 1724, "named, not yet framed: no camera change before the board");
-    const seen = [];
-    for (let i = 0; i < 8; i++) { a.now = op.pick + KICK + i / 60; seen.push(a._openingFrame(op).target.vw); }
-    assert.deepEqual(seen.slice(0, 4), [1724, 1724, 1724, 1724], "the landing waits until the target holds still");
-    assert.equal(seen.at(-1), 146.5, "then it is the one change of view");
-    a._openingBoard(op);
-    assert.equal(wrap.dataset.ngOpen, undefined, "reduced motion never styles the board");
+    a.now = op.pick + KICK + 0.01; assert.equal(a._openingFrame(op).target.vw, 146.5, "then it is the one change of view");
+    a._openingBoard(op); assert.equal(wrap.dataset.ngOpen, undefined, "reduced motion never styles a restart's board");
   });
 });
+test("reduced motion: a first opening never flies: the map stays out of sight until its place is known, then stands at its landing", () => {
+  const { a } = world(); a._reducedMotion = () => true; a.alpha = 0.2;
+  const op = { pick: null, cancelled: false }; a.now = 0.1; a._openingFrame(op);
+  assert.equal(a.alpha, 0, "no place yet: no map, so no change of view is ever seen");
+  a.alpha = 0.2; op.pick = a.now = 0.4;
+  assert.deepEqual([a._openingFrame(op).snap, a._openingFrame(op).target.vw, a.alpha], [true, 146.5, 0.2], "at the pick it stands at the landing, and fades in");
+  a.focusIdx = -1; a.alpha = 0.1;
+  const page = { url: true, idx: 0, pick: null, cancelled: false };
+  assert.deepEqual([a._openingFrame(page).target.vw, a.alpha], [146.5, 0.1], "a place's own page from its first frame");
+});
 
-test("a pause ends the arrival without taking the camera; the follow-cam resumes with the game", () => {
+test("a pause ends the flight without taking the camera; the follow-cam resumes with the game; a first opening's board still comes", () => {
   withDocument(() => {
-    const { a } = world(); const wrap = stubWrap(); a.wrapRef = { current: wrap }; a.paused = true;
-    const op = a._camOpen = { pick: 3.2, cancelled: false };
-    assert.equal(a._openingFrame(op), null);
-    assert.equal(op.cancelled, true); assert.equal(a._camOpen, null);
-    assert.equal(a._camOpenManual ?? false, false, "a pause is not a gesture: nothing holds the camera after it");
+    for (const restart of [true, false]) {
+      const { a } = world(); const wrap = stubWrap(); a.wrapRef = { current: wrap }; a.paused = true;
+      const op = a._camOpen = { pick: 3.2, restart, cancelled: false };
+      assert.equal(a._openingFrame(op), null);
+      assert.equal(op.cancelled, true); assert.equal(a._camOpen, restart ? null : op, "a restart is retired; a first opening keeps its token for its board");
+      assert.equal(a._camOpenManual ?? false, false, "a pause is not a gesture: nothing holds the camera after it");
+    }
+    // a place's own page stands paused from its birth: only a look there takes the camera
+    const { a } = world(); a.paused = true; a.now = 0; a.focusIdx = -1; a._czAt = () => null;
+    const page = a._camOpen = { url: true, idx: 0, pick: null, cancelled: false };
+    assert.ok(a._openingFrame(page).pose, "paused, and it flies");
+    a._shown = { by: "hover" }; assert.equal(a._openingFrame(page), null); assert.equal(page.cancelled, true, "a look takes the camera");
   });
 });
 
 test("a gesture cancels the arrival at once, releases the board, and completion cannot reclaim its camera", () => {
   withDocument(() => {
     const { a, wrap } = boardApp(); a.now = 2.5; a.evCenterRef = { current: { style: {} } };
-    const op = a._camOpen = { pick: 0, cancelled: false, rise: 0.3, riseDy: 90 };
+    const op = a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.3, riseDy: 90 };
     a._openingBoard(op); wrap.fading = [{ offsetHeight: 300, _opacity: "0.3" }];
     a.cam.cx = 200; a._cancelCamOpen();
     assert.equal(a.camTarget.cx, 200, "the camera is where the hand left it");
@@ -394,53 +490,16 @@ test("a gesture cancels the arrival at once, releases the board, and completion 
   });
 });
 
-// THE LANDING WAITS FOR ITS ROWS (OPEN2, v1.306.2): a reader not yet in leaves the rows not placed.
-// The law, on the frame clock: rows never placed lands 1.5 s late (the bound) and leaves the rows refusing taps (`_rowsLate`);
-// placed at 3.3, 3.7 or 4.2 s it lands within a second of them; placed before the rise ends it lands at 3.7 s as before. From
-// the rise's end to the landing the zoom never stops, and its speed never recovers more than 2% of its lowest (the rate falls
-// back over NG_CAM_OPEN_WAIT_OUT once the rows are placed: no stop and start, no visible speed-up).
-test("the landing waits for its rows: bounded at 1.5 s, the zoom only slowing, never stopping; on placed rows at 3.7 s", () => {
-  const run = (placeAt) => {
-    const { a, q } = world();
-    a._reader = undefined; a._readerLoad = {};   // a reader on its way, not in: the rows are not placed
-    const op = { pick: null, cancelled: false };
-    const live = fly(a, q, op, 600, 0, (t) => {
-      if (op.pick == null && t - op.t0 > K.NG_CAM_OPEN_PICK) { op.pick = t; op.kick = KICK; }
-      if (placeAt != null && t - op.t0 >= placeAt && !a._reader) { a._reader = { on: () => true }; }   // in; no card or hand mounted in this world, so nothing left to adopt
-    }).filter(Boolean);
-    const E = op.pick + KICK + K.NG_CAM_OPEN_RISE, last = live.at(-1);
-    const after = live.filter((f) => f.t > E && !f.pose.last);
-    const rates = after.slice(1).map((f, i) => Math.log(after[i].pose.w / f.pose.w) / dt);
-    return { a, op, land: last.t - op.t0, last, rates, b: bounds(live) };
-  };
-  const never = run(null), early = run(2.5), mids = [3.3, 3.7, 4.2].map((p) => [p, run(p)]);
-  const full = K.NG_CAM_OPEN_PICK + K.NG_CAM_OPEN_LAND;
-  assert.ok(never.last.pose.last, "rows never placed: it still lands (a rate under 1)");
-  assert.ok(Math.abs(never.land - (full + 1.5)) < 0.06, `...1.5 s late, the bound: ${never.land.toFixed(3)} s`);
-  assert.equal(never.a._rowsLate, true, "...and leaves the rows refusing taps until placed");
-  for (const [p, mid] of mids) {
-    assert.ok(mid.land > p && mid.land < p + 1.0 && mid.land < full + 1.5, `placed at ${p} s: lands within a second of it (${mid.land.toFixed(3)} s)`);
-    assert.ok(!mid.a._rowsLate, `placed at ${p} s: on placed rows, so none refuses a tap`);
-  }
-  assert.ok(Math.abs(early.land - full) < dt, `placed before the rise ends: lands at ${full} s as before (${early.land.toFixed(3)} s)`);
-  // A LONG FRAME (a slow phone's busy main thread): `now` takes the whole step while `_mdt` is clamped to 0.05 s, so the
-  // wait extends the landing by its own step (measured in real time at CPU 4x before this: one leap landed at 3.74 s)
-  {
-    const { a: b, q: qb } = world(); b._reader = undefined; b._readerLoad = {};
-    const ob = { pick: null, cancelled: false };
-    const E = K.NG_CAM_OPEN_PICK + KICK + K.NG_CAM_OPEN_RISE;
-    const before = fly(b, qb, ob, Math.round((E + 0.05) / dt), 0, (t) => { if (ob.pick == null && t - ob.t0 > K.NG_CAM_OPEN_PICK) { ob.pick = t; ob.kick = KICK; } });
-    b.now += 1.0;   // one frame of a whole second; `_mdt` stays 1/60
-    const leap = b._openingPose(ob);
-    assert.ok(before.at(-1) && leap && !leap.last && !ob.landed, `a 1 s frame after the rise does not land the rows-unplaced opening (land at ${(ob.land - ob.t0).toFixed(3)} s)`);
-  }
-  for (const [name, r] of [["never", never], ...mids.map(([p, m]) => ["placed at " + p, m])]) {
-    assert.ok(r.rates.length > 30 && r.rates.every((x) => x > 0), `${name}: the zoom never stops before it lands`);
-    let low = Infinity, back = 0;
-    for (const x of r.rates) { low = Math.min(low, x); back = Math.max(back, x / low - 1); }
-    assert.ok(back < 0.02, `${name}: the zoom's speed never recovers more than 2% of its lowest (${(back * 100).toFixed(2)}%)`);
-    assert.ok(r.b.spike < 0.05, `${name}: no step in the zoom rate (${r.b.spike.toFixed(4)})`);
-  }
+test("a gesture during the first opening takes the camera at once, and the board not up yet still comes whole", () => {
+  withDocument(() => {
+    const { a, wrap, op, step, steps } = firstBoard({ mounted: true }); a.evCenterRef = { current: { style: {} } };
+    step(1); a.cam.cx = 200; a._cancelCamOpen();
+    assert.equal(a.camTarget.cx, 200); assert.equal(a._camOpenManual, true);
+    assert.equal(wrap.dataset.ngOpen, "faint", "a board that is not there yet does not pop in half built");
+    a._placed = true; a._reader.root.dataset.readerReady = "true"; steps(1.1);
+    assert.equal(op.E, 1.102, "it comes when it is whole");
+    clearTimeout(a._openStall);
+  });
 });
 
-console.log("camera opening: 13 cases (scope, zoom curve, first opening, restart, integrator, board state, release, restart hand-off, last resort, reduced motion, pause, gesture, the landing waits for its rows)");
+console.log("camera opening: scope, zoom curve, the first opening (three entrances, its seat, its board and the board's bounds), restart, integrator, board state, release, restart hand-off, last resort, reduced motion, pause, gesture");

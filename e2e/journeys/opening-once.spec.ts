@@ -1,0 +1,163 @@
+import { test, expect, type Page } from "@playwright/test"
+
+/**
+ * THE OPENING COMES ONCE, AND TURNS ABOUT ITS PLACE (v1.419.0, the owner's pick of 23 Dec 2026).
+ *
+ * The four entrances (the front page and a place's own page, a phone and a computer) in REAL TIME, on the real content: every frame
+ * from the first paint is logged in the page (`LOG`), and the log is read afterwards. The claims are about ORDER and PLACE, never
+ * about how long a machine takes:
+ *   ONCE    the hand, the film and the article, once seen, are seen on every later frame, stand where they first stood, and never
+ *           grow fainter
+ *   WHOLE   they are first seen together (a slow article comes later, alone, and moves nothing)
+ *   WORDS   "Loading the complete article…" is on screen in no frame
+ *   TURN    from the first frame that names the place to the last, its dot stands within 2% of the screen of where it ends
+ *   NAMED   ...every one of those frames names it, and the camera only ever comes closer
+ *   STEADY  ...and the name stands beside its dot in one layout: it never jumps (it moves only as its orbs grow)
+ *   SOON    it is named with more than half of the zoom still to come (read on the last frame that does not name it yet)
+ *   EARLY   the film's file is asked for before the reader is in: a film whose file comes 0.8 s after the board was laid out is left out
+ *           until the next landing (D-352 S2), and asked for only once the place was seated it was so in 2 of 24 runs on a busy machine
+ *   CALM    under reduced motion the camera stands at its rest on every frame that shows the map
+ * and ONCE and WHOLE again with one file late: the article (6 s), the reader (3 s), and the place's question (0.7 s: a card that becomes
+ * a deck after the board was laid out moved it 8 px on a phone, 4 px on a computer).
+ *
+ * RED BEFORE: all 16 of the first four tests on v1.417.0's app, the slow question on both place pages. MUTANTS of the served bundle, each
+ * red at the claim named here (rows `open-*` of tests/artifacts/neural_app_mutants.mjs): the board let in unplaced (ONCE), its article
+ * (WHOLE) or its question's file (ONCE) not waited for, the glide as long as the zoom (TURN), the place named at its end (SOON), the
+ * label's layout switched in flight (STEADY), the film's file asked late (EARLY), reduced motion ignored (CALM); by hand in reader.js,
+ * the loading line drawn (WORDS).
+ */
+
+type W = any
+const SIZES = [{ name: "phone", width: 390, height: 691, touch: true }, { name: "computer", width: 1440, height: 900, touch: false }] as const
+const PLACE = "/Positions/Mount/Top"
+
+type Part = { o: number; x: number; y: number } | null
+type Frame = { t: number; hand: Part; film: Part; article: Part; words: boolean; cam: { cx: number; cy: number; vw: number; a: number; now: number } | null; said: { a: number; text: string; x: number; y: number }[] }
+
+/** Runs before any script of the page: one entry a frame, what a person sees of each part and what the map's canvas wrote. */
+const LOG = () => {
+  const w = window as W, L: W[] = (w.__open = []), t0 = performance.now()
+  let u = 0.37
+  Math.random = () => (u = (u * 9301 + 0.49297) % 1)   // the same place on every run
+  const said: W[] = [], P = CanvasRenderingContext2D.prototype as W, orig = P.fillText
+  P.fillText = function (t: string, x: number, y: number) { const c = String(this.fillStyle), m = /^rgba\(.*,\s*([\d.]+)\)$/.exec(c); said.push({ text: String(t), a: m ? +m[1] : 1, x, y }); return orig.apply(this, arguments as W) }
+  const part = (el: HTMLElement | null | undefined, laid = false) => {
+    if (!el || !el.isConnected || !el.offsetHeight || getComputedStyle(el).visibility !== "visible") return null
+    let o = 1; for (let q: HTMLElement | null = el; q; q = q.parentElement) o *= parseFloat(getComputedStyle(q).opacity)
+    const r = el.getBoundingClientRect()
+    return o > 0.02 && (laid || r.top < innerHeight && r.bottom > 0) ? { o: Math.round(o * 1000) / 1000, x: Math.round(r.left * 10) / 10, y: Math.round(r.top * 10) / 10 } : null
+  }
+  const look = () => {
+    const a = w.__neural, art = a?._reader?.articleEl as HTMLElement | undefined, ready = a?._reader?.root?.dataset.readerReady === "true"
+    const line = art?.querySelector("[role=status]") as HTMLElement | null
+    L.push({ t: Math.round(performance.now() - t0), hand: a?.optionsRef?.current?.querySelector("[data-tech]") ? part(a.optionsRef.current) : null, film: part(a?._landFilmEl),
+      // the article's first part, wherever it is laid: on a phone it starts under the fold
+      article: ready ? part([...art!.querySelectorAll("h2,h3,p")].find((e) => (e as HTMLElement).offsetHeight) as HTMLElement, true) : null, words: !!line && !!part(line, true),
+      cam: a?.cam && a._fr?.drawn ? { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, a: a.alpha, now: a.now } : null, said: said.splice(0) })
+    requestAnimationFrame(look)
+  }
+  requestAnimationFrame(look)
+}
+
+type Hold = { article?: number; reader?: number; deck?: number }
+/** The page opened and logged to its rest: the hand, the film and the article up, and nothing moving for 40 frames. */
+async function open(page: Page, path: string, hold: Hold = {}) {
+  await page.addInitScript(LOG)
+  await page.route((u) => u.hostname !== "localhost", (r) => (r.request().resourceType() === "stylesheet" ? r.fulfill({ contentType: "text/css", body: "" }) : r.abort()))
+  const late = (ms: number) => new Promise((r) => setTimeout(r, ms))
+  if (hold.reader) await page.route("**/static/neural/app/reader.js*", async (r) => { await late(hold.reader!); await r.continue() })
+  if (hold.deck) await page.route(/\/flashcards\/[0-9a-f]+\.json/, async (r) => { await late(hold.deck!); await r.continue() })
+  if (hold.article) await page.route(/\/(Positions|Transitions|Submissions)\/[^.]*$/, async (r) => { if (r.request().resourceType() !== "document") await late(hold.article!); await r.continue() })
+  await page.goto(path, { waitUntil: "commit" })
+  await page.waitForFunction(() => {
+    const L = (window as W).__open as W[], z = L[L.length - 1], a = (window as W).__neural
+    const same = (f: W) => f.cam && f.cam.vw === z.cam.vw && f.cam.cy === z.cam.cy && JSON.stringify([f.hand, f.film, f.article]) === JSON.stringify([z.hand, z.film, z.article])
+    return L.length > 80 && z.hand && z.film && z.article && !a._camOpen && L.slice(-40).every(same)
+  }, undefined, { timeout: 60_000 })
+  return page.evaluate(() => {
+    const a = (window as W).__neural, n = a.nodes[a.focusIdx], q = a.pairMid(n)
+    return { frames: (window as W).__open as Frame[], W: a.W as number, H: a.H as number, q: { x: q.x as number, y: q.y as number }, name: a.graphName(n) as string, over: a.graphW * 2.3 as number }
+  })
+}
+type Run = Awaited<ReturnType<typeof open>>
+const PARTS = ["hand", "film", "article"] as const
+
+/** ONCE, WHOLE and WORDS over one run; `later`: the article may come after the other two. */
+function comesOnce(r: Run, later = false) {
+  const F = r.frames, z = F[F.length - 1], first: Record<string, number> = {}
+  expect(F.length, "premise: frames were logged").toBeGreaterThan(80)
+  for (const k of PARTS) {
+    const i = (first[k] = F.findIndex((f) => f[k])), seen = F.slice(i)
+    expect.soft(i, `premise: the ${k} was not there on the first frame, and came`).toBeGreaterThan(0)
+    expect.soft(seen.filter((f) => !f[k]).map((f) => f.t), `ONCE: the ${k}, once seen (at ${F[i].t} ms), is gone on no later frame`).toEqual([])
+    expect.soft(seen.filter((f) => f[k] && Math.hypot(f[k]!.x - z[k]!.x, f[k]!.y - z[k]!.y) > 1).map((f) => [f.t, f[k]!.x, f[k]!.y]).slice(0, 4), `ONCE: the ${k} stands where it ends (${z[k]!.x}, ${z[k]!.y}) from its first frame`).toEqual([])
+    expect.soft(seen.filter((f, n) => n && f[k] && seen[n - 1][k] && f[k]!.o < seen[n - 1][k]!.o - 0.01).map((f) => f.t), `ONCE: the ${k} never grows fainter`).toEqual([])
+  }
+  console.log("around the board (ms, hand, film, article): " + F.slice(first.hand - 2, first.hand + 5).map((f) => [f.t, ...PARTS.map((k) => f[k]?.o ?? "-")].join(" ")).join(" | "))
+  expect.soft(Math.abs(first.hand - first.film), "WHOLE: the hand and the film are first seen together").toBeLessThanOrEqual(1)
+  if (later) expect.soft(first.article, "premise: the article is the late one").toBeGreaterThan(first.hand + 5)
+  else expect.soft(Math.abs(first.hand - first.article), "WHOLE: ...and so is the article").toBeLessThanOrEqual(1)
+  expect.soft(F.filter((f) => f.words).map((f) => f.t).slice(0, 4), "WORDS: the loading line is on screen in no frame").toEqual([])
+  return first
+}
+/** TURN, NAMED and SOON over one run. */
+function turns(r: Run) {
+  const F = r.frames.filter((f) => f.cam), z = F[F.length - 1]
+  const at = (f: Frame) => ({ x: (r.q.x - f.cam!.cx) * r.W / f.cam!.vw + r.W / 2, y: (r.q.y - f.cam!.cy) * r.W / f.cam!.vw + r.H / 2 }), end = at(z)
+  const names = (f: Frame) => f.said.some((s) => s.text === r.name && s.a > 0.05)
+  const i = F.findIndex(names)
+  expect(i, "premise: the map names the place, and not on its first frame").toBeGreaterThan(0)
+  const lit = F.slice(i).filter((f) => f.said.length)   // (a frame the sleeping map did not draw wrote nothing)
+  const off = lit.map((f) => ({ t: f.t, x: Math.round(at(f).x - end.x), y: Math.round(at(f).y - end.y) })).filter((d) => Math.abs(d.x) > 0.02 * r.W || Math.abs(d.y) > 0.02 * r.H)
+  expect.soft(off.slice(0, 4), `TURN: from its first named frame the dot stands within 2% of where it ends (${Math.round(end.x)}, ${Math.round(end.y)})`).toEqual([])
+  expect.soft(lit.filter((f) => !names(f)).map((f) => f.t), "NAMED: every later frame names it").toEqual([])
+  expect.soft(lit.filter((f, n) => n && f.cam!.vw > lit[n - 1].cam!.vw * 1.001).map((f) => f.t), "NAMED: the camera only comes closer").toEqual([])
+  expect.soft(Math.log(F[i - 1].cam!.vw / z.cam!.vw) / Math.log(r.over / z.cam!.vw), "SOON: named with more than half of the zoom to come").toBeGreaterThan(0.5)
+  const place = lit.map((f) => f.said.find((s) => s.text === r.name && s.a > 0.05)!).filter(Boolean)
+  const jump = place.map((s, n) => (n ? Math.hypot(s.x - place[n - 1].x, s.y - place[n - 1].y) : 0))
+  console.log("around the naming (ms, app clock, width, texts): " + F.slice(Math.max(0, i - 5), i + 3).map((f) => `${f.t} ${f.cam!.now.toFixed(2)} ${Math.round(f.cam!.vw)} ${f.said.length}`).join(" | "))
+  console.log(`name from ${place[0].x.toFixed(0)},${place[0].y.toFixed(0)} to ${place.at(-1)!.x.toFixed(0)},${place.at(-1)!.y.toFixed(0)}, largest step ${Math.max(...jump).toFixed(1)}, dot ${Math.round(end.x)},${Math.round(end.y)}`)
+  expect.soft(Math.max(...jump), "STEADY: the name never jumps").toBeLessThan(12)
+}
+
+for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`${path === "/" ? "the front page" : "a place's own page"}, ${size.name}`, () => {
+  test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
+
+  test("the hand, the film and the article come once, whole, at their place, and the zoom turns about the named place", async ({ page }) => {
+    const r = await open(page, path)
+    comesOnce(r); turns(r)
+  })
+
+  test("a slow article: the board comes without it and without words, and the article moves nothing when it lands", async ({ page }) => {
+    const r = await open(page, path, { article: 6000 })
+    comesOnce(r, true); turns(r)
+  })
+
+  test("a slow reader: the hand waits for the one who places it, and comes once", async ({ page }) => {
+    const r = await open(page, path, { reader: 3000 })
+    comesOnce(r)
+  })
+
+  test("a slow question: its file comes after the hand was placed, and the board waits for it", async ({ page }) => {
+    const r = await open(page, path, { deck: 700 })
+    comesOnce(r)
+  })
+
+  test("EARLY: the film's file is asked for before the reader is in", async ({ page }) => {
+    let asked!: () => void, first = ""; const film = new Promise<void>((r) => { asked = r })
+    await page.addInitScript(LOG)
+    page.on("request", (r) => { if (/\/content\/[0-9a-f]+\.json/.test(r.url())) { first ||= "film"; asked() } })
+    await page.route(/\/app\/reader\.js/, async (route) => { await Promise.race([film, new Promise((r) => setTimeout(r, 6000))]); first ||= "reader"; await route.continue() })
+    await page.goto(path, { waitUntil: "commit" })
+    await expect.poll(() => first, { message: "one of the two went first", timeout: 30_000 }).not.toBe("")
+    expect(first, "the film's file did not wait for the reader").toBe("film")
+  })
+
+  test("reduced motion: no flight, and the board comes once", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" })
+    const r = await open(page, path), F = r.frames.filter((f) => f.cam && f.cam.a > 0.02), z = F[F.length - 1]
+    comesOnce(r)
+    expect(F.length, "premise: the map was seen").toBeGreaterThan(40)
+    expect(F.filter((f) => Math.abs(f.cam!.vw / z.cam!.vw - 1) > 0.001 || Math.hypot(f.cam!.cx - z.cam!.cx, f.cam!.cy - z.cam!.cy) > 0.002 * z.cam!.vw).map((f) => [f.t, Math.round(f.cam!.vw)]).slice(0, 4), "CALM: the camera stands at its rest on every frame that shows the map").toEqual([])
+  })
+})

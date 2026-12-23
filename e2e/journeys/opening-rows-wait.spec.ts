@@ -2,24 +2,21 @@ import { test, expect, Page } from "@playwright/test"
 import { journey } from "../dsl"
 
 /**
- * THE LANDING WAITS FOR ITS ROWS (OPEN2, v1.306.2; NG_CAM_OPEN_WAIT_E in app.src.jsx).
+ * THE BOARD WAITS FOR ITS ROWS (v1.419.0; it was "the landing waits for its rows", OPEN2, v1.306.2).
  *
- * At x0.4 (v1.306.0) a slow phone, or a quick one on a slow link, reached the opening's landing before its rows were placed:
- * measured in real time at 390x631 (CPU 4x, a 400 ms link) the Moves row jumped 28-46 px while shown up to 0.6 s after the rest,
- * and the reader module's adoption hid it and showed it again 6-29 px off up to 1.5 s after. A tap on a move as the board
- * stopped could miss it. The fix: after the rise, while the rows are not placed (`_rowsPlaced`: the reader in and its rows
- * adopted, their boxes still), the landing moves later at a rate that eases toward 0.71 and falls back slowly once they are, so
- * the camera keeps easing in, slower, and never speeds up again; a rate under 1 lands 1.45 s late at most (the bound); a landing
- * the bound ends before its rows are placed leaves them refusing taps until they are (`_rowsLate`).
+ * At x0.4 (v1.306.0) a slow phone, or a quick one on a slow link, showed its Moves row before the reader had placed it: the row
+ * jumped 28-46 px up to 0.6 s after the rest, and the reader's adoption hid it and showed it again 6-29 px off up to 1.5 s after.
+ * OPEN2 slowed the CAMERA's landing for up to 1.5 s and then showed the rows where they stood, refusing taps until they were placed
+ * (`_rowsLate`): they still moved under the eye. Since v1.419.0 nothing that shows may move: the camera lands on its own clock, and
+ * the first opening's board stays out of sight, and out of reach, until the reader has placed it (`_boardWhole`).
  *
  * The reader module is held through `page.route`, so these are a slow device by construction, on the game clock:
- *   W1  the reader arrives during the wait: the landing waits for the rows, the camera eases in all the way (no stop and
- *       start), nothing moves after the rest, and a tap at the rest picks the move under it;
- *   W2  the reader never arrives: the landing still comes (the bound), and the rows refuse a tap until they are placed;
- *       once the reader is in, a tap picks the move under it.
- * Red-proofs (the v1.306.2 archive entry, each rebuilt against a green baseline): the wait removed (W1 and W2 red), the bound
- * removed (NG_CAM_OPEN_WAIT_E = 1: W2 never lands), the guard removed (W2's refused tap picks a move), the rate falling back at
- * once (W1: a step zooms more than 25% faster).
+ *   W1  the reader arrives late, or very late: the camera lands on time, not one part of the board shows and a tap where it will stand
+ *       plays nothing until it is in; then it comes whole, nothing of it moves, and a tap picks the move under it;
+ *   W2  the reader FAILS: the hand is not held for it, and a tap picks the move under it.
+ * What went with the old law, each with what replaces it: the easing landing (its rate under 1, its bound at 1.5 s, no stop and start)
+ * -> the camera's own clock here and in tests/camera_opening.test.mjs; "late rows refuse a tap" -> a hidden board refuses it (W1).
+ * Mutants (v1.419.0): the board not waiting for placed rows -> W1; a failed reader waited for -> W2.
  */
 
 type W = any
@@ -31,14 +28,14 @@ const SIZES = [
 const sample = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, op = a._camOpen
   const box = (el: HTMLElement | null | undefined) => {
-    if (!el || !el.isConnected || !el.offsetHeight) return null
-    const r = el.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map((v) => Math.round(v * 10) / 10)
+    if (!el || !el.isConnected || !el.offsetHeight || getComputedStyle(el).visibility !== "visible") return null
+    let o = 1; for (let q: HTMLElement | null = el; q; q = q.parentElement) o *= parseFloat(getComputedStyle(q).opacity)
+    const r = el.getBoundingClientRect(); return o > 0.02 ? [r.left, r.top, r.width, r.height].map((v) => Math.round(v * 10) / 10) : null
   }
   return {
-    now: a.now as number, t0: (op?.t0 ?? null) as number | null, land: (op?.land ?? null) as number | null, landed: !!op?.landed,
-    rate: (op?.waitRate || 0) as number, vw: a.cam.vw as number, glide: a._arriveGlideUntil as number | null,
-    placed: !!a._rowsPlaced(), late: !!a._rowsLate, reader: !!a._reader,
-    hand: box(a._handShown() ? a.optionsRef.current : null), card: box(a._landEl),
+    now: a.now as number, t0: (op?.t0 ?? null) as number | null, landed: !!op?.landed, over: !op && a._arriveGlideUntil == null && a.introDone as boolean,
+    vw: a.cam.vw as number, placed: !!a._rowsPlaced(), late: !!a._rowsLate, reader: !!a._reader, failed: !!a._readerFailed,
+    dealt: (a.optionIdxs || []).length as number, hand: box(a._handShown() ? a.optionsRef.current : null), card: box(a._landEl), film: box(a._landFilmEl),
   }
 })
 
@@ -52,11 +49,11 @@ async function rigMount(page: Page) {
   })
 }
 
-async function bootHeld(page: Page) {
+async function bootHeld(page: Page, fail = false) {
   let release!: () => void
   const held = new Promise<void>((r) => { release = r })
   const j = journey(page)
-  await j.boot("/", { beforeNavigate: async () => { await page.route("**/static/neural/app/reader.js*", async (route) => { await held; await route.continue() }) } })
+  await j.boot("/", { beforeNavigate: async () => { await page.route("**/static/neural/app/reader.js*", async (route) => { await held; await (fail ? route.abort() : route.continue()) }) } })
   await rigMount(page)
   return { j, release }
 }
@@ -89,46 +86,34 @@ for (const size of SIZES) {
   test.describe(size.name, () => {
     test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
 
-    test(`W1 the reader arrives during the wait: the landing waits for the rows, the camera eases in all the way, nothing moves after the rest, and a tap at the rest picks the move under it (${size.width})`, async ({ page }) => {
+    for (const at of [4.2, 7]) test(`W1 the reader arrives ${at} s in: the camera lands on time, no part of the board shows or plays before it is placed, then it comes whole and stands still (${size.width})`, async ({ page }) => {
       const { j, release } = await bootHeld(page)
       const S: Awaited<ReturnType<typeof sample>>[] = []
-      // the opening's own clock to 4.2 s, the reader held: past the old landing (3.7 s)
-      for (let k = 0; k < 300; k++) {
+      for (let k = 0; k < 400; k++) {
         await j.advance(50); const s = await sample(page); S.push(s)
         const t0 = S.find((q) => q.t0 != null)?.t0
-        if (t0 != null && s.now - t0 >= 4.2) break
+        if (t0 != null && s.now - t0 >= at) break
       }
-      const t0 = S.find((q) => q.t0 != null)!.t0!
-      const last = S[S.length - 1]
-      expect(last.now - t0, "premise: the opening's clock reached 4.2 s").toBeGreaterThanOrEqual(4.2)
-      expect([last.reader, last.placed], "premise: the reader is held, so the rows are not placed").toEqual([false, false])
-      expect([last.landed, last.glide != null], "the landing has not come at the old 3.7 s: it waits for its rows").toEqual([false, true])
-      expect(last.rate, "...at a rate under 1, so it will land").toBeLessThan(1)
-      // the reader arrives; the clock moves one frame at a time while it is put in, as on a device it would
+      const t0 = S.find((q) => q.t0 != null)!.t0!, last = S[S.length - 1]
+      expect([last.reader, last.placed, last.dealt > 0], "premise: the reader is held, so the dealt rows are not placed").toEqual([false, false, true])
+      expect(S.find((s) => s.landed)!.now - t0, "the camera lands on its own clock, 3.7 s at the latest").toBeLessThan(3.8)
+      expect(S.filter((s) => s.hand || s.card || s.film).map((s) => +(s.now - t0).toFixed(2)), "no part of the board shows before the reader has placed it").toEqual([])
+      // where the hand stands unplaced, a tap plays nothing
+      const mid = await page.evaluate(() => { const r = (window as W).__neural.optionsRef.current.querySelector("[data-tech]").getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 } })
+      const hit = await page.evaluate(({ x, y }) => !!document.elementFromPoint(x, y)?.closest(".ng-optionrow,.ng-landcard,.ng-landfilm"), mid)
+      expect(hit, "...nor takes a tap").toBe(false)
+      expect(await executing(page), "premise: nothing is being played").toEqual({ executing: false, tech: null })
       release()
-      await expect.poll(async () => { await j.advance(16); const s = await sample(page); S.push(s); return s.placed },
-        { message: "premise: the reader arrives and places the rows", timeout: 20_000 }).toBe(true)
-      expect(S[S.length - 1].landed, "...before the bound ends the wait").toBe(false)
-      // to the rest
-      for (let k = 0; k < 200 && S[S.length - 1].glide != null; k++) { await j.advance(50); S.push(await sample(page)) }
-      const rest = S[S.length - 1]
-      expect(rest.glide, "the opening comes to rest").toBeNull()
-      expect(rest.late, "...on placed rows, so none refuses a tap").toBe(false)
-      // the camera eased in all the way: from the rise's end to the landing it moved on every step, and never sped up again
-      const fly = S.filter((s) => s.t0 != null && s.now - t0 > 2.95 && !s.landed && s.land != null)
-      const rates = fly.slice(1).map((s, i) => Math.abs(Math.log(fly[i].vw / s.vw)) / Math.max(1e-6, s.now - fly[i].now))
-      expect(rates.length, "premise: frames between the rise's end and the landing").toBeGreaterThan(10)
-      expect(rates.filter((r) => !(r > 0)).length, "the camera never stops before it lands (zoom rate > 0 on every step)").toBe(0)
-      const ups = rates.slice(1).filter((r, i) => r > rates[i] * 1.25 + 1e-4)
-      expect(ups, "...and never starts again: no step zooms more than 25% faster than the one before").toEqual([])
-      // nothing moves after the rest
-      const at = { hand: rest.hand, card: rest.card }
-      expect(at.hand, "premise: the Moves row is shown at the rest").not.toBeNull()
+      await expect.poll(async () => { await j.advance(33); const s = await sample(page); S.push(s); return s.over },
+        { message: "the reader places the rows, and the opening ends", timeout: 40_000, intervals: [20] }).toBe(true)
+      const rest = S[S.length - 1], seen = S.filter((s) => s.hand)
+      expect([rest.placed, rest.late, !!rest.hand], "at rest the hand is up, placed, and takes taps").toEqual([true, false, true])
+      expect(seen.length, "premise: frames of the fade").toBeGreaterThan(10)
+      expect(seen.filter((s) => s.hand![1] !== rest.hand![1] || s.hand![0] !== rest.hand![0]).map((s) => [+(s.now - t0).toFixed(2), s.hand]), "the hand never moves, from its first visible frame").toEqual([])
       for (let k = 0; k < 30; k++) {
         await j.advance(50); const s = await sample(page)
-        expect({ hand: s.hand, card: s.card }, `no row moves after the rest (${(s.now - rest.now).toFixed(2)} s after it)`).toEqual(at)
+        expect({ hand: s.hand, card: s.card }, `no row moves after the rest (${(s.now - rest.now).toFixed(2)} s after it)`).toEqual({ hand: rest.hand, card: rest.card })
       }
-      // a tap at the rest picks the move under it
       const m = await firstMove(page)
       expect(m.hit, "premise: the move's press point is the move").toBe(true)
       await press(page, size.touch, m)
@@ -136,39 +121,18 @@ for (const size of SIZES) {
       expect(await executing(page), "the tap picks the move under it").toEqual({ executing: true, tech: m.tech })
     })
 
-    test(`W2 the reader never arrives: the landing still comes, and the rows refuse a tap until they are placed; then a tap picks the move under it (${size.width})`, async ({ page }) => {
-      const { j, release } = await bootHeld(page)
-      const S: Awaited<ReturnType<typeof sample>>[] = []
-      for (let k = 0; k < 400; k++) {
-        await j.advance(50); const s = await sample(page); S.push(s)
-        if (s.glide == null && S.some((q) => q.t0 != null) && s.now - S.find((q) => q.t0 != null)!.t0! > 1.5) break
-      }
-      const t0 = S.find((q) => q.t0 != null)!.t0!
-      const landedAt = S.find((s) => s.landed)?.now ?? null
-      expect(landedAt, "the landing comes without the reader (the bound)").not.toBeNull()
-      expect(landedAt! - t0, "...after waiting for it, past the old 3.7 s").toBeGreaterThan(3.7 + 1.0)
-      expect(landedAt! - t0, "...and no later than the bound, 1.5 s after it").toBeLessThanOrEqual(3.7 + 1.5 + 0.1)
-      const rest = S[S.length - 1]
-      expect([rest.glide, rest.reader, rest.placed, rest.late], "at rest, the rows not placed: late").toEqual([null, false, false, true])
-      // a tap on a late row is refused: no move picked, and the press closes nothing either
+    test(`W2 the reader fails: the hand is not held for it, and a tap picks the move under it (${size.width})`, async ({ page }) => {
+      const { j, release } = await bootHeld(page, true)
+      release()
+      await expect.poll(async () => { await j.advance(50); return (await sample(page)).over }, { message: "the opening ends without the reader", timeout: 40_000, intervals: [20] }).toBe(true)
+      const s = await sample(page)
+      expect([s.failed, s.late, !!s.hand], "premise: the reader failed; the hand is up and takes taps").toEqual([true, false, true])
+      await page.evaluate(() => (window as W).__neural.closeModal())   // "Reading could not load": its own dialog, over the board
       const m = await firstMove(page)
       expect(m.hit, "premise: the move's press point is the move").toBe(true)
       await press(page, size.touch, m)
       await j.advance(100)
-      expect(await executing(page), "a late row refuses the tap: no move picked").toEqual({ executing: false, tech: null })
-      expect((await sample(page)).card, "...and the press closed nothing: the question card stands").not.toBeNull()
-      // the reader arrives: the rows are placed, and a tap picks the move under it
-      release()
-      await expect.poll(async () => { await j.advance(16); return (await sample(page)).placed },
-        { message: "premise: the reader arrives and places the rows", timeout: 20_000 }).toBe(true)
-      await j.advance(50)
-      expect((await sample(page)).late, "placed rows take taps again").toBe(false)
-      await j.readerLayoutSettled()
-      const m2 = await firstMove(page)
-      expect(m2.hit, "premise: the move's press point is the move").toBe(true)
-      await press(page, size.touch, m2)
-      await j.advance(100)
-      expect(await executing(page), "the tap picks the move under it").toEqual({ executing: true, tech: m2.tech })
+      expect(await executing(page), "the tap picks the move under it").toEqual({ executing: true, tech: m.tech })
     })
   })
 }

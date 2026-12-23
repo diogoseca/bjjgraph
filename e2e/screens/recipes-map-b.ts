@@ -683,7 +683,7 @@ async function hit(c: Ctx, sel: string, what: string) {
   if (c.touch) await c.page.touchscreen.tap(p.x, p.y); else await c.page.mouse.click(p.x, p.y)
 }
 /** A roll at Mount Top, its hand dealt (esc-leaves-roll.spec.ts `yours`), booted without guest()'s pump, which can let the intro
- *  pick its own start (NG_CAM_OPEN_PICK 1.3 s) before land() rigs Mount Top. */
+ *  pick its own start (1.3 s in at the latest, NG_CAM_OPEN_PICK) before land() rigs Mount Top. */
 async function yours(c: Ctx, opts: BootOpts = {}) {
   const j = await boot(c, "/", opts)
   await j.land("Mount Top")

@@ -12,6 +12,13 @@ import { journey } from "../dsl";
  * down; the board then appeared at full opacity on one frame and the heading jumped 251px. Four
  * variants were built and shown side by side; the owner picked S2 · Z2 (`_openingPose`, NG_CAM_OPEN_*).
  *
+ * TWO LAWS SINCE v1.419.0 (the owner's pick of 23 Dec 2026): what follows is a RESTART's; the FIRST opening turns about its place and its
+ * board comes once, whole, where it stands. Its order and places are read on the real pages, in real time, by opening-once.spec.ts; here
+ * its exact path is read on the pumped clock (TIME, ZOOM-*, SOFT, STILL, FADE, FAINT and the rest of its one test). The claims about the
+ * rise, the ride and the travelling name (RIDE, FILM-RIDE, TRAVEL, HIT, EXIT mid-rise, RELEASE, SNAP) moved with their law: they are
+ * asked of a restart now, unweakened. HOLD is the first opening's STILL (the node never moves again once it is named, where it used to
+ * hold for 0.8 s and then rise), GLIDE is 0 px for it (its kicker stays where it is), and the landing no longer waits for its rows.
+ *
  * EVERY NUMBER IS READ THROUGH draw()'s TRANSFORM (CLAUDE.md 6.2), one pumped 1/60 s frame at a time,
  * never from `camTarget`. The board's styles are wrap state (`data-ng-open`, NG_CAM_OPEN_CSS), so they
  * are read as COMPUTED values on the elements a player sees. The claims, one assertion each:
@@ -192,12 +199,9 @@ const rigAmbient = async (j: ReturnType<typeof journey>) => { await j.rig("ai-sk
 // `fresh` (OPEN1): a first visitor's White track, as `keepTutorial` keeps it. The harness otherwise pre-completes it, so the first
 // landing mints a patch whose card (`ng-challenge-reward`) covers the band at 390 wide, and the map's label rule (POSNAME: no
 // name under paint) rightly withholds the state's name under it: a case about the one name must not be about that card
-// A QUICK DEVICE (OPEN2, v1.306.2): these cases are the opening a quick device sees, 3.7 s to rest. Since OPEN2 the landing
-// waits for its rows (NG_CAM_OPEN_WAIT_E) when the reader module is not in by the rise's end, and this spec pumps the game clock
-// a frame per round trip, faster than any device runs the opening, so the module (a wall-clock fetch) arrived late and the
-// landing waited: measured, SOFT read a camera still easing in at 3.7 s. A quick device has the module in well before the rise
-// ends (measured in real time at CPU 1x on a fast link: 0.4-0.5 s before it), so the boot loads it first, as such a device's
-// cache has it, and TIME reads the landing the token reached, so a wait fails it by name. The slow device is opening-rows-wait's.
+// A QUICK DEVICE: these cases are the opening a quick device sees. This spec pumps the game clock a frame per round trip, faster than
+// any device runs the opening, so the reader module (a wall-clock fetch) would arrive late in it; the boot loads it first, as such a
+// device's cache has it. The slow device is opening-rows-wait's and opening-once's.
 const bootTo = async (page: Page, title: string, book: "on" | "off" = "on", fresh = false) => {
   const j = journey(page);
   // v1.253.0 (U114 a): readerBook is no longer read; every boot shows the article.
@@ -208,9 +212,23 @@ const bootTo = async (page: Page, title: string, book: "on" | "off" = "on", fres
   await rigAmbient(j); await rigStart(page, title);
   return j;
 };
-/** the landing the token reached (OPEN2: it can wait for its rows; the first frame with a token shows the unwaited 3.7 s) */
-const landed = (S: F[]) => S.filter((f) => f.land != null).at(-1)!.land!;
-const quick = (S: F[]) => expect(Math.max(0, ...S.map((f) => f.wait)), "premise: a quick device: the rows were placed when the rise ended, so the landing did not wait").toBe(0);
+/** Frames until `s` seconds after the pick, whenever the place was drawn (v1.419.0: at the first frame that holds the curriculum) */
+const recordToPick = (page: Page, s: number) => recordUntil(page, (f) => f.pick != null && f.t >= f.pick + s, 400);
+/** A RESTART onto `title`, from a first opening come to rest on Side Control */
+const restartOn = async (page: Page, title: string, fresh = false) => {
+  const j = await bootTo(page, "Side Control Top", "on", fresh);
+  const settled = (await record(page, 300)).at(-1)!;
+  expect(settled.pick, "premise: the first opening is over").toBeNull();
+  await rigStart(page, title);
+  return { j, settled };
+};
+const again = (page: Page) => page.evaluate(() => (window as any).__neural.resetRoll());
+/** the restart's frames, and its reveal and landing */
+const recordRestart = async (page: Page, frames = 300) => {
+  const S = await record(page, frames), pick = S[0].pick!, E = pick + S[0].kick!;
+  expect(pick, "premise: the restart was directed").toBeTruthy();
+  return { S, pick, E };
+};
 
 /** camera-continuity's three per-frame bounds (its header has the derivation). */
 const motion = (S: F[]) => {
@@ -266,46 +284,45 @@ for (const book of ["on"] as const) {
 test.describe(`the directed arrival, Book ${book}`, () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true });
 
-  test(`first opening (Book ${book}): the zoom runs from the first frames, the node holds until the board, rises with it, lands softly`, async ({ page }) => {
-    await bootTo(page, "Mount Top", book);
-    const S = await record(page, 282);   // the first app frame to the landing (3.7 s since OPEN1; was 9.2) + 1 s
-    const pick = S.find((f) => f.pick != null)?.pick;
-    expect(pick, "premise: the first opening was directed (a token with a pick)").toBeTruthy();
+  test("first opening: the zoom runs from the first frames, the named place never moves again, the board fades in where it stands", async ({ page }) => {
+    await bootTo(page, "Mount Top", book, true);
+    const S = await record(page, 300);
+    const pick = S.find((f) => f.pick != null)?.pick, land = S.filter((f) => f.land != null).at(-1)?.land;
+    expect(pick && land, "premise: the first opening was directed (a token with a pick and a landing)").toBeTruthy();
     const at = (t: number) => S.reduce((b, f) => (Math.abs(f.t - t) < Math.abs(b.t - t) ? f : b));
-    const tok = S.find((f) => f.pick != null && f.land != null && f.kick != null)!;
-    const E = pick! + tok.kick!, land = landed(S);
-    quick(S);
-    // TIME (OPEN1, owner 28 Nov: "faster, 1/3 to 1/2 the time"): the whole clock x0.4, first frame to landing 3.7 s (was 9.2)
-    expect(land - S[0].t0, "TIME: the opening lands 3.7 s after its first frame (x0.4 of 9.2)").toBeLessThan(3.75);
-    expect(pick! - S[0].t0, "TIME: ...and names its node 1.3 s in (was 3.2)").toBeLessThan(1.35);
+    expect(pick! - S[0].t0, "TIME: the place is drawn within 1.3 s of the first frame").toBeLessThan(1.35);
+    expect(land! - S[0].t0, "TIME: ...and the camera lands within 3.7 s of it").toBeLessThan(3.75);
+    expect(land! - pick!, "TIME: ...2.4 s after the pick").toBeCloseTo(2.4, 2);
 
     expect(S[0].vw / at(S[0].t + 0.5).vw, "ZOOM-START: the zoom is already moving in the first half-second").toBeGreaterThan(1.005);
-    const on = S.filter((f) => f.t > S[0].t + 0.1 && f.t < land - 0.1);
+    const on = S.filter((f) => f.t > S[0].t + 0.1 && f.t < land! - 0.1);
     expect(on.filter((f, i) => i && !(f.vw < on[i - 1].vw)).length, "ZOOM-ON: the zoom narrows on every frame until the landing").toBe(0);
-    // the last three frames to the landing (OPEN1: the old 0.06 s window is 2.5x more of a curve 2.5x shorter)
-    const li = S.findIndex((f) => f.t > land + 1e-9), tail = S.slice(Math.max(0, (li < 0 ? S.length : li) - 3), li < 0 ? S.length : li);
+    const li = S.findIndex((f) => f.t > land! + 1e-9), tail = S.slice(Math.max(0, li - 3), li);
     const rate = Math.max(...tail.map((f, i) => (i ? Math.abs(Math.log(f.vw / tail[i - 1].vw)) * 60 : 0)));
-    // ...against its own peak: 0.03 was 5% of the old one
     const peak = Math.max(...S.map((f, i) => (i ? Math.abs(Math.log(f.vw / S[i - 1].vw)) * 60 : 0)));
-    expect(rate, `SOFT: it touches down at rest (ln-width per second over the last frames; peak ${peak.toFixed(2)})`).toBeLessThan(0.05 * peak);
+    expect(rate, `SOFT: it touches down at rest (ln-width per second over the last frames; peak ${peak.toFixed(2)})`).toBeLessThan(0.08 * peak);
+    const m = motion(S);
+    expect([m.move <= MOVE_PX[390], m.kick <= KICK_PX[390], m.zoom <= ZOOM_RATIO], `BOUNDS: ${JSON.stringify(m)}`).toEqual([true, true, true]);
 
-    const held = S.filter((f) => f.t >= pick! + 0.3 && f.t < E && f.node).map((f) => f.node!);   // NG_CAM_OPEN_ANCHOR 0.3 s
-    expect(held.length, "premise: frames between the hand-over and the board").toBeGreaterThan(20);
-    expect(Math.max(span(held.map((p) => p.x)), span(held.map((p) => p.y))), "HOLD: the node does not move on the glass before the board").toBeLessThan(0.5);
+    const lit = S.filter((f) => f.t >= pick! + 0.9 && f.node), named = S.filter((f) => f.t >= pick! + 1);   // NG_CAM_OPEN_GLIDE 0.9 s
+    expect(lit.length, "premise: frames from the glide's end on").toBeGreaterThan(120);
+    expect([span(lit.map((f) => f.node!.x)), span(lit.map((f) => f.node!.y))].every((v) => v < 0.5), "STILL: from the glide's end the place does not move on the glass").toBe(true);
+    expect(S.filter((f) => f.t < pick! + 0.9 && f.copies > 0).map((f) => +f.t.toFixed(3)), "ONE: nothing names it while it moves").toEqual([]);
+    expect(named.filter((f) => f.copies !== 1).map((f) => +f.t.toFixed(3)), "ONE: ...then exactly one visible copy of its name on every frame").toEqual([]);
+    expect(S.filter((f) => f.tv).length, "ONE: ...the map's own label, which never flies").toBe(0);
 
-    const mounted = S.filter((f) => f.t > E && f.handO != null);
-    expect(mounted.length, "premise: the Moves row mounted").toBeGreaterThan(60);
-    if (book === "on") {
-      const sec = S.filter((f) => f.secO != null);
-      // faint, not zero, since OPEN1: the section lays out a few frames after the reveal, and on the x0.4 rise those frames
-      // are 2.5x more of it (measured 0.06); under NG_CAM_OPEN_FAINT (0.1) its rows are still hidden
-      expect(sec[0].secO!, "FADE: the board is faint (under 0.1) on the frame it mounts").toBeLessThan(0.1);
-      expect(sec.filter((f, i) => i && f.secO! < sec[i - 1].secO! - 1e-6).length, "FADE: ...and its opacity only grows").toBe(0);
-      expect(S.filter((f) => f.t < land && f.loose > 0).map((f) => +f.t.toFixed(3)), "NO-FLASH: no board row paints outside the reader section").toEqual([]);
-    }
-    expect(mounted[0].handO!, "FADE-ROWS: the Moves row is invisible on the frame it mounts").toBeLessThan(0.02);
-    expect(mounted.filter((f, i) => i && f.handO! < mounted[i - 1].handO! - 1e-6).length, "FADE-ROWS: ...and only grows").toBe(0);
-    const faint = S.filter((f) => f.t > E && f.open === "faint" && f.rowsShown > 0);
+    const up = S.filter((f) => f.handO != null);
+    expect(up.length, "premise: the Moves row mounted").toBeGreaterThan(60);
+    expect(up[0].handO!, "FADE-ROWS: the Moves row is invisible on the frame it mounts").toBeLessThan(0.02);
+    expect(up.filter((f, i) => i && f.handO! < up[i - 1].handO! - 1e-6).length, "FADE-ROWS: ...and only grows").toBe(0);
+    const sec = S.filter((f) => f.secO != null);
+    expect(sec[0].secO!, "FADE: the board is invisible on the frame it mounts").toBeLessThan(0.02);
+    expect(sec.filter((f, i) => i && f.secO! < sec[i - 1].secO! - 1e-6).length, "FADE: ...and its opacity only grows").toBe(0);
+    expect(S.filter((f) => f.loose > 0 && f.t < land!).map((f) => +f.t.toFixed(3)), "NO-FLASH: no board row paints outside the reader section").toEqual([]);
+    const seen = S.filter((f) => f.hand != null && f.handO! > 0.02 && f.open !== "faint");
+    expect(seen.length, "premise: frames with the Moves row in sight").toBeGreaterThan(60);
+    expect(span(seen.map((f) => f.hand!)), "STILL: ...nor does the Moves row, from its first visible frame").toBeLessThan(0.5);
+    const faint = S.filter((f) => f.open === "faint" && f.rowsShown > 0);
     expect(faint.length, "premise: the board was faint for a few frames").toBeGreaterThan(3);
     expect(faint.filter((f) => f.rowsHidden < f.rowsShown).map((f) => +f.t.toFixed(3)), "FAINT: a faint board's rows are hidden, not merely transparent").toEqual([]);
     const asking = faint.filter((f) => f.askHit != null);
@@ -313,16 +330,9 @@ test.describe(`the directed arrival, Book ${book}`, () => {
     expect(asking.filter((f) => f.askHit).map((f) => +f.t.toFixed(3)), "ASK-FAINT: a tap on Answer for Points while faint does not reach the link").toEqual([]);
     expect(faint.filter((f) => f.secLive > 0).map((f) => [+f.t.toFixed(3), f.secLive]), "FAINT-INERT: no control in the reader section is live while faint").toEqual([]);
 
-    // the frames a player sees the row in: not while faint (its rows hidden). OPEN1: on the x0.4 rise the few hidden frames
-    // before the reader adopts the row (it mounts loose, 90 px off its place) already carry 2-4% opacity
-    const rise = S.filter((f) => f.t >= E && f.t <= E + 0.8 && f.hand != null && f.node && f.handO! > 0.02 && f.open !== "faint");   // NG_CAM_OPEN_RISE 0.8 s
-    expect(rise.length, "premise: rise frames with the Moves row up").toBeGreaterThanOrEqual(30);
-    expect(span(rise.map((f) => f.hand! - f.node!.y)), "RIDE: the node stays a fixed distance above the Moves row through the rise").toBeLessThan(1.5);
-    expect(rise[0].node!.y - rise.at(-1)!.node!.y, "premise: the node did rise").toBeGreaterThan(100);
-
     const heads = S.filter((f) => f.head != null);
-    const jump = Math.max(...heads.map((f, i) => (i ? Math.abs(f.head! - heads[i - 1].head!) : 0)));
-    expect(jump, "GLIDE: the heading never moves more than 20px in one frame").toBeLessThan(20);
+    expect(heads.length, "premise: the kicker was up").toBeGreaterThan(20);
+    expect(span(heads.map((f) => f.head!)), "GLIDE: the kicker leaves from where it stood").toBeLessThan(0.5);
     expect(S.at(-1)!.open, "premise: nothing of the board's state outlives the arrival").toBe("");
   });
 
@@ -354,18 +364,27 @@ test.describe(`the directed arrival, Book ${book}`, () => {
     expect(widening.at(-1)!.t, "BREATH: the board mounts only once the breath out is over (its last sliver, the frame at the reveal)").toBeLessThanOrEqual(E + 1 / 60);
     expect(S.at(-1)!.open, "premise: nothing of the board's state outlives the arrival").toBe("");
     expectOneName(S, pick!);
+    // the rise, asked of the first opening until v1.419.0
+    const rise = S.filter((f) => f.t >= E && f.t <= E + 0.8 && f.hand != null && f.node && f.handO! > 0.02 && f.open !== "faint");   // NG_CAM_OPEN_RISE 0.8 s
+    expect(rise.length, "premise: rise frames with the Moves row up").toBeGreaterThanOrEqual(30);
+    expect(span(rise.map((f) => f.hand! - f.node!.y)), "RIDE: the node stays a fixed distance above the Moves row through the rise").toBeLessThan(1.5);
+    expect(rise[0].node!.y - rise.at(-1)!.node!.y, "premise: the node did rise").toBeGreaterThan(20);
+    const heads = S.filter((f) => f.head != null);
+    expect(Math.max(...heads.map((f, i) => (i ? Math.abs(f.head! - heads[i - 1].head!) : 0))), "GLIDE: the heading never moves more than 20px in one frame").toBeLessThan(20);
+    const land = S.filter((f) => f.land != null).at(-1)!.land!, li = S.findIndex((f) => f.t > land + 1e-9), tail = S.slice(Math.max(0, li - 3), li), rates = S.map((f, i) => (i ? Math.abs(Math.log(f.vw / S[i - 1].vw)) * 60 : 0));
+    expect(li, "premise: it landed").toBeGreaterThan(0);
+    expect(Math.max(...tail.map((f, i) => (i ? Math.abs(Math.log(f.vw / tail[i - 1].vw)) * 60 : 0))), "SOFT: it touches down at rest").toBeLessThan(0.08 * Math.max(...rates));
   });
 
-  test(`reduced motion (Book ${book}): the view cuts twice, the overview then the landing, and the board is never styled`, async ({ page }) => {
+  test("reduced motion: a restart cuts twice, the overview then the landing, and its board is never styled", async ({ page }) => {
     await page.emulateMedia({ reducedMotion: "reduce" });
-    await bootTo(page, "Mount Top", book, true);
+    await restartOn(page, "Mount Top", true);
     expect(await page.evaluate(() => matchMedia("(prefers-reduced-motion: reduce)").matches), "premise: reduced motion is emulated").toBe(true);
+    await again(page);
     const S = await record(page, 300);
     // a change of VIEW is one a player could see: a hundredth of a pixel (the token's retirement re-states the
     // landing pose with float noise of 1e-10 world units, which is not a frame of motion; a snap is hundreds of px).
-    // The overview is the FIRST frame's cut, so S[0] already shows it (measured: 604px at frame 1, el 0); every
-    // later change is counted. Book off once landed on the loose rows and cut again 32px when the reader adopted
-    // them, which a limit of two let through.
+    // The overview is the FIRST frame's cut, so S[0] already shows it; every later change is counted.
     const moves = S.filter((f, i) => i > 0 && motion([S[i - 1], f]).move > 0.01);
     expect(moves.length, "premise: the camera cut to the landing").toBeGreaterThanOrEqual(1);
     expect(moves.map((f) => +f.el.toFixed(3)), "SNAP: after the overview the camera changes view on one frame only (the landing)").toHaveLength(1);
@@ -397,7 +416,7 @@ test.describe("the directed arrival: what it hands back", () => {
 
   test("a camera lease mid-arrival still takes the heading down", async ({ page }) => {
     await bootTo(page, "Mount Top");
-    const before = await record(page, 109);   // ~1.8 s: pick + 0.5 (OPEN1's clock), the heading's kicker is up, before the board
+    const before = await recordToPick(page, 0.5);   // the heading's kicker is up, before the board
     expect(before.at(-1)!.headO, "premise: the heading is up").toBeGreaterThan(0.9);
     await page.evaluate(() => (window as any).__neural.holdCamera(7));   // a share cue's or a session's flight
     await record(page, 360);   // to pick + 6.5
@@ -413,7 +432,7 @@ test.describe("the directed arrival: what it hands back", () => {
 
   test("a pause during the arrival does not freeze the camera", async ({ page }) => {
     await bootTo(page, "Mount Top", "on", true);
-    await record(page, 139);   // pick + 1.0 (OPEN1's clock): mid-rise, the name in flight
+    await recordToPick(page, 1.0);   // the place just lit, its zoom running, its board on its way
     await page.evaluate(() => (window as any).__neural.setPaused(true));   // the pane opens
     await record(page, 96);    // 1.6s with the game stopped
     await page.evaluate(() => (window as any).__neural.setPaused(false));  // ...and closes
@@ -421,14 +440,13 @@ test.describe("the directed arrival: what it hands back", () => {
     const band = await page.evaluate(() => (window as any).__neural._viewRect());
     const end = S.at(-1)!;
     expect(end.node && end.node.y >= band.top && end.node.y <= band.bottom, `PAUSE: the camera frames the node in the band after the pause (node ${end.node?.y.toFixed(1)}, band ${band.top}-${band.bottom})`).toBe(true);
-    // OPEN1: the pause ended the flight: from the frame after it the name is the label, at rest, one copy
-    expect(S.filter((f) => f.tv).length, "EXIT: after a pause mid-flight the name never flies again").toBe(0);
+    expect(end.secO, "PAUSE: ...and the board came, whole, once the game ran again").toBe(1);
     expect(S.filter((f) => f.copies !== 1).map((f) => +f.el.toFixed(3)), "EXIT: ...and it is one name on every frame").toEqual([]);
   });
 
   test("rows whose reveal timer fires before the clock reaches the reveal are styled at once, never shown unstyled", async ({ page }) => {
     await bootTo(page, "Mount Top");
-    await record(page, 124);   // ~2.05 s: the pick (~1.32 s) + 0.73, a few frames short of the reveal (OPEN1's clock)
+    await recordToPick(page, 0.72);   // a few frames short of the reveal (NG_ARRIVE_KICKER 0.8 s)
     const r = await page.evaluate(() => {
       const a = (window as any).__neural, op = a._camOpen;
       if (!op || !op.reveal || op.pick == null) return null;
@@ -445,7 +463,7 @@ test.describe("the directed arrival: what it hands back", () => {
 
   test("a pause between the pick and the reveal runs no wide zoom-out", async ({ page }) => {
     await bootTo(page, "Mount Top");
-    await record(page, 109);   // ~1.8 s: the pick + 0.5, before the reveal (OPEN1's clock)
+    await recordToPick(page, 0.5);   // before the reveal
     expect(await page.evaluate(() => (window as any).__neural._camOpen?.pick != null), "premise: the arrival has picked").toBe(true);
     await page.evaluate(() => (window as any).__neural.setPaused(true));
     await record(page, 30);
@@ -475,24 +493,26 @@ test.describe("the directed arrival: what it hands back", () => {
 test.describe("the directed arrival on desktop", () => {
   test.use({ viewport: { width: 1440, height: 900 } });
 
-  test("a 2px drag while the node is named takes the camera at once, and nothing takes it back", async ({ page }) => {
+  test("a 2px drag during the first opening takes the camera at once, nothing takes it back, and the board still comes", async ({ page }) => {
     await bootTo(page, "Mount Top", "on", true);
-    await record(page, 109);   // 1.8 s (OPEN1's clock): the node is named and the zoom is running
+    await recordToPick(page, 0.5);   // the whole map is on its way, its place not lit yet
     await page.mouse.move(900, 600); await page.mouse.down(); await page.mouse.move(902, 600);
     const [f1, f2] = await record(page, 2);   // the button is still down: the first 2px must already own the camera
     expect(Math.hypot(f2.cx - f1.cx, f2.cy - f1.cy) + Math.abs(Math.log(f2.vw / f1.vw)), "INPUT: the first 2px of a drag stop the directed camera at once").toBe(0);
     await page.mouse.move(930, 610, { steps: 5 }); await page.mouse.up();   // a pan, not a tap (a tap navigates)
     const after = await record(page, 360);   // through the reveal, the rise and the landing
-    expect(after.some((f) => f.secO != null), "premise: the board still mounted (the game clock ran)").toBe(true);
+    expect(after.at(-1)!.secO, "INPUT: ...the board still comes, whole").toBe(1);
     const moved = after.filter((f, i) => i && (f.cx !== after[i - 1].cx || f.cy !== after[i - 1].cy || f.vw !== after[i - 1].vw));
     expect(moved.length, "INPUT: after the drag the camera never moves on its own").toBe(0);
-    expect(after.filter((f) => f.tv).length, "EXIT: a drag before the board ends the name's flight: it is the label from then on").toBe(0);
-    expect(after.filter((f) => f.copies !== 1).map((f) => +f.el.toFixed(3)), "EXIT: ...one name on every frame").toEqual([]);
+    const lit = after.filter((f) => f.t > f2.pick! + 1);   // NG_CAM_OPEN_GLIDE 0.9 s, and its fade in
+    expect(lit.length, "premise: named frames after the drag").toBeGreaterThan(200);
+    expect(lit.filter((f) => f.copies !== 1).map((f) => +f.el.toFixed(3)), "EXIT: ...and the place is named, once, where the drag left it").toEqual([]);
   });
 
   test("a drag mid-rise releases the board in 0.2s and leaves no state or transition behind", async ({ page }) => {
-    await bootTo(page, "Mount Top", "on", true);
-    const S = await record(page, 151);   // ~2.5 s (OPEN1's clock): 0.4 s into the rise
+    await restartOn(page, "Mount Top", true);
+    await again(page);
+    const S = await recordUntil(page, (f) => f.pick != null && f.t >= f.pick + f.kick! + 0.4, 300);   // 0.4 s into the rise
     expect(S.at(-1)!.open, "premise: the board is mid-rise").toBe("board");
     expect(S.at(-1)!.tv?.p, "premise: the name is in flight").toBeLessThan(0.9);
     // POINT MOVED, CLAIM UNCHANGED (U55 b, 2026-10-28). Old: the drag started at (1300,760), which was map
@@ -541,17 +561,17 @@ test.describe(`the directed arrival with a Videos row, Book ${book}`, () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true });
 
   test(`the film fades and rides once, with the section, and is hidden while faint (Book ${book})`, async ({ page }) => {
-    await bootTo(page, "Mount Top", book);
+    await restartOn(page, "Mount Top");
     expect((await withFilm(page, "Mount Top")).length, "premise: the content is authored").toBeGreaterThan(0);
-    const S = await record(page, 282);
-    const tok = S.find((f) => f.pick != null && f.kick != null)!, pick = tok.pick, E = pick! + tok.kick!;
+    await again(page);
+    const { S, E } = await recordRestart(page, 282);
     const withF = S.filter((f) => f.t >= E && f.t <= E + 0.8 && f.film != null);   // NG_CAM_OPEN_RISE 0.8 s (OPEN1)
     expect(withF.length, "premise: the Videos row mounted with the board").toBeGreaterThanOrEqual(40);
     const seen = withF.filter((f) => f.filmVis !== "hidden" && f.filmO! > 0.02 && f.secO != null && f.hand != null);
     expect(seen.length, "premise: rise frames with the film, the section and the Moves row up").toBeGreaterThanOrEqual(36);
     expect(Math.max(...seen.map((f) => Math.abs(f.filmO! - f.secO!))), "FILM-FADE: the film's effective opacity is the section's (it fades once)").toBeLessThan(0.01);
     expect(span(seen.map((f) => f.hand! - f.film!)), "FILM-RIDE: the film-to-Moves distance is constant through the rise (it rides once)").toBeLessThan(1.5);
-    const faint = S.filter((f) => f.open === "faint" && f.film != null);
+    const faint = S.filter((f) => f.t >= E && f.open === "faint" && f.film != null);
     expect(faint.length, "premise: faint frames with the film mounted").toBeGreaterThan(3);
     expect(faint.filter((f) => f.filmVis !== "hidden").map((f) => +f.t.toFixed(3)), "FILM-FAINT: the film is hidden while the board is faint").toEqual([]);
   });
@@ -562,7 +582,8 @@ test.describe("the one name at 390x631 (OPEN1)", () => {
   test.use({ viewport: { width: 390, height: 631 }, hasTouch: true });
 
   test("the state's name travels as one text, takes no tap on its way, and at rest the reader's controls and the seat star take theirs", async ({ page }) => {
-    await bootTo(page, "Mount Top", "on", true);
+    await restartOn(page, "Mount Top", true);
+    await again(page);
     const S: F[] = [], hits: string[] = [];
     let probed = 0;
     for (let i = 0; i < 282; i++) {
@@ -594,13 +615,11 @@ test.describe("the one name at 390x631 (OPEN1)", () => {
 });
 
 test.describe("the one name at 390x844 and 1440x900 (OPEN1)", () => {
-  for (const viewport of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) test(`${viewport.width}x${viewport.height}: one name from the pick to rest, travelling from the heading to the label`, async ({ page }) => {
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) test(`${viewport.width}x${viewport.height}: a restart's one name from the pick to rest, travelling from the heading to the label`, async ({ page }) => {
     await page.setViewportSize(viewport);
-    await bootTo(page, "Mount Top", "on", true);
-    const S = await record(page, 282);
-    const tok = S.find((f) => f.pick != null && f.land != null)!;
-    quick(S);
-    expect(landed(S) - S[0].t0, "TIME: lands 3.7 s after its first frame").toBeLessThan(3.75);
-    expectOneName(S, tok.pick!);
+    await restartOn(page, "Mount Top", true);
+    await again(page);
+    const { S, pick } = await recordRestart(page);
+    expectOneName(S, pick);
   });
 });

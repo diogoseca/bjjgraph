@@ -42,7 +42,7 @@ import { barTakes, journey } from "../dsl"
  * player's own roll keeping a shown session → "a roll the player starts ends the session"; the early search dropped on
  * an open panel → "the early press ends where a late press ends" (the search button on a hub). NON-KILL, recorded: the
  * intro's URL seat not marked as an arrival stays green (8 of 8): no page reaches it while reading is the default on
- * every content address (`NG_READING_DEFAULT_ON_CONTENT_URL`), so the reader's seat is the only arrival there is today.
+ * every content address, so the reader's seat is the only arrival there is (that unreachable seat went in v1.419.0).
  * REFSEARCH-R1 (the reader of #436; mutantsT.py, 17 Nov 19:54-20:08 on the merge with dev v1.290.0, the control green, 51
  * of 51 here, the mutants above red again): the kept landing leaving the position's key unset → "the kept landing takes
  * the position's key" (and the hand's prices with it, on a stored profile with mastery there); the session's remembered

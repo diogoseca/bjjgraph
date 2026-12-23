@@ -969,6 +969,7 @@ test("a qualified focus keeps a compact subtitle stack when zooming out", async 
     a.activeMove = null
     a._hover = null
     a._arriveLabelT = null
+    a._camOpen = null // the page's opening is over: while it zooms its label keeps one layout, the pair's (v1.419.0)
     a.alpha = 1
     a.now = 10
     a.startTime = 0
