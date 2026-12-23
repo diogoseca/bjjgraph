@@ -76,6 +76,8 @@ We use **PostHog** to understand how the Service is used. PostHog collects, on o
 - **Interaction events**, such as picking a move, answering a flashcard, or clicking an affiliate link, and the text of any feedback you send
 - **Clicks on the page**, recorded automatically, with the text of what was clicked
 
+Sometimes we show visitors different versions of a screen, picked at random, to learn which one works better. Which version you got is kept in your browser and sent with the usage events above.
+
 These events describe behaviour and content interaction; apart from anything you type into a feedback message, they do not include sensitive personal information.
 
 We also use **Cloudflare Web Analytics** to count visits.
