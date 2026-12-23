@@ -15,7 +15,7 @@ description: How BJJGraph collects, uses, stores, and protects your data.
 }
 </script>
 
-**Effective date: 12 November 2026**
+**Effective date: 23 December 2026**
 
 This Privacy Policy explains how **BJJGraph** ("BJJGraph", "we", "us") collects, uses, stores, and shares information when you use the website at [bjjgraph.org](https://bjjgraph.org) (the "Service"). BJJGraph is an educational Brazilian Jiu-Jitsu knowledge graph and training tool. The Service is currently in **beta** and under active development.
 
