@@ -435,15 +435,19 @@ for (const [w, h] of [[390, 631], [320, 568], [1280, 800]]) test(`10. the sign-i
       const own = (el: HTMLElement, inset: number) => { const b = el.getBoundingClientRect(); let n = 0
         for (const x of [b.left + inset, b.left + b.width / 2, b.right - inset]) for (const y of [b.top + inset, b.top + b.height / 2, b.bottom - inset]) { const t = document.elementFromPoint(x, y); if (t === el || el.contains(t)) n++ }
         return n }
-      const small = q(".sw, .x").map((el) => { const b = el.getBoundingClientRect(), t = words(el); return { name: el.textContent, tall: b.height >= 44, past: Math.floor(Math.min(t[0] - b.left, b.right - t[0] - t[2]) + 0.01) >= 8, own: own(el, 0.5) } })
-      const rest = q("input, button").map((el) => ({ name: el.textContent || el.getAttribute("type"), own: own(el, 2) }))
+      const small = q(".sw, .x").map((el) => { const b = el.getBoundingClientRect(), t = words(el); return { name: el.textContent, tall: Math.min(44, Math.round(b.height * 10) / 10), past: Math.min(8, Math.round(10 * Math.min(t[0] - b.left, b.right - t[0] - t[2])) / 10), own: own(el, 0.5) } })
+      // every field and button beside them: 200 points each, over its whole box (a rounded corner is nobody's, so it is asked again without the room)
+      const grid = () => q("input, button").map((el) => { const b = el.getBoundingClientRect(); let n = 0
+        for (let i = 0; i < 20; i++) for (let k = 0; k < 10; k++) { const t = document.elementFromPoint(b.left + (i + 0.5) * b.width / 20, b.top + (k + 0.5) * b.height / 10); if (t === el || el.contains(t)) n++ }
+        return { name: el.textContent || el.getAttribute("type"), own: n } }), rest = grid()
       const said = q("div").some((d) => !d.children.length && getComputedStyle(d).color === "rgb(255, 154, 143)" && d.getClientRects().length > 0), now = drawn()
       for (const el of q(".sw, .x")) { el.style.padding = "0"; el.style.margin = "0" }
-      return { small, rest, said, still: drawn() === now }
+      return { small, rest, bare: grid(), said, still: drawn() === now }
     })
     expect(r.said, `${what}: premise`).toBe(error)
-    expect(r.small, `${what}: 44 px tall, 8 px past the words, all nine points its own`).toEqual([{ name: "×", tall: true, past: true, own: 9 }, { name: mode === "create" ? "Log in" : "Create account", tall: true, past: true, own: 9 }])
-    expect(r.rest, `${what}: every other control keeps its own nine points`).toEqual(["email", "password", mode === "create" ? "Create account" : "Log in", "Continue with Google"].map((name) => ({ name, own: 9 })))
+    expect(r.small, `${what}: 44 px tall, 8 px past the words, all nine points its own`).toEqual([{ name: "×", tall: 44, past: 8, own: 9 }, { name: mode === "create" ? "Log in" : "Create account", tall: 44, past: 8, own: 9 }])
+    expect(r.bare.map((b) => [b.name, b.own >= 190]), `${what}: premise: the form's fields and buttons, each its own box`).toEqual(["email", "password", mode === "create" ? "Create account" : "Log in", "Continue with Google"].map((name) => [name, true]))
+    expect(r.rest, `${what}: every other control keeps its own points, all it has without that room`).toEqual(r.bare)
     expect(r.still, `${what}: nothing drawn moves for it`).toBe(true)
     read++
   }
