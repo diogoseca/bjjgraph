@@ -29104,3 +29104,39 @@ Four parts. Nothing about what is graded, when, or how often moves, and no store
 **Payload.** First download 399,164 → 399,881 B gzip (+717: neural.js and neural.css), against the new line of 404,000; later downloads 599,583 → 597,324 B raw (−2,259: reader.js), the ceiling 599,944 → 597,324, to measured use.
 
 **Found by the independent reader, and cured before the merge.** The menu given back after a sign-in was shut again in 15 of 33 returns: the deck manifest lands in that same second, the panel is built again for the state already on screen, and building it shut any open menu. A payload that lands leaves a menu up now, while the drawer stays as it was and the menu's star is on the page; a landing, a catch and a round's end shut it as before. Half the seats' stars carry the seat's own id, so on Closed Guard and its like the menu waited 3 s for a star that was there and opened without it: the star is found by its site. And a menu with no star opens in the middle, where it stood at the left edge. Afterwards the menu stayed in 20 of 20 returns, by email and through Google, at 390x631 and 1280x800. Accepted as it is: a device whose only list is empty may be asked after a reload, since every load drops an empty list.
+
+
+## v1.421.0 — A plan that goes deeper, and what you have met comes first (DEEPER PLAN; the orchestrator's brief, 23 Dec 2026)
+
+**What a player sees.** The first stripe comes sooner, because new cards now go deeper into the places that come up most in rolls. Of two new cards worth nearly the same, the one from a move he has played in a roll, or from a position he has stood in, comes first. What is due still comes before anything new. The six sentences that said new cards come by win chance say both reasons now, none longer than it was. A brand-new player in the gi now starts at side control from below, with standing second; until now it was the other way round (no-gi still starts standing). So the line under "Rolls that start standing" in Settings names side control with the takedowns and guard pulls.
+
+**The price of a new thing** (`ngPqValueSteps`, `practice-queue.src.js`). Until now it was only the win chance it adds from standing. A deck adds nothing more after its fifth right answer, so the plan moved on to ever rarer positions, which the rating hardly counts. Half the thing's share of the game is added (`NG_PQ_SHARE`), the share the rating itself weighs it by.
+
+| 20 answers a day, a new player, gi | the old order | this one |
+|---|---|---|
+| first stripe, all right (nine in ten right) | day 191 (276) | day 45 (53) |
+| the same at 50 a day | day 37 (56) | day 11 (12) |
+| the same at 100 a day | day 12 (16) | day 5 (6) |
+| wins a roll from standing on day 30 | 77.9% | 77.1% |
+| on day 90 | 83.7% | 83.4% |
+| positions met by day 30 | 15 | 11 |
+
+Measured on the app's own planner, schedule and rating with every review done on time. What it costs is the last three lines: rarer positions wait longer, and on the same day of training he wins up to one roll in a hundred less often. The rating, the belts' lines and the schedule's ladder are untouched.
+
+**Met first** (`ngPqMetFirst`). Among new things worth at least nine tenths of the best one left (`NG_PQ_NEAR`), one he has met goes first: at a position, between positions, and in the two sorts of `gameplan.src.js` ("More new cards" and the study comparison), so they agree with the day's cards. Met is a technique he has played himself in a roll (the ledger behind the weak spots, `flowCounts`), or a position he has stood in (`_exploredKeys`). Both were stored already. Playing a move earns nothing else. A landing alone tells nobody the record changed, so the number of places met is part of the order's own key. A player who never rolls gets the order by price alone.
+
+**What stays.** Nothing stored is added or changed. A player in the middle of his day keeps the cards already dealt to him that day. Every stripe and belt stands: the row's level never goes down.
+
+**The days to the next stripe** (`NG_BELT_NEW_COST`, 3 → 2). The line counted a new thing at a third of a held one, which was true of the old order. Measured again with `tests/artifacts/_forecast_measure.mjs` on fifteen simulated roads. The figure is the forecast over the days truly left, at the middle morning:
+
+| answers a day | every answer right, gi / no-gi | nine in ten right, gi / no-gi |
+|---|---|---|
+| 20 | 1.19 / 1.30 | 0.75, 0.84, 0.97 / 0.77, 0.83 |
+| 50 | 1.68 / 1.67 | 1.63 / 1.03 |
+| 100 | 1.50 / 1.00 | 1.00 / 1.25 |
+
+With 3 the first row read 1.81 / 2.03. The aim was within 15 in 100, and no single number reaches it: a player who misses one answer in ten needs more new things for the same points, and the line cannot know it, because a miss is not stored. 1.6 fits the player who never misses, 2.3 the one who misses one in ten. At 50 and 100 a day the whole road is 5 to 17 days, so the figure moves by whole days: the middle miss there is 0 to 4 days.
+
+**Tests.** `tests/plan_deeper.test.mjs` (11): the rule worked out a second time the plain way must give the app's order for three records times three rolling habits, gi and no-gi; the price of over 4,000 things exactly; what counts as met; the opponent on and off; a place met since the last plan; the two sorts; nothing stored; the middle of the day. Seventeen mutants (`tests/artifacts/deeper_plan_mutants.mjs`), each red at the test that names it. The sample players' frozen lists (`plan_value_first20.json`) are written again, equal to those of the plan as it was measured. One older claim is weaker now: the strong player who cannot escape mount or side control is asked those escapes first and among his first three places, no longer as his first two (no-gi: a question many places hold comes between). `plan-start-standing.spec.ts` said a new player's first place is standing; it now requires all his places, in order, to be the frozen list's, with standing among the first two.
+
+**Payload.** The rule added 1,102 B to `gameplan.js`, more than the 361 B left under the later downloads' ceiling. So the same module was made smaller where it held a thing twice: the mastery read, the id map (built up to five times a plan), the "related" loop, four long phrases, long null checks, and a research switch nothing used (`spread`). Nothing it does changes. Against v1.418.0: first download +16 B gzip (`neural.js` 264,649 → 264,665 B); `gameplan.js` 80,526 → 80,290 B raw (-236). No ceiling or baseline moves.
