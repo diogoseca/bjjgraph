@@ -293,6 +293,9 @@ const START: Moment[] = [
   { name: "the board mounting", start: true, files: "dropped", go: async (page, j) => {
     await afterPick(page, j, 900)
     expect(await page.evaluate(() => { const a = (window as W).__neural; return [a._landIdx === a.currentPos, a.wrapRef.current.dataset.ngOpen] }), "premise: landed, its board not in sight yet").toEqual([true, "faint"])
+    // no frame comes while this journey's clock stands, and the board lets taps through only until the last resort
+    // (NG_CAM_OPEN_STALL_MS, real time): waited out, so that a point chosen on the bare map is still one when it is pressed
+    await page.waitForFunction(() => (window as W).__neural.wrapRef.current.dataset.ngOpen !== "faint")
   } },
   { name: "the hand dealt, the camera still on its way", start: true, files: "dropped", go: async (page, j) => {
     // the board waits for the reader and its files, which come in real time: the game clock goes 20 ms a look until it is up

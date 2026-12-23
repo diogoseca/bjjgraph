@@ -393,7 +393,7 @@ test.describe(`the directed arrival, Book ${book}`, () => {
     const pick = S.find((f) => f.pick != null)!.pick!, named = S.filter((f) => f.t >= pick + 0.1);
     expect(named.length, "premise: named frames").toBeGreaterThan(40);
     expect(S.filter((f) => f.tv).length, "STILL: under reduced motion the name never flies").toBe(0);
-    expect(named.filter((f) => f.copies !== 1).map((f) => +(f.t - pick).toFixed(3)), "STILL: ...and it is one name on every frame, the label").toEqual([]);
+    expect(named.filter((f) => f.copies !== 1).map((f) => `+${(f.t - pick).toFixed(3)}s: ${f.copies}, the centre's at ${f.domName.toFixed(2)}`), `STILL: ...and it is one name on every frame, the label (${S.at(-1)!.name})`).toEqual([]);
   });
 });
 }

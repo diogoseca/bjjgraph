@@ -6,10 +6,10 @@
 // whole map once and then turns about its lit place, and its board comes once, whole, where it stands (NG_CAM_OPEN_GLIDE), read frame
 // by frame on the real pages by e2e/journeys/opening-once.spec.ts. Gone with the old first law, and not only from here: the anchor on
 // the node's drift, the node's rise, and the landing that slowed down for its rows (OPEN2; the board waits by itself now, below).
-// MUTANTS (v1.419.0, 23 Dec 2026), 20 of the source, each red here at the claim it breaks: a linear glide, the place 3% off its point,
+// MUTANTS (v1.419.0, 23 Dec 2026), 22 of the source, each red here at the claim it breaks: a linear glide, the place 3% off its point,
 // a flight a second longer; a stall skipped, one that ends on the pick's own frame, the light not moved on with it; the board let in as
 // soon as its rows are mounted, whole for one frame only, the count not started again, its article, its question's file, that file's
-// list or the hand's own hold not waited for, no bound to the wait, a failed reader waited for (front page, own page), late rows that
+// list or the hand's own hold not waited for, a file waited for only once it is asked for, a place with no questions waited for, no bound to the wait, a failed reader waited for (front page, own page), late rows that
 // take taps; reduced motion ignored; the own page's seat ending its own opening; a drag that drops a board not up yet.
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -273,7 +273,7 @@ test("the board's two values never inherit: they are stamped on the parts that r
 // are mounted, placed by the reader and published, and the article is in; then one fade, with no ride. Each wait has its bound
 const firstBoard = (op = {}) => {
   const { a, wrap } = boardApp(), hand = { held: false, hasAttribute: (k) => k === "data-reader-pending" && hand.held, style: { setProperty() {}, removeProperty() {} } };
-  Object.assign(a, { flashcards: { decks: {} }, _landIdx: 0, nodes: [{ idx: 0 }], deckKeyFor: () => ({ key: "Mount|Top" }), _placed: false, _rowsPlaced: () => a._placed, optionsRef: { current: hand }, _reader: { root: { dataset: { readerReady: "false" }, style: hand.style } } });
+  Object.assign(a, { flashcards: { decks: { "Mount|Top": { n: 1, cards: [{}] } } }, _landIdx: 0, nodes: [{ idx: 0 }], deckKeyFor: () => ({ key: "Mount|Top" }), _placed: false, _rowsPlaced: () => a._placed, optionsRef: { current: hand }, _reader: { root: { dataset: { readerReady: "false" }, style: hand.style } } });
   a._camOpen = { pick: 0, cancelled: false, ...op };
   const seen = [], step = (t) => { a.now = t; a._openingBoard(a._camOpen); seen.push([t, wrap.dataset.ngOpen, +(wrap.props["--ng-open-o"] ?? 1), wrap.props["--ng-open-y"]]); return seen.at(-1); };
   const steps = (t) => { step(t); step(t + 0.001); return step(t + 0.002); };   // three frames of one state: whole on all three, it is let in
@@ -285,12 +285,13 @@ test("the first opening's board: out of sight from the first frame, then in once
     const waits = [["nothing is mounted yet", () => {}], ["the rows are mounted, not placed", () => { op.mounted = true; }], ["placed, but the article is not in", () => { a._placed = true; }],
       ["the article in, the hand still held for its film", () => { a._reader.root.dataset.readerReady = "true"; hand.held = true; }],
       // a question that comes as a deck stands 8 px further from the band than none (reader.src.js `step`): late, it moved the whole board
-      ["published, the question's file on its way", () => { hand.held = false; a._deckWaits = { "Mount|Top": 1 }; }],
+      ["published, the question's file on its way", () => { hand.held = false; a.flashcards = { decks: { "Mount|Top": { n: 1 } } }; a._deckWaits = { "Mount|Top": 1 }; }],
+      ["...or its list in and the file not asked for yet", () => { a._deckWaits = {}; }],
       ["...or not even its list", () => { a._deckWaits = {}; a.flashcards = undefined; }]];
-    waits.forEach(([why, then], i) => { then(); assert.deepEqual(steps(0.1 + i * 0.1).slice(1), ["faint", 0, "0.00px"], why); assert.equal(op.E, undefined, why + ": not allowed in yet"); });
-    a.flashcards = { decks: {} };
+    waits.forEach(([why, then], i) => { then(); assert.deepEqual(steps(0.1 + i * 0.08).slice(1), ["faint", 0, "0.00px"], why); assert.equal(op.E, undefined, why + ": not allowed in yet"); });
+    a.flashcards = { decks: { "Mount|Top": { n: 1, cards: [{}] } } };
     // the reader lays a card that just became a deck out up to two frames later: whole for one frame, or two, is not yet still
-    step(0.65); step(0.66); assert.equal(op.E, undefined, "whole for two frames"); a._deckWaits = { "Mount|Top": 1 }; step(0.67); a._deckWaits = {};
+    step(0.65); step(0.66); assert.equal(op.E, undefined, "whole for two frames"); hand.held = true; step(0.67); hand.held = false;
     step(0.68); step(0.69); assert.equal(op.E, undefined, "...and the count starts again when it is not");
     const T = 0.7, up = []; for (let i = 0; i <= 60; i++) up.push(step(T + i * dt));
     assert.ok(up.every((f, i) => !i || !op.boardDone && f[2] >= up[i - 1][2] || op.boardDone), "then it only grows clearer");
@@ -304,8 +305,10 @@ test("the first opening's board waits no longer than its bounds: a placed board 
     const slow = firstBoard({ mounted: true }); slow.a._placed = true;   // the article never comes
     slow.steps(1); slow.steps(1 + K.NG_CAM_OPEN_HOLD - 0.05); assert.equal(slow.op.E, undefined, "inside the hold: not yet");
     slow.steps(1 + K.NG_CAM_OPEN_HOLD + 0.05); assert.ok(slow.op.E > 1, "past it the hand comes, the article's room empty");
-    const deck = firstBoard({ mounted: true }); deck.a._placed = true; deck.a._reader.root.dataset.readerReady = "true"; deck.a._deckWaits = { "Mount|Top": 1 };   // the question's file never comes
+    const deck = firstBoard({ mounted: true }); deck.a._placed = true; deck.a._reader.root.dataset.readerReady = "true"; deck.a.flashcards = { decks: { "Mount|Top": { n: 1 } } }; deck.a._deckWaits = { "Mount|Top": 1 };   // the question's file never comes
     deck.steps(1); deck.steps(1 + K.NG_CAM_OPEN_HOLD - 0.05); assert.equal(deck.op.E, undefined); deck.steps(1 + K.NG_CAM_OPEN_HOLD + 0.05); assert.ok(deck.op.E > 1, "nor is the question's file waited for longer than the article");
+    const bare = firstBoard({ mounted: true }); bare.a._placed = true; bare.a._reader.root.dataset.readerReady = "true"; bare.a.flashcards = { decks: {} };   // a place with no deck at all
+    bare.steps(1); assert.equal(bare.op.E, 1.002, "a place without questions has none to wait for");
     const none = firstBoard({ mounted: true });   // the reader never comes
     none.steps(1); none.steps(1 + K.NG_CAM_OPEN_LAND - 0.05); assert.equal(none.op.E, undefined); assert.ok(!none.a._rowsLate);
     none.steps(1 + K.NG_CAM_OPEN_LAND + 0.05); assert.ok(none.op.E > 1, "rows nobody places show as they are");

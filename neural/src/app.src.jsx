@@ -25045,7 +25045,7 @@ class Component extends DCLogic {
     if (r) op.askT ??= t;
     if (!this._rowsPlaced()) return t - op.askT > NG_CAM_OPEN_LAND && (this._rowsLate = true);
     op.placedT ??= t;
-    const n = this.nodes[this._landIdx], due = !this.flashcards || n && this._deckWaits?.[this.deckKeyFor(n).key];
+    const n = this.nodes[this._landIdx], due = !this.flashcards || n && /ding$/.test(this.deckStatus(this.deckKeyFor(n).key));   // pending, loading; never "missing"
     return this._readerFailed || (r.root.dataset.readerReady === "true" && !due || t - op.placedT > NG_CAM_OPEN_HOLD) && !this.optionsRef?.current?.hasAttribute("data-reader-pending");
   }
   /** What the front page's board is made of, asked for the moment its place is drawn and not once its hand is up: the reader, its
