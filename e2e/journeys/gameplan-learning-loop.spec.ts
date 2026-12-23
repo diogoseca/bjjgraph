@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { journey, masterListSeam } from "../dsl";
+import { barTakes, journey, masterListSeam } from "../dsl";
 // v1.282.0 (rulings R2, SET1-GO): written when nothing stored meant Classic recall in the sidebar; since then nothing
 // stored is Auto (a new card asks multiple choice), so every journey here states the mode it was written under,
 // Recall, through the DSL (`journey(page, CLASSIC)`), and keeps every assertion.
@@ -123,7 +123,9 @@ async function answerAll(page: any, touch: boolean, again = false) {
     const grade = again ? "[data-mini-again]" : "[data-mini-got]";
     // a row whose every card is answered is left to the queue's own walk (520 ms): a press aimed at it in that window meets
     // a deck that is closing (measured: the walk hid the Reveal between the measure and the press, 2 of 3 runs)
-    if (await page.evaluate(() => { const a = (window as any).__neural, s = a._session; return a._sessionRowDone(s, s.keys[s.idx]); })) { await page.waitForTimeout(400); continue; }
+    // (since v1.416.2 a MISS that answers the row's last card waits to be read, and the player's › goes on from it: F1, card-faults.spec.ts)
+    const [done, held] = await page.evaluate(() => { const a = (window as any).__neural, s = a._session; return [a._sessionRowDone(s, s.keys[s.idx]), !!(s.missed && s.missed[s.keys[s.idx]])]; });
+    if (done) { if (held) await hit(page, bar(".mn"), touch); await page.waitForTimeout(400); continue; }
     await journey(page, CLASSIC).scrollSettled('[data-session-row][aria-expanded="true"] + div');
     if (await shown("[data-mini-graded]")) await hit(page, bar(".mn"), touch);
     else if (await inBar(grade)) { await hit(page, bar(grade), touch); again = false; }
@@ -134,6 +136,7 @@ async function answerAll(page: any, touch: boolean, again = false) {
 }
 
 async function hit(page: any, selector: string, touch: boolean) {
+  await barTakes(page);
   // PUX1: while an ask is open the list (the session's details with it) waits behind ≡ in the navigation; a target of the
   // list not on screen then is reached the way a player reaches it, ≡ first (a target inside the closed details is opened below)
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible()) && !(await page.locator("[data-practice-details]").first().isVisible())) await masterListSeam(page);   // (no ≡ since v1.400.0, the owner's lab #43: the list through the doors' seam)
@@ -320,13 +323,13 @@ test("keyboard-only review advances real cards and earns completion through the 
   // most, so the keys walk all of it, and completion means every card it held is answered
   const plan = await worthPlan(page);
   await page.evaluate(() => (document.activeElement as HTMLElement)?.blur());
-  await page.keyboard.press("Space");
+  await barTakes(page); await page.keyboard.press("Space");
   await expect(page.locator('[data-mini-a]')).toBeVisible();
-  await page.keyboard.press("Enter");
+  await barTakes(page); await page.keyboard.press("Enter");
   for (let i = 0; i < 40 && !(await page.locator('[data-session-complete]').count()); i++) {
     await page.waitForTimeout(650);
-    if (await page.locator('[data-master-bar] [data-mini-reveal]').count()) { await page.keyboard.press("Space"); await page.keyboard.press("Enter"); }
-    else await page.keyboard.press("ArrowRight");
+    if (await page.locator('[data-master-bar] [data-mini-reveal]').count()) { await barTakes(page); await page.keyboard.press("Space"); await barTakes(page); await page.keyboard.press("Enter"); }
+    else { await barTakes(page); await page.keyboard.press("ArrowRight"); }
   }
   await expect(page.locator('[data-session-complete]')).toBeVisible();
   expect(await page.evaluate(() => (window as any).__neural.practiceToday().done), "every card it held, by keys alone").toBe(plan.total);

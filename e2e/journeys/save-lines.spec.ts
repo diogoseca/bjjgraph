@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { barTakes, journey } from "../dsl"
 import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk"
 
 /** THE SAVE LINES (SAVE1, v1.301.3; the owner's U215 a, 24 Nov: "Go"). Three quiet lines, each at the moment a guest has just
@@ -74,6 +74,7 @@ const lines = (page: Page) => page.evaluate(() => [...document.querySelectorAll(
 
 /** a press the way a player makes it: the measured centre, nothing on top (the touch half of `j.clickByMouse`) */
 async function press(page: Page, sel: string, what: string, touch: boolean) {
+  await barTakes(page)
   if (!touch) return journey(page).clickByMouse(sel, what)
   const at = await page.evaluate((s) => {
     const el = [...document.querySelectorAll(s)].find((e) => e.getClientRects().length) as HTMLElement | undefined

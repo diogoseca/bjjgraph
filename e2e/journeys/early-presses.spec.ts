@@ -1,5 +1,5 @@
 import { expect, test, type BrowserContext, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { barTakes, journey } from "../dsl"
 
 /**
  * A PRESS BEFORE THE MAP'S DATA HAS LANDED (EARLY1, v1.288.1; found on production by the orchestrator's probes).
@@ -54,6 +54,7 @@ import { journey } from "../dsl"
 
 type W = Window & { __neural: any }
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  await barTakes(page)
   const at = await page.evaluate((sel) => {
     const el = [...document.querySelectorAll(sel)].find((e) => (e as HTMLElement).getClientRects().length) as HTMLElement | undefined
     if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 }

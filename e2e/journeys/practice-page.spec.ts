@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { journey, masterListSeam, stepTechnique } from "../dsl";
+import { barTakes, journey, masterListSeam, stepTechnique } from "../dsl";
 // v1.282.0 (rulings R2, SET1-GO): written when nothing stored meant Classic recall in the sidebar; since then nothing
 // stored is Auto (a new card asks multiple choice), so every journey here states the mode it was written under,
 // Recall, through the DSL (`journey(page, CLASSIC)`), and keeps every assertion.
@@ -216,7 +216,7 @@ test("P1-C: explicit new practice reaches 21 before the due queue is cleared", a
   });
   expect(state.same, "P1-C: continuation keeps the session").toBe(true);
   expect(state.due, "P1-C: continuation did not require clearing debt").toBe(2);
-  await page.keyboard.press("Enter");
+  await barTakes(page); await page.keyboard.press("Enter");
   expect(await page.evaluate(() => (window as any).__neural.practiceToday().done), "P1-C: repeated/shared grade earns no second daily credit").toBe(21);
 });
 
@@ -233,6 +233,7 @@ test("P1-D: a late planner preserves a revealed answer and in-flight press, then
     await page.evaluate(() => {
       (window as any).__practiceIdentity = { s: (window as any).__neural._session, answer: document.querySelector("[data-mini-a]"), button: document.querySelector("[data-mini-got]") };
     });
+    await barTakes(page);   // (a raw press: it waits here for the bar's own 400 ms after Reveal, F6)
     const b = await page.locator('[data-mini-got]:visible').boundingBox(); expect(b).not.toBeNull();
     await page.mouse.move(b!.x + b!.width / 2, b!.y + b!.height / 2); await page.mouse.down();
     release();
@@ -258,11 +259,11 @@ for (const paused of [false, true]) test(`P1-E: card arrows, Space, swipe and cl
   const q = page.locator('[data-mini-q]:visible');
   await expect(q).toHaveCount(1);
   const first = await q.textContent();
-  await page.keyboard.press("ArrowRight"); await expect(q).not.toHaveText(first!);
-  await page.keyboard.press("ArrowLeft"); await expect(q).toHaveText(first!);
-  await page.keyboard.press("Space"); await expect(page.locator('[data-mini-a]:visible')).toHaveCount(1);
+  await barTakes(page); await page.keyboard.press("ArrowRight"); await expect(q).not.toHaveText(first!);
+  await barTakes(page); await page.keyboard.press("ArrowLeft"); await expect(q).toHaveText(first!);
+  await barTakes(page); await page.keyboard.press("Space"); await expect(page.locator('[data-mini-a]:visible')).toHaveCount(1);
   expect(await page.evaluate(() => (window as any).__neural.paused), "P1-E: Space does not resume play during study").toBe(true);
-  await page.keyboard.press("Space");
+  await barTakes(page); await page.keyboard.press("Space");
   const b = await q.boundingBox(); expect(b).not.toBeNull();
   const cdp = await page.context().newCDPSession(page), y = b!.y + b!.height / 2;
   await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: b!.x + b!.width - 15, y }] });
@@ -294,7 +295,7 @@ test("P1-E: detached card registry entries never receive input", async ({ page }
   });
   expect(state.registered, "P1-E: the detached registry fixture was real").toBe(true);
   expect(state.focused, "P1-E: detached registry guard").toBeNull();
-  await page.keyboard.press("Space"); await page.keyboard.press("Enter");
+  await barTakes(page); await page.keyboard.press("Space"); await barTakes(page); await page.keyboard.press("Enter");
   expect(await page.evaluate(() => (window as any).__neural.practiceToday().done)).toBe(0);
 });
 
@@ -311,7 +312,7 @@ test("P1-D: both real cold indexes preserve the Practice answer and keyboard foc
   try {
     await door(page, j);
     await expect.poll(() => held.slice().sort(), { message: "P1-D: both real indexes were held" }).toEqual(["concepts", "systems-index"]);
-    await page.keyboard.press("Space");
+    await barTakes(page); await page.keyboard.press("Space");
     await expect(page.locator('[data-mini-a]:visible')).toHaveCount(1);
     await page.evaluate(() => { (window as any).__indexAnswer = { answer: document.querySelector('[data-mini-a]'), focus: document.activeElement, session: (window as any).__neural._session }; });
     for (const [i, field] of ["systems", "concepts"].entries()) {
@@ -443,7 +444,7 @@ async function openCard(page: any, j: any, deck: string, qh: string) {
   await expect(page.locator('[data-session-row][aria-expanded="true"]')).toHaveAttribute("data-session-row", row);
   const on = () => page.evaluate(({ row, qh }: any) => { const a = (window as any).__neural, q = document.querySelector('[data-session-row][aria-expanded="true"] + div [data-mini-q]');
     const c = (a._cardsOf(a.flashcards.decks[row]) || []).find((x: any) => a.cardKey(x) === qh); return !!q && !!c && q.textContent!.includes(c.q.slice(0, 40)); }, { row, qh });
-  for (let i = 0; i < 8 && !(await on()); i++) { await page.keyboard.press("ArrowRight"); await page.waitForTimeout(150); }
+  for (let i = 0; i < 8 && !(await on()); i++) { await barTakes(page); await page.keyboard.press("ArrowRight"); await page.waitForTimeout(150); }
   expect(await on(), "the card under test is the open one").toBe(true);
   await page.evaluate(() => { (window as any).__neural.drillListRef.current.scrollTop = 0; });
 }
@@ -479,10 +480,10 @@ test("P1-E: an unpoolable recognition card falls back to keyboard recall", async
   await expect(page.locator('[data-mini-reveal]:visible')).toContainText("Show");   // v1.400.0 (lab #52): Reveal is Show
   await expect(page.locator('[data-mini-reveal]:visible')).toBeEnabled();
   await expect(page.locator('[data-practice-mc-opt]:visible')).toHaveCount(0);
-  await page.keyboard.press("Space");
+  await barTakes(page); await page.keyboard.press("Space");
   await expect(page.locator('[data-mini-a]:visible'), "P1-E: fallback Space reveals").toHaveCount(1);
   expect(await page.evaluate(() => (window as any).__neural.practiceToday().done)).toBe(0);
-  await page.keyboard.press("Enter");
+  await barTakes(page); await page.keyboard.press("Enter");
   expect(await page.evaluate(() => (window as any).__neural.practiceToday().done), "P1-E: fallback Enter grades once").toBe(1);
 });
 

@@ -61,6 +61,12 @@
   .ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important;}
   @keyframes ngSpin{to{transform:rotate(360deg);}}
   @keyframes ngCardIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+  /* THE RIGHT ANSWER'S EMPHASIS (F3, v1.416.2): the same 8px rise over the same .3s, without the fade. It played ngCardIn, which starts
+     at opacity 0, on an option already on screen, so the right answer blinked out before it was marked. */
+  @keyframes ngRightIn{from{transform:translateY(8px);}}
+  /* REDUCED MOTION (F2, v1.416.2): what enters by ngCardIn fades, over the same time, and nothing travels; the right answer's
+     emphasis, all travel, is its mark alone. After the two above: the last @keyframes of a name is the one that plays. */
+  @media (prefers-reduced-motion: reduce){@keyframes ngCardIn{from{opacity:0;}}@keyframes ngRightIn{}}
   /* ngCardIn overrides `transform` outright, which silently drops the translateX(-50%) that
      horizontally centres a left:50% overlay: the card enters half its own width to the right and
      snaps into place when the animation ends. Anything centred that way needs this variant. */
@@ -465,11 +471,11 @@
   .ng-cause{display:flex;flex-direction:column;align-items:center;animation:ngRise 1.3s cubic-bezier(.16,.84,.3,1) both,ngRiseFade 1.3s linear both;}
   .ng-cause b{font-size:var(--fbig);font-weight:800;letter-spacing:-.01em;}
   .ng-cause span{font-size:var(--ftag);font-weight:800;letter-spacing:.03em;margin-top:.12em;}
-  .ng-hitpop{display:flex;align-items:baseline;gap:.22em;transform:translate(-100%,0);transform-origin:100% 50%;font-size:var(--hp);font-weight:800;animation:ngPop 1.1s cubic-bezier(.16,.84,.3,1) both,ngPopFade 1.1s linear both;}
+  .ng-hitpop{display:flex;align-items:baseline;gap:.22em;transform:none;transform-origin:0 50%;font-size:var(--hp);font-weight:800;animation:ngPop 1.1s cubic-bezier(.16,.84,.3,1) both,ngPopFade 1.1s linear both;}
   .ng-hitpop span{font-size:.58em;font-weight:700;letter-spacing:.04em;opacity:.9;}
   @keyframes ngRise{0%{transform:translate(-50%,0) scale(.9)}9%{transform:translate(-50%,calc(var(--rise)*-.12)) scale(1)}100%{transform:translate(-50%,calc(var(--rise)*-1)) scale(1)}}
   @keyframes ngRiseFade{0%{opacity:0}9%{opacity:1}54%{opacity:1}100%{opacity:0}}
-  @keyframes ngPop{0%{transform:translate(-100%,0) scale(.6)}12%{transform:translate(-100%,calc(var(--rise)*-.18)) scale(1.18)}24%{transform:translate(-100%,calc(var(--rise)*-.3)) scale(1)}100%{transform:translate(-100%,calc(var(--rise)*-1)) scale(1)}}
+  @keyframes ngPop{0%{transform:translateY(0) scale(.6)}12%{transform:translateY(calc(var(--rise)*-.18)) scale(1.18)}24%{transform:translateY(calc(var(--rise)*-.3)) scale(1)}100%{transform:translateY(calc(var(--rise)*-1)) scale(1)}}
   @keyframes ngPopFade{0%{opacity:0}10%{opacity:1}55%{opacity:1}100%{opacity:0}}
   .ng-hit-bad{animation:ngHitBad .52s cubic-bezier(.3,.7,.4,1);}
   .ng-hit-good{animation:ngHitGood .5s ease-out;}

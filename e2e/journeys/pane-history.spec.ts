@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { barTakes, journey } from "../dsl"
 // v1.282.0 (rulings R2, SET1-GO): written when nothing stored meant Classic recall in the sidebar; since then nothing
 // stored is Auto (a new card asks multiple choice), so every journey here states the mode it was written under,
 // Recall, through the DSL (`journey(page, CLASSIC)`), and keeps every assertion.
@@ -114,6 +114,7 @@ test("a history row under Recall reads question → reveal → answer, never mul
     "and no options anywhere in the pane",
   ).toHaveCount(0)
 
+  await barTakes(page)
   await page.locator("[data-master-bar] [data-mini-reveal]").click()
   await expect(page.locator(".ng-drill [data-mini-a]"), "the answer appears on reveal").toBeVisible()
   await expect(page.locator(".ng-drill [data-mc-opt], .ng-drill [data-practice-mc-opt]"), "still no multiple choice").toHaveCount(0)
@@ -134,6 +135,7 @@ test("revealing in the pane is SEEN, not credit", async ({ page }) => {
   })
   expect(before.key, "premise: the open card is the place's own").toBe("Mount|Top")
 
+  await barTakes(page)
   await page.locator("[data-master-bar] [data-mini-reveal]").click()
   await expect(page.locator(".ng-drill [data-mini-a]"), "premise: the answer is shown").toBeVisible()
 
