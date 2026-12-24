@@ -1,0 +1,118 @@
+name: Share pictures
+
+# DRAWS THE SHARE PICTURE OF EVERY PLACE THAT NEEDS ONE, AND KEEPS THEM IN ONE RELEASE (v1.423.0). A push to dev that touches the
+# map or the drawing runs it. It works out a key for each of the map's places, draws the ones the newest archive does not hold,
+# and uploads a new archive to the release `share-pictures` (a pre-release, so it is never "latest"). Both deploys copy the
+# pictures in from there (scripts/place_share_pictures.py). Most pushes draw nothing and upload nothing.
+#
+# IT DOES NOT DEPLOY. The deploy of the same push runs beside it and has read the store before the new pictures are in it, so
+# the last job says when a new deploy is needed; until then those pages carry their category's picture.
+#
+# ONE JOB MAY WRITE, AND IT RUNS NOTHING FROM THE REPOSITORY: `draw` runs our code with a read-only token, `upload` holds
+# `contents: write` and knows only gh and the file it was handed. Pinned by tests/share_pictures_test.py.
+on:
+  push:
+    branches: ["dev"]
+    # What the map is made from, what draws it, and nothing else (tests/share_pictures_test.py holds this list to both).
+    paths:
+      - "content/**"
+      - "graph.json"
+      - "node_ordinals.json"
+      - "source/quartz/static/globalGraphLayout.json"
+      - "source/quartz/static/icon-96.png"
+      - "branding/**"
+      - "neural/src/**"
+      - "scripts/**"
+      - "tests/_knowledge_profile_harness.mjs"
+      - ".github/workflows/share-pictures.yml"
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Draw every place again, also those whose picture is up to date (the faint map behind them is in no key)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+# One at a time, never cancelled: each run starts from the archive the one before it uploaded.
+concurrency:
+  group: share-pictures
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    # Pinned, not -latest: the pictures are painted by this image's own cairo, Pillow and FreeType.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      archive: ${{ steps.pack.outputs.archive }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
+        with:
+          node-version: "22"
+
+      # The system's Python and its own packages (no setup-python here): pycairo has no wheel for Linux.
+      - name: Install the painting libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3-cairo python3-pil python3-numpy
+
+      # Only the map: no bundle, no npm install. The drawing reads neural/src itself.
+      - name: Regenerate the map
+        run: python3 scripts/regenerate_neural_data.py
+
+      - name: Draw what the store does not hold
+        id: pack
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALL: ${{ inputs.all && '--all' || '' }}
+        run: python3 scripts/pack_share_pictures.py --out "$RUNNER_TEMP/archive" $ALL
+
+      - name: Hand the archive to the upload
+        if: steps.pack.outputs.archive != ''
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        with:
+          name: share-pictures
+          path: ${{ runner.temp }}/archive/
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 0
+
+  upload:
+    needs: draw
+    if: needs.draw.outputs.archive != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ARCHIVE: ${{ needs.draw.outputs.archive }}
+    steps:
+      - name: Take the archive
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8
+        with:
+          name: share-pictures
+
+      # A new name each time and the last two kept: a deploy that has just read the list can still download what it names.
+      - name: Upload it, and keep the last two
+        run: |
+          test -s "$ARCHIVE"
+          gh release view share-pictures --json tagName > /dev/null || gh release create share-pictures --prerelease --latest=false \
+            --title "Share pictures" \
+            --notes "The share picture of every place on the map, kept here for the site's deploys. Not a release of the software: share-pictures.yml writes it."
+          gh release upload share-pictures "$ARCHIVE"
+          gh release view share-pictures --json assets --jq '[.assets[].name | select(startswith("share-pictures-") and endswith(".tar"))] | sort | reverse | .[2:][]' > old.txt
+          while read -r old; do gh release delete-asset share-pictures "$old" --yes; done < old.txt
+
+      - name: Say that a new deploy is needed
+        run: |
+          echo "::notice title=Share pictures::New pictures are in the store. The site shows them after the next deploy."
+          echo "**A new deploy is needed.** \`$ARCHIVE\` is in the store; the site shows its pictures after the next deploy of dev, and of production after the next promotion." >> "$GITHUB_STEP_SUMMARY"

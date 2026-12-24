@@ -16,12 +16,14 @@ const gate = resolve('scripts/check_build_chains.py')
 const PROMOTION = 'node scripts/deploy_gate.mjs promotion'
 const PR_IF = "${{ !cancelled() && steps.site-build.outcome == 'success' }}"
 const shared = ['node emit.mjs', 'node forward.mjs', 'node share.mjs', 'python3 scripts/apply_affiliate_ref.py', 'python3 scripts/regenerate_agent_discovery.py', 'python3 scripts/apply_affiliate_ref.py', 'python3 scripts/check_payload_budget.py']
-const extras = ['cd source && python3 ../scripts/check_seo_parity.py --artifact-only && cd ..', 'python3 scripts/check_sitemap_dates.py', 'python3 scripts/check_internal_links.py', 'python3 scripts/check_video_items.py --built', 'python3 scripts/check_systems_payload.py', 'python3 scripts/check_affiliate_surface.py --built', 'python3 scripts/check_analytics_surface.py', 'node scripts/check_analytics_nokey.mjs', 'npm run test:curated']
+const PICTURES = 'python3 scripts/place_share_pictures.py'
+const early = ['cd source && python3 ../scripts/check_seo_parity.py --artifact-only && cd ..', PICTURES]
+const extras = ['python3 scripts/check_sitemap_dates.py', 'python3 scripts/check_internal_links.py', 'python3 scripts/check_video_items.py --built', 'python3 scripts/check_systems_payload.py', 'python3 scripts/check_affiliate_surface.py --built', 'python3 scripts/check_analytics_surface.py', 'node scripts/check_analytics_nokey.mjs', 'npm run test:curated']
 function fixture(fn) {
   const root = mkdtempSync(join(tmpdir(), 'build-chains-'))
   mkdirSync(join(root, '.github/workflows'), { recursive: true })
   mkdirSync(join(root, 'scripts'), { recursive: true })
-  for (const command of [...shared, ...extras]) {
+  for (const command of [...shared, ...early, ...extras]) {
     const match = command.match(/python3 (?:\.\.\/)?(scripts\/[^ ]+\.py)/)
     if (match) writeFileSync(join(root, match[1]), 'import sys\n')
   }
@@ -29,7 +31,7 @@ function fixture(fn) {
   const workflows = Object.fromEntries(['deploy.yaml', 'deploy-dev.yaml'].map(name => [name, { jobs: { deploy: { steps: [
     // production-only, before the build: the promotion rule (PRODUCTION_ONLY in the gate, v1.263.3)
     ...(name === 'deploy.yaml' ? [{ name: 'Promoted commit passed the full suite (gate)', run: PROMOTION }] : []),
-    { name: 'Build Quartz', run: [...shared, ...extras].join('\n') },
+    { name: 'Build Quartz', run: [...shared.slice(0, -1), ...early, ...shared.slice(-1), ...extras].join('\n') },
     { uses: 'cloudflare/wrangler-action@pinned', with: { command: 'pages deploy source/public' } },
   ] } } }]))
   // e2e-full.yml's build job: the PR's own CI build runs the sitemap gate (v1.393.1), the internal-link gate
@@ -52,11 +54,11 @@ function fixture(fn) {
 }
 const step = (w, name) => w[name].jobs.deploy.steps.find(s => s.name === 'Build Quartz')
 function red(r, pattern) { assert.equal(r.status, 1, r.output); assert.match(r.output, pattern) }
-// Authored fixture: seven shared commands and eight single-command deploy gates.
-// Compare complete lines so 70 cannot satisfy an expected count of 7, nor 80 one of 8.
+// Authored fixture: seven shared commands and nine single-command deploy-only steps.
+// Compare complete lines so 70 cannot satisfy an expected count of 7, nor 90 one of 9.
 const fixtureChainSummaries = [
-  'deploy.yaml: compared 7 local / 7 deploy steps; 9 required deploy-only gates (9 expanded commands)',
-  'deploy-dev.yaml: compared 7 local / 7 deploy steps; 9 required deploy-only gates (9 expanded commands)',
+  'deploy.yaml: compared 7 local / 7 deploy steps; 10 required deploy-only gates (10 expanded commands)',
+  'deploy-dev.yaml: compared 7 local / 7 deploy steps; 10 required deploy-only gates (10 expanded commands)',
 ]
 function assertChainFixtureCounts(output) {
   const summaries = output.split(/\r?\n/).filter(line => line.includes(': compared '))
@@ -96,10 +98,10 @@ test('chain count control rejects deficient, excess and duplicate summaries', ()
     ['compared 7 local', 'compared 70 local'],
     ['/ 7 deploy', '/ 6 deploy'],
     ['/ 7 deploy', '/ 70 deploy'],
-    ['9 required', '8 required'],
-    ['9 required', '90 required'],
-    ['(9 expanded', '(8 expanded'],
-    ['(9 expanded', '(90 expanded'],
+    ['10 required', '9 required'],
+    ['10 required', '100 required'],
+    ['(10 expanded', '(9 expanded'],
+    ['(10 expanded', '(100 expanded'],
   ]) {
     assert.equal(output.split(before).length - 1, 2, `missing count-control anchor: ${before}`)
     assert.throws(() => assertChainFixtureCounts(output.replaceAll(before, after)), assert.AssertionError)
@@ -132,6 +134,26 @@ for (const name of ['deploy.yaml', 'deploy-dev.yaml']) {
   }))
   test(`${name}: conditional build is red`, () => fixture(({workflows,run}) => {
     step(workflows,name).if = 'false'; red(run(), /conditional/)
+  }))
+}
+// THE SHARE PICTURES' STEP (v1.423.0) may stand before the last shared step, and only between the share shell and the payload budget.
+for (const name of ['deploy.yaml', 'deploy-dev.yaml']) {
+  const shell = (s) => s.replaceAll('node share.mjs', 'node scripts/build_share_shell.mjs')
+  const withShell = (fn) => fixture((f) => { f.pkg.scripts.build = shell(f.pkg.scripts.build); for (const w of Object.keys(f.workflows)) step(f.workflows, w).run = shell(step(f.workflows, w).run); fn(f, step(f.workflows, name)) })
+  test(`${name}: the share pictures between the share shell and the payload budget pass`, () => withShell(({run}) => { const r = run(); assert.equal(r.status, 0, r.output) }))
+  test(`${name}: the share pictures after the payload budget are red`, () => withShell(({run}, s) => {
+    s.run = s.run.replace(PICTURES + '\n', '').replace('python3 scripts/check_payload_budget.py\n', (b) => b + PICTURES + '\n'); red(run(), /after the share shell and before the payload budget/)
+  }))
+  test(`${name}: the share pictures before the share shell are red`, () => withShell(({run}, s) => {
+    const seo = early[0] + '\n', shellStep = 'node scripts/build_share_shell.mjs\n'
+    s.run = s.run.replace(seo + PICTURES + '\n', '').replace(shellStep, seo + PICTURES + '\n' + shellStep); red(run(), /after the share shell and before the payload budget/)
+  }))
+  test(`${name}: any other deploy-only step before the last shared one is red`, () => fixture(({workflows,run}) => {
+    const s = step(workflows,name), gate = 'python3 scripts/check_sitemap_dates.py\n', budget = 'python3 scripts/check_payload_budget.py\n'
+    s.run = s.run.replace(gate, '').replace(budget, gate + budget); red(run(), /deploy-only gate ran before final shared output: .*check_sitemap_dates/)
+  }))
+  test(`${name}: without the share pictures is red`, () => fixture(({workflows,run}) => {
+    const s = step(workflows,name); s.run = s.run.replace(PICTURES + '\n', ''); red(run(), /required deploy-only python3 scripts\/place_share_pictures\.py: expected 1, found 0/)
   }))
 }
 test('local-only new build step is red', () => fixture(({pkg,run}) => { pkg.scripts.build += ' && node replacement.mjs'; red(run(), /replacement/) }))
@@ -217,6 +239,20 @@ test('Python provisioning: missing, late and ignored pip installs fail', () => {
     red(run(), /PyYAML.*not provisioned|not provisioned.*PyYAML/)
   })
 })
+// Ubuntu packages (v1.423.0): pycairo has no Linux wheel. They count for the system's Python only.
+test('Python provisioning: apt packages count for the system Python, and only for it', () => pythonProvisionFixture(({write,workflow,run}) => {
+  write('scripts/check.py', 'import cairo\nimport numpy\nfrom PIL import Image\n')
+  const steps = workflow.jobs.check.steps
+  steps[0] = { run: 'sudo apt-get update\nsudo apt-get install -y python3-cairo python3-pil python3-numpy' }
+  let r = run(); assert.equal(r.status, 0, r.output)
+  steps[0].run = 'sudo apt-get install -y python3-pil python3-numpy'
+  r = run(); assert.equal(r.status, 1); assert.match(r.output, /pycairo not provisioned/)
+  steps[0].run = 'sudo apt-get install -y python3-cairo python3-pil python3-numpy || true'
+  r = run(); assert.equal(r.status, 1); assert.match(r.output, /pycairo not provisioned/)
+  steps[0].run = 'sudo apt-get install -y python3-cairo python3-pil python3-numpy'
+  steps.unshift({ uses: 'actions/setup-python@v7' })
+  r = run(); assert.equal(r.status, 1); assert.match(r.output, /pycairo not provisioned/)
+}))
 test('Python provisioning: same-step command order matters', () => pythonProvisionFixture(({workflow,run}) => {
   workflow.jobs.check.steps=[{run:'pip install PyYAML && python3 scripts/check.py'}]
   assert.equal(run().status,0)
@@ -275,7 +311,7 @@ test('Python provisioning: zero Python coverage is a failure', () => pythonProvi
 function knownBaseline(f) {
   f.pkg.scripts.build = 'cd source && node quartz/bootstrap-cli.mjs build --concurrency 4 -d ../content && cd .. && ' + shared.slice(1).join(' && ').replace('node forward.mjs', 'node scripts/build_forward_components.mjs').replace('node share.mjs', 'node scripts/build_share_shell.mjs')
   for (const name of Object.keys(f.workflows)) {
-    step(f.workflows,name).run = 'cd source && node quartz/bootstrap-cli.mjs build -d ../content && cd ..\n' + shared.slice(1).join('\n').replace('node forward.mjs\nnode share.mjs','node scripts/build_share_shell.mjs\nnode scripts/build_forward_components.mjs') + '\n' + extras.join('\n')
+    step(f.workflows,name).run = 'cd source && node quartz/bootstrap-cli.mjs build -d ../content && cd ..\n' + [...shared.slice(1, -1), ...early, ...shared.slice(-1)].join('\n').replace('node forward.mjs\nnode share.mjs','node scripts/build_share_shell.mjs\nnode scripts/build_forward_components.mjs') + '\n' + extras.join('\n')
   }
 }
 test('two named baseline rows pass, without normalizing arbitrary differences', () => fixture(f => {

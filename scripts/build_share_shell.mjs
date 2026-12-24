@@ -129,6 +129,15 @@ const ogRewrites = [
     /<meta name="twitter:description" content="[^"]*"\/>/,
     `<meta name="twitter:description" content="${OG_DESC}" data-share-og="description"/>`,
   ],
+  // the picture (v1.423.0): the Function puts the first technique's own here when this deploy has one; what stands is the site's
+  [
+    /<meta property="og:image" content="([^"]*)"\/>/,
+    `<meta property="og:image" content="$1" data-share-og="image"/>`,
+  ],
+  [
+    /<meta name="twitter:image" content="([^"]*)"\/>/,
+    `<meta name="twitter:image" content="$1" data-share-og="image"/>`,
+  ],
   [
     /<meta name="description" content="[^"]*"\/>/,
     `<meta name="description" content="${OG_DESC}"/>`,
@@ -145,7 +154,7 @@ html = html.replace(
   "",
 );
 
-if ((html.match(/data-share-og="/g) || []).length < 4)
+if ((html.match(/data-share-og="/g) || []).length < 7)
   die("og markers were not written.");
 writeFileSync(SHELL, html);
 

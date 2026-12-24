@@ -20,7 +20,6 @@ import io
 import json
 import math
 import os
-import subprocess
 import sys
 import tempfile
 from multiprocessing import Pool
@@ -32,6 +31,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _share_layout import H, NAME, SEAT_PX, SIGNATURE, W, Layouts, load, orb_px, verdict  # noqa: E402
+from _share_pictures import record  # noqa: E402
 from render_brand_marks import BG, ROOT, STATIC, expose, face, replay  # noqa: E402
 
 WIRE = ROOT / STATIC / "neural/graph-data.json"
@@ -62,16 +62,6 @@ def shot_of(layouts, place, layout, name):
     nodes = layouts.nodes
     return dict(name=name, place=place, vw=layout["vw"], w=W, h=H, ss=SS, split=SPLIT, seatPx=SEAT_PX, seatColour=seat_colour(nodes[place]),
                 moves=[dict(id=i, w=w, px=orb_px(w), colour=move_colour(nodes[i])) for i, w, _ in layouts.places[place]["lit"]])
-
-
-def record(wire, out, shots=()):
-    args = ["node", "--no-warnings", str(ROOT / "scripts/render_share_pictures.mjs"), str(wire), str(out)]
-    if shots:
-        (Path(out) / "shots.json").write_text(json.dumps(shots))
-        args.append(str(Path(out) / "shots.json"))
-    done = subprocess.run(args, capture_output=True, text=True)
-    if done.returncode:
-        raise RuntimeError(done.stderr[-2000:])
 
 
 def halved(surface):
@@ -168,6 +158,15 @@ def measured(place):
     return place, (len(c["names"]) if c else 0, LAYOUTS.faults(place, c), LAYOUTS.missing(place, c))
 
 
+def drawn(wire, folder, places):
+    """Yields (place, its layout, its JPEG) for a few places at once: one run of Node records them all."""
+    chosen = [(p, LAYOUTS.choose(p)) for p in places]
+    shots = [shot_of(LAYOUTS, p, c, f"p{k}") for k, (p, c) in enumerate(chosen)]
+    record(wire, folder, shots)
+    for (place, layout), shot in zip(chosen, shots):
+        yield place, layout, jpeg(picture(LAYOUTS, place, layout, folder, shot))
+
+
 def check(wire, folder):
     record(wire, folder)
     places = list(load(folder / "scene.json")["places"])
@@ -196,11 +195,7 @@ def main():
             parser.error("give --check, or --out and the places to draw")
         record(args.wire, folder)
         begin(folder / "scene.json")
-        chosen = [(p, LAYOUTS.choose(p)) for p in args.places]
-        shots = [shot_of(LAYOUTS, p, c, f"p{k}") for k, (p, c) in enumerate(chosen)]
-        record(args.wire, folder, shots)
-        for (place, layout), shot in zip(chosen, shots):
-            data = jpeg(picture(LAYOUTS, place, layout, folder, shot))
+        for place, layout, data in drawn(args.wire, folder, args.places):
             path = args.out / f"{place}.jpg"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)

@@ -2,7 +2,7 @@
 """NOT check_build_fingerprint.py (V's emitted-tree gate): compare the three step lists.
 
 Expand npm aliases/hooks and shell cwd changes, preserving order and duplicates. Compare
-root build with BOTH inline deploy chains; eight explicitly named deploy-only checks are
+root build with BOTH inline deploy chains; nine explicitly named deploy-only steps are
 required, not silently discarded. Unknown shell grammar fails closed. This is a static
 chain contract, not a shell interpreter, an Actions simulator, or proof of emitted bytes.
 
@@ -49,6 +49,9 @@ UniqueLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, uni
 # from either deployment. Adding another exception requires a reason here and a spec.
 DEPLOY_ONLY = {
     ('python3', 'scripts/check_seo_parity.py', '--artifact-only'): 'SEO ratchet against the deployed tree',
+    # PICTURES (v1.423.0): not a check. It copies each place's share picture out of a GitHub release and writes its address into
+    # the pages; a local or PR build keeps the category pictures and needs no network. Spec: tests/share_pictures_test.py.
+    ('python3', 'scripts/place_share_pictures.py'): 'share pictures from the release store',
     # SITEMAP1 (v1.393.1): the sitemap's <lastmod> dates against the deploy's OWN checkout, whose
     # fresh files are what made every date the deploy time. Spec: tests/sitemap_dates.test.mjs.
     ('python3', 'scripts/check_sitemap_dates.py'): 'sitemap dates against the deploy checkout',
@@ -69,6 +72,9 @@ DEPLOY_ONLY = {
 PRODUCTION_ONLY = {
     'node scripts/deploy_gate.mjs promotion': 'the promotion rule: the full suite passed on the commit that vouches for this push to main',
 }
+# These two write or read an EARLIER tree on purpose, so they may stand before the last shared step; every other deploy-only
+# step is a gate that must see the final output. Where each of them stands is checked by name below.
+BEFORE_FINAL = {('python3', 'scripts/check_seo_parity.py', '--artifact-only'), ('python3', 'scripts/place_share_pictures.py')}
 GATE = ('python3', 'scripts/check_build_chains.py')
 AFFILIATE = ('python3', 'scripts/apply_affiliate_ref.py')
 DISCOVERY = ('python3', 'scripts/regenerate_agent_discovery.py')
@@ -270,8 +276,11 @@ PYTHON_DISTRIBUTIONS = {
     'yaml': 'PyYAML', 'jinja2': 'jinja2', 'jsonschema': 'jsonschema',
     'tqdm': 'tqdm', 'requests': 'requests', 'numpy': 'numpy',
     'networkx': 'networkx', 'node2vec': 'node2vec', 'umap': 'umap-learn',
-    'PIL': 'Pillow', 'sklearn': 'scikit-learn', 'pytest': 'pytest',
+    'PIL': 'Pillow', 'sklearn': 'scikit-learn', 'pytest': 'pytest', 'cairo': 'pycairo',
 }
+# The same distributions as Ubuntu packages (v1.423.0): pycairo has no Linux wheel, so the drawing run takes all three from apt.
+# They reach the SYSTEM Python only, so a job that sets up another one gets no credit for them.
+APT_DISTRIBUTIONS = {'python3-cairo': 'pycairo', 'python3-pil': 'Pillow', 'python3-numpy': 'numpy'}
 
 
 def _distribution_name(value):
@@ -556,6 +565,11 @@ def provisioning(root):
                     if guaranteed and not conditional_depth and not may_skip and not any(token in words for token in ('||', '|', '&')):
                         installed.update(packages)
                     continue
+                apt = args[1:] if args[0] == 'sudo' else args
+                if apt[:2] == ['apt-get', 'install']:
+                    if system_python and guaranteed and not conditional_depth and not may_skip and not any(token in words for token in ('||', '|', '&')):
+                        installed.update(_distribution_name(APT_DISTRIBUTIONS[p]) for p in apt[2:] if p in APT_DISTRIBUTIONS)
+                    continue
                 if args[0] in ('python', 'python3'):
                     if inline is not None:
                         require_python(root / cwd / f'__workflow_inline_{index}.py', installed, context, inline)
@@ -599,6 +613,7 @@ def provisioning(root):
         for name, job in workflow['jobs'].items():
             stats['jobs'] += 1
             installed = set()
+            system_python = not any(str(s.get('uses', '')).startswith('actions/setup-python@') for s in job.get('steps', []))
             defaults = {**workflow.get('defaults', {}).get('run', {}), **job.get('defaults', {}).get('run', {})}
             default_cwd = defaults.get('working-directory', '.')
             for index, step in enumerate(job.get('steps', []), 1):
@@ -729,13 +744,18 @@ def check(root):
             # All environment/fixture/journey gates must observe the FINAL output.
             last_shared = max((i for i, c in enumerate(deploy) if c in comparable), default=-1)
             for i, c in enumerate(deploy):
-                if c[1] in required and c[1] != ('python3', 'scripts/check_seo_parity.py', '--artifact-only') and i <= last_shared:
+                if c[1] in required and c[1] not in BEFORE_FINAL and i <= last_shared:
                     errors.append(f'{name}: deploy-only gate ran before final shared output: {label(c)}')
             seo = ('source', ('python3', 'scripts/check_seo_parity.py', '--artifact-only'))
             headers = ('source', ('python3', 'scripts/check_headers_cache.py'))
             llms = ('source', ('python3', 'scripts/regenerate_llms_txt.py'))
             if headers in deploy and llms in deploy and not (deploy.index(headers) < deploy.index(seo) < deploy.index(llms)):
                 errors.append(f'{name}: SEO gate must stay between headers validation and llms emit')
+            # the pictures' step reads l-manifest.json, which the share shell writes, and the payload budget must weigh its pages
+            shell, pictures, budget = (('.', a) for a in (('node', 'scripts/build_share_shell.mjs'), ('python3', 'scripts/place_share_pictures.py'),
+                                                          ('python3', 'scripts/check_payload_budget.py')))
+            if pictures in deploy and ((shell in deploy and deploy.index(pictures) < deploy.index(shell)) or (budget in deploy and deploy.index(budget) < deploy.index(pictures))):
+                errors.append(f'{name}: the share pictures must be placed after the share shell and before the payload budget')
             affiliate_interval(comparable, name)
             print(f'{name}: compared {len(local)} local / {len(comparable)} deploy steps; {len(DEPLOY_ONLY) + 1} required deploy-only gates ({sum(required.values())} expanded commands)')
             adjusted = baseline_deploy(local, comparable, name)

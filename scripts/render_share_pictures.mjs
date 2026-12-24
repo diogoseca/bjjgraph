@@ -38,7 +38,10 @@ function lights(n) {
   lit = lit.toSorted((a, b) => b[1] - a[1] || (a[0].id < b[0].id ? -1 : 1));
   const top = lit[0]?.[1];
   lit = lit.map(([m, w]) => [m.id, w / top, position ? "move" : "land"]);
-  const from = !position && n.fromPositionId ? app.posNodeForId(n.fromPositionId) : -1;
+  // the app's own answer, and the seat with it: a move of the bottom player starts from Bottom. (posNodeForId alone gives the pair's
+  // Top: until v1.423.0 this read that, and 603 of 1,298 techniques said "From ... Top" for a move Top does not do)
+  // Asked only when its position is on the map: without one the app falls back to any neighbour, which would be a guess here.
+  const from = position || app.posNodeForId(n.fromPositionId) < 0 ? -1 : app.techniqueOrigin(n).idx;
   if (from >= 0) lit = [[nodes[from].id, 1, "start"], ...lit.filter(([id]) => id !== nodes[from].id)];
   return { lit, ...(gi ? { gi } : {}) };
 }

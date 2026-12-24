@@ -136,6 +136,17 @@ jobs:
       - name: Build Forward development libraries
         run: npm run build:forward
 
+      # PICTURES (v1.423.0): each place's own share picture, from the `share-pictures` release that share-pictures.yml fills. It
+      # copies a picture in only under the key this build's map asks for, and writes its address into that place's pages and into
+      # l-manifest.json; every other page keeps its category's picture. "N of 1,564 places" stands in this run's summary: read it
+      # before a release. Red only when the archive was made by this very version of the drawing and nothing in it matches;
+      # otherwise a warning. Here because the share shell writes l-manifest.json and the payload budget below must weigh these
+      # pages. Deploy-only, in both deploys (scripts/check_build_chains.py): a PR build carries the category pictures.
+      - name: Give each place its own share picture
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/place_share_pictures.py
+
       # Every _redirects target resolves to a built page or file (v1.212.7, OCREDIR1). It runs
       # here, after the share shell (`/l/* /l.html 200` targets a file that step writes) and after
       # Forward, so the tree it reads is final. It prints a positive count and fails on any miss.
