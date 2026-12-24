@@ -1,4 +1,4 @@
-// THE DEEPER PLAN (v1.421.0, the owner's two choices of 23 Dec 2026; neural/src/practice-queue.src.js, "THE DEEPER PLAN"):
+// THE DEEPER PLAN (v1.422.0, the owner's two choices of 23 Dec 2026; neural/src/practice-queue.src.js, "THE DEEPER PLAN"):
 //   1. a new thing's price is what it adds to winning (FLOW, tests/plan_blend.test.mjs) plus half its share of the game;
 //   2. among new things worth within a tenth of the best worth left, one the player has met comes first: a technique he played
 //      himself in a roll, a place he stood in; "More new cards" and the study comparison follow the same rule.

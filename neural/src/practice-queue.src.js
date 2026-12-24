@@ -81,7 +81,7 @@
 // cold boot), the value is said to be missing (`value.status`) and the order is traffic, as before v1.340.0, field for field.
 // Measured: reports/planner.md (PLAN2, "BLEND1, revised").
 //
-// THE DEEPER PLAN (v1.421.0, the owner's two choices of 23 Dec 2026; the first replaces "no weight blends traffic in", above).
+// THE DEEPER PLAN (v1.422.0, the owner's two choices of 23 Dec 2026; the first replaces "no weight blends traffic in", above).
 //   · THE PRICE of a new thing is g plus HALF ITS SHARE OF THE GAME (`NG_PQ_SHARE`; the share is the rating's own weight, how often
 //     it comes up in a roll, in the parts of 1 that g is in). By g alone a deck was worth nothing after its fifth right answer, so
 //     the plan moved on to ever rarer places; the rating counts what comes up often, and those weigh little. With the share, common
@@ -93,7 +93,7 @@
 //     things are never exactly equal in worth on the real wire (0 of 264 in 60 days), hence the tenth.
 // What is due, the guard, the ladder, the rating and the belts' lines read neither. Pinned by tests/plan_deeper.test.mjs.
 //
-// research: docs/Changelog-Archive.md (v1.278.0, v1.340.0, v1.421.0).
+// research: docs/Changelog-Archive.md (v1.278.0, v1.340.0, v1.422.0).
 import { ngRatingRecall, ngRatingQ16, ngRatingNewerRow } from "./rating.src.js";
 import { ngFlowAdjointSteps, ngFlowRun, ngFlowStart, NG_FLOW_H, NG_FLOW_MCAP } from "./flow.src.js";
 
@@ -118,7 +118,7 @@ const NG_PQ_SLOTS = 4;        // new cards a deck can give in one day: its visit
 // plan's new things and its More new cards); the λ parameter stays for the units. NOT this constant: My weak spots rank at
 // FLOW's own 2 (`flowScore`, `NG_EDGE_LAM` in app.src.jsx), and the cards and the hand rank win first, losses only on a tie
 export const NG_PQ_LOSS = 1;
-// THE DEEPER PLAN (v1.421.0, above): how much of its share of the game a new thing's price takes in, and how near the best worth left
+// THE DEEPER PLAN (v1.422.0, above): how much of its share of the game a new thing's price takes in, and how near the best worth left
 // a thing you have met must be to come first (a tenth)
 export const NG_PQ_SHARE = 0.5;
 const NG_PQ_NEAR = 0.9;
@@ -132,7 +132,7 @@ export const NG_PQ_START = "standing-position";
 export const NG_PQ_GREEDY = "position";
 const NG_PQ_STEP = 0.03;      // one right answer's mastery step (`ngKnowledgeMastery`: min(0.15, 0.03 × count))
 
-// WHAT YOU HAVE MET, FIRST (v1.421.0): `list` is best first by `worth`. Of what is left, the best one met goes next when it is worth at
+// WHAT YOU HAVE MET, FIRST (v1.422.0): `list` is best first by `worth`. Of what is left, the best one met goes next when it is worth at
 // least NG_PQ_NEAR of the best of all; else the best. One walk over the two halves, each still in its own order
 export function ngPqMetFirst(list, worth, met) {
   const M = met ? list.filter(met) : [];
@@ -168,7 +168,7 @@ function ngPqRow(r) { return Array.isArray(r) && r.length >= 3 && ngPqNum(r[0]) 
  *          `value` may instead be a function (new ids asked so far → a pricer, thing → value, or a Map(id → value)), asked
  *          again after each position (GREEDY). A new thing with no number for a value is counted (`counts.unpriced`), and
  *          ordered as a zero: never a silent 0 (v1.340.0, BLEND1's reader, F2)
- *   met    (the law's, not a thing's) thing → true for what the player has met (v1.421.0, above): read with a value only, and
+ *   met    (the law's, not a thing's) thing → true for what the player has met (v1.422.0, above): read with a value only, and
  *          `counts.met` says how many new things it met
  * Returns {visits: [{seat, ids}], guard: [ids], asked: [ids in order], counts, n, fresh}. `goal` is what is left of the
  * day's goal. A position can have more than one visit (what is due, asked again past its 6; its new things).
@@ -289,7 +289,7 @@ function* ngPqLaw({ items = [], day, goal = 20, guard = NG_PQ_GUARD, cap = NG_PQ
         if (!best || ahead(e, best)) best = e;
       }
       if (!best) break;
-      // of the positions worth within a tenth of the best, the one with more met among its next move and card (v1.421.0)
+      // of the positions worth within a tenth of the best, the one with more met among its next move and card (v1.422.0)
       const least = NG_PQ_NEAR * best[2];
       for (const e of near) if (e[2] >= least && (e[3] > best[3] || (e[3] === best[3] && ahead(e, best)))) best = e;
       const k = best[0];
@@ -720,7 +720,7 @@ function ngPqTech(K) {
  * that met nothing cannot pass for a world of zero values; they read g, before the share is added): `valued` things above 0, `zero`, `negative` (FLOW's
  * backfiring class: they count 0 in the order), `unmatched` (a card's deck or a move's technique the kernel does not hold).
  * `price(thing, counts?)`: the same value for ANY new thing, worked out when asked (the memo keeps this, never `g`).
- * `share` (v1.421.0): how much of a thing's share of the game its price takes in (`NG_PQ_SHARE`); 0 prices g alone.
+ * `share` (v1.422.0): how much of a thing's share of the game its price takes in (`NG_PQ_SHARE`); 0 prices g alone.
  * `learned`: things to count as answered right before pricing (the plan's own greedy pass: what it has already asked today).
  */
 export function ngPracticeValue(o) { return ngFlowRun(ngPqValueSteps(o)); }
@@ -763,7 +763,7 @@ function* ngPqValueSteps({ items = [], flow, mastery, game, lam = NG_PQ_LOSS, st
       else v = grad[k] * Math.min(NG_PQ_STEP, head(k));
     }
     if (c) { if (v > 0) c.valued++; else if (v < 0) c.negative++; else c.zero++; }
-    // half its share of the game (v1.421.0); a deck asked about with no card named (More new cards) weighs one of its cards
+    // half its share of the game (v1.422.0); a deck asked about with no card named (More new cards) weighs one of its cards
     const w = it.w == null && all ? game.deckUnit.get(it.deck) : it.w;
     return ngPqNum(w) ? v + all * w : v;
   };

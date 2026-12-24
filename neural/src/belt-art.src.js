@@ -97,7 +97,7 @@ export const NG_BELT_PACE_WINDOW = 30;
  *  days over a first session, on the old rule), and 20 things is the end of a first goal. */
 export const NG_BELT_MIN_THINGS = 20;
 /** WHAT A NEW THING COSTS: this many are needed for the points one held thing brings, so a new thing counts half a held one.
- *  MEASURED, not chosen, and again for v1.421.0's order (the plan goes deeper, so a new thing is worth more; 3 until then), on
+ *  MEASURED, not chosen, and again for v1.422.0's order (the plan goes deeper, so a new thing is worth more; 3 until then), on
  *  fifteen simulated roads to the first stripe (seven at 20 answers a day, four at 50, four at 100). ONE NUMBER CANNOT FIT EVERY
  *  PLAYER: the line does not know how often he is wrong (a miss is not stored). At 20 a day, the forecast over the days truly left,
  *  at the middle morning: 1.19 (gi) and 1.30 (no-gi) with every answer right, 0.75 to 0.97 (five roads) with nine in ten right.

@@ -5,7 +5,7 @@
 // until then (U229 c). neural/src/practice-queue.src.js (`ngPracticeValue`, `ngPracticeVisits({value})`,
 // `ngPracticeOrder({flow, mastery})`), the planner's words (neural/src/gameplan.src.js) and the app's join (`planSummary`).
 //
-// Since v1.421.0 (THE DEEPER PLAN) a new thing's price is that gain PLUS half its share of the game, and what the player has met
+// Since v1.422.0 (THE DEEPER PLAN) a new thing's price is that gain PLUS half its share of the game, and what the player has met
 // comes first among near equals: tests/plan_deeper.test.mjs pins both. What this file says of FLOW's gain alone asks for it
 // (`share: 0`).
 //
@@ -257,7 +257,7 @@ test("the app prices new things by value, and says so; a cold FLOW is today's or
   for (const r of fresh) assert.equal(r.reason, "New cards, picked for how much they help you win and how often they come up in rolls.");
   // no loss weight is named (until v1.382.0 ", a loss counting as 3 wins" followed "the way you play")
   // v1.402.0 (LOSS4, the reader's M1): the clause says the rule as it is, a win +1 and a loss -1 ("raise your chance of winning" was false)
-  // v1.421.0 (THE DEEPER PLAN): winning and how often it comes up, and of near equals what he has met
+  // v1.422.0 (THE DEEPER PLAN): winning and how often it comes up, and of near equals what he has met
   assert.match(plan.why, /first what helps you win and comes up most, and of two close ones the one you have met; a card due in a deck/);
   assert.doesNotMatch(plan.why, /loss counting|counting as/);
   // FLOW cold (a boot before the payload): the order is the traffic order, field for field, and the plan says why
@@ -298,7 +298,7 @@ test("the six players' first 20 new things are frozen; what is due never moves",
   for (const f of ["gi", "nogi"]) assert.deepEqual([got[f + " fresh"].order, got[f + " fresh"].value], ["worth", "ok"], `${f}: day one comes by value from standing`);
   assert.equal(got["gi returning"].value, "unused", "a day of reviews never prices anything");
   if (process.env.PLAN_VALUE_UPDATE) writeFileSync(FIRST20, JSON.stringify({
-    note: "BLEND1 (v1.340.0): the first 20 things Master the game asks PLAN2's six sample players and the owner's chink player, gi and no-gi, under the value order; since v1.421.0 a new thing's price takes in half its share of the game, and of near equals what the player has met comes first. " +
+    note: "BLEND1 (v1.340.0): the first 20 things Master the game asks PLAN2's six sample players and the owner's chink player, gi and no-gi, under the value order; since v1.422.0 a new thing's price takes in half its share of the game, and of near equals what the player has met comes first. " +
       "Content edits move it: regenerate with PLAN_VALUE_UPDATE=1 node --test tests/plan_blend.test.mjs and say what moved.", players: got }, null, 1) + "\n");
   // a deleted fixture is a red test, never a fresh one written to pass (BLEND1's reader)
   assert.ok(existsSync(FIRST20), "tests/artifacts/plan_value_first20.json is missing: regenerate with PLAN_VALUE_UPDATE=1 and say why");
@@ -716,7 +716,7 @@ test("the chink in your armor: a strong player who cannot escape mount or side c
     assert.equal(plan.value && plan.value.status, "ok", frame);
     // the first positions are the two it cannot escape, each taking every new thing a position may take in a day (2 moves and
     // cards to 4: U171 a's rule); only then does the day go on, to deeper cards that add nothing more to winning (by traffic)
-    // since v1.421.0 (THE DEEPER PLAN) a deeper card has its share of the game, so one question many places hold can come between the
+    // since v1.422.0 (THE DEEPER PLAN) a deeper card has its share of the game, so one question many places hold can come between the
     // two (no-gi: Butterfly Half Guard's, then Mount): the first place is one of them, and both are among the first three
     const at = plan.visits.map((v, i) => (C.CH.has(v.seat) ? i : -1)).filter((i) => i >= 0), v0 = at.map((i) => plan.visits[i]), rowsAt = (v) => plan.due.concat(plan.fresh).filter((r) => v.keys.includes(r.key));
     assert.deepEqual(v0.map((v) => v.seat).sort(), [...C.CH].sort(), `${frame}: first ${plan.visits.slice(0, 4).map((v) => v.seat).join(", ")}`);
