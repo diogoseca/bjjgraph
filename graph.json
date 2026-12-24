@@ -248817,7 +248817,7 @@
         },
         {
           "question": "They release your foot and wrap your thigh, your free leg is flat; what is the sequence?",
-          "answer": "First, bend the trapped knee immediately to prevent hyperextension. Second, activate your free leg by driving it up to post on the attacker's hip, shoulder, or face to create distance and disrupt their hip switch. Third, turn your body toward the attacker rather than away to reduce the hyperextension angle. Fourth, if they complete the position despite your defense, focus on breaking the leg clamp by prying their top leg over your hip while maintaining your knee bend. If you cannot break free and they begin bridging, tap immediately.",
+          "answer": "First, bend the trapped knee immediately to prevent hyperextension. Second, activate your free leg by driving it up to post on the attacker's hip, shoulder, or face to create distance and disrupt their hip switch. Third, turn your body toward the attacker rather than away to reduce the hyperextension angle. Fourth, if they complete the position despite your defense, focus on breaking the leg clamp by prying their top leg over your hip while maintaining your knee bend. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift.",
           "answer_line": "Bend knee, post leg, rotate in",
           "distractors": {
             "plausible": [
@@ -248845,12 +248845,12 @@
         },
         {
           "question": "At what point should you abandon escape attempts and tap to the kneebar?",
-          "answer": "Tap when the attacker has their hips directly across your knee crease, their legs clamped tightly around your isolated leg preventing knee bending, and they begin bridging or extending their hips. At this point, the mechanical advantage is overwhelmingly in their favor and continued resistance risks catastrophic knee ligament injury. Additional signals include sharp pain in the knee, inability to bend your knee despite maximum effort, and the sensation of your knee being pushed past its natural extension range. Tap early and decisively—no match or training round is worth a knee reconstruction.",
-          "answer_line": "Hips on knee crease, then extending",
+          "answer": "Tap when the attacker has their hips directly across your knee crease, and their legs clamped tightly around your isolated leg, so that you cannot bend the knee. Do not wait for their hips to lift. At this point, the mechanical advantage is overwhelmingly in their favor and continued resistance risks catastrophic knee ligament injury. Do not wait for sharp pain either: the ligaments can tear before you feel it. Tap early and decisively—no match or training round is worth a knee reconstruction.",
+          "answer_line": "Hips on knee, it will not bend",
           "distractors": {
             "plausible": [
-              "As soon as they isolate the leg",
-              "When they twist your foot"
+              "When the knee starts to hurt",
+              "After one more pull on the leg"
             ],
             "trap": [
               "Hold out until the pain spikes"
@@ -249095,7 +249095,7 @@
         },
         {
           "question": "They release your foot and wrap your thigh, your free leg is flat; what is the sequence?",
-          "answer": "First, bend the trapped knee immediately to prevent hyperextension. Second, activate your free leg by driving it up to post on the attacker's hip, shoulder, or face to create distance and disrupt their hip switch. Third, turn your body toward the attacker rather than away to reduce the hyperextension angle. Fourth, if they complete the position despite your defense, focus on breaking the leg clamp by prying their top leg over your hip while maintaining your knee bend. If you cannot break free and they begin bridging, tap immediately.",
+          "answer": "First, bend the trapped knee immediately to prevent hyperextension. Second, activate your free leg by driving it up to post on the attacker's hip, shoulder, or face to create distance and disrupt their hip switch. Third, turn your body toward the attacker rather than away to reduce the hyperextension angle. Fourth, if they complete the position despite your defense, focus on breaking the leg clamp by prying their top leg over your hip while maintaining your knee bend. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift.",
           "answer_line": "Bend knee, post leg, rotate in",
           "distractors": {
             "plausible": [
@@ -249123,12 +249123,12 @@
         },
         {
           "question": "At what point should you abandon escape attempts and tap to the kneebar?",
-          "answer": "Tap when the attacker has their hips directly across your knee crease, their legs clamped tightly around your isolated leg preventing knee bending, and they begin bridging or extending their hips. At this point, the mechanical advantage is overwhelmingly in their favor and continued resistance risks catastrophic knee ligament injury. Additional signals include sharp pain in the knee, inability to bend your knee despite maximum effort, and the sensation of your knee being pushed past its natural extension range. Tap early and decisively—no match or training round is worth a knee reconstruction.",
-          "answer_line": "Hips on knee crease, then extending",
+          "answer": "Tap when the attacker has their hips directly across your knee crease, and their legs clamped tightly around your isolated leg, so that you cannot bend the knee. Do not wait for their hips to lift. At this point, the mechanical advantage is overwhelmingly in their favor and continued resistance risks catastrophic knee ligament injury. Do not wait for sharp pain either: the ligaments can tear before you feel it. Tap early and decisively—no match or training round is worth a knee reconstruction.",
+          "answer_line": "Hips on knee, it will not bend",
           "distractors": {
             "plausible": [
-              "As soon as they isolate the leg",
-              "When they twist your foot"
+              "When the knee starts to hurt",
+              "After one more pull on the leg"
             ],
             "trap": [
               "Hold out until the pain spikes"
@@ -372465,7 +372465,7 @@
         },
         {
           "question": "What should your immediate priority be in the first two seconds after completing the toss?",
-          "answer": "Immediate chest-to-mat contact on the passing side is the absolute priority. Your crossface arm must reach across and control the opponent's head before they can turn toward you, and your hips must drop heavy against their hips to prevent any guard recovery. The two-second window after the toss is critical because the opponent is momentarily disoriented by the directional change. Any delay allows them to establish defensive frames or insert a knee for half guard.",
+          "answer": "Immediate chest-to-chest contact on the passing side is the absolute priority. Your crossface arm must reach across and control the opponent's head before they can turn toward you, and your hips must drop heavy against their hips to prevent any guard recovery. The two-second window after the toss is critical because the opponent is momentarily disoriented by the directional change. Any delay allows them to establish defensive frames or insert a knee for half guard.",
           "answer_line": "Chest down, crossface immediately",
           "distractors": {
             "plausible": [
@@ -372657,7 +372657,7 @@
         },
         {
           "question": "What should your immediate priority be in the first two seconds after completing the toss?",
-          "answer": "Immediate chest-to-mat contact on the passing side is the absolute priority. Your crossface arm must reach across and control the opponent's head before they can turn toward you, and your hips must drop heavy against their hips to prevent any guard recovery. The two-second window after the toss is critical because the opponent is momentarily disoriented by the directional change. Any delay allows them to establish defensive frames or insert a knee for half guard.",
+          "answer": "Immediate chest-to-chest contact on the passing side is the absolute priority. Your crossface arm must reach across and control the opponent's head before they can turn toward you, and your hips must drop heavy against their hips to prevent any guard recovery. The two-second window after the toss is critical because the opponent is momentarily disoriented by the directional change. Any delay allows them to establish defensive frames or insert a knee for half guard.",
           "answer_line": "Chest down, crossface immediately",
           "distractors": {
             "plausible": [
@@ -462780,8 +462780,8 @@
         },
         {
           "question": "Kneebar, foot trapped and leg triangle on: what is your last defense?",
-          "answer": "Clasp both hands around your own knee to resist the extension, then drive your hips forward toward the attacker to reduce the hyperextension angle. Simultaneously try to peel their top leg off your thigh by pushing at the knee. This is a survival position only - if you cannot create meaningful improvement within a few seconds, tap immediately to protect your knee ligaments.",
-          "answer_line": "Clasp knee, drive hips forward",
+          "answer": "Clasp both hands around your own knee to keep it bent, and push their hip with the free foot. This is a survival position only. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift.",
+          "answer_line": "Clasp your knee, keep it bent",
           "distractors": {
             "plausible": [
               "Push attacker's chest away",
@@ -463119,8 +463119,8 @@
         },
         {
           "question": "Kneebar, foot trapped and leg triangle on: what is your last defense?",
-          "answer": "Clasp both hands around your own knee to resist the extension, then drive your hips forward toward the attacker to reduce the hyperextension angle. Simultaneously try to peel their top leg off your thigh by pushing at the knee. This is a survival position only - if you cannot create meaningful improvement within a few seconds, tap immediately to protect your knee ligaments.",
-          "answer_line": "Clasp knee, drive hips forward",
+          "answer": "Clasp both hands around your own knee to keep it bent, and push their hip with the free foot. This is a survival position only. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift.",
+          "answer_line": "Clasp your knee, keep it bent",
           "distractors": {
             "plausible": [
               "Push attacker's chest away",
@@ -467478,8 +467478,8 @@
           }
         },
         {
-          "question": "They have tight kneebar control and drive their hips forward to finish. What do you do?",
-          "answer": "Immediately initiate explosive hip rotation toward the attacker while simultaneously bending the captured knee and pulling the heel toward your glute. Post your free hand on the mat for base. The key is committing fully to the rotation before the extension reaches a critical angle where the knee is at risk. Hesitation allows the attacker to achieve full extension, at which point this escape becomes significantly more dangerous to attempt and you should consider tapping.",
+          "question": "Tight kneebar control, your knee is still bent: what do you do?",
+          "answer": "Immediately initiate explosive hip rotation toward the attacker while simultaneously bending the captured knee and pulling the heel toward your glute. Post your free hand on the mat for base. The key is committing fully to the rotation before the extension reaches a critical angle where the knee is at risk. Hesitation allows the attacker to achieve full extension, and then this escape is over. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift.",
           "answer_line": "Spin toward attacker, bend knee",
           "distractors": {
             "plausible": [
@@ -467489,11 +467489,12 @@
             "trap": [
               "Straighten the leg to pull free"
             ]
-          }
+          },
+          "id": "5b7b5156"
         },
         {
           "question": "What grip configuration on your leg makes the turn and extract most difficult to execute?",
-          "answer": "A tight figure-four grip with the attacker's arms positioned around the lower calf, combined with their hips pressed directly against the back of the knee joint. This configuration creates maximum leverage and makes rotation harder because the grip is close to the fulcrum point. When facing this grip, you need more explosive rotation and may need to address the grip pressure with your free hand before completing the extraction by pushing against their clasped hands.",
+          "answer": "A tight figure-four grip with the attacker's arms positioned around the lower calf, combined with their hips pressed directly against the back of the knee joint. This configuration creates maximum leverage and makes rotation harder because the grip is close to the fulcrum point. When facing this grip, keep the knee bent and loosen their clasped hands with your free hand before you turn.",
           "answer_line": "Figure-four grip near the knee",
           "distractors": {
             "plausible": [
@@ -467535,7 +467536,7 @@
         },
         {
           "question": "Your turn and extract attempt fails and the attacker re-grips your leg - what should you do next?",
-          "answer": "Immediately reassess rather than repeating the same escape. If the attacker's grip has loosened even slightly from your attempt, try a second rotation with greater explosiveness and commitment. If they have actually tightened their control beyond the pre-attempt level, switch to an alternative defense such as the straighten leg defense to address the extension directly, rather than repeatedly attempting rotation. Chain your defenses together so each attempt flows into the next option without resetting to static defense.",
+          "answer": "Immediately reassess rather than repeating the same escape. If the attacker's grip has loosened even slightly from your attempt, try a second rotation with greater explosiveness and commitment. If they have tightened their control, do not force the turn: take your own shin with both hands, keep the knee bent and push their hip with the free foot before you turn again. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift.",
           "answer_line": "Reassess, then chain defenses",
           "distractors": {
             "plausible": [
@@ -467604,18 +467605,19 @@
           }
         },
         {
-          "question": "How does your kneebar control differ against a turn and extract versus a straighten leg defense?",
-          "answer": "Against a turn and extract, focus on preventing hip rotation by keeping your leg entanglement tight around their thigh and driving hips forward to maintain the extension angle. Against a straighten leg defense, focus on arm grip positioning and breaking their knee bend through pulling mechanics. The key difference is the direction of defensive force: the turn and extract comes from lateral rotation while the straighten leg defense is direct linear resistance. Against the turn, your legs control their hips; against the straighten leg, your arms control the finish angle.",
-          "answer_line": "Block rotation vs control arms",
+          "question": "They turn out of your kneebar, to turtle or half guard: what differs?",
+          "answer": "The hold is the same: in both escapes they bend the knee and turn toward you, so keep your hips tight to the knee and follow the turn. Only the way out differs. In the turn and extract they post their hands and go to turtle. In the Straighten Leg Kneebar Defense, which keeps the knee bent despite its name, they come up into half guard top, so let go early and set your guard.",
+          "answer_line": "Same hold, only their exit differs",
           "distractors": {
             "plausible": [
-              "Same grip works for both",
-              "Focus arms for both defenses"
+              "Block the turn or the arms",
+              "Finish faster against turtle"
             ],
             "trap": [
               "Loosen legs to save energy"
             ]
-          }
+          },
+          "id": "3364ef0e"
         },
         {
           "question": "When is it better to let the turn happen and take the saddle than keep fighting for the kneebar?",
@@ -467670,8 +467672,8 @@
           }
         },
         {
-          "question": "They have tight kneebar control and drive their hips forward to finish. What do you do?",
-          "answer": "Immediately initiate explosive hip rotation toward the attacker while simultaneously bending the captured knee and pulling the heel toward your glute. Post your free hand on the mat for base. The key is committing fully to the rotation before the extension reaches a critical angle where the knee is at risk. Hesitation allows the attacker to achieve full extension, at which point this escape becomes significantly more dangerous to attempt and you should consider tapping.",
+          "question": "Tight kneebar control, your knee is still bent: what do you do?",
+          "answer": "Immediately initiate explosive hip rotation toward the attacker while simultaneously bending the captured knee and pulling the heel toward your glute. Post your free hand on the mat for base. The key is committing fully to the rotation before the extension reaches a critical angle where the knee is at risk. Hesitation allows the attacker to achieve full extension, and then this escape is over. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift.",
           "answer_line": "Spin toward attacker, bend knee",
           "distractors": {
             "plausible": [
@@ -467681,11 +467683,12 @@
             "trap": [
               "Straighten the leg to pull free"
             ]
-          }
+          },
+          "id": "5b7b5156"
         },
         {
           "question": "What grip configuration on your leg makes the turn and extract most difficult to execute?",
-          "answer": "A tight figure-four grip with the attacker's arms positioned around the lower calf, combined with their hips pressed directly against the back of the knee joint. This configuration creates maximum leverage and makes rotation harder because the grip is close to the fulcrum point. When facing this grip, you need more explosive rotation and may need to address the grip pressure with your free hand before completing the extraction by pushing against their clasped hands.",
+          "answer": "A tight figure-four grip with the attacker's arms positioned around the lower calf, combined with their hips pressed directly against the back of the knee joint. This configuration creates maximum leverage and makes rotation harder because the grip is close to the fulcrum point. When facing this grip, keep the knee bent and loosen their clasped hands with your free hand before you turn.",
           "answer_line": "Figure-four grip near the knee",
           "distractors": {
             "plausible": [
@@ -467727,7 +467730,7 @@
         },
         {
           "question": "Your turn and extract attempt fails and the attacker re-grips your leg - what should you do next?",
-          "answer": "Immediately reassess rather than repeating the same escape. If the attacker's grip has loosened even slightly from your attempt, try a second rotation with greater explosiveness and commitment. If they have actually tightened their control beyond the pre-attempt level, switch to an alternative defense such as the straighten leg defense to address the extension directly, rather than repeatedly attempting rotation. Chain your defenses together so each attempt flows into the next option without resetting to static defense.",
+          "answer": "Immediately reassess rather than repeating the same escape. If the attacker's grip has loosened even slightly from your attempt, try a second rotation with greater explosiveness and commitment. If they have tightened their control, do not force the turn: take your own shin with both hands, keep the knee bent and push their hip with the free foot before you turn again. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift.",
           "answer_line": "Reassess, then chain defenses",
           "distractors": {
             "plausible": [
@@ -467868,18 +467871,19 @@
           }
         },
         {
-          "question": "How does your kneebar control differ against a turn and extract versus a straighten leg defense?",
-          "answer": "Against a turn and extract, focus on preventing hip rotation by keeping your leg entanglement tight around their thigh and driving hips forward to maintain the extension angle. Against a straighten leg defense, focus on arm grip positioning and breaking their knee bend through pulling mechanics. The key difference is the direction of defensive force: the turn and extract comes from lateral rotation while the straighten leg defense is direct linear resistance. Against the turn, your legs control their hips; against the straighten leg, your arms control the finish angle.",
-          "answer_line": "Block rotation vs control arms",
+          "question": "They turn out of your kneebar, to turtle or half guard: what differs?",
+          "answer": "The hold is the same: in both escapes they bend the knee and turn toward you, so keep your hips tight to the knee and follow the turn. Only the way out differs. In the turn and extract they post their hands and go to turtle. In the Straighten Leg Kneebar Defense, which keeps the knee bent despite its name, they come up into half guard top, so let go early and set your guard.",
+          "answer_line": "Same hold, only their exit differs",
           "distractors": {
             "plausible": [
-              "Same grip works for both",
-              "Focus arms for both defenses"
+              "Block the turn or the arms",
+              "Finish faster against turtle"
             ],
             "trap": [
               "Loosen legs to save energy"
             ]
-          }
+          },
+          "id": "3364ef0e"
         },
         {
           "question": "When is it better to let the turn happen and take the saddle than keep fighting for the kneebar?",
@@ -503322,9 +503326,9 @@
           }
         },
         {
-          "question": "They hooked both your ankles and started the sickle sweep—what is your emergency response?",
-          "answer": "If the sweep is already in motion and your ankles are trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your feet free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity.",
-          "answer_line": "Post hand, free one ankle",
+          "question": "Your far ankle is hooked, the sickle sweep starts: what do you do?",
+          "answer": "If the sweep is already in motion and your ankle is trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your foot free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity.",
+          "answer_line": "Post hand, free the ankle",
           "distractors": {
             "plausible": [
               "Pull both ankles at once",
@@ -503333,7 +503337,8 @@
             "trap": [
               "Grab their far leg instead"
             ]
-          }
+          },
+          "id": "ffa70047"
         },
         {
           "question": "Passing standing guard, you see they are hunting sweeps—how should your grip strategy change?",
@@ -503600,9 +503605,9 @@
           }
         },
         {
-          "question": "They hooked both your ankles and started the sickle sweep—what is your emergency response?",
-          "answer": "If the sweep is already in motion and your ankles are trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your feet free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity.",
-          "answer_line": "Post hand, free one ankle",
+          "question": "Your far ankle is hooked, the sickle sweep starts: what do you do?",
+          "answer": "If the sweep is already in motion and your ankle is trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your foot free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity.",
+          "answer_line": "Post hand, free the ankle",
           "distractors": {
             "plausible": [
               "Pull both ankles at once",
@@ -503611,7 +503616,8 @@
             "trap": [
               "Grab their far leg instead"
             ]
-          }
+          },
+          "id": "ffa70047"
         },
         {
           "question": "Passing standing guard, you see they are hunting sweeps—how should your grip strategy change?",
@@ -579160,12 +579166,12 @@
         },
         {
           "question": "When should you consider tapping rather than continuing to defend the kneebar from ushiro?",
-          "answer": "Tap when the attacker has achieved full perpendicular alignment with knees pinched and is bridging with your ankle locked tight against their chest, especially if your knee is pointing toward the ceiling and you cannot rotate it inward. Also tap immediately if you feel any sharp pain, popping sensation, or significant pressure on the knee joint. Kneebars can cause serious ligament damage and the risk of injury is never worth prolonged resistance against a fully established position.",
-          "answer_line": "Tap at sharp pain, pop, or pressure",
+          "answer": "If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift, and do not wait for pain or a pop. The sign comes earlier: they are square to your leg with knees pinched, your ankle is locked tight against their chest, and your knee points toward the ceiling and will not turn inward. Kneebars can cause serious ligament damage and the risk of injury is never worth prolonged resistance against a fully established position.",
+          "answer_line": "Leg straight, it will not bend",
           "distractors": {
             "plausible": [
-              "Only once the knee is fully locked",
-              "The moment they catch your foot"
+              "At the first sharp pain",
+              "After one more pull on the leg"
             ],
             "trap": [
               "Tough it out and keep escaping"
@@ -579494,12 +579500,12 @@
         },
         {
           "question": "When should you consider tapping rather than continuing to defend the kneebar from ushiro?",
-          "answer": "Tap when the attacker has achieved full perpendicular alignment with knees pinched and is bridging with your ankle locked tight against their chest, especially if your knee is pointing toward the ceiling and you cannot rotate it inward. Also tap immediately if you feel any sharp pain, popping sensation, or significant pressure on the knee joint. Kneebars can cause serious ligament damage and the risk of injury is never worth prolonged resistance against a fully established position.",
-          "answer_line": "Tap at sharp pain, pop, or pressure",
+          "answer": "If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift, and do not wait for pain or a pop. The sign comes earlier: they are square to your leg with knees pinched, your ankle is locked tight against their chest, and your knee points toward the ceiling and will not turn inward. Kneebars can cause serious ligament damage and the risk of injury is never worth prolonged resistance against a fully established position.",
+          "answer_line": "Leg straight, it will not bend",
           "distractors": {
             "plausible": [
-              "Only once the knee is fully locked",
-              "The moment they catch your foot"
+              "At the first sharp pain",
+              "After one more pull on the leg"
             ],
             "trap": [
               "Tough it out and keep escaping"
@@ -629382,11 +629388,11 @@
         },
         {
           "question": "How do you tell positional kneebar pressure from dangerous finishing pressure?",
-          "answer": "Safe positional pressure feels like tightness and compression around your leg without genuine extension against the knee joint. Dangerous finishing pressure is characterized by a distinct stretching sensation at the knee as the attacker drives their hips forward while your ankle is anchored. If your knee remains bent, the pressure is positional. If you feel your knee being forcefully straightened with increasing extension, that is finishing pressure requiring immediate tap if you cannot re-bend.",
-          "answer_line": "A true stretch at the knee = danger",
+          "answer": "Safe positional pressure feels like tightness and compression around your leg without genuine extension against the knee joint. Dangerous finishing pressure begins when your leg is pulled straight while your ankle is anchored. Do not wait for a stretch at the knee. If your knee remains bent, the pressure is positional. If you feel your knee being forcefully straightened with increasing extension, that is finishing pressure requiring immediate tap if you cannot re-bend.",
+          "answer_line": "Leg being pulled straight = danger",
           "distractors": {
             "plausible": [
-              "Any tightness means tap immediately",
+              "Tightness around the leg = danger",
               "Ankle discomfort signals the finish"
             ],
             "trap": [
@@ -629688,11 +629694,11 @@
         },
         {
           "question": "How do you tell positional kneebar pressure from dangerous finishing pressure?",
-          "answer": "Safe positional pressure feels like tightness and compression around your leg without genuine extension against the knee joint. Dangerous finishing pressure is characterized by a distinct stretching sensation at the knee as the attacker drives their hips forward while your ankle is anchored. If your knee remains bent, the pressure is positional. If you feel your knee being forcefully straightened with increasing extension, that is finishing pressure requiring immediate tap if you cannot re-bend.",
-          "answer_line": "A true stretch at the knee = danger",
+          "answer": "Safe positional pressure feels like tightness and compression around your leg without genuine extension against the knee joint. Dangerous finishing pressure begins when your leg is pulled straight while your ankle is anchored. Do not wait for a stretch at the knee. If your knee remains bent, the pressure is positional. If you feel your knee being forcefully straightened with increasing extension, that is finishing pressure requiring immediate tap if you cannot re-bend.",
+          "answer_line": "Leg being pulled straight = danger",
           "distractors": {
             "plausible": [
-              "Any tightness means tap immediately",
+              "Tightness around the leg = danger",
               "Ankle discomfort signals the finish"
             ],
             "trap": [
@@ -631299,11 +631305,11 @@
       "flashcards": [
         {
           "question": "What is the most critical timing window for initiating the straighten leg defense against a kneebar?",
-          "answer": "The optimal timing window is after the attacker has established control but before they achieve full extension commitment. Look for the moment when they adjust their grip or reposition their hips—this brief window of reduced control is when your extension attempt has the highest probability of success. Initiating too early wastes energy against maximum grip strength, while too late means the knee is already compromised.",
-          "answer_line": "During their grip reset",
+          "answer": "Start while the knee is still bent, best when they change their grip or move their hips. Once they have pulled the leg straight, it is too late to escape, and you tap.",
+          "answer_line": "While your knee is still bent",
           "distractors": {
             "plausible": [
-              "As soon as kneebar is applied",
+              "Once their hips begin to lift",
               "Right before they finish"
             ],
             "trap": [
@@ -631313,7 +631319,7 @@
         },
         {
           "question": "They start extending your leg from bottom ashi kneebar control: what is your immediate priority?",
-          "answer": "Your immediate priority is engaging your quadriceps to maintain knee bend while simultaneously rotating your hips toward the attacker. Do not try to pull your leg out first—focus on denying the hyperextension angle by changing the direction of force. Plant your free foot and begin creating forward pressure to reduce their ability to bridge their hips into the finish.",
+          "answer": "Pull the heel toward your glute, lock both hands around your own shin and turn your hips toward them. A bent knee cannot be hyperextended, and the turn takes the knee out of the line of the finish. Do not try to pull the leg out before you have turned. If you cannot bend the knee again at once, tap.",
           "answer_line": "Bend knee, rotate hips in",
           "distractors": {
             "plausible": [
@@ -631327,12 +631333,12 @@
         },
         {
           "question": "What role does the free leg play during the straighten leg kneebar defense?",
-          "answer": "The free leg serves as the primary base and power source for the defense. By posting the free foot firmly on the mat, you create a stable platform that allows you to generate whole-body extension force rather than relying solely on quadriceps strength. The posted leg also enables forward hip drive that takes away the attacker's finishing space and creates pressure that disrupts their grip mechanics.",
-          "answer_line": "Post foot, drive hips forward",
+          "answer": "Put the free foot on their hip and push, or step the free leg over their head. Either one opens the gap between their hips and your knee that lets the leg out. Hold the trapped knee bent while you push.",
+          "answer_line": "Pushes their hips or steps over",
           "distractors": {
             "plausible": [
-              "Kick free leg for space",
-              "Wrap free leg around attacker"
+              "Crosses over your trapped foot",
+              "Wraps around their waist"
             ],
             "trap": [
               "Keep free leg relaxed"
@@ -631340,64 +631346,67 @@
           }
         },
         {
-          "question": "Which way should you drive extension against a kneebar, and why does a straight pull fail?",
-          "answer": "Drive the knee toward full extension while simultaneously rotating your hips toward the attacker, so the force runs at an angle that misaligns their fulcrum rather than straight back. A pure backward pull pits your single trapped leg against their two-arm grip plus hip bridge in a straight line they are built to win. Angling the force shortens their lever and lets your posted free leg and hips contribute whole-body power instead of isolated quad strength.",
-          "answer_line": "Rotate hips, angle the force",
+          "question": "Kneebar: which way do you turn your hips to escape?",
+          "answer": "Turn your hips and chest toward their body. The knee leaves the line in which it can be hyperextended, and their lever gets shorter. Turning away does the opposite and makes the kneebar tighter.",
+          "answer_line": "Toward them",
           "distractors": {
             "plausible": [
-              "Push knee straight down",
-              "Rotate hips away from them"
+              "Away from them",
+              "Flat onto your back"
             ],
             "trap": [
-              "Pull straight back hard"
+              "Do not turn, pull straight back"
             ]
-          }
+          },
+          "id": "cc3e7bb0"
         },
         {
-          "question": "They switch from kneebar to heel hook as you extend your leg: how do you adjust your defense?",
-          "answer": "If the opponent transitions to a heel hook, immediately change your defensive priorities from leg extension to foot and ankle control. Bring your heel toward your buttock and turn your toes toward the attacker's chest to hide the heel. The straighten leg defense specifically counters knee hyperextension—it does not protect against rotational forces on the knee and ankle that heel hooks create. Recognize the switch quickly and apply the appropriate heel hook defense.",
-          "answer_line": "Heel to butt, toes to chest",
+          "question": "They let go of the knee and hunt your heel: what do you do first?",
+          "answer": "Pull the heel close to your glute and keep the toes toward your shin. A heel hook twists the knee instead of straightening it, so the heel comes first. Go on with the turn only when they cannot reach it. If they already have it locked and begin to turn it, tap at once.",
+          "answer_line": "Heel to glute, toes to shin",
           "distractors": {
             "plausible": [
-              "Keep straightening the leg",
-              "Point toes away from opponent"
+              "Keep turning as before",
+              "Point the toes away from you"
             ],
             "trap": [
-              "Extend leg fully to escape"
+              "Straighten the leg to pull out"
             ]
-          }
+          },
+          "id": "215ba3e8"
         },
         {
-          "question": "Your leg-straightening stalls and they re-bend your knee: what chain of options keeps you alive?",
-          "answer": "Do not keep grinding the same failed extension. Use the brief grip shift during their re-break to insert a hip escape and create a new angle, then re-attempt extension along that fresh line. If their grip migrates toward your foot, switch to defending the ankle and heel by pointing your toes and hiding the heel. If they fully reset control, abandon the knee battle entirely and hunt a reversal or 50-50 entry rather than burning energy on a losing position.",
-          "answer_line": "Hip escape, then reassess",
+          "question": "Caught in a kneebar, your turn stalls: what do you do next?",
+          "answer": "Take your shin again with both hands and bring your chest toward them, so that the knee stays bent. Then push their hip with the free foot to open a gap, and turn again. If the leg goes straight, tap instead.",
+          "answer_line": "Shin grip again, push their hip",
           "distractors": {
             "plausible": [
-              "Keep pulling same angle",
-              "Switch to ankle defense only"
+              "Lean back and pull harder",
+              "Let go and post both hands"
             ],
             "trap": [
-              "Force the same extension again"
+              "Straighten the leg and kick out"
             ]
-          }
+          },
+          "id": "a689f60f"
         },
         {
           "question": "What is the most common mistake in the straighten-leg kneebar defense, and why does it fail?",
-          "answer": "The most common mistake is attempting to straighten the leg using only quad strength without creating a proper hip angle first. This results in a brute-force contest where the attacker's two-arm pull plus hip bridge typically overpowers the defender's single-leg push. Without hip rotation to change the force angle, the defender burns energy rapidly while the attacker maintains optimal leverage, eventually leading to exhaustion and submission.",
-          "answer_line": "Quad-only, no hip rotation",
+          "answer": "The name misleads: while they hold the leg, a straight knee is exactly what the kneebar needs, so you finish it for them. Keep the knee bent the whole way, and push their hips with the free leg when you need room.",
+          "answer_line": "Straightening the held leg",
           "distractors": {
             "plausible": [
-              "Starting the extension too late",
-              "Not controlling their hips"
+              "Holding your shin with both hands",
+              "Turning toward them"
             ],
             "trap": [
-              "Bridging away from attacker"
+              "Keeping the knee bent"
             ]
           }
         },
         {
-          "question": "After straightening your leg free of the kneebar, which position should you take immediately?",
-          "answer": "After extraction, immediately advance to half guard top by stepping over the prone attacker and establishing chest-to-chest pressure. Do not remain standing or create distance, as this allows the attacker to re-engage with another leg entry or recover guard. Consolidate half guard top by driving crossface pressure, controlling the nearside arm, and beginning your passing sequence while the attacker is still recovering from the failed submission attempt.",
+          "question": "Your leg is free of the kneebar: which position do you take at once?",
+          "answer": "Move forward without a pause, step over and settle your chest on them in half guard top. If you stop or stand back, they can catch the leg again.",
           "answer_line": "Step to half guard top",
           "distractors": {
             "plausible": [
@@ -631407,11 +631416,12 @@
             "trap": [
               "Stand up and create space"
             ]
-          }
+          },
+          "id": "f4cb6f75"
         },
         {
           "question": "Which grip on your leg makes the kneebar most dangerous, and how must your defense change?",
-          "answer": "A tight figure-four grip with elbows pinched and the leg pulled across the attacker's chest creates the most dangerous configuration. This grip distributes holding force across both arms and creates a mechanical advantage that is very difficult to overcome with leg extension alone. Against this grip, you must combine hip rotation with leg extension and specifically target the grip break by rotating your foot to create angular pressure on their interlocked hands before attempting full extraction.",
+          "answer": "A tight figure-four with the elbows pinched and your leg pulled to their chest is the hardest hold to escape. Do not wait for it: get both hands on your own shin while their grip is still loose. If they pull the leg straight and you cannot bend it again at once, tap.",
           "answer_line": "Figure-four, elbows pinched",
           "distractors": {
             "plausible": [
@@ -631424,9 +631434,24 @@
           }
         },
         {
+          "question": "Kneebar: your leg is straight and will not bend again. What now?",
+          "answer": "Tap at once, and do not wait for their hips to lift. The ligaments of the knee can tear before you feel the pain, and a twist or a jump on a straight, loaded knee makes the injury worse. The escape belongs to the time before the leg is straight.",
+          "answer_line": "Tap at once",
+          "distractors": {
+            "plausible": [
+              "Twist hard toward them",
+              "Wait until their hips lift"
+            ],
+            "trap": [
+              "Straighten harder and slide out"
+            ]
+          },
+          "id": "a3d5f28e"
+        },
+        {
           "question": "How do you recognize that your opponent is about to attempt the straighten leg kneebar defense?",
-          "answer": "The primary indicators are engagement of the opponent's quadriceps creating resistance to your pulling pressure, rotation of their hips toward you to change the force angle, and their free foot beginning to search for the mat to establish a base for extension force. You may also feel their ankle beginning to rotate within your grip as they attempt to break your alignment. These cues typically appear in sequence, giving you a brief window to counter before full extension begins.",
-          "answer_line": "Quad tenses, hips rotate in",
+          "answer": "The heel goes toward their glute, both hands go to their own shin, and the chest and hips turn toward you. Often the free foot lands on your hip as well. Tighten your hips to the knee at the first of these signs.",
+          "answer_line": "Knee bends, hips turn to you",
           "distractors": {
             "plausible": [
               "They grip your collar tighter",
@@ -631439,11 +631464,11 @@
         },
         {
           "question": "They start straightening their leg out of your kneebar: what is your best counter?",
-          "answer": "The most effective counter is to immediately drive your hips forward while sharply re-breaking the leg bend with a quick pull. If the leg is approaching full extension, transition to a straight ankle lock by adjusting your grip to the foot and ankle rather than fighting a losing battle for knee control. Alternatively, if their foot rotation creates an opening, switch to a toe hold or heel hook that capitalizes on the newly available rotational angle.",
-          "answer_line": "Drive hips, re-break the knee",
+          "answer": "A straight leg is what the kneebar needs. Keep the ankle on your chest and your hips tight to the knee, lift the hips slowly and let go at the tap. There is no need to pull hard: they have done the first half for you.",
+          "answer_line": "Hips tight, finish slowly",
           "distractors": {
             "plausible": [
-              "Grip tighter and pull harder",
+              "Bend their knee again",
               "Wait for them to tire out"
             ],
             "trap": [
@@ -631452,9 +631477,9 @@
           }
         },
         {
-          "question": "Holding a kneebar, what adjustment stops them straightening their leg?",
-          "answer": "Prevent leg straightening by maintaining constant hip-to-knee connection with forward hip drive, keeping the leg pulled tight across your chest with elbows pinched together, and using your legs to control their hip rotation. If your hips separate from their knee joint, you lose the fulcrum needed for finishing pressure, and their quadriceps can overpower your arms. The key is using your entire body structure to maintain the bent-knee position rather than relying on arm strength alone.",
-          "answer_line": "Hip-to-knee connection tight",
+          "question": "Holding a kneebar: what stops them bending the knee and turning out?",
+          "answer": "Keep your hips tight to their knee, your knees squeezed together and your legs hooked around theirs. A gap between hip and knee lets them bend the knee, turn or slide the leg out. The arms hold the ankle; the hips do the work.",
+          "answer_line": "Hips tight to the knee",
           "distractors": {
             "plausible": [
               "Squeeze with arms only",
@@ -631463,21 +631488,23 @@
             "trap": [
               "Let hips drift away"
             ]
-          }
+          },
+          "id": "e51cc0b7"
         },
         {
-          "question": "Their leg is partly straightened and extracting from your kneabar: what is your decision framework?",
-          "answer": "Assess whether you can re-break the leg within two seconds. If yes, sharply drive hips forward and re-pull the leg to bent position. If the leg is past 80% extension, immediately transition to an alternative attack rather than fighting a losing position. Options include switching to straight ankle lock, transitioning to heel hook via saddle entry, or releasing and re-engaging with a fresh leg attack entry from open guard. Never burn energy fighting a fully straightened leg—transition immediately.",
-          "answer_line": "Re-break fast or switch attack",
+          "question": "Kneebar: their bent knee is past your hips. What now?",
+          "answer": "With the knee past your hips there is nothing left to straighten. Let the kneebar go early and take the next attack on the leg, or set your guard before they come up into half guard top.",
+          "answer_line": "Let it go, next attack or guard",
           "distractors": {
             "plausible": [
-              "Always finish original kneebar",
-              "Wait and reassess later"
+              "Squeeze harder and wait",
+              "Lift your hips anyway"
             ],
             "trap": [
-              "Keep fighting full extension"
+              "Pull the leg back with your arms"
             ]
-          }
+          },
+          "id": "ad569007"
         }
       ],
       "strength": {
@@ -631505,11 +631532,11 @@
       "flashcards": [
         {
           "question": "What is the most critical timing window for initiating the straighten leg defense against a kneebar?",
-          "answer": "The optimal timing window is after the attacker has established control but before they achieve full extension commitment. Look for the moment when they adjust their grip or reposition their hips—this brief window of reduced control is when your extension attempt has the highest probability of success. Initiating too early wastes energy against maximum grip strength, while too late means the knee is already compromised.",
-          "answer_line": "During their grip reset",
+          "answer": "Start while the knee is still bent, best when they change their grip or move their hips. Once they have pulled the leg straight, it is too late to escape, and you tap.",
+          "answer_line": "While your knee is still bent",
           "distractors": {
             "plausible": [
-              "As soon as kneebar is applied",
+              "Once their hips begin to lift",
               "Right before they finish"
             ],
             "trap": [
@@ -631519,7 +631546,7 @@
         },
         {
           "question": "They start extending your leg from bottom ashi kneebar control: what is your immediate priority?",
-          "answer": "Your immediate priority is engaging your quadriceps to maintain knee bend while simultaneously rotating your hips toward the attacker. Do not try to pull your leg out first—focus on denying the hyperextension angle by changing the direction of force. Plant your free foot and begin creating forward pressure to reduce their ability to bridge their hips into the finish.",
+          "answer": "Pull the heel toward your glute, lock both hands around your own shin and turn your hips toward them. A bent knee cannot be hyperextended, and the turn takes the knee out of the line of the finish. Do not try to pull the leg out before you have turned. If you cannot bend the knee again at once, tap.",
           "answer_line": "Bend knee, rotate hips in",
           "distractors": {
             "plausible": [
@@ -631533,12 +631560,12 @@
         },
         {
           "question": "What role does the free leg play during the straighten leg kneebar defense?",
-          "answer": "The free leg serves as the primary base and power source for the defense. By posting the free foot firmly on the mat, you create a stable platform that allows you to generate whole-body extension force rather than relying solely on quadriceps strength. The posted leg also enables forward hip drive that takes away the attacker's finishing space and creates pressure that disrupts their grip mechanics.",
-          "answer_line": "Post foot, drive hips forward",
+          "answer": "Put the free foot on their hip and push, or step the free leg over their head. Either one opens the gap between their hips and your knee that lets the leg out. Hold the trapped knee bent while you push.",
+          "answer_line": "Pushes their hips or steps over",
           "distractors": {
             "plausible": [
-              "Kick free leg for space",
-              "Wrap free leg around attacker"
+              "Crosses over your trapped foot",
+              "Wraps around their waist"
             ],
             "trap": [
               "Keep free leg relaxed"
@@ -631546,64 +631573,67 @@
           }
         },
         {
-          "question": "Which way should you drive extension against a kneebar, and why does a straight pull fail?",
-          "answer": "Drive the knee toward full extension while simultaneously rotating your hips toward the attacker, so the force runs at an angle that misaligns their fulcrum rather than straight back. A pure backward pull pits your single trapped leg against their two-arm grip plus hip bridge in a straight line they are built to win. Angling the force shortens their lever and lets your posted free leg and hips contribute whole-body power instead of isolated quad strength.",
-          "answer_line": "Rotate hips, angle the force",
+          "question": "Kneebar: which way do you turn your hips to escape?",
+          "answer": "Turn your hips and chest toward their body. The knee leaves the line in which it can be hyperextended, and their lever gets shorter. Turning away does the opposite and makes the kneebar tighter.",
+          "answer_line": "Toward them",
           "distractors": {
             "plausible": [
-              "Push knee straight down",
-              "Rotate hips away from them"
+              "Away from them",
+              "Flat onto your back"
             ],
             "trap": [
-              "Pull straight back hard"
+              "Do not turn, pull straight back"
             ]
-          }
+          },
+          "id": "cc3e7bb0"
         },
         {
-          "question": "They switch from kneebar to heel hook as you extend your leg: how do you adjust your defense?",
-          "answer": "If the opponent transitions to a heel hook, immediately change your defensive priorities from leg extension to foot and ankle control. Bring your heel toward your buttock and turn your toes toward the attacker's chest to hide the heel. The straighten leg defense specifically counters knee hyperextension—it does not protect against rotational forces on the knee and ankle that heel hooks create. Recognize the switch quickly and apply the appropriate heel hook defense.",
-          "answer_line": "Heel to butt, toes to chest",
+          "question": "They let go of the knee and hunt your heel: what do you do first?",
+          "answer": "Pull the heel close to your glute and keep the toes toward your shin. A heel hook twists the knee instead of straightening it, so the heel comes first. Go on with the turn only when they cannot reach it. If they already have it locked and begin to turn it, tap at once.",
+          "answer_line": "Heel to glute, toes to shin",
           "distractors": {
             "plausible": [
-              "Keep straightening the leg",
-              "Point toes away from opponent"
+              "Keep turning as before",
+              "Point the toes away from you"
             ],
             "trap": [
-              "Extend leg fully to escape"
+              "Straighten the leg to pull out"
             ]
-          }
+          },
+          "id": "215ba3e8"
         },
         {
-          "question": "Your leg-straightening stalls and they re-bend your knee: what chain of options keeps you alive?",
-          "answer": "Do not keep grinding the same failed extension. Use the brief grip shift during their re-break to insert a hip escape and create a new angle, then re-attempt extension along that fresh line. If their grip migrates toward your foot, switch to defending the ankle and heel by pointing your toes and hiding the heel. If they fully reset control, abandon the knee battle entirely and hunt a reversal or 50-50 entry rather than burning energy on a losing position.",
-          "answer_line": "Hip escape, then reassess",
+          "question": "Caught in a kneebar, your turn stalls: what do you do next?",
+          "answer": "Take your shin again with both hands and bring your chest toward them, so that the knee stays bent. Then push their hip with the free foot to open a gap, and turn again. If the leg goes straight, tap instead.",
+          "answer_line": "Shin grip again, push their hip",
           "distractors": {
             "plausible": [
-              "Keep pulling same angle",
-              "Switch to ankle defense only"
+              "Lean back and pull harder",
+              "Let go and post both hands"
             ],
             "trap": [
-              "Force the same extension again"
+              "Straighten the leg and kick out"
             ]
-          }
+          },
+          "id": "a689f60f"
         },
         {
           "question": "What is the most common mistake in the straighten-leg kneebar defense, and why does it fail?",
-          "answer": "The most common mistake is attempting to straighten the leg using only quad strength without creating a proper hip angle first. This results in a brute-force contest where the attacker's two-arm pull plus hip bridge typically overpowers the defender's single-leg push. Without hip rotation to change the force angle, the defender burns energy rapidly while the attacker maintains optimal leverage, eventually leading to exhaustion and submission.",
-          "answer_line": "Quad-only, no hip rotation",
+          "answer": "The name misleads: while they hold the leg, a straight knee is exactly what the kneebar needs, so you finish it for them. Keep the knee bent the whole way, and push their hips with the free leg when you need room.",
+          "answer_line": "Straightening the held leg",
           "distractors": {
             "plausible": [
-              "Starting the extension too late",
-              "Not controlling their hips"
+              "Holding your shin with both hands",
+              "Turning toward them"
             ],
             "trap": [
-              "Bridging away from attacker"
+              "Keeping the knee bent"
             ]
           }
         },
         {
-          "question": "After straightening your leg free of the kneebar, which position should you take immediately?",
-          "answer": "After extraction, immediately advance to half guard top by stepping over the prone attacker and establishing chest-to-chest pressure. Do not remain standing or create distance, as this allows the attacker to re-engage with another leg entry or recover guard. Consolidate half guard top by driving crossface pressure, controlling the nearside arm, and beginning your passing sequence while the attacker is still recovering from the failed submission attempt.",
+          "question": "Your leg is free of the kneebar: which position do you take at once?",
+          "answer": "Move forward without a pause, step over and settle your chest on them in half guard top. If you stop or stand back, they can catch the leg again.",
           "answer_line": "Step to half guard top",
           "distractors": {
             "plausible": [
@@ -631613,11 +631643,12 @@
             "trap": [
               "Stand up and create space"
             ]
-          }
+          },
+          "id": "f4cb6f75"
         },
         {
           "question": "Which grip on your leg makes the kneebar most dangerous, and how must your defense change?",
-          "answer": "A tight figure-four grip with elbows pinched and the leg pulled across the attacker's chest creates the most dangerous configuration. This grip distributes holding force across both arms and creates a mechanical advantage that is very difficult to overcome with leg extension alone. Against this grip, you must combine hip rotation with leg extension and specifically target the grip break by rotating your foot to create angular pressure on their interlocked hands before attempting full extraction.",
+          "answer": "A tight figure-four with the elbows pinched and your leg pulled to their chest is the hardest hold to escape. Do not wait for it: get both hands on your own shin while their grip is still loose. If they pull the leg straight and you cannot bend it again at once, tap.",
           "answer_line": "Figure-four, elbows pinched",
           "distractors": {
             "plausible": [
@@ -631628,26 +631659,41 @@
               "Loose grip, knees wide apart"
             ]
           }
+        },
+        {
+          "question": "Kneebar: your leg is straight and will not bend again. What now?",
+          "answer": "Tap at once, and do not wait for their hips to lift. The ligaments of the knee can tear before you feel the pain, and a twist or a jump on a straight, loaded knee makes the injury worse. The escape belongs to the time before the leg is straight.",
+          "answer_line": "Tap at once",
+          "distractors": {
+            "plausible": [
+              "Twist hard toward them",
+              "Wait until their hips lift"
+            ],
+            "trap": [
+              "Straighten harder and slide out"
+            ]
+          },
+          "id": "a3d5f28e"
         }
       ],
       "commonCounters": [
         {
-          "technique": "Attacker sharply re-breaks the leg bend with a quick hip drive and arm pull before full extension is achieved",
+          "technique": "They break your grip on the shin and pull the leg straight again",
           "effectiveness": 70,
           "resultPosition": "kneebar-control"
         },
         {
-          "technique": "Attacker transitions to heel hook by rotating your foot during the extension attempt, exploiting exposed rotational angles",
+          "technique": "They leave the knee and go for a heel hook when your turn shows the heel",
           "effectiveness": 50,
           "resultPosition": "kneebar-control"
         },
         {
-          "technique": "Attacker drops to straight ankle lock by adjusting grip to your foot when the knee straightens and ankle becomes exposed",
+          "technique": "They take a straight ankle lock as the knee comes free",
           "effectiveness": 50,
           "resultPosition": "kneebar-control"
         },
         {
-          "technique": "Attacker drives hips forward aggressively to maintain fulcrum pressure against the knee despite your extension effort",
+          "technique": "They follow your turn and keep their hips on your knee",
           "effectiveness": 70,
           "resultPosition": "kneebar-control"
         }
@@ -631703,8 +631749,8 @@
       "flashcards": [
         {
           "question": "How do you recognize that your opponent is about to attempt the straighten leg kneebar defense?",
-          "answer": "The primary indicators are engagement of the opponent's quadriceps creating resistance to your pulling pressure, rotation of their hips toward you to change the force angle, and their free foot beginning to search for the mat to establish a base for extension force. You may also feel their ankle beginning to rotate within your grip as they attempt to break your alignment. These cues typically appear in sequence, giving you a brief window to counter before full extension begins.",
-          "answer_line": "Quad tenses, hips rotate in",
+          "answer": "The heel goes toward their glute, both hands go to their own shin, and the chest and hips turn toward you. Often the free foot lands on your hip as well. Tighten your hips to the knee at the first of these signs.",
+          "answer_line": "Knee bends, hips turn to you",
           "distractors": {
             "plausible": [
               "They grip your collar tighter",
@@ -631717,11 +631763,11 @@
         },
         {
           "question": "They start straightening their leg out of your kneebar: what is your best counter?",
-          "answer": "The most effective counter is to immediately drive your hips forward while sharply re-breaking the leg bend with a quick pull. If the leg is approaching full extension, transition to a straight ankle lock by adjusting your grip to the foot and ankle rather than fighting a losing battle for knee control. Alternatively, if their foot rotation creates an opening, switch to a toe hold or heel hook that capitalizes on the newly available rotational angle.",
-          "answer_line": "Drive hips, re-break the knee",
+          "answer": "A straight leg is what the kneebar needs. Keep the ankle on your chest and your hips tight to the knee, lift the hips slowly and let go at the tap. There is no need to pull hard: they have done the first half for you.",
+          "answer_line": "Hips tight, finish slowly",
           "distractors": {
             "plausible": [
-              "Grip tighter and pull harder",
+              "Bend their knee again",
               "Wait for them to tire out"
             ],
             "trap": [
@@ -631730,9 +631776,9 @@
           }
         },
         {
-          "question": "Holding a kneebar, what adjustment stops them straightening their leg?",
-          "answer": "Prevent leg straightening by maintaining constant hip-to-knee connection with forward hip drive, keeping the leg pulled tight across your chest with elbows pinched together, and using your legs to control their hip rotation. If your hips separate from their knee joint, you lose the fulcrum needed for finishing pressure, and their quadriceps can overpower your arms. The key is using your entire body structure to maintain the bent-knee position rather than relying on arm strength alone.",
-          "answer_line": "Hip-to-knee connection tight",
+          "question": "Holding a kneebar: what stops them bending the knee and turning out?",
+          "answer": "Keep your hips tight to their knee, your knees squeezed together and your legs hooked around theirs. A gap between hip and knee lets them bend the knee, turn or slide the leg out. The arms hold the ankle; the hips do the work.",
+          "answer_line": "Hips tight to the knee",
           "distractors": {
             "plausible": [
               "Squeeze with arms only",
@@ -631741,21 +631787,23 @@
             "trap": [
               "Let hips drift away"
             ]
-          }
+          },
+          "id": "e51cc0b7"
         },
         {
-          "question": "Their leg is partly straightened and extracting from your kneabar: what is your decision framework?",
-          "answer": "Assess whether you can re-break the leg within two seconds. If yes, sharply drive hips forward and re-pull the leg to bent position. If the leg is past 80% extension, immediately transition to an alternative attack rather than fighting a losing position. Options include switching to straight ankle lock, transitioning to heel hook via saddle entry, or releasing and re-engaging with a fresh leg attack entry from open guard. Never burn energy fighting a fully straightened leg—transition immediately.",
-          "answer_line": "Re-break fast or switch attack",
+          "question": "Kneebar: their bent knee is past your hips. What now?",
+          "answer": "With the knee past your hips there is nothing left to straighten. Let the kneebar go early and take the next attack on the leg, or set your guard before they come up into half guard top.",
+          "answer_line": "Let it go, next attack or guard",
           "distractors": {
             "plausible": [
-              "Always finish original kneebar",
-              "Wait and reassess later"
+              "Squeeze harder and wait",
+              "Lift your hips anyway"
             ],
             "trap": [
-              "Keep fighting full extension"
+              "Pull the leg back with your arms"
             ]
-          }
+          },
+          "id": "ad569007"
         }
       ],
       "commonCounters": [],
@@ -632820,8 +632868,8 @@
         },
         {
           "question": "They have your ankle on their chest and are elevating their hips; what is your priority?",
-          "answer": "At this late stage, your immediate priority is to rotate your hip and turn your body toward the attacker to relieve extension pressure on the knee. Simultaneously, use your free hand to fight their grip on your ankle and your free leg to push against their hip to create separation. If you cannot break free within seconds, tap rather than risk ligament damage—the knee provides very little warning before injury.",
-          "answer_line": "Rotate body in, fight the grip",
+          "answer": "At this late stage, first keep the knee bent: pull your heel toward your glute. Only while it stays bent, turn your body toward the attacker to relieve the pressure. Simultaneously, use your free hand to fight their grip on your ankle and your free leg to push against their hip to create separation. If they pull the leg straight and you cannot bend it again at once, tap rather than risk ligament damage—the knee provides very little warning before injury.",
+          "answer_line": "Keep knee bent, turn in, fight grip",
           "distractors": {
             "plausible": [
               "Push away with both legs hard",
@@ -633126,8 +633174,8 @@
         },
         {
           "question": "They have your ankle on their chest and are elevating their hips; what is your priority?",
-          "answer": "At this late stage, your immediate priority is to rotate your hip and turn your body toward the attacker to relieve extension pressure on the knee. Simultaneously, use your free hand to fight their grip on your ankle and your free leg to push against their hip to create separation. If you cannot break free within seconds, tap rather than risk ligament damage—the knee provides very little warning before injury.",
-          "answer_line": "Rotate body in, fight the grip",
+          "answer": "At this late stage, first keep the knee bent: pull your heel toward your glute. Only while it stays bent, turn your body toward the attacker to relieve the pressure. Simultaneously, use your free hand to fight their grip on your ankle and your free leg to push against their hip to create separation. If they pull the leg straight and you cannot bend it again at once, tap rather than risk ligament damage—the knee provides very little warning before injury.",
+          "answer_line": "Keep knee bent, turn in, fight grip",
           "distractors": {
             "plausible": [
               "Push away with both legs hard",
@@ -698426,7 +698474,7 @@
           "resultPosition": "kneebar-control"
         },
         {
-          "technique": "Opponent straightens the trapped leg completely and uses flexibility to point the toes, eliminating the bend needed for hyperextension",
+          "technique": "Opponent straightens the trapped leg completely and points the toes to pull the foot out",
           "effectiveness": 50,
           "resultPosition": "kneebar-control"
         }
@@ -719562,7 +719610,7 @@
         },
         {
           "question": "How should you release the inverted triangle immediately after your training partner taps?",
-          "answer": "First, uncross your ankles to open the figure-four lock, removing the primary compression mechanism. Then remove the leg crossing behind the opponent's neck. Release the trapped arm carefully without jerking it, as it may be in a compromised position. Create space to allow the opponent to turn their head and restore normal blood flow to the brain. Check for consciousness and breathing immediately. If the opponent appears disoriented or unconscious, support their neck during release and position them on their side. Never simply release and walk away—always verify your partner's condition after a blood choke.",
+          "answer": "First, open the figure-four lock, removing the primary compression mechanism. Then remove the leg crossing behind the opponent's neck. Release the trapped arm carefully without jerking it, as it may be in a compromised position. Create space to allow the opponent to turn their head and restore normal blood flow to the brain. Check for consciousness and breathing immediately. If the opponent appears disoriented or unconscious, support their neck during release and position them on their side. Never simply release and walk away—always verify your partner's condition after a blood choke.",
           "safetyCritical": true
         },
         {
@@ -719582,7 +719630,7 @@
         },
         {
           "question": "Triangle Control: how do you recognize they are going inverted?",
-          "answer": "The primary recognition cues are the attacker uncrossing their ankles from the standard figure-four configuration while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition during the ankle uncrossing phase provides the maximum defensive window.",
+          "answer": "The primary recognition cues are the attacker opening the figure-four of the standard triangle while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition while the figure-four opens provides the maximum defensive window.",
           "id": "27a95df7",
           "safetyCritical": false
         },
@@ -719672,7 +719720,7 @@
         },
         {
           "question": "How should you release the inverted triangle immediately after your training partner taps?",
-          "answer": "First, uncross your ankles to open the figure-four lock, removing the primary compression mechanism. Then remove the leg crossing behind the opponent's neck. Release the trapped arm carefully without jerking it, as it may be in a compromised position. Create space to allow the opponent to turn their head and restore normal blood flow to the brain. Check for consciousness and breathing immediately. If the opponent appears disoriented or unconscious, support their neck during release and position them on their side. Never simply release and walk away—always verify your partner's condition after a blood choke.",
+          "answer": "First, open the figure-four lock, removing the primary compression mechanism. Then remove the leg crossing behind the opponent's neck. Release the trapped arm carefully without jerking it, as it may be in a compromised position. Create space to allow the opponent to turn their head and restore normal blood flow to the brain. Check for consciousness and breathing immediately. If the opponent appears disoriented or unconscious, support their neck during release and position them on their side. Never simply release and walk away—always verify your partner's condition after a blood choke.",
           "safetyCritical": true
         },
         {
@@ -719747,7 +719795,7 @@
       "flashcards": [
         {
           "question": "Triangle Control: how do you recognize they are going inverted?",
-          "answer": "The primary recognition cues are the attacker uncrossing their ankles from the standard figure-four configuration while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition during the ankle uncrossing phase provides the maximum defensive window.",
+          "answer": "The primary recognition cues are the attacker opening the figure-four of the standard triangle while maintaining their head control grip, followed by lateral hip movement toward the opposite side from the standard triangle angle. You will feel the leg pressure direction shifting and the attacker's grip tightening on your head or trapped arm just before the rotation begins. Early recognition while the figure-four opens provides the maximum defensive window.",
           "id": "27a95df7",
           "safetyCritical": false
         },
@@ -741296,12 +741344,12 @@
       "flashcards": [
         {
           "question": "Calf slicer from rodeo ride: what does it compress, and how does the mechanism work?",
-          "answer": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is placed under hyperextension stress as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The combined compression pain and knee hyperextension threat forces the tap.",
+          "answer": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is forced past its limit as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The compression and the pressure on the folded knee force the tap.",
           "safetyCritical": false
         },
         {
           "question": "What signs show the rodeo ride calf slicer is near its limit and your opponent is about to tap?",
-          "answer": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee joint beginning to reach its hyperextension limit through increased structural resistance.",
+          "answer": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee reach the limit of its fold through increased resistance.",
           "safetyCritical": false
         },
         {
@@ -741326,7 +741374,7 @@
         },
         {
           "question": "What injury risks does the calf slicer carry, and what guidelines prevent training injuries?",
-          "answer": "The calf slicer carries risk of MCL and LCL tears from knee hyperextension (4-12 week recovery, potentially requiring surgery), calf muscle tears from direct compression (2-6 weeks), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), and posterior knee capsule strain (2-4 weeks). To prevent injuries: always apply progressive pressure rather than explosive jerking, release immediately upon any tap signal without finishing the motion, never drill at full speed on partners with knee history, and restrict live application to purple belt and above. The knee damage potential makes this one of the submissions where early tapping should be strongly encouraged.",
+          "answer": "The calf slicer carries risk of MCL and LCL tears from forced folding of the knee (4-12 week recovery, potentially requiring surgery), calf muscle tears from direct compression (2-6 weeks), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), and posterior knee capsule strain (2-4 weeks). To prevent injuries: always apply progressive pressure rather than explosive jerking, release immediately upon any tap signal without finishing the motion, never drill at full speed on partners with knee history, and restrict live application to purple belt and above. The knee damage potential makes this one of the submissions where early tapping should be strongly encouraged.",
           "safetyCritical": true
         },
         {
@@ -741356,7 +741404,7 @@
         },
         {
           "question": "What calf slicer injury risks make early tapping essential in training?",
-          "answer": "The calf slicer threatens MCL and LCL knee ligament tears from hyperextension (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). Unlike chokes where you feel the submission approaching and have several seconds to escape, the calf slicer can cause structural knee damage before the full pain signal registers. Tapping early in training is not weakness—it is necessary self-preservation for long-term training ability.",
+          "answer": "The calf slicer threatens MCL and LCL knee ligament tears from forced folding of the knee (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). Unlike chokes where you feel the submission approaching and have several seconds to escape, the calf slicer can cause structural knee damage before the full pain signal registers. Tapping early in training is not weakness—it is necessary self-preservation for long-term training ability.",
           "safetyCritical": true
         },
         {
@@ -741397,12 +741445,12 @@
       "flashcards": [
         {
           "question": "Calf slicer from rodeo ride: what does it compress, and how does the mechanism work?",
-          "answer": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is placed under hyperextension stress as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The combined compression pain and knee hyperextension threat forces the tap.",
+          "answer": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is forced past its limit as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The compression and the pressure on the folded knee force the tap.",
           "safetyCritical": false
         },
         {
           "question": "What signs show the rodeo ride calf slicer is near its limit and your opponent is about to tap?",
-          "answer": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee joint beginning to reach its hyperextension limit through increased structural resistance.",
+          "answer": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee reach the limit of its fold through increased resistance.",
           "safetyCritical": false
         },
         {
@@ -741427,7 +741475,7 @@
         },
         {
           "question": "What injury risks does the calf slicer carry, and what guidelines prevent training injuries?",
-          "answer": "The calf slicer carries risk of MCL and LCL tears from knee hyperextension (4-12 week recovery, potentially requiring surgery), calf muscle tears from direct compression (2-6 weeks), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), and posterior knee capsule strain (2-4 weeks). To prevent injuries: always apply progressive pressure rather than explosive jerking, release immediately upon any tap signal without finishing the motion, never drill at full speed on partners with knee history, and restrict live application to purple belt and above. The knee damage potential makes this one of the submissions where early tapping should be strongly encouraged.",
+          "answer": "The calf slicer carries risk of MCL and LCL tears from forced folding of the knee (4-12 week recovery, potentially requiring surgery), calf muscle tears from direct compression (2-6 weeks), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), and posterior knee capsule strain (2-4 weeks). To prevent injuries: always apply progressive pressure rather than explosive jerking, release immediately upon any tap signal without finishing the motion, never drill at full speed on partners with knee history, and restrict live application to purple belt and above. The knee damage potential makes this one of the submissions where early tapping should be strongly encouraged.",
           "safetyCritical": true
         },
         {
@@ -741522,7 +741570,7 @@
         },
         {
           "question": "What calf slicer injury risks make early tapping essential in training?",
-          "answer": "The calf slicer threatens MCL and LCL knee ligament tears from hyperextension (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). Unlike chokes where you feel the submission approaching and have several seconds to escape, the calf slicer can cause structural knee damage before the full pain signal registers. Tapping early in training is not weakness—it is necessary self-preservation for long-term training ability.",
+          "answer": "The calf slicer threatens MCL and LCL knee ligament tears from forced folding of the knee (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). Unlike chokes where you feel the submission approaching and have several seconds to escape, the calf slicer can cause structural knee damage before the full pain signal registers. Tapping early in training is not weakness—it is necessary self-preservation for long-term training ability.",
           "safetyCritical": true
         },
         {
@@ -766080,7 +766128,7 @@
         },
         {
           "question": "Why must near-arm control be established before initiating the choke entry from Rodeo Ride?",
-          "answer": "The near arm is the opponent's most effective defensive tool from turtle bottom. A free near arm allows the opponent to post on the mat creating frames that generate space, reach back to fight your choking hand with two-on-one grips, and create the structural foundation for standing escapes or rolls. Removing near-arm control before attacking the neck eliminates these defensive options simultaneously, leaving the opponent with far fewer tools to prevent the choke from being established.",
+          "answer": "The near arm is the opponent's most effective defensive tool from turtle bottom. A free near arm allows the opponent to post on the mat creating frames that generate space, reach back to fight your choking hand with two-on-one grips, and create the structural foundation for standing escapes or rolls. Taking control of the near arm before attacking the neck removes these defensive options at once, leaving the opponent with far fewer tools to prevent the choke from being established.",
           "safetyCritical": false
         },
         {
@@ -766186,7 +766234,7 @@
         },
         {
           "question": "Why must near-arm control be established before initiating the choke entry from Rodeo Ride?",
-          "answer": "The near arm is the opponent's most effective defensive tool from turtle bottom. A free near arm allows the opponent to post on the mat creating frames that generate space, reach back to fight your choking hand with two-on-one grips, and create the structural foundation for standing escapes or rolls. Removing near-arm control before attacking the neck eliminates these defensive options simultaneously, leaving the opponent with far fewer tools to prevent the choke from being established.",
+          "answer": "The near arm is the opponent's most effective defensive tool from turtle bottom. A free near arm allows the opponent to post on the mat creating frames that generate space, reach back to fight your choking hand with two-on-one grips, and create the structural foundation for standing escapes or rolls. Taking control of the near arm before attacking the neck removes these defensive options at once, leaving the opponent with far fewer tools to prevent the choke from being established.",
           "safetyCritical": false
         },
         {
@@ -782048,7 +782096,7 @@
         },
         {
           "question": "At what point should you abandon escape attempts and tap to a flying kneebar?",
-          "answer": "You should tap immediately when these conditions are present: the attacker's hip is fully wedged behind your knee with no gap, your ankle is pinned to their chest with plantarflexion control, their legs are squeezed together preventing rotation, and you cannot create meaningful knee bend despite active effort. If you cannot establish knee bend or begin rotation within 2-3 seconds of the attacker consolidating full position, tap without hesitation. The flying kneebar attacks PCL, MCL, and LCL simultaneously, and damage occurs rapidly once hyperextension begins. No competitive outcome justifies a 6-12 month surgical reconstruction and rehabilitation period.",
+          "answer": "You should tap immediately when these conditions are present: the attacker's hip is fully wedged behind your knee with no gap, your ankle is pinned to their chest with plantarflexion control, their legs are squeezed together preventing rotation, and you cannot create meaningful knee bend despite active effort. If you cannot bend the knee again at once, tap without hesitation. The flying kneebar attacks PCL, MCL, and LCL simultaneously, and damage occurs rapidly once hyperextension begins. No competitive outcome justifies a 6-12 month surgical reconstruction and rehabilitation period.",
           "safetyCritical": true
         },
         {
@@ -782226,7 +782274,7 @@
         },
         {
           "question": "At what point should you abandon escape attempts and tap to a flying kneebar?",
-          "answer": "You should tap immediately when these conditions are present: the attacker's hip is fully wedged behind your knee with no gap, your ankle is pinned to their chest with plantarflexion control, their legs are squeezed together preventing rotation, and you cannot create meaningful knee bend despite active effort. If you cannot establish knee bend or begin rotation within 2-3 seconds of the attacker consolidating full position, tap without hesitation. The flying kneebar attacks PCL, MCL, and LCL simultaneously, and damage occurs rapidly once hyperextension begins. No competitive outcome justifies a 6-12 month surgical reconstruction and rehabilitation period.",
+          "answer": "You should tap immediately when these conditions are present: the attacker's hip is fully wedged behind your knee with no gap, your ankle is pinned to their chest with plantarflexion control, their legs are squeezed together preventing rotation, and you cannot create meaningful knee bend despite active effort. If you cannot bend the knee again at once, tap without hesitation. The flying kneebar attacks PCL, MCL, and LCL simultaneously, and damage occurs rapidly once hyperextension begins. No competitive outcome justifies a 6-12 month surgical reconstruction and rehabilitation period.",
           "safetyCritical": true
         },
         {
@@ -786558,7 +786606,7 @@
       "flashcards": [
         {
           "question": "What anatomical structure does the Williams Shoulder Lock primarily attack and why is it vulnerable?",
-          "answer": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced external (posterior) rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that exceed its normal external rotation capacity, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint.",
+          "answer": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced internal rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that exceed its normal internal rotation capacity, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint.",
           "safetyCritical": false
         },
         {
@@ -786568,7 +786616,7 @@
         },
         {
           "question": "What indicators signal the shoulder lock has reached the point of no escape for the defender?",
-          "answer": "The point of no escape occurs when the opponent's elbow is firmly pinned against your chest, their shoulder has been rotated beyond approximately 70% of its external rotation range, and your hip angle is fully set with active leg frames preventing any angle changes. At this point the opponent cannot generate enough counter-force to reverse the rotational pressure without risking injury to their shoulder structures. Their only safe option is to tap immediately.",
+          "answer": "The point of no escape occurs when the opponent's elbow is firmly pinned against your chest, their shoulder has been rotated beyond approximately 70% of its internal rotation range, and your hip angle is fully set with active leg frames preventing any angle changes. At this point the opponent cannot generate enough counter-force to reverse the rotational pressure without risking injury to their shoulder structures. Their only safe option is to tap immediately.",
           "safetyCritical": false
         },
         {
@@ -786603,7 +786651,7 @@
         },
         {
           "question": "What differentiates the Williams Shoulder Lock from a standard Americana in terms of mechanics?",
-          "answer": "The Williams Shoulder Lock applies external (posterior) rotation from bottom guard position using an overhook figure-four grip, sharing the kimura/omoplata direction, while the Americana applies internal (medial) rotation from top position using a figure-four on the wrist. The key mechanical difference is rotation direction and body positioning—the Williams Lock drives the forearm up and rotates the humerus rearward using hip angle and full body engagement from bottom, while the Americana cranks the forearm down toward the mat relying on top pressure and gravity. The Williams Lock uniquely integrates guard retention with submission threat.",
+          "answer": "The Williams Shoulder Lock applies internal rotation from bottom guard position using an overhook figure-four grip, sharing the kimura/omoplata direction, while the Americana applies external rotation from top position using a figure-four on the wrist. The key mechanical difference is rotation direction and body positioning—the Williams Lock drives the forearm up and rotates the humerus rearward using hip angle and full body engagement from bottom, while the Americana cranks the forearm down toward the mat relying on top pressure and gravity. The Williams Lock uniquely integrates guard retention with submission threat.",
           "safetyCritical": false
         },
         {
@@ -786664,7 +786712,7 @@
       "flashcards": [
         {
           "question": "What anatomical structure does the Williams Shoulder Lock primarily attack and why is it vulnerable?",
-          "answer": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced external (posterior) rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that exceed its normal external rotation capacity, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint.",
+          "answer": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced internal rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that exceed its normal internal rotation capacity, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint.",
           "safetyCritical": false
         },
         {
@@ -786674,7 +786722,7 @@
         },
         {
           "question": "What indicators signal the shoulder lock has reached the point of no escape for the defender?",
-          "answer": "The point of no escape occurs when the opponent's elbow is firmly pinned against your chest, their shoulder has been rotated beyond approximately 70% of its external rotation range, and your hip angle is fully set with active leg frames preventing any angle changes. At this point the opponent cannot generate enough counter-force to reverse the rotational pressure without risking injury to their shoulder structures. Their only safe option is to tap immediately.",
+          "answer": "The point of no escape occurs when the opponent's elbow is firmly pinned against your chest, their shoulder has been rotated beyond approximately 70% of its internal rotation range, and your hip angle is fully set with active leg frames preventing any angle changes. At this point the opponent cannot generate enough counter-force to reverse the rotational pressure without risking injury to their shoulder structures. Their only safe option is to tap immediately.",
           "safetyCritical": false
         },
         {
@@ -786709,7 +786757,7 @@
         },
         {
           "question": "What differentiates the Williams Shoulder Lock from a standard Americana in terms of mechanics?",
-          "answer": "The Williams Shoulder Lock applies external (posterior) rotation from bottom guard position using an overhook figure-four grip, sharing the kimura/omoplata direction, while the Americana applies internal (medial) rotation from top position using a figure-four on the wrist. The key mechanical difference is rotation direction and body positioning—the Williams Lock drives the forearm up and rotates the humerus rearward using hip angle and full body engagement from bottom, while the Americana cranks the forearm down toward the mat relying on top pressure and gravity. The Williams Lock uniquely integrates guard retention with submission threat.",
+          "answer": "The Williams Shoulder Lock applies internal rotation from bottom guard position using an overhook figure-four grip, sharing the kimura/omoplata direction, while the Americana applies external rotation from top position using a figure-four on the wrist. The key mechanical difference is rotation direction and body positioning—the Williams Lock drives the forearm up and rotates the humerus rearward using hip angle and full body engagement from bottom, while the Americana cranks the forearm down toward the mat relying on top pressure and gravity. The Williams Lock uniquely integrates guard retention with submission threat.",
           "safetyCritical": false
         }
       ],
@@ -789362,7 +789410,7 @@
         },
         {
           "question": "At what point should you tap rather than continue defending the kneebar in training?",
-          "answer": "Tap immediately when you feel the attacker's hip bone positioned directly across your knee joint and they begin extending their hips with your foot secured in their armpit. Once all five control points are established (foot capture, hip alignment, leg entanglement, upper body control, and hip extension), escape probability drops below 10% and continuing to resist risks severe ligament damage. In training, tapping at the point of no escape is the correct decision—it preserves your knees for decades of training ahead.",
+          "answer": "Tap immediately when you feel the attacker's hip bone positioned directly across your knee joint with your foot secured in their armpit. Do not wait for their hips to extend: the knee can be damaged within seconds, and resisting any longer risks severe ligament damage. In training, tapping at the point of no escape is the correct decision—it preserves your knees for decades of training ahead.",
           "safetyCritical": true
         },
         {
@@ -789542,7 +789590,7 @@
         },
         {
           "question": "At what point should you tap rather than continue defending the kneebar in training?",
-          "answer": "Tap immediately when you feel the attacker's hip bone positioned directly across your knee joint and they begin extending their hips with your foot secured in their armpit. Once all five control points are established (foot capture, hip alignment, leg entanglement, upper body control, and hip extension), escape probability drops below 10% and continuing to resist risks severe ligament damage. In training, tapping at the point of no escape is the correct decision—it preserves your knees for decades of training ahead.",
+          "answer": "Tap immediately when you feel the attacker's hip bone positioned directly across your knee joint with your foot secured in their armpit. Do not wait for their hips to extend: the knee can be damaged within seconds, and resisting any longer risks severe ligament damage. In training, tapping at the point of no escape is the correct decision—it preserves your knees for decades of training ahead.",
           "safetyCritical": true
         },
         {
@@ -789968,13 +790016,13 @@
         },
         {
           "question": "Kneebar, fully locked: what is the safest way to tap?",
-          "answer": "Tap immediately using the clearest available signal. Physical hand tap on the attacker's body or the mat is the most reliable signal. Verbal tap by saying 'tap' clearly is the fastest signal when your hands are occupied. If hands and voice are compromised, tap with your free foot on the mat or attacker. The critical point is to tap before the attacker reaches full hip extension, as knee ligament damage can occur rapidly once the hyperextension threshold is crossed. Never delay tapping to attempt a last-second escape from a fully locked position.",
+          "answer": "Tap immediately using the clearest available signal. Physical hand tap on the attacker's body or the mat is the most reliable signal. Verbal tap by saying 'tap' clearly is the fastest signal when your hands are occupied. If hands and voice are compromised, tap with your free foot on the mat or attacker. The critical point is to tap before the hips extend at all, as knee ligament damage can occur rapidly once the hyperextension threshold is crossed. Never delay tapping to attempt a last-second escape from a fully locked position.",
           "id": "b6d8ecff",
           "safetyCritical": true
         },
         {
           "question": "Kneebar from Inside Ashi-Garami: which defense fits each stage?",
-          "answer": "During the early transition phase when the attacker is shifting grips and beginning to pivot, boot extraction is the highest-percentage defense with low risk. During the mid-transition when hips are moving but not fully engaged, knee retraction combined with active bending denies the extension. Once hips are partially over the knee, inward knee rotation can misalign the hyperextension angle but risks exposing the heel. Once the kneebar is fully locked with hips engaged, legs clamped, and extension beginning, the only safe response is to tap immediately.",
+          "answer": "During the early transition phase when the attacker is shifting grips and beginning to pivot, boot extraction is the highest-percentage defense with low risk. During the mid-transition when hips are moving but not fully engaged, knee retraction combined with active bending denies the extension. Once hips are partially over the knee, inward knee rotation can misalign the hyperextension angle but risks exposing the heel. Once the kneebar is fully locked with hips engaged, legs clamped and your foot secured, the only safe response is to tap immediately.",
           "id": "64e2d4c3",
           "safetyCritical": true
         },
@@ -790127,13 +790175,13 @@
         },
         {
           "question": "Kneebar, fully locked: what is the safest way to tap?",
-          "answer": "Tap immediately using the clearest available signal. Physical hand tap on the attacker's body or the mat is the most reliable signal. Verbal tap by saying 'tap' clearly is the fastest signal when your hands are occupied. If hands and voice are compromised, tap with your free foot on the mat or attacker. The critical point is to tap before the attacker reaches full hip extension, as knee ligament damage can occur rapidly once the hyperextension threshold is crossed. Never delay tapping to attempt a last-second escape from a fully locked position.",
+          "answer": "Tap immediately using the clearest available signal. Physical hand tap on the attacker's body or the mat is the most reliable signal. Verbal tap by saying 'tap' clearly is the fastest signal when your hands are occupied. If hands and voice are compromised, tap with your free foot on the mat or attacker. The critical point is to tap before the hips extend at all, as knee ligament damage can occur rapidly once the hyperextension threshold is crossed. Never delay tapping to attempt a last-second escape from a fully locked position.",
           "id": "b6d8ecff",
           "safetyCritical": true
         },
         {
           "question": "Kneebar from Inside Ashi-Garami: which defense fits each stage?",
-          "answer": "During the early transition phase when the attacker is shifting grips and beginning to pivot, boot extraction is the highest-percentage defense with low risk. During the mid-transition when hips are moving but not fully engaged, knee retraction combined with active bending denies the extension. Once hips are partially over the knee, inward knee rotation can misalign the hyperextension angle but risks exposing the heel. Once the kneebar is fully locked with hips engaged, legs clamped, and extension beginning, the only safe response is to tap immediately.",
+          "answer": "During the early transition phase when the attacker is shifting grips and beginning to pivot, boot extraction is the highest-percentage defense with low risk. During the mid-transition when hips are moving but not fully engaged, knee retraction combined with active bending denies the extension. Once hips are partially over the knee, inward knee rotation can misalign the hyperextension angle but risks exposing the heel. Once the kneebar is fully locked with hips engaged, legs clamped and your foot secured, the only safe response is to tap immediately.",
           "id": "64e2d4c3",
           "safetyCritical": true
         },
@@ -790536,7 +790584,7 @@
         },
         {
           "question": "When should you tap to the kneebar from straight ankle lock control to prevent injury?",
-          "answer": "Tap immediately when you feel significant extension pressure on your knee and your primary defenses (knee flexion, hip rotation, leg triangle prevention) have failed. Kneebar injuries occur suddenly because the ligaments have a sharp failure threshold - the transition from uncomfortable to catastrophic damage happens faster than your pain response can warn you. When in doubt, always tap early and reset rather than risk a ligament tear.",
+          "answer": "Tap immediately when they pull the leg straight and you cannot bend it again at once. Do not wait for extension pressure on your knee. Kneebar injuries occur suddenly because the ligaments have a sharp failure threshold - the transition from uncomfortable to catastrophic damage happens faster than your pain response can warn you. When in doubt, always tap early and reset rather than risk a ligament tear.",
           "safetyCritical": true
         },
         {
@@ -790688,7 +790736,7 @@
         },
         {
           "question": "When should you tap to the kneebar from straight ankle lock control to prevent injury?",
-          "answer": "Tap immediately when you feel significant extension pressure on your knee and your primary defenses (knee flexion, hip rotation, leg triangle prevention) have failed. Kneebar injuries occur suddenly because the ligaments have a sharp failure threshold - the transition from uncomfortable to catastrophic damage happens faster than your pain response can warn you. When in doubt, always tap early and reset rather than risk a ligament tear.",
+          "answer": "Tap immediately when they pull the leg straight and you cannot bend it again at once. Do not wait for extension pressure on your knee. Kneebar injuries occur suddenly because the ligaments have a sharp failure threshold - the transition from uncomfortable to catastrophic damage happens faster than your pain response can warn you. When in doubt, always tap early and reset rather than risk a ligament tear.",
           "safetyCritical": true
         },
         {
@@ -791306,7 +791354,7 @@
         },
         {
           "question": "How does the submission dilemma between heel hook and kneebar work from the Saddle position?",
-          "answer": "When you attack the heel hook from Saddle, the opponent's primary defense is to hide their heel by rotating their knee inward and curling their foot. This defensive rotation positions the knee joint directly above your hip crease, creating the exact geometry needed for a kneebar attack. Conversely, when you attack the kneebar, the opponent must straighten their leg and extend their knee to prevent hyperextension, which re-exposes the heel for heel hook attack. This creates a closed loop where defending one submission directly opens vulnerability to the other, making the combined system far more effective than either attack in isolation.",
+          "answer": "When you attack the heel hook from Saddle, the opponent's primary defense is to hide their heel by rotating their knee inward and curling their foot. This defensive rotation positions the knee joint directly above your hip crease, creating the exact geometry needed for a kneebar attack. Conversely, when you attack the kneebar, the opponent must keep the knee bent and turn toward you to get out, which re-exposes the heel for heel hook attack. This creates a closed loop where defending one submission directly opens vulnerability to the other, making the combined system far more effective than either attack in isolation.",
           "safetyCritical": false
         },
         {
@@ -791426,7 +791474,7 @@
         },
         {
           "question": "How does the submission dilemma between heel hook and kneebar work from the Saddle position?",
-          "answer": "When you attack the heel hook from Saddle, the opponent's primary defense is to hide their heel by rotating their knee inward and curling their foot. This defensive rotation positions the knee joint directly above your hip crease, creating the exact geometry needed for a kneebar attack. Conversely, when you attack the kneebar, the opponent must straighten their leg and extend their knee to prevent hyperextension, which re-exposes the heel for heel hook attack. This creates a closed loop where defending one submission directly opens vulnerability to the other, making the combined system far more effective than either attack in isolation.",
+          "answer": "When you attack the heel hook from Saddle, the opponent's primary defense is to hide their heel by rotating their knee inward and curling their foot. This defensive rotation positions the knee joint directly above your hip crease, creating the exact geometry needed for a kneebar attack. Conversely, when you attack the kneebar, the opponent must keep the knee bent and turn toward you to get out, which re-exposes the heel for heel hook attack. This creates a closed loop where defending one submission directly opens vulnerability to the other, making the combined system far more effective than either attack in isolation.",
           "safetyCritical": false
         },
         {
@@ -791954,7 +792002,7 @@
         },
         {
           "question": "Kneebar locked in: what emergency defense comes before the tap?",
-          "answer": "The emergency sequence is: (1) Immediately bend your trapped knee as much as possible by engaging your hamstring—a bent knee cannot be hyperextended; (2) Rotate your knee inward toward the attacker to misalign the hyperextension angle; (3) Use your hands to fight their hip grip, specifically prying their fingers off your hip or belt; (4) Drive your hips forward toward them to collapse the fulcrum distance; (5) If these actions create any slack in their leg isolation, immediately work to extract your leg. If at any point you feel sharp pain or cannot bend your knee, TAP IMMEDIATELY—the kneebar can cause ligament damage before pain fully registers.",
+          "answer": "The emergency sequence is: (1) Immediately bend your trapped knee as much as possible by engaging your hamstring—a bent knee cannot be hyperextended; (2) Rotate your knee inward toward the attacker to misalign the hyperextension angle; (3) Use your hands to fight their hip grip, specifically prying their fingers off your hip or belt; (4) With the knee bent, and only then, drive your hips toward them to collapse the fulcrum distance; (5) If these actions create any slack in their leg isolation, immediately work to extract your leg. If at any point you cannot bend your knee, TAP IMMEDIATELY—the kneebar can cause ligament damage before pain fully registers.",
           "id": "200bdb67",
           "safetyCritical": true
         }
@@ -792125,7 +792173,7 @@
         },
         {
           "question": "Kneebar locked in: what emergency defense comes before the tap?",
-          "answer": "The emergency sequence is: (1) Immediately bend your trapped knee as much as possible by engaging your hamstring—a bent knee cannot be hyperextended; (2) Rotate your knee inward toward the attacker to misalign the hyperextension angle; (3) Use your hands to fight their hip grip, specifically prying their fingers off your hip or belt; (4) Drive your hips forward toward them to collapse the fulcrum distance; (5) If these actions create any slack in their leg isolation, immediately work to extract your leg. If at any point you feel sharp pain or cannot bend your knee, TAP IMMEDIATELY—the kneebar can cause ligament damage before pain fully registers.",
+          "answer": "The emergency sequence is: (1) Immediately bend your trapped knee as much as possible by engaging your hamstring—a bent knee cannot be hyperextended; (2) Rotate your knee inward toward the attacker to misalign the hyperextension angle; (3) Use your hands to fight their hip grip, specifically prying their fingers off your hip or belt; (4) With the knee bent, and only then, drive your hips toward them to collapse the fulcrum distance; (5) If these actions create any slack in their leg isolation, immediately work to extract your leg. If at any point you cannot bend your knee, TAP IMMEDIATELY—the kneebar can cause ligament damage before pain fully registers.",
           "id": "200bdb67",
           "safetyCritical": true
         }
@@ -792217,7 +792265,7 @@
         },
         {
           "question": "When should you tap to a kneebar from Inside Sankaku rather than continuing to escape?",
-          "answer": "Tap immediately when you feel the attacker's hips driving forward against the back of your knee with your ankle secured and your knee beginning to extend beyond its comfortable range. The knee joint provides less proprioceptive warning than the elbow, meaning by the time you feel significant pain structural damage may already be occurring. If you cannot bend your knee against the attacker's extension pressure and your ankle is fully trapped, the kneebar is locked and tapping is the only safe response.",
+          "answer": "Tap immediately when your ankle is secured, the attacker's hips drive against your knee and you cannot bend it again at once. Do not wait until the knee is pushed beyond its comfortable range. The knee joint provides less proprioceptive warning than the elbow, meaning by the time you feel significant pain structural damage may already be occurring. If you cannot bend your knee against the attacker's extension pressure and your ankle is fully trapped, the kneebar is locked and tapping is the only safe response.",
           "safetyCritical": true
         },
         {
@@ -792367,7 +792415,7 @@
         },
         {
           "question": "When should you tap to a kneebar from Inside Sankaku rather than continuing to escape?",
-          "answer": "Tap immediately when you feel the attacker's hips driving forward against the back of your knee with your ankle secured and your knee beginning to extend beyond its comfortable range. The knee joint provides less proprioceptive warning than the elbow, meaning by the time you feel significant pain structural damage may already be occurring. If you cannot bend your knee against the attacker's extension pressure and your ankle is fully trapped, the kneebar is locked and tapping is the only safe response.",
+          "answer": "Tap immediately when your ankle is secured, the attacker's hips drive against your knee and you cannot bend it again at once. Do not wait until the knee is pushed beyond its comfortable range. The knee joint provides less proprioceptive warning than the elbow, meaning by the time you feel significant pain structural damage may already be occurring. If you cannot bend your knee against the attacker's extension pressure and your ankle is fully trapped, the kneebar is locked and tapping is the only safe response.",
           "safetyCritical": true
         },
         {
@@ -797010,7 +797058,7 @@
       "flashcards": [
         {
           "question": "Achilles Lock: what sets it apart from the Straight Ankle Lock?",
-          "answer": "The Achilles Lock compresses the Achilles tendon with the blade of the forearm driven across it, while the Straight Ankle Lock hyperextends the ankle joint. The corpus disambiguates them by mechanism, and the finishing details follow from that difference.",
+          "answer": "The Achilles Lock compresses the Achilles tendon with the blade of the forearm driven across it, while the Straight Ankle Lock hyperextends the ankle joint. They differ in mechanism, and the finishing details follow from that difference.",
           "id": "cf12634f",
           "safetyCritical": false
         },
@@ -797096,7 +797144,7 @@
       "flashcards": [
         {
           "question": "Achilles Lock: what sets it apart from the Straight Ankle Lock?",
-          "answer": "The Achilles Lock compresses the Achilles tendon with the blade of the forearm driven across it, while the Straight Ankle Lock hyperextends the ankle joint. The corpus disambiguates them by mechanism, and the finishing details follow from that difference.",
+          "answer": "The Achilles Lock compresses the Achilles tendon with the blade of the forearm driven across it, while the Straight Ankle Lock hyperextends the ankle joint. They differ in mechanism, and the finishing details follow from that difference.",
           "id": "cf12634f",
           "safetyCritical": false
         },
@@ -798829,7 +798877,7 @@
       "flashcards": [
         {
           "question": "What anatomical structure does the Williams Shoulder Lock primarily attack and why is it vulnerable?",
-          "answer": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced external (posterior) rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that exceed its normal external rotation capacity, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint.",
+          "answer": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced internal rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that exceed its normal internal rotation capacity, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint.",
           "safetyCritical": false
         },
         {
@@ -798963,7 +799011,7 @@
       "flashcards": [
         {
           "question": "Achilles Lock: what sets it apart from the Straight Ankle Lock?",
-          "answer": "The Achilles Lock compresses the Achilles tendon with the blade of the forearm driven across it, while the Straight Ankle Lock hyperextends the ankle joint. The corpus disambiguates them by mechanism, and the finishing details follow from that difference.",
+          "answer": "The Achilles Lock compresses the Achilles tendon with the blade of the forearm driven across it, while the Straight Ankle Lock hyperextends the ankle joint. They differ in mechanism, and the finishing details follow from that difference.",
           "id": "cf12634f",
           "safetyCritical": false
         },
@@ -799698,7 +799746,7 @@
         },
         {
           "question": "Calf slicer from rodeo ride: what does it compress, and how does the mechanism work?",
-          "answer": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is placed under hyperextension stress as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The combined compression pain and knee hyperextension threat forces the tap.",
+          "answer": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is forced past its limit as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The compression and the pressure on the folded knee force the tap.",
           "safetyCritical": false
         },
         {
@@ -799743,7 +799791,7 @@
         },
         {
           "question": "What signs show the rodeo ride calf slicer is near its limit and your opponent is about to tap?",
-          "answer": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee joint beginning to reach its hyperextension limit through increased structural resistance.",
+          "answer": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee reach the limit of its fold through increased resistance.",
           "safetyCritical": false
         },
         {
@@ -822594,7 +822642,7 @@
     }
   },
   "meta": {
-    "generated": "2026-12-24T14:20:59.362512Z",
+    "generated": "2026-12-24T15:33:08.629443Z",
     "positionCount": 400,
     "transitionCount": 3033,
     "submissionCount": 923,
