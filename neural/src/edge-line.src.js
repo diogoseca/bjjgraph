@@ -36,7 +36,7 @@
 export function installEdgeLine(app) {
   if (app._edge || app.__ngDestroyed) return;
   const { draw, _drawLight: light, _nameBlocks: blocks, _nodeHalfW: half, _pickAt: pick, _pressSelects: selects, _updateHover: hover } = app;
-  let lent = [], place, nb, at, down, when = 0; const BIG = 24;
+  let lent = [], place, nb, down, when = 0; const BIG = 24;
   app._pins = new Map(); app._marks = [];
   const number = (k) => { const m = app._pins.get(k); return m?.of[1] ? m : null; };
   // A held dot IS on its edge for the rest of the frame (the place's lines, its orb, its name, the light on it): its place is LENT, and
@@ -53,7 +53,7 @@ export function installEdgeLine(app) {
     // held while nothing else moves the eye: not while a move or the opening flies, over a film or the opponent's turn. (A phone's open
     // drawer covers the whole map)
     if (!me || f !== app.focusIdx || !app.adj || app.deckShown && app.isMobile() || app.pulse && !app.pulse.done || dop && !dop.cancelled || app._replay || app._chain) return pins;
-    nb = blocks.call(app); at = app._frameN;
+    nb = blocks.call(app);
     const px = (n) => [(n.x - cam.cx) * sc + W / 2, (LY(n) - cam.cy) * sc + H / 2], P = place = px(me), kp = app._nodeK * sc, l = app._paneLayout(true).left, K = [], rows = [];
     P[2] = f;
     // the place's own name is known once it is written: a place just come to holds its dots from its second frame
@@ -124,12 +124,12 @@ export function installEdgeLine(app) {
     const pins = line(LY, sc, f); app._marks = [...new Set(pins.values())];
     return pins.size ? (function* () { for (const l of app.links) if (!(l[0] === f && pins.has(l[1]) || l[1] === f && pins.has(l[0]))) yield l; lend(LY); })() : app.links;
   };
-  // (the controls over the map are measured once a frame, for the marks and the names alike)
-  app._nameBlocks = () => at === app._frameN ? nb : blocks.call(app);
+  // (the controls over the map are measured once a frame, for the marks and the names alike; between two frames anew: a menu may have opened)
+  app._nameBlocks = () => nb || blocks.call(app);
   app._nodeHalfW = (n, sc, k, lod, bare) => half.call(app, n, sc, k, lod, bare || n.pin);   // (a mark wears no rings)
   app.draw = function () {
     app._marks = [];
-    try { draw.apply(app, arguments); } finally { back(); when = app.now; }
+    try { draw.apply(app, arguments); } finally { back(); when = app.now; nb = 0; }
     app._lastNameBoxes = app._lastNameBoxes?.filter((q) => q.w !== "mark");
   };
   // the numbers, flush with their edge (the end beyond it is off the screen, or under the card): filled in your side's colour for moves you

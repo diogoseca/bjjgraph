@@ -422,6 +422,10 @@ test("the light lies over the numbers, and stands clear where the dots truly are
     assert.equal(seen.after, 0, `${size}: dots that what is written after the light no longer finds at their marks`);
   }
 });
+test("the controls over the map are measured once for a frame's marks and names, and anew for whoever asks after it", () => {
+  let asked = 0; const f = stand("side-control", "top", "1280x800", (a) => { const own = a._nameBlocks; a._nameBlocks = () => { asked++; return own(); }; }), { a } = f; f.rest();
+  asked = 0; f.frame(); assert.equal(asked, 1, "a frame"); a.over = [B(500, 60, 772, 172)]; assert.ok(a._nameBlocks().blocks.includes(a.over[0]), "a menu opened since the last frame is there");
+});
 test("the way from a pair under the mouse to its star keeps the pair, on whichever side a mark sends its label", () => {
   const said = [], lost = [], [W, H] = [1440, 900], l = (W - 570) / 2, f = stand("side-control", "top", [W, H, [B(l, 330, l + 570, 560), B(l, 575, l + 570, 1200)]]), { a } = f;
   Object.assign(a, { canvas: { getBoundingClientRect: () => ({ left: 0, top: 0 }) }, _graphInputOn: () => true, _pressSelects: () => false, _syncSeatStars(L) { a._seatStarAnchors = L.filter((q) => q.alpha >= 0.15 && q.x > 14 && q.x < W - 14); } });
