@@ -153,8 +153,9 @@ test.describe("a hand dealt anew under the cover", () => {
   test.describe("on a computer", () => {
     test.use({ viewport: { width: 1280, height: 800 } })
     test("a move landed under a box: the box gone, the cards of its place are what is lit", async ({ page }) => {
+      // (the press is on the card's name: a sorted hand's first card has a film, and its Play stands in the card's middle)
       await boot(page, "/Positions/Half-Guard/Top"); await watchLines(page); await handTakes(page); const from = (await lines(page)).here
-      await page.locator("[data-tech]").first().click(); await page.waitForFunction(() => !!(window as unknown as W).__neural.activeMove, null, { timeout: 15_000 })
+      await page.locator("[data-tech] .ng-choice-title-button").first().click(); await page.waitForFunction(() => !!(window as unknown as W).__neural.activeMove, null, { timeout: 15_000 })
       await page.evaluate(() => (window as unknown as W).__neural.openLegal("contact"))
       await page.waitForFunction((from) => { const a = (window as unknown as W).__neural; return !a.activeMove && a.currentPos !== from && document.querySelector('[data-choice-group="you"] [data-tech]') }, from, { timeout: 30_000 }); await settled(page)
       const under = await lines(page); expect(under.at, "premise: the picture under the box is of the place before").toBe(from); expect(under.here, "premise: the move has landed").not.toBe(from)
@@ -174,7 +175,7 @@ test.describe("what goes on under a box", () => {
   test("a move played runs to its end, its clock with it", async ({ page }) => {
     await boot(page); await handTakes(page)
     const from = await page.evaluate(() => { const a = (window as unknown as W).__neural; return { pos: a.currentPos, step: a.rollStep ?? null } })
-    await page.locator("[data-tech]").first().click()
+    await page.locator("[data-tech] .ng-choice-title-button").first().click()
     await page.waitForFunction(() => !!(window as unknown as W).__neural.activeMove, null, { timeout: 15_000 })
     await page.evaluate(() => (window as unknown as W).__neural.openLegal("contact"))
     await page.waitForFunction((pos) => { const a = (window as unknown as W).__neural; return !a.activeMove && a.currentPos !== pos }, from.pos, { timeout: 30_000 })
