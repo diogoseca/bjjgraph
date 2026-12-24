@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Up from Triangle | BJJ Technique | BJJ Graph"
-description: "Master the Posture Up from Triangle escape in BJJ. Break triangle control with systematic posture recovery to reach open guard safely and effectively."
+description: "Posture Up from Triangle starts with your hands connected behind their hips. Tuck your chin, drive your hips forward and up, and pull your head free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Posture Up from Triangle escape in BJJ. Break triangle 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Up from Triangle",
-  "description": "Master the Posture Up from Triangle escape in BJJ. Break triangle control with systematic posture recovery to reach open guard safely and effectively.",
+  "description": "Posture Up from Triangle starts with your hands connected behind their hips. Tuck your chin, drive your hips forward and up, and pull your head free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

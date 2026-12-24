@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from New York Control | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from New York Control rubber guard. Complete guide covering setup mechanics, grip transitions, finishing details, and defensive strategies."
+description: "The Kimura from New York Control converts your deep overhook into a figure four when the top player posts. Keep your leg on their back and hip out to turn it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from New York Control rubber guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from New York Control",
-  "description": "Master the Kimura shoulder lock from New York Control rubber guard. Complete guide covering setup mechanics, grip transitions, finishing details, and defensive strategies.",
+  "description": "The Kimura from New York Control converts your deep overhook into a figure four when the top player posts. Keep your leg on their back and hip out to turn it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In from Twister Side Control | BJJ Technique | BJJ Graph"
-description: "Master the turn-in escape from twister side control in BJJ. Learn frame creation, hip rotation, and leg extraction techniques to recover half guard safely."
+description: "Turn In from Twister Side Control rotates you toward them, not away. Frame on shoulder and hip, bridge, fight for the underhook and free your near leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the turn-in escape from twister side control in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In from Twister Side Control",
-  "description": "Master the turn-in escape from twister side control in BJJ. Learn frame creation, hip rotation, and leg extraction techniques to recover half guard safely.",
+  "description": "Turn In from Twister Side Control rotates you toward them, not away. Frame on shoulder and hip, bridge, fight for the underhook and free your near leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

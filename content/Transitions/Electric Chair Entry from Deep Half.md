@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair Entry from Deep Half | BJJ Technique | BJJ Graph"
-description: "Master the Electric Chair entry from Deep Half Guard in BJJ. Lockdown mechanics, hip extension timing, and sweep-submission chains for advanced grapplers."
+description: "The Electric Chair Entry from Deep Half adds a lockdown to your underhook. You pull their far ankle and stretch your legs to split their base apart."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Electric Chair entry from Deep Half Guard in BJJ. Lockd
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair Entry from Deep Half",
-  "description": "Master the Electric Chair entry from Deep Half Guard in BJJ. Lockdown mechanics, hip extension timing, and sweep-submission chains for advanced grapplers.",
+  "description": "The Electric Chair Entry from Deep Half adds a lockdown to your underhook. You pull their far ankle and stretch your legs to split their base apart.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

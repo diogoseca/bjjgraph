@@ -4,7 +4,7 @@
 
 ---
 title: "Truck to Twister Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Truck to Twister Side Control transition in BJJ. Step-by-step guide covering leg repositioning, shoulder pressure, and lateral control mechanics."
+description: "Truck to Twister Side Control keeps your leg hook while you walk your upper body in small steps around their head and drive your shoulder down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Truck to Twister Side Control transition in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck to Twister Side Control",
-  "description": "Master the Truck to Twister Side Control transition in BJJ. Step-by-step guide covering leg repositioning, shoulder pressure, and lateral control mechanics.",
+  "description": "Truck to Twister Side Control keeps your leg hook while you walk your upper body in small steps around their head and drive your shoulder down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

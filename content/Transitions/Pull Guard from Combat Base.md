@@ -4,7 +4,7 @@
 
 ---
 title: "Pull Guard from Combat Base | BJJ Technique | BJJ Graph"
-description: "Learn to pull closed guard from combat base bottom in BJJ. Complete guide to breaking posture, closing guard, and establishing bottom control effectively."
+description: "Pull Guard from Combat Base trades the open exchange for Closed Guard. Grip their upper body, break the kneeling posture and walk your feet up to cross them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to pull closed guard from combat base bottom in BJJ. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pull Guard from Combat Base",
-  "description": "Learn to pull closed guard from combat base bottom in BJJ. Complete guide to breaking posture, closing guard, and establishing bottom control effectively.",
+  "description": "Pull Guard from Combat Base trades the open exchange for Closed Guard. Grip their upper body, break the kneeling posture and walk your feet up to cross them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

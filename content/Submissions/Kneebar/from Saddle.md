@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Saddle | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Saddle position in BJJ. Expert guide covering finishing mechanics, hip extension technique, and comprehensive safety protocols."
+description: "The Kneebar from Saddle lets go of the heel hook, sets their knee above your hip and locks a prayer grip at the ankle before your hips slowly extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Saddle position in BJJ. Expert guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Saddle",
-  "description": "Master the kneebar from Saddle position in BJJ. Expert guide covering finishing mechanics, hip extension technique, and comprehensive safety protocols.",
+  "description": "The Kneebar from Saddle lets go of the heel hook, sets their knee above your hip and locks a prayer grip at the ankle before your hips slowly extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

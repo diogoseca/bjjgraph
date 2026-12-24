@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Seated Guard | BJJ Technique | BJJ Graph"
-description: "Master the knee slice from seated guard in BJJ. Complete guide covering execution, timing, counters, and defensive strategies for this essential guard passing technique."
+description: "Knee Slice from Seated Guard pins the near leg to the mat, steps between their legs and drops your knee across as the crossface arrives with it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee slice from seated guard in BJJ. Complete guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Seated Guard",
-  "description": "Master the knee slice from seated guard in BJJ. Complete guide covering execution, timing, counters, and defensive strategies for this essential guard passing technique.",
+  "description": "Knee Slice from Seated Guard pins the near leg to the mat, steps between their legs and drops your knee across as the crossface arrives with it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

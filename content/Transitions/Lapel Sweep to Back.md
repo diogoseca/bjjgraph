@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Sweep to Back | BJJ Technique | BJJ Graph"
-description: "Master the Lapel Sweep to Back in BJJ. Step-by-step execution from Lapel Guard to Back Control with dilemma-based sweep-to-back-take mechanics."
+description: "Lapel Sweep to Back starts as a sweep threat from Lapel Guard. When they turn to defend it, you follow with the lapel grip and put in hooks on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel Sweep to Back in BJJ. Step-by-step execution from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Sweep to Back",
-  "description": "Master the Lapel Sweep to Back in BJJ. Step-by-step execution from Lapel Guard to Back Control with dilemma-based sweep-to-back-take mechanics.",
+  "description": "Lapel Sweep to Back starts as a sweep threat from Lapel Guard. When they turn to defend it, you follow with the lapel grip and put in hooks on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

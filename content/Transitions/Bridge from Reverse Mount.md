@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Reverse Mount | BJJ Technique | BJJ Graph"
-description: "Master the Bridge from Reverse Mount escape in BJJ. Complete guide to explosive bridging mechanics, timing windows, and escape sequences to turtle."
+description: "Bridge from Reverse Mount displaces a top player who faces your legs. Shift your hips for an angle, bridge and rotate your shoulders into Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bridge from Reverse Mount escape in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Reverse Mount",
-  "description": "Master the Bridge from Reverse Mount escape in BJJ. Complete guide to explosive bridging mechanics, timing windows, and escape sequences to turtle.",
+  "description": "Bridge from Reverse Mount displaces a top player who faces your legs. Shift your hips for an angle, bridge and rotate your shoulders into Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

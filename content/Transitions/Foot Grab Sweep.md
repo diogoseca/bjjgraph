@@ -4,7 +4,7 @@
 
 ---
 title: "Foot Grab Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Foot Grab Sweep from seated guard. Step-by-step execution covering grip control, off-balancing mechanics, and follow-through to top position."
+description: "The Foot Grab Sweep catches one of their feet from your open guard while you pull their posture down, taking away a base point so they topple over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Foot Grab Sweep from seated guard. Step-by-step executi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Foot Grab Sweep",
-  "description": "Master the Foot Grab Sweep from seated guard. Step-by-step execution covering grip control, off-balancing mechanics, and follow-through to top position.",
+  "description": "The Foot Grab Sweep catches one of their feet from your open guard while you pull their posture down, taking away a base point so they topple over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

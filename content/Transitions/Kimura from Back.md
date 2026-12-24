@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Back | BJJ Technique | BJJ Graph"
-description: "Learn Kimura from Back in BJJ. Attack opponent's shoulder from rear triangle position with systematic grip sequences, finishing mechanics, and defensive strategies."
+description: "From Rear Triangle, the Kimura from Back takes the trapped wrist, threads your top arm for a figure four and turns their hand toward the spine."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Kimura from Back in BJJ. Attack opponent's shoulder from rea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Back",
-  "description": "Learn Kimura from Back in BJJ. Attack opponent\u0027s shoulder from rear triangle position with systematic grip sequences, finishing mechanics, and defensive strategies.",
+  "description": "From Rear Triangle, the Kimura from Back takes the trapped wrist, threads your top arm for a figure four and turns their hand toward the spine.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

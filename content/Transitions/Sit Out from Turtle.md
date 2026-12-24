@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Out from Turtle | BJJ Technique | BJJ Graph"
-description: "Master the sit out escape from turtle in BJJ. Learn hip rotation mechanics, posting technique, guard recovery timing, and complete attacker-defender strategies."
+description: "A Sit Out from Turtle posts your near hand, kicks your far leg through underneath and turns your hips so you face them and pull your guard back in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the sit out escape from turtle in BJJ. Learn hip rotation m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Out from Turtle",
-  "description": "Master the sit out escape from turtle in BJJ. Learn hip rotation mechanics, posting technique, guard recovery timing, and complete attacker-defender strategies.",
+  "description": "A Sit Out from Turtle posts your near hand, kicks your far leg through underneath and turns your hips so you face them and pull your guard back in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

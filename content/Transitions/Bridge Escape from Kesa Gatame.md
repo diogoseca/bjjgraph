@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from Kesa Gatame in BJJ. Complete guide to hip mechanics, timing, and half guard recovery from the scarf hold position."
+description: "Bridge Escape from Kesa Gatame controls their posting arm, bridges toward your trapped arm side and slides a knee in to close Half Guard around them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from Kesa Gatame in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Kesa Gatame",
-  "description": "Master the bridge escape from Kesa Gatame in BJJ. Complete guide to hip mechanics, timing, and half guard recovery from the scarf hold position.",
+  "description": "Bridge Escape from Kesa Gatame controls their posting arm, bridges toward your trapped arm side and slides a knee in to close Half Guard around them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

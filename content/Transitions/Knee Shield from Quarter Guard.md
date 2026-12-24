@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield from Quarter Guard | BJJ Technique | BJJ Graph"
-description: "Master Knee Shield recovery from Quarter Guard in BJJ. Complete guide to frame creation, hip escape timing, knee insertion mechanics, and half guard retention."
+description: "Knee Shield from Quarter Guard saves a nearly passed guard. Frame, shrimp away and drive your near knee across their body before the pressure settles."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Knee Shield recovery from Quarter Guard in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield from Quarter Guard",
-  "description": "Master Knee Shield recovery from Quarter Guard in BJJ. Complete guide to frame creation, hip escape timing, knee insertion mechanics, and half guard retention.",
+  "description": "Knee Shield from Quarter Guard saves a nearly passed guard. Frame, shrimp away and drive your near knee across their body before the pressure settles.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

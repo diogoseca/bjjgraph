@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Defense from Mounted Triangle | BJJ Technique | BJJ Graph"
-description: "Master bridge defense from mounted triangle in BJJ. Explosive escape using bridge mechanics to disrupt triangle configuration and recover to safer position."
+description: "Bridge Defense from Mounted Triangle times an angled bridge at their weak side. As the lock loosens you free your arm, back under Mount or into Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master bridge defense from mounted triangle in BJJ. Explosive esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Defense from Mounted Triangle",
-  "description": "Master bridge defense from mounted triangle in BJJ. Explosive escape using bridge mechanics to disrupt triangle configuration and recover to safer position.",
+  "description": "Bridge Defense from Mounted Triangle times an angled bridge at their weak side. As the lock loosens you free your arm, back under Mount or into Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

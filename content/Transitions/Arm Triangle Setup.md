@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle Setup | BJJ Technique | BJJ Graph"
-description: "Learn the Arm Triangle Setup from North-South in BJJ. Step-by-step head-arm configuration, hip walk mechanics, and submission chain integration."
+description: "The Arm Triangle Setup begins in North-South. You fold their near arm across the neck, slide your arm under, lock your hands and walk round to the side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Arm Triangle Setup from North-South in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle Setup",
-  "description": "Learn the Arm Triangle Setup from North-South in BJJ. Step-by-step head-arm configuration, hip walk mechanics, and submission chain integration.",
+  "description": "The Arm Triangle Setup begins in North-South. You fold their near arm across the neck, slide your arm under, lock your hands and walk round to the side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

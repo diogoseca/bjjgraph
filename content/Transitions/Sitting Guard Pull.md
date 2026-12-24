@@ -4,7 +4,7 @@
 
 ---
 title: "Sitting Guard Pull | BJJ Technique | BJJ Graph"
-description: "Learn the Sitting Guard Pull in BJJ. Step-by-step guide to safely transition from standing to seated open guard with grip control and active feet."
+description: "The Sitting Guard Pull takes your grips first, then lowers you under control onto your seat with bent knees and active feet, so you land in open guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Sitting Guard Pull in BJJ. Step-by-step guide to safely 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sitting Guard Pull",
-  "description": "Learn the Sitting Guard Pull in BJJ. Step-by-step guide to safely transition from standing to seated open guard with grip control and active feet.",
+  "description": "The Sitting Guard Pull takes your grips first, then lowers you under control onto your seat with bent knees and active feet, so you land in open guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

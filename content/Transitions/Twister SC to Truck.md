@@ -4,7 +4,7 @@
 
 ---
 title: "Twister SC to Truck | BJJ Technique | BJJ Graph"
-description: "Master the Twister Side Control to Truck transition. Learn to deepen leg entanglement and achieve dominant truck position for twister and calf slicer attacks."
+description: "Twister SC to Truck deepens the leg hook you hold. Set a boot on their hip, pivot on it to get behind them and triangle your legs into a figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister Side Control to Truck transition. Learn to deep
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister SC to Truck",
-  "description": "Master the Twister Side Control to Truck transition. Learn to deepen leg entanglement and achieve dominant truck position for twister and calf slicer attacks.",
+  "description": "Twister SC to Truck deepens the leg hook you hold. Set a boot on their hip, pivot on it to get behind them and triangle your legs into a figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

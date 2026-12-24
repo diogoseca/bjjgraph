@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Back Control Entry | BJJ Technique | BJJ Graph"
-description: "Master the Standing Back Control Entry in BJJ. Learn to follow opponents to standing while maintaining hooks, seatbelt grip, and chest-to-back connection."
+description: "Standing Back Control Entry follows their stand-up. You cinch the seatbelt, drive your hooks deeper and rise with them, chest on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing Back Control Entry in BJJ. Learn to follow opp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Back Control Entry",
-  "description": "Master the Standing Back Control Entry in BJJ. Learn to follow opponents to standing while maintaining hooks, seatbelt grip, and chest-to-back connection.",
+  "description": "Standing Back Control Entry follows their stand-up. You cinch the seatbelt, drive your hooks deeper and rise with them, chest on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

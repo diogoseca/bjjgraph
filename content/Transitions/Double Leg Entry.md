@@ -4,7 +4,7 @@
 
 ---
 title: "Double Leg Entry | BJJ Technique | BJJ Graph"
-description: "Learn Double Leg Entry in BJJ. Step-by-step execution from standing position to dominant takedown setup with level change and penetration mechanics."
+description: "The Double Leg Entry changes level, steps deep between their feet and wraps both legs with your head on their body, turning standing into a clinch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Double Leg Entry in BJJ. Step-by-step execution from standin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Leg Entry",
-  "description": "Learn Double Leg Entry in BJJ. Step-by-step execution from standing position to dominant takedown setup with level change and penetration mechanics.",
+  "description": "The Double Leg Entry changes level, steps deep between their feet and wraps both legs with your head on their body, turning standing into a clinch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

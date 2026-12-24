@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Modified Mount | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from Modified Mount in BJJ. Learn to exploit asymmetric weight distribution for half guard recovery and systematic escape chains."
+description: "The Bridge Escape from Modified Mount bridges toward their posted leg. As you shrimp out from under them, catch that leg between yours for Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from Modified Mount in BJJ. Learn to expl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Modified Mount",
-  "description": "Master the bridge escape from Modified Mount in BJJ. Learn to exploit asymmetric weight distribution for half guard recovery and systematic escape chains.",
+  "description": "The Bridge Escape from Modified Mount bridges toward their posted leg. As you shrimp out from under them, catch that leg between yours for Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

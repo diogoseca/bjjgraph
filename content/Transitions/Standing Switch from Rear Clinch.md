@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Switch from Rear Clinch | BJJ Technique | BJJ Graph"
-description: "Master the Standing Switch from Rear Clinch in BJJ. Wrestling-based reversal escaping standing back control to reverse position or achieve neutral clinch."
+description: "The Standing Switch from Rear Clinch sinks your hips below their grip, reaches an arm back behind their hip and pivots hard until you are behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing Switch from Rear Clinch in BJJ. Wrestling-base
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Switch from Rear Clinch",
-  "description": "Master the Standing Switch from Rear Clinch in BJJ. Wrestling-based reversal escaping standing back control to reverse position or achieve neutral clinch.",
+  "description": "The Standing Switch from Rear Clinch sinks your hips below their grip, reaches an arm back behind their hip and pivots hard until you are behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

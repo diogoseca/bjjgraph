@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Body Lock | BJJ Technique | BJJ Graph"
-description: "Master the Escape Body Lock in BJJ. Complete guide to breaking locked grip control, creating space with hip movement, and recovering position from body lock."
+description: "Escape Body Lock fights a rear clasp while you are standing: widen your base, pull on the weak side of their grip and switch your hips to break free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape Body Lock in BJJ. Complete guide to breaking loc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Body Lock",
-  "description": "Master the Escape Body Lock in BJJ. Complete guide to breaking locked grip control, creating space with hip movement, and recovering position from body lock.",
+  "description": "Escape Body Lock fights a rear clasp while you are standing: widen your base, pull on the weak side of their grip and switch your hips to break free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

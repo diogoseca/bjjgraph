@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from High Mount | BJJ Submission | BJJ Graph"
-description: "Master the arm triangle choke from high mount in BJJ. Step-by-step guide covering setup, grip transitions, finishing angles, defensive counters, and safety."
+description: "The Arm Triangle from High Mount pushes their near arm across their own neck. Pin it with your chest, thread behind the neck and step off to the side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm triangle choke from high mount in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from High Mount",
-  "description": "Master the arm triangle choke from high mount in BJJ. Step-by-step guide covering setup, grip transitions, finishing angles, defensive counters, and safety.",
+  "description": "The Arm Triangle from High Mount pushes their near arm across their own neck. Pin it with your chest, thread behind the neck and step off to the side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

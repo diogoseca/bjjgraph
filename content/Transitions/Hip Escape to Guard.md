@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape to Guard | BJJ Technique | BJJ Graph"
-description: "Master the Hip Escape to Guard escape from Gift Wrap Bottom in BJJ. Complete guide to shrimping mechanics, frame insertion, and arm extraction for guard recovery."
+description: "Hip Escape to Guard is a way out of the Gift Wrap. Cover your neck, shrimp as their weight shifts, wedge your knee in and then free the trapped arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Hip Escape to Guard escape from Gift Wrap Bottom in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape to Guard",
-  "description": "Master the Hip Escape to Guard escape from Gift Wrap Bottom in BJJ. Complete guide to shrimping mechanics, frame insertion, and arm extraction for guard recovery.",
+  "description": "Hip Escape to Guard is a way out of the Gift Wrap. Cover your neck, shrimp as their weight shifts, wedge your knee in and then free the trapped arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

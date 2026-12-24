@@ -4,7 +4,7 @@
 
 ---
 title: "Defend Vaporizer Sweep | BJJ Technique | BJJ Graph"
-description: "Master Vaporizer sweep defense in BJJ. Learn to counter lockdown whip-up sweeps, maintain top position, and escape to half guard with proven defensive techniques."
+description: "Defend Vaporizer Sweep is the top player's answer to that lockdown attack: widen your base, press your shoulder into their chest and work your leg free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Vaporizer sweep defense in BJJ. Learn to counter lockdown w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defend Vaporizer Sweep",
-  "description": "Master Vaporizer sweep defense in BJJ. Learn to counter lockdown whip-up sweeps, maintain top position, and escape to half guard with proven defensive techniques.",
+  "description": "Defend Vaporizer Sweep is the top player\u0027s answer to that lockdown attack: widen your base, press your shoulder into their chest and work your leg free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

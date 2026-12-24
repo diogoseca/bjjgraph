@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Reverse Mount | BJJ Technique | BJJ Graph"
-description: "Learn to escape Reverse Mount in BJJ. Complete guide covering hip escape mechanics, half guard recovery, and critical defensive strategies against back takes."
+description: "Escape Reverse Mount starts by guarding your collar. You shrimp to build an angle, then bridge, turn your shoulders to face them and trap a leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to escape Reverse Mount in BJJ. Complete guide covering hip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Reverse Mount",
-  "description": "Learn to escape Reverse Mount in BJJ. Complete guide covering hip escape mechanics, half guard recovery, and critical defensive strategies against back takes.",
+  "description": "Escape Reverse Mount starts by guarding your collar. You shrimp to build an angle, then bridge, turn your shoulders to face them and trap a leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

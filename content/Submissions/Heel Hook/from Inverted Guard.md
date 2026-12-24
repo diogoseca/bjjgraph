@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inverted Guard | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from inverted guard with inverted entry mechanics, leg entanglement transitions, finishing details, and essential safety protocols."
+description: "The Heel Hook from Inverted Guard starts up on your shoulders. Thread your legs around the standing passer's lead leg, catch the heel and turn to finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from inverted guard with inverted entry mecha
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inverted Guard",
-  "description": "Master the heel hook from inverted guard with inverted entry mechanics, leg entanglement transitions, finishing details, and essential safety protocols.",
+  "description": "The Heel Hook from Inverted Guard starts up on your shoulders. Thread your legs around the standing passer\u0027s lead leg, catch the heel and turn to finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

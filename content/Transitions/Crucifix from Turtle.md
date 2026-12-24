@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix from Turtle | BJJ Technique | BJJ Graph"
-description: "Learn the Crucifix from Turtle transition in BJJ. Step-by-step guide to trapping both arms from turtle top for dominant crucifix control and submissions."
+description: "Crucifix from Turtle traps their near arm first and adds a hook, then swims for the far arm and brings a leg over that shoulder to lock them up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Crucifix from Turtle transition in BJJ. Step-by-step gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix from Turtle",
-  "description": "Learn the Crucifix from Turtle transition in BJJ. Step-by-step guide to trapping both arms from turtle top for dominant crucifix control and submissions.",
+  "description": "Crucifix from Turtle traps their near arm first and adds a hook, then swims for the far arm and brings a leg over that shoulder to lock them up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

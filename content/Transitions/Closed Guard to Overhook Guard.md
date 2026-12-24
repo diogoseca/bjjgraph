@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Overhook Guard | BJJ Technique | BJJ Graph"
-description: "Master the transition to overhook guard from closed guard in BJJ. Complete guide covering grip establishment, posture breaking, and offensive control setup."
+description: "Closed Guard to Overhook Guard starts by breaking their posture. When an arm comes forward, wrap over it deeply, grip their back and angle your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to overhook guard from closed guard in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Overhook Guard",
-  "description": "Master the transition to overhook guard from closed guard in BJJ. Complete guide covering grip establishment, posture breaking, and offensive control setup.",
+  "description": "Closed Guard to Overhook Guard starts by breaking their posture. When an arm comes forward, wrap over it deeply, grip their back and angle your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

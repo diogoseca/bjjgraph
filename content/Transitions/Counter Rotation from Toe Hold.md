@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Rotation from Toe Hold | BJJ Technique | BJJ Graph"
-description: "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutralize ankle torque by rotating with the submission pressure, transitioning into 50-50 Guard."
+description: "Counter Rotation from Toe Hold spins with the pressure on your ankle, removing the torque. Your free leg hooks in and you finish in 50-50 Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutral
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Rotation from Toe Hold",
-  "description": "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutralize ankle torque by rotating with the submission pressure, transitioning into 50-50 Guard.",
+  "description": "Counter Rotation from Toe Hold spins with the pressure on your ankle, removing the torque. Your free leg hooks in and you finish in 50-50 Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

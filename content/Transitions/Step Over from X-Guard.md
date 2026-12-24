@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over from X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Step Over pass from X-Guard in BJJ. Complete technical guide covering execution mechanics, timing windows, and defensive counters to side control."
+description: "The Step Over from X-Guard breaks their grip on your ankle, drives that knee down and swings your free leg over them in one arc to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Step Over pass from X-Guard in BJJ. Complete technical 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over from X-Guard",
-  "description": "Master the Step Over pass from X-Guard in BJJ. Complete technical guide covering execution mechanics, timing windows, and defensive counters to side control.",
+  "description": "The Step Over from X-Guard breaks their grip on your ankle, drives that knee down and swings your free leg over them in one arc to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

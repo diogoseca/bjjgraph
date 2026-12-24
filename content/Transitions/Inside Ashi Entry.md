@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi Entry | BJJ Technique | BJJ Graph"
-description: "Master Inside Ashi Entry in BJJ. Systematic leg entanglement entry from open guard with setup, timing, and control mechanics for heel hook systems."
+description: "Inside Ashi Entry threads your inside leg across their near hip from Open Guard, hooks around with the outside leg and then moves your grip to the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inside Ashi Entry in BJJ. Systematic leg entanglement entry
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi Entry",
-  "description": "Master Inside Ashi Entry in BJJ. Systematic leg entanglement entry from open guard with setup, timing, and control mechanics for heel hook systems.",
+  "description": "Inside Ashi Entry threads your inside leg across their near hip from Open Guard, hooks around with the outside leg and then moves your grip to the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

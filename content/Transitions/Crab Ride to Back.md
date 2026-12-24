@@ -4,7 +4,7 @@
 
 ---
 title: "Crab Ride to Back | BJJ Technique | BJJ Graph"
-description: "Master the Crab Ride to Back transition in BJJ. Complete guide to executing the back take from crab ride with hook insertion, seat belt grip, and consolidation."
+description: "Crab Ride to Back builds on a single hook. Get a seat belt, keep their near arm from posting, insert the other hook and roll or slide in behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Crab Ride to Back transition in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crab Ride to Back",
-  "description": "Master the Crab Ride to Back transition in BJJ. Complete guide to executing the back take from crab ride with hook insertion, seat belt grip, and consolidation.",
+  "description": "Crab Ride to Back builds on a single hook. Get a seat belt, keep their near arm from posting, insert the other hook and roll or slide in behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

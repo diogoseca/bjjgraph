@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Cross Collar Choke in BJJ. Complete guide covering gi grips, proper hand placement, finishing mechanics, and defense strategies for all levels."
+description: "The Cross Collar Choke crosses your two grips on their lapels and turns the forearms into the neck. It works from guard, Mount, Side Control and behind."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cross Collar Choke in BJJ. Complete guide covering gi g
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Cross Collar Choke",
-  "description": "Master the Cross Collar Choke in BJJ. Complete guide covering gi grips, proper hand placement, finishing mechanics, and defense strategies for all levels.",
+  "description": "The Cross Collar Choke crosses your two grips on their lapels and turns the forearms into the neck. It works from guard, Mount, Side Control and behind.",
   "alternateName": ["Cross Choke", "Juji Jime", "X-Choke"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

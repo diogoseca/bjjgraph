@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock from X-Guard | BJJ Submission | BJJ Graph"
-description: "Master the ankle lock from X-Guard in BJJ. Complete guide to setup, grip mechanics, finishing details, and defense for this versatile leg lock submission."
+description: "The Ankle Lock from X-Guard is a bottom attack on a standing foot. Wrap the ankle in a figure four, move your legs to Ashi Garami and extend your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the ankle lock from X-Guard in BJJ. Complete guide to setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock from X-Guard",
-  "description": "Master the ankle lock from X-Guard in BJJ. Complete guide to setup, grip mechanics, finishing details, and defense for this versatile leg lock submission.",
+  "description": "The Ankle Lock from X-Guard is a bottom attack on a standing foot. Wrap the ankle in a figure four, move your legs to Ashi Garami and extend your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

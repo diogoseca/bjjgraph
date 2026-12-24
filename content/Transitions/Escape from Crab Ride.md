@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Crab Ride | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Crab Ride in BJJ. Learn systematic techniques to strip hooks, recover guard, and prevent back takes from this critical defensive position."
+description: "The Escape from Crab Ride works from turtle: drive your hips away from their hook, peel it off with your hand and stop the second one from going in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Crab Ride in BJJ. Learn systematic techniqu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Crab Ride",
-  "description": "Master the Escape from Crab Ride in BJJ. Learn systematic techniques to strip hooks, recover guard, and prevent back takes from this critical defensive position.",
+  "description": "The Escape from Crab Ride works from turtle: drive your hips away from their hook, peel it off with your hand and stop the second one from going in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

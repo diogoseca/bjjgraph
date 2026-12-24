@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Double Jump | BJJ Technique | BJJ Graph"
-description: "Master Escape Double Jump in BJJ. Safely retreat from a failed double jump entry to half guard with systematic leg extraction and frame recovery techniques."
+description: "Escape Double Jump backs out of a stalled entry. You frame first, pull your inside leg out, set a knee shield and settle back into a half guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Escape Double Jump in BJJ. Safely retreat from a failed dou
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Double Jump",
-  "description": "Master Escape Double Jump in BJJ. Safely retreat from a failed double jump entry to half guard with systematic leg extraction and frame recovery techniques.",
+  "description": "Escape Double Jump backs out of a stalled entry. You frame first, pull your inside leg out, set a knee shield and settle back into a half guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

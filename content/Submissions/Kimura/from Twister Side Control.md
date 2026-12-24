@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Twister Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Twister Side Control. Complete guide to setup, figure-four grip mechanics, finishing details, and defense strategies."
+description: "The Kimura from Twister Side Control grips the near arm in a figure-four while your leg entanglement stops the roll-through that would free the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Twister Side Control. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Twister Side Control",
-  "description": "Master the Kimura shoulder lock from Twister Side Control. Complete guide to setup, figure-four grip mechanics, finishing details, and defense strategies.",
+  "description": "The Kimura from Twister Side Control grips the near arm in a figure-four while your leg entanglement stops the roll-through that would free the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

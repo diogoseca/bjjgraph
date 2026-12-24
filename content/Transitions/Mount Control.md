@@ -4,7 +4,7 @@
 
 ---
 title: "Mount Control | BJJ Technique | BJJ Graph"
-description: "Master mount control in BJJ. Maintain dominant position against escapes using base adjustments, pressure distribution, and frame elimination techniques."
+description: "Mount Control is the work of holding Mount as they try to escape. Post a hand against bridges, block shrimps with your knee, swim past frames and recenter."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master mount control in BJJ. Maintain dominant position against es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount Control",
-  "description": "Master mount control in BJJ. Maintain dominant position against escapes using base adjustments, pressure distribution, and frame elimination techniques.",
+  "description": "Mount Control is the work of holding Mount as they try to escape. Post a hand against bridges, block shrimps with your knee, swim past frames and recenter.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle | BJJ Technique | BJJ Graph"
-description: "Master Mounted Triangle from Modified Mount. Step-by-step entry from mount to triangle control with arm isolation, angle cutting, and finishing mechanics."
+description: "The Mounted Triangle starts in Modified Mount. You isolate one arm, angle your hips toward it, swing your posted leg over their head and lock a figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mounted Triangle from Modified Mount. Step-by-step entry fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle",
-  "description": "Master Mounted Triangle from Modified Mount. Step-by-step entry from mount to triangle control with arm isolation, angle cutting, and finishing mechanics.",
+  "description": "The Mounted Triangle starts in Modified Mount. You isolate one arm, angle your hips toward it, swing your posted leg over their head and lock a figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

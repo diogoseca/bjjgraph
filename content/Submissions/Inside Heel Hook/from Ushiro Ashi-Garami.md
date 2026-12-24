@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Ushiro Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the inside heel hook from ushiro ashi-garami with detailed finishing mechanics, grip adjustments, and safety protocols for this advanced leg lock."
+description: "The Inside Heel Hook from Ushiro Ashi-Garami catches someone spinning out of a leg entanglement. Follow them, pinch above the knee and cup the turned heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the inside heel hook from ushiro ashi-garami with detailed 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Ushiro Ashi-Garami",
-  "description": "Master the inside heel hook from ushiro ashi-garami with detailed finishing mechanics, grip adjustments, and safety protocols for this advanced leg lock.",
+  "description": "The Inside Heel Hook from Ushiro Ashi-Garami catches someone spinning out of a leg entanglement. Follow them, pinch above the knee and cup the turned heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

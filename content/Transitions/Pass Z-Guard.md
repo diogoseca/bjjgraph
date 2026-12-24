@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Z-Guard | BJJ Technique | BJJ Graph"
-description: "Master passing the Z-Guard in BJJ. Complete guide to collapsing the knee shield, winning the underhook battle, and completing the pass to side control."
+description: "Pass Z-Guard attacks their raised knee shield from an angle. Win the underhook or crossface, press the shield down, clear the legs and take Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing the Z-Guard in BJJ. Complete guide to collapsing th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Z-Guard",
-  "description": "Master passing the Z-Guard in BJJ. Complete guide to collapsing the knee shield, winning the underhook battle, and completing the pass to side control.",
+  "description": "Pass Z-Guard attacks their raised knee shield from an angle. Win the underhook or crossface, press the shield down, clear the legs and take Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

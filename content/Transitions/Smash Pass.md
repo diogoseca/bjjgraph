@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass | BJJ Technique | BJJ Graph"
-description: "Master the Smash Pass in BJJ. Complete guide covering pressure passing mechanics from Half Guard Top to Side Control with attacker and defender strategies."
+description: "The Smash Pass flattens them in Half Guard with a crossface and heavy shoulder, controls their inside leg and frees your trapped one into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Smash Pass in BJJ. Complete guide covering pressure pas
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass",
-  "description": "Master the Smash Pass in BJJ. Complete guide covering pressure passing mechanics from Half Guard Top to Side Control with attacker and defender strategies.",
+  "description": "The Smash Pass flattens them in Half Guard with a crossface and heavy shoulder, controls their inside leg and frees your trapped one into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

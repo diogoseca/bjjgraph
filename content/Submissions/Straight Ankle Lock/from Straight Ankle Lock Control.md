@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock from Straight Ankle Lock Control | BJJ Submission | BJJ Graph"
-description: "Complete guide to the straight ankle lock finish from ankle lock control. Breaking mechanics, grip placement, defensive counters, and safety protocols."
+description: "The Straight Ankle Lock from Straight Ankle Lock Control sets your wrist bone on the Achilles. Clamp the foot to your chest, then bridge your hips and arch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Complete guide to the straight ankle lock finish from ankle lock c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock from Straight Ankle Lock Control",
-  "description": "Complete guide to the straight ankle lock finish from ankle lock control. Breaking mechanics, grip placement, defensive counters, and safety protocols.",
+  "description": "The Straight Ankle Lock from Straight Ankle Lock Control sets your wrist bone on the Achilles. Clamp the foot to your chest, then bridge your hips and arch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

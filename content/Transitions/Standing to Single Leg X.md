@@ -4,7 +4,7 @@
 
 ---
 title: "Standing to Single Leg X | BJJ Technique | BJJ Graph"
-description: "Learn Standing to Single Leg X transition in BJJ. Step-by-step entry from standing to leg entanglement with sweeps and leg lock setups for all skill levels."
+description: "Standing to Single Leg X drops your hips under their lead leg as they step, hooks behind it and puts your other foot on the hip to sweep from below."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Standing to Single Leg X transition in BJJ. Step-by-step ent
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing to Single Leg X",
-  "description": "Learn Standing to Single Leg X transition in BJJ. Step-by-step entry from standing to leg entanglement with sweeps and leg lock setups for all skill levels.",
+  "description": "Standing to Single Leg X drops your hips under their lead leg as they step, hooks behind it and puts your other foot on the hip to sweep from below.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

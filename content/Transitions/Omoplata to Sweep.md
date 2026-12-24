@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata to Sweep | BJJ Technique | BJJ Graph"
-description: "Learn the Omoplata to Sweep transition in BJJ. Step-by-step execution from Omoplata Control to Mount with defensive counters and training drills."
+description: "Omoplata to Sweep waits for them to roll forward or post their free hand. Control that arm, drive your hips up and follow them over to finish in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Omoplata to Sweep transition in BJJ. Step-by-step execut
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata to Sweep",
-  "description": "Learn the Omoplata to Sweep transition in BJJ. Step-by-step execution from Omoplata Control to Mount with defensive counters and training drills.",
+  "description": "Omoplata to Sweep waits for them to roll forward or post their free hand. Control that arm, drive your hips up and follow them over to finish in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

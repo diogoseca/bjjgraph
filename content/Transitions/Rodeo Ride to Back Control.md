@@ -4,7 +4,7 @@
 
 ---
 title: "Rodeo Ride to Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Rodeo Ride to Back Control transition in BJJ. Learn hook insertion, seat belt mechanics, and systematic back take techniques from turtle top."
+description: "Rodeo Ride to Back Control moves you from a sideways ride to chest on back. Trap the near arm, slide one hook in, lock the seat belt and then add the second."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rodeo Ride to Back Control transition in BJJ. Learn hoo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rodeo Ride to Back Control",
-  "description": "Master the Rodeo Ride to Back Control transition in BJJ. Learn hook insertion, seat belt mechanics, and systematic back take techniques from turtle top.",
+  "description": "Rodeo Ride to Back Control moves you from a sideways ride to chest on back. Trap the near arm, slide one hook in, lock the seat belt and then add the second.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

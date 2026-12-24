@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Flattened Half | BJJ Technique | BJJ Graph"
-description: "Master the knee slide from flattened half guard in BJJ. Step-by-step passing mechanics, crossface pressure, and hip movement for completing the guard pass."
+description: "Knee Slide from Flattened Half starts with them already flat. Move your hips aside first, then angle the trapped knee over the thigh and stay chest down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee slide from flattened half guard in BJJ. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Flattened Half",
-  "description": "Master the knee slide from flattened half guard in BJJ. Step-by-step passing mechanics, crossface pressure, and hip movement for completing the guard pass.",
+  "description": "Knee Slide from Flattened Half starts with them already flat. Move your hips aside first, then angle the trapped knee over the thigh and stay chest down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

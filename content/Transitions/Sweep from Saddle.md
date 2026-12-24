@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Saddle | BJJ Technique | BJJ Graph"
-description: "Master the sweep from saddle bottom in BJJ. Use leg entanglement leverage, precise timing, and explosive bridges to reverse position into side control."
+description: "The Sweep from Saddle uses the tangled legs as a lever. Hide your heel, frame on their hip and shoulder, then bridge off your free foot and roll them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the sweep from saddle bottom in BJJ. Use leg entanglement l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Saddle",
-  "description": "Master the sweep from saddle bottom in BJJ. Use leg entanglement leverage, precise timing, and explosive bridges to reverse position into side control.",
+  "description": "The Sweep from Saddle uses the tangled legs as a lever. Hide your heel, frame on their hip and shoulder, then bridge off your free foot and roll them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

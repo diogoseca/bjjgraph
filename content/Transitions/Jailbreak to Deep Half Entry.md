@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak to Deep Half Entry | BJJ Technique | BJJ Graph"
-description: "Master the Jailbreak to Deep Half Entry in BJJ. Transition from compromised half guard to powerful sweeping position using underhook redirection."
+description: "Jailbreak to Deep Half Entry reads a wide base that stalls your roll. Keep the underhook, drop your hips, dive beneath them and hug the far leg tight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Jailbreak to Deep Half Entry in BJJ. Transition from co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak to Deep Half Entry",
-  "description": "Master the Jailbreak to Deep Half Entry in BJJ. Transition from compromised half guard to powerful sweeping position using underhook redirection.",
+  "description": "Jailbreak to Deep Half Entry reads a wide base that stalls your roll. Keep the underhook, drop your hips, dive beneath them and hug the far leg tight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Vaporizer | BJJ Technique | BJJ Graph"
-description: "Master escaping the Vaporizer in BJJ. Complete guide to clearing lockdown control, neutralizing whip-up pressure, and recovering dominant top position."
+description: "The Escape from Vaporizer is for the top player: sprawl your free leg, whizzer their underhook and circle your trapped knee out of the lockdown."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master escaping the Vaporizer in BJJ. Complete guide to clearing l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Vaporizer",
-  "description": "Master escaping the Vaporizer in BJJ. Complete guide to clearing lockdown control, neutralizing whip-up pressure, and recovering dominant top position.",
+  "description": "The Escape from Vaporizer is for the top player: sprawl your free leg, whizzer their underhook and circle your trapped knee out of the lockdown.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Shin-to-Shin Sweep in BJJ. Learn to convert shin connection into a powerful off-balancing sweep to mount with detailed execution steps."
+description: "The Shin-to-Shin Sweep combines your upper body pull with a rising shin and hip drive, toppling them backward so you can follow straight into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Shin-to-Shin Sweep in BJJ. Learn to convert shin connec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin Sweep",
-  "description": "Master the Shin-to-Shin Sweep in BJJ. Learn to convert shin connection into a powerful off-balancing sweep to mount with detailed execution steps.",
+  "description": "The Shin-to-Shin Sweep combines your upper body pull with a rising shin and hip drive, toppling them backward so you can follow straight into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Complete guide covering rotation mechanics, arm isolation, pressure maintenance, and defensive counters."
+description: "Kesa Gatame to Ushiro Kesa Gatame turns you around to face their legs. Keep your chest down as the pivot and trap their far arm under your own armpit."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Comp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Ushiro Kesa Gatame",
-  "description": "Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Complete guide covering rotation mechanics, arm isolation, pressure maintenance, and defensive counters.",
+  "description": "Kesa Gatame to Ushiro Kesa Gatame turns you around to face their legs. Keep your chest down as the pivot and trap their far arm under your own armpit.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

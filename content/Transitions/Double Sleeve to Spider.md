@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve to Spider | BJJ Technique | BJJ Graph"
-description: "Master the Double Sleeve to Spider Guard transition in BJJ. Learn grip transfer, bicep hook placement, and systematic foot positioning for effective guard control."
+description: "Double Sleeve to Spider moves your feet from their hips to their biceps, one at a time. Your sleeve pulls draw their arms out to meet each new hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Sleeve to Spider Guard transition in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve to Spider",
-  "description": "Master the Double Sleeve to Spider Guard transition in BJJ. Learn grip transfer, bicep hook placement, and systematic foot positioning for effective guard control.",
+  "description": "Double Sleeve to Spider moves your feet from their hips to their biceps, one at a time. Your sleeve pulls draw their arms out to meet each new hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

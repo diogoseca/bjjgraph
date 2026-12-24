@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Kuzure Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from Kuzure Kesa Gatame in BJJ. Complete guide to timing, hip mechanics, and guard recovery from this oppressive chest-pressure pin."
+description: "Bridge Escape from Kuzure Kesa Gatame waits for their weight to shift. Bridge at an angle toward their head, turn in and wedge a knee to reach Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from Kuzure Kesa Gatame in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Kuzure Kesa Gatame",
-  "description": "Master the bridge escape from Kuzure Kesa Gatame in BJJ. Complete guide to timing, hip mechanics, and guard recovery from this oppressive chest-pressure pin.",
+  "description": "Bridge Escape from Kuzure Kesa Gatame waits for their weight to shift. Bridge at an angle toward their head, turn in and wedge a knee to reach Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

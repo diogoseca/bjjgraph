@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from Honey Hole position. Learn grip transitions, rotational finishing mechanics, safety protocols, and defense strategies."
+description: "The Outside Heel Hook from Honey Hole is the answer to a defended Inside Heel Hook. Show the inside grip, read the knee turn and switch to the outer side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from Honey Hole position. Learn grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Honey Hole",
-  "description": "Master the outside heel hook from Honey Hole position. Learn grip transitions, rotational finishing mechanics, safety protocols, and defense strategies.",
+  "description": "The Outside Heel Hook from Honey Hole is the answer to a defended Inside Heel Hook. Show the inside grip, read the knee turn and switch to the outer side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

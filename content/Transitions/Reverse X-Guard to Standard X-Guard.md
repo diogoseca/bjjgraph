@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard to Standard X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Reverse X-Guard to Standard X-Guard transition in BJJ. Step-by-step hook reconfiguration for improved sweep angles and continuous threat cycling."
+description: "Reverse X-Guard to Standard X-Guard moves your hooks from same side to opposite side when attacks stall. Hold the sleeve, lift your hips and rotate them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse X-Guard to Standard X-Guard transition in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard to Standard X-Guard",
-  "description": "Master the Reverse X-Guard to Standard X-Guard transition in BJJ. Step-by-step hook reconfiguration for improved sweep angles and continuous threat cycling.",
+  "description": "Reverse X-Guard to Standard X-Guard moves your hooks from same side to opposite side when attacks stall. Hold the sleeve, lift your hips and rotate them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from New York Control | BJJ Technique | BJJ Graph"
-description: "Master the guard pass from New York Control. Step-by-step system for escaping rubber guard overhook, extracting posture, and completing the pass to side control."
+description: "Guard Pass from New York Control rotates your shoulder to pull the trapped arm free, then pushes their leg off your shoulder and closes chest to chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the guard pass from New York Control. Step-by-step system f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from New York Control",
-  "description": "Master the guard pass from New York Control. Step-by-step system for escaping rubber guard overhook, extracting posture, and completing the pass to side control.",
+  "description": "Guard Pass from New York Control rotates your shoulder to pull the trapped arm free, then pushes their leg off your shoulder and closes chest to chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

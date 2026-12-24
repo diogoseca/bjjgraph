@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard Entry | BJJ Technique | BJJ Graph"
-description: "Learn Worm Guard Entry in BJJ. Step-by-step lapel threading from Lapel Guard to Worm Guard with sweeps and back takes. Essential gi guard transition."
+description: "For the Worm Guard Entry, pull out their lapel, hip escape, feed it under their lead thigh, catch it around your shin and take up all the slack."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Worm Guard Entry in BJJ. Step-by-step lapel threading from L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard Entry",
-  "description": "Learn Worm Guard Entry in BJJ. Step-by-step lapel threading from Lapel Guard to Worm Guard with sweeps and back takes. Essential gi guard transition.",
+  "description": "For the Worm Guard Entry, pull out their lapel, hip escape, feed it under their lead thigh, catch it around your shin and take up all the slack.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

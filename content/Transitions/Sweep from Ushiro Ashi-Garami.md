@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Ushiro Ashi-Garami | BJJ Technique | BJJ Graph"
-description: "Master the sweep from Ushiro Ashi-Garami bottom position. Expert guide to reversing leg entanglements using timing and hip mechanics to achieve mount."
+description: "The Sweep from Ushiro Ashi-Garami catches a top player leaning forward to finish a heel hook. Control their posting hand, drive your hips and end in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the sweep from Ushiro Ashi-Garami bottom position. Expert g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Ushiro Ashi-Garami",
-  "description": "Master the sweep from Ushiro Ashi-Garami bottom position. Expert guide to reversing leg entanglements using timing and hip mechanics to achieve mount.",
+  "description": "The Sweep from Ushiro Ashi-Garami catches a top player leaning forward to finish a heel hook. Control their posting hand, drive your hips and end in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

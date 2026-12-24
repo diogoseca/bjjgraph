@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Backstep Pass | BJJ Technique | BJJ Graph"
-description: "Master the Lasso Guard Backstep Pass in BJJ. Learn rotational passing mechanics, grip management, and timing to defeat lasso guard control effectively."
+description: "The Lasso Guard Backstep Pass loosens their sleeve grip, then steps your free leg behind you. Turning away from the lasso slides your trapped arm out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lasso Guard Backstep Pass in BJJ. Learn rotational pass
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Backstep Pass",
-  "description": "Master the Lasso Guard Backstep Pass in BJJ. Learn rotational passing mechanics, grip management, and timing to defeat lasso guard control effectively.",
+  "description": "The Lasso Guard Backstep Pass loosens their sleeve grip, then steps your free leg behind you. Turning away from the lasso slides your trapped arm out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

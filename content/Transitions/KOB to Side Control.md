@@ -4,7 +4,7 @@
 
 ---
 title: "KOB to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the KOB to Side Control transition in BJJ. Learn to consolidate from knee on belly into stable side control while denying guard recovery attempts."
+description: "KOB to Side Control gives up the mobile knee pin for a steadier hold. Block the far hip, slide your knee to the mat and lower your chest with a crossface."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the KOB to Side Control transition in BJJ. Learn to consoli
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "KOB to Side Control",
-  "description": "Master the KOB to Side Control transition in BJJ. Learn to consolidate from knee on belly into stable side control while denying guard recovery attempts.",
+  "description": "KOB to Side Control gives up the mobile knee pin for a steadier hold. Block the far hip, slide your knee to the mat and lower your chest with a crossface.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

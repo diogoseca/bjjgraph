@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock from Saddle | BJJ Submission | BJJ Graph"
-description: "Learn the Estima Lock from Saddle position with expert finishing mechanics, grip details, safety protocols, and defensive strategies for BJJ practitioners."
+description: "From Saddle, the Estima Lock catches a foot flexed to escape your heel hook threat. Seal it in your armpit, elbow to ribs, and extend your back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Estima Lock from Saddle position with expert finishing m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock from Saddle",
-  "description": "Learn the Estima Lock from Saddle position with expert finishing mechanics, grip details, safety protocols, and defensive strategies for BJJ practitioners.",
+  "description": "From Saddle, the Estima Lock catches a foot flexed to escape your heel hook threat. Seal it in your armpit, elbow to ribs, and extend your back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

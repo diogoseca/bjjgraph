@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve to Spider Guard | BJJ Technique | BJJ Graph"
-description: "Master the Double Sleeve to Spider Guard transition in BJJ. Complete guide to grip mechanics, bicep hook placement, and timing for this essential guard evolution."
+description: "With Double Sleeve to Spider Guard, you yank both cuffs until their arms stretch, then lift one foot to a bicep while the other still frames their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Sleeve to Spider Guard transition in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve to Spider Guard",
-  "description": "Master the Double Sleeve to Spider Guard transition in BJJ. Complete guide to grip mechanics, bicep hook placement, and timing for this essential guard evolution.",
+  "description": "With Double Sleeve to Spider Guard, you yank both cuffs until their arms stretch, then lift one foot to a bicep while the other still frames their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

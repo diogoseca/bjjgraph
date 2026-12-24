@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from Kesa Gatame in BJJ. Complete guide covering figure-four mechanics, finishing details, and defensive strategies."
+description: "Kesa Gatame already traps their near arm, which the Americana uses. Pin the wrist, free your head arm for the figure four and slide the wrist in an arc."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from Kesa Gatame in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Kesa Gatame",
-  "description": "Master the Americana shoulder lock from Kesa Gatame in BJJ. Complete guide covering figure-four mechanics, finishing details, and defensive strategies.",
+  "description": "Kesa Gatame already traps their near arm, which the Americana uses. Pin the wrist, free your head arm for the figure four and slide the wrist in an arc.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

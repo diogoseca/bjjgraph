@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Escape from Cross Body Ride | BJJ Technique | BJJ Graph"
-description: "Master the Roll Escape from Cross Body Ride in BJJ. Complete guide to recovering half guard through explosive rolling mechanics from turtle bottom position."
+description: "The Roll Escape from Cross Body Ride rolls into the rider's weight to throw it off. Tuck your chin, load your knee, commit fully and clamp Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll Escape from Cross Body Ride in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Escape from Cross Body Ride",
-  "description": "Master the Roll Escape from Cross Body Ride in BJJ. Complete guide to recovering half guard through explosive rolling mechanics from turtle bottom position.",
+  "description": "The Roll Escape from Cross Body Ride rolls into the rider\u0027s weight to throw it off. Tuck your chin, load your knee, commit fully and clamp Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

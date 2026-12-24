@@ -4,7 +4,7 @@
 
 ---
 title: "Sumi Gaeshi | BJJ Technique | BJJ Graph"
-description: "Master Sumi Gaeshi sacrifice throw in BJJ. Learn proper entry, execution, and sweep mechanics from standing or seated guard with complete attacker and defender guides."
+description: "Sumi Gaeshi is a sacrifice throw from Judo. Grip, step offline, bring your lifting leg to their inner thigh, drop to your back and roll them over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Sumi Gaeshi sacrifice throw in BJJ. Learn proper entry, exe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sumi Gaeshi",
-  "description": "Master Sumi Gaeshi sacrifice throw in BJJ. Learn proper entry, execution, and sweep mechanics from standing or seated guard with complete attacker and defender guides.",
+  "description": "Sumi Gaeshi is a sacrifice throw from Judo. Grip, step offline, bring your lifting leg to their inner thigh, drop to your back and roll them over into Mount.",
   "alternateName": ["Corner Throw", "Corner Reversal"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

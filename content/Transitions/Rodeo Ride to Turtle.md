@@ -4,7 +4,7 @@
 
 ---
 title: "Rodeo Ride to Turtle | BJJ Technique | BJJ Graph"
-description: "Master the Rodeo Ride to Turtle transition in BJJ. Learn to convert dynamic ride control into stable turtle top for systematic back attacks and submissions."
+description: "Rodeo Ride to Turtle gives up sharp attack angles for a steadier base. Anchor one grip, walk your hips in behind them and switch to a seatbelt or harness."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rodeo Ride to Turtle transition in BJJ. Learn to conver
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rodeo Ride to Turtle",
-  "description": "Master the Rodeo Ride to Turtle transition in BJJ. Learn to convert dynamic ride control into stable turtle top for systematic back attacks and submissions.",
+  "description": "Rodeo Ride to Turtle gives up sharp attack angles for a steadier base. Anchor one grip, walk your hips in behind them and switch to a seatbelt or harness.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

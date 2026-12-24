@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fighting from Back | BJJ Technique | BJJ Graph"
-description: "Master hand fighting defense from back control in BJJ. Two-on-one grip breaking, chin protection, and systematic choke prevention techniques."
+description: "Hand Fighting from Back protects you when they have your back. Tuck your chin, take the choking arm in both hands, drag it across and hip escape."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master hand fighting defense from back control in BJJ. Two-on-one 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fighting from Back",
-  "description": "Master hand fighting defense from back control in BJJ. Two-on-one grip breaking, chin protection, and systematic choke prevention techniques.",
+  "description": "Hand Fighting from Back protects you when they have your back. Tuck your chin, take the choking arm in both hands, drag it across and hip escape.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Mounted Crucifix | BJJ Submission | BJJ Graph"
-description: "Learn to finish and defend the rear naked choke from mounted crucifix. Expert guide covering grip mechanics, choking arm placement, and escape methods."
+description: "The Rear Naked Choke from Mounted Crucifix is done from mount. Your legs hold their arms, one hand steers the head and the other arm slides under the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to finish and defend the rear naked choke from mounted cruci
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Mounted Crucifix",
-  "description": "Learn to finish and defend the rear naked choke from mounted crucifix. Expert guide covering grip mechanics, choking arm placement, and escape methods.",
+  "description": "The Rear Naked Choke from Mounted Crucifix is done from mount. Your legs hold their arms, one hand steers the head and the other arm slides under the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

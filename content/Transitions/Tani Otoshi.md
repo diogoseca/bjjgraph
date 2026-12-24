@@ -4,7 +4,7 @@
 
 ---
 title: "Tani Otoshi | BJJ Technique | BJJ Graph"
-description: "Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice throw execution from standing to side control with setup, timing, and defensive strategies."
+description: "Tani Otoshi, or Valley Drop, steps to the side, drops you to a seat and blocks their leg with yours. Pull them back over it and come up in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tani Otoshi",
-  "description": "Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice throw execution from standing to side control with setup, timing, and defensive strategies.",
+  "description": "Tani Otoshi, or Valley Drop, steps to the side, drops you to a seat and blocks their leg with yours. Pull them back over it and come up in Side Control.",
   "alternateName": ["Valley Drop"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

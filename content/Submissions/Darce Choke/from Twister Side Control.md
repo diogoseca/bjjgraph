@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Twister Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Darce Choke from Twister Side Control with detailed finishing mechanics, defensive counters, and safety protocols for serious BJJ practitioners."
+description: "The Darce Choke from Twister Side Control threads an arm through the far armpit and across the neck, then locks a figure-four. Your legs hold their hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Darce Choke from Twister Side Control with detailed fin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Twister Side Control",
-  "description": "Master the Darce Choke from Twister Side Control with detailed finishing mechanics, defensive counters, and safety protocols for serious BJJ practitioners.",
+  "description": "The Darce Choke from Twister Side Control threads an arm through the far armpit and across the neck, then locks a figure-four. Your legs hold their hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

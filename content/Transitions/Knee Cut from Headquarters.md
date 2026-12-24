@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Cut from Headquarters | BJJ Technique | BJJ Graph"
-description: "Master the Knee Cut from Headquarters in BJJ. A high-percentage guard pass combining knee pressure and crossface control to slice through into side control."
+description: "The Knee Cut from Headquarters starts with a leg already trapped. Take the upper body, read their hips and drop yours as the knee crosses the thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Cut from Headquarters in BJJ. A high-percentage gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Cut from Headquarters",
-  "description": "Master the Knee Cut from Headquarters in BJJ. A high-percentage guard pass combining knee pressure and crossface control to slice through into side control.",
+  "description": "The Knee Cut from Headquarters starts with a leg already trapped. Take the upper body, read their hips and drop yours as the knee crosses the thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

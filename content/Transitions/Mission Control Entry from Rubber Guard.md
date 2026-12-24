@@ -4,7 +4,7 @@
 
 ---
 title: "Mission Control Entry from Rubber Guard | BJJ Technique | BJJ Graph"
-description: "Master Mission Control entry from Rubber Guard in BJJ. Learn grip transitions, hip elevation mechanics, and timing to secure this dominant 10th Planet position."
+description: "Mission Control Entry from Rubber Guard breaks posture, then threads your arm under your own raised shin and locks it against their trapped shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mission Control entry from Rubber Guard in BJJ. Learn grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mission Control Entry from Rubber Guard",
-  "description": "Master Mission Control entry from Rubber Guard in BJJ. Learn grip transitions, hip elevation mechanics, and timing to secure this dominant 10th Planet position.",
+  "description": "Mission Control Entry from Rubber Guard breaks posture, then threads your arm under your own raised shin and locks it against their trapped shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

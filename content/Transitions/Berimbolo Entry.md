@@ -4,7 +4,7 @@
 
 ---
 title: "Berimbolo Entry | BJJ Technique | BJJ Graph"
-description: "Master the Berimbolo Entry in BJJ. Dynamic inversion technique from De La Riva Guard to Back Control with systematic execution steps and defense strategies."
+description: "The Berimbolo Entry inverts from De La Riva Guard. You spin underneath them, driven by the De La Riva hook and a far hip grip, and come out on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Berimbolo Entry in BJJ. Dynamic inversion technique fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Berimbolo Entry",
-  "description": "Master the Berimbolo Entry in BJJ. Dynamic inversion technique from De La Riva Guard to Back Control with systematic execution steps and defense strategies.",
+  "description": "The Berimbolo Entry inverts from De La Riva Guard. You spin underneath them, driven by the De La Riva hook and a far hip grip, and come out on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

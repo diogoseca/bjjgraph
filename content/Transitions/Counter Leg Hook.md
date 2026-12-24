@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Leg Hook | BJJ Technique | BJJ Graph"
-description: "Master the Counter Leg Hook in BJJ. Defensive counter from leg hook bottom using explosive hip movement and frames to escape to turtle or recover guard."
+description: "The Counter Leg Hook strips their hook before the pass is complete. Keep a frame on their upper body, hip escape and go to Turtle or recover Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Counter Leg Hook in BJJ. Defensive counter from leg hoo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Leg Hook",
-  "description": "Master the Counter Leg Hook in BJJ. Defensive counter from leg hook bottom using explosive hip movement and frames to escape to turtle or recover guard.",
+  "description": "The Counter Leg Hook strips their hook before the pass is complete. Keep a frame on their upper body, hip escape and go to Turtle or recover Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

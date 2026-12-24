@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Ushiro Ashi | BJJ Submission | BJJ Graph"
-description: "Master the Heel Hook from Ushiro Ashi-Garami. Complete guide covering reversed leg entanglement finishing mechanics, grip adjustments, safety, and defense."
+description: "The Heel Hook from Ushiro Ashi is finished with their hips inverted. Keep their free leg away, seat your wrist behind the Achilles and turn your upper body."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Heel Hook from Ushiro Ashi-Garami. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Ushiro Ashi",
-  "description": "Master the Heel Hook from Ushiro Ashi-Garami. Complete guide covering reversed leg entanglement finishing mechanics, grip adjustments, safety, and defense.",
+  "description": "The Heel Hook from Ushiro Ashi is finished with their hips inverted. Keep their free leg away, seat your wrist behind the Achilles and turn your upper body.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

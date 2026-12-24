@@ -4,7 +4,7 @@
 
 ---
 title: "Back Step Pass | BJJ Technique | BJJ Graph"
-description: "Master the Back Step Pass in BJJ. Escape leg entanglements from Inverted Guard to Side Control with systematic extraction and pressure mechanics."
+description: "The Back Step Pass takes your threatened leg out of Inverted Guard hooks. Shift onto the other leg, step back and away, then drive in with a crossface."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Step Pass in BJJ. Escape leg entanglements from In
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Step Pass",
-  "description": "Master the Back Step Pass in BJJ. Escape leg entanglements from Inverted Guard to Side Control with systematic extraction and pressure mechanics.",
+  "description": "The Back Step Pass takes your threatened leg out of Inverted Guard hooks. Shift onto the other leg, step back and away, then drive in with a crossface.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

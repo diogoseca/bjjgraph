@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold to Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Master Toe Hold to Ashi Garami in BJJ. Complete guide to transitioning from toe hold control into inside ashi-garami for expanded leg lock attack chains."
+description: "Toe Hold to Ashi Garami lets go of a defended toe hold and moves into Inside Ashi-Garami. Clamp with your legs, hook behind the knee and grip the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Toe Hold to Ashi Garami in BJJ. Complete guide to transitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold to Ashi Garami",
-  "description": "Master Toe Hold to Ashi Garami in BJJ. Complete guide to transitioning from toe hold control into inside ashi-garami for expanded leg lock attack chains.",
+  "description": "Toe Hold to Ashi Garami lets go of a defended toe hold and moves into Inside Ashi-Garami. Clamp with your legs, hook behind the knee and grip the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

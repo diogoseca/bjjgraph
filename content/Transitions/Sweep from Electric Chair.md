@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Electric Chair | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Electric Chair in BJJ. Complete lockdown sweep guide covering setup, execution mechanics, and defensive counters for all levels."
+description: "In the Sweep from Electric Chair you hold the lockdown, an underhook and their near ankle. Extend your hips, then drive them over and follow them on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Electric Chair in BJJ. Complete lockdown swe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Electric Chair",
-  "description": "Master the Sweep from Electric Chair in BJJ. Complete lockdown sweep guide covering setup, execution mechanics, and defensive counters for all levels.",
+  "description": "In the Sweep from Electric Chair you hold the lockdown, an underhook and their near ankle. Extend your hips, then drive them over and follow them on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

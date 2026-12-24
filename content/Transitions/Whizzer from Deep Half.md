@@ -4,7 +4,7 @@
 
 ---
 title: "Whizzer from Deep Half | BJJ Technique | BJJ Graph"
-description: "Master the Whizzer from Deep Half Guard in BJJ. Complete guide to using the overhook to neutralize sweeps, extract your trapped leg, and pass to side control."
+description: "Whizzer from Deep Half stops the sweep threat: overhook the arm under your leg, post wide, sprawl, crossface and circle the trapped leg free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Whizzer from Deep Half Guard in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Whizzer from Deep Half",
-  "description": "Master the Whizzer from Deep Half Guard in BJJ. Complete guide to using the overhook to neutralize sweeps, extract your trapped leg, and pass to side control.",
+  "description": "Whizzer from Deep Half stops the sweep threat: overhook the arm under your leg, post wide, sprawl, crossface and circle the trapped leg free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

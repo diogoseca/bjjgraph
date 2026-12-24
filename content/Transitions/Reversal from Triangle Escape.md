@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Triangle Escape | BJJ Technique | BJJ Graph"
-description: "Master the reversal from triangle escape position in BJJ. Learn stacking mechanics and lateral passing to convert triangle defense into dominant side control."
+description: "The Reversal from Triangle Escape turns stacking into a pass. Hold their far hip, circle toward your trapped arm and go past the legs when the arm comes free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the reversal from triangle escape position in BJJ. Learn st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Triangle Escape",
-  "description": "Master the reversal from triangle escape position in BJJ. Learn stacking mechanics and lateral passing to convert triangle defense into dominant side control.",
+  "description": "The Reversal from Triangle Escape turns stacking into a pass. Hold their far hip, circle toward your trapped arm and go past the legs when the arm comes free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Body Triangle | BJJ Submission | BJJ Graph"
-description: "Master the cross collar choke from body triangle in BJJ. Learn grip mechanics, finishing details, and defensive strategies for this powerful gi submission."
+description: "From Body Triangle, the Cross Collar Choke leaves both your hands free behind them. Feed one deep grip, work the second and pull your elbows back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the cross collar choke from body triangle in BJJ. Learn gri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Body Triangle",
-  "description": "Master the cross collar choke from body triangle in BJJ. Learn grip mechanics, finishing details, and defensive strategies for this powerful gi submission.",
+  "description": "From Body Triangle, the Cross Collar Choke leaves both your hands free behind them. Feed one deep grip, work the second and pull your elbows back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

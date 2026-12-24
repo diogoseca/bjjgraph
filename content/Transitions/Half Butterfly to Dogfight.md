@@ -4,7 +4,7 @@
 
 ---
 title: "Half Butterfly to Dogfight | BJJ Technique | BJJ Graph"
-description: "Master the Half Butterfly to Dogfight transition. Learn underhook mechanics, butterfly hook elevation, and timing to rise from half guard to dynamic dogfight."
+description: "Half Butterfly to Dogfight rises from the bottom. Dig a deep underhook, load the butterfly hook, turn onto your side and lift up to your inside knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Half Butterfly to Dogfight transition. Learn underhook 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Butterfly to Dogfight",
-  "description": "Master the Half Butterfly to Dogfight transition. Learn underhook mechanics, butterfly hook elevation, and timing to rise from half guard to dynamic dogfight.",
+  "description": "Half Butterfly to Dogfight rises from the bottom. Dig a deep underhook, load the butterfly hook, turn onto your side and lift up to your inside knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

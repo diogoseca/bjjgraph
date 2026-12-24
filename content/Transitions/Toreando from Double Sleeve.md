@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando from Double Sleeve | BJJ Technique | BJJ Graph"
-description: "Master the Toreando pass from Double Sleeve Guard. Step-by-step guide covering grip transitions, lateral passing mechanics, and side control finishing."
+description: "The Toreando from Double Sleeve breaks their grips on your sleeves and takes hold of the pants. Swing both legs aside and circle round to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toreando pass from Double Sleeve Guard. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando from Double Sleeve",
-  "description": "Master the Toreando pass from Double Sleeve Guard. Step-by-step guide covering grip transitions, lateral passing mechanics, and side control finishing.",
+  "description": "The Toreando from Double Sleeve breaks their grips on your sleeves and takes hold of the pants. Swing both legs aside and circle round to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Mat Return to Back Mount | BJJ Technique | BJJ Graph"
-description: "Learn Mat Return to Back Mount in BJJ. Step-by-step execution from Standing Back Control to grounded Back Control with hook establishment and control consolidation."
+description: "Mat Return to Back Mount takes your standing back control to the floor. Tighten the harness, break their base, land connected and drive your heels inside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Mat Return to Back Mount in BJJ. Step-by-step execution from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mat Return to Back Mount",
-  "description": "Learn Mat Return to Back Mount in BJJ. Step-by-step execution from Standing Back Control to grounded Back Control with hook establishment and control consolidation.",
+  "description": "Mat Return to Back Mount takes your standing back control to the floor. Tighten the harness, break their base, land connected and drive your heels inside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Collar Sleeve Guard | BJJ Technique | BJJ Graph"
-description: "Learn to establish collar sleeve guard from open guard bottom. Master grip sequencing, foot placement, and angle creation to build a powerful attacking platform."
+description: "Open Guard to Collar Sleeve Guard is a grip sequence from bottom: your feet keep distance, you take the cross collar first, then the sleeve on that side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to establish collar sleeve guard from open guard bottom. Mas
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Collar Sleeve Guard",
-  "description": "Learn to establish collar sleeve guard from open guard bottom. Master grip sequencing, foot placement, and angle creation to build a powerful attacking platform.",
+  "description": "Open Guard to Collar Sleeve Guard is a grip sequence from bottom: your feet keep distance, you take the cross collar first, then the sleeve on that side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

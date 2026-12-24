@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Strip from Worm Guard | BJJ Technique | BJJ Graph"
-description: "Master the Lapel Strip from Worm Guard in BJJ. Systematic guide to breaking lapel control, neutralizing worm guard, and transitioning to open guard passing."
+description: "The Lapel Strip from Worm Guard starts with a wide base. Trace the lapel, break their helping grips, then the main one, and pull the cloth from under your leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel Strip from Worm Guard in BJJ. Systematic guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Strip from Worm Guard",
-  "description": "Master the Lapel Strip from Worm Guard in BJJ. Systematic guide to breaking lapel control, neutralizing worm guard, and transitioning to open guard passing.",
+  "description": "The Lapel Strip from Worm Guard starts with a wide base. Trace the lapel, break their helping grips, then the main one, and pull the cloth from under your leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

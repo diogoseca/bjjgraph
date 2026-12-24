@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Break from Z-Lock | BJJ Technique | BJJ Graph"
-description: "Master the Lockdown Break from Z-Lock Half Guard. Systematic leg extraction to neutralize lockdown control and restore standard half guard passing options."
+description: "Lockdown Break from Z-Lock starts with a crossface and heavy hips. You remove their butterfly hook, straighten your leg slowly and strip the ankle hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lockdown Break from Z-Lock Half Guard. Systematic leg e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Break from Z-Lock",
-  "description": "Master the Lockdown Break from Z-Lock Half Guard. Systematic leg extraction to neutralize lockdown control and restore standard half guard passing options.",
+  "description": "Lockdown Break from Z-Lock starts with a crossface and heavy hips. You remove their butterfly hook, straighten your leg slowly and strip the ankle hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

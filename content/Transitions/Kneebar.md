@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar | BJJ Technique | BJJ Graph"
-description: "Master the Kneebar from Backside 50-50 in BJJ. Complete technique guide covering execution steps, defensive counters, and leg lock system integration for competition."
+description: "The Kneebar from Backside 50-50 traps their leg against your hips. You pin their hip, turn across the leg and arch into it to straighten the knee too far."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar from Backside 50-50 in BJJ. Complete technique 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar",
-  "description": "Master the Kneebar from Backside 50-50 in BJJ. Complete technique guide covering execution steps, defensive counters, and leg lock system integration for competition.",
+  "description": "The Kneebar from Backside 50-50 traps their leg against your hips. You pin their hip, turn across the leg and arch into it to straighten the knee too far.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

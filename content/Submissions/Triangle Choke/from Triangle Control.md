@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Triangle Control | BJJ Submission | BJJ Graph"
-description: "Master the triangle choke finish from triangle control. Learn precise angle adjustments, hip elevation, and squeeze mechanics to tap opponents consistently."
+description: "The Triangle Choke from Triangle Control finishes a lock that is already closed. Tighten it, walk your shoulders to angle off and pull their arm across."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the triangle choke finish from triangle control. Learn prec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Triangle Control",
-  "description": "Master the triangle choke finish from triangle control. Learn precise angle adjustments, hip elevation, and squeeze mechanics to tap opponents consistently.",
+  "description": "The Triangle Choke from Triangle Control finishes a lock that is already closed. Tighten it, walk your shoulders to angle off and pull their arm across.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

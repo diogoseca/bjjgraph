@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Lapel Wrap | BJJ Technique | BJJ Graph"
-description: "Master Leg Extraction from Lapel Wrap in BJJ. Systematic method to escape Ringworm Guard lapel control and restore neutral passing position."
+description: "Leg Extraction from Lapel Wrap is your way out of Ringworm Guard. Control their hand, make slack, peel the lapel off your leg and step back to a wide base."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Extraction from Lapel Wrap in BJJ. Systematic method to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Lapel Wrap",
-  "description": "Master Leg Extraction from Lapel Wrap in BJJ. Systematic method to escape Ringworm Guard lapel control and restore neutral passing position.",
+  "description": "Leg Extraction from Lapel Wrap is your way out of Ringworm Guard. Control their hand, make slack, peel the lapel off your leg and step back to a wide base.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

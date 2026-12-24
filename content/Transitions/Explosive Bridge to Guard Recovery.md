@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Bridge to Guard Recovery | BJJ Technique | BJJ Graph"
-description: "Master the Explosive Bridge to Guard Recovery from North-South bottom. Learn the bridging mechanics, timing windows, and frames to recompose closed or half guard."
+description: "The Explosive Bridge to Guard Recovery waits for their weight to shift in North-South, then drives your hips up at an angle and brings your legs in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Explosive Bridge to Guard Recovery from North-South bot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Bridge to Guard Recovery",
-  "description": "Master the Explosive Bridge to Guard Recovery from North-South bottom. Learn the bridging mechanics, timing windows, and frames to recompose closed or half guard.",
+  "description": "The Explosive Bridge to Guard Recovery waits for their weight to shift in North-South, then drives your hips up at an angle and brings your legs in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

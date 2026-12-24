@@ -4,7 +4,7 @@
 
 ---
 title: "Harness Escape to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Harness Escape to Half Guard in BJJ. Complete guide to escaping back control through systematic grip fighting, hip movement, and half guard recovery."
+description: "The Harness Escape to Half Guard holds the choking arm, clears the bottom hook and hip escapes toward the underhook side to catch their leg as you turn."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Harness Escape to Half Guard in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness Escape to Half Guard",
-  "description": "Master the Harness Escape to Half Guard in BJJ. Complete guide to escaping back control through systematic grip fighting, hip movement, and half guard recovery.",
+  "description": "The Harness Escape to Half Guard holds the choking arm, clears the bottom hook and hip escapes toward the underhook side to catch their leg as you turn.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

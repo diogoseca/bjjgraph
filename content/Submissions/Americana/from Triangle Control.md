@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Triangle Control | BJJ Submission | BJJ Graph"
-description: "Learn Americana from Triangle Control: retain the triangle entanglement while attacking the arm, recognize defensive responses, and connect the finish to other attacks."
+description: "From Triangle Control, the Americana keeps your triangle locked while you attack their bent arm from below. Secure wrist and elbow, then rotate outward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Americana from Triangle Control: retain the triangle entangl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Triangle Control",
-  "description": "Learn Americana from Triangle Control: retain the triangle entanglement while attacking the arm, recognize defensive responses, and connect the finish to other attacks.",
+  "description": "From Triangle Control, the Americana keeps your triangle locked while you attack their bent arm from below. Secure wrist and elbow, then rotate outward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

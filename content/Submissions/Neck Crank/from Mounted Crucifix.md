@@ -4,7 +4,7 @@
 
 ---
 title: "Neck Crank from Mounted Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cervical spine compression finish using arm-trapped control for high-percentage taps."
+description: "The Neck Crank from Mounted Crucifix uses your free hands while your legs hold both their arms. Cup the skull and chin, pin your elbows and bend the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cerv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Neck Crank from Mounted Crucifix",
-  "description": "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cervical spine compression finish using arm-trapped control for high-percentage taps.",
+  "description": "The Neck Crank from Mounted Crucifix uses your free hands while your legs hold both their arms. Cup the skull and chin, pin your elbows and bend the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

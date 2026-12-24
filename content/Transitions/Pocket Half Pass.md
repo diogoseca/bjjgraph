@@ -4,7 +4,7 @@
 
 ---
 title: "Pocket Half Pass | BJJ Technique | BJJ Graph"
-description: "Master the Pocket Half Pass in BJJ. Complete guide to passing from pocket half guard using underhook pressure, leg extraction, and systematic side control advancement."
+description: "The Pocket Half Pass finishes what a deep underhook and chest pressure began. Free your trapped leg with a knee slice or windshield wiper into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Pocket Half Pass in BJJ. Complete guide to passing from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pocket Half Pass",
-  "description": "Master the Pocket Half Pass in BJJ. Complete guide to passing from pocket half guard using underhook pressure, leg extraction, and systematic side control advancement.",
+  "description": "The Pocket Half Pass finishes what a deep underhook and chest pressure began. Free your trapped leg with a knee slice or windshield wiper into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

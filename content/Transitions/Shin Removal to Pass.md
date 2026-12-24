@@ -4,7 +4,7 @@
 
 ---
 title: "Shin Removal to Pass | BJJ Technique | BJJ Graph"
-description: "Master Shin Removal to Pass escape from Gogoplata Control. Systematic extraction technique to Side Control with lateral head movement and pass completion."
+description: "Shin Removal to Pass gets your head out of Gogoplata Control. You manage their hips and foot, slide your head sideways and drive on to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Shin Removal to Pass escape from Gogoplata Control. Systema
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin Removal to Pass",
-  "description": "Master Shin Removal to Pass escape from Gogoplata Control. Systematic extraction technique to Side Control with lateral head movement and pass completion.",
+  "description": "Shin Removal to Pass gets your head out of Gogoplata Control. You manage their hips and foot, slide your head sideways and drive on to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

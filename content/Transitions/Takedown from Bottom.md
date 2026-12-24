@@ -4,7 +4,7 @@
 
 ---
 title: "Takedown from Bottom | BJJ Technique | BJJ Graph"
-description: "Master takedown techniques from disadvantaged standing positions in BJJ. Complete guide covering level changes, penetration steps, and finishing details."
+description: "Takedown from Bottom is for when you are losing the grip fight on your feet. Change level, step in deep and drive through them until you land in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master takedown techniques from disadvantaged standing positions i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Takedown from Bottom",
-  "description": "Master takedown techniques from disadvantaged standing positions in BJJ. Complete guide covering level changes, penetration steps, and finishing details.",
+  "description": "Takedown from Bottom is for when you are losing the grip fight on your feet. Change level, step in deep and drive through them until you land in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

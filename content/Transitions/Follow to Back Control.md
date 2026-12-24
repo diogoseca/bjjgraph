@@ -4,7 +4,7 @@
 
 ---
 title: "Follow to Back Control | BJJ Technique | BJJ Graph"
-description: "Master Follow to Back Control from Ushiro Ashi-Garami. Learn timing, hip positioning, and hook insertion for this critical leg-to-back transition."
+description: "Follow to Back Control lets the heel go when they invert and turn away from Ushiro Ashi-Garami. Your hips chase theirs and you lock a seat belt."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Follow to Back Control from Ushiro Ashi-Garami. Learn timin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Follow to Back Control",
-  "description": "Master Follow to Back Control from Ushiro Ashi-Garami. Learn timing, hip positioning, and hook insertion for this critical leg-to-back transition.",
+  "description": "Follow to Back Control lets the heel go when they invert and turn away from Ushiro Ashi-Garami. Your hips chase theirs and you lock a seat belt.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

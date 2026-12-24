@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku Heel Hook | BJJ Technique | BJJ Graph"
-description: "Master the Inside Sankaku Heel Hook in BJJ. Comprehensive guide to grip sequences, rotational breaking mechanics, and proven defensive counter strategies."
+description: "The Inside Sankaku Heel Hook sets the pinky side of your wrist on the heel, locks a second hand to it and twists as you arch with the foot in your armpit."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Sankaku Heel Hook in BJJ. Comprehensive guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku Heel Hook",
-  "description": "Master the Inside Sankaku Heel Hook in BJJ. Comprehensive guide to grip sequences, rotational breaking mechanics, and proven defensive counter strategies.",
+  "description": "The Inside Sankaku Heel Hook sets the pinky side of your wrist on the heel, locks a second hand to it and twists as you arch with the foot in your armpit.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

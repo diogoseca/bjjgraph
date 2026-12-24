@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Quarter Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Quarter Guard in BJJ. Learn underhook-driven reversals from compromised half guard with step-by-step execution and defensive counters."
+description: "When your guard is nearly passed, the Sweep from Quarter Guard digs an underhook, hip escapes, holds their far hip and lifts them over into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Quarter Guard in BJJ. Learn underhook-driven
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Quarter Guard",
-  "description": "Master the Sweep from Quarter Guard in BJJ. Learn underhook-driven reversals from compromised half guard with step-by-step execution and defensive counters.",
+  "description": "When your guard is nearly passed, the Sweep from Quarter Guard digs an underhook, hip escapes, holds their far hip and lifts them over into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

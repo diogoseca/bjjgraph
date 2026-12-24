@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame Arm Crush | BJJ Submission Family | BJJ Graph"
-description: "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering execution, defense, and safety for this powerful compression lock from scarf hold position."
+description: "The Kesa Gatame Arm Crush needs no grip on the jacket. From scarf hold, their near arm lies across your body and your hip and ribs press into the elbow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering e
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Kesa Gatame Arm Crush",
-  "description": "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering execution, defense, and safety for this powerful compression lock from scarf hold position.",
+  "description": "The Kesa Gatame Arm Crush needs no grip on the jacket. From scarf hold, their near arm lies across your body and your hip and ribs press into the elbow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

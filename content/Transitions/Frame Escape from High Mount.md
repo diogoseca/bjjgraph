@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from High Mount | BJJ Technique | BJJ Graph"
-description: "Master the Frame Escape from High Mount in BJJ. Learn frame creation, hip movement, and timing to reduce positional severity and create escape opportunities."
+description: "The Frame Escape from High Mount sets short forearm frames in their hip creases and walks them down from your armpits until your knees can block."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Frame Escape from High Mount in BJJ. Learn frame creati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from High Mount",
-  "description": "Master the Frame Escape from High Mount in BJJ. Learn frame creation, hip movement, and timing to reduce positional severity and create escape opportunities.",
+  "description": "The Frame Escape from High Mount sets short forearm frames in their hip creases and walks them down from your armpits until your knees can block.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

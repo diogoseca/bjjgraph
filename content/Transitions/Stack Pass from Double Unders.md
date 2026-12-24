@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Double Unders | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass from Double Unders in BJJ. Learn to stack opponents onto their shoulders and drive through to side control using pressure mechanics."
+description: "A Stack Pass from Double Unders keeps both underhooks locked and walks your knees forward until the opponent folds onto their shoulders, then clears the legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass from Double Unders in BJJ. Learn to stack op
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Double Unders",
-  "description": "Master the Stack Pass from Double Unders in BJJ. Learn to stack opponents onto their shoulders and drive through to side control using pressure mechanics.",
+  "description": "A Stack Pass from Double Unders keeps both underhooks locked and walks your knees forward until the opponent folds onto their shoulders, then clears the legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

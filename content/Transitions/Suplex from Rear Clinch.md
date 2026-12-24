@@ -4,7 +4,7 @@
 
 ---
 title: "Suplex from Rear Clinch | BJJ Technique | BJJ Graph"
-description: "Master the Suplex from Rear Clinch in BJJ. High-impact takedown converting standing back control to side control with explosive lifting and arc mechanics."
+description: "The Suplex from Rear Clinch locks your hands around their midsection. Drop your hips, lift them off the mat, turn the arc to the side and land on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Suplex from Rear Clinch in BJJ. High-impact takedown co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Suplex from Rear Clinch",
-  "description": "Master the Suplex from Rear Clinch in BJJ. High-impact takedown converting standing back control to side control with explosive lifting and arc mechanics.",
+  "description": "The Suplex from Rear Clinch locks your hands around their midsection. Drop your hips, lift them off the mat, turn the arc to the side and land on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

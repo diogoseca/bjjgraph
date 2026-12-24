@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Single Leg X | BJJ Technique | BJJ Graph"
-description: "Master the Backstep from Single Leg X-Guard pass in BJJ. Step-by-step guide covering rotational hip mechanics, timing, and systematic guard clearing techniques."
+description: "The Backstep from Single Leg X strips their grips and hip hook, then turns you away from their sweep. The leg spirals free and you drop into a crossface."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Backstep from Single Leg X-Guard pass in BJJ. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Single Leg X",
-  "description": "Master the Backstep from Single Leg X-Guard pass in BJJ. Step-by-step guide covering rotational hip mechanics, timing, and systematic guard clearing techniques.",
+  "description": "The Backstep from Single Leg X strips their grips and hip hook, then turns you away from their sweep. The leg spirals free and you drop into a crossface.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

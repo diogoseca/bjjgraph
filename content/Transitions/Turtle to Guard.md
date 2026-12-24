@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Guard | BJJ Technique | BJJ Graph"
-description: "Master Turtle to Guard recovery in BJJ. Essential defensive transition covering guard pull mechanics, hip rotation, and grip fighting from turtle position."
+description: "Turtle to Guard keeps your elbows by your knees, fights off their grips, shifts your hips sideways and spins you to face them with legs in front."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Turtle to Guard recovery in BJJ. Essential defensive transi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Guard",
-  "description": "Master Turtle to Guard recovery in BJJ. Essential defensive transition covering guard pull mechanics, hip rotation, and grip fighting from turtle position.",
+  "description": "Turtle to Guard keeps your elbows by your knees, fights off their grips, shifts your hips sideways and spins you to face them with legs in front.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

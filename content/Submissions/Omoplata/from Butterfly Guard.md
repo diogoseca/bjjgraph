@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Butterfly Guard | BJJ Submission | BJJ Graph"
-description: "Master the Omoplata from Butterfly Guard. Learn hook elevation entries, overhook setups, and finishing mechanics for this dynamic BJJ shoulder lock submission."
+description: "The Omoplata from Butterfly Guard overhooks an arm and lifts them with the hook on that side. As they float, turn your hips and bring a leg over the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Omoplata from Butterfly Guard. Learn hook elevation ent
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Butterfly Guard",
-  "description": "Master the Omoplata from Butterfly Guard. Learn hook elevation entries, overhook setups, and finishing mechanics for this dynamic BJJ shoulder lock submission.",
+  "description": "The Omoplata from Butterfly Guard overhooks an arm and lifts them with the hook on that side. As they float, turn your hips and bring a leg over the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

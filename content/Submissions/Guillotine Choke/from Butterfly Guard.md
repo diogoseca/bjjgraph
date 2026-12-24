@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Butterfly Guard | BJJ Submission | BJJ Graph"
-description: "Master the Guillotine Choke from Butterfly Guard. Learn hook elevation setups, grip mechanics, and finishing details for this high-percentage blood choke."
+description: "From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, fall back and lift with your hooks to stretch their body."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guillotine Choke from Butterfly Guard. Learn hook eleva
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Butterfly Guard",
-  "description": "Master the Guillotine Choke from Butterfly Guard. Learn hook elevation setups, grip mechanics, and finishing details for this high-percentage blood choke.",
+  "description": "From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, fall back and lift with your hooks to stretch their body.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt to Body Triangle | BJJ Technique | BJJ Graph"
-description: "Master the Seat Belt to Body Triangle transition in BJJ. Learn to lock figure-four legs from back control for superior retention and submission pressure."
+description: "Seat Belt to Body Triangle keeps your grip while one leg crosses their torso and locks behind your other knee, for a squeeze that makes breathing harder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Seat Belt to Body Triangle transition in BJJ. Learn to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt to Body Triangle",
-  "description": "Master the Seat Belt to Body Triangle transition in BJJ. Learn to lock figure-four legs from back control for superior retention and submission pressure.",
+  "description": "Seat Belt to Body Triangle keeps your grip while one leg crosses their torso and locks behind your other knee, for a squeeze that makes breathing harder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

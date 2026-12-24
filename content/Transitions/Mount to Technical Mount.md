@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Technical Mount | BJJ Technique | BJJ Graph"
-description: "Master the Mount to Technical Mount transition in BJJ. Complete guide to posting the leg, shifting hips, and creating armbar and back take angles from mount."
+description: "Mount to Technical Mount follows them as they turn away. You get upper body control, post your far leg out and slide your near leg under as a hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mount to Technical Mount transition in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Technical Mount",
-  "description": "Master the Mount to Technical Mount transition in BJJ. Complete guide to posting the leg, shifting hips, and creating armbar and back take angles from mount.",
+  "description": "Mount to Technical Mount follows them as they turn away. You get upper body control, post your far leg out and slide your near leg under as a hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

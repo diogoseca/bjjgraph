@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Darce Control | BJJ Submission | BJJ Graph"
-description: "Master the Darce Choke finish from Darce Control position. Learn grip mechanics, hip positioning, shoulder pressure, and finishing details for this high-percentage blood choke."
+description: "From Darce Control, the Darce Choke locks a figure four, walks your hips to the choking side and drops a hip. Extend your legs away while you squeeze."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Darce Choke finish from Darce Control position. Learn g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Darce Control",
-  "description": "Master the Darce Choke finish from Darce Control position. Learn grip mechanics, hip positioning, shoulder pressure, and finishing details for this high-percentage blood choke.",
+  "description": "From Darce Control, the Darce Choke locks a figure four, walks your hips to the choking side and drops a hip. Extend your legs away while you squeeze.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

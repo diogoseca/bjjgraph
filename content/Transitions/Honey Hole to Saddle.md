@@ -4,7 +4,7 @@
 
 ---
 title: "Honey Hole to Saddle | BJJ Technique | BJJ Graph"
-description: "Master the Honey Hole to Saddle transition in BJJ. Refine leg entanglement control through hip repositioning and alignment for optimal submission access."
+description: "Honey Hole to Saddle tightens a loose leg catch. Grip their far leg or hip, drive your hips into the thigh, deepen the inside triangle and turn perpendicular."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Honey Hole to Saddle transition in BJJ. Refine leg enta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Honey Hole to Saddle",
-  "description": "Master the Honey Hole to Saddle transition in BJJ. Refine leg entanglement control through hip repositioning and alignment for optimal submission access.",
+  "description": "Honey Hole to Saddle tightens a loose leg catch. Grip their far leg or hip, drive your hips into the thigh, deepen the inside triangle and turn perpendicular.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

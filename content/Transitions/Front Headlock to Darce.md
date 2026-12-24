@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Darce | BJJ Technique | BJJ Graph"
-description: "Learn Front Headlock to Darce transition in BJJ. Step-by-step execution from Front Headlock to Darce Control with chain attacks and defense."
+description: "Front Headlock to Darce threads your arm under their near arm and locks a figure four around head and arm, then you circle and drop to your hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Front Headlock to Darce transition in BJJ. Step-by-step exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Darce",
-  "description": "Learn Front Headlock to Darce transition in BJJ. Step-by-step execution from Front Headlock to Darce Control with chain attacks and defense.",
+  "description": "Front Headlock to Darce threads your arm under their near arm and locks a figure four around head and arm, then you circle and drop to your hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

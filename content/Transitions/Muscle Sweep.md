@@ -4,7 +4,7 @@
 
 ---
 title: "Muscle Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Muscle Sweep from Closed Guard to Mount. Learn setup, grip mechanics, hip angle creation, explosive timing, and defensive counter-strategies."
+description: "The Muscle Sweep from Closed Guard uses collar and sleeve grips. Break their posture, angle your hips, then lift and pull to roll them and land in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Muscle Sweep from Closed Guard to Mount. Learn setup, g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Muscle Sweep",
-  "description": "Master the Muscle Sweep from Closed Guard to Mount. Learn setup, grip mechanics, hip angle creation, explosive timing, and defensive counter-strategies.",
+  "description": "The Muscle Sweep from Closed Guard uses collar and sleeve grips. Break their posture, angle your hips, then lift and pull to roll them and land in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Straight Ankle Lock Control | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from straight ankle lock control in BJJ. Complete guide covering setup mechanics, finishing details, defensive counters, and safety protocols."
+description: "The Kneebar from Straight Ankle Lock Control catches a leg that straightens against the ankle lock. Take the thigh, set your hips under the knee and bridge."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from straight ankle lock control in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Straight Ankle Lock Control",
-  "description": "Master the kneebar from straight ankle lock control in BJJ. Complete guide covering setup mechanics, finishing details, defensive counters, and safety protocols.",
+  "description": "The Kneebar from Straight Ankle Lock Control catches a leg that straightens against the ankle lock. Take the thigh, set your hips under the knee and bridge.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Counter-entangle to 50-50 Guard | BJJ Technique | BJJ Graph"
-description: "Learn Counter-entangle to 50-50 Guard in BJJ. Defensive leg reversal from Leg Knot to symmetric 50-50 position. Complete execution and defense guide."
+description: "Counter-entangle to 50-50 Guard escapes a Leg Knot. Wait for their hip frame to loosen, weave your free leg through theirs and lock your ankles."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Counter-entangle to 50-50 Guard in BJJ. Defensive leg revers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter-entangle to 50-50 Guard",
-  "description": "Learn Counter-entangle to 50-50 Guard in BJJ. Defensive leg reversal from Leg Knot to symmetric 50-50 position. Complete execution and defense guide.",
+  "description": "Counter-entangle to 50-50 Guard escapes a Leg Knot. Wait for their hip frame to loosen, weave your free leg through theirs and lock your ankles.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

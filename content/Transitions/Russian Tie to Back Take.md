@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Tie to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Russian Tie to Back Take in BJJ. Step-by-step execution from standing to back control with wrestling-based 2-on-1 grip and angular movement."
+description: "The Russian Tie to Back Take controls one of their arms with both hands and forehead pressure, then circles past their hip to reach the back from standing."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Russian Tie to Back Take in BJJ. Step-by-step execution
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Tie to Back Take",
-  "description": "Master the Russian Tie to Back Take in BJJ. Step-by-step execution from standing to back control with wrestling-based 2-on-1 grip and angular movement.",
+  "description": "The Russian Tie to Back Take controls one of their arms with both hands and forehead pressure, then circles past their hip to reach the back from standing.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

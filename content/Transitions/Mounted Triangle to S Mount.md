@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle to S Mount | BJJ Technique | BJJ Graph"
-description: "Master the mounted triangle to S mount transition in BJJ. Learn systematic leg repositioning and arm isolation to convert triangle control into armbar setup."
+description: "Mounted Triangle to S Mount gives up a defended choke for an armbar position. Hold the wrist, uncross your ankles, move your legs and keep the arm isolated."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the mounted triangle to S mount transition in BJJ. Learn sy
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle to S Mount",
-  "description": "Master the mounted triangle to S mount transition in BJJ. Learn systematic leg repositioning and arm isolation to convert triangle control into armbar setup.",
+  "description": "Mounted Triangle to S Mount gives up a defended choke for an armbar position. Hold the wrist, uncross your ankles, move your legs and keep the arm isolated.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

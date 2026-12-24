@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Rodeo | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Rodeo Ride in BJJ. Complete guide covering finishing mechanics, control strategies, and defensive escapes from this turtle attack position."
+description: "The Rear Naked Choke from Rodeo works on a turtled opponent without hooks, so balance matters. Ride chest to back, hold the near arm and reach under the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Rodeo Ride in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Rodeo",
-  "description": "Master the Rear Naked Choke from Rodeo Ride in BJJ. Complete guide covering finishing mechanics, control strategies, and defensive escapes from this turtle attack position.",
+  "description": "The Rear Naked Choke from Rodeo works on a turtled opponent without hooks, so balance matters. Ride chest to back, hold the near arm and reach under the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

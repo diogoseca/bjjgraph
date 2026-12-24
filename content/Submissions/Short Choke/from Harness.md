@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Harness | BJJ Submission | BJJ Graph"
-description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke mechanics, grip threading sequences, and finishing details from seatbelt back control."
+description: "With the Short Choke from Harness, you tie up their defending hand. Your forearm crosses the neck, and gripping your own sleeve stops it being peeled away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Harness",
-  "description": "Learn the Short Choke from Harness in BJJ. Master gi lapel choke mechanics, grip threading sequences, and finishing details from seatbelt back control.",
+  "description": "With the Short Choke from Harness, you tie up their defending hand. Your forearm crosses the neck, and gripping your own sleeve stops it being peeled away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master X-Guard Sweep in BJJ. Complete technical guide with step-by-step execution from X-Guard to Mount or Side Control with leverage-based off-balancing."
+description: "The X-Guard Sweep pulls on their ankle while your hooks lift a standing opponent. Rotate until they fall, then follow them up into a passing stance."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master X-Guard Sweep in BJJ. Complete technical guide with step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Sweep",
-  "description": "Master X-Guard Sweep in BJJ. Complete technical guide with step-by-step execution from X-Guard to Mount or Side Control with leverage-based off-balancing.",
+  "description": "The X-Guard Sweep pulls on their ankle while your hooks lift a standing opponent. Rotate until they fall, then follow them up into a passing stance.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

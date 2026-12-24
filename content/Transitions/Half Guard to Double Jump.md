@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Double Jump | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Double Jump from Half Guard Top. Establish bilateral leg hooks for back control entries using explosive timing and systematic weight transfer."
+description: "Half Guard to Double Jump catches a bottom player turning to turtle. Free your trapped leg, follow chest to back and put both hooks inside their thighs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Double Jump from Half Guard Top. Establis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Double Jump",
-  "description": "Master the Transition to Double Jump from Half Guard Top. Establish bilateral leg hooks for back control entries using explosive timing and systematic weight transfer.",
+  "description": "Half Guard to Double Jump catches a bottom player turning to turtle. Free your trapped leg, follow chest to back and put both hooks inside their thighs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

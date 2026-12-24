@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Entry from Flattened | BJJ Technique | BJJ Graph"
-description: "Master the Deep Half Entry from Flattened Half Guard. Complete guide to escaping crushing pressure by diving underneath your opponent into deep half guard."
+description: "Deep Half Entry from Flattened waits for their weight to shift, then dives under their hips and hugs the far leg, so their pressure works for you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Deep Half Entry from Flattened Half Guard. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Entry from Flattened",
-  "description": "Master the Deep Half Entry from Flattened Half Guard. Complete guide to escaping crushing pressure by diving underneath your opponent into deep half guard.",
+  "description": "Deep Half Entry from Flattened waits for their weight to shift, then dives under their hips and hugs the far leg, so their pressure works for you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

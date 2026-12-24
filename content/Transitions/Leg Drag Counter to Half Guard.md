@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Counter to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the leg drag counter to half guard escape. Step-by-step defense from leg drag bottom to half guard with timing, frames, and leg threading."
+description: "The Leg Drag Counter to Half Guard starts with frames on the passer. You shrimp away, pull your trapped knee back and thread your outside leg through."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the leg drag counter to half guard escape. Step-by-step def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Counter to Half Guard",
-  "description": "Master the leg drag counter to half guard escape. Step-by-step defense from leg drag bottom to half guard with timing, frames, and leg threading.",
+  "description": "The Leg Drag Counter to Half Guard starts with frames on the passer. You shrimp away, pull your trapped knee back and thread your outside leg through.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

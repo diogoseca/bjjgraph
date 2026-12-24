@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Defense from Rear Triangle | BJJ Technique | BJJ Graph"
-description: "Master posture defense from rear triangle in BJJ. Learn systematic posture recovery, frame creation, and escape mechanics from this dangerous choke position."
+description: "Posture Defense from Rear Triangle starts with a tucked chin. Push their locking ankle down, drive your shoulders back and walk your hips away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master posture defense from rear triangle in BJJ. Learn systematic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Defense from Rear Triangle",
-  "description": "Master posture defense from rear triangle in BJJ. Learn systematic posture recovery, frame creation, and escape mechanics from this dangerous choke position.",
+  "description": "Posture Defense from Rear Triangle starts with a tucked chin. Push their locking ankle down, drive your shoulders back and walk your hips away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

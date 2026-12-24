@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the Estima Lock from Honey Hole in BJJ. Complete guide to foot lock mechanics, setup sequences, and defensive strategies from inside leg entanglement."
+description: "The Estima Lock from Honey Hole catches the foot when the heel is hidden. A forearm across the front of the ankle bends the foot hard toward the shin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Estima Lock from Honey Hole in BJJ. Complete guide to f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock from Honey Hole",
-  "description": "Master the Estima Lock from Honey Hole in BJJ. Complete guide to foot lock mechanics, setup sequences, and defensive strategies from inside leg entanglement.",
+  "description": "The Estima Lock from Honey Hole catches the foot when the heel is hidden. A forearm across the front of the ankle bends the foot hard toward the shin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

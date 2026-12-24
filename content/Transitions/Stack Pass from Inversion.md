@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Inversion | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass from Inversion in BJJ. Defeat inverted guards like inverted guard by driving the hips over the shoulders to compress the spine and kill leg mobility."
+description: "The Stack Pass from Inversion folds an inverted guard player's hips over their own shoulders. Pin their legs, drive forward and slide past to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass from Inversion in BJJ. Defeat inverted guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Inversion",
-  "description": "Master the Stack Pass from Inversion in BJJ. Defeat inverted guards like inverted guard by driving the hips over the shoulders to compress the spine and kill leg mobility.",
+  "description": "The Stack Pass from Inversion folds an inverted guard player\u0027s hips over their own shoulders. Pin their legs, drive forward and slide past to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

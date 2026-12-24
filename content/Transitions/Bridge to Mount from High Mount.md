@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge to Mount from High Mount | BJJ Technique | BJJ Graph"
-description: "Master the Bridge to Mount escape from High Mount in BJJ. Explosive hip mechanics, timing windows, and bridging technique to regress opponent's position."
+description: "Bridge to Mount from High Mount drives their high knees back with your hips. You are still mounted afterwards, but in standard Mount, where escapes open up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bridge to Mount escape from High Mount in BJJ. Explosiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge to Mount from High Mount",
-  "description": "Master the Bridge to Mount escape from High Mount in BJJ. Explosive hip mechanics, timing windows, and bridging technique to regress opponent\u0027s position.",
+  "description": "Bridge to Mount from High Mount drives their high knees back with your hips. You are still mounted afterwards, but in standard Mount, where escapes open up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

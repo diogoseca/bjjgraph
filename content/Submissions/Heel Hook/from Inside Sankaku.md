@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Inside Sankaku position. Complete guide to grip mechanics, rotational finishing, defensive responses, and safe training protocols."
+description: "The Heel Hook from Inside Sankaku begins with your hips tight to theirs and their knee held. Expose the heel, tuck the foot into your armpit and rotate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Inside Sankaku position. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inside Sankaku",
-  "description": "Master the heel hook from Inside Sankaku position. Complete guide to grip mechanics, rotational finishing, defensive responses, and safe training protocols.",
+  "description": "The Heel Hook from Inside Sankaku begins with your hips tight to theirs and their knee held. Expose the heel, tuck the foot into your armpit and rotate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

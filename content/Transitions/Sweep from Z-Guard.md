@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Z-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Z-Guard sweep in BJJ. Complete guide covering knee shield leverage, underhook mechanics, and off-balancing techniques from half guard."
+description: "The Sweep from Z-Guard drives your high knee shield into their shoulder while you pull with the underhook, so they tip over the trapped leg into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Z-Guard sweep in BJJ. Complete guide covering knee shie
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Z-Guard",
-  "description": "Master the Z-Guard sweep in BJJ. Complete guide covering knee shield leverage, underhook mechanics, and off-balancing techniques from half guard.",
+  "description": "The Sweep from Z-Guard drives your high knee shield into their shoulder while you pull with the underhook, so they tip over the trapped leg into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

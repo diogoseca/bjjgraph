@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape from Back | BJJ Technique | BJJ Graph"
-description: "Master the elbow escape from back control in BJJ. Complete guide to clearing hooks, framing techniques, and recovering half guard from this critical position."
+description: "The Elbow Escape from Back guards your neck first, then frames an elbow on the top hook and slides your hips down until you can turn into Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the elbow escape from back control in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape from Back",
-  "description": "Master the elbow escape from back control in BJJ. Complete guide to clearing hooks, framing techniques, and recovering half guard from this critical position.",
+  "description": "The Elbow Escape from Back guards your neck first, then frames an elbow on the top hook and slides your hips down until you can turn into Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame to North-South | BJJ Technique | BJJ Graph"
-description: "Master the Ushiro Kesa Gatame to North-South transition in BJJ. Complete guide to rotation mechanics, pressure maintenance, and counters for pin advancement."
+description: "Ushiro Kesa Gatame to North-South walks your feet around their head, keeping your chest heavy on them and switching your arm control halfway through."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ushiro Kesa Gatame to North-South transition in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame to North-South",
-  "description": "Master the Ushiro Kesa Gatame to North-South transition in BJJ. Complete guide to rotation mechanics, pressure maintenance, and counters for pin advancement.",
+  "description": "Ushiro Kesa Gatame to North-South walks your feet around their head, keeping your chest heavy on them and switching your arm control halfway through.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

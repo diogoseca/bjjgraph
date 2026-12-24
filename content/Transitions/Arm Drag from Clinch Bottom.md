@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag from Clinch Bottom | BJJ Technique | BJJ Graph"
-description: "Master the arm drag from clinch bottom in BJJ. Complete guide to grip mechanics, back take entries, and wrestling-based transitions for gi and no-gi."
+description: "With worse grips in the Clinch, the Arm Drag from Clinch Bottom drags their wrist to your near hip as you step off line. Lock the body and take them down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm drag from clinch bottom in BJJ. Complete guide to g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag from Clinch Bottom",
-  "description": "Master the arm drag from clinch bottom in BJJ. Complete guide to grip mechanics, back take entries, and wrestling-based transitions for gi and no-gi.",
+  "description": "With worse grips in the Clinch, the Arm Drag from Clinch Bottom drags their wrist to your near hip as you step off line. Lock the body and take them down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

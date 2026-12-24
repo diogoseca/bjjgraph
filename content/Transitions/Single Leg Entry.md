@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg Entry | BJJ Technique | BJJ Graph"
-description: "Master the Single Leg Entry in BJJ. Complete guide to level changes, penetration steps, and leg capture from standing. Covers setups, finishes, and defenses."
+description: "The Single Leg Entry drops your level from standing, steps deep, wraps one of their thighs with your head tight, then lifts and drives to get on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Single Leg Entry in BJJ. Complete guide to level change
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg Entry",
-  "description": "Master the Single Leg Entry in BJJ. Complete guide to level changes, penetration steps, and leg capture from standing. Covers setups, finishes, and defenses.",
+  "description": "The Single Leg Entry drops your level from standing, steps deep, wraps one of their thighs with your head tight, then lifts and drives to get on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

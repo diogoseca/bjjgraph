@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Knee Shield | BJJ Technique | BJJ Graph"
-description: "Master the knee slice pass from knee shield half guard. Expert guide to defeating the knee shield frame, driving through, and finishing the pass to side control."
+description: "Knee Slice from Knee Shield grips their ankle to pin the shin down, turns your torso to an angle and only then cuts your knee across the thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee slice pass from knee shield half guard. Expert gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Knee Shield",
-  "description": "Master the knee slice pass from knee shield half guard. Expert guide to defeating the knee shield frame, driving through, and finishing the pass to side control.",
+  "description": "Knee Slice from Knee Shield grips their ankle to pin the shin down, turns your torso to an angle and only then cuts your knee across the thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

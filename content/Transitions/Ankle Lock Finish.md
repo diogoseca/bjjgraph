@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock Finish | BJJ Technique | BJJ Graph"
-description: "Master the Ankle Lock Finish from Ushiro Ashi-Garami. Step-by-step finishing mechanics, grip details, and transitions. Success rates by level included."
+description: "The Ankle Lock Finish from Ushiro Ashi-Garami catches an opponent who inverts to escape. Pull the heel to your chest, arch back and extend your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ankle Lock Finish from Ushiro Ashi-Garami. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock Finish",
-  "description": "Master the Ankle Lock Finish from Ushiro Ashi-Garami. Step-by-step finishing mechanics, grip details, and transitions. Success rates by level included.",
+  "description": "The Ankle Lock Finish from Ushiro Ashi-Garami catches an opponent who inverts to escape. Pull the heel to your chest, arch back and extend your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

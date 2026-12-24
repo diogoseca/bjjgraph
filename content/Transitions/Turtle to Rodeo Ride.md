@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Rodeo Ride | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn asymmetric control entry, dynamic pressure mechanics, and systematic attack sequencing."
+description: "Turtle to Rodeo Ride trades level chest pressure for your hip across their torso. Hold the near arm, anchor the far side and walk around your posted leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Rodeo Ride",
-  "description": "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn asymmetric control entry, dynamic pressure mechanics, and systematic attack sequencing.",
+  "description": "Turtle to Rodeo Ride trades level chest pressure for your hip across their torso. Hold the near arm, anchor the far side and walk around your posted leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

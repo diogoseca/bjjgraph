@@ -4,7 +4,7 @@
 
 ---
 title: "Breadcutter Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Breadcutter Choke from Side Control. Learn gi collar grip mechanics, finishing details, and defensive counters for this high-percentage blood choke."
+description: "The Breadcutter Choke from Side Control uses the gi collar. One grip goes deep behind the neck, the other forearm crosses the throat as the hips sprawl."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Breadcutter Choke from Side Control. Learn gi collar gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Breadcutter Choke from Side Control",
-  "description": "Master the Breadcutter Choke from Side Control. Learn gi collar grip mechanics, finishing details, and defensive counters for this high-percentage blood choke.",
+  "description": "The Breadcutter Choke from Side Control uses the gi collar. One grip goes deep behind the neck, the other forearm crosses the throat as the hips sprawl.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

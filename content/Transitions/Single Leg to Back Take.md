@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg to Back Take | BJJ Technique | BJJ Graph"
-description: "Learn the Single Leg to Back Take in BJJ. Convert a defended single leg into dominant back control by exploiting your opponent's defensive turn."
+description: "The Single Leg to Back Take waits for them to turn away from your takedown. You release the leg, put in a hook at once and climb on for the seat belt."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Single Leg to Back Take in BJJ. Convert a defended singl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg to Back Take",
-  "description": "Learn the Single Leg to Back Take in BJJ. Convert a defended single leg into dominant back control by exploiting your opponent\u0027s defensive turn.",
+  "description": "The Single Leg to Back Take waits for them to turn away from your takedown. You release the leg, put in a hook at once and climb on for the seat belt.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

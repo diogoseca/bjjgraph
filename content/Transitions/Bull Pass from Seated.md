@@ -4,7 +4,7 @@
 
 ---
 title: "Bull Pass from Seated | BJJ Technique | BJJ Graph"
-description: "Master the Bull Pass from Seated Guard in BJJ. Learn this pressure-based passing technique for driving through opponent's legs to achieve side control."
+description: "A Bull Pass from Seated grips both of their legs at the knees or shins and pushes them to one side while your hips and chest drive past into control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bull Pass from Seated Guard in BJJ. Learn this pressure
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bull Pass from Seated",
-  "description": "Master the Bull Pass from Seated Guard in BJJ. Learn this pressure-based passing technique for driving through opponent\u0027s legs to achieve side control.",
+  "description": "A Bull Pass from Seated grips both of their legs at the knees or shins and pushes them to one side while your hips and chest drive past into control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

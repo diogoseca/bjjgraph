@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Body Triangle | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Body Triangle with expert finishing mechanics, grip sequences, and defensive strategies for this dominant back attack."
+description: "The Rear Naked Choke from Body Triangle uses your locked legs to hold the torso and restrict their breathing, so your arms can work past the chin patiently."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Body Triangle with expert finishi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Body Triangle",
-  "description": "Master the Rear Naked Choke from Body Triangle with expert finishing mechanics, grip sequences, and defensive strategies for this dominant back attack.",
+  "description": "The Rear Naked Choke from Body Triangle uses your locked legs to hold the torso and restrict their breathing, so your arms can work past the chin patiently.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

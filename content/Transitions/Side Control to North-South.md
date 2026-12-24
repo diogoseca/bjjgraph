@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to North-South | BJJ Technique | BJJ Graph"
-description: "Master the Side Control to North-South transition in BJJ. Maintain crushing pressure while advancing position for kimuras, chokes, and armbars."
+description: "Side Control to North-South walks your feet around their head while your chest stays on theirs, until your head is near their hips and arms can be taken."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Side Control to North-South transition in BJJ. Maintain
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to North-South",
-  "description": "Master the Side Control to North-South transition in BJJ. Maintain crushing pressure while advancing position for kimuras, chokes, and armbars.",
+  "description": "Side Control to North-South walks your feet around their head while your chest stays on theirs, until your head is near their hips and arms can be taken.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

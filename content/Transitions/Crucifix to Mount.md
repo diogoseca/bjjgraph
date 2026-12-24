@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Crucifix to Mount transition in BJJ. Learn systematic leg extraction, weight transfer, and mount establishment from dominant crucifix control."
+description: "From Crucifix to Mount, anchor the crossface and hold the far arm, then open the legs trapping them and swing one across the body to sit on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Crucifix to Mount transition in BJJ. Learn systematic l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix to Mount",
-  "description": "Master the Crucifix to Mount transition in BJJ. Learn systematic leg extraction, weight transfer, and mount establishment from dominant crucifix control.",
+  "description": "From Crucifix to Mount, anchor the crossface and hold the far arm, then open the legs trapping them and swing one across the body to sit on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

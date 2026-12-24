@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Escape to Closed Guard | BJJ Technique | BJJ Graph"
-description: "Master Leg Drag Escape to Closed Guard in BJJ. Frame, hip escape, and leg recovery sequence to neutralize leg drag passing and recover offensive guard."
+description: "Leg Drag Escape to Closed Guard frames on their shoulder and hip. You hip escape away, pull your trapped knee to your chest and cross your ankles behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Drag Escape to Closed Guard in BJJ. Frame, hip escape, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Escape to Closed Guard",
-  "description": "Master Leg Drag Escape to Closed Guard in BJJ. Frame, hip escape, and leg recovery sequence to neutralize leg drag passing and recover offensive guard.",
+  "description": "Leg Drag Escape to Closed Guard frames on their shoulder and hip. You hip escape away, pull your trapped knee to your chest and cross your ankles behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

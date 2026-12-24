@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the North-South Choke from Side Control in BJJ. Learn the transition, grip mechanics, shoulder pressure, and finishing details for this high-percentage blood choke."
+description: "The North-South Choke from Side Control clears their near arm, slides your crossface arm under the neck and tightens as you walk round toward their head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Choke from Side Control in BJJ. Learn the t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Side Control",
-  "description": "Master the North-South Choke from Side Control in BJJ. Learn the transition, grip mechanics, shoulder pressure, and finishing details for this high-percentage blood choke.",
+  "description": "The North-South Choke from Side Control clears their near arm, slides your crossface arm under the neck and tightens as you walk round toward their head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

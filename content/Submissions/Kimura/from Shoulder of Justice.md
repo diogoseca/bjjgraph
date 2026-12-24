@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Shoulder of Justice | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Shoulder of Justice in BJJ. Complete guide covering shoulder lock mechanics, grip sequences, finishing details, and escape strategies."
+description: "The Kimura from Shoulder of Justice waits for them to push your shoulder off their jaw. Catch that wrist, pin it by the hip, lock the figure four and turn."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Shoulder of Justice in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Shoulder of Justice",
-  "description": "Master the Kimura from Shoulder of Justice in BJJ. Complete guide covering shoulder lock mechanics, grip sequences, finishing details, and escape strategies.",
+  "description": "The Kimura from Shoulder of Justice waits for them to push your shoulder off their jaw. Catch that wrist, pin it by the hip, lock the figure four and turn.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Seat Belt Control | BJJ Technique | BJJ Graph"
-description: "Learn to escape seat belt back control in BJJ. Systematic grip breaking, hip movement, and turtle recovery techniques for escaping this dominant position."
+description: "The Escape Seat Belt Control grips the arm over your shoulder with both hands, pulls it across you, then shrimps and turns you face down toward Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to escape seat belt back control in BJJ. Systematic grip bre
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Seat Belt Control",
-  "description": "Learn to escape seat belt back control in BJJ. Systematic grip breaking, hip movement, and turtle recovery techniques for escaping this dominant position.",
+  "description": "The Escape Seat Belt Control grips the arm over your shoulder with both hands, pulls it across you, then shrimps and turns you face down toward Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

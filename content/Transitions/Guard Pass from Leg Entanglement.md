@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Leg Entanglement | BJJ Technique | BJJ Graph"
-description: "Master the Guard Pass from Leg Entanglement in BJJ. Complete guide to leg extraction, hook clearing, and systematic passing to side control from top leg lock positions."
+description: "Guard Pass from Leg Entanglement leaves the leg locks behind. You anchor on their upper body, strip the worst hook first and drive your hips past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guard Pass from Leg Entanglement in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Leg Entanglement",
-  "description": "Master the Guard Pass from Leg Entanglement in BJJ. Complete guide to leg extraction, hook clearing, and systematic passing to side control from top leg lock positions.",
+  "description": "Guard Pass from Leg Entanglement leaves the leg locks behind. You anchor on their upper body, strip the worst hook first and drive your hips past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

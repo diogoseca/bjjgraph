@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock Takedown | BJJ Technique | BJJ Graph"
-description: "Master the Body Lock Takedown in BJJ. Step-by-step guide to execution, common counters, and defensive strategies for this essential standing technique."
+description: "The Body Lock Takedown starts with your arms locked around their torso. Step outside their near foot, block that leg and drive through into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Body Lock Takedown in BJJ. Step-by-step guide to execut
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock Takedown",
-  "description": "Master the Body Lock Takedown in BJJ. Step-by-step guide to execution, common counters, and defensive strategies for this essential standing technique.",
+  "description": "The Body Lock Takedown starts with your arms locked around their torso. Step outside their near foot, block that leg and drive through into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

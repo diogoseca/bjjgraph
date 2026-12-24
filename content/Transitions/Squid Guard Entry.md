@@ -4,7 +4,7 @@
 
 ---
 title: "Squid Guard Entry | BJJ Technique | BJJ Graph"
-description: "Learn Squid Guard Entry in BJJ. Step-by-step lapel wrap around opponent's arm from guard. Complete guide with setup, execution, and defense."
+description: "A Squid Guard Entry threads their own lapel around their posting arm as they pressure forward, then adds a collar grip, leg frames and an angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Squid Guard Entry in BJJ. Step-by-step lapel wrap around opp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid Guard Entry",
-  "description": "Learn Squid Guard Entry in BJJ. Step-by-step lapel wrap around opponent\u0027s arm from guard. Complete guide with setup, execution, and defense.",
+  "description": "A Squid Guard Entry threads their own lapel around their posting arm as they pressure forward, then adds a collar grip, leg frames and an angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

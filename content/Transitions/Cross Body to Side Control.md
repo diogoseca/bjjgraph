@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body to Side Control | BJJ Technique | BJJ Graph"
-description: "Master Cross Body to Side Control in BJJ. Complete guide to flattening turtled opponents into side control using perpendicular pressure and weight transfer."
+description: "Cross Body to Side Control gives up the back take. Shoulder pressure from a perpendicular ride folds their turtle, and you pin them on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Cross Body to Side Control in BJJ. Complete guide to flatte
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body to Side Control",
-  "description": "Master Cross Body to Side Control in BJJ. Complete guide to flattening turtled opponents into side control using perpendicular pressure and weight transfer.",
+  "description": "Cross Body to Side Control gives up the back take. Shoulder pressure from a perpendicular ride folds their turtle, and you pin them on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

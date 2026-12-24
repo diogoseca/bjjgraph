@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Back Control | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from back control in BJJ. Step-by-step guide to neck defense, grip stripping, hook removal, and systematic half guard recovery."
+description: "Hip Escape from Back Control guards the neck, strips the seatbelt and slides your hips below their hooks before you turn toward the underhook side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from back control in BJJ. Step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Back Control",
-  "description": "Master the hip escape from back control in BJJ. Step-by-step guide to neck defense, grip stripping, hook removal, and systematic half guard recovery.",
+  "description": "Hip Escape from Back Control guards the neck, strips the seatbelt and slides your hips below their hooks before you turn toward the underhook side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

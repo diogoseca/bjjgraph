@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Double Unders | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Double Unders in BJJ. Learn to use your opponent's stacking pressure against them with overhead and hip-based counter-sweeps to reverse."
+description: "With their arms under both your legs, the Sweep from Double Unders grips belt or pants and uses their forward drive to tip them, then you come up on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Double Unders in BJJ. Learn to use your oppo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Double Unders",
-  "description": "Master the Sweep from Double Unders in BJJ. Learn to use your opponent\u0027s stacking pressure against them with overhead and hip-based counter-sweeps to reverse.",
+  "description": "With their arms under both your legs, the Sweep from Double Unders grips belt or pants and uses their forward drive to tip them, then you come up on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

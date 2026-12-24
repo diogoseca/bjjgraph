@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based blood choke mechanics, bilateral pressure, safety protocols, and finishing from mount and side control."
+description: "The Ezekiel Choke uses your own gi sleeve as a fulcrum to squeeze the neck. It works from Mount, Side Control and other top pins, even with their hands free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based bl
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Ezekiel Choke",
-  "description": "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based blood choke mechanics, bilateral pressure, safety protocols, and finishing from mount and side control.",
+  "description": "The Ezekiel Choke uses your own gi sleeve as a fulcrum to squeeze the neck. It works from Mount, Side Control and other top pins, even with their hands free.",
   "alternateName": ["Sode Guruma Jime", "Ezequiel Choke"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

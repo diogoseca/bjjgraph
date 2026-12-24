@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the Open Guard to De La Riva Guard transition in BJJ. DLR hook establishment, grip sequencing, and guard upgrade techniques for serious grapplers."
+description: "Open Guard to De La Riva threads your outside foot around their lead leg. Take the ankle or pants first, angle your hips and set the hook behind the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Open Guard to De La Riva Guard transition in BJJ. DLR h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to De La Riva",
-  "description": "Master the Open Guard to De La Riva Guard transition in BJJ. DLR hook establishment, grip sequencing, and guard upgrade techniques for serious grapplers.",
+  "description": "Open Guard to De La Riva threads your outside foot around their lead leg. Take the ankle or pants first, angle your hips and set the hook behind the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

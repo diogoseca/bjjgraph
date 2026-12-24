@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Deep Half Sweep in BJJ. Step-by-step guide to hip-lift sweep mechanics from deep half guard with setup, counters, and defensive strategies."
+description: "The Deep Half Sweep hugs their far leg, walks your feet toward their head and drives your hips up, tipping them over so you arrive in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Deep Half Sweep in BJJ. Step-by-step guide to hip-lift 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Sweep",
-  "description": "Master the Deep Half Sweep in BJJ. Step-by-step guide to hip-lift sweep mechanics from deep half guard with setup, counters, and defensive strategies.",
+  "description": "The Deep Half Sweep hugs their far leg, walks your feet toward their head and drives your hips up, tipping them over so you arrive in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

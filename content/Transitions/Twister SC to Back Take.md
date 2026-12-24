@@ -4,7 +4,7 @@
 
 ---
 title: "Twister SC to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Twister Side Control to Back Take in BJJ. Complete guide with step-by-step execution, defensive counters, and training strategies for this 10th Planet transition."
+description: "Twister SC to Back Take follows their turn away. Get the seatbelt before your legs come loose, hook behind the near hip and square your chest behind."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister Side Control to Back Take in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister SC to Back Take",
-  "description": "Master the Twister Side Control to Back Take in BJJ. Complete guide with step-by-step execution, defensive counters, and training strategies for this 10th Planet transition.",
+  "description": "Twister SC to Back Take follows their turn away. Get the seatbelt before your legs come loose, hook behind the near hip and square your chest behind.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

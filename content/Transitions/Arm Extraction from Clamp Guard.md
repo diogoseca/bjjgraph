@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction from Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Master arm extraction from clamp guard in BJJ. Complete guide to freeing your trapped arm safely while avoiding submissions and maintaining top position."
+description: "Arm Extraction from Clamp Guard starts by sitting tall and stripping their wrist grip. Turn your thumb down, wedge your knee forward and pull the arm out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master arm extraction from clamp guard in BJJ. Complete guide to f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction from Clamp Guard",
-  "description": "Master arm extraction from clamp guard in BJJ. Complete guide to freeing your trapped arm safely while avoiding submissions and maintaining top position.",
+  "description": "Arm Extraction from Clamp Guard starts by sitting tall and stripping their wrist grip. Turn your thumb down, wedge your knee forward and pull the arm out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

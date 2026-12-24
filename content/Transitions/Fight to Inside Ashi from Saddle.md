@@ -4,7 +4,7 @@
 
 ---
 title: "Fight to Inside Ashi from Saddle | BJJ Technique | BJJ Graph"
-description: "Master the fight from Saddle bottom to Inside Ashi-Garami. Systematic leg pummeling, hip clearing, and entanglement degradation for safer positioning in BJJ."
+description: "Fight to Inside Ashi from Saddle hides your heel, frames with your free leg and strips their grips before you work your knee out of the figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the fight from Saddle bottom to Inside Ashi-Garami. Systema
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fight to Inside Ashi from Saddle",
-  "description": "Master the fight from Saddle bottom to Inside Ashi-Garami. Systematic leg pummeling, hip clearing, and entanglement degradation for safer positioning in BJJ.",
+  "description": "Fight to Inside Ashi from Saddle hides your heel, frames with your free leg and strips their grips before you work your knee out of the figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

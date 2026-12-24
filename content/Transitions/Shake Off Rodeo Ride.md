@@ -4,7 +4,7 @@
 
 ---
 title: "Shake Off Rodeo Ride | BJJ Technique | BJJ Graph"
-description: "Master the Shake Off Rodeo Ride escape in BJJ. Learn explosive base disruption mechanics to dislodge rider control and recover turtle position for guard recovery."
+description: "The Shake Off Rodeo Ride waits for light pressure, then pops your hips up and to the side from Turtle to shake the rider loose and rebuild your base."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Shake Off Rodeo Ride escape in BJJ. Learn explosive bas
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shake Off Rodeo Ride",
-  "description": "Master the Shake Off Rodeo Ride escape in BJJ. Learn explosive base disruption mechanics to dislodge rider control and recover turtle position for guard recovery.",
+  "description": "The Shake Off Rodeo Ride waits for light pressure, then pops your hips up and to the side from Turtle to shake the rider loose and rebuild your base.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

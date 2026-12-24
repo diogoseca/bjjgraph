@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Counter via Roll | BJJ Technique | BJJ Graph"
-description: "Master the Kimura Counter via Roll in BJJ. Defensive rolling technique from Kimura Trap bottom to re-establish closed guard when opponent escapes the grip."
+description: "When your grip is failing, Kimura Counter via Roll turns it into a roll from the bottom, swinging your legs round their waist to close your guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura Counter via Roll in BJJ. Defensive rolling techn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Counter via Roll",
-  "description": "Master the Kimura Counter via Roll in BJJ. Defensive rolling technique from Kimura Trap bottom to re-establish closed guard when opponent escapes the grip.",
+  "description": "When your grip is failing, Kimura Counter via Roll turns it into a roll from the bottom, swinging your legs round their waist to close your guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

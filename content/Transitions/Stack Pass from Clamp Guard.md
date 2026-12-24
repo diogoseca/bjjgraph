@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass from Clamp Guard in BJJ. Learn to neutralize shin-on-bicep control through stacking pressure and systematic passing to side control."
+description: "The Stack Pass from Clamp Guard moves your head away from the trapped arm, folds their hips over their shoulders and walks you around to free the arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass from Clamp Guard in BJJ. Learn to neutralize
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Clamp Guard",
-  "description": "Master the Stack Pass from Clamp Guard in BJJ. Learn to neutralize shin-on-bicep control through stacking pressure and systematic passing to side control.",
+  "description": "The Stack Pass from Clamp Guard moves your head away from the trapped arm, folds their hips over their shoulders and walks you around to free the arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

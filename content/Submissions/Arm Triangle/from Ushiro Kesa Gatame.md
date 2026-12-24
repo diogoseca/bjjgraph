@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Ushiro Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Arm Triangle from Ushiro Kesa Gatame in BJJ. Convert the natural far-arm isolation of reverse scarf hold into a high-percentage blood choke."
+description: "An Arm Triangle from Ushiro Kesa Gatame uses the far arm already under your armpit. Push it across their neck, thread behind the head and lock your hands."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Triangle from Ushiro Kesa Gatame in BJJ. Convert th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Ushiro Kesa Gatame",
-  "description": "Master the Arm Triangle from Ushiro Kesa Gatame in BJJ. Convert the natural far-arm isolation of reverse scarf hold into a high-percentage blood choke.",
+  "description": "An Arm Triangle from Ushiro Kesa Gatame uses the far arm already under your armpit. Push it across their neck, thread behind the head and lock your hands.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

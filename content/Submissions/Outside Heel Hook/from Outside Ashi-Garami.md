@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Outside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from outside ashi-garami with complete finishing mechanics, defensive strategies, and safety protocols for leg lock practitioners."
+description: "The Outside Heel Hook from Outside Ashi-Garami is worked from underneath. Cup the heel, lock a figure four, clamp your elbows and lift your hips as you twist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from outside ashi-garami with complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Outside Ashi-Garami",
-  "description": "Master the outside heel hook from outside ashi-garami with complete finishing mechanics, defensive strategies, and safety protocols for leg lock practitioners.",
+  "description": "The Outside Heel Hook from Outside Ashi-Garami is worked from underneath. Cup the heel, lock a figure four, clamp your elbows and lift your hips as you twist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

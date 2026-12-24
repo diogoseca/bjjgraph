@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Cowboy to Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Russian Cowboy to Back Control transition. Learn to convert single-hook back position into full back control with both hooks for maximum dominance."
+description: "Russian Cowboy to Back Control keeps your seatbelt and deep hook, draws a reaction with a choke threat, then threads your free leg in as the second hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Russian Cowboy to Back Control transition. Learn to con
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Cowboy to Back Control",
-  "description": "Master the Russian Cowboy to Back Control transition. Learn to convert single-hook back position into full back control with both hooks for maximum dominance.",
+  "description": "Russian Cowboy to Back Control keeps your seatbelt and deep hook, draws a reaction with a choke threat, then threads your free leg in as the second hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

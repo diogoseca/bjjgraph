@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount to S Mount | BJJ Technique | BJJ Graph"
-description: "Master the Technical Mount to S Mount transition in BJJ. Learn perpendicular hip rotation, arm isolation mechanics, and body angle adjustments for armbar setups."
+description: "Technical Mount to S Mount turns your hips around their isolated arm. Secure the arm, shift weight to the posted leg and swing the other across the torso."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Technical Mount to S Mount transition in BJJ. Learn per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount to S Mount",
-  "description": "Master the Technical Mount to S Mount transition in BJJ. Learn perpendicular hip rotation, arm isolation mechanics, and body angle adjustments for armbar setups.",
+  "description": "Technical Mount to S Mount turns your hips around their isolated arm. Secure the arm, shift weight to the posted leg and swing the other across the torso.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

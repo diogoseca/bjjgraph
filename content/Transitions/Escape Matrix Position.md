@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Matrix Position | BJJ Technique | BJJ Graph"
-description: "Master escaping the Matrix position in BJJ. Technical guide to recovering from stalled rotations, transitioning safely to turtle, and preventing back takes."
+description: "The Escape Matrix Position is your way out when the back take roll gets blocked: tuck your chin, drop your hips, post your hands and turtle up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master escaping the Matrix position in BJJ. Technical guide to rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Matrix Position",
-  "description": "Master escaping the Matrix position in BJJ. Technical guide to recovering from stalled rotations, transitioning safely to turtle, and preventing back takes.",
+  "description": "The Escape Matrix Position is your way out when the back take roll gets blocked: tuck your chin, drop your hips, post your hands and turtle up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

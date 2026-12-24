@@ -4,7 +4,7 @@
 
 ---
 title: "Trap and Roll from S Mount | BJJ Technique | BJJ Graph"
-description: "Master the Trap and Roll from S Mount in BJJ. Complete guide to bridging mechanics, arm trapping, and escape timing from this dominant submission position."
+description: "Escaping S Mount with the Trap and Roll means guarding your near arm, controlling their wrist, hooking their far leg and bridging toward the posted foot."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Trap and Roll from S Mount in BJJ. Complete guide to br
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Trap and Roll from S Mount",
-  "description": "Master the Trap and Roll from S Mount in BJJ. Complete guide to bridging mechanics, arm trapping, and escape timing from this dominant submission position.",
+  "description": "Escaping S Mount with the Trap and Roll means guarding your near arm, controlling their wrist, hooking their far leg and bridging toward the posted foot.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

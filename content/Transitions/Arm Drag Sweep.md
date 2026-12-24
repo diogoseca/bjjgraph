@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Arm Drag Sweep from closed guard in BJJ. Step-by-step execution, back take decision points, and defensive counters for this versatile sweep."
+description: "The Arm Drag Sweep from Closed Guard pulls their arm across and moves your hips away from it. Sweep them as they fall, or take the back if they post."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Drag Sweep from closed guard in BJJ. Step-by-step e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag Sweep",
-  "description": "Master the Arm Drag Sweep from closed guard in BJJ. Step-by-step execution, back take decision points, and defensive counters for this versatile sweep.",
+  "description": "The Arm Drag Sweep from Closed Guard pulls their arm across and moves your hips away from it. Sweep them as they fall, or take the back if they post.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

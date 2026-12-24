@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Armbar | BJJ Technique | BJJ Graph"
-description: "Master the back take from armbar control in BJJ. Learn to convert failed armbar attempts into dominant back control using systematic grip and hook transitions."
+description: "The Back Take from Armbar is for when they turn into you to save the arm. Free the leg over their face, hook as they rotate and wrap a seat belt grip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the back take from armbar control in BJJ. Learn to convert 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Armbar",
-  "description": "Master the back take from armbar control in BJJ. Learn to convert failed armbar attempts into dominant back control using systematic grip and hook transitions.",
+  "description": "The Back Take from Armbar is for when they turn into you to save the arm. Free the leg over their face, hook as they rotate and wrap a seat belt grip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

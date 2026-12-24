@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Technical Mount | BJJ Submission | BJJ Graph"
-description: "Master the Armbar from Technical Mount in BJJ. Complete guide to setup mechanics, finishing details, and defensive counters for this high-percentage arm lock."
+description: "The Armbar from Technical Mount swings your leg over a flattened opponent's head. Sit back with the near arm trapped and raise your hips against the elbow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from Technical Mount in BJJ. Complete guide to s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Technical Mount",
-  "description": "Master the Armbar from Technical Mount in BJJ. Complete guide to setup mechanics, finishing details, and defensive counters for this high-percentage arm lock.",
+  "description": "The Armbar from Technical Mount swings your leg over a flattened opponent\u0027s head. Sit back with the near arm trapped and raise your hips against the elbow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kneebar | BJJ Technique | BJJ Graph"
-description: "Master the Rolling Kneebar Entry from Inverted Guard Guard. Dynamic leg attack using rotational momentum and inversion to capture the knee for hyperextension."
+description: "The Rolling Kneebar starts in Inverted Guard. You hook behind their knee, roll underneath them and thread your legs, ending belly down to extend the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Kneebar Entry from Inverted Guard Guard. Dynami
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kneebar",
-  "description": "Master the Rolling Kneebar Entry from Inverted Guard Guard. Dynamic leg attack using rotational momentum and inversion to capture the knee for hyperextension.",
+  "description": "The Rolling Kneebar starts in Inverted Guard. You hook behind their knee, roll underneath them and thread your legs, ending belly down to extend the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

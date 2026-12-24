@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Recovery from Flattened | BJJ Technique | BJJ Graph"
-description: "Master underhook recovery from flattened half guard in BJJ. Complete guide to frame creation, hip escape timing, and underhook insertion for guard recovery."
+description: "Underhook Recovery from Flattened starts by framing on hip or shoulder. Shrimp to make room, thread your arm under their far armpit and turn onto your side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master underhook recovery from flattened half guard in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Recovery from Flattened",
-  "description": "Master underhook recovery from flattened half guard in BJJ. Complete guide to frame creation, hip escape timing, and underhook insertion for guard recovery.",
+  "description": "Underhook Recovery from Flattened starts by framing on hip or shoulder. Shrimp to make room, thread your arm under their far armpit and turn onto your side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

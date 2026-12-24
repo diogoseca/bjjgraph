@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer | BJJ Submission Family | BJJ Graph"
-description: "Master the Calf Slicer in BJJ. Complete guide with safety protocols, setup from 50-50 and Truck, execution steps, and defense strategies for this compression lock."
+description: "The Calf Slicer puts your shin behind their knee and folds the lower leg over it. The calf and Achilles are crushed against that wedge until they tap."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Calf Slicer in BJJ. Complete guide with safety protocol
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Calf Slicer",
-  "description": "Master the Calf Slicer in BJJ. Complete guide with safety protocols, setup from 50-50 and Truck, execution steps, and defense strategies for this compression lock.",
+  "description": "The Calf Slicer puts your shin behind their knee and folds the lower leg over it. The calf and Achilles are crushed against that wedge until they tap.",
   "alternateName": ["Calf Crusher", "Calf Cutter"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

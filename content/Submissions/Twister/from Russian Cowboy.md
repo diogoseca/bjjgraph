@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Russian Cowboy | BJJ Submission | BJJ Graph"
-description: "Learn the Twister Finish from Russian Cowboy in BJJ. Spinal lock submission with step-by-step execution, defense strategies, and safety protocols."
+description: "The Twister from Russian Cowboy builds on a single hook. Swing your free leg over for a figure four, anchor the hips and then pull the head and far shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Twister Finish from Russian Cowboy in BJJ. Spinal lock s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Russian Cowboy",
-  "description": "Learn the Twister Finish from Russian Cowboy in BJJ. Spinal lock submission with step-by-step execution, defense strategies, and safety protocols.",
+  "description": "The Twister from Russian Cowboy builds on a single hook. Swing your free leg over for a figure four, anchor the hips and then pull the head and far shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

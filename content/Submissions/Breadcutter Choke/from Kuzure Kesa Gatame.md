@@ -4,7 +4,7 @@
 
 ---
 title: "Breadcutter Choke from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Breadcutter Choke from Kuzure Kesa Gatame with expert collar grip mechanics, finishing sequences, and defensive strategies for purple to brown belts."
+description: "From Kuzure Kesa Gatame, the Breadcutter Choke benefits from their trapped arm. Feed your hand into the far collar, turn the wrist and sprawl back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Breadcutter Choke from Kuzure Kesa Gatame with expert c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Breadcutter Choke from Kuzure Kesa Gatame",
-  "description": "Master the Breadcutter Choke from Kuzure Kesa Gatame with expert collar grip mechanics, finishing sequences, and defensive strategies for purple to brown belts.",
+  "description": "From Kuzure Kesa Gatame, the Breadcutter Choke benefits from their trapped arm. Feed your hand into the far collar, turn the wrist and sprawl back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

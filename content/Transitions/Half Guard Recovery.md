@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Recovery | BJJ Technique | BJJ Graph"
-description: "Master Half Guard Recovery from leg drag bottom. Step-by-step defense to recover knee shield position with precise timing and frame mechanics."
+description: "Half Guard Recovery rebuilds your guard from under Leg Drag Control. Frame, wait for their passing motion, shrimp toward them and insert a knee shield."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Half Guard Recovery from leg drag bottom. Step-by-step defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Recovery",
-  "description": "Master Half Guard Recovery from leg drag bottom. Step-by-step defense to recover knee shield position with precise timing and frame mechanics.",
+  "description": "Half Guard Recovery rebuilds your guard from under Leg Drag Control. Frame, wait for their passing motion, shrimp toward them and insert a knee shield.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

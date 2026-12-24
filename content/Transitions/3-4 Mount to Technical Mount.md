@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount to Technical Mount | BJJ Technique | BJJ Graph"
-description: "Master the 3-4 Mount to Technical Mount transition in BJJ. Complete execution guide with leg posting mechanics, back exposure reads, and drill progressions."
+description: "Moving from 3-4 Mount to Technical Mount starts when they turn or frame. Secure the near arm, lean that way and slide your posted knee up toward the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the 3-4 Mount to Technical Mount transition in BJJ. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount to Technical Mount",
-  "description": "Master the 3-4 Mount to Technical Mount transition in BJJ. Complete execution guide with leg posting mechanics, back exposure reads, and drill progressions.",
+  "description": "Moving from 3-4 Mount to Technical Mount starts when they turn or frame. Secure the near arm, lean that way and slide your posted knee up toward the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

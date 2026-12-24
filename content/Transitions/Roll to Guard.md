@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Guard | BJJ Technique | BJJ Graph"
-description: "Learn Roll to Guard escape from back control in BJJ. Forward roll from harness bottom to guard recovery. Complete attacker and defender perspectives."
+description: "Roll to Guard escapes Harness in one diagonal forward roll. Hold their choking arm with both hands, deal with the hooks, keep that grip and finish facing them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Roll to Guard escape from back control in BJJ. Forward roll 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Guard",
-  "description": "Learn Roll to Guard escape from back control in BJJ. Forward roll from harness bottom to guard recovery. Complete attacker and defender perspectives.",
+  "description": "Roll to Guard escapes Harness in one diagonal forward roll. Hold their choking arm with both hands, deal with the hooks, keep that grip and finish facing them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

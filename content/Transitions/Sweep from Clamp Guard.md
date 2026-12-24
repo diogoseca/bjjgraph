@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Clamp Guard in BJJ. Complete guide to exploiting arm isolation for high-percentage sweeps to mount using compromised opponent base."
+description: "With one of their arms clamped between your legs, the Sweep from Clamp Guard drives your hips toward that side, where they cannot post, and ends in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Clamp Guard in BJJ. Complete guide to exploi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Clamp Guard",
-  "description": "Master the Sweep from Clamp Guard in BJJ. Complete guide to exploiting arm isolation for high-percentage sweeps to mount using compromised opponent base.",
+  "description": "With one of their arms clamped between your legs, the Sweep from Clamp Guard drives your hips toward that side, where they cannot post, and ends in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

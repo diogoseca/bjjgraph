@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Body Triangle | BJJ Submission | BJJ Graph"
-description: "Master the bow and arrow choke from body triangle in BJJ. Learn deep collar grip mechanics, body extension finishing details, and proven defensive strategies."
+description: "The Bow and Arrow Choke from Body Triangle locks your legs round them to stop a turn. Feed the collar grip, move your other hand to the far leg and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bow and arrow choke from body triangle in BJJ. Learn de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Body Triangle",
-  "description": "Master the bow and arrow choke from body triangle in BJJ. Learn deep collar grip mechanics, body extension finishing details, and proven defensive strategies.",
+  "description": "The Bow and Arrow Choke from Body Triangle locks your legs round them to stop a turn. Feed the collar grip, move your other hand to the far leg and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

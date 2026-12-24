@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Entry | BJJ Technique | BJJ Graph"
-description: "Master the Deep Half Entry from Half Guard in BJJ. Complete guide with execution steps, counters, and defensive strategies for this high-percentage guard transition."
+description: "Deep Half Entry goes under them from Half Guard. Frame for space, underhook the near leg and rotate until your head sits below the line of their hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Deep Half Entry from Half Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Entry",
-  "description": "Master the Deep Half Entry from Half Guard in BJJ. Complete guide with execution steps, counters, and defensive strategies for this high-percentage guard transition.",
+  "description": "Deep Half Entry goes under them from Half Guard. Frame for space, underhook the near leg and rotate until your head sits below the line of their hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

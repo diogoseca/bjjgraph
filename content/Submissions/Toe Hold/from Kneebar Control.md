@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Kneebar Control | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from kneebar control in BJJ. Learn grip transitions, rotational finishing mechanics, and safe application for this essential leg lock chain attack."
+description: "A Toe Hold from Kneebar Control takes the foot when they bend the knee to defend. Cup the toes, lock a figure-four and twist the foot inward to finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from kneebar control in BJJ. Learn grip transi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Kneebar Control",
-  "description": "Master the toe hold from kneebar control in BJJ. Learn grip transitions, rotational finishing mechanics, and safe application for this essential leg lock chain attack.",
+  "description": "A Toe Hold from Kneebar Control takes the foot when they bend the knee to defend. Cup the toes, lock a figure-four and twist the foot inward to finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

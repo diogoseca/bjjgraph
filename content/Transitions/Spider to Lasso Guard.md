@@ -4,7 +4,7 @@
 
 ---
 title: "Spider to Lasso Guard | BJJ Technique | BJJ Graph"
-description: "Master the Spider to Lasso Guard transition in BJJ. Learn grip mechanics, shin threading technique, and timing windows to upgrade your open guard game."
+description: "Spider to Lasso Guard keeps the sleeve grip, takes your foot off that bicep and circles it under their arm until your shin lies across the tricep."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spider to Lasso Guard transition in BJJ. Learn grip mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider to Lasso Guard",
-  "description": "Master the Spider to Lasso Guard transition in BJJ. Learn grip mechanics, shin threading technique, and timing windows to upgrade your open guard game.",
+  "description": "Spider to Lasso Guard keeps the sleeve grip, takes your foot off that bicep and circles it under their arm until your shin lies across the tricep.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

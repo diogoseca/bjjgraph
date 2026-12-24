@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Kneebar Control | BJJ Submission | BJJ Graph"
-description: "Master the kneebar finish from kneebar control in BJJ. Step-by-step execution guide covering hip mechanics, leg control, defensive counters, and safety protocols."
+description: "The Kneebar from Kneebar Control tightens the grip on their lower leg and closes your hips to the knee. Pull through the bent-knee defense, then arch back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar finish from kneebar control in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Kneebar Control",
-  "description": "Master the kneebar finish from kneebar control in BJJ. Step-by-step execution guide covering hip mechanics, leg control, defensive counters, and safety protocols.",
+  "description": "The Kneebar from Kneebar Control tightens the grip on their lower leg and closes your hips to the knee. Pull through the bent-knee defense, then arch back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

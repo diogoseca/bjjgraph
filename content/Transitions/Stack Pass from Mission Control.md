@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Mission Control | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass from Mission Control in BJJ. Learn stacking pressure mechanics to collapse rubber guard and advance to half guard top position."
+description: "The Stack Pass from Mission Control drives your hips forward with elbows tight until the high guard collapses, then frees your arm and clears to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass from Mission Control in BJJ. Learn stacking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Mission Control",
-  "description": "Master the Stack Pass from Mission Control in BJJ. Learn stacking pressure mechanics to collapse rubber guard and advance to half guard top position.",
+  "description": "The Stack Pass from Mission Control drives your hips forward with elbows tight until the high guard collapses, then frees your arm and clears to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

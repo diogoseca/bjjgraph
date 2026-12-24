@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass from Knee Shield | BJJ Technique | BJJ Graph"
-description: "Master the Smash Pass from Knee Shield in BJJ. Step-by-step guide covering pressure mechanics, hip switching, and shield collapse to reach side control."
+description: "A Smash Pass from Knee Shield angles your torso, drives their shin across their own body and pins it with a hip switch before your legs walk past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Smash Pass from Knee Shield in BJJ. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass from Knee Shield",
-  "description": "Master the Smash Pass from Knee Shield in BJJ. Step-by-step guide covering pressure mechanics, hip switching, and shield collapse to reach side control.",
+  "description": "A Smash Pass from Knee Shield angles your torso, drives their shin across their own body and pins it with a hip switch before your legs walk past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

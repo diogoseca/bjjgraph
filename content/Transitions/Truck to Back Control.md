@@ -4,7 +4,7 @@
 
 ---
 title: "Truck to Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Truck to Back Control transition in BJJ. Learn hook insertion timing, seatbelt transfer, and systematic progression to the dominant back position."
+description: "Truck to Back Control slides you from across their body to behind it. Keep the chest connection, set the bottom hook first, then free your top leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Truck to Back Control transition in BJJ. Learn hook ins
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck to Back Control",
-  "description": "Master the Truck to Back Control transition in BJJ. Learn hook insertion timing, seatbelt transfer, and systematic progression to the dominant back position.",
+  "description": "Truck to Back Control slides you from across their body to behind it. Keep the chest connection, set the bottom hook first, then free your top leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

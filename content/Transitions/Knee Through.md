@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Through | BJJ Technique | BJJ Graph"
-description: "Master the Knee Through pass in BJJ. Systematic half guard passing technique using knee insertion and forward pressure to achieve side control."
+description: "Knee Through passes Shin-to-Shin Guard. With a crossface and their near arm controlled, you drive your trapped knee straight through and settle in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Through pass in BJJ. Systematic half guard passing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Through",
-  "description": "Master the Knee Through pass in BJJ. Systematic half guard passing technique using knee insertion and forward pressure to achieve side control.",
+  "description": "Knee Through passes Shin-to-Shin Guard. With a crossface and their near arm controlled, you drive your trapped knee straight through and settle in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

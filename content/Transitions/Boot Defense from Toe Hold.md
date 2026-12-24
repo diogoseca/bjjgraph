@@ -4,7 +4,7 @@
 
 ---
 title: "Boot Defense from Toe Hold | BJJ Technique | BJJ Graph"
-description: "Master the Boot Defense from Toe Hold in BJJ. Complete guide covering ankle rigidity mechanics, grip escape sequences, and guard recovery from leg entanglement."
+description: "Boot Defense from Toe Hold points your toes and turns the foot inward, making it rigid. That buys time to strip their grips and recover Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Boot Defense from Toe Hold in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boot Defense from Toe Hold",
-  "description": "Master the Boot Defense from Toe Hold in BJJ. Complete guide covering ankle rigidity mechanics, grip escape sequences, and guard recovery from leg entanglement.",
+  "description": "Boot Defense from Toe Hold points your toes and turns the foot inward, making it rigid. That buys time to strip their grips and recover Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

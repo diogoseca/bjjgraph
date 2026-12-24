@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata to Back | BJJ Technique | BJJ Graph"
-description: "Master the Omoplata to Back transition in BJJ. Convert your opponent's forward roll escape into dominant back control with hooks and seatbelt grip."
+description: "Omoplata to Back follows their forward roll out of the shoulder lock. You ride the trapped shoulder through, then add a hook, the seatbelt and a second hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Omoplata to Back transition in BJJ. Convert your oppone
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata to Back",
-  "description": "Master the Omoplata to Back transition in BJJ. Convert your opponent\u0027s forward roll escape into dominant back control with hooks and seatbelt grip.",
+  "description": "Omoplata to Back follows their forward roll out of the shoulder lock. You ride the trapped shoulder through, then add a hook, the seatbelt and a second hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

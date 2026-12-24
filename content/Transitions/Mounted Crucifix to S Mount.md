@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix to S Mount | BJJ Technique | BJJ Graph"
-description: "Learn the Mounted Crucifix to S Mount transition in BJJ. Step-by-step execution for arm isolation attacks and positional advancement to high-percentage submissions."
+description: "Mounted Crucifix to S Mount turns your hips toward the arm you keep, takes one leg out of the crucifix and brings it across their neck and chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Mounted Crucifix to S Mount transition in BJJ. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix to S Mount",
-  "description": "Learn the Mounted Crucifix to S Mount transition in BJJ. Step-by-step execution for arm isolation attacks and positional advancement to high-percentage submissions.",
+  "description": "Mounted Crucifix to S Mount turns your hips toward the arm you keep, takes one leg out of the crucifix and brings it across their neck and chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

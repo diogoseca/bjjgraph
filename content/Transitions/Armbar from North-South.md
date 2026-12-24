@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from North-South | BJJ Technique | BJJ Graph"
-description: "Master the Armbar from North-South in BJJ. Complete guide covering setup from North-South position, execution steps, counters, and defensive strategies."
+description: "The Armbar from North-South takes the near wrist and underhooks the elbow. You spin your hips toward that arm and land with a leg across their chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from North-South in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from North-South",
-  "description": "Master the Armbar from North-South in BJJ. Complete guide covering setup from North-South position, execution steps, counters, and defensive strategies.",
+  "description": "The Armbar from North-South takes the near wrist and underhooks the elbow. You spin your hips toward that arm and land with a leg across their chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

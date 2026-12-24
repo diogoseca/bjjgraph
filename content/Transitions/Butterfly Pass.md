@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Pass | BJJ Technique | BJJ Graph"
-description: "Master the Butterfly Pass in BJJ. Complete guide to neutralizing butterfly guard with pressure, base control, and systematic hook removal for side control."
+description: "The Butterfly Pass keeps a wide base and presses your chest forward. You remove one butterfly hook, then the other, and finish across in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Butterfly Pass in BJJ. Complete guide to neutralizing b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Pass",
-  "description": "Master the Butterfly Pass in BJJ. Complete guide to neutralizing butterfly guard with pressure, base control, and systematic hook removal for side control.",
+  "description": "The Butterfly Pass keeps a wide base and presses your chest forward. You remove one butterfly hook, then the other, and finish across in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

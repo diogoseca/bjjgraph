@@ -4,7 +4,7 @@
 
 ---
 title: "Counter heel hook | BJJ Technique | BJJ Graph"
-description: "Learn Counter Heel Hook from 50-50 Guard Bottom. Defensive leg attack that exploits opponent's overcommitment to their heel hook, turning defense into offense."
+description: "A Counter heel hook in 50-50 Guard hides your own heel behind a turned knee while you grab theirs, racing to finish as they commit to their attack."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Counter Heel Hook from 50-50 Guard Bottom. Defensive leg att
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter heel hook",
-  "description": "Learn Counter Heel Hook from 50-50 Guard Bottom. Defensive leg attack that exploits opponent\u0027s overcommitment to their heel hook, turning defense into offense.",
+  "description": "A Counter heel hook in 50-50 Guard hides your own heel behind a turned knee while you grab theirs, racing to finish as they commit to their attack.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

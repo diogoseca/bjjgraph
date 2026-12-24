@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Mounted Triangle | BJJ Submission | BJJ Graph"
-description: "Master the triangle choke from mounted triangle position. Learn finishing mechanics, angle adjustments, and defensive counters for this high-percentage BJJ submission."
+description: "With the Triangle Choke from Mounted Triangle, gravity helps you. Turn your hips across their neck, pull the head up and settle your weight through the lock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the triangle choke from mounted triangle position. Learn fi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Mounted Triangle",
-  "description": "Master the triangle choke from mounted triangle position. Learn finishing mechanics, angle adjustments, and defensive counters for this high-percentage BJJ submission.",
+  "description": "With the Triangle Choke from Mounted Triangle, gravity helps you. Turn your hips across their neck, pull the head up and settle your weight through the lock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

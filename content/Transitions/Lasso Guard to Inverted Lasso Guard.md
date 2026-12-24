@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard to Inverted Lasso Guard | BJJ Technique | BJJ Graph"
-description: "Master the transition to inverted lasso guard in BJJ. Learn inversion mechanics, grip retention, timing cues, and how to chain berimbolo entries from lasso."
+description: "Lasso Guard to Inverted Lasso Guard rolls you back onto your shoulders. You keep the lasso hook and sleeve grip tight and lift your hips once inverted."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to inverted lasso guard in BJJ. Learn invers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard to Inverted Lasso Guard",
-  "description": "Master the transition to inverted lasso guard in BJJ. Learn inversion mechanics, grip retention, timing cues, and how to chain berimbolo entries from lasso.",
+  "description": "Lasso Guard to Inverted Lasso Guard rolls you back onto your shoulders. You keep the lasso hook and sleeve grip tight and lift your hips once inverted.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

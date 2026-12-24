@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock to Saddle | BJJ Technique | BJJ Graph"
-description: "Learn Estima Lock to Saddle in BJJ. Backstep from footlock control to Inside Sankaku leg entanglement for heel hooks, kneebars, and calf slicers."
+description: "Estima Lock to Saddle backsteps around their trapped leg. Your inside leg slips between theirs, your outside leg locks over it and you take the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Estima Lock to Saddle in BJJ. Backstep from footlock control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock to Saddle",
-  "description": "Learn Estima Lock to Saddle in BJJ. Backstep from footlock control to Inside Sankaku leg entanglement for heel hooks, kneebars, and calf slicers.",
+  "description": "Estima Lock to Saddle backsteps around their trapped leg. Your inside leg slips between theirs, your outside leg locks over it and you take the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

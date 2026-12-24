@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Cut from Feet on Hips | BJJ Technique | BJJ Graph"
-description: "Master the knee cut pass from feet on hips guard in BJJ. Setup, execution steps, defensive counters, and training progressions for intermediate to advanced."
+description: "Knee Cut from Feet on Hips controls both knees, pushes the near foot off your hip, pins that leg and slides your knee across to Half Guard or Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee cut pass from feet on hips guard in BJJ. Setup, ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Cut from Feet on Hips",
-  "description": "Master the knee cut pass from feet on hips guard in BJJ. Setup, execution steps, defensive counters, and training progressions for intermediate to advanced.",
+  "description": "Knee Cut from Feet on Hips controls both knees, pushes the near foot off your hip, pins that leg and slides your knee across to Half Guard or Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

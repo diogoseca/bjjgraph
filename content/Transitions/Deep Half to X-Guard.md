@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half to X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Deep Half to X-Guard transition in BJJ. Complete guide covering entry mechanics, hook placement, and timing from attacker and defender perspectives."
+description: "Deep Half to X-Guard begins when the top player starts pulling their leg out. You rotate, slide hooks around it and across their hip, and lift."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Deep Half to X-Guard transition in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half to X-Guard",
-  "description": "Master the Deep Half to X-Guard transition in BJJ. Complete guide covering entry mechanics, hook placement, and timing from attacker and defender perspectives.",
+  "description": "Deep Half to X-Guard begins when the top player starts pulling their leg out. You rotate, slide hooks around it and across their hip, and lift.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

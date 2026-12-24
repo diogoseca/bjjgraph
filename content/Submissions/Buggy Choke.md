@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke | BJJ Submission | BJJ Graph"
-description: "Master the Buggy Choke in BJJ. Powerful half guard compression choke targeting the carotid arteries from bottom position with detailed attack and defense."
+description: "With the Buggy Choke, a flattened Half Guard player attacks the passer. Hold their arm and head, bring your knee over and pull your shin to choke them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Buggy Choke in BJJ. Powerful half guard compression cho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke",
-  "description": "Master the Buggy Choke in BJJ. Powerful half guard compression choke targeting the carotid arteries from bottom position with detailed attack and defense.",
+  "description": "With the Buggy Choke, a flattened Half Guard player attacks the passer. Hold their arm and head, bring your knee over and pull your shin to choke them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

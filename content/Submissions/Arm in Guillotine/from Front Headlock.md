@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the arm-in guillotine from front headlock with expert grip mechanics, step-by-step finishing sequences, and proven defensive strategies for BJJ."
+description: "The Arm in Guillotine from Front Headlock keeps their arm inside your grip as a wedge on the far side of the neck. Your wrist blade presses the near side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm-in guillotine from front headlock with expert grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine from Front Headlock",
-  "description": "Master the arm-in guillotine from front headlock with expert grip mechanics, step-by-step finishing sequences, and proven defensive strategies for BJJ.",
+  "description": "The Arm in Guillotine from Front Headlock keeps their arm inside your grip as a wedge on the far side of the neck. Your wrist blade presses the near side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

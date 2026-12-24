@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock Pass | BJJ Technique | BJJ Graph"
-description: "Master the Body Lock Pass in BJJ. Step-by-step pressure passing from Half Guard Top to Side Control with systematic connection and leg clearing mechanics."
+description: "With the Body Lock Pass you clasp your hands behind their back in Half Guard, flatten them, then free your trapped leg and arrive in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Body Lock Pass in BJJ. Step-by-step pressure passing fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock Pass",
-  "description": "Master the Body Lock Pass in BJJ. Step-by-step pressure passing from Half Guard Top to Side Control with systematic connection and leg clearing mechanics.",
+  "description": "With the Body Lock Pass you clasp your hands behind their back in Half Guard, flatten them, then free your trapped leg and arrive in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

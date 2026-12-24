@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Leg Drag | BJJ Submission | BJJ Graph"
-description: "Master the Darce choke from leg drag control in BJJ. Complete guide covering entry mechanics, finishing details, and defensive responses for grapplers."
+description: "The Darce Choke from Leg Drag catches them turning in to recover guard. Thread your arm through the gap at neck and armpit, lock the figure four and sprawl."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Darce choke from leg drag control in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Leg Drag",
-  "description": "Master the Darce choke from leg drag control in BJJ. Complete guide covering entry mechanics, finishing details, and defensive responses for grapplers.",
+  "description": "The Darce Choke from Leg Drag catches them turning in to recover guard. Thread your arm through the gap at neck and armpit, lock the figure four and sprawl.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

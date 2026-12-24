@@ -4,7 +4,7 @@
 
 ---
 title: "Re-pull Half Guard from Dogfight | BJJ Technique | BJJ Graph"
-description: "Master the Re-pull Half Guard from Dogfight in BJJ. Learn when to safely retreat from dogfight to half guard with proper frames and retention."
+description: "The Re-pull Half Guard from Dogfight is a chosen retreat when the underhook fight is slipping. Frame with your knee, post a hand and sit back onto your side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Re-pull Half Guard from Dogfight in BJJ. Learn when to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Re-pull Half Guard from Dogfight",
-  "description": "Master the Re-pull Half Guard from Dogfight in BJJ. Learn when to safely retreat from dogfight to half guard with proper frames and retention.",
+  "description": "The Re-pull Half Guard from Dogfight is a chosen retreat when the underhook fight is slipping. Frame with your knee, post a hand and sit back onto your side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

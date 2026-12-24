@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Butterfly Sweep in BJJ. Complete guide covering setup, execution from Butterfly Guard to Mount, defensive strategies, and counters."
+description: "The Butterfly Sweep from Butterfly Guard pulls their weight forward, posts a hand and lifts with a hook on their thigh, rolling them over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Butterfly Sweep in BJJ. Complete guide covering setup, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Sweep",
-  "description": "Master the Butterfly Sweep in BJJ. Complete guide covering setup, execution from Butterfly Guard to Mount, defensive strategies, and counters.",
+  "description": "The Butterfly Sweep from Butterfly Guard pulls their weight forward, posts a hand and lifts with a hook on their thigh, rolling them over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

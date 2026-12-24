@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice Pass | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slice Pass in BJJ. High-percentage guard passing technique from Half Guard to Side Control with systematic breakdowns for attackers and defenders."
+description: "The Knee Slice Pass cuts one knee across their trapped thighs while you hold the upper body, then frees your shin and drops your hips into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slice Pass in BJJ. High-percentage guard passing t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice Pass",
-  "description": "Master the Knee Slice Pass in BJJ. High-percentage guard passing technique from Half Guard to Side Control with systematic breakdowns for attackers and defenders.",
+  "description": "The Knee Slice Pass cuts one knee across their trapped thighs while you hold the upper body, then frees your shin and drops your hips into Side Control.",
   "alternateName": ["Knee Cut Pass", "Knee Cut", "Knee Slide Pass", "Knee Through Pass", "Knee Slide", "Knee Cut Through"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

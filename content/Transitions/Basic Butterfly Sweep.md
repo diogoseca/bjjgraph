@@ -4,7 +4,7 @@
 
 ---
 title: "Basic Butterfly Sweep | BJJ Technique | BJJ Graph"
-description: "Learn the Basic Butterfly Sweep in BJJ. Step-by-step execution from Butterfly Guard to Mount with defense strategies, counters, and variations."
+description: "The Basic Butterfly Sweep uses one butterfly hook under their free thigh, with an underhook and grips, to roll them from Half Butterfly and end in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Basic Butterfly Sweep in BJJ. Step-by-step execution fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Basic Butterfly Sweep",
-  "description": "Learn the Basic Butterfly Sweep in BJJ. Step-by-step execution from Butterfly Guard to Mount with defense strategies, counters, and variations.",
+  "description": "The Basic Butterfly Sweep uses one butterfly hook under their free thigh, with an underhook and grips, to roll them from Half Butterfly and end in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

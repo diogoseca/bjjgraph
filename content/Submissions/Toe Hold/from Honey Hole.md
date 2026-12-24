@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from Honey Hole in BJJ. Complete finishing guide with grip mechanics, rotational pressure application, defense strategies, and safety."
+description: "When the heel is hidden in Honey Hole, the Toe Hold from Honey Hole takes the forefoot instead. Tighten your leg triangle before you let go of the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from Honey Hole in BJJ. Complete finishing gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Honey Hole",
-  "description": "Master the toe hold from Honey Hole in BJJ. Complete finishing guide with grip mechanics, rotational pressure application, defense strategies, and safety.",
+  "description": "When the heel is hidden in Honey Hole, the Toe Hold from Honey Hole takes the forefoot instead. Tighten your leg triangle before you let go of the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

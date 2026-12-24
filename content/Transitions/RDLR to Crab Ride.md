@@ -4,7 +4,7 @@
 
 ---
 title: "RDLR to Crab Ride | BJJ Technique | BJJ Graph"
-description: "Master RDLR to Crab Ride in BJJ. Complete guide covering inversion mechanics, hook insertion, and systematic back exposure from reverse De La Riva guard."
+description: "RDLR to Crab Ride inverts under them but stops short of the full back take. You lift your hips, roll beneath and come out sideways to their spine with one hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master RDLR to Crab Ride in BJJ. Complete guide covering inversion
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "RDLR to Crab Ride",
-  "description": "Master RDLR to Crab Ride in BJJ. Complete guide covering inversion mechanics, hook insertion, and systematic back exposure from reverse De La Riva guard.",
+  "description": "RDLR to Crab Ride inverts under them but stops short of the full back take. You lift your hips, roll beneath and come out sideways to their spine with one hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

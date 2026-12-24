@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from 50-50 Guard | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from 50-50 Guard in BJJ. Learn setup, grip mechanics, finishing details, and critical safety protocols for this advanced leg lock."
+description: "From 50-50 Guard, the Heel Hook starts with winning the inside leg position. Keep your hips heavy, expose the heel, cup it with two hands and turn."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from 50-50 Guard in BJJ. Learn setup, grip me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from 50-50 Guard",
-  "description": "Master the heel hook from 50-50 Guard in BJJ. Learn setup, grip mechanics, finishing details, and critical safety protocols for this advanced leg lock.",
+  "description": "From 50-50 Guard, the Heel Hook starts with winning the inside leg position. Keep your hips heavy, expose the heel, cup it with two hands and turn.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

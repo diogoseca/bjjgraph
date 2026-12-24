@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Leg Attack | BJJ Technique | BJJ Graph"
-description: "Learn Counter Leg Attack from Inside Sankaku Bottom. Turn defense into offense by attacking opponent's free leg to reach 50-50 Guard or Ashi Garami."
+description: "The Counter Leg Attack from Inside Sankaku hides your trapped heel and threads your free leg around their spare one, into 50-50 Guard or Ashi Garami."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Counter Leg Attack from Inside Sankaku Bottom. Turn defense 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Leg Attack",
-  "description": "Learn Counter Leg Attack from Inside Sankaku Bottom. Turn defense into offense by attacking opponent\u0027s free leg to reach 50-50 Guard or Ashi Garami.",
+  "description": "The Counter Leg Attack from Inside Sankaku hides your trapped heel and threads your free leg around their spare one, into 50-50 Guard or Ashi Garami.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

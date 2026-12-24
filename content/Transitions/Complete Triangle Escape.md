@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Triangle Escape | BJJ Technique | BJJ Graph"
-description: "Master the complete triangle escape in BJJ. Step-by-step guide to posture recovery, stacking mechanics, and arm extraction for reliable triangle defense."
+description: "The Complete Triangle Escape stacks forward and circles toward your trapped arm side until there is space to rotate the arm out and pull your head clear."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the complete triangle escape in BJJ. Step-by-step guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Triangle Escape",
-  "description": "Master the complete triangle escape in BJJ. Step-by-step guide to posture recovery, stacking mechanics, and arm extraction for reliable triangle defense.",
+  "description": "The Complete Triangle Escape stacks forward and circles toward your trapped arm side until there is space to rotate the arm out and pull your head clear.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

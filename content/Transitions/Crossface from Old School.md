@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface from Old School | BJJ Technique | BJJ Graph"
-description: "Master the Crossface from Old School in BJJ. Flatten your opponent's lockdown guard with systematic crossface pressure to complete the pass to side control."
+description: "The Crossface from Old School anchors a whizzer, grinds your shoulder across their jaw until they flatten, then deals with the lockdown to pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Crossface from Old School in BJJ. Flatten your opponent
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface from Old School",
-  "description": "Master the Crossface from Old School in BJJ. Flatten your opponent\u0027s lockdown guard with systematic crossface pressure to complete the pass to side control.",
+  "description": "The Crossface from Old School anchors a whizzer, grinds your shoulder across their jaw until they flatten, then deals with the lockdown to pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

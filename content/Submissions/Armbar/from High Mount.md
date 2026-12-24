@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from High Mount | BJJ Submission | BJJ Graph"
-description: "Master the Armbar from High Mount in BJJ. Complete guide to setup mechanics, finishing sequences, defensive escapes, and progressive training methods."
+description: "From High Mount, the Armbar starts with both your hands on one arm. Plant a foot, post by their far ear, swing your leg over their head and sit back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from High Mount in BJJ. Complete guide to setup 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from High Mount",
-  "description": "Master the Armbar from High Mount in BJJ. Complete guide to setup mechanics, finishing sequences, defensive escapes, and progressive training methods.",
+  "description": "From High Mount, the Armbar starts with both your hands on one arm. Plant a foot, post by their far ear, swing your leg over their head and sit back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

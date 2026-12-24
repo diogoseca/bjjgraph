@@ -4,7 +4,7 @@
 
 ---
 title: "Bodylock Pass from Seated | BJJ Technique | BJJ Graph"
-description: "Master the Bodylock Pass from Seated Guard in BJJ. Learn grip strategies, level changes, and pressure mechanics to complete this high-percentage pass."
+description: "Bodylock Pass from Seated locks your arms around their lower torso, drives the seated player back and swings your hips past their legs to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bodylock Pass from Seated Guard in BJJ. Learn grip stra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bodylock Pass from Seated",
-  "description": "Master the Bodylock Pass from Seated Guard in BJJ. Learn grip strategies, level changes, and pressure mechanics to complete this high-percentage pass.",
+  "description": "Bodylock Pass from Seated locks your arms around their lower torso, drives the seated player back and swings your hips past their legs to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

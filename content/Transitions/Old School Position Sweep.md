@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Position Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Old School Position Sweep from half guard lockdown. Expert guide to sweep mechanics, timing, counters, and drilling progressions for BJJ athletes."
+description: "The Old School Position Sweep is done from your side with Lockdown, underhook and head wrap. Stretch their trapped leg, drive in a circle and roll up to Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Old School Position Sweep from half guard lockdown. Exp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Position Sweep",
-  "description": "Master the Old School Position Sweep from half guard lockdown. Expert guide to sweep mechanics, timing, counters, and drilling progressions for BJJ athletes.",
+  "description": "The Old School Position Sweep is done from your side with Lockdown, underhook and head wrap. Stretch their trapped leg, drive in a circle and roll up to Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

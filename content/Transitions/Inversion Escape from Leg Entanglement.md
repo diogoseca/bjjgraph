@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape from Leg Entanglement | BJJ Technique | BJJ Graph"
-description: "Master the inversion escape from leg entanglement in BJJ. Complete guide to rolling mechanics, heel protection, timing windows, and butterfly guard recovery."
+description: "Inversion Escape from Leg Entanglement rolls over the shoulder on the trapped side, with a foot on their hip, to carry your knee past their legs and sit up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the inversion escape from leg entanglement in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape from Leg Entanglement",
-  "description": "Master the inversion escape from leg entanglement in BJJ. Complete guide to rolling mechanics, heel protection, timing windows, and butterfly guard recovery.",
+  "description": "Inversion Escape from Leg Entanglement rolls over the shoulder on the trapped side, with a foot on their hip, to carry your knee past their legs and sit up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

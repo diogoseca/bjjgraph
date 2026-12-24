@@ -4,7 +4,7 @@
 
 ---
 title: "Chin Strap Guillotine from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the Chin Strap Guillotine in BJJ. High-control choke targeting the neck from front headlock positions with figure-four grip and shoulder drive mechanics."
+description: "The Chin Strap Guillotine from Front Headlock slips a forearm under their chin to your other biceps. Pull the chin in and drive your shoulder forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Chin Strap Guillotine in BJJ. High-control choke target
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chin Strap Guillotine from Front Headlock",
-  "description": "Master the Chin Strap Guillotine in BJJ. High-control choke targeting the neck from front headlock positions with figure-four grip and shoulder drive mechanics.",
+  "description": "The Chin Strap Guillotine from Front Headlock slips a forearm under their chin to your other biceps. Pull the chin in and drive your shoulder forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

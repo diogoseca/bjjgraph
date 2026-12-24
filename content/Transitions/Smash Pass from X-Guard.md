@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass from X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Smash Pass from X-Guard in BJJ. Step-by-step guide covering pressure passing mechanics, counters, and defensive strategies for all levels."
+description: "The Smash Pass from X-Guard sinks your hips below their hooks and drives forward to flatten their legs, so you can extract yours and settle in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Smash Pass from X-Guard in BJJ. Step-by-step guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass from X-Guard",
-  "description": "Master the Smash Pass from X-Guard in BJJ. Step-by-step guide covering pressure passing mechanics, counters, and defensive strategies for all levels.",
+  "description": "The Smash Pass from X-Guard sinks your hips below their hooks and drives forward to flatten their legs, so you can extract yours and settle in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Pass | BJJ Technique | BJJ Graph"
-description: "Master the Pressure Pass in BJJ. Complete guide to heavy pressure guard passing with systematic weight distribution, crossface control, and incremental advancement."
+description: "The Pressure Pass works from Combat Base by weight, not speed. You pin their legs, drive your chest in, take a crossface or underhook and clear the near leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Pressure Pass in BJJ. Complete guide to heavy pressure 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Pass",
-  "description": "Master the Pressure Pass in BJJ. Complete guide to heavy pressure guard passing with systematic weight distribution, crossface control, and incremental advancement.",
+  "description": "The Pressure Pass works from Combat Base by weight, not speed. You pin their legs, drive your chest in, take a crossface or underhook and clear the near leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

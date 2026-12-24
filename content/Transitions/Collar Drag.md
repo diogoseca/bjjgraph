@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag | BJJ Technique | BJJ Graph"
-description: "Master the Collar Drag in BJJ. Essential standing technique for creating angles and transitioning to back control through collar and arm manipulation."
+description: "The Collar Drag from standing yanks their collar across their body as you hold the arm and step outside, turning them until you can reach their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Collar Drag in BJJ. Essential standing technique for cr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag",
-  "description": "Master the Collar Drag in BJJ. Essential standing technique for creating angles and transitioning to back control through collar and arm manipulation.",
+  "description": "The Collar Drag from standing yanks their collar across their body as you hold the arm and step outside, turning them until you can reach their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

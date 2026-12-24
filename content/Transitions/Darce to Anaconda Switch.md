@@ -4,7 +4,7 @@
 
 ---
 title: "Darce to Anaconda Switch | BJJ Technique | BJJ Graph"
-description: "Master the Darce to Anaconda Switch in BJJ. Complete guide to grip reconfiguration mechanics, timing windows, and chain attacks from front headlock control."
+description: "When a Darce is defended, the Darce to Anaconda Switch releases the lock, re-threads the choking arm under their near arm and clasps a new grip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Darce to Anaconda Switch in BJJ. Complete guide to grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce to Anaconda Switch",
-  "description": "Master the Darce to Anaconda Switch in BJJ. Complete guide to grip reconfiguration mechanics, timing windows, and chain attacks from front headlock control.",
+  "description": "When a Darce is defended, the Darce to Anaconda Switch releases the lock, re-threads the choking arm under their near arm and clasps a new grip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Harness | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Harness in BJJ. Complete guide to grip transitions, choking mechanics, defense strategies, and safety protocols."
+description: "The Rear Naked Choke from Harness walks your choking arm toward the neck bit by bit. Clear the hands on your wrist, slide under the chin and lock a figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Harness in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Harness",
-  "description": "Master the Rear Naked Choke from Harness in BJJ. Complete guide to grip transitions, choking mechanics, defense strategies, and safety protocols.",
+  "description": "The Rear Naked Choke from Harness walks your choking arm toward the neck bit by bit. Clear the hands on your wrist, slide under the chin and lock a figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

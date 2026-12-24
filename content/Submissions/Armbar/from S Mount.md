@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from S Mount | BJJ Submission | BJJ Graph"
-description: "Master the Armbar from S Mount in BJJ. Step-by-step guide covering setup, execution mechanics, finishing details, and defensive strategies for all levels."
+description: "In S Mount the Armbar finds your leg already set over their head. Hold the wrist with both hands, pinch your knees, lean back and raise your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from S Mount in BJJ. Step-by-step guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from S Mount",
-  "description": "Master the Armbar from S Mount in BJJ. Step-by-step guide covering setup, execution mechanics, finishing details, and defensive strategies for all levels.",
+  "description": "In S Mount the Armbar finds your leg already set over their head. Hold the wrist with both hands, pinch your knees, lean back and raise your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

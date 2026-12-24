@@ -4,7 +4,7 @@
 
 ---
 title: "Knee on Belly | BJJ Technique | BJJ Graph"
-description: "Master the Knee on Belly transition in BJJ. Learn proper knee placement, grips, and balance from Side Control to create pressure and submissions."
+description: "Knee on Belly is reached from Side Control by driving your near knee across their torso and planting your far foot wide, your weight going through the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee on Belly transition in BJJ. Learn proper knee plac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee on Belly",
-  "description": "Master the Knee on Belly transition in BJJ. Learn proper knee placement, grips, and balance from Side Control to create pressure and submissions.",
+  "description": "Knee on Belly is reached from Side Control by driving your near knee across their torso and planting your far foot wide, your weight going through the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

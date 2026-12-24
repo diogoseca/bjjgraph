@@ -4,7 +4,7 @@
 
 ---
 title: "Limp Leg Escape to Pass | BJJ Technique | BJJ Graph"
-description: "Master the Limp Leg Escape from Electric Chair in BJJ. Nullify lockdown pressure through deliberate leg relaxation and systematic extraction to pass."
+description: "The Limp Leg Escape to Pass counters the Electric Chair. Get a crossface, relax your trapped leg fully, part their feet and pull your knee through to pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Limp Leg Escape from Electric Chair in BJJ. Nullify loc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Limp Leg Escape to Pass",
-  "description": "Master the Limp Leg Escape from Electric Chair in BJJ. Nullify lockdown pressure through deliberate leg relaxation and systematic extraction to pass.",
+  "description": "The Limp Leg Escape to Pass counters the Electric Chair. Get a crossface, relax your trapped leg fully, part their feet and pull your knee through to pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

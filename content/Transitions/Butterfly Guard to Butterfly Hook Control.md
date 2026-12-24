@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Butterfly Hook Control | BJJ Technique | BJJ Graph"
-description: "Master the transition to Butterfly Hook Control in BJJ. Learn to consolidate double hooks from butterfly guard for powerful sweeps and back takes."
+description: "Butterfly Guard to Butterfly Hook Control tightens a loose guard. Sit up, drive both hooks deep toward the hip crease and lock down your upper body grips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to Butterfly Hook Control in BJJ. Learn to c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Butterfly Hook Control",
-  "description": "Master the transition to Butterfly Hook Control in BJJ. Learn to consolidate double hooks from butterfly guard for powerful sweeps and back takes.",
+  "description": "Butterfly Guard to Butterfly Hook Control tightens a loose guard. Sit up, drive both hooks deep toward the hip crease and lock down your upper body grips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

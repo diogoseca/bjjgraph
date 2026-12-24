@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Cross Ashi-Garami | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Cross Ashi-Garami in BJJ. Complete guide to reversing leg entanglements and reaching Side Control using systematic leverage principles."
+description: "The Sweep from Cross Ashi-Garami starts with upper body control. Post your free foot, bridge or sit up to topple them, then free your trapped leg on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Cross Ashi-Garami in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Cross Ashi-Garami",
-  "description": "Master the Sweep from Cross Ashi-Garami in BJJ. Complete guide to reversing leg entanglements and reaching Side Control using systematic leverage principles.",
+  "description": "The Sweep from Cross Ashi-Garami starts with upper body control. Post your free foot, bridge or sit up to topple them, then free your trapped leg on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

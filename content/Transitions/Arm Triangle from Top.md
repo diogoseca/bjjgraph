@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Top | BJJ Technique | BJJ Graph"
-description: "Master the Arm Triangle from Top in BJJ. Complete guide to setup from Side Control, walk-around finish, and chain attacks with defensive strategies."
+description: "The Arm Triangle from Top starts with a crossface in Side Control. Push their near elbow across, tuck your head by it, lock your hands and walk around."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Triangle from Top in BJJ. Complete guide to setup f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Top",
-  "description": "Master the Arm Triangle from Top in BJJ. Complete guide to setup from Side Control, walk-around finish, and chain attacks with defensive strategies.",
+  "description": "The Arm Triangle from Top starts with a crossface in Side Control. Push their near elbow across, tuck your head by it, lock your hands and walk around.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

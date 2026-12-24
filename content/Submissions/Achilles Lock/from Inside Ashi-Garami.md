@@ -4,7 +4,7 @@
 
 ---
 title: "Achilles Lock from Inside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade placement, hip extension mechanics, safety protocols, and defensive counters from the entanglement."
+description: "The Achilles Lock from Inside Ashi-Garami lays the forearm edge across the tendon above their heel. Extending your hips compresses it until they tap."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade pla
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Achilles Lock from Inside Ashi-Garami",
-  "description": "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade placement, hip extension mechanics, safety protocols, and defensive counters from the entanglement.",
+  "description": "The Achilles Lock from Inside Ashi-Garami lays the forearm edge across the tendon above their heel. Extending your hips compresses it until they tap.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

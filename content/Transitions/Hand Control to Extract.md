@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Control to Extract | BJJ Technique | BJJ Graph"
-description: "Master hand control extraction from gogoplata in BJJ. Systematic grip fighting and head extraction technique for escaping shin-across-throat control."
+description: "Hand Control to Extract escapes the gogoplata from the top. Strip the hands holding their own foot behind your head, then shift your hips and pull free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master hand control extraction from gogoplata in BJJ. Systematic g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Control to Extract",
-  "description": "Master hand control extraction from gogoplata in BJJ. Systematic grip fighting and head extraction technique for escaping shin-across-throat control.",
+  "description": "Hand Control to Extract escapes the gogoplata from the top. Strip the hands holding their own foot behind your head, then shift your hips and pull free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

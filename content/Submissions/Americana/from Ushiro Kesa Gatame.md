@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Ushiro Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from Ushiro Kesa Gatame. Complete finishing guide covering setup, execution, counters, and safety protocols."
+description: "The Americana from Ushiro Kesa Gatame attacks their far arm. Pin the wrist beside their head, thread a figure four and paint their knuckles along the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from Ushiro Kesa Gatame. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Ushiro Kesa Gatame",
-  "description": "Master the Americana shoulder lock from Ushiro Kesa Gatame. Complete finishing guide covering setup, execution, counters, and safety protocols.",
+  "description": "The Americana from Ushiro Kesa Gatame attacks their far arm. Pin the wrist beside their head, thread a figure four and paint their knuckles along the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Guillotine Control | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from guillotine control in BJJ. Step-by-step guide to reestablishing open guard with frames and hip movement after a failed guillotine."
+description: "Guard Recovery from Guillotine Control gives up a failing choke. You set your legs as a barrier first, then let go, frame with your hands and shrimp out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from guillotine control in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Guillotine Control",
-  "description": "Master guard recovery from guillotine control in BJJ. Step-by-step guide to reestablishing open guard with frames and hip movement after a failed guillotine.",
+  "description": "Guard Recovery from Guillotine Control gives up a failing choke. You set your legs as a barrier first, then let go, frame with your hands and shrimp out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

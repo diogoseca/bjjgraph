@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Guard from Truck | BJJ Technique | BJJ Graph"
-description: "Master the Roll to Guard escape from Truck position in BJJ. Complete guide covering timing, rolling mechanics, leg extraction, and guard recovery."
+description: "Roll to Guard from Truck leaves before the attack is set. Push their boot off your hip, roll forward as they lean in and pull your trapped leg free on the way."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll to Guard escape from Truck position in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Guard from Truck",
-  "description": "Master the Roll to Guard escape from Truck position in BJJ. Complete guide covering timing, rolling mechanics, leg extraction, and guard recovery.",
+  "description": "Roll to Guard from Truck leaves before the attack is set. Push their boot off your hip, roll forward as they lean in and pull your trapped leg free on the way.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder Walk Escape from Back | BJJ Technique | BJJ Graph"
-description: "Master the shoulder walk escape from back control in BJJ. Complete guide to sliding below hooks and recovering position using systematic shoulder movement."
+description: "The shoulder walk escape inches your torso down by driving off each shoulder in turn while you protect your neck, until their hooks are loose to clear."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the shoulder walk escape from back control in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder Walk Escape from Back",
-  "description": "Master the shoulder walk escape from back control in BJJ. Complete guide to sliding below hooks and recovering position using systematic shoulder movement.",
+  "description": "The shoulder walk escape inches your torso down by driving off each shoulder in turn while you protect your neck, until their hooks are loose to clear.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

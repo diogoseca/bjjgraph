@@ -4,7 +4,7 @@
 
 ---
 title: "Switch to Triangle | BJJ Technique | BJJ Graph"
-description: "Master the Switch to Triangle in BJJ. Learn to chain failed attacks into triangle choke from closed guard with step-by-step execution and defense."
+description: "Switch to Triangle turns their defense of your armbar, kimura, omoplata or sweep into a new attack: angle your hips and throw a leg across their neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Switch to Triangle in BJJ. Learn to chain failed attack
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Switch to Triangle",
-  "description": "Master the Switch to Triangle in BJJ. Learn to chain failed attacks into triangle choke from closed guard with step-by-step execution and defense.",
+  "description": "Switch to Triangle turns their defense of your armbar, kimura, omoplata or sweep into a new attack: angle your hips and throw a leg across their neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke Side | BJJ Submission Family | BJJ Graph"
-description: "Master Triangle Choke Side from top position in BJJ. Complete safety guide covering setup from side control, execution mechanics, and defense patterns."
+description: "The Triangle Choke Side is a triangle from on top, as in Side Control. One of their arms is trapped across the neck and your legs close at a right angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Choke Side from top position in BJJ. Complete safe
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Triangle Choke Side",
-  "description": "Master Triangle Choke Side from top position in BJJ. Complete safety guide covering setup from side control, execution mechanics, and defense patterns.",
+  "description": "The Triangle Choke Side is a triangle from on top, as in Side Control. One of their arms is trapped across the neck and your legs close at a right angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

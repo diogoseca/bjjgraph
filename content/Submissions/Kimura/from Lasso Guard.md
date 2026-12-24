@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Lasso Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Lasso Guard top position. Learn setup mechanics, figure-four grip details, finishing sequences, and defensive counters."
+description: "The Kimura from Lasso Guard is the top player's answer to the free hand. Flatten them, thread a figure four on the arm outside the lasso and turn it back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Lasso Guard top position. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Lasso Guard",
-  "description": "Master the Kimura shoulder lock from Lasso Guard top position. Learn setup mechanics, figure-four grip details, finishing sequences, and defensive counters.",
+  "description": "The Kimura from Lasso Guard is the top player\u0027s answer to the free hand. Flatten them, thread a figure four on the arm outside the lasso and turn it back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Armbar | BJJ Technique | BJJ Graph"
-description: "Master the Triangle from Armbar transition in BJJ. Exploit armbar defense reactions to secure a high-percentage triangle choke from armbar control."
+description: "Triangle from Armbar answers clasped hands, a bent arm or stacking. Keep the arm, uncross your legs, swing one behind their neck and lock the triangle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Triangle from Armbar transition in BJJ. Exploit armbar 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Armbar",
-  "description": "Master the Triangle from Armbar transition in BJJ. Exploit armbar defense reactions to secure a high-percentage triangle choke from armbar control.",
+  "description": "Triangle from Armbar answers clasped hands, a bent arm or stacking. Keep the arm, uncross your legs, swing one behind their neck and lock the triangle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

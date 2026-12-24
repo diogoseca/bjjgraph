@@ -4,7 +4,7 @@
 
 ---
 title: "Baratoplata Setup | BJJ Technique | BJJ Graph"
-description: "Master the Baratoplata Setup from Meathook. Step-by-step shoulder lock entry using shin control and figure-four grip for rotational shoulder attack."
+description: "The Baratoplata Setup starts from the Meathook with your shin pressing their arm. You thread your arm through, grab your own wrist and turn toward that side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Baratoplata Setup from Meathook. Step-by-step shoulder 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Baratoplata Setup",
-  "description": "Master the Baratoplata Setup from Meathook. Step-by-step shoulder lock entry using shin control and figure-four grip for rotational shoulder attack.",
+  "description": "The Baratoplata Setup starts from the Meathook with your shin pressing their arm. You thread your arm through, grab your own wrist and turn toward that side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

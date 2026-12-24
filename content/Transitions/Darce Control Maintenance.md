@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Control Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Darce Control maintenance in BJJ. Complete guide to grip retention, pressure adjustments, and systematic position management to prevent escapes."
+description: "Darce Control Maintenance holds the choke position as they fight it. Keep the arm deep, your shoulder on their head and your hips at a right angle to the spine."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Darce Control maintenance in BJJ. Complete guide to grip re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Control Maintenance",
-  "description": "Master Darce Control maintenance in BJJ. Complete guide to grip retention, pressure adjustments, and systematic position management to prevent escapes.",
+  "description": "Darce Control Maintenance holds the choke position as they fight it. Keep the arm deep, your shoulder on their head and your hips at a right angle to the spine.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

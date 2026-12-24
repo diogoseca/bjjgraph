@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Lasso Guard | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from lasso guard. Learn grip transitions, rotation mechanics, and belly-down finishing details for this guard submission."
+description: "From Lasso Guard, the Belly Down Armbar uses your shin across their triceps to isolate the arm. Break posture, swing a leg over and only then unthread."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from lasso guard. Learn grip t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Lasso Guard",
-  "description": "Master the belly down armbar finish from lasso guard. Learn grip transitions, rotation mechanics, and belly-down finishing details for this guard submission.",
+  "description": "From Lasso Guard, the Belly Down Armbar uses your shin across their triceps to isolate the arm. Break posture, swing a leg over and only then unthread.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

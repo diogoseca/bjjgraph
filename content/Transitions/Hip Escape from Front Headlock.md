@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Front Headlock | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from front headlock in BJJ. Complete guide to guard recovery with timing, execution mechanics, common mistakes, and counter-strategies."
+description: "For the Hip Escape from Front Headlock, tuck your chin, frame on their hip, bridge and shrimp sideways. Bring your knee inside and close your guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from front headlock in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Front Headlock",
-  "description": "Master the hip escape from front headlock in BJJ. Complete guide to guard recovery with timing, execution mechanics, common mistakes, and counter-strategies.",
+  "description": "For the Hip Escape from Front Headlock, tuck your chin, frame on their hip, bridge and shrimp sideways. Bring your knee inside and close your guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape from X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Standing Escape from X-Guard in BJJ. Systematic techniques for breaking hooks, recovering base, and returning to neutral standing safely."
+description: "The Standing Escape from X-Guard peels the grip off your ankle, pushes away the outside leg and then turns your knee out to release the inside hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing Escape from X-Guard in BJJ. Systematic techniq
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape from X-Guard",
-  "description": "Master the Standing Escape from X-Guard in BJJ. Systematic techniques for breaking hooks, recovering base, and returning to neutral standing safely.",
+  "description": "The Standing Escape from X-Guard peels the grip off your ankle, pushes away the outside leg and then turns your knee out to release the inside hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

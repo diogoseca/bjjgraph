@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Twister Side Control | BJJ Submission | BJJ Graph"
-description: "Learn the Arm Triangle from Twister Side Control in BJJ. Complete guide covering grip transitions, finishing mechanics, and defensive counters."
+description: "From Twister Side Control, the Arm Triangle traps the arm they frame with. Pin it with your chest, swim to head and arm and drop your hip to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Arm Triangle from Twister Side Control in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Twister Side Control",
-  "description": "Learn the Arm Triangle from Twister Side Control in BJJ. Complete guide covering grip transitions, finishing mechanics, and defensive counters.",
+  "description": "From Twister Side Control, the Arm Triangle traps the arm they frame with. Pin it with your chest, swim to head and arm and drop your hip to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

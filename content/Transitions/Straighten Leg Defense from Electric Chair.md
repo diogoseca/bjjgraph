@@ -4,7 +4,7 @@
 
 ---
 title: "Straighten Leg Defense from Electric Chair | BJJ Technique | BJJ Graph"
-description: "Learn the Straighten Leg Defense from Electric Chair in BJJ. Counter the lockdown split by extending your trapped leg to escape back to half guard top."
+description: "The Straighten Leg Defense answers the Electric Chair. You secure your upper body, extend the trapped leg with your hips and pull it back to half guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Straighten Leg Defense from Electric Chair in BJJ. Count
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straighten Leg Defense from Electric Chair",
-  "description": "Learn the Straighten Leg Defense from Electric Chair in BJJ. Counter the lockdown split by extending your trapped leg to escape back to half guard top.",
+  "description": "The Straighten Leg Defense answers the Electric Chair. You secure your upper body, extend the trapped leg with your hips and pull it back to half guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

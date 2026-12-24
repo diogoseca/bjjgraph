@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Armbar from Side Control in BJJ. Complete guide covering setup from top position, finishing mechanics, and defensive strategies for all levels."
+description: "From Side Control, the Armbar isolates their near arm before you step a leg over the head. Lay the arm across your hips, thumb up, and extend into it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from Side Control in BJJ. Complete guide coverin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Side Control",
-  "description": "Master the Armbar from Side Control in BJJ. Complete guide covering setup from top position, finishing mechanics, and defensive strategies for all levels.",
+  "description": "From Side Control, the Armbar isolates their near arm before you step a leg over the head. Lay the arm across your hips, thumb up, and extend into it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

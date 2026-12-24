@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Back | BJJ Technique | BJJ Graph"
-description: "Learn Triangle from Back in BJJ. Step-by-step setup from Harness to Rear Triangle control. Master the leg threading sequence and chain attacks."
+description: "The Triangle from Back answers hands buried on your choking arm. Thread a leg over the shoulder from the harness and lock the head and one arm inside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Triangle from Back in BJJ. Step-by-step setup from Harness t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Back",
-  "description": "Learn Triangle from Back in BJJ. Step-by-step setup from Harness to Rear Triangle control. Master the leg threading sequence and chain attacks.",
+  "description": "The Triangle from Back answers hands buried on your choking arm. Thread a leg over the shoulder from the harness and lock the head and one arm inside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

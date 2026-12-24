@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Shoulder of Justice | BJJ Submission | BJJ Graph"
-description: "Master the North-South Choke from Shoulder of Justice with detailed grip mechanics, transition steps, and finishing pressure. Complete BJJ submission guide."
+description: "The North-South Choke from Shoulder of Justice trades jaw pressure for a neck grip. Thread your arm, step your hips toward their head, clasp hands and sprawl."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Choke from Shoulder of Justice with detaile
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Shoulder of Justice",
-  "description": "Master the North-South Choke from Shoulder of Justice with detailed grip mechanics, transition steps, and finishing pressure. Complete BJJ submission guide.",
+  "description": "The North-South Choke from Shoulder of Justice trades jaw pressure for a neck grip. Thread your arm, step your hips toward their head, clasp hands and sprawl.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

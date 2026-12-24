@@ -4,7 +4,7 @@
 
 ---
 title: "Peterson Roll | BJJ Technique | BJJ Graph"
-description: "Master the Peterson Roll escape from turtle in BJJ. Step-by-step execution for reversing position and achieving top control with expert technique."
+description: "The Peterson Roll answers a reach from behind when you are in Turtle. Catch their wrist, post your far arm and shoot your near hip through to roll on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Peterson Roll escape from turtle in BJJ. Step-by-step e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peterson Roll",
-  "description": "Master the Peterson Roll escape from turtle in BJJ. Step-by-step execution for reversing position and achieving top control with expert technique.",
+  "description": "The Peterson Roll answers a reach from behind when you are in Turtle. Catch their wrist, post your far arm and shoot your near hip through to roll on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

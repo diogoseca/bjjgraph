@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the arm triangle from Kuzure Kesa Gatame with setup mechanics, finishing angles, and escape strategies for this powerful modified scarf hold choke."
+description: "From Kuzure Kesa Gatame, the Arm Triangle walks their trapped arm up against the neck. Thread your arm behind their head, lock the grip and drop a hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm triangle from Kuzure Kesa Gatame with setup mechani
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Kuzure Kesa Gatame",
-  "description": "Master the arm triangle from Kuzure Kesa Gatame with setup mechanics, finishing angles, and escape strategies for this powerful modified scarf hold choke.",
+  "description": "From Kuzure Kesa Gatame, the Arm Triangle walks their trapped arm up against the neck. Thread your arm behind their head, lock the grip and drop a hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

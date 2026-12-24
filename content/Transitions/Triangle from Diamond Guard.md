@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Master the triangle setup from Diamond Guard in BJJ. Convert overhook and head control into a locked triangle through systematic grip switching and hip angling."
+description: "For the Triangle from Diamond Guard, trade the hand on their head for a wrist grip, open your guard, angle your hips and shoot a leg over the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the triangle setup from Diamond Guard in BJJ. Convert overh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Diamond Guard",
-  "description": "Master the triangle setup from Diamond Guard in BJJ. Convert overhook and head control into a locked triangle through systematic grip switching and hip angling.",
+  "description": "For the Triangle from Diamond Guard, trade the hand on their head for a wrist grip, open your guard, angle your hips and shoot a leg over the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

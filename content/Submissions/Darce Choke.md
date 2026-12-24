@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Darce Choke in BJJ. Complete guide covering setup requirements, finishing mechanics, safety protocols, and defensive strategies from multiple positions."
+description: "The Darce Choke threads one arm under their near armpit and across the neck. A figure four closes it, using their trapped shoulder against their neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Darce Choke in BJJ. Complete guide covering setup requi
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Darce Choke",
-  "description": "Master the Darce Choke in BJJ. Complete guide covering setup requirements, finishing mechanics, safety protocols, and defensive strategies from multiple positions.",
+  "description": "The Darce Choke threads one arm under their near armpit and across the neck. A figure four closes it, using their trapped shoulder against their neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

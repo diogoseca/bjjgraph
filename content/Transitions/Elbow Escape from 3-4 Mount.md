@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape from 3-4 Mount | BJJ Technique | BJJ Graph"
-description: "Master the Elbow Escape from 3-4 Mount in BJJ. Complete guide to hip escape mechanics, frame creation, and half guard recovery from asymmetric mount."
+description: "The Elbow Escape from 3-4 Mount bridges toward the mounted knee, then shrimps to the lighter posted leg side so your knee slips in for Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Elbow Escape from 3-4 Mount in BJJ. Complete guide to h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape from 3-4 Mount",
-  "description": "Master the Elbow Escape from 3-4 Mount in BJJ. Complete guide to hip escape mechanics, frame creation, and half guard recovery from asymmetric mount.",
+  "description": "The Elbow Escape from 3-4 Mount bridges toward the mounted knee, then shrimps to the lighter posted leg side so your knee slips in for Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Guard Elevation Sweep | BJJ Technique | BJJ Graph"
-description: "Master Inverted Guard Elevation Sweep in BJJ. Inverted guard sweep using hip elevation and leg hooks to transition from Inverted Guard directly to Mount."
+description: "The Inverted Guard Elevation Sweep bases on your shoulders, hooks behind their knees and holds the ankles, then drives your hips up to tip them back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inverted Guard Elevation Sweep in BJJ. Inverted guard sweep
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Guard Elevation Sweep",
-  "description": "Master Inverted Guard Elevation Sweep in BJJ. Inverted guard sweep using hip elevation and leg hooks to transition from Inverted Guard directly to Mount.",
+  "description": "The Inverted Guard Elevation Sweep bases on your shoulders, hooks behind their knees and holds the ankles, then drives your hips up to tip them back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

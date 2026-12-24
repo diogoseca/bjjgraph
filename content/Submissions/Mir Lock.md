@@ -4,7 +4,7 @@
 
 ---
 title: "Mir Lock | BJJ Submission Family | BJJ Graph"
-description: "Master the Mir Lock shoulder submission in BJJ. Complete guide with safety protocols, setup from top control, execution, and defensive strategies for all levels."
+description: "The Mir Lock is a shoulder lock on a straightened arm, applied from on top. Body weight drives the joint backward and outward once one arm is isolated."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mir Lock shoulder submission in BJJ. Complete guide wit
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Mir Lock",
-  "description": "Master the Mir Lock shoulder submission in BJJ. Complete guide with safety protocols, setup from top control, execution, and defensive strategies for all levels.",
+  "description": "The Mir Lock is a shoulder lock on a straightened arm, applied from on top. Body weight drives the joint backward and outward once one arm is isolated.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

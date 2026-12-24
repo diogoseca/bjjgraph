@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount to Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Technical Mount to Back Control transition in BJJ. Step-by-step guide covering back takes, hook insertion, seatbelt control, and defensive counters."
+description: "Technical Mount to Back Control follows them as they turn away from the armbar. Your posted leg becomes a hook, then you add a seatbelt and the other hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Technical Mount to Back Control transition in BJJ. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount to Back Control",
-  "description": "Master the Technical Mount to Back Control transition in BJJ. Step-by-step guide covering back takes, hook insertion, seatbelt control, and defensive counters.",
+  "description": "Technical Mount to Back Control follows them as they turn away from the armbar. Your posted leg becomes a hook, then you add a seatbelt and the other hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

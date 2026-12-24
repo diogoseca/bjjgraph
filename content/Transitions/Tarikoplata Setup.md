@@ -4,7 +4,7 @@
 
 ---
 title: "Tarikoplata Setup | BJJ Technique | BJJ Graph"
-description: "Master the Tarikoplata Setup from Meathook in BJJ. Shoulder lock entry combining omoplata with wrist control for compound submission pressure."
+description: "The Tarikoplata Setup leaves Meathook by swinging your hooking leg over their shoulder. Hold the wrist, turn it and drive your hips into the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Tarikoplata Setup from Meathook in BJJ. Shoulder lock e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tarikoplata Setup",
-  "description": "Master the Tarikoplata Setup from Meathook in BJJ. Shoulder lock entry combining omoplata with wrist control for compound submission pressure.",
+  "description": "The Tarikoplata Setup leaves Meathook by swinging your hooking leg over their shoulder. Hold the wrist, turn it and drive your hips into the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

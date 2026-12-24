@@ -4,7 +4,7 @@
 
 ---
 title: "Snap Down from Dogfight | BJJ Technique | BJJ Graph"
-description: "Master the snap down from dogfight position in BJJ. Wrestling-based technique to establish front headlock control with detailed setup and execution guide."
+description: "The Snap Down from Dogfight lets go of the whizzer to grab their head, pulls it down as your hips sprawl back and ends with front headlock control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the snap down from dogfight position in BJJ. Wrestling-base
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Snap Down from Dogfight",
-  "description": "Master the snap down from dogfight position in BJJ. Wrestling-based technique to establish front headlock control with detailed setup and execution guide.",
+  "description": "The Snap Down from Dogfight lets go of the whizzer to grab their head, pulls it down as your hips sprawl back and ends with front headlock control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

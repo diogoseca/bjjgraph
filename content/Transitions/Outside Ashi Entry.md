@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi Entry | BJJ Technique | BJJ Graph"
-description: "Master the Outside Ashi Entry from standing to leg entanglements. Complete guide covering setup, execution, counters, and defensive strategies for modern no-gi."
+description: "The Outside Ashi Entry goes from standing to the mat. Grip, drop your level, hold their lead leg tight and lower your outside hip into Outside Ashi-Garami."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Outside Ashi Entry from standing to leg entanglements. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi Entry",
-  "description": "Master the Outside Ashi Entry from standing to leg entanglements. Complete guide covering setup, execution, counters, and defensive strategies for modern no-gi.",
+  "description": "The Outside Ashi Entry goes from standing to the mat. Grip, drop your level, hold their lead leg tight and lower your outside hip into Outside Ashi-Garami.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

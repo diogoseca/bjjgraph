@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Crab Ride | BJJ Technique | BJJ Graph"
-description: "Master the Kimura from Crab Ride in BJJ. Complete guide to isolating the far arm, securing the figure-four grip, and transitioning to Kimura Trap control."
+description: "Kimura from Crab Ride goes after the far arm a turtled player posts. Catch the wrist, peel it off their body and thread your other hand into a figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Crab Ride in BJJ. Complete guide to isolati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Crab Ride",
-  "description": "Master the Kimura from Crab Ride in BJJ. Complete guide to isolating the far arm, securing the figure-four grip, and transitioning to Kimura Trap control.",
+  "description": "Kimura from Crab Ride goes after the far arm a turtled player posts. Catch the wrist, peel it off their body and thread your other hand into a figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

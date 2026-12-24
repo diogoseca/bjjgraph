@@ -4,7 +4,7 @@
 
 ---
 title: "Snap Down from Standing | BJJ Technique | BJJ Graph"
-description: "Master the snap down from standing in BJJ. Complete guide to breaking posture, establishing head control, and transitioning to front headlock submissions."
+description: "The Snap Down from Standing cups the back of their head, waits for weight to come forward and pulls it down as you step back to take a front headlock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the snap down from standing in BJJ. Complete guide to break
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Snap Down from Standing",
-  "description": "Master the snap down from standing in BJJ. Complete guide to breaking posture, establishing head control, and transitioning to front headlock submissions.",
+  "description": "The Snap Down from Standing cups the back of their head, waits for weight to come forward and pulls it down as you step back to take a front headlock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

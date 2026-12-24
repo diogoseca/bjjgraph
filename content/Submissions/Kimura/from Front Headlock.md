@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from front headlock in BJJ. Learn grip transitions, figure-four mechanics, and finishing details from this dominant control position."
+description: "The Kimura from Front Headlock punishes someone busy guarding their neck. Take the near wrist, slide your head arm under theirs and turn the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from front headlock in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Front Headlock",
-  "description": "Master the Kimura shoulder lock from front headlock in BJJ. Learn grip transitions, figure-four mechanics, and finishing details from this dominant control position.",
+  "description": "The Kimura from Front Headlock punishes someone busy guarding their neck. Take the near wrist, slide your head arm under theirs and turn the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

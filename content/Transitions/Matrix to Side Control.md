@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Matrix to Side Control pass in BJJ. Learn to convert a defended Matrix back take into dominant side control with pressure, timing, and technique."
+description: "Matrix to Side Control punishes a stopped Matrix roll. You break their grips, set the crossface, flatten them and hold the far hip as you free your legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Matrix to Side Control pass in BJJ. Learn to convert a 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix to Side Control",
-  "description": "Master the Matrix to Side Control pass in BJJ. Learn to convert a defended Matrix back take into dominant side control with pressure, timing, and technique.",
+  "description": "Matrix to Side Control punishes a stopped Matrix roll. You break their grips, set the crossface, flatten them and hold the far hip as you free your legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

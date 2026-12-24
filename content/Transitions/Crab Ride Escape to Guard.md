@@ -4,7 +4,7 @@
 
 ---
 title: "Crab Ride Escape to Guard | BJJ Technique | BJJ Graph"
-description: "Master the Crab Ride Escape to Guard in BJJ. Complete guide to hook stripping, hip turning mechanics, and guard recovery from crab ride bottom position."
+description: "The Crab Ride Escape to Guard protects your neck, strips the hook under your hip, then turns your hips into them and gets your legs back between."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Crab Ride Escape to Guard in BJJ. Complete guide to hoo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crab Ride Escape to Guard",
-  "description": "Master the Crab Ride Escape to Guard in BJJ. Complete guide to hook stripping, hip turning mechanics, and guard recovery from crab ride bottom position.",
+  "description": "The Crab Ride Escape to Guard protects your neck, strips the hook under your hip, then turns your hips into them and gets your legs back between.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

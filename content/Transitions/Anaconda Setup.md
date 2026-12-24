@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Setup | BJJ Technique | BJJ Graph"
-description: "Master the Anaconda Setup from front headlock. Learn arm threading, grip mechanics, and control principles for securing anaconda control position."
+description: "The Anaconda Setup traps their near arm against their neck from a front headlock. Thread your arm under the neck, meet it with your other hand and lock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Anaconda Setup from front headlock. Learn arm threading
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Setup",
-  "description": "Master the Anaconda Setup from front headlock. Learn arm threading, grip mechanics, and control principles for securing anaconda control position.",
+  "description": "The Anaconda Setup traps their near arm against their neck from a front headlock. Thread your arm under the neck, meet it with your other hand and lock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

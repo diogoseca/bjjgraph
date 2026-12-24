@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Ashi Garami | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Ashi Garami with systematic grip mechanics, rotational finishing details, and hierarchy-based attack strategy for no-gi grappling."
+description: "The Heel Hook from Ashi Garami uses the outside entanglement. Capture the heel, lock a figure four, clamp the foot to your chest and turn your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Ashi Garami with systematic grip mechani
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Ashi Garami",
-  "description": "Master the heel hook from Ashi Garami with systematic grip mechanics, rotational finishing details, and hierarchy-based attack strategy for no-gi grappling.",
+  "description": "The Heel Hook from Ashi Garami uses the outside entanglement. Capture the heel, lock a figure four, clamp the foot to your chest and turn your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

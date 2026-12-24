@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Truck | BJJ Technique | BJJ Graph"
-description: "Master the leg extraction escape from Truck position in BJJ. Complete guide to freeing trapped legs, clearing boot pressure, and recovering to Turtle position."
+description: "Leg Extraction from Truck frees you from their figure four. Protect your neck, clear the boot, circle your ankle, push the knee out and turtle up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the leg extraction escape from Truck position in BJJ. Compl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Truck",
-  "description": "Master the leg extraction escape from Truck position in BJJ. Complete guide to freeing trapped legs, clearing boot pressure, and recovering to Turtle position.",
+  "description": "Leg Extraction from Truck frees you from their figure four. Protect your neck, clear the boot, circle your ankle, push the knee out and turtle up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

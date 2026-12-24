@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Loop Choke from Side Control in BJJ. Complete guide to gi collar setup, sprawl finishing mechanics, defensive strategies, and training drills."
+description: "The Loop Choke from Side Control turns your crossface into a grip deep in the far collar. Add the near lapel, then move your hips away to draw it tight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Loop Choke from Side Control in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Side Control",
-  "description": "Master the Loop Choke from Side Control in BJJ. Complete guide to gi collar setup, sprawl finishing mechanics, defensive strategies, and training drills.",
+  "description": "The Loop Choke from Side Control turns your crossface into a grip deep in the far collar. Add the near lapel, then move your hips away to draw it tight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

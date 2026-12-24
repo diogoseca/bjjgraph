@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Defense from Anaconda | BJJ Technique | BJJ Graph"
-description: "Master the Roll Defense from Anaconda in BJJ. Counter the anaconda roll-through finish with proper posting, hip positioning, and escape timing to recover turtle."
+description: "The Roll Defense from Anaconda stops the finishing roll as it starts. Post your free hand on the side they roll to, sprawl wide and push your hips away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll Defense from Anaconda in BJJ. Counter the anaconda
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Defense from Anaconda",
-  "description": "Master the Roll Defense from Anaconda in BJJ. Counter the anaconda roll-through finish with proper posting, hip positioning, and escape timing to recover turtle.",
+  "description": "The Roll Defense from Anaconda stops the finishing roll as it starts. Post your free hand on the side they roll to, sprawl wide and push your hips away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

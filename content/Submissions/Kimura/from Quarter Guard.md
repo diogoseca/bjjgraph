@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Quarter Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Quarter Guard top. Expert guide covering figure-four grip attacks, finishing mechanics, counters, and training drills for BJJ."
+description: "The Kimura from Quarter Guard comes when your pass is nearly done. Keep the crossface, take the wrist with your far hand and pin their elbow to your hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Quarter Guard top. Expert gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Quarter Guard",
-  "description": "Master the Kimura shoulder lock from Quarter Guard top. Expert guide covering figure-four grip attacks, finishing mechanics, counters, and training drills for BJJ.",
+  "description": "The Kimura from Quarter Guard comes when your pass is nearly done. Keep the crossface, take the wrist with your far hand and pin their elbow to your hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Squid Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Squid Guard Sweep in BJJ. Complete guide to lapel-based sweep mechanics, timing windows, and finishing to mount from this advanced open guard."
+description: "The Squid Guard Sweep joins lapel tension with your threading hook behind their knee. You load them onto that side, turn your hips and follow to Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Squid Guard Sweep in BJJ. Complete guide to lapel-based
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid Guard Sweep",
-  "description": "Master the Squid Guard Sweep in BJJ. Complete guide to lapel-based sweep mechanics, timing windows, and finishing to mount from this advanced open guard.",
+  "description": "The Squid Guard Sweep joins lapel tension with your threading hook behind their knee. You load them onto that side, turn your hips and follow to Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

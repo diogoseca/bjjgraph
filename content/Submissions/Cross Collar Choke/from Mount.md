@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Mount | BJJ Submission | BJJ Graph"
-description: "Master the Cross Collar Choke from Mount in BJJ. Learn deep collar grip mechanics, mount maintenance during setup, and finishing sequences for this classic gi choke."
+description: "The Cross Collar Choke from Mount sets one grip deep behind the neck, then crossfaces with that forearm. Thread the other hand under and pull your elbows down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cross Collar Choke from Mount in BJJ. Learn deep collar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Mount",
-  "description": "Master the Cross Collar Choke from Mount in BJJ. Learn deep collar grip mechanics, mount maintenance during setup, and finishing sequences for this classic gi choke.",
+  "description": "The Cross Collar Choke from Mount sets one grip deep behind the neck, then crossfaces with that forearm. Thread the other hand under and pull your elbows down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

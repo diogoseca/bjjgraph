@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Through to Reversal | BJJ Technique | BJJ Graph"
-description: "Learn Roll Through to Reversal from Front Headlock in BJJ. Escape technique that reverses position using opponent's forward momentum for complete control."
+description: "The Roll Through to Reversal escapes a Front Headlock as they lean in. Hold the choking arm, post your inside hand, tuck your chin and roll to end up on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Roll Through to Reversal from Front Headlock in BJJ. Escape 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Through to Reversal",
-  "description": "Learn Roll Through to Reversal from Front Headlock in BJJ. Escape technique that reverses position using opponent\u0027s forward momentum for complete control.",
+  "description": "The Roll Through to Reversal escapes a Front Headlock as they lean in. Hold the choking arm, post your inside hand, tuck your chin and roll to end up on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

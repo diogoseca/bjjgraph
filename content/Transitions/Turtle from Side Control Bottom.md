@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle from Side Control Bottom | BJJ Technique | BJJ Graph"
-description: "Master the turtle turn escape from side control bottom in BJJ. Complete guide covering turning mechanics, timing, and grip fighting for positional recovery."
+description: "Turtle from Side Control Bottom gets you off your back to hands and knees. Frame on their hip, bridge, turn and join elbow to knee, then keep moving."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the turtle turn escape from side control bottom in BJJ. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle from Side Control Bottom",
-  "description": "Master the turtle turn escape from side control bottom in BJJ. Complete guide covering turning mechanics, timing, and grip fighting for positional recovery.",
+  "description": "Turtle from Side Control Bottom gets you off your back to hands and knees. Frame on their hip, bridge, turn and join elbow to knee, then keep moving.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

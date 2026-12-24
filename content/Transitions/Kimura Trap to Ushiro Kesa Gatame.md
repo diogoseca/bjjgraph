@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Trap to Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Learn hip rotation mechanics, arm control retention, and pressure transfer for dominant pinning control."
+description: "Kimura Trap to Ushiro Kesa Gatame keeps the grip as a pivot. Walk your feet in an arc until you face their legs and settle into a heavy reverse scarf hold."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Trap to Ushiro Kesa Gatame",
-  "description": "Master the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Learn hip rotation mechanics, arm control retention, and pressure transfer for dominant pinning control.",
+  "description": "Kimura Trap to Ushiro Kesa Gatame keeps the grip as a pivot. Walk your feet in an arc until you face their legs and settle into a heavy reverse scarf hold.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

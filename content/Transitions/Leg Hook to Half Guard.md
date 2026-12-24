@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Hook to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Leg Hook to Half Guard consolidation in BJJ. Learn weight transfer, upper body control, and systematic techniques to stabilize passing position."
+description: "Leg Hook to Half Guard gives up a shaky hook on purpose. You keep the crossface and chest pressure, hold their far hip and reset to plain Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Hook to Half Guard consolidation in BJJ. Learn weig
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Hook to Half Guard",
-  "description": "Master the Leg Hook to Half Guard consolidation in BJJ. Learn weight transfer, upper body control, and systematic techniques to stabilize passing position.",
+  "description": "Leg Hook to Half Guard gives up a shaky hook on purpose. You keep the crossface and chest pressure, hold their far hip and reset to plain Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

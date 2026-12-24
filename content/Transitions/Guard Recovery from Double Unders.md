@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Double Unders | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from double unders in BJJ. Learn frame creation, hip escape mechanics, and guard retention techniques to escape crushing pressure passes."
+description: "Guard Recovery from Double Unders answers a stack with both legs trapped. Frame, shrimp to one side, push their arm off one leg, then pull the other out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from double unders in BJJ. Learn frame creat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Double Unders",
-  "description": "Master guard recovery from double unders in BJJ. Learn frame creation, hip escape mechanics, and guard retention techniques to escape crushing pressure passes.",
+  "description": "Guard Recovery from Double Unders answers a stack with both legs trapped. Frame, shrimp to one side, push their arm off one leg, then pull the other out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

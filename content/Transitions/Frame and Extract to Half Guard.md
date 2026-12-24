@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Extract to Half Guard | BJJ Technique | BJJ Graph"
-description: "Learn Frame and Extract to Half Guard escape from Inside Sankaku in BJJ. Step-by-step defensive technique to recover Half Guard safely and protect against heel hooks."
+description: "Frame and Extract to Half Guard pins your heel to your own hip, frames on their hip and knee, then draws your trapped leg out of Inside Sankaku."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Frame and Extract to Half Guard escape from Inside Sankaku i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Extract to Half Guard",
-  "description": "Learn Frame and Extract to Half Guard escape from Inside Sankaku in BJJ. Step-by-step defensive technique to recover Half Guard safely and protect against heel hooks.",
+  "description": "Frame and Extract to Half Guard pins your heel to your own hip, frames on their hip and knee, then draws your trapped leg out of Inside Sankaku.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

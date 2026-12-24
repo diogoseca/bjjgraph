@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Pass Through Squid | BJJ Technique | BJJ Graph"
-description: "Master pressure passing through squid guard in BJJ. Defeat arm lapel configurations with heavy chest pressure and systematic angle changes to reach side control."
+description: "The Pressure Pass Through Squid starts with a deep collar grip. Drive your chest in until the hip space is gone, walk your legs around and take the crossface."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master pressure passing through squid guard in BJJ. Defeat arm lap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Pass Through Squid",
-  "description": "Master pressure passing through squid guard in BJJ. Defeat arm lapel configurations with heavy chest pressure and systematic angle changes to reach side control.",
+  "description": "The Pressure Pass Through Squid starts with a deep collar grip. Drive your chest in until the hip space is gone, walk your legs around and take the crossface.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

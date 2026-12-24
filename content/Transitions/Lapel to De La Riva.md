@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel to De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the Lapel to De La Riva transition in BJJ. Convert lapel guard configurations to DLR hook control for sweeps, berimbolo entries, and back takes."
+description: "Lapel to De La Riva keeps your lapel grip while you angle your hips and hook your outside leg around their near leg, then take control of the far sleeve."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel to De La Riva transition in BJJ. Convert lapel gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel to De La Riva",
-  "description": "Master the Lapel to De La Riva transition in BJJ. Convert lapel guard configurations to DLR hook control for sweeps, berimbolo entries, and back takes.",
+  "description": "Lapel to De La Riva keeps your lapel grip while you angle your hips and hook your outside leg around their near leg, then take control of the far sleeve.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

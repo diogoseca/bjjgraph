@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pull | BJJ Technique | BJJ Graph"
-description: "Master the Guard Pull transition in BJJ. Complete guide from standing to seated guard with grip control, timing, and position-specific entries."
+description: "The Guard Pull trades top position for your own guard: you take grips while standing, sit down under control and draw them in with your legs ready."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guard Pull transition in BJJ. Complete guide from stand
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pull",
-  "description": "Master the Guard Pull transition in BJJ. Complete guide from standing to seated guard with grip control, timing, and position-specific entries.",
+  "description": "The Guard Pull trades top position for your own guard: you take grips while standing, sit down under control and draw them in with your legs ready.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

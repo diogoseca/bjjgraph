@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction to Combat Base | BJJ Technique | BJJ Graph"
-description: "Master leg extraction from lockdown in BJJ. Systematic method to free trapped leg and establish combat base for guard passing with proven techniques."
+description: "Leg Extraction to Combat Base gets you out of Lockdown. With a crossface and hip control, you drive your hips forward and circle your leg out, not back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master leg extraction from lockdown in BJJ. Systematic method to f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction to Combat Base",
-  "description": "Master leg extraction from lockdown in BJJ. Systematic method to free trapped leg and establish combat base for guard passing with proven techniques.",
+  "description": "Leg Extraction to Combat Base gets you out of Lockdown. With a crossface and hip control, you drive your hips forward and circle your leg out, not back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

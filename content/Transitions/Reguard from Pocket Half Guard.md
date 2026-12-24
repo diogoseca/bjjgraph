@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Pocket Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Reguard from Pocket Half Guard in BJJ. Recover standard half guard through frame creation, hip escapes, and knee shield insertion timing."
+description: "Reguard from Pocket Half Guard gives up the deep underhook for a forearm frame. You add a second frame, move your hips back and slide your knee shield in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reguard from Pocket Half Guard in BJJ. Recover standard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Pocket Half Guard",
-  "description": "Master the Reguard from Pocket Half Guard in BJJ. Recover standard half guard through frame creation, hip escapes, and knee shield insertion timing.",
+  "description": "Reguard from Pocket Half Guard gives up the deep underhook for a forearm frame. You add a second frame, move your hips back and slide your knee shield in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

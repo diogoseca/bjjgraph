@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from 3-4 Mount | BJJ Submission | BJJ Graph"
-description: "Master the cross collar choke from 3-4 mount in BJJ. Complete guide covering grip mechanics, finishing details, and defensive counters for gi grapplers."
+description: "The Cross Collar Choke from 3-4 Mount uses your posted leg as a stable base. Set the far collar grip, force the jaw aside and add your second hand."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the cross collar choke from 3-4 mount in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from 3-4 Mount",
-  "description": "Master the cross collar choke from 3-4 mount in BJJ. Complete guide covering grip mechanics, finishing details, and defensive counters for gi grapplers.",
+  "description": "The Cross Collar Choke from 3-4 Mount uses your posted leg as a stable base. Set the far collar grip, force the jaw aside and add your second hand.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Entry | BJJ Technique | BJJ Graph"
-description: "Master Truck Entry in BJJ. Step-by-step guide to transitioning from Turtle to Truck position with leg hook control, upper body connection, and roll mechanics."
+description: "The Truck Entry works from the side of a Turtle. Lift their far hip, thread your inside leg under it, secure the upper body and roll them into the Truck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Truck Entry in BJJ. Step-by-step guide to transitioning fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Entry",
-  "description": "Master Truck Entry in BJJ. Step-by-step guide to transitioning from Turtle to Truck position with leg hook control, upper body connection, and roll mechanics.",
+  "description": "The Truck Entry works from the side of a Turtle. Lift their far hip, thread your inside leg under it, secure the upper body and roll them into the Truck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

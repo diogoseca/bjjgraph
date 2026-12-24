@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Guard in BJJ. Complete guide covering setup, execution, and finishing mechanics from closed guard with safety protocols and defensive strategies."
+description: "The Kimura from Guard starts by gripping a wrist and breaking posture. Wrap your other arm over theirs, open your guard, angle out and turn the arm back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Guard in BJJ. Complete guide covering setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Guard",
-  "description": "Master the Kimura from Guard in BJJ. Complete guide covering setup, execution, and finishing mechanics from closed guard with safety protocols and defensive strategies.",
+  "description": "The Kimura from Guard starts by gripping a wrist and breaking posture. Wrap your other arm over theirs, open your guard, angle out and turn the arm back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

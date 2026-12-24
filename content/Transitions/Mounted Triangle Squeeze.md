@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle Squeeze | BJJ Technique | BJJ Graph"
-description: "Master the mounted triangle squeeze in BJJ. Expert guide to tightening triangle pressure, optimizing angle mechanics, and building finishing pressure from top."
+description: "The Mounted Triangle Squeeze tightens a triangle from on top. Check the lock, pull their head toward the trapped arm, angle your hips and squeeze bit by bit."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the mounted triangle squeeze in BJJ. Expert guide to tighte
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle Squeeze",
-  "description": "Master the mounted triangle squeeze in BJJ. Expert guide to tightening triangle pressure, optimizing angle mechanics, and building finishing pressure from top.",
+  "description": "The Mounted Triangle Squeeze tightens a triangle from on top. Check the lock, pull their head toward the trapped arm, angle your hips and squeeze bit by bit.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

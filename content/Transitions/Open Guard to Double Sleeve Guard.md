@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Double Sleeve Guard | BJJ Technique | BJJ Graph"
-description: "Master the transition to Double Sleeve Guard in BJJ. Learn grip sequencing, foot placement, and distance control to establish bilateral sleeve dominance from open guard."
+description: "Open Guard to Double Sleeve Guard takes one cuff and then the other while your feet frame on their hips. With both held, you pull your elbows tight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to Double Sleeve Guard in BJJ. Learn grip se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Double Sleeve Guard",
-  "description": "Master the transition to Double Sleeve Guard in BJJ. Learn grip sequencing, foot placement, and distance control to establish bilateral sleeve dominance from open guard.",
+  "description": "Open Guard to Double Sleeve Guard takes one cuff and then the other while your feet frame on their hips. With both held, you pull your elbows tight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Estima Lock | BJJ Technique | BJJ Graph"
-description: "Master the Kneebar from Estima Lock in BJJ. Convert defended footlock attempts into devastating kneebar attacks through hip repositioning and chain attacks."
+description: "Kneebar from Estima Lock starts when they defend the footlock. You let go of the foot, hold the thigh and swing your hips across their knee for the kneebar."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar from Estima Lock in BJJ. Convert defended footl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Estima Lock",
-  "description": "Master the Kneebar from Estima Lock in BJJ. Convert defended footlock attempts into devastating kneebar attacks through hip repositioning and chain attacks.",
+  "description": "Kneebar from Estima Lock starts when they defend the footlock. You let go of the foot, hold the thigh and swing your hips across their knee for the kneebar.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

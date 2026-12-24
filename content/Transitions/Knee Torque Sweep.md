@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Torque Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Knee Torque Sweep from half guard bottom. Learn rotational knee mechanics to off-balance opponents and sweep to mount with step-by-step technique."
+description: "The Knee Torque Sweep from Half Guard twists their trapped knee inward with your legs while you drive on the underhook and bridge, then follow them to Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Torque Sweep from half guard bottom. Learn rotatio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Torque Sweep",
-  "description": "Master the Knee Torque Sweep from half guard bottom. Learn rotational knee mechanics to off-balance opponents and sweep to mount with step-by-step technique.",
+  "description": "The Knee Torque Sweep from Half Guard twists their trapped knee inward with your legs while you drive on the underhook and bridge, then follow them to Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

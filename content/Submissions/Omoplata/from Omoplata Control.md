@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Omoplata Control | BJJ Submission | BJJ Graph"
-description: "Master the omoplata finish from omoplata control position. Complete guide covering shoulder lock mechanics, finishing sequences, and defensive counters."
+description: "The Omoplata from Omoplata Control is the finish once their shoulder is caught. Hold the far hip, angle out, sit up, lean away and drive your hips forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata finish from omoplata control position. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Omoplata Control",
-  "description": "Master the omoplata finish from omoplata control position. Complete guide covering shoulder lock mechanics, finishing sequences, and defensive counters.",
+  "description": "The Omoplata from Omoplata Control is the finish once their shoulder is caught. Hold the far hip, angle out, sit up, lean away and drive your hips forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

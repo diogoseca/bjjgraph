@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine from Guillotine Control | BJJ Submission | BJJ Graph"
-description: "Master the Ten Finger Guillotine from Guillotine Control in BJJ. Setup, grip mechanics, finishing details, and defensive counters for this high-percentage choke."
+description: "In the Ten Finger Guillotine from Guillotine Control, the head is already held. Check arm depth, pull their head to your chest and weave your fingers together."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ten Finger Guillotine from Guillotine Control in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine from Guillotine Control",
-  "description": "Master the Ten Finger Guillotine from Guillotine Control in BJJ. Setup, grip mechanics, finishing details, and defensive counters for this high-percentage choke.",
+  "description": "In the Ten Finger Guillotine from Guillotine Control, the head is already held. Check arm depth, pull their head to your chest and weave your fingers together.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

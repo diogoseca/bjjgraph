@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from High Mount | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from High Mount. Finishing guide with figure-four grip mechanics, rotational pressure techniques, and escape defense."
+description: "From High Mount, the Americana pins their wrist to the mat before the figure four. Squeeze your elbows together and drag the wrist in an arc to their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from High Mount. Finishing guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from High Mount",
-  "description": "Master the Americana shoulder lock from High Mount. Finishing guide with figure-four grip mechanics, rotational pressure techniques, and escape defense.",
+  "description": "From High Mount, the Americana pins their wrist to the mat before the figure four. Squeeze your elbows together and drag the wrist in an arc to their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Takedown to Grounded Back Control | BJJ Technique | BJJ Graph"
-description: "Learn the Takedown to Grounded Back Control in BJJ. Step-by-step mat return from standing back exposure to dominant hooks-in position with seatbelt grip."
+description: "The Takedown to Grounded Back Control keeps your seatbelt while you break their standing base, sit down to the side and thread your hooks on the way."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Takedown to Grounded Back Control in BJJ. Step-by-step m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Takedown to Grounded Back Control",
-  "description": "Learn the Takedown to Grounded Back Control in BJJ. Step-by-step mat return from standing back exposure to dominant hooks-in position with seatbelt grip.",
+  "description": "The Takedown to Grounded Back Control keeps your seatbelt while you break their standing base, sit down to the side and thread your hooks on the way.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

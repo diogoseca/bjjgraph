@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Inside Sankaku | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Inside Sankaku in BJJ. Learn to reverse leg entanglements using hip mechanics and leverage to achieve mount from bottom position."
+description: "The Sweep from Inside Sankaku begins by hiding your heel. Grip their upper body, wait for their weight to shift, bridge and rotate over their far shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Inside Sankaku in BJJ. Learn to reverse leg 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Inside Sankaku",
-  "description": "Master the Sweep from Inside Sankaku in BJJ. Learn to reverse leg entanglements using hip mechanics and leverage to achieve mount from bottom position.",
+  "description": "The Sweep from Inside Sankaku begins by hiding your heel. Grip their upper body, wait for their weight to shift, bridge and rotate over their far shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

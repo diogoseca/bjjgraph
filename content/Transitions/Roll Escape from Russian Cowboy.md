@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Escape from Russian Cowboy | BJJ Technique | BJJ Graph"
-description: "Master the Roll Escape from Russian Cowboy position in BJJ. Complete guide to rolling mechanics, escape timing, and turtle recovery with expert analysis."
+description: "The Roll Escape from Russian Cowboy always rolls toward the leg with no hook. Strip the choke grips, hold the hooking ankle, roll and land in a tight Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll Escape from Russian Cowboy position in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Escape from Russian Cowboy",
-  "description": "Master the Roll Escape from Russian Cowboy position in BJJ. Complete guide to rolling mechanics, escape timing, and turtle recovery with expert analysis.",
+  "description": "The Roll Escape from Russian Cowboy always rolls toward the leg with no hook. Strip the choke grips, hold the hooking ankle, roll and land in a tight Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

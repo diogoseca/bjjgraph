@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Entry from Outside Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Saddle Entry from Outside Ashi in BJJ. Advanced counter-entanglement technique converting defensive leg position into dominant saddle control."
+description: "A Saddle Entry from Outside Ashi turns their leg lock around. You guard your heel, backstep over their body and thread your legs into the Saddle on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Saddle Entry from Outside Ashi in BJJ. Advanced counter
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Entry from Outside Ashi",
-  "description": "Master the Saddle Entry from Outside Ashi in BJJ. Advanced counter-entanglement technique converting defensive leg position into dominant saddle control.",
+  "description": "A Saddle Entry from Outside Ashi turns their leg lock around. You guard your heel, backstep over their body and thread your legs into the Saddle on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

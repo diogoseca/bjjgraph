@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse De La Riva Recovery | BJJ Technique | BJJ Graph"
-description: "Master Reverse De La Riva Recovery in BJJ. Learn how to re-establish guard control from compromised positions using hip escapes and hook reinsertion."
+description: "Reverse De La Riva Recovery saves a guard that is about to be passed. Frame at once, shrimp from the pressure, thread your inside leg back and grip their leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse De La Riva Recovery in BJJ. Learn how to re-establi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse De La Riva Recovery",
-  "description": "Master Reverse De La Riva Recovery in BJJ. Learn how to re-establish guard control from compromised positions using hip escapes and hook reinsertion.",
+  "description": "Reverse De La Riva Recovery saves a guard that is about to be passed. Frame at once, shrimp from the pressure, thread your inside leg back and grip their leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

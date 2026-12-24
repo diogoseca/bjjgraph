@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Reverse Half | BJJ Technique | BJJ Graph"
-description: "Master the backstep from reverse half guard in BJJ. Complete guide covering back take mechanics, timing, execution steps, and counters for both roles."
+description: "The Backstep from Reverse Half takes a seat belt grip while one leg is still caught. Your free leg arcs over them, a hook goes in and the other leg follows."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the backstep from reverse half guard in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Reverse Half",
-  "description": "Master the backstep from reverse half guard in BJJ. Complete guide covering back take mechanics, timing, execution steps, and counters for both roles.",
+  "description": "The Backstep from Reverse Half takes a seat belt grip while one leg is still caught. Your free leg arcs over them, a hook goes in and the other leg follows.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

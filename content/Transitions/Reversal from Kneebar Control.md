@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Kneebar Control | BJJ Technique | BJJ Graph"
-description: "Master the reversal from kneebar control in BJJ. Step-by-step guide covering escape mechanics, timing, and transitions to dominant side control position."
+description: "The reversal from kneebar control uses your grip on their leg as a sweep handle. Threaten the finish, watch how they defend and drive up into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the reversal from kneebar control in BJJ. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Kneebar Control",
-  "description": "Master the reversal from kneebar control in BJJ. Step-by-step guide covering escape mechanics, timing, and transitions to dominant side control position.",
+  "description": "The reversal from kneebar control uses your grip on their leg as a sweep handle. Threaten the finish, watch how they defend and drive up into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

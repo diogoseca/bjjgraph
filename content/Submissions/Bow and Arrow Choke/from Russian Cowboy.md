@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Russian Cowboy | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from Russian Cowboy in BJJ. Learn collar grip mechanics, leg extension finishing details, and defensive counters from this back control variant."
+description: "The Bow and Arrow Choke from Russian Cowboy uses your single leg hook as the anchor. Take a deep cross collar grip, fall back and stretch their body."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from Russian Cowboy in BJJ. Learn c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Russian Cowboy",
-  "description": "Master the Bow and Arrow Choke from Russian Cowboy in BJJ. Learn collar grip mechanics, leg extension finishing details, and defensive counters from this back control variant.",
+  "description": "The Bow and Arrow Choke from Russian Cowboy uses your single leg hook as the anchor. Take a deep cross collar grip, fall back and stretch their body.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

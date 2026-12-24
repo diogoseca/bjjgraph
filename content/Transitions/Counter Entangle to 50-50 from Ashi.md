@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Entangle to 50-50 from Ashi | BJJ Technique | BJJ Graph"
-description: "Master the counter entangle to 50-50 from ashi garami. Complete guide to leg threading mechanics, timing windows, and attack transitions in leg lock systems."
+description: "From Inside Ashi-Garami, the Counter Entangle to 50-50 from Ashi passes your free leg over their near thigh when your first attack has been defended."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the counter entangle to 50-50 from ashi garami. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Entangle to 50-50 from Ashi",
-  "description": "Master the counter entangle to 50-50 from ashi garami. Complete guide to leg threading mechanics, timing windows, and attack transitions in leg lock systems.",
+  "description": "From Inside Ashi-Garami, the Counter Entangle to 50-50 from Ashi passes your free leg over their near thigh when your first attack has been defended.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

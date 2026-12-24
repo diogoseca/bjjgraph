@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Ushiro Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the toe hold finish from ushiro ashi-garami with complete grip mechanics, step-by-step execution, safety protocols, and proven defensive counters."
+description: "The Toe Hold from Ushiro Ashi-Garami meets an opponent who has partly inverted. You cup the foot with your same side hand and turn it toward their outside hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold finish from ushiro ashi-garami with complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Ushiro Ashi-Garami",
-  "description": "Master the toe hold finish from ushiro ashi-garami with complete grip mechanics, step-by-step execution, safety protocols, and proven defensive counters.",
+  "description": "The Toe Hold from Ushiro Ashi-Garami meets an opponent who has partly inverted. You cup the foot with your same side hand and turn it toward their outside hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

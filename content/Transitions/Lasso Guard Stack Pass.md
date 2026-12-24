@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Stack Pass | BJJ Technique | BJJ Graph"
-description: "Master the Lasso Guard Stack Pass in BJJ. Complete guide to neutralizing lasso control through stacking pressure, clearing the guard, and securing side control."
+description: "The Lasso Guard Stack Pass holds their free leg, then drives their hips over their shoulders. As the lasso gives, you walk around the head and clear the legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lasso Guard Stack Pass in BJJ. Complete guide to neutra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Stack Pass",
-  "description": "Master the Lasso Guard Stack Pass in BJJ. Complete guide to neutralizing lasso control through stacking pressure, clearing the guard, and securing side control.",
+  "description": "The Lasso Guard Stack Pass holds their free leg, then drives their hips over their shoulders. As the lasso gives, you walk around the head and clear the legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Twister Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Twister spinal lock from Twister Side Control with step-by-step finishing mechanics, safety protocols, and proven defensive strategies for grapplers."
+description: "The Twister from Twister Side Control flattens the near shoulder while your leg hook holds the hips. Your far arm goes under the head to clasp the far wrist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister spinal lock from Twister Side Control with step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Twister Side Control",
-  "description": "Master the Twister spinal lock from Twister Side Control with step-by-step finishing mechanics, safety protocols, and proven defensive strategies for grapplers.",
+  "description": "The Twister from Twister Side Control flattens the near shoulder while your leg hook holds the hips. Your far arm goes under the head to clasp the far wrist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

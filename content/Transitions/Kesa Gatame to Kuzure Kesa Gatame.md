@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Kuzure Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the transition from Kesa Gatame to Kuzure Kesa Gatame in BJJ. Step-by-step guide covering chest pressure transfer, arm control, and positional adjustment."
+description: "Kesa Gatame to Kuzure Kesa Gatame walks your hips forward and lowers your chest onto them, keeping the near arm trapped, so your back is less exposed."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition from Kesa Gatame to Kuzure Kesa Gatame in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Kuzure Kesa Gatame",
-  "description": "Master the transition from Kesa Gatame to Kuzure Kesa Gatame in BJJ. Step-by-step guide covering chest pressure transfer, arm control, and positional adjustment.",
+  "description": "Kesa Gatame to Kuzure Kesa Gatame walks your hips forward and lowers your chest onto them, keeping the near arm trapped, so your back is less exposed.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

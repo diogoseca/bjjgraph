@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Jailbreak | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slide from Jailbreak in BJJ. Complete passing guide with execution steps, defensive counters, and training drills for this advanced technique."
+description: "The Knee Slide from Jailbreak passes by driving your angled knee across the thigh line of their extended leg, pinning with your hips and ending in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slide from Jailbreak in BJJ. Complete passing guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Jailbreak",
-  "description": "Master the Knee Slide from Jailbreak in BJJ. Complete passing guide with execution steps, defensive counters, and training drills for this advanced technique.",
+  "description": "The Knee Slide from Jailbreak passes by driving your angled knee across the thigh line of their extended leg, pinning with your hips and ending in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

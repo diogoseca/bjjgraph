@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Recovery to De La Riva | BJJ Technique | BJJ Graph"
-description: "Master Leg Recovery to De La Riva from leg drag bottom. Extract trapped leg, insert DLR hook to re-establish offensive guard with sweeps and back takes."
+description: "Leg Recovery to De La Riva gets you out of leg drag control. Frame on their shoulder, hip escape, circle the trapped leg free and hook it in at once."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Recovery to De La Riva from leg drag bottom. Extract tr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Recovery to De La Riva",
-  "description": "Master Leg Recovery to De La Riva from leg drag bottom. Extract trapped leg, insert DLR hook to re-establish offensive guard with sweeps and back takes.",
+  "description": "Leg Recovery to De La Riva gets you out of leg drag control. Frame on their shoulder, hip escape, circle the trapped leg free and hook it in at once.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Pull Guard from Standing | BJJ Technique | BJJ Graph"
-description: "Master pulling guard from standing in BJJ. Complete guide covering grip requirements, hip mechanics, closed guard landing, and defensive counters."
+description: "Pulling guard from standing puts the fight on the mat without a takedown. Grip before you sit, step your lead foot outside, drop your hip and close your legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master pulling guard from standing in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pull Guard from Standing",
-  "description": "Master pulling guard from standing in BJJ. Complete guide covering grip requirements, hip mechanics, closed guard landing, and defensive counters.",
+  "description": "Pulling guard from standing puts the fight on the mat without a takedown. Grip before you sit, step your lead foot outside, drop your hip and close your legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

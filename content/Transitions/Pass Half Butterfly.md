@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Half Butterfly | BJJ Technique | BJJ Graph"
-description: "Master the Pass Half Butterfly guard pass in BJJ. Learn to neutralize the butterfly hook and complete the pass to side control with systematic technique."
+description: "Pass Half Butterfly takes the lift out of their one hook. Set the crossface, put your weight forward, hips low, then slide your knee through to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Pass Half Butterfly guard pass in BJJ. Learn to neutral
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Half Butterfly",
-  "description": "Master the Pass Half Butterfly guard pass in BJJ. Learn to neutralize the butterfly hook and complete the pass to side control with systematic technique.",
+  "description": "Pass Half Butterfly takes the lift out of their one hook. Set the crossface, put your weight forward, hips low, then slide your knee through to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

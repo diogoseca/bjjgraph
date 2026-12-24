@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Triangle Escape Position | BJJ Technique | BJJ Graph"
-description: "Learn how to recognize and transition into triangle escape position from half guard top in BJJ. Covers posture recovery, defensive frames, and escape mechanics."
+description: "Half Guard to Triangle Escape Position is for a top player caught in a triangle. Pin the trapped elbow to your ribs, post the other hand and drive upright."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn how to recognize and transition into triangle escape positio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Triangle Escape Position",
-  "description": "Learn how to recognize and transition into triangle escape position from half guard top in BJJ. Covers posture recovery, defensive frames, and escape mechanics.",
+  "description": "Half Guard to Triangle Escape Position is for a top player caught in a triangle. Pin the trapped elbow to your ribs, post the other hand and drive upright.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

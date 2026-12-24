@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Entry to Opponent's Leg | BJJ Technique | BJJ Graph"
-description: "Learn Counter Entry to Opponent's Leg in BJJ. Neutralize ankle lock attacks by entering 50-50 Guard with counter-offense from defensive position."
+description: "Counter Entry to Opponent's Leg is for a leg caught in an ankle lock. Deal with the threat, turn toward them and thread through to take their far leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Counter Entry to Opponent's Leg in BJJ. Neutralize ankle loc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Entry to Opponent\u0027s Leg",
-  "description": "Learn Counter Entry to Opponent\u0027s Leg in BJJ. Neutralize ankle lock attacks by entering 50-50 Guard with counter-offense from defensive position.",
+  "description": "Counter Entry to Opponent\u0027s Leg is for a leg caught in an ankle lock. Deal with the threat, turn toward them and thread through to take their far leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

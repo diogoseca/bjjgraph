@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from New York | BJJ Technique | BJJ Graph"
-description: "Master the armbar setup from New York rubber guard. Complete guide to hip pivoting, arm isolation, and transitioning to armbar control from bottom position."
+description: "The Armbar from New York builds on the overhook in Rubber Guard. You take the wrist, pivot your hips and swing the leg off their back and over the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the armbar setup from New York rubber guard. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from New York",
-  "description": "Master the armbar setup from New York rubber guard. Complete guide to hip pivoting, arm isolation, and transitioning to armbar control from bottom position.",
+  "description": "The Armbar from New York builds on the overhook in Rubber Guard. You take the wrist, pivot your hips and swing the leg off their back and over the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

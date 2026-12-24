@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Roll from Matrix | BJJ Technique | BJJ Graph"
-description: "Master the Counter Roll from Matrix in BJJ. Complete guide to redirecting failed back take momentum into half guard recovery with expert analysis."
+description: "Counter Roll from Matrix is the bail out when your back take stalls. Keep the shoulder down, swing your legs low and catch their near leg instead."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Counter Roll from Matrix in BJJ. Complete guide to redi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Roll from Matrix",
-  "description": "Master the Counter Roll from Matrix in BJJ. Complete guide to redirecting failed back take momentum into half guard recovery with expert analysis.",
+  "description": "Counter Roll from Matrix is the bail out when your back take stalls. Keep the shoulder down, swing your legs low and catch their near leg instead.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

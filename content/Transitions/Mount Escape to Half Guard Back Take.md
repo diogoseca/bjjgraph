@@ -4,7 +4,7 @@
 
 ---
 title: "Mount Escape to Half Guard Back Take | BJJ Technique | BJJ Graph"
-description: "Master Mount Escape to Half Guard Back Take in BJJ. Multi-step escape combining bridge, half guard recovery, and back take during opponent's leg extraction."
+description: "Mount Escape to Half Guard Back Take recovers Half Guard with an underhook from under Mount. As they pull their leg out, you come up and take the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mount Escape to Half Guard Back Take in BJJ. Multi-step esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount Escape to Half Guard Back Take",
-  "description": "Master Mount Escape to Half Guard Back Take in BJJ. Multi-step escape combining bridge, half guard recovery, and back take during opponent\u0027s leg extraction.",
+  "description": "Mount Escape to Half Guard Back Take recovers Half Guard with an underhook from under Mount. As they pull their leg out, you come up and take the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

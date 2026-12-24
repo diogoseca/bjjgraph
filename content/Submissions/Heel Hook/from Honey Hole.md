@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the heel hook finish from Honey Hole. Step-by-step guide with grip mechanics, rotational breaking details, safety protocols, and escape defense."
+description: "The Heel Hook from Honey Hole starts by tightening the inside leg triangle on their thigh. Free the heel, cup it, turn it to the little toe and lift your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook finish from Honey Hole. Step-by-step guide wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Honey Hole",
-  "description": "Master the heel hook finish from Honey Hole. Step-by-step guide with grip mechanics, rotational breaking details, safety protocols, and escape defense.",
+  "description": "The Heel Hook from Honey Hole starts by tightening the inside leg triangle on their thigh. Free the heel, cup it, turn it to the little toe and lift your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

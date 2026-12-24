@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Jailbreak | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from the Jailbreak position in BJJ. Complete guide to post-inversion framing, hip escape mechanics, and open guard recomposition techniques."
+description: "Guard Recovery from Jailbreak is for a stalled roll. Check where your hips point, frame on their upper body, square up and bring your near knee in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from the Jailbreak position in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Jailbreak",
-  "description": "Master guard recovery from the Jailbreak position in BJJ. Complete guide to post-inversion framing, hip escape mechanics, and open guard recomposition techniques.",
+  "description": "Guard Recovery from Jailbreak is for a stalled roll. Check where your hips point, frame on their upper body, square up and bring your near knee in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

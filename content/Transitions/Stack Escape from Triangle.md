@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Escape from Triangle | BJJ Technique | BJJ Graph"
-description: "Master the Stack Escape from Triangle choke in BJJ. Step-by-step guide covering stacking mechanics, posture recovery, and passing to half guard or side control."
+description: "The Stack Escape from Triangle tucks your chin and drives their hips up over their shoulders, then opens the locked legs so your knee can slide across."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Escape from Triangle choke in BJJ. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Escape from Triangle",
-  "description": "Master the Stack Escape from Triangle choke in BJJ. Step-by-step guide covering stacking mechanics, posture recovery, and passing to half guard or side control.",
+  "description": "The Stack Escape from Triangle tucks your chin and drives their hips up over their shoulders, then opens the locked legs so your knee can slide across.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

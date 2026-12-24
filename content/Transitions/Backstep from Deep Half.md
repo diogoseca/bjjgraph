@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Deep Half | BJJ Technique | BJJ Graph"
-description: "Master the backstep from deep half guard in BJJ. Complete guide to setup mechanics, step-by-step execution, defensive counters, and training progressions."
+description: "The Backstep from Deep Half stops trying to pry the leg out forward. With crossface and a hand posted, swing the free leg over them and take the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the backstep from deep half guard in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Deep Half",
-  "description": "Master the backstep from deep half guard in BJJ. Complete guide to setup mechanics, step-by-step execution, defensive counters, and training progressions.",
+  "description": "The Backstep from Deep Half stops trying to pry the leg out forward. With crossface and a hand posted, swing the free leg over them and take the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

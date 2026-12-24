@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Position Recovery | BJJ Technique | BJJ Graph"
-description: "Master Inside Position Recovery from Leg Drag Control bottom. Step-by-step escape to Butterfly Guard covering frame mechanics, hip escape timing, and butterfly hook insertion."
+description: "Caught in Leg Drag Control, use Inside Position Recovery: push off your posted foot, draw the trapped knee back to you and put butterfly hooks inside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inside Position Recovery from Leg Drag Control bottom. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Position Recovery",
-  "description": "Master Inside Position Recovery from Leg Drag Control bottom. Step-by-step escape to Butterfly Guard covering frame mechanics, hip escape timing, and butterfly hook insertion.",
+  "description": "Caught in Leg Drag Control, use Inside Position Recovery: push off your posted foot, draw the trapped knee back to you and put butterfly hooks inside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "North-South to Kimura | BJJ Technique | BJJ Graph"
-description: "Master North-South to Kimura transition in BJJ. Step-by-step arm isolation and figure-four grip control from dominant top position to Kimura Trap."
+description: "North-South to Kimura takes the near arm from your pin. You pull the wrist across their body, lock a figure four grip and move into the Kimura Trap."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master North-South to Kimura transition in BJJ. Step-by-step arm i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South to Kimura",
-  "description": "Master North-South to Kimura transition in BJJ. Step-by-step arm isolation and figure-four grip control from dominant top position to Kimura Trap.",
+  "description": "North-South to Kimura takes the near arm from your pin. You pull the wrist across their body, lock a figure four grip and move into the Kimura Trap.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

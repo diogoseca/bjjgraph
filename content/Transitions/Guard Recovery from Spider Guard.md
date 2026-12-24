@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Spider Guard | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from Spider Guard to closed guard in BJJ. Step-by-step guide covering grip transitions, leg retraction timing, and guard closure technique."
+description: "Guard Recovery from Spider Guard grabs a collar or cross grip before your feet leave their biceps, then pulls them in and locks your ankles low."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from Spider Guard to closed guard in BJJ. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Spider Guard",
-  "description": "Master guard recovery from Spider Guard to closed guard in BJJ. Step-by-step guide covering grip transitions, leg retraction timing, and guard closure technique.",
+  "description": "Guard Recovery from Spider Guard grabs a collar or cross grip before your feet leave their biceps, then pulls them in and locks your ankles low.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

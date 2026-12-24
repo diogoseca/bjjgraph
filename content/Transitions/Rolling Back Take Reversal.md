@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Back Take Reversal | BJJ Technique | BJJ Graph"
-description: "Master Rolling Back Take Reversal from body triangle defense. Counter back control with rolling escape to top position achieving back take reversal."
+description: "The Rolling Back Take Reversal answers a body triangle. Hold the choking arm two on one, turn your hips to the triangle side and roll over your shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Rolling Back Take Reversal from body triangle defense. Coun
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Back Take Reversal",
-  "description": "Master Rolling Back Take Reversal from body triangle defense. Counter back control with rolling escape to top position achieving back take reversal.",
+  "description": "The Rolling Back Take Reversal answers a body triangle. Hold the choking arm two on one, turn your hips to the triangle side and roll over your shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

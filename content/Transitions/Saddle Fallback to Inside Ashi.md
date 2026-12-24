@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Fallback to Inside Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Saddle Fallback to Inside Ashi in BJJ. Learn when and how to retreat from a compromised saddle to preserve leg entanglement control."
+description: "The Saddle Fallback to Inside Ashi is a retreat when your Saddle is breaking. You hold the ankle or heel while your legs shift to Inside Ashi-Garami."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Saddle Fallback to Inside Ashi in BJJ. Learn when and h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Fallback to Inside Ashi",
-  "description": "Master the Saddle Fallback to Inside Ashi in BJJ. Learn when and how to retreat from a compromised saddle to preserve leg entanglement control.",
+  "description": "The Saddle Fallback to Inside Ashi is a retreat when your Saddle is breaking. You hold the ankle or heel while your legs shift to Inside Ashi-Garami.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

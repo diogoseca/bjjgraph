@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Guard Pull | BJJ Technique | BJJ Graph"
-description: "Master the Rolling Guard Pull in BJJ. Dynamic momentum-based entry from standing to guard using rotational mechanics for immediate offensive positioning."
+description: "The Rolling Guard Pull goes from standing to guard by a backward roll. Grip first, step in, sit back and roll over your shoulder, then catch their legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Guard Pull in BJJ. Dynamic momentum-based entry
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Guard Pull",
-  "description": "Master the Rolling Guard Pull in BJJ. Dynamic momentum-based entry from standing to guard using rotational mechanics for immediate offensive positioning.",
+  "description": "The Rolling Guard Pull goes from standing to guard by a backward roll. Grip first, step in, sit back and roll over your shoulder, then catch their legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

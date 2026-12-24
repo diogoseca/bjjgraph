@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Shoulder Lock from Williams Guard | BJJ Submission | BJJ Graph"
-description: "Master the Williams Shoulder Lock from Williams Guard. Learn finishing mechanics, grip details, defensive counters, and safety protocols for this shoulder lock."
+description: "The Williams Shoulder Lock from Williams Guard traps their arm in a figure four overhook. Angle your hips, pin the elbow and rotate the shoulder slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Williams Shoulder Lock from Williams Guard. Learn finis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Williams Shoulder Lock from Williams Guard",
-  "description": "Master the Williams Shoulder Lock from Williams Guard. Learn finishing mechanics, grip details, defensive counters, and safety protocols for this shoulder lock.",
+  "description": "The Williams Shoulder Lock from Williams Guard traps their arm in a figure four overhook. Angle your hips, pin the elbow and rotate the shoulder slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

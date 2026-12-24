@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount Transition | BJJ Technique | BJJ Graph"
-description: "Master the Reverse Mount Transition from North-South. Step-by-step guide to securing reverse mount for armbar attacks and positional advancement."
+description: "The Reverse Mount Transition spins you from North-South to sit on their torso facing their legs. Slide your weight to their hips and turn without stepping over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse Mount Transition from North-South. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount Transition",
-  "description": "Master the Reverse Mount Transition from North-South. Step-by-step guide to securing reverse mount for armbar attacks and positional advancement.",
+  "description": "The Reverse Mount Transition spins you from North-South to sit on their torso facing their legs. Slide your weight to their hips and turn without stepping over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

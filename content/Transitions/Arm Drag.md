@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag | BJJ Technique | BJJ Graph"
-description: "Master the Arm Drag in BJJ. Complete guide covering grip setup, angular back takes, and chain attacks with attacker and defender perspectives."
+description: "The Arm Drag pulls their arm across their body with a wrist and tricep grip. Step outside as you drag, take the waist and work both hooks in from behind."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Drag in BJJ. Complete guide covering grip setup, an
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag",
-  "description": "Master the Arm Drag in BJJ. Complete guide covering grip setup, angular back takes, and chain attacks with attacker and defender perspectives.",
+  "description": "The Arm Drag pulls their arm across their body with a wrist and tricep grip. Step outside as you drag, take the waist and work both hooks in from behind.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

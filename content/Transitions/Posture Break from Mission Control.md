@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Break from Mission Control | BJJ Technique | BJJ Graph"
-description: "Master the posture break from Mission Control in BJJ. Learn to dismantle rubber guard control, strip grips, recover posture, and escape to closed guard."
+description: "The Posture Break from Mission Control strips their head control first. Then post on their hip and drive up with your hips, turning the trapped shoulder out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the posture break from Mission Control in BJJ. Learn to dis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Break from Mission Control",
-  "description": "Master the posture break from Mission Control in BJJ. Learn to dismantle rubber guard control, strip grips, recover posture, and escape to closed guard.",
+  "description": "The Posture Break from Mission Control strips their head control first. Then post on their hip and drive up with your hips, turning the trapped shoulder out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

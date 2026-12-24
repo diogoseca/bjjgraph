@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Up from Inside Ashi | BJJ Technique | BJJ Graph"
-description: "Master standing up from Inside Ashi-Garami in BJJ. Complete guide to standup mechanics, base recovery, and strategic position resets from leg entanglements."
+description: "Standing Up from Inside Ashi posts a free hand, lifts your hips and tucks a knee under you to rise, either to leave or keep hold of the heel standing."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master standing up from Inside Ashi-Garami in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Up from Inside Ashi",
-  "description": "Master standing up from Inside Ashi-Garami in BJJ. Complete guide to standup mechanics, base recovery, and strategic position resets from leg entanglements.",
+  "description": "Standing Up from Inside Ashi posts a free hand, lifts your hips and tucks a knee under you to rise, either to leave or keep hold of the heel standing.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

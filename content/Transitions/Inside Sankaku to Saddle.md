@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku to Saddle | BJJ Technique | BJJ Graph"
-description: "Master the Inside Sankaku to Saddle transition in BJJ. Learn systematic leg reconfiguration for deeper control and higher-percentage heel hook finishes."
+description: "Inside Sankaku to Saddle waits for their movement, then turns your hips perpendicular, opens the figure four and puts both legs to work on their one leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Sankaku to Saddle transition in BJJ. Learn syste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku to Saddle",
-  "description": "Master the Inside Sankaku to Saddle transition in BJJ. Learn systematic leg reconfiguration for deeper control and higher-percentage heel hook finishes.",
+  "description": "Inside Sankaku to Saddle waits for their movement, then turns your hips perpendicular, opens the figure four and puts both legs to work on their one leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

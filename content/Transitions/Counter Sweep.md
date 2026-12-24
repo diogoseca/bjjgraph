@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Sweep | BJJ Technique | BJJ Graph"
-description: "Master Counter Sweep defense in BJJ. Transform opponent's sweep attempts into your offensive advantage with precise timing and base mechanics."
+description: "A Counter Sweep reads their sweep from guard early, widens your base or breaks the key grip, then uses their committed weight to pass into control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Counter Sweep defense in BJJ. Transform opponent's sweep at
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Sweep",
-  "description": "Master Counter Sweep defense in BJJ. Transform opponent\u0027s sweep attempts into your offensive advantage with precise timing and base mechanics.",
+  "description": "A Counter Sweep reads their sweep from guard early, widens your base or breaks the key grip, then uses their committed weight to pass into control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

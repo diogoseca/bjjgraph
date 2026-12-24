@@ -4,7 +4,7 @@
 
 ---
 title: "Hook Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Hook Sweep from Butterfly Guard in BJJ. Complete guide covering angle creation, hook placement, and sweep execution to Side Control."
+description: "For the Hook Sweep, angle your hips in Butterfly Guard, load one hook deep under their thigh, then lift with that leg as your grips pull them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Hook Sweep from Butterfly Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hook Sweep",
-  "description": "Master the Hook Sweep from Butterfly Guard in BJJ. Complete guide covering angle creation, hook placement, and sweep execution to Side Control.",
+  "description": "For the Hook Sweep, angle your hips in Butterfly Guard, load one hook deep under their thigh, then lift with that leg as your grips pull them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

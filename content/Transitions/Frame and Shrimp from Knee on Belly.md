@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp from Knee on Belly | BJJ Technique | BJJ Graph"
-description: "Master the Frame and Shrimp escape from Knee on Belly in BJJ. Complete guide covering framing technique, hip escape mechanics, and half guard recovery."
+description: "Frame and Shrimp from Knee on Belly braces on their knee and hip. You turn toward them, bridge and slide your hips away until your knee gets inside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Frame and Shrimp escape from Knee on Belly in BJJ. Comp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp from Knee on Belly",
-  "description": "Master the Frame and Shrimp escape from Knee on Belly in BJJ. Complete guide covering framing technique, hip escape mechanics, and half guard recovery.",
+  "description": "Frame and Shrimp from Knee on Belly braces on their knee and hip. You turn toward them, bridge and slide your hips away until your knee gets inside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

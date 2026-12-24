@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Ashi-Garami Escape | BJJ Technique | BJJ Graph"
-description: "Learn Ushiro Ashi-Garami Escape in BJJ. Systematic leg extraction from reversed entanglement to Open Guard with heel protection and sequential clearing."
+description: "The Ushiro Ashi-Garami Escape guards your heel by flexing your foot, holds their inside knee, clears the outside leg and then draws your leg free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Ushiro Ashi-Garami Escape in BJJ. Systematic leg extraction 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Ashi-Garami Escape",
-  "description": "Learn Ushiro Ashi-Garami Escape in BJJ. Systematic leg extraction from reversed entanglement to Open Guard with heel protection and sequential clearing.",
+  "description": "The Ushiro Ashi-Garami Escape guards your heel by flexing your foot, holds their inside knee, clears the outside leg and then draws your leg free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

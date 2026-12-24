@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm to Spider Guard | BJJ Technique | BJJ Graph"
-description: "Master the Ringworm to Spider Guard transition in BJJ. Convert lapel wrap control into sleeve grips and bicep hooks for versatile open guard sweeps and attacks."
+description: "Ringworm to Spider Guard trades the lapel wrap for both sleeves and feet on their biceps. Take one sleeve before letting go of the lapel, then get the other."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ringworm to Spider Guard transition in BJJ. Convert lap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm to Spider Guard",
-  "description": "Master the Ringworm to Spider Guard transition in BJJ. Convert lapel wrap control into sleeve grips and bicep hooks for versatile open guard sweeps and attacks.",
+  "description": "Ringworm to Spider Guard trades the lapel wrap for both sleeves and feet on their biceps. Take one sleeve before letting go of the lapel, then get the other.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Outside to Ushiro Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Outside to Ushiro Ashi-Garami transition. Complete guide covering leg entanglement rotation, grip maintenance, and control through inversion."
+description: "Outside to Ushiro Ashi follows their inversion instead of losing the leg. You tighten the figure-four, turn your hips with theirs and keep your inside hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Outside to Ushiro Ashi-Garami transition. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside to Ushiro Ashi",
-  "description": "Master the Outside to Ushiro Ashi-Garami transition. Complete guide covering leg entanglement rotation, grip maintenance, and control through inversion.",
+  "description": "Outside to Ushiro Ashi follows their inversion instead of losing the leg. You tighten the figure-four, turn your hips with theirs and keep your inside hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

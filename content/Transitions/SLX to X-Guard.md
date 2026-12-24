@@ -4,7 +4,7 @@
 
 ---
 title: "SLX to X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the SLX to X-Guard transition in BJJ. Learn leg threading mechanics, hook placement, and how to upgrade from single leg X to full X-Guard control."
+description: "SLX to X-Guard keeps your inside hook on their trapped leg while your outside foot leaves their hip and threads behind the free knee to hook both legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the SLX to X-Guard transition in BJJ. Learn leg threading m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "SLX to X-Guard",
-  "description": "Master the SLX to X-Guard transition in BJJ. Learn leg threading mechanics, hook placement, and how to upgrade from single leg X to full X-Guard control.",
+  "description": "SLX to X-Guard keeps your inside hook on their trapped leg while your outside foot leaves their hip and threads behind the free knee to hook both legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

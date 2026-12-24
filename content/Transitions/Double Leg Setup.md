@@ -4,7 +4,7 @@
 
 ---
 title: "Double Leg Setup | BJJ Technique | BJJ Graph"
-description: "Learn Double Leg Setup in BJJ. Step-by-step execution from Standing Position to dominant clinch position. Success rates and defensive strategies included."
+description: "The Double Leg Setup is your standing entry: take a collar tie, step outside their lead foot, feint, change levels and drive in to grab both of their legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Double Leg Setup in BJJ. Step-by-step execution from Standin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Leg Setup",
-  "description": "Learn Double Leg Setup in BJJ. Step-by-step execution from Standing Position to dominant clinch position. Success rates and defensive strategies included.",
+  "description": "The Double Leg Setup is your standing entry: take a collar tie, step outside their lead foot, feint, change levels and drive in to grab both of their legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

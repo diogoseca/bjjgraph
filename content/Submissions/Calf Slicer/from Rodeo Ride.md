@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Rodeo Ride | BJJ Submission | BJJ Graph"
-description: "Master the Calf Slicer from Rodeo Ride in BJJ. Complete guide to compression lock mechanics, defensive escapes, and training progressions from turtle control."
+description: "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled opponent. Slide your shin behind the knee, control the foot and figure four your legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Calf Slicer from Rodeo Ride in BJJ. Complete guide to c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Rodeo Ride",
-  "description": "Master the Calf Slicer from Rodeo Ride in BJJ. Complete guide to compression lock mechanics, defensive escapes, and training progressions from turtle control.",
+  "description": "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled opponent. Slide your shin behind the knee, control the foot and figure four your legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

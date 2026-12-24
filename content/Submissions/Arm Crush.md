@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Crush | BJJ Submission Family | BJJ Graph"
-description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechanics, setup from side control, and safe application for training and competition."
+description: "The Arm Crush is a family of shoulder locks from pins like Side Control. Body weight compresses the trapped shoulder while a figure four twists the joint."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechan
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Arm Crush",
-  "description": "Master the Arm Crush submission in BJJ. Learn shoulder lock mechanics, setup from side control, and safe application for training and competition.",
+  "description": "The Arm Crush is a family of shoulder locks from pins like Side Control. Body weight compresses the trapped shoulder while a figure four twists the joint.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

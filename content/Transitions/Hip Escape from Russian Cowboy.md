@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Russian Cowboy | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from Russian Cowboy in BJJ. Learn systematic escape mechanics, frame creation, and half guard recovery from single-hook back control."
+description: "Hip Escape from Russian Cowboy attacks the lone hook. Hold the hooking ankle, turn your hips to their free leg side, shrimp out and trap a leg in Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from Russian Cowboy in BJJ. Learn systematic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Russian Cowboy",
-  "description": "Master the hip escape from Russian Cowboy in BJJ. Learn systematic escape mechanics, frame creation, and half guard recovery from single-hook back control.",
+  "description": "Hip Escape from Russian Cowboy attacks the lone hook. Hold the hooking ankle, turn your hips to their free leg side, shrimp out and trap a leg in Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

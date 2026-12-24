@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Americana from Side Control in BJJ. Complete guide to setup, execution, defense, and safety for this fundamental shoulder lock submission."
+description: "From Side Control, the Americana isolates their near arm under a heavy cross-body pin. Bend it at a right angle, hold the elbow down and rotate the hand."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana from Side Control in BJJ. Complete guide to s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Side Control",
-  "description": "Master the Americana from Side Control in BJJ. Complete guide to setup, execution, defense, and safety for this fundamental shoulder lock submission.",
+  "description": "From Side Control, the Americana isolates their near arm under a heavy cross-body pin. Bend it at a right angle, hold the elbow down and rotate the hand.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

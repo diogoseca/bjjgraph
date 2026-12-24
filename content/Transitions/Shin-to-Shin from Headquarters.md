@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin from Headquarters | BJJ Technique | BJJ Graph"
-description: "Learn Shin-to-Shin entry from Headquarters Position in BJJ. Step-by-step guide to inserting shin connection, disrupting passing pressure, and establishing guard."
+description: "Shin-to-Shin from Headquarters lets you stop their pass from underneath. You hip escape as their weight shifts and set your shin across their lead shin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Shin-to-Shin entry from Headquarters Position in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin from Headquarters",
-  "description": "Learn Shin-to-Shin entry from Headquarters Position in BJJ. Step-by-step guide to inserting shin connection, disrupting passing pressure, and establishing guard.",
+  "description": "Shin-to-Shin from Headquarters lets you stop their pass from underneath. You hip escape as their weight shifts and set your shin across their lead shin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

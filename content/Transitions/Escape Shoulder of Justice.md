@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Shoulder of Justice | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Shoulder of Justice in BJJ. Complete guide to relieving jaw pressure, creating frames, and recovering half guard position."
+description: "The Escape Shoulder of Justice keeps a small forearm frame near your chest and waits for their weight to shift before shrimping out to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Shoulder of Justice in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Shoulder of Justice",
-  "description": "Master the Escape from Shoulder of Justice in BJJ. Complete guide to relieving jaw pressure, creating frames, and recovering half guard position.",
+  "description": "The Escape Shoulder of Justice keeps a small forearm frame near your chest and waits for their weight to shift before shrimping out to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Diamond Guard in BJJ. Learn to leverage the diamond guard structure to off-balance opponents and achieve mount position."
+description: "The Sweep from Diamond Guard keeps your overhook deep while you sit up and drive them over the trapped side. Open your guard and swing over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Diamond Guard in BJJ. Learn to leverage the 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Diamond Guard",
-  "description": "Master the Sweep from Diamond Guard in BJJ. Learn to leverage the diamond guard structure to off-balance opponents and achieve mount position.",
+  "description": "The Sweep from Diamond Guard keeps your overhook deep while you sit up and drive them over the trapped side. Open your guard and swing over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Sit Through to Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sit Through to Guard escape from turtle. Complete guide with setup, execution steps, timing cues, and defensive counters for all levels."
+description: "The Sit Through to Guard posts your near hand, frames with the far arm and threads your near leg through, so you turn to face them and close a guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sit Through to Guard escape from turtle. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit Through to Guard",
-  "description": "Master the Sit Through to Guard escape from turtle. Complete guide with setup, execution steps, timing cues, and defensive counters for all levels.",
+  "description": "The Sit Through to Guard posts your near hand, frames with the far arm and threads your near leg through, so you turn to face them and close a guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

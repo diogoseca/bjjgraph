@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Lockdown | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Lockdown in BJJ. Learn how the lockdown half guard creates unique shoulder lock opportunities with trapped-leg control mechanics."
+description: "The Kimura from Lockdown stretches the top player with your legs to break posture. Overhook the near arm, slide down to the wrist, angle out and rotate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Lockdown in BJJ. Learn how the lockdown hal
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Lockdown",
-  "description": "Master the Kimura from Lockdown in BJJ. Learn how the lockdown half guard creates unique shoulder lock opportunities with trapped-leg control mechanics.",
+  "description": "The Kimura from Lockdown stretches the top player with your legs to break posture. Overhook the near arm, slide down to the wrist, angle out and rotate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

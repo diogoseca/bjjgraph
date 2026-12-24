@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard to Omoplata | BJJ Technique | BJJ Graph"
-description: "Master the Spider Guard to Omoplata transition in BJJ. Complete guide covering sleeve control setup, leg swing execution, and defensive counters for both roles."
+description: "Spider Guard to Omoplata controls a sleeve, uses your feet to stretch the arm and swings a leg over that shoulder, attacking it as you sit up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spider Guard to Omoplata transition in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard to Omoplata",
-  "description": "Master the Spider Guard to Omoplata transition in BJJ. Complete guide covering sleeve control setup, leg swing execution, and defensive counters for both roles.",
+  "description": "Spider Guard to Omoplata controls a sleeve, uses your feet to stretch the arm and swings a leg over that shoulder, attacking it as you sit up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

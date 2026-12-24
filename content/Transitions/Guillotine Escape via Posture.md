@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Escape via Posture | BJJ Technique | BJJ Graph"
-description: "Learn the Guillotine Escape via Posture in BJJ. Master posture mechanics, grip breaking, and head extraction to escape guillotine chokes from bottom guard."
+description: "The Guillotine Escape via Posture tucks your chin, holds the choking wrist and walks your knees past their hips so you can straighten up and slip out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Guillotine Escape via Posture in BJJ. Master posture mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Escape via Posture",
-  "description": "Learn the Guillotine Escape via Posture in BJJ. Master posture mechanics, grip breaking, and head extraction to escape guillotine chokes from bottom guard.",
+  "description": "The Guillotine Escape via Posture tucks your chin, holds the choking wrist and walks your knees past their hips so you can straighten up and slip out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

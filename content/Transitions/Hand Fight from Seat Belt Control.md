@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fight from Seat Belt Control | BJJ Technique | BJJ Graph"
-description: "Master hand fighting defense from seat belt back control in BJJ. Systematic grip-breaking techniques to neutralize choke threats and create escape paths."
+description: "Hand Fight from Seat Belt Control works on their over-shoulder arm first. Peel it with both hands, trap it, then attack the arm underneath and separate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master hand fighting defense from seat belt back control in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fight from Seat Belt Control",
-  "description": "Master hand fighting defense from seat belt back control in BJJ. Systematic grip-breaking techniques to neutralize choke threats and create escape paths.",
+  "description": "Hand Fight from Seat Belt Control works on their over-shoulder arm first. Peel it with both hands, trap it, then attack the arm underneath and separate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

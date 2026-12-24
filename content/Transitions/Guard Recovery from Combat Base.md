@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Combat Base | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from combat base in BJJ. Step-by-step guide to reestablishing closed guard using frames, hip escapes, and leg reattachment."
+description: "Guard Recovery from Combat Base frames on their collarbone, shrimps to open an angle, slips a shin inside and swings the far leg around their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from combat base in BJJ. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Combat Base",
-  "description": "Master guard recovery from combat base in BJJ. Step-by-step guide to reestablishing closed guard using frames, hip escapes, and leg reattachment.",
+  "description": "Guard Recovery from Combat Base frames on their collarbone, shrimps to open an angle, slips a shin inside and swings the far leg around their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

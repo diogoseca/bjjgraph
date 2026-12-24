@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Truck Maintenance in BJJ. Learn boot pressure retention, leg entanglement control, and dilemma creation to hold this dominant back-attack position."
+description: "Truck Maintenance keeps your foot pressing their hip and the figure four tight. Read escape cues, re-lock loose legs and switch threats to hold them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Truck Maintenance in BJJ. Learn boot pressure retention, le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Maintenance",
-  "description": "Master Truck Maintenance in BJJ. Learn boot pressure retention, leg entanglement control, and dilemma creation to hold this dominant back-attack position.",
+  "description": "Truck Maintenance keeps your foot pressing their hip and the figure four tight. Read escape cues, re-lock loose legs and switch threats to hold them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

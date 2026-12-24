@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Strip from Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Master the Overhook Strip from Diamond Guard in BJJ. Learn systematic grip-stripping mechanics to neutralize the overhook and escape diamond guard to closed guard top."
+description: "Overhook Strip from Diamond Guard takes away the arm trap. Hold the wrist of the overhooking arm, keep your hips forward and circle your elbow free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Overhook Strip from Diamond Guard in BJJ. Learn systema
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Strip from Diamond Guard",
-  "description": "Master the Overhook Strip from Diamond Guard in BJJ. Learn systematic grip-stripping mechanics to neutralize the overhook and escape diamond guard to closed guard top.",
+  "description": "Overhook Strip from Diamond Guard takes away the arm trap. Hold the wrist of the overhooking arm, keep your hips forward and circle your elbow free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

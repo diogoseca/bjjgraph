@@ -4,7 +4,7 @@
 
 ---
 title: "Stand and Circle Away | BJJ Technique | BJJ Graph"
-description: "Learn Stand and Circle Away escape from Front Headlock. Step-by-step technique to regain standing position with angular movement and grip stripping."
+description: "Stand and Circle Away escapes a front headlock. With your chin tucked, you drive up with your legs and step away from the choking arm to strip it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Stand and Circle Away escape from Front Headlock. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stand and Circle Away",
-  "description": "Learn Stand and Circle Away escape from Front Headlock. Step-by-step technique to regain standing position with angular movement and grip stripping.",
+  "description": "Stand and Circle Away escapes a front headlock. With your chin tucked, you drive up with your legs and step away from the choking arm to strip it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

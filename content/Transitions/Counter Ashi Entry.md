@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Ashi Entry | BJJ Technique | BJJ Graph"
-description: "Learn Counter Ashi Entry in BJJ. Establish your own leg entanglement from defensive position. Complete guide with execution steps and counters."
+description: "Counter Ashi Entry answers Ashi Garami on your leg. Keep weight on the caught leg, thread your free leg between theirs and take Outside Ashi."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Counter Ashi Entry in BJJ. Establish your own leg entangleme
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Ashi Entry",
-  "description": "Learn Counter Ashi Entry in BJJ. Establish your own leg entanglement from defensive position. Complete guide with execution steps and counters.",
+  "description": "Counter Ashi Entry answers Ashi Garami on your leg. Keep weight on the caught leg, thread your free leg between theirs and take Outside Ashi.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

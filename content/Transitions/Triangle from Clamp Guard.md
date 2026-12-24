@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Master the Triangle from Clamp Guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into a high-percentage triangle choke setup."
+description: "Triangle from Clamp Guard strikes while they circle the trapped arm free. Shoot a leg over their shoulder, angle your hips and pull the arm across their neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Triangle from Clamp Guard in BJJ. Complete guide to con
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Clamp Guard",
-  "description": "Master the Triangle from Clamp Guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into a high-percentage triangle choke setup.",
+  "description": "Triangle from Clamp Guard strikes while they circle the trapped arm free. Shoot a leg over their shoulder, angle your hips and pull the arm across their neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

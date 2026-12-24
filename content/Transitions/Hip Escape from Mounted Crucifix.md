@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Mounted Crucifix | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from mounted crucifix in BJJ. Complete guide to arm extraction, hip movement timing, and escape sequences from this dominant control."
+description: "Hip Escape from Mounted Crucifix bridges toward your trapped arms, then shifts your hips as you come down, loosening their legs so the arms can slide out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from mounted crucifix in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Mounted Crucifix",
-  "description": "Master the hip escape from mounted crucifix in BJJ. Complete guide to arm extraction, hip movement timing, and escape sequences from this dominant control.",
+  "description": "Hip Escape from Mounted Crucifix bridges toward your trapped arms, then shifts your hips as you come down, loosening their legs so the arms can slide out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold | BJJ Submission Family | BJJ Graph"
-description: "Master the Toe Hold leg lock in BJJ. Complete guide with safety protocols, setup from leg entanglements, execution mechanics, and defense strategies."
+description: "The Toe Hold is a twisting foot lock. Grip the toes and forefoot, brace the heel and turn the foot inward to load the ankle and midfoot with little warning."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toe Hold leg lock in BJJ. Complete guide with safety pr
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Toe Hold",
-  "description": "Master the Toe Hold leg lock in BJJ. Complete guide with safety protocols, setup from leg entanglements, execution mechanics, and defense strategies.",
+  "description": "The Toe Hold is a twisting foot lock. Grip the toes and forefoot, brace the heel and turn the foot inward to load the ankle and midfoot with little warning.",
   "alternateName": ["Ashi Dori Garami", "American Toe Hold"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

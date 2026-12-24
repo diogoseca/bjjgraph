@@ -4,7 +4,7 @@
 
 ---
 title: "Uchi Mata | BJJ Technique | BJJ Graph"
-description: "Master Uchi Mata in BJJ. Complete standing throw from Clinch to Side Control with setup, execution, and defense. Judo-based inner thigh technique."
+description: "Uchi Mata is a judo throw: pull them forward off balance, step in between their legs, turn your hips and sweep your leg up the inside of their thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Uchi Mata in BJJ. Complete standing throw from Clinch to Si
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Uchi Mata",
-  "description": "Master Uchi Mata in BJJ. Complete standing throw from Clinch to Side Control with setup, execution, and defense. Judo-based inner thigh technique.",
+  "description": "Uchi Mata is a judo throw: pull them forward off balance, step in between their legs, turn your hips and sweep your leg up the inside of their thigh.",
   "alternateName": ["Inner Thigh Throw"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

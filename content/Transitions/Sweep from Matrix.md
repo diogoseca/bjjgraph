@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Matrix | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Matrix in BJJ. Complete guide to rotational sweep mechanics, timing windows, and back take completion from the bottom Matrix position."
+description: "Unlike the rolling back take, the Sweep from Matrix lifts your hips high while you hold their belt or hips, tips them off base and lands you on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Matrix in BJJ. Complete guide to rotational 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Matrix",
-  "description": "Master the Sweep from Matrix in BJJ. Complete guide to rotational sweep mechanics, timing windows, and back take completion from the bottom Matrix position.",
+  "description": "Unlike the rolling back take, the Sweep from Matrix lifts your hips high while you hold their belt or hips, tips them off base and lands you on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

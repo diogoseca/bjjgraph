@@ -4,7 +4,7 @@
 
 ---
 title: "Scissor Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, defense strategies, and systematic integration for sweeping to Mount."
+description: "The Scissor Sweep starts by breaking their posture in Closed Guard. You angle off, then drive one shin while chopping with the other leg to reach Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scissor Sweep",
-  "description": "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, defense strategies, and systematic integration for sweeping to Mount.",
+  "description": "The Scissor Sweep starts by breaking their posture in Closed Guard. You angle off, then drive one shin while chopping with the other leg to reach Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

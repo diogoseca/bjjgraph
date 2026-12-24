@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from side control in BJJ. Learn prone armbar mechanics, grip control, rotation technique, and safe application from top position."
+description: "From Side Control, the Belly Down Armbar scoops their near arm up before you step over the head. Pivot on your knees to face the mat and shut out the stack."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from side control in BJJ. Lear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Side Control",
-  "description": "Master the belly down armbar finish from side control in BJJ. Learn prone armbar mechanics, grip control, rotation technique, and safe application from top position.",
+  "description": "From Side Control, the Belly Down Armbar scoops their near arm up before you step over the head. Pivot on your knees to face the mat and shut out the stack.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

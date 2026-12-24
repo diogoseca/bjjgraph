@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice Despite Lapel | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slice Despite Lapel pass in BJJ. Complete guide to cutting through lapel guard configurations with precise angles and timing."
+description: "Knee Slice Despite Lapel passes a lapel guard without stripping it all. Loosen the fabric just enough, crossface and cut your knee across the thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slice Despite Lapel pass in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice Despite Lapel",
-  "description": "Master the Knee Slice Despite Lapel pass in BJJ. Complete guide to cutting through lapel guard configurations with precise angles and timing.",
+  "description": "Knee Slice Despite Lapel passes a lapel guard without stripping it all. Loosen the fabric just enough, crossface and cut your knee across the thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

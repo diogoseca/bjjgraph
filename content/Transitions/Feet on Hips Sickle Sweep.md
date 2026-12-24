@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips Sickle Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Feet on Hips Sickle Sweep in BJJ. Step-by-step guide to setup, execution, timing, and counters for this essential open guard sweep technique."
+description: "The Feet on Hips Sickle Sweep pushes one hip with your foot while your other leg reaps behind their far ankle, felling them sideways for Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Feet on Hips Sickle Sweep in BJJ. Step-by-step guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips Sickle Sweep",
-  "description": "Master the Feet on Hips Sickle Sweep in BJJ. Step-by-step guide to setup, execution, timing, and counters for this essential open guard sweep technique.",
+  "description": "The Feet on Hips Sickle Sweep pushes one hip with your foot while your other leg reaps behind their far ankle, felling them sideways for Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

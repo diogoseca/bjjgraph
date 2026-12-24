@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape to Turtle | BJJ Technique | BJJ Graph"
-description: "Learn Hip Escape to Turtle from Body Triangle. Systematic escape using hip movement to clear the figure-four lock and reach turtle position safely."
+description: "Hip Escape to Turtle gets you out of a Body Triangle. Turn toward the locked leg, shrimp, push the figure-four open and get to your knees before it resets."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Hip Escape to Turtle from Body Triangle. Systematic escape u
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape to Turtle",
-  "description": "Learn Hip Escape to Turtle from Body Triangle. Systematic escape using hip movement to clear the figure-four lock and reach turtle position safely.",
+  "description": "Hip Escape to Turtle gets you out of a Body Triangle. Turn toward the locked leg, shrimp, push the figure-four open and get to your knees before it resets.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

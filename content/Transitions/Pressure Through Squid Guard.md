@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Through Squid Guard | BJJ Technique | BJJ Graph"
-description: "Master pressure passing through Squid Guard in BJJ. Systematic approach to neutralizing lapel control and advancing to half guard using weight and posture."
+description: "Pressure Through Squid Guard loosens the lapel wrap gradually. Base wide, hold their free hand, drive your shoulder in and collapse the guard into Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master pressure passing through Squid Guard in BJJ. Systematic app
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Through Squid Guard",
-  "description": "Master pressure passing through Squid Guard in BJJ. Systematic approach to neutralizing lapel control and advancing to half guard using weight and posture.",
+  "description": "Pressure Through Squid Guard loosens the lapel wrap gradually. Base wide, hold their free hand, drive your shoulder in and collapse the guard into Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

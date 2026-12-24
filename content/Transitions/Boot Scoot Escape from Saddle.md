@@ -4,7 +4,7 @@
 
 ---
 title: "Boot Scoot Escape from Saddle | BJJ Technique | BJJ Graph"
-description: "Master the Boot Scoot Escape from Saddle in BJJ. Learn systematic hip retreat, heel protection, and leg extraction to escape dangerous leg locks."
+description: "The Boot Scoot Escape from Saddle makes distance. Protect your heel, put your free foot on their hip and scoot back until the entanglement loosens."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Boot Scoot Escape from Saddle in BJJ. Learn systematic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boot Scoot Escape from Saddle",
-  "description": "Master the Boot Scoot Escape from Saddle in BJJ. Learn systematic hip retreat, heel protection, and leg extraction to escape dangerous leg locks.",
+  "description": "The Boot Scoot Escape from Saddle makes distance. Protect your heel, put your free foot on their hip and scoot back until the entanglement loosens.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

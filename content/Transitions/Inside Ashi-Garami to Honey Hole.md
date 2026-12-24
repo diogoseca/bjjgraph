@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami to Honey Hole | BJJ Technique | BJJ Graph"
-description: "Master the Inside Ashi-Garami to Honey Hole transition in BJJ. Threading inside leg to saddle position for dominant heel hook control and finishing."
+description: "From Inside Ashi-Garami to Honey Hole, lift your hips, unhook your outside leg, feed it between their legs and close a triangle on the far side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Ashi-Garami to Honey Hole transition in BJJ. Thr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami to Honey Hole",
-  "description": "Master the Inside Ashi-Garami to Honey Hole transition in BJJ. Threading inside leg to saddle position for dominant heel hook control and finishing.",
+  "description": "From Inside Ashi-Garami to Honey Hole, lift your hips, unhook your outside leg, feed it between their legs and close a triangle on the far side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

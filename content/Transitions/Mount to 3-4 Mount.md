@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to 3-4 Mount | BJJ Technique | BJJ Graph"
-description: "Master the Transition to 3-4 Mount from standard mount. Learn asymmetric leg repositioning, weight shifting mechanics, and setup conditions for this BJJ mount variation."
+description: "Mount to 3-4 Mount loads your weight on one knee, then slides the other leg out and plants that foot outside their body, opening ways to S Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to 3-4 Mount from standard mount. Learn asym
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to 3-4 Mount",
-  "description": "Master the Transition to 3-4 Mount from standard mount. Learn asymmetric leg repositioning, weight shifting mechanics, and setup conditions for this BJJ mount variation.",
+  "description": "Mount to 3-4 Mount loads your weight on one knee, then slides the other leg out and plants that foot outside their body, opening ways to S Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

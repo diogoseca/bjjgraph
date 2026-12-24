@@ -4,7 +4,7 @@
 
 ---
 title: "Defense from Standing Rear Clinch | BJJ Technique | BJJ Graph"
-description: "Master Defense from Standing Rear Clinch in BJJ. Essential escape techniques covering grip breaking, hip movement, and reversals from standing back control."
+description: "Defense from Standing Rear Clinch fights their clasped hands first. Drop your hips, break the grip, step to the side and turn to face them for a takedown."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Defense from Standing Rear Clinch in BJJ. Essential escape 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defense from Standing Rear Clinch",
-  "description": "Master Defense from Standing Rear Clinch in BJJ. Essential escape techniques covering grip breaking, hip movement, and reversals from standing back control.",
+  "description": "Defense from Standing Rear Clinch fights their clasped hands first. Drop your hips, break the grip, step to the side and turn to face them for a takedown.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Tai Otoshi | BJJ Technique | BJJ Graph"
-description: "Master Tai Otoshi (body drop) in BJJ and Judo. Complete execution from standing clinch to dominant position with kuzushi, blocking mechanics, and follow-ups."
+description: "Tai Otoshi, or body drop, is a forward throw over your extended leg. Pull them off balance, step across, block their shins and turn them down to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Tai Otoshi (body drop) in BJJ and Judo. Complete execution 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tai Otoshi",
-  "description": "Master Tai Otoshi (body drop) in BJJ and Judo. Complete execution from standing clinch to dominant position with kuzushi, blocking mechanics, and follow-ups.",
+  "description": "Tai Otoshi, or body drop, is a forward throw over your extended leg. Pull them off balance, step across, block their shins and turn them down to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

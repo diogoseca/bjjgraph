@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Kimura Trap | BJJ Submission | BJJ Graph"
-description: "Master the Americana from Kimura Trap in BJJ. Convert your Kimura grip into a high-percentage shoulder lock when opponents pull their arm down to defend."
+description: "The Americana from Kimura Trap answers an elbow pulled tight against a Kimura. Keep the same figure four, turn the wrist down and pin the elbow to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana from Kimura Trap in BJJ. Convert your Kimura 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Kimura Trap",
-  "description": "Master the Americana from Kimura Trap in BJJ. Convert your Kimura grip into a high-percentage shoulder lock when opponents pull their arm down to defend.",
+  "description": "The Americana from Kimura Trap answers an elbow pulled tight against a Kimura. Keep the same figure four, turn the wrist down and pin the elbow to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

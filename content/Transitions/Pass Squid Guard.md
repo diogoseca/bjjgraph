@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Squid Guard | BJJ Technique | BJJ Graph"
-description: "Master passing Squid Guard in BJJ. Complete guide to clearing lapel entanglements, maintaining posture, and systematically completing the pass to side control."
+description: "Pass Squid Guard deals with the lapel before any passing. Stay upright, hold their free hand, strip the wrap, remove the threading hook and then drive past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing Squid Guard in BJJ. Complete guide to clearing lape
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Squid Guard",
-  "description": "Master passing Squid Guard in BJJ. Complete guide to clearing lapel entanglements, maintaining posture, and systematically completing the pass to side control.",
+  "description": "Pass Squid Guard deals with the lapel before any passing. Stay upright, hold their free hand, strip the wrap, remove the threading hook and then drive past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

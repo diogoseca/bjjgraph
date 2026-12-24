@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Deep Half Guard | BJJ Technique | BJJ Graph"
-description: "Learn Roll to Deep Half Guard escape from Buggy Choke. Defensive transition using momentum to enter Deep Half Guard with sweep opportunities and leg attacks."
+description: "Roll to Deep Half Guard escapes a buggy choke by rolling toward their near leg. Catch that leg with your far arm, then slide your hooks in underneath them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Roll to Deep Half Guard escape from Buggy Choke. Defensive t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Deep Half Guard",
-  "description": "Learn Roll to Deep Half Guard escape from Buggy Choke. Defensive transition using momentum to enter Deep Half Guard with sweep opportunities and leg attacks.",
+  "description": "Roll to Deep Half Guard escapes a buggy choke by rolling toward their near leg. Catch that leg with your far arm, then slide your hooks in underneath them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

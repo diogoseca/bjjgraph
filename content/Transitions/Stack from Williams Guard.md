@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Williams Guard | BJJ Technique | BJJ Graph"
-description: "Master the Stack from Williams Guard in BJJ. Learn to neutralize shoulder lock control and advance position using systematic stacking pressure techniques."
+description: "The Stack from Williams Guard guards your trapped shoulder while you walk in and fold their hips over, then circles the arm free into Half Guard Top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack from Williams Guard in BJJ. Learn to neutralize s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Williams Guard",
-  "description": "Master the Stack from Williams Guard in BJJ. Learn to neutralize shoulder lock control and advance position using systematic stacking pressure techniques.",
+  "description": "The Stack from Williams Guard guards your trapped shoulder while you walk in and fold their hips over, then circles the arm free into Half Guard Top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

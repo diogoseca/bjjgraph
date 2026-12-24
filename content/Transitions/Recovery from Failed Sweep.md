@@ -4,7 +4,7 @@
 
 ---
 title: "Recovery from Failed Sweep | BJJ Technique | BJJ Graph"
-description: "Master the recovery from a failed sweep in BJJ. Convert unsuccessful sweep attempts into standing position recovery using momentum and timing."
+description: "Recovery from Failed Sweep turns a stuffed attempt into a scramble. Keep one grip, move your hips sideways to the sweep, post a hand and come up to your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the recovery from a failed sweep in BJJ. Convert unsuccessf
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Recovery from Failed Sweep",
-  "description": "Master the recovery from a failed sweep in BJJ. Convert unsuccessful sweep attempts into standing position recovery using momentum and timing.",
+  "description": "Recovery from Failed Sweep turns a stuffed attempt into a scramble. Keep one grip, move your hips sideways to the sweep, post a hand and come up to your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

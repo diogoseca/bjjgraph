@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi to Leg Knot | BJJ Technique | BJJ Graph"
-description: "Master the Outside Ashi to Leg Knot entry in BJJ. Weave your legs through the opponent's to consolidate the knotted entanglement and open heel hook and saddle attacks."
+description: "Outside Ashi to Leg Knot weaves your legs through theirs. Pinch the trapped leg, step your free leg over their far leg and hook that foot back underneath."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Outside Ashi to Leg Knot entry in BJJ. Weave your legs 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi to Leg Knot",
-  "description": "Master the Outside Ashi to Leg Knot entry in BJJ. Weave your legs through the opponent\u0027s to consolidate the knotted entanglement and open heel hook and saddle attacks.",
+  "description": "Outside Ashi to Leg Knot weaves your legs through theirs. Pinch the trapped leg, step your free leg over their far leg and hook that foot back underneath.",
   "alternateName": ["Leg Weave to Leg Knot", "Cross-Leg Entry to Leg Knot"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

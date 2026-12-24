@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Double Jump | BJJ Technique | BJJ Graph"
-description: "Master reguard from Double Jump in BJJ. Complete guide to recovering closed guard from bottom with defensive framing, hip movement, and guard closure techniques."
+description: "Reguard from Double Jump gives up the sweep threats to reset. You frame, hip escape, pull your inside leg out from under them and close both legs on the waist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master reguard from Double Jump in BJJ. Complete guide to recoveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Double Jump",
-  "description": "Master reguard from Double Jump in BJJ. Complete guide to recovering closed guard from bottom with defensive framing, hip movement, and guard closure techniques.",
+  "description": "Reguard from Double Jump gives up the sweep threats to reset. You frame, hip escape, pull your inside leg out from under them and close both legs on the waist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

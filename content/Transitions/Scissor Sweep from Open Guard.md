@@ -4,7 +4,7 @@
 
 ---
 title: "Scissor Sweep from Open Guard | BJJ Technique | BJJ Graph"
-description: "Master the Scissor Sweep from Open Guard in BJJ. Learn grip setup, scissoring mechanics, timing, counters, and training drills for this essential sweep."
+description: "A Scissor Sweep from Open Guard uses a cross-collar grip and sleeve control. You pull them forward, scissor your legs across them and follow to Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Scissor Sweep from Open Guard in BJJ. Learn grip setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scissor Sweep from Open Guard",
-  "description": "Master the Scissor Sweep from Open Guard in BJJ. Learn grip setup, scissoring mechanics, timing, counters, and training drills for this essential sweep.",
+  "description": "A Scissor Sweep from Open Guard uses a cross-collar grip and sleeve control. You pull them forward, scissor your legs across them and follow to Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

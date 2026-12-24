@@ -4,7 +4,7 @@
 
 ---
 title: "Back Step | BJJ Technique | BJJ Graph"
-description: "Master the Back Step pass in BJJ. Essential leg entanglement counter and pressure passing technique from outside ashi-garami to side control."
+description: "The Back Step breaks Outside Ashi-Garami from on top. Your chest drives forward as the trapped leg circles back over their body, and you land in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Step pass in BJJ. Essential leg entanglement count
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Step",
-  "description": "Master the Back Step pass in BJJ. Essential leg entanglement counter and pressure passing technique from outside ashi-garami to side control.",
+  "description": "The Back Step breaks Outside Ashi-Garami from on top. Your chest drives forward as the trapped leg circles back over their body, and you land in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

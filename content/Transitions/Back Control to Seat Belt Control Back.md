@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Seat Belt Control Back | BJJ Technique | BJJ Graph"
-description: "Learn to transition from back control to seat belt configuration in BJJ. Complete guide covering grip establishment, hook maintenance, and submission setup."
+description: "Back Control to Seat Belt Control Back upgrades your grip. One arm goes over the shoulder and the other under the far armpit, then your hands join."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to transition from back control to seat belt configuration i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Seat Belt Control Back",
-  "description": "Learn to transition from back control to seat belt configuration in BJJ. Complete guide covering grip establishment, hook maintenance, and submission setup.",
+  "description": "Back Control to Seat Belt Control Back upgrades your grip. One arm goes over the shoulder and the other under the far armpit, then your hands join.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

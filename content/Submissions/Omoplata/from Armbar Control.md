@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Armbar Control | BJJ Submission | BJJ Graph"
-description: "Master the omoplata from armbar control in BJJ. Complete guide covering chain attack mechanics, finishing details, defensive strategies, and training drills."
+description: "The Omoplata from Armbar Control answers a bent arm. Keep the wrist, swing your far leg over their head, sit up and hold the far hip so they cannot roll."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata from armbar control in BJJ. Complete guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Armbar Control",
-  "description": "Master the omoplata from armbar control in BJJ. Complete guide covering chain attack mechanics, finishing details, defensive strategies, and training drills.",
+  "description": "The Omoplata from Armbar Control answers a bent arm. Keep the wrist, swing your far leg over their head, sit up and hold the far hip so they cannot roll.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl Defense | BJJ Technique | BJJ Graph"
-description: "Master the sprawl defense in BJJ. Essential takedown defense technique with hip drive, cross-face pressure, and front headlock transitions for competition success."
+description: "With the Sprawl Defense you shoot both legs straight back out of their grip, crossface, wrap the head and drop your hips to keep the shooter flat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the sprawl defense in BJJ. Essential takedown defense techn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl Defense",
-  "description": "Master the sprawl defense in BJJ. Essential takedown defense technique with hip drive, cross-face pressure, and front headlock transitions for competition success.",
+  "description": "With the Sprawl Defense you shoot both legs straight back out of their grip, crossface, wrap the head and drop your hips to keep the shooter flat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

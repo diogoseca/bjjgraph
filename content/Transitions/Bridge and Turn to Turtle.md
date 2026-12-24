@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge and Turn to Turtle | BJJ Technique | BJJ Graph"
-description: "Master the Bridge and Turn to Turtle escape from North-South. Step-by-step execution with timing cues and defensive counters for both perspectives."
+description: "Bridge and Turn to Turtle answers North-South. Bridge as their weight shifts, turn toward them onto hands and knees, and keep moving from the turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bridge and Turn to Turtle escape from North-South. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge and Turn to Turtle",
-  "description": "Master the Bridge and Turn to Turtle escape from North-South. Step-by-step execution with timing cues and defensive counters for both perspectives.",
+  "description": "Bridge and Turn to Turtle answers North-South. Bridge as their weight shifts, turn toward them onto hands and knees, and keep moving from the turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

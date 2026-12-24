@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Omoplata | BJJ Technique | BJJ Graph"
-description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed triangle chokes into omoplata shoulder locks using opponent's defensive reactions as entry."
+description: "Against a stacking defense, Triangle to Omoplata controls the wrist, unlocks your legs and swings one over their back to attack the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Omoplata",
-  "description": "Learn the Triangle to Omoplata transition in BJJ. Convert failed triangle chokes into omoplata shoulder locks using opponent\u0027s defensive reactions as entry.",
+  "description": "Against a stacking defense, Triangle to Omoplata controls the wrist, unlocks your legs and swings one over their back to attack the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

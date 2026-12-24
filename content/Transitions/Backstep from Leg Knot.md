@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Leg Knot | BJJ Technique | BJJ Graph"
-description: "Master the Backstep from Leg Knot in BJJ. A systematic guide to disengaging from leg entanglements and establishing dominant side control position."
+description: "The Backstep from Leg Knot gives up the leg lock battle for side control. Grip the far hip, switch your hips, free the trapped leg and step across theirs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Backstep from Leg Knot in BJJ. A systematic guide to di
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Leg Knot",
-  "description": "Master the Backstep from Leg Knot in BJJ. A systematic guide to disengaging from leg entanglements and establishing dominant side control position.",
+  "description": "The Backstep from Leg Knot gives up the leg lock battle for side control. Grip the far hip, switch your hips, free the trapped leg and step across theirs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

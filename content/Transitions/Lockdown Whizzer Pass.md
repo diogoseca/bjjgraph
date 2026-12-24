@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Whizzer Pass | BJJ Technique | BJJ Graph"
-description: "Master the Lockdown Whizzer Pass in BJJ. Use overhook control to counter the lockdown underhook, flatten your opponent, and complete the pass to side control."
+description: "The Lockdown Whizzer Pass lets the bottom player take the underhook, then traps it with an overhook. Flatten them, free your leg and settle in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lockdown Whizzer Pass in BJJ. Use overhook control to c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Whizzer Pass",
-  "description": "Master the Lockdown Whizzer Pass in BJJ. Use overhook control to counter the lockdown underhook, flatten your opponent, and complete the pass to side control.",
+  "description": "The Lockdown Whizzer Pass lets the bottom player take the underhook, then traps it with an overhook. Flatten them, free your leg and settle in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

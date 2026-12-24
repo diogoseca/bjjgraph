@@ -4,7 +4,7 @@
 
 ---
 title: "Counter from Estima Lock | BJJ Technique | BJJ Graph"
-description: "Master the Counter from Estima Lock in BJJ. Complete guide to counter-rotation mechanics, systematic grip breaking, and guard recovery from inverted footlock."
+description: "The Counter from Estima Lock turns the trapped ankle against the twist, frames on their hips and breaks the grip before you pull the foot free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Counter from Estima Lock in BJJ. Complete guide to coun
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter from Estima Lock",
-  "description": "Master the Counter from Estima Lock in BJJ. Complete guide to counter-rotation mechanics, systematic grip breaking, and guard recovery from inverted footlock.",
+  "description": "The Counter from Estima Lock turns the trapped ankle against the twist, frames on their hips and breaks the grip before you pull the foot free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

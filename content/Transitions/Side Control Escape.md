@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control Escape | BJJ Technique | BJJ Graph"
-description: "Master the Side Control Escape in BJJ. Frame-based guard recovery from side control bottom with systematic hip movement, timing, and defensive principles."
+description: "The Side Control Escape frames on your attacker, bridges and shrimps away, then turns in and fits a knee shield or hook to recover half or full guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Side Control Escape in BJJ. Frame-based guard recovery 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control Escape",
-  "description": "Master the Side Control Escape in BJJ. Frame-based guard recovery from side control bottom with systematic hip movement, timing, and defensive principles.",
+  "description": "The Side Control Escape frames on your attacker, bridges and shrimps away, then turns in and fits a knee shield or hook to recover half or full guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

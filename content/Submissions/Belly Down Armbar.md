@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar | BJJ Submission Family | BJJ Graph"
-description: "Master the Belly Down Armbar in BJJ. Complete guide with safety protocols, precise setup from turtle and scrambles, and finishing mechanics for this high-percentage joint lock."
+description: "The Belly Down Armbar finishes face down, stretching an exposed arm against the mat. It shows up on turtled opponents and in scrambles as they defend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Belly Down Armbar in BJJ. Complete guide with safety pr
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Belly Down Armbar",
-  "description": "Master the Belly Down Armbar in BJJ. Complete guide with safety protocols, precise setup from turtle and scrambles, and finishing mechanics for this high-percentage joint lock.",
+  "description": "The Belly Down Armbar finishes face down, stretching an exposed arm against the mat. It shows up on turtled opponents and in scrambles as they defend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

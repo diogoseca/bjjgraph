@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Russian Cowboy | BJJ Technique | BJJ Graph"
-description: "Master escaping Russian Cowboy in BJJ. Complete guide covering frame creation, hook removal, guard recovery, and reversal techniques from back control."
+description: "Escape from Russian Cowboy protects the neck first, then peels the seatbelt grip, clears the single hook and turns in, to come out on top in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master escaping Russian Cowboy in BJJ. Complete guide covering fra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Russian Cowboy",
-  "description": "Master escaping Russian Cowboy in BJJ. Complete guide covering frame creation, hook removal, guard recovery, and reversal techniques from back control.",
+  "description": "Escape from Russian Cowboy protects the neck first, then peels the seatbelt grip, clears the single hook and turns in, to come out on top in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

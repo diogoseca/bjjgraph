@@ -4,7 +4,7 @@
 
 ---
 title: "Piranha to Worm Guard | BJJ Technique | BJJ Graph"
-description: "Master the Piranha to Worm Guard transition in BJJ. Learn to convert lapel threading into a worm wrap for enhanced sweeping power and back take setups."
+description: "Piranha to Worm Guard moves their lapel from between your legs to around their lead leg. Set a De La Riva hook, feed the tail around and trap it with your shin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Piranha to Worm Guard transition in BJJ. Learn to conve
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Piranha to Worm Guard",
-  "description": "Master the Piranha to Worm Guard transition in BJJ. Learn to convert lapel threading into a worm wrap for enhanced sweeping power and back take setups.",
+  "description": "Piranha to Worm Guard moves their lapel from between your legs to around their lead leg. Set a De La Riva hook, feed the tail around and trap it with your shin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

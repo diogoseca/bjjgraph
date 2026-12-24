@@ -4,7 +4,7 @@
 
 ---
 title: "Hitchhiker Escape from Armbar | BJJ Technique | BJJ Graph"
-description: "Master the Hitchhiker Escape from Armbar in BJJ. Learn the rotational escape mechanics, thumb positioning, and body rotation to safely free your arm and recover guard."
+description: "Hitchhiker Escape from Armbar turns your thumb toward your head. Hold their top leg, bridge and roll that way until your elbow slides free of the lock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Hitchhiker Escape from Armbar in BJJ. Learn the rotatio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hitchhiker Escape from Armbar",
-  "description": "Master the Hitchhiker Escape from Armbar in BJJ. Learn the rotational escape mechanics, thumb positioning, and body rotation to safely free your arm and recover guard.",
+  "description": "Hitchhiker Escape from Armbar turns your thumb toward your head. Hold their top leg, bridge and roll that way until your elbow slides free of the lock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

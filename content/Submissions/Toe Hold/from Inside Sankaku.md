@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from Inside Sankaku. Learn grip mechanics, rotational finishing details, defensive counters, and safety protocols for this leg lock."
+description: "For the Toe Hold from Inside Sankaku, keep your hips close, cup the toes with your near hand and thread the far one under the foot. Then pull it to your chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from Inside Sankaku. Learn grip mechanics, rot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Inside Sankaku",
-  "description": "Master the toe hold from Inside Sankaku. Learn grip mechanics, rotational finishing details, defensive counters, and safety protocols for this leg lock.",
+  "description": "For the Toe Hold from Inside Sankaku, keep your hips close, cup the toes with your near hand and thread the far one under the foot. Then pull it to your chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Double Under Pass | BJJ Technique | BJJ Graph"
-description: "Master the Double Under Pass in BJJ. Pressure-based guard pass using bilateral underhooks to neutralize hip movement and clear legs for side control."
+description: "The Double Under Pass threads both your arms under their thighs. You stack their hips toward their head and walk around the legs into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Under Pass in BJJ. Pressure-based guard pass usi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Under Pass",
-  "description": "Master the Double Under Pass in BJJ. Pressure-based guard pass using bilateral underhooks to neutralize hip movement and clear legs for side control.",
+  "description": "The Double Under Pass threads both your arms under their thighs. You stack their hips toward their head and walk around the legs into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

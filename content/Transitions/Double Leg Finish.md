@@ -4,7 +4,7 @@
 
 ---
 title: "Double Leg Finish | BJJ Technique | BJJ Graph"
-description: "Master the Double Leg Finish in BJJ. Complete guide from penetration step to dominant top position with finish variations and defensive counters."
+description: "The Double Leg Finish completes the takedown once you hold both legs: drive through your hips, angle them over, control the fall and land on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Leg Finish in BJJ. Complete guide from penetrati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Leg Finish",
-  "description": "Master the Double Leg Finish in BJJ. Complete guide from penetration step to dominant top position with finish variations and defensive counters.",
+  "description": "The Double Leg Finish completes the takedown once you hold both legs: drive through your hips, angle them over, control the fall and land on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

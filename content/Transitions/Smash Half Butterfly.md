@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Half Butterfly | BJJ Technique | BJJ Graph"
-description: "Master the Smash Half Butterfly pass in BJJ. Learn to neutralize the butterfly hook using pressure and weight distribution to advance to half guard top."
+description: "The Smash Half Butterfly drives your hips below their butterfly hook and flattens them with diagonal chest pressure, then clears your leg to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Smash Half Butterfly pass in BJJ. Learn to neutralize t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Half Butterfly",
-  "description": "Master the Smash Half Butterfly pass in BJJ. Learn to neutralize the butterfly hook using pressure and weight distribution to advance to half guard top.",
+  "description": "The Smash Half Butterfly drives your hips below their butterfly hook and flattens them with diagonal chest pressure, then clears your leg to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

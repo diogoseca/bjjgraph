@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Grip Break to Front Headlock | BJJ Technique | BJJ Graph"
-description: "Master the anaconda grip break to front headlock in BJJ. Complete defensive guide for breaking anaconda control and transitioning to safer front headlock position."
+description: "The Anaconda Grip Break to Front Headlock goes after their clasped hands first. Peel them as your hips move away, then pull your head and arm out of the loop."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the anaconda grip break to front headlock in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Grip Break to Front Headlock",
-  "description": "Master the anaconda grip break to front headlock in BJJ. Complete defensive guide for breaking anaconda control and transitioning to safer front headlock position.",
+  "description": "The Anaconda Grip Break to Front Headlock goes after their clasped hands first. Peel them as your hips move away, then pull your head and arm out of the loop.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

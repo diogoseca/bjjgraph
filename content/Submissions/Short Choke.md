@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Short Choke in BJJ. Devastating lapel strangle from top positions with minimal space. Complete guide with finishing mechanics, defense, and safety."
+description: "The Short Choke is a hidden gi lapel choke with a short grip behind the neck. It fits tight spots on top and at the back where deeper collar grips have no room."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Short Choke in BJJ. Devastating lapel strangle from top
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Short Choke",
-  "description": "Master the Short Choke in BJJ. Devastating lapel strangle from top positions with minimal space. Complete guide with finishing mechanics, defense, and safety.",
+  "description": "The Short Choke is a hidden gi lapel choke with a short grip behind the neck. It fits tight spots on top and at the back where deeper collar grips have no room.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

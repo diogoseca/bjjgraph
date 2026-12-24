@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap from Back | BJJ Technique | BJJ Graph"
-description: "Master the Gift Wrap from Back transition in BJJ. Learn arm threading technique, wrist isolation, and systematic control upgrade from back control position."
+description: "Gift Wrap from Back lets go of the seat belt on one side, threads that arm under their armpit and pulls their captured wrist across their chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gift Wrap from Back transition in BJJ. Learn arm thread
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap from Back",
-  "description": "Master the Gift Wrap from Back transition in BJJ. Learn arm threading technique, wrist isolation, and systematic control upgrade from back control position.",
+  "description": "Gift Wrap from Back lets go of the seat belt on one side, threads that arm under their armpit and pulls their captured wrist across their chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

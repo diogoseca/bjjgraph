@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Twister Side Control | BJJ Technique | BJJ Graph"
-description: "Master the frame escape from twister side control. Complete guide to systematic framing, hip movement, and half guard recovery with step-by-step execution."
+description: "Frame from Twister Side Control grips your own leg to stop the spine twist, frames on their shoulder and hip, then works the trapped leg loose."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the frame escape from twister side control. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Twister Side Control",
-  "description": "Master the frame escape from twister side control. Complete guide to systematic framing, hip movement, and half guard recovery with step-by-step execution.",
+  "description": "Frame from Twister Side Control grips your own leg to stop the spine twist, frames on their shoulder and hip, then works the trapped leg loose.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

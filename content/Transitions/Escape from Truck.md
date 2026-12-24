@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Truck | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Truck position in BJJ. Complete guide covering boot clearing, leg extraction, granby roll mechanics, and scramble recovery techniques."
+description: "The Escape from Truck protects your neck, pushes their boot foot off your hip, then pulls your trapped leg free so you can roll out with a Granby."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Truck position in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Truck",
-  "description": "Master the Escape from Truck position in BJJ. Complete guide covering boot clearing, leg extraction, granby roll mechanics, and scramble recovery techniques.",
+  "description": "The Escape from Truck protects your neck, pushes their boot foot off your hip, then pulls your trapped leg free so you can roll out with a Granby.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold to Straight Ankle Lock | BJJ Technique | BJJ Graph"
-description: "Master the Toe Hold to Straight Ankle Lock transition in BJJ. Complete guide to grip switching, timing windows, and leg lock chain attacks for all levels."
+description: "When their boot defends the rotation, Toe Hold to Straight Ankle Lock moves your forearm to the Achilles while your legs keep hold of the trapped leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toe Hold to Straight Ankle Lock transition in BJJ. Comp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold to Straight Ankle Lock",
-  "description": "Master the Toe Hold to Straight Ankle Lock transition in BJJ. Complete guide to grip switching, timing windows, and leg lock chain attacks for all levels.",
+  "description": "When their boot defends the rotation, Toe Hold to Straight Ankle Lock moves your forearm to the Achilles while your legs keep hold of the trapped leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

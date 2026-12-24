@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Standing Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Standing Guard in BJJ. Complete guide to off-balancing a standing opponent from guard position and achieving dominant top control."
+description: "The Sweep from Standing Guard sets both feet on their hips and grips their far ankle. One foot drops behind the ankle while the other pushes them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Standing Guard in BJJ. Complete guide to off
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Standing Guard",
-  "description": "Master the Sweep from Standing Guard in BJJ. Complete guide to off-balancing a standing opponent from guard position and achieving dominant top control.",
+  "description": "The Sweep from Standing Guard sets both feet on their hips and grips their far ankle. One foot drops behind the ankle while the other pushes them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

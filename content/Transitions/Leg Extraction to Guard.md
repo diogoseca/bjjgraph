@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction to Guard | BJJ Technique | BJJ Graph"
-description: "Master Leg Extraction to Guard from Ushiro Ashi-Garami. Learn systematic leg clearing to recover guard position with heel protection principles."
+description: "Leg Extraction to Guard is your exit from Ushiro Ashi-Garami. Pull your toes back to guard the heel, hold their inside knee and push their hips away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Extraction to Guard from Ushiro Ashi-Garami. Learn syst
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction to Guard",
-  "description": "Master Leg Extraction to Guard from Ushiro Ashi-Garami. Learn systematic leg clearing to recover guard position with heel protection principles.",
+  "description": "Leg Extraction to Guard is your exit from Ushiro Ashi-Garami. Pull your toes back to guard the heel, hold their inside knee and push their hips away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

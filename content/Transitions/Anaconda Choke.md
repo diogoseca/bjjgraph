@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Choke | BJJ Technique | BJJ Graph"
-description: "Master the Anaconda Choke in BJJ. Step-by-step execution from Front Headlock to submission finish with gator roll mechanics and arm-in choke details."
+description: "The Anaconda Choke locks their neck and near arm in one loop of your arms from Front Headlock. Clasp your hands on the far side and roll to tighten it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Anaconda Choke in BJJ. Step-by-step execution from Fron
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Choke",
-  "description": "Master the Anaconda Choke in BJJ. Step-by-step execution from Front Headlock to submission finish with gator roll mechanics and arm-in choke details.",
+  "description": "The Anaconda Choke locks their neck and near arm in one loop of your arms from Front Headlock. Clasp your hands on the far side and roll to tighten it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Far Side Armbar from KOB | BJJ Technique | BJJ Graph"
-description: "Master the far side armbar from knee on belly in BJJ. Complete guide covering setup, execution, counters, and defense for this dynamic submission attack."
+description: "The Far Side Armbar from KOB starts when their far arm pushes against your knee. Take that wrist, swing your leg over their head and sit back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the far side armbar from knee on belly in BJJ. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Far Side Armbar from KOB",
-  "description": "Master the far side armbar from knee on belly in BJJ. Complete guide covering setup, execution, counters, and defense for this dynamic submission attack.",
+  "description": "The Far Side Armbar from KOB starts when their far arm pushes against your knee. Take that wrist, swing your leg over their head and sit back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

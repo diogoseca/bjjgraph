@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder of Justice Kimura Setup | BJJ Technique | BJJ Graph"
-description: "Master the Kimura setup from Shoulder of Justice in BJJ. Learn how shoulder pressure forces arm exposure for high-percentage Kimura Trap entries."
+description: "The Shoulder of Justice Kimura Setup presses their jaw until the near arm lifts away, then threads your arm under it for a figure-four grip from the top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura setup from Shoulder of Justice in BJJ. Learn how
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder of Justice Kimura Setup",
-  "description": "Master the Kimura setup from Shoulder of Justice in BJJ. Learn how shoulder pressure forces arm exposure for high-percentage Kimura Trap entries.",
+  "description": "The Shoulder of Justice Kimura Setup presses their jaw until the near arm lifts away, then threads your arm under it for a figure-four grip from the top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

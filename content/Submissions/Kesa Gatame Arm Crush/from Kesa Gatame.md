@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame Arm Crush from Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering execution, defense, and safety for this powerful compression lock from scarf hold position."
+description: "The Kesa Gatame Arm Crush from Kesa Gatame first frees your head arm so both hands hold the wrist. Straighten the arm and drive your hips into the elbow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame Arm Crush from Kesa Gatame",
-  "description": "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering execution, defense, and safety for this powerful compression lock from scarf hold position.",
+  "description": "The Kesa Gatame Arm Crush from Kesa Gatame first frees your head arm so both hands hold the wrist. Straighten the arm and drive your hips into the elbow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

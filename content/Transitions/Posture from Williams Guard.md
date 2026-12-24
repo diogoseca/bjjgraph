@@ -4,7 +4,7 @@
 
 ---
 title: "Posture from Williams Guard | BJJ Technique | BJJ Graph"
-description: "Master posture recovery from Williams Guard in BJJ. Complete guide to neutralizing shoulder lock control, extracting your arm, and returning to closed guard."
+description: "Posture from Williams Guard protects your shoulder first. Base on your free hand, circle the trapped elbow out in small movements and shift your weight back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master posture recovery from Williams Guard in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture from Williams Guard",
-  "description": "Master posture recovery from Williams Guard in BJJ. Complete guide to neutralizing shoulder lock control, extracting your arm, and returning to closed guard.",
+  "description": "Posture from Williams Guard protects your shoulder first. Base on your free hand, circle the trapped elbow out in small movements and shift your weight back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

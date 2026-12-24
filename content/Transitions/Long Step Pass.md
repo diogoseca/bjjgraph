@@ -4,7 +4,7 @@
 
 ---
 title: "Long Step Pass | BJJ Technique | BJJ Graph"
-description: "Master the Long Step Pass in BJJ. Complete guide to pressure passing open guard with step-by-step execution, defensive counters, and training progressions."
+description: "The Long Step Pass beats Open Guard. You grip their pants or legs, step your outside leg deep past their hip, crossface and circle to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Long Step Pass in BJJ. Complete guide to pressure passi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Long Step Pass",
-  "description": "Master the Long Step Pass in BJJ. Complete guide to pressure passing open guard with step-by-step execution, defensive counters, and training progressions.",
+  "description": "The Long Step Pass beats Open Guard. You grip their pants or legs, step your outside leg deep past their hip, crossface and circle to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

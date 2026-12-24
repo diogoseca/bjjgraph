@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape from SLX | BJJ Technique | BJJ Graph"
-description: "Master the Standing Escape from Single Leg X-Guard. Learn proper base mechanics, hook clearing sequences, and leg extraction to safely return to standing."
+description: "A Standing Escape from SLX plants your free foot, breaks their grips and clears the hip hook before the ankle wrap, so your leg can step back and out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing Escape from Single Leg X-Guard. Learn proper b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape from SLX",
-  "description": "Master the Standing Escape from Single Leg X-Guard. Learn proper base mechanics, hook clearing sequences, and leg extraction to safely return to standing.",
+  "description": "A Standing Escape from SLX plants your free foot, breaks their grips and clears the hip hook before the ankle wrap, so your leg can step back and out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

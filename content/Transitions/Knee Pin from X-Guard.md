@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Pin from X-Guard | BJJ Technique | BJJ Graph"
-description: "Learn the Knee Pin from X-Guard pass in BJJ. Detailed guide covering hook neutralization, knee pinning mechanics, weight transfer, and Half Guard entry."
+description: "The Knee Pin from X-Guard is a pressure pass against a deep inside hook. The top player forces that knee to the mat and frees the trapped leg into Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Knee Pin from X-Guard pass in BJJ. Detailed guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Pin from X-Guard",
-  "description": "Learn the Knee Pin from X-Guard pass in BJJ. Detailed guide covering hook neutralization, knee pinning mechanics, weight transfer, and Half Guard entry.",
+  "description": "The Knee Pin from X-Guard is a pressure pass against a deep inside hook. The top player forces that knee to the mat and frees the trapped leg into Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

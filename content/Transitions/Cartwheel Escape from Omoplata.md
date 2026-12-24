@@ -4,7 +4,7 @@
 
 ---
 title: "Cartwheel Escape from Omoplata | BJJ Technique | BJJ Graph"
-description: "Master the Cartwheel Escape from Omoplata in BJJ. Complete guide to forward roll mechanics, timing windows, and counter strategies for shoulder lock escape."
+description: "The Cartwheel Escape from Omoplata follows your shoulder's rotation. Post your free hand, roll over it past their legs, pull the arm out and land on your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cartwheel Escape from Omoplata in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cartwheel Escape from Omoplata",
-  "description": "Master the Cartwheel Escape from Omoplata in BJJ. Complete guide to forward roll mechanics, timing windows, and counter strategies for shoulder lock escape.",
+  "description": "The Cartwheel Escape from Omoplata follows your shoulder\u0027s rotation. Post your free hand, roll over it past their legs, pull the arm out and land on your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

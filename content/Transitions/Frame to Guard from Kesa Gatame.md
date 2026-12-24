@@ -4,7 +4,7 @@
 
 ---
 title: "Frame to Guard from Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the frame to guard escape from Kesa Gatame in BJJ. Complete guide covering frame placement, hip escape mechanics, and guard recovery techniques."
+description: "Frame to Guard from Kesa Gatame lays your far forearm across their jaw, frees the near arm and pushes out space to thread a knee shield inside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the frame to guard escape from Kesa Gatame in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame to Guard from Kesa Gatame",
-  "description": "Master the frame to guard escape from Kesa Gatame in BJJ. Complete guide covering frame placement, hip escape mechanics, and guard recovery techniques.",
+  "description": "Frame to Guard from Kesa Gatame lays your far forearm across their jaw, frees the near arm and pushes out space to thread a knee shield inside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

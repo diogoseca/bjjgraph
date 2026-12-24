@@ -4,7 +4,7 @@
 
 ---
 title: "Roll from Rodeo Ride | BJJ Technique | BJJ Graph"
-description: "Master the Roll from Rodeo Ride escape in BJJ. Learn defensive rolling mechanics to recover half guard from turtle against dynamic Rodeo Ride pressure."
+description: "Roll from Rodeo Ride uses the rider's forward weight from Turtle. Free your posting arm, angle your hips away, roll through and thread your legs into guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll from Rodeo Ride escape in BJJ. Learn defensive rol
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll from Rodeo Ride",
-  "description": "Master the Roll from Rodeo Ride escape in BJJ. Learn defensive rolling mechanics to recover half guard from turtle against dynamic Rodeo Ride pressure.",
+  "description": "Roll from Rodeo Ride uses the rider\u0027s forward weight from Turtle. Free your posting arm, angle your hips away, roll through and thread your legs into guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

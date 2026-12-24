@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from De La Riva Guard | BJJ Submission | BJJ Graph"
-description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and angles to isolate the shoulder, with sweep-to-finish details for serious grapplers."
+description: "The Omoplata from De La Riva Guard takes the hooking leg over their shoulder when they post or reach. Turn your hips square, grab the far hip and sit up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from De La Riva Guard",
-  "description": "Master the omoplata from De La Riva Guard. Leverage DLR hooks and angles to isolate the shoulder, with sweep-to-finish details for serious grapplers.",
+  "description": "The Omoplata from De La Riva Guard takes the hooking leg over their shoulder when they post or reach. Turn your hips square, grab the far hip and sit up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

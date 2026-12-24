@@ -4,7 +4,7 @@
 
 ---
 title: "Ippon Seoi Nage | BJJ Technique | BJJ Graph"
-description: "Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation covering grip fighting, entry mechanics, throwing execution, and ground transitions."
+description: "Ippon Seoi Nage is a judo shoulder throw on one arm. Break their balance forward, turn in with low hips, load them on your back and land in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ippon Seoi Nage",
-  "description": "Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation covering grip fighting, entry mechanics, throwing execution, and ground transitions.",
+  "description": "Ippon Seoi Nage is a judo shoulder throw on one arm. Break their balance forward, turn in with low hips, load them on your back and land in Side Control.",
   "alternateName": ["One-Arm Shoulder Throw"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

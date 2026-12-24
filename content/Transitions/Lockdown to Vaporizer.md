@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown to Vaporizer | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Vaporizer from Lockdown in BJJ. Learn whip-up mechanics, underhook control, and hip drive to advance into this 10th Planet attacking platform."
+description: "Lockdown to Vaporizer adds a deep underhook to your Lockdown. Pull in close, drive your hips up to whip them onto their side and settle the Vaporizer."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Vaporizer from Lockdown in BJJ. Learn whi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown to Vaporizer",
-  "description": "Master the Transition to Vaporizer from Lockdown in BJJ. Learn whip-up mechanics, underhook control, and hip drive to advance into this 10th Planet attacking platform.",
+  "description": "Lockdown to Vaporizer adds a deep underhook to your Lockdown. Pull in close, drive your hips up to whip them onto their side and settle the Vaporizer.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda from Turtle | BJJ Technique | BJJ Graph"
-description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Turtle Top to Anaconda Control with rolling mechanics, grip details, and defensive strategies."
+description: "The Anaconda from Turtle starts on top with your arm under their neck and their near arm trapped. Grab your own bicep and roll to your side or back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Tur
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda from Turtle",
-  "description": "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Turtle Top to Anaconda Control with rolling mechanics, grip details, and defensive strategies.",
+  "description": "The Anaconda from Turtle starts on top with your arm under their neck and their near arm trapped. Grab your own bicep and roll to your side or back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

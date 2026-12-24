@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Lasso Sweep in BJJ. Step-by-step guide to sweeping from lasso guard to mount, including grip setups, timing windows, and defensive counters."
+description: "The Lasso Sweep from Lasso Guard traps their posting arm with your extended leg while a collar or pants grip pulls them over. You come up on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lasso Sweep in BJJ. Step-by-step guide to sweeping from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Sweep",
-  "description": "Master the Lasso Sweep in BJJ. Step-by-step guide to sweeping from lasso guard to mount, including grip setups, timing windows, and defensive counters.",
+  "description": "The Lasso Sweep from Lasso Guard traps their posting arm with your extended leg while a collar or pants grip pulls them over. You come up on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

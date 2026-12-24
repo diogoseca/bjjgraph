@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from Ushiro Kesa Gatame in BJJ. Complete guide to bridge timing, hip mechanics, and transitions for escaping reverse scarf hold."
+description: "Bridge from Ushiro Kesa Gatame drives your hips toward your trapped arm side. You turn onto hands and knees or recover Half Guard, and keep moving."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from Ushiro Kesa Gatame in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Ushiro Kesa Gatame",
-  "description": "Master the bridge escape from Ushiro Kesa Gatame in BJJ. Complete guide to bridge timing, hip mechanics, and transitions for escaping reverse scarf hold.",
+  "description": "Bridge from Ushiro Kesa Gatame drives your hips toward your trapped arm side. You turn onto hands and knees or recover Half Guard, and keep moving.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

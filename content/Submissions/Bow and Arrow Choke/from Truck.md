@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Truck | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from Truck. Learn collar grip setup from perpendicular control, leg leverage through entanglement, and finishing details for this gi choke."
+description: "From Truck, the Bow and Arrow Choke starts its collar grip while your boot holds their hip. Then you climb to Back Control and take the far leg to finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from Truck. Learn collar grip setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Truck",
-  "description": "Master the Bow and Arrow Choke from Truck. Learn collar grip setup from perpendicular control, leg leverage through entanglement, and finishing details for this gi choke.",
+  "description": "From Truck, the Bow and Arrow Choke starts its collar grip while your boot holds their hip. Then you climb to Back Control and take the far leg to finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Twister Side Control | BJJ Submission | BJJ Graph"
-description: "Learn the calf slicer from twister side control with expert finishing mechanics, defensive strategies, and safety protocols for advanced BJJ practitioners."
+description: "From Twister Side Control, the Calf Slicer keeps your shoulder pressure on while your shin goes behind the knee. Both hands then fold the foot back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the calf slicer from twister side control with expert finish
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Twister Side Control",
-  "description": "Learn the calf slicer from twister side control with expert finishing mechanics, defensive strategies, and safety protocols for advanced BJJ practitioners.",
+  "description": "From Twister Side Control, the Calf Slicer keeps your shoulder pressure on while your shin goes behind the knee. Both hands then fold the foot back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

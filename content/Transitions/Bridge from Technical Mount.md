@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Technical Mount | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from technical mount in BJJ. Complete guide to timing, hip mechanics, guard recovery, and countering armbar threats from bottom."
+description: "The Bridge from Technical Mount aims at their inside leg, never the posted side. Keep your elbows tight, bridge, shrimp out and slide a knee between."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from technical mount in BJJ. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Technical Mount",
-  "description": "Master the bridge escape from technical mount in BJJ. Complete guide to timing, hip mechanics, guard recovery, and countering armbar threats from bottom.",
+  "description": "The Bridge from Technical Mount aims at their inside leg, never the posted side. Keep your elbows tight, bridge, shrimp out and slide a knee between.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

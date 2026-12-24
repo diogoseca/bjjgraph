@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from 50-50 Guard | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from 50-50 guard. Learn grip mechanics, heel exposure techniques, and safe finishing details for this high-risk leg lock attack."
+description: "The Outside Heel Hook from 50-50 Guard stays in the mirrored tangle. Win inside position, peel their hands off, figure four the heel and pinch your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from 50-50 guard. Learn grip mechanic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from 50-50 Guard",
-  "description": "Master the outside heel hook from 50-50 guard. Learn grip mechanics, heel exposure techniques, and safe finishing details for this high-risk leg lock attack.",
+  "description": "The Outside Heel Hook from 50-50 Guard stays in the mirrored tangle. Win inside position, peel their hands off, figure four the heel and pinch your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

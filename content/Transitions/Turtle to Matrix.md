@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Matrix | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Matrix position from turtle top in BJJ. Setup mechanics, hip threading, and rotational entry for establishing the dynamic back take platform."
+description: "Turtle to Matrix walks your knees toward the far side, threads your near arm under the armpit and a leg between elbow and knee, setting you crosswise."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Matrix position from turtle top in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Matrix",
-  "description": "Master the Transition to Matrix position from turtle top in BJJ. Setup mechanics, hip threading, and rotational entry for establishing the dynamic back take platform.",
+  "description": "Turtle to Matrix walks your knees toward the far side, threads your near arm under the armpit and a leg between elbow and knee, setting you crosswise.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

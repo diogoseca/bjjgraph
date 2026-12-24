@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Kuzure Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Learn the frame-and-hip escape from Kuzure Kesa Gatame in BJJ. Systematic guide to creating space, freeing the trapped arm, and recovering guard position."
+description: "Escape Kuzure Kesa Gatame keeps a forearm frame on their near hip and your near elbow tight while you shrimp again and again until your knee fits between you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the frame-and-hip escape from Kuzure Kesa Gatame in BJJ. Sys
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Kuzure Kesa Gatame",
-  "description": "Learn the frame-and-hip escape from Kuzure Kesa Gatame in BJJ. Systematic guide to creating space, freeing the trapped arm, and recovering guard position.",
+  "description": "Escape Kuzure Kesa Gatame keeps a forearm frame on their near hip and your near elbow tight while you shrimp again and again until your knee fits between you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

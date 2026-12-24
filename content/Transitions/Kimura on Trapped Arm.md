@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura on Trapped Arm | BJJ Technique | BJJ Graph"
-description: "Master Kimura on Trapped Arm from Gift Wrap in BJJ. Step-by-step shoulder lock execution on isolated arm with complete attacker and defender guides."
+description: "Kimura on Trapped Arm uses the arm Gift Wrap already holds across their chest. Add a figure four, clamp your elbows and lift the wrist as your hips drive."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kimura on Trapped Arm from Gift Wrap in BJJ. Step-by-step s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura on Trapped Arm",
-  "description": "Master Kimura on Trapped Arm from Gift Wrap in BJJ. Step-by-step shoulder lock execution on isolated arm with complete attacker and defender guides.",
+  "description": "Kimura on Trapped Arm uses the arm Gift Wrap already holds across their chest. Add a figure four, clamp your elbows and lift the wrist as your hips drive.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

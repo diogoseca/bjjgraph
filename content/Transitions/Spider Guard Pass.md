@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard Pass | BJJ Technique | BJJ Graph"
-description: "Master the Spider Guard Pass in BJJ. Complete guide covering grip breaking, posture control, pressure passing, and defensive retention from both perspectives."
+description: "The Spider Guard Pass strips one of their grips at a time, pins the knee on each freed side and drives forward to flatten the hips and reach Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spider Guard Pass in BJJ. Complete guide covering grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard Pass",
-  "description": "Master the Spider Guard Pass in BJJ. Complete guide covering grip breaking, posture control, pressure passing, and defensive retention from both perspectives.",
+  "description": "The Spider Guard Pass strips one of their grips at a time, pins the knee on each freed side and drives forward to flatten the hips and reach Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

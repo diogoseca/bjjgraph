@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Feet on Hips Guard | BJJ Technique | BJJ Graph"
-description: "Master the transition to feet on hips guard in BJJ. Learn setup mechanics, grip sequences, and hip positioning to establish distance control from open guard."
+description: "Open Guard to Feet on Hips Guard lifts your hips and plants the balls of both feet on their hip bones. You push with your legs while fighting for grips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to feet on hips guard in BJJ. Learn setup me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Feet on Hips Guard",
-  "description": "Master the transition to feet on hips guard in BJJ. Learn setup mechanics, grip sequences, and hip positioning to establish distance control from open guard.",
+  "description": "Open Guard to Feet on Hips Guard lifts your hips and plants the balls of both feet on their hip bones. You push with your legs while fighting for grips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Backside 50-50 | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Backside 50-50 in BJJ. Complete guide to leg isolation, finishing mechanics, and defense from this dominant leg entanglement position."
+description: "The Kneebar from Backside 50-50 swaps the heel threat for the straight leg. Hold the heel, swing your hips across, triangle the leg and extend slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Backside 50-50 in BJJ. Complete guide to l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Backside 50-50",
-  "description": "Master the kneebar from Backside 50-50 in BJJ. Complete guide to leg isolation, finishing mechanics, and defense from this dominant leg entanglement position.",
+  "description": "The Kneebar from Backside 50-50 swaps the heel threat for the straight leg. Hold the heel, swing your hips across, triangle the leg and extend slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

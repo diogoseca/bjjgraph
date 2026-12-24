@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from Darce | BJJ Technique | BJJ Graph"
-description: "Master the Frame Escape from Darce in BJJ. Complete guide to framing techniques, space creation, and guard recovery when caught in Darce choke control."
+description: "The Frame Escape from Darce works before the choke is tight: frame on their far hip, shrimp, turn toward them and draw your trapped arm out to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Frame Escape from Darce in BJJ. Complete guide to frami
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from Darce",
-  "description": "Master the Frame Escape from Darce in BJJ. Complete guide to framing techniques, space creation, and guard recovery when caught in Darce choke control.",
+  "description": "The Frame Escape from Darce works before the choke is tight: frame on their far hip, shrimp, turn toward them and draw your trapped arm out to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

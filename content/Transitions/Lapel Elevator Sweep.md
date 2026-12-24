@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Elevator Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Lapel Elevator Sweep from Lapel Guard to Mount. Learn setup, execution, and chain attacks using gi lapel mechanics for high-percentage reversals."
+description: "The Lapel Elevator Sweep from Lapel Guard uses their own lapel and your butterfly hook. You pull their posture forward, lift, turn and follow them to Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel Elevator Sweep from Lapel Guard to Mount. Learn s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Elevator Sweep",
-  "description": "Master the Lapel Elevator Sweep from Lapel Guard to Mount. Learn setup, execution, and chain attacks using gi lapel mechanics for high-percentage reversals.",
+  "description": "The Lapel Elevator Sweep from Lapel Guard uses their own lapel and your butterfly hook. You pull their posture forward, lift, turn and follow them to Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

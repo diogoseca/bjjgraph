@@ -4,7 +4,7 @@
 
 ---
 title: "Clock Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Clock Choke in BJJ. Gi-based blood choke from turtle using lapel control and circular walking pressure to compress carotid arteries."
+description: "The Clock Choke is a gi choke from the top of Turtle. Feed a deep grip on their collar, then walk in a circle around their head to tighten the lapel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Clock Choke in BJJ. Gi-based blood choke from turtle us
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Clock Choke",
-  "description": "Master the Clock Choke in BJJ. Gi-based blood choke from turtle using lapel control and circular walking pressure to compress carotid arteries.",
+  "description": "The Clock Choke is a gi choke from the top of Turtle. Feed a deep grip on their collar, then walk in a circle around their head to tighten the lapel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

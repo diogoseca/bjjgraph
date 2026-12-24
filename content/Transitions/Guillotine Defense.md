@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Defense | BJJ Technique | BJJ Graph"
-description: "Master Guillotine Defense in BJJ. Systematic escape from guillotine choke covering fulcrum control, hip distance, and head extraction to side control."
+description: "Guillotine Defense tucks your chin, hooks a hand on the choking wrist and steps your legs back from their hips, then circles until your head comes free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Guillotine Defense in BJJ. Systematic escape from guillotin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Defense",
-  "description": "Master Guillotine Defense in BJJ. Systematic escape from guillotine choke covering fulcrum control, hip distance, and head extraction to side control.",
+  "description": "Guillotine Defense tucks your chin, hooks a hand on the choking wrist and steps your legs back from their hips, then circles until your head comes free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

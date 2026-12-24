@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Triangle from Triangle Control | BJJ Submission | BJJ Graph"
-description: "Master the Inverted Triangle from Triangle Control. Learn setup mechanics, finishing details, and defensive counters for this advanced blood choke variation."
+description: "The Inverted Triangle from Triangle Control answers a defended triangle. Swing your hips to the opposite side, switch the choking leg and lock it again."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inverted Triangle from Triangle Control. Learn setup me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Triangle from Triangle Control",
-  "description": "Master the Inverted Triangle from Triangle Control. Learn setup mechanics, finishing details, and defensive counters for this advanced blood choke variation.",
+  "description": "The Inverted Triangle from Triangle Control answers a defended triangle. Swing your hips to the opposite side, switch the choking leg and lock it again.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

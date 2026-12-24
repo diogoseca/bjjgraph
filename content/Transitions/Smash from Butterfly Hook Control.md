@@ -4,7 +4,7 @@
 
 ---
 title: "Smash from Butterfly Hook Control | BJJ Technique | BJJ Graph"
-description: "Master the Butterfly Smash in BJJ. Learn to collapse butterfly hooks with pressure passing, transitioning to half guard for systematic guard passing success."
+description: "Smash from Butterfly Hook Control loads your weight onto one hook and drives your knee down along the mat past it, collapsing the hook into Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Butterfly Smash in BJJ. Learn to collapse butterfly hoo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash from Butterfly Hook Control",
-  "description": "Master the Butterfly Smash in BJJ. Learn to collapse butterfly hooks with pressure passing, transitioning to half guard for systematic guard passing success.",
+  "description": "Smash from Butterfly Hook Control loads your weight onto one hook and drives your knee down along the mat past it, collapsing the hook into Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

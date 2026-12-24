@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Kimura Sweep in BJJ. Execute from Closed Guard to Mount using figure-four grip mechanics. Complete guide with attacker and defender perspectives."
+description: "The Kimura Sweep holds a figure four from Closed Guard. Pull the elbow across, shift your hips out, plant a foot and roll them over to finish in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura Sweep in BJJ. Execute from Closed Guard to Mount
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Sweep",
-  "description": "Master the Kimura Sweep in BJJ. Execute from Closed Guard to Mount using figure-four grip mechanics. Complete guide with attacker and defender perspectives.",
+  "description": "The Kimura Sweep holds a figure four from Closed Guard. Pull the elbow across, shift your hips out, plant a foot and roll them over to finish in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

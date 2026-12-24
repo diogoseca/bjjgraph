@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Reverse X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slice from Reverse X-Guard pass in BJJ. Complete guide to cutting through inverted hooks with precise technique for passing to side control."
+description: "Knee Slice from Reverse X-Guard weakens the main hook before cutting. Widen your base, strip that hook, crossface and drive your knee over their thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slice from Reverse X-Guard pass in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Reverse X-Guard",
-  "description": "Master the Knee Slice from Reverse X-Guard pass in BJJ. Complete guide to cutting through inverted hooks with precise technique for passing to side control.",
+  "description": "Knee Slice from Reverse X-Guard weakens the main hook before cutting. Widen your base, strip that hook, crossface and drive your knee over their thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

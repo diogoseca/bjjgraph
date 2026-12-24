@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Shoulder of Justice | BJJ Submission | BJJ Graph"
-description: "Master the Americana from Shoulder of Justice in BJJ. Step-by-step finishing guide with shoulder pressure setup, grip mechanics, and defensive counters."
+description: "The Americana from Shoulder of Justice uses your pressure on their jaw to draw out the near arm. Catch the wrist, lock a figure four and pin the elbow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana from Shoulder of Justice in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Shoulder of Justice",
-  "description": "Master the Americana from Shoulder of Justice in BJJ. Step-by-step finishing guide with shoulder pressure setup, grip mechanics, and defensive counters.",
+  "description": "The Americana from Shoulder of Justice uses your pressure on their jaw to draw out the near arm. Catch the wrist, lock a figure four and pin the elbow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

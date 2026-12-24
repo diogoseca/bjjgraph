@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook control into a powerful Kimura grip attack for sweeps and submission entries from closed guard."
+description: "Kimura from Diamond Guard builds on your overhook. Let go of the head, take their wrist, close the figure four and hip bump them before you finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Diamond Guard",
-  "description": "Master the Kimura from Diamond Guard in BJJ. Convert overhook control into a powerful Kimura grip attack for sweeps and submission entries from closed guard.",
+  "description": "Kimura from Diamond Guard builds on your overhook. Let go of the head, take their wrist, close the figure four and hip bump them before you finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

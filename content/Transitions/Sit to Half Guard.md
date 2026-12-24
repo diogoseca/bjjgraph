@@ -4,7 +4,7 @@
 
 ---
 title: "Sit to Half Guard | BJJ Technique | BJJ Graph"
-description: "Learn Sit to Half Guard escape from Buggy Choke. Step-by-step defensive transition to recover guard position with setup, timing, and counter strategies."
+description: "Sit to Half Guard escapes the Buggy Choke. You post, drop your near hip to the mat, fit a knee shield and hook their far leg as you turn to face them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Sit to Half Guard escape from Buggy Choke. Step-by-step defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sit to Half Guard",
-  "description": "Learn Sit to Half Guard escape from Buggy Choke. Step-by-step defensive transition to recover guard position with setup, timing, and counter strategies.",
+  "description": "Sit to Half Guard escapes the Buggy Choke. You post, drop your near hip to the mat, fit a knee shield and hook their far leg as you turn to face them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

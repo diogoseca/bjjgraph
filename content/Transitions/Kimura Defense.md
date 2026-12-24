@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Defense | BJJ Technique | BJJ Graph"
-description: "Master Kimura Defense in BJJ. Complete defensive framework covering grip breaking, rolling escapes, and counter-attacks from Kimura Trap positions."
+description: "Kimura Defense starts at the wrist, with your elbow tight to your ribs. If the lock is on, circle with it, unbalance them and roll over that shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kimura Defense in BJJ. Complete defensive framework coverin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Defense",
-  "description": "Master Kimura Defense in BJJ. Complete defensive framework covering grip breaking, rolling escapes, and counter-attacks from Kimura Trap positions.",
+  "description": "Kimura Defense starts at the wrist, with your elbow tight to your ribs. If the lock is on, circle with it, unbalance them and roll over that shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

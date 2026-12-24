@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Leg Entanglement | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from leg entanglement in BJJ. Learn setup from ashi garami, execution mechanics, and defensive strategies for this high-percentage leg lock."
+description: "A Kneebar from Leg Entanglement appears when the opponent straightens the leg to protect the heel. Turn across it, hug the heel to your chest and bridge."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from leg entanglement in BJJ. Learn setup from 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Leg Entanglement",
-  "description": "Master the kneebar from leg entanglement in BJJ. Learn setup from ashi garami, execution mechanics, and defensive strategies for this high-percentage leg lock.",
+  "description": "A Kneebar from Leg Entanglement appears when the opponent straightens the leg to protect the heel. Turn across it, hug the heel to your chest and bridge.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

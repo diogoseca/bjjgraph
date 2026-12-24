@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Reverse Mount to Side Control transition in BJJ. Step-by-step hip rotation, weight transfer, and crossface techniques for dominant side control."
+description: "Reverse Mount to Side Control is a quarter turn of your hips into a chest-on-chest pin. Pick a side from their arm position, block the far hip and rotate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse Mount to Side Control transition in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount to Side Control",
-  "description": "Master the Reverse Mount to Side Control transition in BJJ. Step-by-step hip rotation, weight transfer, and crossface techniques for dominant side control.",
+  "description": "Reverse Mount to Side Control is a quarter turn of your hips into a chest-on-chest pin. Pick a side from their arm position, block the far hip and rotate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

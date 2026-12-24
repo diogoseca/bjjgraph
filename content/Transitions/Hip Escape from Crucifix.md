@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Crucifix | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from crucifix in BJJ. Complete guide to shrimping mechanics, arm extraction timing, and turtle recovery from bottom position."
+description: "The Hip Escape from Crucifix shrimps in small steps away from the arm their legs trap. Guard your neck, work the arm out of the slack and turn onto your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from crucifix in BJJ. Complete guide to shri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Crucifix",
-  "description": "Master the hip escape from crucifix in BJJ. Complete guide to shrimping mechanics, arm extraction timing, and turtle recovery from bottom position.",
+  "description": "The Hip Escape from Crucifix shrimps in small steps away from the arm their legs trap. Guard your neck, work the arm out of the slack and turn onto your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

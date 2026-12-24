@@ -4,7 +4,7 @@
 
 ---
 title: "Push Knee and Reguard from Knee on Belly | BJJ Technique | BJJ Graph"
-description: "Master the push knee reguard escape from Knee on Belly in BJJ. Essential bottom escape technique using frames and hip movement to recover closed guard."
+description: "Push Knee and Reguard from Knee on Belly attacks the pinning knee itself. Turn toward it, push it across your body with both hands as your hips move away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the push knee reguard escape from Knee on Belly in BJJ. Ess
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Push Knee and Reguard from Knee on Belly",
-  "description": "Master the push knee reguard escape from Knee on Belly in BJJ. Essential bottom escape technique using frames and hip movement to recover closed guard.",
+  "description": "Push Knee and Reguard from Knee on Belly attacks the pinning knee itself. Turn toward it, push it across your body with both hands as your hips move away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

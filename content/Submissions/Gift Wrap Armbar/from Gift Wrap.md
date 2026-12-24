@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Armbar from Gift Wrap | BJJ Submission | BJJ Graph"
-description: "Master the Gift Wrap Armbar in BJJ. Complete guide to attacking the isolated arm from gift wrap control with finishing mechanics, defenses, and safety."
+description: "The Gift Wrap Armbar attacks their free arm while the other stays trapped across their body. Threaten a choke, take the wrist and swing your leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gift Wrap Armbar in BJJ. Complete guide to attacking th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Armbar from Gift Wrap",
-  "description": "Master the Gift Wrap Armbar in BJJ. Complete guide to attacking the isolated arm from gift wrap control with finishing mechanics, defenses, and safety.",
+  "description": "The Gift Wrap Armbar attacks their free arm while the other stays trapped across their body. Threaten a choke, take the wrist and swing your leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Triangle Control | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from triangle control in BJJ. Step-by-step guide to escaping triangle choke and recovering to closed guard with systematic arm extraction."
+description: "Guard Recovery from Triangle Control pushes your trapped arm past their middle, so you can drive into them, slip your head out and reset on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from triangle control in BJJ. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Triangle Control",
-  "description": "Master guard recovery from triangle control in BJJ. Step-by-step guide to escaping triangle choke and recovering to closed guard with systematic arm extraction.",
+  "description": "Guard Recovery from Triangle Control pushes your trapped arm past their middle, so you can drive into them, slip your head out and reset on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Float Passing | BJJ Technique | BJJ Graph"
-description: "Master Float Passing in BJJ. Dynamic guard passing using movement, timing, and minimal pressure to bypass defensive frames and leg configurations."
+description: "Float Passing keeps you light on your feet, circling and steering their legs by your grips until a gap opens and you dive in to settle on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Float Passing in BJJ. Dynamic guard passing using movement,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Float Passing",
-  "description": "Master Float Passing in BJJ. Dynamic guard passing using movement, timing, and minimal pressure to bypass defensive frames and leg configurations.",
+  "description": "Float Passing keeps you light on your feet, circling and steering their legs by your grips until a gap opens and you dive in to settle on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

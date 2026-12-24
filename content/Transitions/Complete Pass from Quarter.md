@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Pass from Quarter | BJJ Technique | BJJ Graph"
-description: "Master the Complete Pass from Quarter Guard in BJJ. Expert guide to leg extraction, crossface pressure, and finishing the pass to dominant side control."
+description: "A Complete Pass from Quarter keeps the crossface on while you free the trapped leg in a circle, drive that knee over their hips and settle chest down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Complete Pass from Quarter Guard in BJJ. Expert guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Pass from Quarter",
-  "description": "Master the Complete Pass from Quarter Guard in BJJ. Expert guide to leg extraction, crossface pressure, and finishing the pass to dominant side control.",
+  "description": "A Complete Pass from Quarter keeps the crossface on while you free the trapped leg in a circle, drive that knee over their hips and settle chest down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

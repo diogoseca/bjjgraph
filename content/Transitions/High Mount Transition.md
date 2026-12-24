@@ -4,7 +4,7 @@
 
 ---
 title: "High Mount Transition | BJJ Technique | BJJ Graph"
-description: "Master the High Mount Transition from Gogoplata Control. Learn to convert gogoplata defense into dominant high mount with systematic execution and timing."
+description: "The High Mount Transition leaves Gogoplata Control when they drive forward. Free your foot from behind their head and swing that leg over into mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Mount Transition from Gogoplata Control. Learn to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Mount Transition",
-  "description": "Master the High Mount Transition from Gogoplata Control. Learn to convert gogoplata defense into dominant high mount with systematic execution and timing.",
+  "description": "The High Mount Transition leaves Gogoplata Control when they drive forward. Free your foot from behind their head and swing that leg over into mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

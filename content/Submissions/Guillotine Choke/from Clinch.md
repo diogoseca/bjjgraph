@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Clinch | BJJ Submission | BJJ Graph"
-description: "Master the Guillotine Choke from Clinch in BJJ. Complete guide to the standing guillotine variation covering grip mechanics, finishing details, and defensive strategies."
+description: "The Guillotine Choke from Clinch takes a head that drops while you both stand. Lock your hands, close the space with your chest and drive a hip forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guillotine Choke from Clinch in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Clinch",
-  "description": "Master the Guillotine Choke from Clinch in BJJ. Complete guide to the standing guillotine variation covering grip mechanics, finishing details, and defensive strategies.",
+  "description": "The Guillotine Choke from Clinch takes a head that drops while you both stand. Lock your hands, close the space with your chest and drive a hip forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

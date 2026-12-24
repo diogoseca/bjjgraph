@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Flattened Half Guard | BJJ Technique | BJJ Graph"
-description: "Learn how to flatten your opponent from half guard top in BJJ. Master crossface pressure, frame destruction, and weight distribution to neutralize bottom defense."
+description: "With Half Guard to Flattened Half Guard you crossface, deny their underhook and walk your hips forward until the knee shield folds and your chest is down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn how to flatten your opponent from half guard top in BJJ. Mas
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Flattened Half Guard",
-  "description": "Learn how to flatten your opponent from half guard top in BJJ. Master crossface pressure, frame destruction, and weight distribution to neutralize bottom defense.",
+  "description": "With Half Guard to Flattened Half Guard you crossface, deny their underhook and walk your hips forward until the knee shield folds and your chest is down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

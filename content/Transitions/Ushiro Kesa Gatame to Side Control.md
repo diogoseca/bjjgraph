@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Ushiro Kesa Gatame to Side Control transition in BJJ. Complete guide covering rotation mechanics, pressure maintenance, and grip transitions for top control."
+description: "Ushiro Kesa Gatame to Side Control pivots on your chest, stepping the far leg toward their head, then adds a crossface and a block at the hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ushiro Kesa Gatame to Side Control transition in BJJ. C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame to Side Control",
-  "description": "Master the Ushiro Kesa Gatame to Side Control transition in BJJ. Complete guide covering rotation mechanics, pressure maintenance, and grip transitions for top control.",
+  "description": "Ushiro Kesa Gatame to Side Control pivots on your chest, stepping the far leg toward their head, then adds a crossface and a block at the hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

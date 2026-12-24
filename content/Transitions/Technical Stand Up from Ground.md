@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up from Ground | BJJ Technique | BJJ Graph"
-description: "Master the Technical Stand Up from Ground in BJJ. Essential guide covering safe standing mechanics, proper base, hand posting, and maintaining distance."
+description: "The Technical Stand Up from Ground begins with frames for distance. Post a hand behind your hip, push off your planted foot and pull the other leg through."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Technical Stand Up from Ground in BJJ. Essential guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up from Ground",
-  "description": "Master the Technical Stand Up from Ground in BJJ. Essential guide covering safe standing mechanics, proper base, hand posting, and maintaining distance.",
+  "description": "The Technical Stand Up from Ground begins with frames for distance. Post a hand behind your hip, push off your planted foot and pull the other leg through.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

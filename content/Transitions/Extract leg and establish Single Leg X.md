@@ -4,7 +4,7 @@
 
 ---
 title: "Extract leg and establish Single Leg X | BJJ Technique | BJJ Graph"
-description: "Learn leg extraction from Leg Knot to Single Leg X-Guard in BJJ. Escape entanglement and establish offensive guard control with systematic technique."
+description: "When you Extract leg and establish Single Leg X, you relax the caught leg, slide it out of Leg Knot and hook their leg with your inside foot at once."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn leg extraction from Leg Knot to Single Leg X-Guard in BJJ. E
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Extract leg and establish Single Leg X",
-  "description": "Learn leg extraction from Leg Knot to Single Leg X-Guard in BJJ. Escape entanglement and establish offensive guard control with systematic technique.",
+  "description": "When you Extract leg and establish Single Leg X, you relax the caught leg, slide it out of Leg Knot and hook their leg with your inside foot at once.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

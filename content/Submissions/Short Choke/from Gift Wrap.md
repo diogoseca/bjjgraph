@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Gift Wrap | BJJ Submission | BJJ Graph"
-description: "Master the Short Choke from Gift Wrap in BJJ. Complete guide to finishing this forearm choke using arm trap control, with safety protocols and defense strategies."
+description: "The Short Choke from Gift Wrap waits until their one free hand is busy. Slip your forearm under the chin and press your shoulder into the back of the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Short Choke from Gift Wrap in BJJ. Complete guide to fi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Gift Wrap",
-  "description": "Master the Short Choke from Gift Wrap in BJJ. Complete guide to finishing this forearm choke using arm trap control, with safety protocols and defense strategies.",
+  "description": "The Short Choke from Gift Wrap waits until their one free hand is busy. Slip your forearm under the chin and press your shoulder into the back of the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

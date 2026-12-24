@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Flattened Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the reversal from flattened half guard in BJJ. Learn underhook-based sweeps, bridge mechanics, and timing to escape bottom and achieve top position."
+description: "The Reversal from Flattened Half Guard needs the far underhook first. Then bridge diagonally to that side, using your leg hook as a lever, and follow them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the reversal from flattened half guard in BJJ. Learn underh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Flattened Half Guard",
-  "description": "Master the reversal from flattened half guard in BJJ. Learn underhook-based sweeps, bridge mechanics, and timing to escape bottom and achieve top position.",
+  "description": "The Reversal from Flattened Half Guard needs the far underhook first. Then bridge diagonally to that side, using your leg hook as a lever, and follow them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

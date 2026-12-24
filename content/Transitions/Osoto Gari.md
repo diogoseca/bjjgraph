@@ -4,7 +4,7 @@
 
 ---
 title: "Osoto Gari | BJJ Technique | BJJ Graph"
-description: "Master Osoto Gari, the fundamental judo throw adapted for BJJ. Step-by-step takedown from Standing Position to Side Control with complete attacker and defender guides."
+description: "Osoto Gari is a throw from standing. You take collar and sleeve, load their weight onto one leg and reap it from outside while driving them backward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Osoto Gari, the fundamental judo throw adapted for BJJ. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Osoto Gari",
-  "description": "Master Osoto Gari, the fundamental judo throw adapted for BJJ. Step-by-step takedown from Standing Position to Side Control with complete attacker and defender guides.",
+  "description": "Osoto Gari is a throw from standing. You take collar and sleeve, load their weight onto one leg and reap it from outside while driving them backward.",
   "alternateName": ["Major Outer Reap", "O Soto Gari"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

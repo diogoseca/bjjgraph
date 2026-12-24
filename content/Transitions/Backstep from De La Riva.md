@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the backstep from De La Riva Guard. Learn to clear the DLR hook through rotational passing, neutralize guard retention, and establish headquarters."
+description: "The Backstep from De La Riva answers their hook by stepping that leg back wide and turning your hips. Peel the ankle grip first and end in Headquarters."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the backstep from De La Riva Guard. Learn to clear the DLR 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from De La Riva",
-  "description": "Master the backstep from De La Riva Guard. Learn to clear the DLR hook through rotational passing, neutralize guard retention, and establish headquarters.",
+  "description": "The Backstep from De La Riva answers their hook by stepping that leg back wide and turning your hips. Peel the ankle grip first and end in Headquarters.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

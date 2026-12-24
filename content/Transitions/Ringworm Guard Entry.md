@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Guard Entry | BJJ Technique | BJJ Graph"
-description: "Master Ringworm Guard Entry in BJJ. Advanced lapel configuration combining worm and squid guard elements for devastating sweeps and back takes."
+description: "Ringworm Guard Entry wraps one lapel around both their leg and their posting arm. Set the leg wrap first, catch the sleeve, then loop the fabric over the arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ringworm Guard Entry in BJJ. Advanced lapel configuration c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Guard Entry",
-  "description": "Master Ringworm Guard Entry in BJJ. Advanced lapel configuration combining worm and squid guard elements for devastating sweeps and back takes.",
+  "description": "Ringworm Guard Entry wraps one lapel around both their leg and their posting arm. Set the leg wrap first, catch the sleeve, then loop the fabric over the arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Overhook to Half Guard transition in BJJ. Learn to convert bottom whizzer control into half guard for sweeps, back takes, and guard offense."
+description: "Overhook to Half Guard is for an overhook that is losing its hold. Tighten it once more, hip out diagonally and thread your inside leg between their legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Overhook to Half Guard transition in BJJ. Learn to conv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook to Half Guard",
-  "description": "Master the Overhook to Half Guard transition in BJJ. Learn to convert bottom whizzer control into half guard for sweeps, back takes, and guard offense.",
+  "description": "Overhook to Half Guard is for an overhook that is losing its hold. Tighten it once more, hip out diagonally and thread your inside leg between their legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

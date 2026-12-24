@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Rear Triangle | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Rear Triangle position. Learn how triangle leg control frees both hands for the choke while eliminating common RNC defenses."
+description: "The Rear Naked Choke from Rear Triangle lets your legs hold one arm and the neck. Catch the free wrist, slide under the chin and then lock your hands."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Rear Triangle position. Learn how
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Rear Triangle",
-  "description": "Master the Rear Naked Choke from Rear Triangle position. Learn how triangle leg control frees both hands for the choke while eliminating common RNC defenses.",
+  "description": "The Rear Naked Choke from Rear Triangle lets your legs hold one arm and the neck. Catch the free wrist, slide under the chin and then lock your hands.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

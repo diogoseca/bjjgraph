@@ -4,7 +4,7 @@
 
 ---
 title: "Reestablish Side Control from Jailbreak | BJJ Technique | BJJ Graph"
-description: "Master reestablishing Side Control from Jailbreak in BJJ. Systematic approach to countering explosive escapes with pressure control and weight redistribution."
+description: "Reestablishing Side Control from Jailbreak stops their roll early. Drive the crossface, whizzer the underhook, drop your chest and walk your hips to square."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master reestablishing Side Control from Jailbreak in BJJ. Systemat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reestablish Side Control from Jailbreak",
-  "description": "Master reestablishing Side Control from Jailbreak in BJJ. Systematic approach to countering explosive escapes with pressure control and weight redistribution.",
+  "description": "Reestablishing Side Control from Jailbreak stops their roll early. Drive the crossface, whizzer the underhook, drop your chest and walk your hips to square.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

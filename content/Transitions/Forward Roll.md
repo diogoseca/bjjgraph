@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Roll | BJJ Technique | BJJ Graph"
-description: "Master the Forward Roll escape from Turtle in BJJ. Complete guide to rolling mechanics, guard recovery, and defensive repositioning with attacker and defender perspectives."
+description: "The Forward Roll gets you out of Turtle: tuck your chin, push off both feet and roll diagonally over one shoulder to come up sitting in guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Forward Roll escape from Turtle in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Roll",
-  "description": "Master the Forward Roll escape from Turtle in BJJ. Complete guide to rolling mechanics, guard recovery, and defensive repositioning with attacker and defender perspectives.",
+  "description": "The Forward Roll gets you out of Turtle: tuck your chin, push off both feet and roll diagonally over one shoulder to come up sitting in guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

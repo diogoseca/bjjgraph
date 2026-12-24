@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap to Back | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap to Back in BJJ. Transition from S Mount to Back Control using arm control. Complete guide with setup, execution, and defense."
+description: "Gift Wrap to Back pins their near arm across their own neck from S Mount. You walk around their head until they turn and you can set your hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap to Back in BJJ. Transition from S Mount to Back C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap to Back",
-  "description": "Master Gift Wrap to Back in BJJ. Transition from S Mount to Back Control using arm control. Complete guide with setup, execution, and defense.",
+  "description": "Gift Wrap to Back pins their near arm across their own neck from S Mount. You walk around their head until they turn and you can set your hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Old School Sweep from half guard lockdown. Step-by-step execution guide with timing, counters, and defensive strategies for this 10th Planet sweep."
+description: "The Old School Sweep reverses them from Half Guard. Lock their leg in Lockdown, dig the underhook, wrap the head, pump and roll them over to land in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Old School Sweep from half guard lockdown. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Sweep",
-  "description": "Master the Old School Sweep from half guard lockdown. Step-by-step execution guide with timing, counters, and defensive strategies for this 10th Planet sweep.",
+  "description": "The Old School Sweep reverses them from Half Guard. Lock their leg in Lockdown, dig the underhook, wrap the head, pump and roll them over to land in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

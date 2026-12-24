@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Pocket Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Pocket Half Guard in BJJ. Hip-drive sweep using deep underhook and pocket frame to reach side control. Setup, timing, and counters."
+description: "In the Sweep from Pocket Half Guard your foot frames their near hip. With a deep underhook you bridge at an angle, come to your knees and free your leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Pocket Half Guard in BJJ. Hip-drive sweep us
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Pocket Half Guard",
-  "description": "Master the Sweep from Pocket Half Guard in BJJ. Hip-drive sweep using deep underhook and pocket frame to reach side control. Setup, timing, and counters.",
+  "description": "In the Sweep from Pocket Half Guard your foot frames their near hip. With a deep underhook you bridge at an angle, come to your knees and free your leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

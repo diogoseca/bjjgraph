@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back Transition | BJJ Technique | BJJ Graph"
-description: "Master the Armbar from Back Transition in BJJ. Step-by-step guide from Standing Back Control to Armbar Control with timing cues, counters, and defensive strategies."
+description: "The Armbar from Back Transition begins standing behind them. When a hand comes up to guard the neck, you take that wrist, swing a leg over and go down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from Back Transition in BJJ. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back Transition",
-  "description": "Master the Armbar from Back Transition in BJJ. Step-by-step guide from Standing Back Control to Armbar Control with timing cues, counters, and defensive strategies.",
+  "description": "The Armbar from Back Transition begins standing behind them. When a hand comes up to guard the neck, you take that wrist, swing a leg over and go down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Posture from Anaconda | BJJ Technique | BJJ Graph"
-description: "Master the Frame and Posture escape from Anaconda Control in BJJ. Learn defensive framing, posture recovery, and space creation to transition to Front Headlock safely."
+description: "Frame and Posture from Anaconda wedges your free forearm into their shoulder to ease the squeeze, so you can raise your posture and slide your head out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Frame and Posture escape from Anaconda Control in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Posture from Anaconda",
-  "description": "Master the Frame and Posture escape from Anaconda Control in BJJ. Learn defensive framing, posture recovery, and space creation to transition to Front Headlock safely.",
+  "description": "Frame and Posture from Anaconda wedges your free forearm into their shoulder to ease the squeeze, so you can raise your posture and slide your head out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

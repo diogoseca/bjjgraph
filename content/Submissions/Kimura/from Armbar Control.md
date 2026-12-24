@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Armbar Control | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Armbar Control in BJJ. Learn figure-four grip transitions, finishing mechanics, and high-percentage chain attacks."
+description: "The Kimura from Armbar Control answers a bent arm. Keep your legs on them, thread a figure four, pull the elbow to your chest and rotate the forearm inward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Armbar Control in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Armbar Control",
-  "description": "Master the Kimura shoulder lock from Armbar Control in BJJ. Learn figure-four grip transitions, finishing mechanics, and high-percentage chain attacks.",
+  "description": "The Kimura from Armbar Control answers a bent arm. Keep your legs on them, thread a figure four, pull the elbow to your chest and rotate the forearm inward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

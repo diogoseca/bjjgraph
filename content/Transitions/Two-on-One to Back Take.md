@@ -4,7 +4,7 @@
 
 ---
 title: "Two-on-One to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Two-on-One to Back Take in BJJ. Step-by-step execution from standing clinch using Russian tie control to access the back with multiple pathway options."
+description: "Two-on-One to Back Take traps one arm with both your hands. Drag it across their centerline, circle behind them and lock a seat belt around the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Two-on-One to Back Take in BJJ. Step-by-step execution 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Two-on-One to Back Take",
-  "description": "Master the Two-on-One to Back Take in BJJ. Step-by-step execution from standing clinch using Russian tie control to access the back with multiple pathway options.",
+  "description": "Two-on-One to Back Take traps one arm with both your hands. Drag it across their centerline, circle behind them and lock a seat belt around the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

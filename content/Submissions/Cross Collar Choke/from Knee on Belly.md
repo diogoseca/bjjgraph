@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Knee on Belly | BJJ Submission | BJJ Graph"
-description: "Master the cross collar choke from knee on belly. Learn grip sequencing, pressure-to-choke transitions, and finishing mechanics for this devastating gi attack."
+description: "The Cross Collar Choke from Knee on Belly takes one collar grip, then adds knee pressure so their hands go low. Insert the other and drop your weight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the cross collar choke from knee on belly. Learn grip seque
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Knee on Belly",
-  "description": "Master the cross collar choke from knee on belly. Learn grip sequencing, pressure-to-choke transitions, and finishing mechanics for this devastating gi attack.",
+  "description": "The Cross Collar Choke from Knee on Belly takes one collar grip, then adds knee pressure so their hands go low. Insert the other and drop your weight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

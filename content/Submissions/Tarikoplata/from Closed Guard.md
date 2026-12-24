@@ -4,7 +4,7 @@
 
 ---
 title: "Tarikoplata from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submission combining omoplata mechanics with wrist control for devastating compound shoulder attacks."
+description: "With the Tarikoplata from Closed Guard, you first set an Omoplata. Then take the wrist, angle your hips, turn the wrist and slowly extend into the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tarikoplata from Closed Guard",
-  "description": "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submission combining omoplata mechanics with wrist control for devastating compound shoulder attacks.",
+  "description": "With the Tarikoplata from Closed Guard, you first set an Omoplata. Then take the wrist, angle your hips, turn the wrist and slowly extend into the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

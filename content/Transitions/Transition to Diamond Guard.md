@@ -4,7 +4,7 @@
 
 ---
 title: "Transition to Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Master the transition to Diamond Guard from closed guard. Complete guide to establishing the overhook-head control frame for superior submission offense."
+description: "The Transition to Diamond Guard breaks their posture in Closed Guard, swims an overhook over one arm and only then adds a hand behind their neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to Diamond Guard from closed guard. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Transition to Diamond Guard",
-  "description": "Master the transition to Diamond Guard from closed guard. Complete guide to establishing the overhook-head control frame for superior submission offense.",
+  "description": "The Transition to Diamond Guard breaks their posture in Closed Guard, swims an overhook over one arm and only then adds a hand behind their neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

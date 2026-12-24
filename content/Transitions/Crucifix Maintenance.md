@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Crucifix Maintenance in BJJ. Learn systematic control adjustments to retain arm-trapping dominance and prevent escapes for submission setups."
+description: "Crucifix Maintenance keeps both arms trapped: re-squeeze the leg triangle, hold the far arm, stay heavy on their back and tighten before they move."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Crucifix Maintenance in BJJ. Learn systematic control adjus
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Maintenance",
-  "description": "Master Crucifix Maintenance in BJJ. Learn systematic control adjustments to retain arm-trapping dominance and prevent escapes for submission setups.",
+  "description": "Crucifix Maintenance keeps both arms trapped: re-squeeze the leg triangle, hold the far arm, stay heavy on their back and tighten before they move.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

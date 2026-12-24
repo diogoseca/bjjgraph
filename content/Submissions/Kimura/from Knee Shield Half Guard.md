@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Knee Shield Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Knee Shield Half Guard. Complete guide to setup, grip mechanics, finishing sequence, and defensive counters for this bottom half guard shoulder lock."
+description: "The Kimura from Knee Shield Half Guard uses the shield to hold space while you take a wrist. Hip away, pin the elbow to your body and turn the arm behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Knee Shield Half Guard. Complete guide to s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Knee Shield Half Guard",
-  "description": "Master the Kimura from Knee Shield Half Guard. Complete guide to setup, grip mechanics, finishing sequence, and defensive counters for this bottom half guard shoulder lock.",
+  "description": "The Kimura from Knee Shield Half Guard uses the shield to hold space while you take a wrist. Hip away, pin the elbow to your body and turn the arm behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

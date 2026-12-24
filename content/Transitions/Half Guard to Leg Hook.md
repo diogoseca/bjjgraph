@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Leg Hook | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Leg Hook from Half Guard Top in BJJ. Learn systematic leg hooking mechanics to advance your passing position and control opponent's base."
+description: "Half Guard to Leg Hook works from the top. Pin their upper body, post your free leg and thread the trapped one as a hook that wedges their knees apart."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Leg Hook from Half Guard Top in BJJ. Lear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Leg Hook",
-  "description": "Master the Transition to Leg Hook from Half Guard Top in BJJ. Learn systematic leg hooking mechanics to advance your passing position and control opponent\u0027s base.",
+  "description": "Half Guard to Leg Hook works from the top. Pin their upper body, post your free leg and thread the trapped one as a hook that wedges their knees apart.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

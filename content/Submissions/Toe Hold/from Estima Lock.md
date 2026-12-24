@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Estima Lock | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from Estima Lock in BJJ. Expert guide covering grip transitions, rotational finishing mechanics, and defensive escapes from this leg lock attack."
+description: "The Toe Hold from Estima Lock waits for their defence. As they turn the foot to ease the first lock, the forefoot opens and you move your grip onto it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from Estima Lock in BJJ. Expert guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Estima Lock",
-  "description": "Master the toe hold from Estima Lock in BJJ. Expert guide covering grip transitions, rotational finishing mechanics, and defensive escapes from this leg lock attack.",
+  "description": "The Toe Hold from Estima Lock waits for their defence. As they turn the foot to ease the first lock, the forefoot opens and you move your grip onto it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

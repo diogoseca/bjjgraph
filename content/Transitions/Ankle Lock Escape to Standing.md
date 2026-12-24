@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock Escape to Standing | BJJ Technique | BJJ Graph"
-description: "Master the ankle lock escape to standing in BJJ. Step-by-step guide to grip breaks, foot extraction, and safely returning to neutral standing position."
+description: "The Ankle Lock Escape to Standing fights their grip and legs together. Turn your hip, draw the trapped knee in, plant your free foot and rise out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the ankle lock escape to standing in BJJ. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock Escape to Standing",
-  "description": "Master the ankle lock escape to standing in BJJ. Step-by-step guide to grip breaks, foot extraction, and safely returning to neutral standing position.",
+  "description": "The Ankle Lock Escape to Standing fights their grip and legs together. Turn your hip, draw the trapped knee in, plant your free foot and rise out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

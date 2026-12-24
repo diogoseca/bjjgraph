@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel to Spider Guard | BJJ Technique | BJJ Graph"
-description: "Master the Lapel to Spider Transition in BJJ. Convert lapel guard to spider control when grips are stripped. Complete guide with attacker and defender perspectives."
+description: "Lapel to Spider Guard starts as they strip your lapel grip. You secure both sleeves, let the lapel go and plant your feet in their biceps before they pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel to Spider Transition in BJJ. Convert lapel guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel to Spider Guard",
-  "description": "Master the Lapel to Spider Transition in BJJ. Convert lapel guard to spider control when grips are stripped. Complete guide with attacker and defender perspectives.",
+  "description": "Lapel to Spider Guard starts as they strip your lapel grip. You secure both sleeves, let the lapel go and plant your feet in their biceps before they pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

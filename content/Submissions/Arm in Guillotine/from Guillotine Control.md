@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine from Guillotine Control | BJJ Submission | BJJ Graph"
-description: "Master the arm-in guillotine from guillotine control. Learn grip mechanics, finishing details, and defensive counters for this high-percentage choke variation."
+description: "From Guillotine Control, the Arm in Guillotine starts with their arm already inside. Slide your wrist deeper, clamp your elbow to your ribs and lift."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm-in guillotine from guillotine control. Learn grip m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine from Guillotine Control",
-  "description": "Master the arm-in guillotine from guillotine control. Learn grip mechanics, finishing details, and defensive counters for this high-percentage choke variation.",
+  "description": "From Guillotine Control, the Arm in Guillotine starts with their arm already inside. Slide your wrist deeper, clamp your elbow to your ribs and lift.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

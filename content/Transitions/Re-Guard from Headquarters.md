@@ -4,7 +4,7 @@
 
 ---
 title: "Re-Guard from Headquarters | BJJ Technique | BJJ Graph"
-description: "Master re-guard recovery from Headquarters position in BJJ. Systematic guard recovery using frames, hip escapes, and leg reinsertion against passing pressure."
+description: "Re-Guard from Headquarters uses the moment before their control settles. Frame on their hips, shrimp away, bring your near knee back and then the far leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master re-guard recovery from Headquarters position in BJJ. System
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Re-Guard from Headquarters",
-  "description": "Master re-guard recovery from Headquarters position in BJJ. Systematic guard recovery using frames, hip escapes, and leg reinsertion against passing pressure.",
+  "description": "Re-Guard from Headquarters uses the moment before their control settles. Frame on their hips, shrimp away, bring your near knee back and then the far leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass Counter | BJJ Technique | BJJ Graph"
-description: "Master Smash Pass Counter from Ringworm Guard Top. Extract leg from lapel wrap and drive to Side Control with pressure-based passing technique."
+description: "The Smash Pass Counter drops your weight into Ringworm Guard. You crossface, strip their grip on the lapel tail and pull your leg free to pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Smash Pass Counter from Ringworm Guard Top. Extract leg fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass Counter",
-  "description": "Master Smash Pass Counter from Ringworm Guard Top. Extract leg from lapel wrap and drive to Side Control with pressure-based passing technique.",
+  "description": "The Smash Pass Counter drops your weight into Ringworm Guard. You crossface, strip their grip on the lapel tail and pull your leg free to pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

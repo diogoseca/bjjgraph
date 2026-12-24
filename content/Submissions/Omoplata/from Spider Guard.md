@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Spider Guard | BJJ Submission | BJJ Graph"
-description: "Master the Omoplata from Spider Guard in BJJ. Complete guide covering entry mechanics, shoulder lock finish, defense strategies, and competition tactics."
+description: "The Omoplata from Spider Guard pushes and pulls with your feet on their biceps until one arm gives. Keep that sleeve, bring the leg over and sit up beside it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Omoplata from Spider Guard in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Spider Guard",
-  "description": "Master the Omoplata from Spider Guard in BJJ. Complete guide covering entry mechanics, shoulder lock finish, defense strategies, and competition tactics.",
+  "description": "The Omoplata from Spider Guard pushes and pulls with your feet on their biceps until one arm gives. Keep that sleeve, bring the leg over and sit up beside it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

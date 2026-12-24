@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke Finish | BJJ Technique | BJJ Graph"
-description: "Master the Rear Triangle Choke Finish in BJJ. Learn squeeze mechanics, angle optimization, and defensive counters for this high-percentage back submission."
+description: "The Rear Triangle Choke Finish squeezes with the legs, not the hands. Walk your hips toward their trapped arm, break their posture and pinch your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Triangle Choke Finish in BJJ. Learn squeeze mechan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke Finish",
-  "description": "Master the Rear Triangle Choke Finish in BJJ. Learn squeeze mechanics, angle optimization, and defensive counters for this high-percentage back submission.",
+  "description": "The Rear Triangle Choke Finish squeezes with the legs, not the hands. Walk your hips toward their trapped arm, break their posture and pinch your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

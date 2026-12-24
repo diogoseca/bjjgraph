@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Mounted Crucifix | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from mounted crucifix in BJJ. Learn explosive bridging mechanics, arm extraction timing, and systematic guard recovery methods."
+description: "In a Bridge Escape from Mounted Crucifix you protect your neck, bridge toward the side of your trapped arm, free it and get a knee in for Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from mounted crucifix in BJJ. Learn explo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Mounted Crucifix",
-  "description": "Master the bridge escape from mounted crucifix in BJJ. Learn explosive bridging mechanics, arm extraction timing, and systematic guard recovery methods.",
+  "description": "In a Bridge Escape from Mounted Crucifix you protect your neck, bridge toward the side of your trapped arm, free it and get a knee in for Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Leg Entanglement | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from leg entanglement positions. Expert finishing mechanics, safety protocols, and defensive strategies for advanced grapplers."
+description: "The Outside Heel Hook from Leg Entanglement sets your angle to the outer side of their leg. Control the knee, cup the heel with both hands and turn it outward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from leg entanglement positions. Expe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Leg Entanglement",
-  "description": "Master the outside heel hook from leg entanglement positions. Expert finishing mechanics, safety protocols, and defensive strategies for advanced grapplers.",
+  "description": "The Outside Heel Hook from Leg Entanglement sets your angle to the outer side of their leg. Control the knee, cup the heel with both hands and turn it outward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

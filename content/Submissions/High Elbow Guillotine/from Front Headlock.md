@@ -4,7 +4,7 @@
 
 ---
 title: "High Elbow Guillotine from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the High Elbow Guillotine from Front Headlock with elevated elbow mechanics, hip rotation finishing pressure, and comprehensive defensive strategies."
+description: "The High Elbow Guillotine from Front Headlock raises your choking elbow above their shoulder as your hips turn, so a tucked chin does not stop the choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Elbow Guillotine from Front Headlock with elevated
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Elbow Guillotine from Front Headlock",
-  "description": "Master the High Elbow Guillotine from Front Headlock with elevated elbow mechanics, hip rotation finishing pressure, and comprehensive defensive strategies.",
+  "description": "The High Elbow Guillotine from Front Headlock raises your choking elbow above their shoulder as your hips turn, so a tucked chin does not stop the choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

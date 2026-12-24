@@ -4,7 +4,7 @@
 
 ---
 title: "Strip Russian Leg Lasso | BJJ Technique | BJJ Graph"
-description: "Master Strip Russian Leg Lasso in BJJ. Complete step-by-step guide to dismantling this advanced guard and restoring your open guard passing position."
+description: "Strip Russian Leg Lasso breaks their collar and sleeve grips first. Then you step your hips back, rotate the trapped arm out and take control of their legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Strip Russian Leg Lasso in BJJ. Complete step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Strip Russian Leg Lasso",
-  "description": "Master Strip Russian Leg Lasso in BJJ. Complete step-by-step guide to dismantling this advanced guard and restoring your open guard passing position.",
+  "description": "Strip Russian Leg Lasso breaks their collar and sleeve grips first. Then you step your hips back, rotate the trapped arm out and take control of their legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

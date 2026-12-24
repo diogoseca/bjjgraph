@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Technical Mount to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Technical Mount to Half Guard in BJJ. Complete guide covering hip escape timing, arm protection, and guard recovery from this dominant pin."
+description: "The Escape Technical Mount to Half Guard tucks the arm nearest their stepped leg, bridges as their weight moves and shrimps your knee into the gap."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Technical Mount to Half Guard in BJJ. Compl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Technical Mount to Half Guard",
-  "description": "Master the Escape from Technical Mount to Half Guard in BJJ. Complete guide covering hip escape timing, arm protection, and guard recovery from this dominant pin.",
+  "description": "The Escape Technical Mount to Half Guard tucks the arm nearest their stepped leg, bridges as their weight moves and shrimps your knee into the gap.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

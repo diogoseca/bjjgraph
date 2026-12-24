@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Vaporizer | BJJ Technique | BJJ Graph"
-description: "Master the Escape Vaporizer in BJJ. Strategic lockdown disengagement guide covering release mechanics, frame establishment, and safe open guard recovery."
+description: "Escape Vaporizer gives up a stalled lockdown on purpose. From bottom, put a foot on their hip, uncross your legs and rebuild an Open Guard to attack again."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape Vaporizer in BJJ. Strategic lockdown disengageme
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Vaporizer",
-  "description": "Master the Escape Vaporizer in BJJ. Strategic lockdown disengagement guide covering release mechanics, frame establishment, and safe open guard recovery.",
+  "description": "Escape Vaporizer gives up a stalled lockdown on purpose. From bottom, put a foot on their hip, uncross your legs and rebuild an Open Guard to attack again.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

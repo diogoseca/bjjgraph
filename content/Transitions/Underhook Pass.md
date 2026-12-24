@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Pass | BJJ Technique | BJJ Graph"
-description: "Master the Underhook Pass from Half Guard. Complete guide with step-by-step execution, pressure mechanics, and counter strategies for all skill levels."
+description: "For the Underhook Pass, dig under their far arm, put your head on their chest, hold the near hip and flatten them before you pull your trapped leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Underhook Pass from Half Guard. Complete guide with ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Pass",
-  "description": "Master the Underhook Pass from Half Guard. Complete guide with step-by-step execution, pressure mechanics, and counter strategies for all skill levels.",
+  "description": "For the Underhook Pass, dig under their far arm, put your head on their chest, hold the near hip and flatten them before you pull your trapped leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

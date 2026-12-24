@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Shoulder Lock | BJJ Submission Family | BJJ Graph"
-description: "Master the Williams Shoulder Lock in BJJ. Complete guide covering safety protocols, setup from Williams Guard, execution steps, and defensive strategies."
+description: "The Williams Shoulder Lock uses an overhook in Williams Guard to isolate one arm and twist the shoulder. It ends in a tap or a move on to the Omoplata."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Williams Shoulder Lock in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Williams Shoulder Lock",
-  "description": "Master the Williams Shoulder Lock in BJJ. Complete guide covering safety protocols, setup from Williams Guard, execution steps, and defensive strategies.",
+  "description": "The Williams Shoulder Lock uses an overhook in Williams Guard to isolate one arm and twist the shoulder. It ends in a tap or a move on to the Omoplata.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

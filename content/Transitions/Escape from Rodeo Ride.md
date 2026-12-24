@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Rodeo Ride | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Rodeo Ride in BJJ. Complete guide covering grip disruption, weight shift exploitation, and systematic transition to side control top."
+description: "The Escape from Rodeo Ride fights their grip on your near arm, knocks out their posted base and rotates you under them until you come out on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Rodeo Ride in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Rodeo Ride",
-  "description": "Master the Escape from Rodeo Ride in BJJ. Complete guide covering grip disruption, weight shift exploitation, and systematic transition to side control top.",
+  "description": "The Escape from Rodeo Ride fights their grip on your near arm, knocks out their posted base and rotates you under them until you come out on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

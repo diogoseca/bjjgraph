@@ -4,7 +4,7 @@
 
 ---
 title: "Posture in Triangle Escape | BJJ Technique | BJJ Graph"
-description: "Master posture recovery to escape triangle chokes in BJJ. Step-by-step guide covering spinal alignment, stacking pressure, and transitions to half guard top."
+description: "Posture in Triangle Escape drives your hips up and forward to sit tall inside their triangle. Tuck your chin, pin your elbow in and hold their hip down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master posture recovery to escape triangle chokes in BJJ. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture in Triangle Escape",
-  "description": "Master posture recovery to escape triangle chokes in BJJ. Step-by-step guide covering spinal alignment, stacking pressure, and transitions to half guard top.",
+  "description": "Posture in Triangle Escape drives your hips up and forward to sit tall inside their triangle. Tuck your chin, pin your elbow in and hold their hip down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

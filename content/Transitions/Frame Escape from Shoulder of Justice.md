@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from Shoulder of Justice | BJJ Technique | BJJ Graph"
-description: "Master the Frame Escape from Shoulder of Justice in BJJ. Learn systematic framing, timing, and hip escape mechanics to recover guard under intense pressure."
+description: "The Frame Escape from Shoulder of Justice puts one forearm on their hip and one on their chest, then shrimps out the moment their weight moves."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Frame Escape from Shoulder of Justice in BJJ. Learn sys
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from Shoulder of Justice",
-  "description": "Master the Frame Escape from Shoulder of Justice in BJJ. Learn systematic framing, timing, and hip escape mechanics to recover guard under intense pressure.",
+  "description": "The Frame Escape from Shoulder of Justice puts one forearm on their hip and one on their chest, then shrimps out the moment their weight moves.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

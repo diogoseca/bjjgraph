@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Saddle | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from saddle position with proper grip mechanics, rotational finishing details, and critical safety protocols for training."
+description: "The Outside Heel Hook from Saddle is for a defender who hides the heel from the inside attack. Watch their knee turn, cup the heel from outside and rotate it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from saddle position with proper grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Saddle",
-  "description": "Master the outside heel hook from saddle position with proper grip mechanics, rotational finishing details, and critical safety protocols for training.",
+  "description": "The Outside Heel Hook from Saddle is for a defender who hides the heel from the inside attack. Watch their knee turn, cup the heel from outside and rotate it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

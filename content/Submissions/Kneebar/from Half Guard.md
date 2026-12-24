@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kneebar from Half Guard in BJJ. Complete guide covering setup, execution, defense, and safety protocols for this powerful leg lock submission."
+description: "The Kneebar from Half Guard begins underneath with a deep underhook. Shrimp toward the trapped leg until you lie across it, then press your hips into the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar from Half Guard in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Half Guard",
-  "description": "Master the Kneebar from Half Guard in BJJ. Complete guide covering setup, execution, defense, and safety protocols for this powerful leg lock submission.",
+  "description": "The Kneebar from Half Guard begins underneath with a deep underhook. Shrimp toward the trapped leg until you lie across it, then press your hips into the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

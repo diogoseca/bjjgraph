@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Back Take from Half Butterfly | BJJ Technique | BJJ Graph"
-description: "Master the Rolling Back Take from Half Butterfly guard in BJJ. Complete guide to setup, rolling mechanics, and back control entry from this hybrid position."
+description: "The Rolling Back Take from Half Butterfly skips the sweep. Take a deep underhook, lift with your butterfly hook, duck under their arm and roll to their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Back Take from Half Butterfly guard in BJJ. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Back Take from Half Butterfly",
-  "description": "Master the Rolling Back Take from Half Butterfly guard in BJJ. Complete guide to setup, rolling mechanics, and back control entry from this hybrid position.",
+  "description": "The Rolling Back Take from Half Butterfly skips the sweep. Take a deep underhook, lift with your butterfly hook, duck under their arm and roll to their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

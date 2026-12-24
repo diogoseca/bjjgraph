@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Knee on Belly | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Knee on Belly in BJJ. Learn how KOB pressure creates shoulder lock opportunities through forced defensive reactions and grip exposure."
+description: "The Kimura from Knee on Belly waits for the bottom player to push your knee. Catch the far arm, pin the elbow and finish there or step round to North-South."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Knee on Belly in BJJ. Learn how KOB pressur
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Knee on Belly",
-  "description": "Master the Kimura from Knee on Belly in BJJ. Learn how KOB pressure creates shoulder lock opportunities through forced defensive reactions and grip exposure.",
+  "description": "The Kimura from Knee on Belly waits for the bottom player to push your knee. Catch the far arm, pin the elbow and finish there or step round to North-South.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

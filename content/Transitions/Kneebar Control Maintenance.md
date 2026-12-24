@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Control Maintenance | BJJ Technique | BJJ Graph"
-description: "Master kneebar control maintenance in BJJ. Learn grip adjustments, hip positioning, and pressure mechanics to retain top kneebar control against escape attempts."
+description: "Kneebar Control Maintenance keeps their leg yours while they fight. Check your grips, close the gap from your hips to their knee and break down their frames."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master kneebar control maintenance in BJJ. Learn grip adjustments,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Control Maintenance",
-  "description": "Master kneebar control maintenance in BJJ. Learn grip adjustments, hip positioning, and pressure mechanics to retain top kneebar control against escape attempts.",
+  "description": "Kneebar Control Maintenance keeps their leg yours while they fight. Check your grips, close the gap from your hips to their knee and break down their frames.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

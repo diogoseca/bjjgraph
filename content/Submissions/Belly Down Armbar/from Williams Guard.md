@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Williams Guard | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar from Williams Guard. Learn prone rotation mechanics that convert shoulder lock control into a stack-proof armbar finish in BJJ."
+description: "The Belly Down Armbar from Williams Guard grows out of your figure four grip. Angle your hips, swing the far leg over their head and turn onto your front."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar from Williams Guard. Learn prone rota
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Williams Guard",
-  "description": "Master the belly down armbar from Williams Guard. Learn prone rotation mechanics that convert shoulder lock control into a stack-proof armbar finish in BJJ.",
+  "description": "The Belly Down Armbar from Williams Guard grows out of your figure four grip. Angle your hips, swing the far leg over their head and turn onto your front.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

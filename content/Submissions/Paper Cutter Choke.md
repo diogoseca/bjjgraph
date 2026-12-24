@@ -4,7 +4,7 @@
 
 ---
 title: "Paper Cutter Choke | BJJ Submission Family | BJJ Graph"
-description: "Master Paper Cutter Choke in BJJ. Complete guide with safety protocols, setup from side control, execution details and defensive strategies for all levels."
+description: "The Paper Cutter Choke is a gi choke from Side Control and other top pins. You take a deep cross collar grip and saw your forearm across the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Paper Cutter Choke in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Paper Cutter Choke",
-  "description": "Master Paper Cutter Choke in BJJ. Complete guide with safety protocols, setup from side control, execution details and defensive strategies for all levels.",
+  "description": "The Paper Cutter Choke is a gi choke from Side Control and other top pins. You take a deep cross collar grip and saw your forearm across the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

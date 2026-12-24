@@ -4,7 +4,7 @@
 
 ---
 title: "Kuzure Kesa Gatame to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Modified Kesa Gatame to Mount transition in BJJ. Learn weight transfer, leg clearance timing, and pressure maintenance to secure full mount control."
+description: "Kuzure Kesa Gatame to Mount swings your far leg over their torso. Before that, drive your chest weight in and block their far knee with your near hip or thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Modified Kesa Gatame to Mount transition in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kuzure Kesa Gatame to Mount",
-  "description": "Master the Modified Kesa Gatame to Mount transition in BJJ. Learn weight transfer, leg clearance timing, and pressure maintenance to secure full mount control.",
+  "description": "Kuzure Kesa Gatame to Mount swings your far leg over their torso. Before that, drive your chest weight in and block their far knee with your near hip or thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

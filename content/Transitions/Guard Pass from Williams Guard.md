@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Williams Guard | BJJ Technique | BJJ Graph"
-description: "Master the guard pass from Williams Guard in BJJ. Complete guide to extracting trapped arm, neutralizing shoulder lock threats, and completing passes to side control."
+description: "Guard Pass from Williams Guard circles your trapped arm out of their shoulder lock first, then stacks or presses past their legs into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the guard pass from Williams Guard in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Williams Guard",
-  "description": "Master the guard pass from Williams Guard in BJJ. Complete guide to extracting trapped arm, neutralizing shoulder lock threats, and completing passes to side control.",
+  "description": "Guard Pass from Williams Guard circles your trapped arm out of their shoulder lock first, then stacks or presses past their legs into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

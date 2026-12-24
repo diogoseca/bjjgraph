@@ -4,7 +4,7 @@
 
 ---
 title: "Breadcutter Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Breadcutter Choke in BJJ. Devastating collar choke from turtle and back control using the gi. Complete guide with setup, finishing mechanics, and defense."
+description: "The Breadcutter Choke is a gi choke that draws their own collar tight across the neck. From Turtle, Back Control or a side pin, body weight finishes it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Breadcutter Choke in BJJ. Devastating collar choke from
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Breadcutter Choke",
-  "description": "Master the Breadcutter Choke in BJJ. Devastating collar choke from turtle and back control using the gi. Complete guide with setup, finishing mechanics, and defense.",
+  "description": "The Breadcutter Choke is a gi choke that draws their own collar tight across the neck. From Turtle, Back Control or a side pin, body weight finishes it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

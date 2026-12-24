@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass in BJJ. High-pressure guard passing technique that drives opponent's hips over their shoulders to eliminate guard retention and secure side control."
+description: "The Stack Pass opens Closed Guard, drives their knees toward their chest until the hips lift and holds both legs together while you go around one side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass in BJJ. High-pressure guard passing techniqu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass",
-  "description": "Master the Stack Pass in BJJ. High-pressure guard passing technique that drives opponent\u0027s hips over their shoulders to eliminate guard retention and secure side control.",
+  "description": "The Stack Pass opens Closed Guard, drives their knees toward their chest until the hips lift and holds both legs together while you go around one side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

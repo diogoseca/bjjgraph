@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Rear Triangle Choke in BJJ. Complete guide to finishing mechanics, defensive escapes, and safety protocols for this high-percentage back attack."
+description: "The Rear Triangle Choke wraps your legs in a figure-four around the neck and one arm from behind. Both hands stay free to fight grips and control posture."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Triangle Choke in BJJ. Complete guide to finishing
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Rear Triangle Choke",
-  "description": "Master the Rear Triangle Choke in BJJ. Complete guide to finishing mechanics, defensive escapes, and safety protocols for this high-percentage back attack.",
+  "description": "The Rear Triangle Choke wraps your legs in a figure-four around the neck and one arm from behind. Both hands stay free to fight grips and control posture.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

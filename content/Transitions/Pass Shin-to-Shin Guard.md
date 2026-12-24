@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Shin-to-Shin Guard | BJJ Technique | BJJ Graph"
-description: "Master passing Shin-to-Shin Guard in BJJ. Learn shin clearing mechanics, pressure passing sequences, and countering guard transitions to secure side control."
+description: "Pass Shin-to-Shin Guard starts with the grip fight. Then circle away from their shin to clear it instead of pushing forward, and drive your lead knee across."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing Shin-to-Shin Guard in BJJ. Learn shin clearing mech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Shin-to-Shin Guard",
-  "description": "Master passing Shin-to-Shin Guard in BJJ. Learn shin clearing mechanics, pressure passing sequences, and countering guard transitions to secure side control.",
+  "description": "Pass Shin-to-Shin Guard starts with the grip fight. Then circle away from their shin to clear it instead of pushing forward, and drive your lead knee across.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

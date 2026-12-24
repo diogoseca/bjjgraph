@@ -4,7 +4,7 @@
 
 ---
 title: "Mir Lock from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Mir Lock shoulder submission in BJJ. Complete guide with safety protocols, setup from top control, execution, and defensive strategies for all levels."
+description: "The Mir Lock from Side Control starts like an Americana but straightens the arm. Catch it as they frame, lift the elbow and drive your weight into the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mir Lock shoulder submission in BJJ. Complete guide wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mir Lock from Side Control",
-  "description": "Master the Mir Lock shoulder submission in BJJ. Complete guide with safety protocols, setup from top control, execution, and defensive strategies for all levels.",
+  "description": "The Mir Lock from Side Control starts like an Americana but straightens the arm. Catch it as they frame, lift the elbow and drive your weight into the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

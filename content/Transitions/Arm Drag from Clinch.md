@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag from Clinch | BJJ Technique | BJJ Graph"
-description: "Master the arm drag from clinch in BJJ. Complete guide to grip mechanics, timing, and standing back take entries with systematic execution breakdowns."
+description: "The Arm Drag from Clinch takes the wrist and then the upper arm. Your hips power the pull, your foot steps past their shoulder and you reach for the far hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm drag from clinch in BJJ. Complete guide to grip mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag from Clinch",
-  "description": "Master the arm drag from clinch in BJJ. Complete guide to grip mechanics, timing, and standing back take entries with systematic execution breakdowns.",
+  "description": "The Arm Drag from Clinch takes the wrist and then the upper arm. Your hips power the pull, your foot steps past their shoulder and you reach for the far hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

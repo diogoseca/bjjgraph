@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from 3-4 Mount | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from 3-4 mount in BJJ. Complete guide to exploiting asymmetric weight distribution for mount reversals and guard recovery."
+description: "The Bridge Escape from 3-4 Mount attacks an uneven base. Trap their arm and leg, bridge toward the side of the posted leg and roll them to come on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from 3-4 mount in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from 3-4 Mount",
-  "description": "Master the bridge escape from 3-4 mount in BJJ. Complete guide to exploiting asymmetric weight distribution for mount reversals and guard recovery.",
+  "description": "The Bridge Escape from 3-4 Mount attacks an uneven base. Trap their arm and leg, bridge toward the side of the posted leg and roll them to come on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

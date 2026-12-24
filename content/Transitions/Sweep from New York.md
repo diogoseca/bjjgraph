@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from New York | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from New York in BJJ's Rubber Guard system. Complete guide to hip bump mechanics, overhook leverage, and mount acquisition from 10th Planet control."
+description: "Timing drives the Sweep from New York: hold the overhook and shin grip until they try to posture, then plant your feet and bridge toward the trapped arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from New York in BJJ's Rubber Guard system. Compl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from New York",
-  "description": "Master the Sweep from New York in BJJ\u0027s Rubber Guard system. Complete guide to hip bump mechanics, overhook leverage, and mount acquisition from 10th Planet control.",
+  "description": "Timing drives the Sweep from New York: hold the overhook and shin grip until they try to posture, then plant your feet and bridge toward the trapped arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

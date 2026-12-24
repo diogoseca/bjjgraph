@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Butterfly Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, hook leverage, finishing mechanics, and counters for this high-percentage bottom submission."
+description: "The Kimura from Butterfly Guard uses your hooks to unbalance them while you sit up. Catch the exposed wrist, lock the figure four and turn it behind their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Butterfly Guard",
-  "description": "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, hook leverage, finishing mechanics, and counters for this high-percentage bottom submission.",
+  "description": "The Kimura from Butterfly Guard uses your hooks to unbalance them while you sit up. Catch the exposed wrist, lock the figure four and turn it behind their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

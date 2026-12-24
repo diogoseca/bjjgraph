@@ -4,7 +4,7 @@
 
 ---
 title: "Morote Seoi Nage | BJJ Technique | BJJ Graph"
-description: "Master Morote Seoi Nage in BJJ. Complete two-handed shoulder throw guide with setup, execution steps, counters, and defensive strategies from standing."
+description: "Morote Seoi Nage is a throw from standing with both of their sleeves held. You pull them forward, turn in low under their hips and throw them over your back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Morote Seoi Nage in BJJ. Complete two-handed shoulder throw
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Morote Seoi Nage",
-  "description": "Master Morote Seoi Nage in BJJ. Complete two-handed shoulder throw guide with setup, execution steps, counters, and defensive strategies from standing.",
+  "description": "Morote Seoi Nage is a throw from standing with both of their sleeves held. You pull them forward, turn in low under their hips and throw them over your back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

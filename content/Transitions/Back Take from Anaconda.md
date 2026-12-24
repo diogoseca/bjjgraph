@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Anaconda | BJJ Technique | BJJ Graph"
-description: "Master the Back Take from Anaconda in BJJ. Learn to convert front headlock choke control into dominant back position with hooks and systematic grip exchange."
+description: "The Back Take from Anaconda gives up the choke when they turn away. Swap to a seat belt grip, walk your hips in behind them and insert both hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Take from Anaconda in BJJ. Learn to convert front 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Anaconda",
-  "description": "Master the Back Take from Anaconda in BJJ. Learn to convert front headlock choke control into dominant back position with hooks and systematic grip exchange.",
+  "description": "The Back Take from Anaconda gives up the choke when they turn away. Swap to a seat belt grip, walk your hips in behind them and insert both hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

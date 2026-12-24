@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Matrix Back Take from turtle. Step-by-step execution with control maintenance, weight distribution, and dynamic hip slide mechanics for securing back control."
+description: "The Matrix Back Take threads your arm and leg between their elbow and knee. You slide your hips under them and come out the far side with a hook ready."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Matrix Back Take from turtle. Step-by-step execution wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix Back Take",
-  "description": "Master the Matrix Back Take from turtle. Step-by-step execution with control maintenance, weight distribution, and dynamic hip slide mechanics for securing back control.",
+  "description": "The Matrix Back Take threads your arm and leg between their elbow and knee. You slide your hips under them and come out the far side with a hook ready.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

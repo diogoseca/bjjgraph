@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Control | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping from Kuzure Kesa Gatame with attacker execution steps and defender escape strategies."
+description: "Gift Wrap Control feeds their far arm across their own throat from Kuzure Kesa Gatame. You thread under that arm and grab your own bicep to lock it there."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Control",
-  "description": "Master Gift Wrap Control in BJJ. Complete guide to arm trapping from Kuzure Kesa Gatame with attacker execution steps and defender escape strategies.",
+  "description": "Gift Wrap Control feeds their far arm across their own throat from Kuzure Kesa Gatame. You thread under that arm and grab your own bicep to lock it there.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from K-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Backstep from K-Guard in BJJ. Extract your trapped leg using backstep mechanics to clear the inverted hook system and advance to dominant passing positions."
+description: "When pressing forward keeps failing against K-Guard, the Backstep from K-Guard changes direction. Shift to your free leg and circle the other out backward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Backstep from K-Guard in BJJ. Extract your trapped leg 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from K-Guard",
-  "description": "Master the Backstep from K-Guard in BJJ. Extract your trapped leg using backstep mechanics to clear the inverted hook system and advance to dominant passing positions.",
+  "description": "When pressing forward keeps failing against K-Guard, the Backstep from K-Guard changes direction. Shift to your free leg and circle the other out backward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

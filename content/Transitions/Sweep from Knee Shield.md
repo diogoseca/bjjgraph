@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Knee Shield | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Knee Shield in BJJ. Complete guide covering underhook mechanics, angle creation, and finishing on top from half guard position."
+description: "The Sweep from Knee Shield pairs a deep underhook with a grip on their far side. Your shield leg turns into a lever as you drive forward and come on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Knee Shield in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Knee Shield",
-  "description": "Master the Sweep from Knee Shield in BJJ. Complete guide covering underhook mechanics, angle creation, and finishing on top from half guard position.",
+  "description": "The Sweep from Knee Shield pairs a deep underhook with a grip on their far side. Your shield leg turns into a lever as you drive forward and come on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

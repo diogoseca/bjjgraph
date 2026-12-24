@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva to Inverted Guard | BJJ Technique | BJJ Graph"
-description: "Master the De La Riva to Inverted Guard entry in BJJ. Step-by-step inversion mechanics, berimbolo setups, neck safety, and counters for modern guard players."
+description: "De La Riva to Inverted Guard keeps the outside hook on their lead leg while you tuck your chin, pull on your grip and roll onto your shoulders below."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the De La Riva to Inverted Guard entry in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva to Inverted Guard",
-  "description": "Master the De La Riva to Inverted Guard entry in BJJ. Step-by-step inversion mechanics, berimbolo setups, neck safety, and counters for modern guard players.",
+  "description": "De La Riva to Inverted Guard keeps the outside hook on their lead leg while you tuck your chin, pull on your grip and roll onto your shoulders below.",
   "alternateName": ["DLR Inversion", "De La Riva Invert"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

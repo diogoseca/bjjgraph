@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Smash | BJJ Technique | BJJ Graph"
-description: "Master the Butterfly Smash pass in BJJ. Collapse butterfly hooks with systematic pressure, weight distribution, and crossface control to reach side control."
+description: "Butterfly Smash pushes a seated butterfly player flat with your chest, drives a knee to the mat beside their hip and clears the hooks one at a time."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Butterfly Smash pass in BJJ. Collapse butterfly hooks w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Smash",
-  "description": "Master the Butterfly Smash pass in BJJ. Collapse butterfly hooks with systematic pressure, weight distribution, and crossface control to reach side control.",
+  "description": "Butterfly Smash pushes a seated butterfly player flat with your chest, drives a knee to the mat beside their hip and clears the hooks one at a time.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

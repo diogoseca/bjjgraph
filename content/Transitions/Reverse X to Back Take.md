@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Reverse X to Back Take in BJJ. Complete guide to inverting from Reverse X-Guard to Back Control with setup, execution, and defense."
+description: "Reverse X to Back Take punishes a backstep or retreat. Keep their near sleeve, invert beneath them toward your far shoulder, rise to their back and set hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse X to Back Take in BJJ. Complete guide to invert
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X to Back Take",
-  "description": "Master the Reverse X to Back Take in BJJ. Complete guide to inverting from Reverse X-Guard to Back Control with setup, execution, and defense.",
+  "description": "Reverse X to Back Take punishes a backstep or retreat. Keep their near sleeve, invert beneath them toward your far shoulder, rise to their back and set hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

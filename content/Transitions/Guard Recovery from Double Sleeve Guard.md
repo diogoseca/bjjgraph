@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Double Sleeve Guard | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from Double Sleeve Guard in BJJ. Step-by-step guide covering grip transitions, leg retraction, and closed guard reestablishment."
+description: "Guard Recovery from Double Sleeve Guard is for stripped grips: pull your near leg back, use any sleeve still held and lock your ankles behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from Double Sleeve Guard in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Double Sleeve Guard",
-  "description": "Master guard recovery from Double Sleeve Guard in BJJ. Step-by-step guide covering grip transitions, leg retraction, and closed guard reestablishment.",
+  "description": "Guard Recovery from Double Sleeve Guard is for stripped grips: pull your near leg back, use any sleeve still held and lock your ankles behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

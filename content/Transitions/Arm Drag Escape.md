@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag Escape | BJJ Technique | BJJ Graph"
-description: "Learn Arm Drag Escape from front headlock in BJJ. Use arm drag mechanics to clear head control and recover open guard. Complete attacker and defender guide."
+description: "The Arm Drag Escape from Front Headlock grips their choking arm with both hands. Drag it across as your head circles free, then frame with your legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Arm Drag Escape from front headlock in BJJ. Use arm drag mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag Escape",
-  "description": "Learn Arm Drag Escape from front headlock in BJJ. Use arm drag mechanics to clear head control and recover open guard. Complete attacker and defender guide.",
+  "description": "The Arm Drag Escape from Front Headlock grips their choking arm with both hands. Drag it across as your head circles free, then frame with your legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

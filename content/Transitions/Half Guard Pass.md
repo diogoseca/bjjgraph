@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Pass | BJJ Technique | BJJ Graph"
-description: "Master the Half Guard Pass in BJJ. Systematic approach to passing from Half Guard Top to Side Control with pressure, underhook control, and leg extraction."
+description: "The Half Guard Pass takes you from Half Guard to Side Control. Win the upper body and the underhook first, then work your trapped leg free of their legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Half Guard Pass in BJJ. Systematic approach to passing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Pass",
-  "description": "Master the Half Guard Pass in BJJ. Systematic approach to passing from Half Guard Top to Side Control with pressure, underhook control, and leg extraction.",
+  "description": "The Half Guard Pass takes you from Half Guard to Side Control. Win the upper body and the underhook first, then work your trapped leg free of their legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

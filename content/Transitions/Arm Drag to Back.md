@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag to Back | BJJ Technique | BJJ Graph"
-description: "Master the Arm Drag to Back technique in BJJ. Complete guide covering setup, execution, and back take from butterfly guard with expert-level detail."
+description: "From Butterfly Guard, the Arm Drag to Back holds their wrist and tricep. The pull takes away their post and lets you rotate round behind them for the hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Drag to Back technique in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag to Back",
-  "description": "Master the Arm Drag to Back technique in BJJ. Complete guide covering setup, execution, and back take from butterfly guard with expert-level detail.",
+  "description": "From Butterfly Guard, the Arm Drag to Back holds their wrist and tricep. The pull takes away their post and lets you rotate round behind them for the hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

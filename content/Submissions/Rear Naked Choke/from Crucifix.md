@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Crucifix position in BJJ. High-percentage blood choke finish with bilateral arm control, setup mechanics, and defense."
+description: "The Rear Naked Choke from Crucifix holds the near arm with your legs and the far arm by hand. Releasing that hand to reach the neck is the key moment."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Crucifix position in BJJ. High-pe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Crucifix",
-  "description": "Master the Rear Naked Choke from Crucifix position in BJJ. High-percentage blood choke finish with bilateral arm control, setup mechanics, and defense.",
+  "description": "The Rear Naked Choke from Crucifix holds the near arm with your legs and the far arm by hand. Releasing that hand to reach the neck is the key moment.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

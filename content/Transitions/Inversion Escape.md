@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape | BJJ Technique | BJJ Graph"
-description: "Master Inversion Escape from Honey Hole in BJJ. Step-by-step technique for escaping leg entanglements using explosive rotational movement and hip mechanics."
+description: "The Inversion Escape answers the Honey Hole early. Post your free foot, drive off it and roll over your shoulder to draw your heel out before they grip it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inversion Escape from Honey Hole in BJJ. Step-by-step techn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape",
-  "description": "Master Inversion Escape from Honey Hole in BJJ. Step-by-step technique for escaping leg entanglements using explosive rotational movement and hip mechanics.",
+  "description": "The Inversion Escape answers the Honey Hole early. Post your free foot, drive off it and roll over your shoulder to draw your heel out before they grip it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

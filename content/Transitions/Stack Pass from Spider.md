@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Spider | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass from Spider Guard in BJJ. Learn timing, stacking mechanics, defensive counters, and execution details for effective guard passing."
+description: "The Stack Pass from Spider Guard strikes when they lift their hips to attack. You strip the grips, drive under, fold them onto their neck and go around."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass from Spider Guard in BJJ. Learn timing, stac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Spider",
-  "description": "Master the Stack Pass from Spider Guard in BJJ. Learn timing, stacking mechanics, defensive counters, and execution details for effective guard passing.",
+  "description": "The Stack Pass from Spider Guard strikes when they lift their hips to attack. You strip the grips, drive under, fold them onto their neck and go around.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

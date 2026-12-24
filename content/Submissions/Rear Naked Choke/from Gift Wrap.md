@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Gift Wrap | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Gift Wrap in BJJ. Learn how the arm trap eliminates neck defense, creating a high-percentage blood choke finish."
+description: "The Rear Naked Choke from Gift Wrap leaves them with a single hand to guard the neck. Clear the chin with your free arm before you let go of the trapped one."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Gift Wrap in BJJ. Learn how the a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Gift Wrap",
-  "description": "Master the Rear Naked Choke from Gift Wrap in BJJ. Learn how the arm trap eliminates neck defense, creating a high-percentage blood choke finish.",
+  "description": "The Rear Naked Choke from Gift Wrap leaves them with a single hand to guard the neck. Clear the chin with your free arm before you let go of the trapped one.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

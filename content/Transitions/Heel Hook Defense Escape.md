@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook Defense Escape | BJJ Technique | BJJ Graph"
-description: "Master the heel hook defense escape from Honey Hole in BJJ. Complete guide covering grip fighting, rotational escape mechanics, and survival protocols."
+description: "The Heel Hook Defense Escape hides your heel first. Fight their grip, post your free foot on their hip and roll with the direction of the twist to get out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook defense escape from Honey Hole in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook Defense Escape",
-  "description": "Master the heel hook defense escape from Honey Hole in BJJ. Complete guide covering grip fighting, rotational escape mechanics, and survival protocols.",
+  "description": "The Heel Hook Defense Escape hides your heel first. Fight their grip, post your free foot on their hip and roll with the direction of the twist to get out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

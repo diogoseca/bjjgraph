@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Defense Arm Extraction | BJJ Technique | BJJ Graph"
-description: "Master the Kimura Defense Arm Extraction in BJJ. Step-by-step guide to freeing your trapped arm from the Kimura grip and returning to half guard safely."
+description: "Kimura Defense Arm Extraction straightens your caught arm toward the mat while your chest stays heavy and your hips walk back, ending in Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura Defense Arm Extraction in BJJ. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Defense Arm Extraction",
-  "description": "Master the Kimura Defense Arm Extraction in BJJ. Step-by-step guide to freeing your trapped arm from the Kimura grip and returning to half guard safely.",
+  "description": "Kimura Defense Arm Extraction straightens your caught arm toward the mat while your chest stays heavy and your hips walk back, ending in Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

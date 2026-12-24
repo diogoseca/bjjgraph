@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke Side from Side Control | BJJ Submission | BJJ Graph"
-description: "Master Triangle Choke Side from top position in BJJ. Complete safety guide covering setup from side control, execution mechanics, and defense patterns."
+description: "The Triangle Choke Side from Side Control traps their near arm across the neck. Swing your leg over the head and lock a figure-four at a right angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Choke Side from top position in BJJ. Complete safe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke Side from Side Control",
-  "description": "Master Triangle Choke Side from top position in BJJ. Complete safety guide covering setup from side control, execution mechanics, and defense patterns.",
+  "description": "The Triangle Choke Side from Side Control traps their near arm across the neck. Swing your leg over the head and lock a figure-four at a right angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

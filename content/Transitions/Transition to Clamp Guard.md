@@ -4,7 +4,7 @@
 
 ---
 title: "Transition to Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Learn the Transition to Clamp Guard in BJJ. Complete guide to establishing shin-on-bicep arm isolation from open guard for armbars, triangles, and sweeps."
+description: "Transition to Clamp Guard catches a reaching arm. Grip the wrist, hip escape, lay your shin across their bicep and close the clamp with your far leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Transition to Clamp Guard in BJJ. Complete guide to esta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Transition to Clamp Guard",
-  "description": "Learn the Transition to Clamp Guard in BJJ. Complete guide to establishing shin-on-bicep arm isolation from open guard for armbars, triangles, and sweeps.",
+  "description": "Transition to Clamp Guard catches a reaching arm. Grip the wrist, hip escape, lay your shin across their bicep and close the clamp with your far leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kimura | BJJ Technique | BJJ Graph"
-description: "Master the Rolling Kimura from Kimura Trap bottom in BJJ. Use the figure-four grip to roll through, threatening the shoulder lock while sweeping up to back control."
+description: "The Rolling Kimura uses your figure-four grip on their arm to roll them from Kimura Trap, threatening the shoulder while you come up to the back or top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Kimura from Kimura Trap bottom in BJJ. Use the 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kimura",
-  "description": "Master the Rolling Kimura from Kimura Trap bottom in BJJ. Use the figure-four grip to roll through, threatening the shoulder lock while sweeping up to back control.",
+  "description": "The Rolling Kimura uses your figure-four grip on their arm to roll them from Kimura Trap, threatening the shoulder while you come up to the back or top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

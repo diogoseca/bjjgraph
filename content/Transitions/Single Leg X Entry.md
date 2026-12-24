@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Entry | BJJ Technique | BJJ Graph"
-description: "Master Single Leg X Entry in BJJ. Step-by-step execution from seated guard to Single Leg X-Guard with sweeps and leg lock entries. Complete technical guide."
+description: "A Single Leg X Entry catches their standing leg from Seated Guard. You grip the ankle, hook behind the knee and frame on the hip as you lift yours."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Single Leg X Entry in BJJ. Step-by-step execution from seat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Entry",
-  "description": "Master Single Leg X Entry in BJJ. Step-by-step execution from seated guard to Single Leg X-Guard with sweeps and leg lock entries. Complete technical guide.",
+  "description": "A Single Leg X Entry catches their standing leg from Seated Guard. You grip the ankle, hook behind the knee and frame on the hip as you lift yours.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

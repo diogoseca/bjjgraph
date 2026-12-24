@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap to Technical Mount | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap to Technical Mount transition in BJJ. Step-by-step guide covering rotation timing, knee clearance, and mount consolidation with arm trap."
+description: "Gift Wrap to Technical Mount rides their turn toward you: drop the far hook, clear their hips and post that leg over, never freeing the trapped arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap to Technical Mount transition in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap to Technical Mount",
-  "description": "Master Gift Wrap to Technical Mount transition in BJJ. Step-by-step guide covering rotation timing, knee clearance, and mount consolidation with arm trap.",
+  "description": "Gift Wrap to Technical Mount rides their turn toward you: drop the far hook, clear their hips and post that leg over, never freeing the trapped arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

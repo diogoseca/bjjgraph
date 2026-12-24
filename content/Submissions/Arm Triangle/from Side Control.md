@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Arm Triangle from Side Control in BJJ. Complete finishing mechanics, defensive counters, and progressive training drills for this high-percentage blood choke."
+description: "From Side Control, the Arm Triangle uses your crossface to get their near arm across the neck. Thread behind the head and walk your hips to a right angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Triangle from Side Control in BJJ. Complete finishi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Side Control",
-  "description": "Master the Arm Triangle from Side Control in BJJ. Complete finishing mechanics, defensive counters, and progressive training drills for this high-percentage blood choke.",
+  "description": "From Side Control, the Arm Triangle uses your crossface to get their near arm across the neck. Thread behind the head and walk your hips to a right angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

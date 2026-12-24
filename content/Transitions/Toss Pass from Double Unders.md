@@ -4,7 +4,7 @@
 
 ---
 title: "Toss Pass from Double Unders | BJJ Technique | BJJ Graph"
-description: "Master the Toss Pass from Double Unders in BJJ. Explosive guard pass redirecting opponent's legs laterally to establish dominant side control position."
+description: "Faster than a stack, the Toss Pass from Double Unders presses into their thighs, then turns your hips to throw both legs aside and drops you into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toss Pass from Double Unders in BJJ. Explosive guard pa
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toss Pass from Double Unders",
-  "description": "Master the Toss Pass from Double Unders in BJJ. Explosive guard pass redirecting opponent\u0027s legs laterally to establish dominant side control position.",
+  "description": "Faster than a stack, the Toss Pass from Double Unders presses into their thighs, then turns your hips to throw both legs aside and drops you into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

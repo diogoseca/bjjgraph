@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pull from Clinch | BJJ Technique | BJJ Graph"
-description: "Master the guard pull from clinch in BJJ. Complete guide covering grip setup, hip mechanics, timing cues, and establishing closed guard from clinch exchanges."
+description: "With the Guard Pull from Clinch, you grip collar and sleeve, step outside their lead foot, sit to your hip and close both legs around them at once."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the guard pull from clinch in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pull from Clinch",
-  "description": "Master the guard pull from clinch in BJJ. Complete guide covering grip setup, hip mechanics, timing cues, and establishing closed guard from clinch exchanges.",
+  "description": "With the Guard Pull from Clinch, you grip collar and sleeve, step outside their lead foot, sit to your hip and close both legs around them at once.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

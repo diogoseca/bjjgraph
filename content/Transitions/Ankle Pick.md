@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Pick | BJJ Technique | BJJ Graph"
-description: "Learn the Ankle Pick takedown in BJJ. Step-by-step execution from standing position to top control with setup, grip details, and defensive strategies."
+description: "The Ankle Pick takes a standing opponent down. A collar tie draws their head forward, you drop, cup the lead heel and pull it while pushing them back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Ankle Pick takedown in BJJ. Step-by-step execution from 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Pick",
-  "description": "Learn the Ankle Pick takedown in BJJ. Step-by-step execution from standing position to top control with setup, grip details, and defensive strategies.",
+  "description": "The Ankle Pick takes a standing opponent down. A collar tie draws their head forward, you drop, cup the lead heel and pull it while pushing them back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

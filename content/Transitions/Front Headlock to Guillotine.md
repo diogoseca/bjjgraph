@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Guillotine | BJJ Technique | BJJ Graph"
-description: "Master the Front Headlock to Guillotine transition in BJJ. Complete technical breakdown with step-by-step execution, timing cues, and finishing mechanics."
+description: "Front Headlock to Guillotine waits for them to move, then slides your choking arm under the chin and clasps it with your other hand from below."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Front Headlock to Guillotine transition in BJJ. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Guillotine",
-  "description": "Master the Front Headlock to Guillotine transition in BJJ. Complete technical breakdown with step-by-step execution, timing cues, and finishing mechanics.",
+  "description": "Front Headlock to Guillotine waits for them to move, then slides your choking arm under the chin and clasps it with your other hand from below.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

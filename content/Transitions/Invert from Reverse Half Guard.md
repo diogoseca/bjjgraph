@@ -4,7 +4,7 @@
 
 ---
 title: "Invert from Reverse Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the inversion escape from reverse half guard bottom. Complete guide covering granby roll mechanics, timing, guard recovery, and defensive awareness."
+description: "Invert from Reverse Half Guard granby rolls you away from the passer. Frame on their hip, free the hook, go over your near shoulder and face them again."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the inversion escape from reverse half guard bottom. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invert from Reverse Half Guard",
-  "description": "Master the inversion escape from reverse half guard bottom. Complete guide covering granby roll mechanics, timing, guard recovery, and defensive awareness.",
+  "description": "Invert from Reverse Half Guard granby rolls you away from the passer. Frame on their hip, free the hook, go over your near shoulder and face them again.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

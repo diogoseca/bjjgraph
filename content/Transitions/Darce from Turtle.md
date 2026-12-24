@@ -4,7 +4,7 @@
 
 ---
 title: "Darce from Turtle | BJJ Technique | BJJ Graph"
-description: "Learn Darce from Turtle in BJJ. Step-by-step execution from Turtle Top to Darce Control. Master front headlock threading, grip locks, and finishing mechanics."
+description: "Darce from Turtle threads one arm under their near armpit and across the neck, traps the far arm and locks a figure-four to reach Darce Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Darce from Turtle in BJJ. Step-by-step execution from Turtle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce from Turtle",
-  "description": "Learn Darce from Turtle in BJJ. Step-by-step execution from Turtle Top to Darce Control. Master front headlock threading, grip locks, and finishing mechanics.",
+  "description": "Darce from Turtle threads one arm under their near armpit and across the neck, traps the far arm and locks a figure-four to reach Darce Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Up from Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Learn how to stand up from Ashi Garami in BJJ. Complete guide to disengaging leg entanglements, recovering standing position, and strategic repositioning."
+description: "Standing Up from Ashi Garami releases your lesser hooks, frames on the mat or body, drives your hips up and back and steps out of the leg exchange."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn how to stand up from Ashi Garami in BJJ. Complete guide to d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Up from Ashi Garami",
-  "description": "Learn how to stand up from Ashi Garami in BJJ. Complete guide to disengaging leg entanglements, recovering standing position, and strategic repositioning.",
+  "description": "Standing Up from Ashi Garami releases your lesser hooks, frames on the mat or body, drives your hips up and back and steps out of the leg exchange.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

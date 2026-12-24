@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Top | BJJ Submission | BJJ Graph"
-description: "Master the Kneebar from Top positions in BJJ. Complete safety guide with setup, execution, and control mechanics for attacking the knee joint from dominant positions."
+description: "The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and pry open the bent knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar from Top positions in BJJ. Complete safety guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Top",
-  "description": "Master the Kneebar from Top positions in BJJ. Complete safety guide with setup, execution, and control mechanics for attacking the knee joint from dominant positions.",
+  "description": "The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and pry open the bent knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

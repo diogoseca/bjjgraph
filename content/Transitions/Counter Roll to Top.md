@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Roll to Top | BJJ Technique | BJJ Graph"
-description: "Master Counter Roll to Top reversal from Gift Wrap Bottom in BJJ. Complete guide to timing, bridge mechanics, and position reversal from back control."
+description: "The Counter Roll to Top grips the arm wrapping you in Gift Wrap and bridges toward your trapped side, taking their weight over and putting you on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Counter Roll to Top reversal from Gift Wrap Bottom in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Roll to Top",
-  "description": "Master Counter Roll to Top reversal from Gift Wrap Bottom in BJJ. Complete guide to timing, bridge mechanics, and position reversal from back control.",
+  "description": "The Counter Roll to Top grips the arm wrapping you in Gift Wrap and bridges toward your trapped side, taking their weight over and putting you on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep from Pocket Half | BJJ Technique | BJJ Graph"
-description: "Master the Underhook Sweep from Pocket Half Guard. Step-by-step guide covering deep underhook mechanics, timing windows, and counter defense for BJJ practitioners."
+description: "From Pocket Half, this Underhook Sweep comes up in stages: onto your elbow, then your hand, then your knees, driving through them as they push in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Underhook Sweep from Pocket Half Guard. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep from Pocket Half",
-  "description": "Master the Underhook Sweep from Pocket Half Guard. Step-by-step guide covering deep underhook mechanics, timing windows, and counter defense for BJJ practitioners.",
+  "description": "From Pocket Half, this Underhook Sweep comes up in stages: onto your elbow, then your hand, then your knees, driving through them as they push in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

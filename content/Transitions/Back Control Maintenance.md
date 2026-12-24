@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Back Control Maintenance in BJJ. Systematic approach to preserving dominant back position through hook control, grip adjustments, and threat cycling."
+description: "Back Control Maintenance is the work of staying on their back. Keep your hooks and chest close, switch grips and keep threatening chokes as they try to leave."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Back Control Maintenance in BJJ. Systematic approach to pre
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control Maintenance",
-  "description": "Master Back Control Maintenance in BJJ. Systematic approach to preserving dominant back position through hook control, grip adjustments, and threat cycling.",
+  "description": "Back Control Maintenance is the work of staying on their back. Keep your hooks and chest close, switch grips and keep threatening chokes as they try to leave.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

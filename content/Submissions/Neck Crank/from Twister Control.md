@@ -4,7 +4,7 @@
 
 ---
 title: "Neck Crank from Twister Control | BJJ Submission | BJJ Graph"
-description: "Master the neck crank from Twister Control in BJJ. Learn cervical spine attack mechanics, safe application protocols, and progressive training methods."
+description: "The Neck Crank from Twister Control attacks a spine already twisted by your leg hold. Stay chest to back, clear their hands, take the head and pull slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the neck crank from Twister Control in BJJ. Learn cervical 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Neck Crank from Twister Control",
-  "description": "Master the neck crank from Twister Control in BJJ. Learn cervical spine attack mechanics, safe application protocols, and progressive training methods.",
+  "description": "The Neck Crank from Twister Control attacks a spine already twisted by your leg hold. Stay chest to back, clear their hands, take the head and pull slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

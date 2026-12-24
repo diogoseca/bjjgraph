@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Sweep from Outside Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Counter Sweep from Outside Ashi-Garami in BJJ. Complete guide covering sweep mechanics, timing, setups, and transitions to dominant side control."
+description: "A Counter Sweep from Outside Ashi punishes the top player for leaving. As they stand or drive to free a leg, your entangled legs tip them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Counter Sweep from Outside Ashi-Garami in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Sweep from Outside Ashi",
-  "description": "Master the Counter Sweep from Outside Ashi-Garami in BJJ. Complete guide covering sweep mechanics, timing, setups, and transitions to dominant side control.",
+  "description": "A Counter Sweep from Outside Ashi punishes the top player for leaving. As they stand or drive to free a leg, your entangled legs tip them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

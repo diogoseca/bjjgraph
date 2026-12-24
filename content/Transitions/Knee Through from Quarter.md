@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Through from Quarter | BJJ Technique | BJJ Graph"
-description: "Master Knee Through from Quarter Guard in BJJ. Complete guide to driving your knee past remaining leg control to achieve full mount from quarter guard top."
+description: "Knee Through from Quarter takes you from Quarter Guard to Mount. Hold the crossface, post your far hand and drive your knee straight past their leg control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Knee Through from Quarter Guard in BJJ. Complete guide to d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Through from Quarter",
-  "description": "Master Knee Through from Quarter Guard in BJJ. Complete guide to driving your knee past remaining leg control to achieve full mount from quarter guard top.",
+  "description": "Knee Through from Quarter takes you from Quarter Guard to Mount. Hold the crossface, post your far hand and drive your knee straight past their leg control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

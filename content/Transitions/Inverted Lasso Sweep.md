@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Lasso Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Inverted Lasso Sweep in BJJ. Complete guide to sweep mechanics, overhead entries, berimbolo chains, and counter-defense from inverted lasso guard."
+description: "With the Inverted Lasso Sweep you roll onto your shoulders and use the leg threaded through their arm to tip them forward, steering with the free leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inverted Lasso Sweep in BJJ. Complete guide to sweep me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Lasso Sweep",
-  "description": "Master the Inverted Lasso Sweep in BJJ. Complete guide to sweep mechanics, overhead entries, berimbolo chains, and counter-defense from inverted lasso guard.",
+  "description": "With the Inverted Lasso Sweep you roll onto your shoulders and use the leg threaded through their arm to tip them forward, steering with the free leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

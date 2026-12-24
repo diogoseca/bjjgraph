@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Underhook Sweep from Butterfly Guard in BJJ. Complete breakdown of setup, hook-elevation mechanics, counters, and defenses to come up on top."
+description: "The Underhook Sweep loads them onto your Butterfly Guard hook. Fall to your shoulder as that hook lifts, pull their far arm across and come up on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Underhook Sweep from Butterfly Guard in BJJ. Complete b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep",
-  "description": "Master the Underhook Sweep from Butterfly Guard in BJJ. Complete breakdown of setup, hook-elevation mechanics, counters, and defenses to come up on top.",
+  "description": "The Underhook Sweep loads them onto your Butterfly Guard hook. Fall to your shoulder as that hook lifts, pull their far arm across and come up on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "High Elbow Guillotine from Guillotine Control | BJJ Submission | BJJ Graph"
-description: "Master the High Elbow Guillotine from Guillotine Control. Complete guide covering ceiling-elbow mechanics, carotid compression, and proven defensive counters."
+description: "The High Elbow Guillotine from Guillotine Control sends your choking elbow toward the ceiling, getting past a tucked chin. Anchor them with your guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Elbow Guillotine from Guillotine Control. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Elbow Guillotine from Guillotine Control",
-  "description": "Master the High Elbow Guillotine from Guillotine Control. Complete guide covering ceiling-elbow mechanics, carotid compression, and proven defensive counters.",
+  "description": "The High Elbow Guillotine from Guillotine Control sends your choking elbow toward the ceiling, getting past a tucked chin. Anchor them with your guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

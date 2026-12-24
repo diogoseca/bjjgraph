@@ -4,7 +4,7 @@
 
 ---
 title: "Level Change Takedown | BJJ Technique | BJJ Graph"
-description: "Master the level change takedown in BJJ. Complete guide to penetration steps, finishing mechanics, counters, and chain wrestling from standing position."
+description: "The Level Change Takedown starts standing. You bend your knees to get your hips below theirs, step in, take their legs and drive through to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the level change takedown in BJJ. Complete guide to penetra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Level Change Takedown",
-  "description": "Master the level change takedown in BJJ. Complete guide to penetration steps, finishing mechanics, counters, and chain wrestling from standing position.",
+  "description": "The Level Change Takedown starts standing. You bend your knees to get your hips below theirs, step in, take their legs and drive through to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

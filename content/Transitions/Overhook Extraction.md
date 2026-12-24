@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Extraction | BJJ Technique | BJJ Graph"
-description: "Master Overhook Extraction from New York Top. Step-by-step arm extraction against rubber guard control with corkscrew mechanics and guard passing chains."
+description: "Overhook Extraction gets your arm out of the New York overhook. Set a wide base, point your elbow at your own hip and corkscrew it free, never straight back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Overhook Extraction from New York Top. Step-by-step arm ext
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Extraction",
-  "description": "Master Overhook Extraction from New York Top. Step-by-step arm extraction against rubber guard control with corkscrew mechanics and guard passing chains.",
+  "description": "Overhook Extraction gets your arm out of the New York overhook. Set a wide base, point your elbow at your own hip and corkscrew it free, never straight back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

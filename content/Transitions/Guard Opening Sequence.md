@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Opening Sequence | BJJ Technique | BJJ Graph"
-description: "Master guard opening in BJJ. Systematic approaches to opening closed guard using posture, grips, and leverage for high-percentage passing entries. Essential fundamental."
+description: "The Guard Opening Sequence sets your posture, strips their grips and takes your own, then builds distance until their ankles unlock and you can pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard opening in BJJ. Systematic approaches to opening clos
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Opening Sequence",
-  "description": "Master guard opening in BJJ. Systematic approaches to opening closed guard using posture, grips, and leverage for high-percentage passing entries. Essential fundamental.",
+  "description": "The Guard Opening Sequence sets your posture, strips their grips and takes your own, then builds distance until their ankles unlock and you can pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

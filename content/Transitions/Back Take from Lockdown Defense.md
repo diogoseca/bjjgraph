@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Lockdown Defense | BJJ Technique | BJJ Graph"
-description: "Master Back Take from Lockdown Defense in BJJ. Counter the Electric Chair with backstep technique to establish dominant back control position."
+description: "The Back Take from Lockdown Defense is for when you are on top, caught in the Electric Chair. As their hips extend, backstep your leg free and circle behind."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Back Take from Lockdown Defense in BJJ. Counter the Electri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Lockdown Defense",
-  "description": "Master Back Take from Lockdown Defense in BJJ. Counter the Electric Chair with backstep technique to establish dominant back control position.",
+  "description": "The Back Take from Lockdown Defense is for when you are on top, caught in the Electric Chair. As their hips extend, backstep your leg free and circle behind.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Meathook | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass from Meathook in BJJ. Complete guide to escaping Rubber Guard control through stacking pressure, arm extraction, and passing."
+description: "The Stack Pass from Meathook tucks your chin and drives your shoulder forward, folding their hips so the shin hook weakens and your trapped arm comes out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass from Meathook in BJJ. Complete guide to esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Meathook",
-  "description": "Master the Stack Pass from Meathook in BJJ. Complete guide to escaping Rubber Guard control through stacking pressure, arm extraction, and passing.",
+  "description": "The Stack Pass from Meathook tucks your chin and drives your shoulder forward, folding their hips so the shin hook weakens and your trapped arm comes out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the Ten Finger Guillotine from Front Headlock position. Complete guide to grip mechanics, finishing sequences, counters, and defensive escapes."
+description: "The Ten Finger Guillotine from Front Headlock needs the choking arm set deep first. Your other hand reaches under to meet it, with elbows tight to your ribs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ten Finger Guillotine from Front Headlock position. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine from Front Headlock",
-  "description": "Master the Ten Finger Guillotine from Front Headlock position. Complete guide to grip mechanics, finishing sequences, counters, and defensive escapes.",
+  "description": "The Ten Finger Guillotine from Front Headlock needs the choking arm set deep first. Your other hand reaches under to meet it, with elbows tight to your ribs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

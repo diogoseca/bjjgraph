@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar on Free Arm | BJJ Technique | BJJ Graph"
-description: "Master the Armbar on Free Arm from Gift Wrap in BJJ. Detailed execution targeting opponent's defensive arm with systematic setup and finish."
+description: "The Armbar on Free Arm comes from Gift Wrap, where one arm is already tied. When the other reaches to guard the neck, hold it and swing a leg over the face."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar on Free Arm from Gift Wrap in BJJ. Detailed exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar on Free Arm",
-  "description": "Master the Armbar on Free Arm from Gift Wrap in BJJ. Detailed execution targeting opponent\u0027s defensive arm with systematic setup and finish.",
+  "description": "The Armbar on Free Arm comes from Gift Wrap, where one arm is already tied. When the other reaches to guard the neck, hold it and swing a leg over the face.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

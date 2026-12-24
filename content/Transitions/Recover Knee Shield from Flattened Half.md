@@ -4,7 +4,7 @@
 
 ---
 title: "Recover Knee Shield from Flattened Half | BJJ Technique | BJJ Graph"
-description: "Master recovering knee shield from flattened half guard in BJJ. Complete guide to frame recovery, hip escape sequences, and shield reinsertion for escaping pressure."
+description: "Recover Knee Shield from Flattened Half starts with calm breathing and a fight for the underhook. Shrimp in small steps and bring your shin across their hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master recovering knee shield from flattened half guard in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Recover Knee Shield from Flattened Half",
-  "description": "Master recovering knee shield from flattened half guard in BJJ. Complete guide to frame recovery, hip escape sequences, and shield reinsertion for escaping pressure.",
+  "description": "Recover Knee Shield from Flattened Half starts with calm breathing and a fight for the underhook. Shrimp in small steps and bring your shin across their hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

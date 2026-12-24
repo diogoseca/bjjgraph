@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Leg Weave Pass | BJJ Technique | BJJ Graph"
-description: "Complete Leg Weave Pass clears the remaining foot or half-guard hook after the passer's arm folds the knees together. Secure chest control before settling."
+description: "The Complete Leg Weave Pass threads your arm between their legs to bring the knees together, then clears the last foot or hook before Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Complete Leg Weave Pass clears the remaining foot or half-guard ho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Leg Weave Pass",
-  "description": "Complete Leg Weave Pass clears the remaining foot or half-guard hook after the passer\u0027s arm folds the knees together. Secure chest control before settling.",
+  "description": "The Complete Leg Weave Pass threads your arm between their legs to bring the knees together, then clears the last foot or hook before Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

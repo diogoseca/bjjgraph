@@ -4,7 +4,7 @@
 
 ---
 title: "Tarikoplata | BJJ Submission Family | BJJ Graph"
-description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submission combining omoplata mechanics with wrist control for devastating compound shoulder attacks."
+description: "The Tarikoplata is a shoulder lock from guard that grows out of the Omoplata. Wrist control adds a second lever and answers the posture and roll escapes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submis
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Tarikoplata",
-  "description": "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submission combining omoplata mechanics with wrist control for devastating compound shoulder attacks.",
+  "description": "The Tarikoplata is a shoulder lock from guard that grows out of the Omoplata. Wrist control adds a second lever and answers the posture and roll escapes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

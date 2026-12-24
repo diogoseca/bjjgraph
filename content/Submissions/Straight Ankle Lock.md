@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock | BJJ Submission Family | BJJ Graph"
-description: "Master the Straight Ankle Lock in BJJ. Complete guide with safety protocols, setup from Ashi Garami, finishing mechanics, and defensive strategies for all levels."
+description: "The Straight Ankle Lock pins their foot against your chest while your hips bridge forward. You control the leg in Ashi Garami and attack the ankle joint."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Straight Ankle Lock in BJJ. Complete guide with safety 
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Straight Ankle Lock",
-  "description": "Master the Straight Ankle Lock in BJJ. Complete guide with safety protocols, setup from Ashi Garami, finishing mechanics, and defensive strategies for all levels.",
+  "description": "The Straight Ankle Lock pins their foot against your chest while your hips bridge forward. You control the leg in Ashi Garami and attack the ankle joint.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

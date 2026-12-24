@@ -4,7 +4,7 @@
 
 ---
 title: "Roll from Vaporizer | BJJ Technique | BJJ Graph"
-description: "Master the Roll from Vaporizer transition in BJJ. Complete guide to this lockdown-to-turtle technique with steps, timing, counters, and offensive chain attacks."
+description: "The Roll from Vaporizer lets go of the lockdown to roll underneath them into Turtle. Keep your underhook, drive your hips forward and attack again as you land."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll from Vaporizer transition in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll from Vaporizer",
-  "description": "Master the Roll from Vaporizer transition in BJJ. Complete guide to this lockdown-to-turtle technique with steps, timing, counters, and offensive chain attacks.",
+  "description": "The Roll from Vaporizer lets go of the lockdown to roll underneath them into Turtle. Keep your underhook, drive your hips forward and attack again as you land.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

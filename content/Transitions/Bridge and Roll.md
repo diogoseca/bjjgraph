@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge and Roll | BJJ Technique | BJJ Graph"
-description: "Master the Bridge and Roll escape from Mount in BJJ. Complete breakdown of hip elevation, trapping mechanics, and 45-degree bridging angle for reliable mount reversals."
+description: "The Bridge and Roll, or Upa, traps their arm and foot on one side, then bridges over that shoulder. They roll and you come up on top inside their guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bridge and Roll escape from Mount in BJJ. Complete brea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge and Roll",
-  "description": "Master the Bridge and Roll escape from Mount in BJJ. Complete breakdown of hip elevation, trapping mechanics, and 45-degree bridging angle for reliable mount reversals.",
+  "description": "The Bridge and Roll, or Upa, traps their arm and foot on one side, then bridges over that shoulder. They roll and you come up on top inside their guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface to Combat Base | BJJ Technique | BJJ Graph"
-description: "Learn Crossface to Combat Base in BJJ. Transition from half guard top using crossface pressure to establish combat base for systematic passing."
+description: "Crossface to Combat Base flattens them in Half Guard, draws your leg out and plants that foot, giving you a stable stance to choose your next pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Crossface to Combat Base in BJJ. Transition from half guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface to Combat Base",
-  "description": "Learn Crossface to Combat Base in BJJ. Transition from half guard top using crossface pressure to establish combat base for systematic passing.",
+  "description": "Crossface to Combat Base flattens them in Half Guard, draws your leg out and plants that foot, giving you a stable stance to choose your next pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

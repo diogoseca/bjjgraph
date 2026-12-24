@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Truck Entry | BJJ Technique | BJJ Graph"
-description: "Learn the Turtle to Truck Entry in BJJ. Step-by-step hook insertion from Turtle to Truck position with complete attacker and defender perspectives."
+description: "The Turtle to Truck Entry is the hook stage of the Truck: reach for their far leg while threading your near leg behind the thigh, then start the triangle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Turtle to Truck Entry in BJJ. Step-by-step hook insertio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Truck Entry",
-  "description": "Learn the Turtle to Truck Entry in BJJ. Step-by-step hook insertion from Turtle to Truck position with complete attacker and defender perspectives.",
+  "description": "The Turtle to Truck Entry is the hook stage of the Truck: reach for their far leg while threading your near leg behind the thigh, then start the triangle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

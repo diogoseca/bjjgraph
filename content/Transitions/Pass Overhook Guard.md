@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Overhook Guard | BJJ Technique | BJJ Graph"
-description: "Master passing Overhook Guard in BJJ. Complete technical guide covering grip stripping, shoulder pressure mechanics, and systematic passing to side control."
+description: "Passing Overhook Guard means dealing with the overhook first: strip it or drive your shoulder through it, then clear the legs and settle into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing Overhook Guard in BJJ. Complete technical guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Overhook Guard",
-  "description": "Master passing Overhook Guard in BJJ. Complete technical guide covering grip stripping, shoulder pressure mechanics, and systematic passing to side control.",
+  "description": "Passing Overhook Guard means dealing with the overhook first: strip it or drive your shoulder through it, then clear the legs and settle into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

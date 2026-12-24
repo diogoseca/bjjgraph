@@ -4,7 +4,7 @@
 
 ---
 title: "SLX to Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Master SLX to Ashi Garami in BJJ. Complete guide to transitioning from Single Leg X-Guard to Inside Ashi-Garami for systematic leg lock attack entries."
+description: "SLX to Ashi Garami leaves Single Leg X for a leg lock position. You take their heel, release your hip hook, fall to your side and lay a leg across their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master SLX to Ashi Garami in BJJ. Complete guide to transitioning 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "SLX to Ashi Garami",
-  "description": "Master SLX to Ashi Garami in BJJ. Complete guide to transitioning from Single Leg X-Guard to Inside Ashi-Garami for systematic leg lock attack entries.",
+  "description": "SLX to Ashi Garami leaves Single Leg X for a leg lock position. You take their heel, release your hip hook, fall to your side and lay a leg across their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

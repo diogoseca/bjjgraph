@@ -4,7 +4,7 @@
 
 ---
 title: "KOB to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Knee on Belly to Mount transition in BJJ. Learn weight transfer mechanics, grip control, and timing to advance to the highest-scoring position."
+description: "KOB to Mount goes from Knee on Belly to full Mount. Keep the driving knee heavy, hold the collar and far hip, step your posted leg over them and settle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee on Belly to Mount transition in BJJ. Learn weight 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "KOB to Mount",
-  "description": "Master the Knee on Belly to Mount transition in BJJ. Learn weight transfer mechanics, grip control, and timing to advance to the highest-scoring position.",
+  "description": "KOB to Mount goes from Knee on Belly to full Mount. Keep the driving knee heavy, hold the collar and far hip, step your posted leg over them and settle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

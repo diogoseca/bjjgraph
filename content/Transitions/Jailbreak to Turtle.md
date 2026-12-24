@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak to Turtle | BJJ Technique | BJJ Graph"
-description: "Master the Jailbreak to Turtle escape in BJJ. Step-by-step inversion mechanics from half guard bottom to turtle with counters and chain options."
+description: "Jailbreak to Turtle rolls out of a tight half guard. Take a deep underhook, tuck your chin, push off your free leg and granby over onto your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Jailbreak to Turtle escape in BJJ. Step-by-step inversi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak to Turtle",
-  "description": "Master the Jailbreak to Turtle escape in BJJ. Step-by-step inversion mechanics from half guard bottom to turtle with counters and chain options.",
+  "description": "Jailbreak to Turtle rolls out of a tight half guard. Take a deep underhook, tuck your chin, push off your free leg and granby over onto your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Shoulder of Justice | BJJ Technique | BJJ Graph"
-description: "Master the transition from Side Control to Shoulder of Justice in BJJ. Step-by-step guide to establishing devastating jaw pressure for submissions and control."
+description: "Side Control to Shoulder of Justice walks your chest forward and angles your shoulder blade into their jaw, while your hips stay tight to block shrimps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition from Side Control to Shoulder of Justice in 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Shoulder of Justice",
-  "description": "Master the transition from Side Control to Shoulder of Justice in BJJ. Step-by-step guide to establishing devastating jaw pressure for submissions and control.",
+  "description": "Side Control to Shoulder of Justice walks your chest forward and angles your shoulder blade into their jaw, while your hips stay tight to block shrimps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

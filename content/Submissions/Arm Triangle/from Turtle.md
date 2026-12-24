@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Turtle | BJJ Submission | BJJ Graph"
-description: "Master the arm triangle choke from turtle position in BJJ. Learn setup mechanics, grip transitions, and finishing details for this blood choke attack."
+description: "The Arm Triangle from Turtle reaches under their chin and drives the near arm into the neck. Lock the figure four, then take them off their turtle base."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm triangle choke from turtle position in BJJ. Learn s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Turtle",
-  "description": "Master the arm triangle choke from turtle position in BJJ. Learn setup mechanics, grip transitions, and finishing details for this blood choke attack.",
+  "description": "The Arm Triangle from Turtle reaches under their chin and drives the near arm into the neck. Lock the figure four, then take them off their turtle base.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

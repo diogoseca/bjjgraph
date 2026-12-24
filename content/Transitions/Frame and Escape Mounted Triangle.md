@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Escape Mounted Triangle | BJJ Technique | BJJ Graph"
-description: "Master the frame and escape from mounted triangle in BJJ. Essential defensive technique combining framing, bridging, and hip movement to recover half guard."
+description: "You escape a Mounted Triangle by framing on their hip and thigh and shrimping toward your trapped arm, which opens the triangle so you can recover a guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the frame and escape from mounted triangle in BJJ. Essentia
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Escape Mounted Triangle",
-  "description": "Master the frame and escape from mounted triangle in BJJ. Essential defensive technique combining framing, bridging, and hip movement to recover half guard.",
+  "description": "You escape a Mounted Triangle by framing on their hip and thigh and shrimping toward your trapped arm, which opens the triangle so you can recover a guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

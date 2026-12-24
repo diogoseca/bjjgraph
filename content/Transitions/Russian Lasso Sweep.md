@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Lasso Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Russian Lasso Sweep from lasso guard in BJJ. Step-by-step execution guide covering grips, hip mechanics, and sweep timing for side control."
+description: "The Russian Lasso Sweep turns your lasso leg into a fulcrum. Collar and sleeve grips pull while your other leg pushes their hip, tipping them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Russian Lasso Sweep from lasso guard in BJJ. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Lasso Sweep",
-  "description": "Master the Russian Lasso Sweep from lasso guard in BJJ. Step-by-step execution guide covering grips, hip mechanics, and sweep timing for side control.",
+  "description": "The Russian Lasso Sweep turns your lasso leg into a fulcrum. Collar and sleeve grips pull while your other leg pushes their hip, tipping them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

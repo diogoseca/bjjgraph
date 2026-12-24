@@ -4,7 +4,7 @@
 
 ---
 title: "Back Door Escape from Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Back Door Escape from Half Guard in BJJ. Complete guide to escaping flattened half guard by turning out to turtle with step-by-step technique."
+description: "The Back Door Escape from Half Guard gives up the underhook fight when you are being flattened. Frame the hip, free their leg, turn away and rise to turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Door Escape from Half Guard in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Door Escape from Half Guard",
-  "description": "Master the Back Door Escape from Half Guard in BJJ. Complete guide to escaping flattened half guard by turning out to turtle with step-by-step technique.",
+  "description": "The Back Door Escape from Half Guard gives up the underhook fight when you are being flattened. Frame the hip, free their leg, turn away and rise to turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

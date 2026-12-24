@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep Around Worm Guard | BJJ Technique | BJJ Graph"
-description: "Master the backstep pass against worm guard in BJJ. Navigate lapel configurations by circling behind opponent's guard structure for dominant position."
+description: "Backstep Around Worm Guard frees a leg tied by your own lapel. Press with your shoulder, swing that leg back and circle to the top of Turtle or Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the backstep pass against worm guard in BJJ. Navigate lapel
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep Around Worm Guard",
-  "description": "Master the backstep pass against worm guard in BJJ. Navigate lapel configurations by circling behind opponent\u0027s guard structure for dominant position.",
+  "description": "Backstep Around Worm Guard frees a leg tied by your own lapel. Press with your shoulder, swing that leg back and circle to the top of Turtle or Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

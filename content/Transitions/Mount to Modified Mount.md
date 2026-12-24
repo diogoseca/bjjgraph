@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Modified Mount | BJJ Technique | BJJ Graph"
-description: "Master the Mount to Modified Mount transition in BJJ. Post one leg, climb the hips high, and convert symmetric mount into a bridge-resistant armbar platform."
+description: "Mount to Modified Mount climbs your hips high, posts one leg out wide and keeps the other knee across their torso, ready for an attack on the arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mount to Modified Mount transition in BJJ. Post one leg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Modified Mount",
-  "description": "Master the Mount to Modified Mount transition in BJJ. Post one leg, climb the hips high, and convert symmetric mount into a bridge-resistant armbar platform.",
+  "description": "Mount to Modified Mount climbs your hips high, posts one leg out wide and keeps the other knee across their torso, ready for an attack on the arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Strip Lapel from Piranha | BJJ Technique | BJJ Graph"
-description: "Master the Strip Lapel from Piranha technique. Essential grip-fighting skill for neutralizing Piranha Guard's lapel control and restoring open guard passing."
+description: "Strip Lapel from Piranha takes hip control, breaks their main grip with both hands and pulls the collar back out from between their legs before you pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Strip Lapel from Piranha technique. Essential grip-figh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Strip Lapel from Piranha",
-  "description": "Master the Strip Lapel from Piranha technique. Essential grip-fighting skill for neutralizing Piranha Guard\u0027s lapel control and restoring open guard passing.",
+  "description": "Strip Lapel from Piranha takes hip control, breaks their main grip with both hands and pulls the collar back out from between their legs before you pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

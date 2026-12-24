@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion to Turtle | BJJ Technique | BJJ Graph"
-description: "Master the Inversion to Turtle escape from Ushiro Ashi-Garami. Complete guide covering rotational mechanics, heel protection, and turtle recovery options."
+description: "Inversion to Turtle leaves Ushiro Ashi-Garami by turning all the way. Flex your foot, hold their inside knee, push off their hip and land on your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inversion to Turtle escape from Ushiro Ashi-Garami. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion to Turtle",
-  "description": "Master the Inversion to Turtle escape from Ushiro Ashi-Garami. Complete guide covering rotational mechanics, heel protection, and turtle recovery options.",
+  "description": "Inversion to Turtle leaves Ushiro Ashi-Garami by turning all the way. Flex your foot, hold their inside knee, push off their hip and land on your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

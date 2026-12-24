@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Roll from Saddle | BJJ Technique | BJJ Graph"
-description: "Learn the forward roll escape from saddle in BJJ. Complete guide covering inversion mechanics, timing windows, leg extraction, and counter-defense strategies."
+description: "The Forward Roll from Saddle spins your trapped leg out by rolling diagonally over that side's shoulder. Protect your heel right up to the launch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the forward roll escape from saddle in BJJ. Complete guide c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Roll from Saddle",
-  "description": "Learn the forward roll escape from saddle in BJJ. Complete guide covering inversion mechanics, timing windows, leg extraction, and counter-defense strategies.",
+  "description": "The Forward Roll from Saddle spins your trapped leg out by rolling diagonally over that side\u0027s shoulder. Protect your heel right up to the launch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

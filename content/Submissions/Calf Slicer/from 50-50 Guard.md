@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from 50-50 Guard | BJJ Submission | BJJ Graph"
-description: "Master the calf slicer from 50-50 Guard. Complete guide covering setup, finishing mechanics, defense, and safety for this advanced compression submission."
+description: "In 50-50 Guard, an opponent who hides the heel leaves the knee bent. The Calf Slicer puts your shin behind that knee, locks your legs and drives the hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the calf slicer from 50-50 Guard. Complete guide covering s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from 50-50 Guard",
-  "description": "Master the calf slicer from 50-50 Guard. Complete guide covering setup, finishing mechanics, defense, and safety for this advanced compression submission.",
+  "description": "In 50-50 Guard, an opponent who hides the heel leaves the knee bent. The Calf Slicer puts your shin behind that knee, locks your legs and drives the hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Spinning Armbar | BJJ Submission Family | BJJ Graph"
-description: "Master the Spinning Armbar in BJJ. Dynamic rotational submission targeting the elbow from guard, mount, and scrambles. Complete guide with attack and defense."
+description: "The Spinning Armbar is a family of armbars where you turn your whole body around their trapped arm. The spin makes a new angle on the elbow when others fail."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spinning Armbar in BJJ. Dynamic rotational submission t
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Spinning Armbar",
-  "description": "Master the Spinning Armbar in BJJ. Dynamic rotational submission targeting the elbow from guard, mount, and scrambles. Complete guide with attack and defense.",
+  "description": "The Spinning Armbar is a family of armbars where you turn your whole body around their trapped arm. The spin makes a new angle on the elbow when others fail.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

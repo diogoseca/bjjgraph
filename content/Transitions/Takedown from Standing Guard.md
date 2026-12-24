@@ -4,7 +4,7 @@
 
 ---
 title: "Takedown from Standing Guard | BJJ Technique | BJJ Graph"
-description: "Master the Takedown from Standing Guard in BJJ. Learn level changes, penetration steps, grip setups, and finishing mechanics for competition takedowns."
+description: "A Takedown from Standing Guard wins a grip, changes level and attacks with a single leg, double leg, body lock or trip, to land in Half Guard or Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Takedown from Standing Guard in BJJ. Learn level change
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Takedown from Standing Guard",
-  "description": "Master the Takedown from Standing Guard in BJJ. Learn level changes, penetration steps, grip setups, and finishing mechanics for competition takedowns.",
+  "description": "A Takedown from Standing Guard wins a grip, changes level and attacks with a single leg, double leg, body lock or trip, to land in Half Guard or Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

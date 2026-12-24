@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Feet on Hips Guard | BJJ Technique | BJJ Graph"
-description: "Master passing the feet on hips guard in BJJ. Complete guide to breaking leg frames, establishing grip control, and executing systematic passes from top."
+description: "Pass Feet on Hips Guard starts with both pant legs gripped at the knees. You push one foot off your hip, pin that leg to the mat and then deal with the other."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing the feet on hips guard in BJJ. Complete guide to br
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Feet on Hips Guard",
-  "description": "Master passing the feet on hips guard in BJJ. Complete guide to breaking leg frames, establishing grip control, and executing systematic passes from top.",
+  "description": "Pass Feet on Hips Guard starts with both pant legs gripped at the knees. You push one foot off your hip, pin that leg to the mat and then deal with the other.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

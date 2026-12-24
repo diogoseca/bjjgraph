@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Bridge to Turtle | BJJ Technique | BJJ Graph"
-description: "Master the Explosive Bridge to Turtle escape from Mounted Crucifix in BJJ. Emergency escape with bridge mechanics, arm extraction, and turtle recovery sequence."
+description: "The Explosive Bridge to Turtle is an emergency exit from Mounted Crucifix: bridge toward your trapped arm, rip it loose and turn onto your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Explosive Bridge to Turtle escape from Mounted Crucifix
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Bridge to Turtle",
-  "description": "Master the Explosive Bridge to Turtle escape from Mounted Crucifix in BJJ. Emergency escape with bridge mechanics, arm extraction, and turtle recovery sequence.",
+  "description": "The Explosive Bridge to Turtle is an emergency exit from Mounted Crucifix: bridge toward your trapped arm, rip it loose and turn onto your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

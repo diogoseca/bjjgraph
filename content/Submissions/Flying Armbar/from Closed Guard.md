@@ -4,7 +4,7 @@
 
 ---
 title: "Flying Armbar from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master the Flying Armbar technique in BJJ. High-risk aerial submission targeting elbow joint with dynamic entry. Complete guide with safety protocols and defense."
+description: "The Flying Armbar from Closed Guard attacks a standing opponent. Control sleeve and wrist, swing your hips up and thread a leg over as you turn in the air."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Flying Armbar technique in BJJ. High-risk aerial submis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flying Armbar from Closed Guard",
-  "description": "Master the Flying Armbar technique in BJJ. High-risk aerial submission targeting elbow joint with dynamic entry. Complete guide with safety protocols and defense.",
+  "description": "The Flying Armbar from Closed Guard attacks a standing opponent. Control sleeve and wrist, swing your hips up and thread a leg over as you turn in the air.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

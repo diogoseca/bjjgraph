@@ -4,7 +4,7 @@
 
 ---
 title: "Meathook Entry from Rubber Guard | BJJ Technique | BJJ Graph"
-description: "Master the Meathook Entry from Rubber Guard. Complete 10th Planet guide to climbing the shin over the trapped arm into Meathook overhook control with setup and counters."
+description: "Meathook Entry from Rubber Guard walks your shin up their back until it clears the shoulder, then hooks over the trapped arm to break their posture."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Meathook Entry from Rubber Guard. Complete 10th Planet 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Meathook Entry from Rubber Guard",
-  "description": "Master the Meathook Entry from Rubber Guard. Complete 10th Planet guide to climbing the shin over the trapped arm into Meathook overhook control with setup and counters.",
+  "description": "Meathook Entry from Rubber Guard walks your shin up their back until it clears the shoulder, then hooks over the trapped arm to break their posture.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

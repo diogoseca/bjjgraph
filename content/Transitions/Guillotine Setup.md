@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Setup | BJJ Technique | BJJ Graph"
-description: "Learn Guillotine Setup in BJJ. Step-by-step execution from Front Headlock to Guillotine Control with grip mechanics, angle creation, and finishing paths."
+description: "The Guillotine Setup starts in Front Headlock: your arm goes far under their chin, your other hand joins it and you turn off to the side, elbow tight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Guillotine Setup in BJJ. Step-by-step execution from Front H
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Setup",
-  "description": "Learn Guillotine Setup in BJJ. Step-by-step execution from Front Headlock to Guillotine Control with grip mechanics, angle creation, and finishing paths.",
+  "description": "The Guillotine Setup starts in Front Headlock: your arm goes far under their chin, your other hand joins it and you turn off to the side, elbow tight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

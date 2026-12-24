@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Truck | BJJ Technique | BJJ Graph"
-description: "Master the Turtle to Truck transition in BJJ. Step-by-step execution from Turtle to Truck position with complete attacker and defender analysis."
+description: "Turtle to Truck starts at their side. Grip the far knee or shin, thread your near leg, lock it with the other and press your free foot into their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Turtle to Truck transition in BJJ. Step-by-step executi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Truck",
-  "description": "Master the Turtle to Truck transition in BJJ. Step-by-step execution from Turtle to Truck position with complete attacker and defender analysis.",
+  "description": "Turtle to Truck starts at their side. Grip the far knee or shin, thread your near leg, lock it with the other and press your free foot into their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

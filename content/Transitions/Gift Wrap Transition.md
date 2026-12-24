@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Transition | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap Transition from High Mount in BJJ. Arm isolation technique to Gift Wrap control with systematic setup and execution strategies."
+description: "The Gift Wrap Transition picks an exposed arm from High Mount, threads your arm under their armpit and drags that wrist across to the other shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap Transition from High Mount in BJJ. Arm isolation 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Transition",
-  "description": "Master Gift Wrap Transition from High Mount in BJJ. Arm isolation technique to Gift Wrap control with systematic setup and execution strategies.",
+  "description": "The Gift Wrap Transition picks an exposed arm from High Mount, threads your arm under their armpit and drags that wrist across to the other shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

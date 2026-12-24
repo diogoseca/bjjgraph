@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Ashi to 50-50 | BJJ Technique | BJJ Graph"
-description: "Master the Cross Ashi to 50-50 transition in BJJ. Learn leg repositioning mechanics, grip transfers, and timing for strategic leg entanglement changes."
+description: "Cross Ashi to 50-50 uncrosses your outside leg and hooks it into the mirror position. You give up twisting pressure for even, steadier control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cross Ashi to 50-50 transition in BJJ. Learn leg reposi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Ashi to 50-50",
-  "description": "Master the Cross Ashi to 50-50 transition in BJJ. Learn leg repositioning mechanics, grip transfers, and timing for strategic leg entanglement changes.",
+  "description": "Cross Ashi to 50-50 uncrosses your outside leg and hooks it into the mirror position. You give up twisting pressure for even, steadier control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

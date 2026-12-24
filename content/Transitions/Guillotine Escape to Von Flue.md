@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Escape to Von Flue | BJJ Technique | BJJ Graph"
-description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete guide to countering bottom guillotine attempts with shoulder pressure from side control."
+description: "The Guillotine Escape to Von Flue turns their own grip on them: pass their guard while they hold on, then drive your shoulder into the side of their neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Escape to Von Flue",
-  "description": "Master the Guillotine Escape to Von Flue choke in BJJ. Complete guide to countering bottom guillotine attempts with shoulder pressure from side control.",
+  "description": "The Guillotine Escape to Von Flue turns their own grip on them: pass their guard while they hold on, then drive your shoulder into the side of their neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Twister Control | BJJ Submission | BJJ Graph"
-description: "Master the Twister submission from Twister Control. Complete guide covering spinal lock mechanics, safety protocols, and finishing details for advanced practitioners."
+description: "The Twister from Twister Control joins a leg hold on their lower body with a chin strap on the head. Check your legs first, then twist the spine slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister submission from Twister Control. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Twister Control",
-  "description": "Master the Twister submission from Twister Control. Complete guide covering spinal lock mechanics, safety protocols, and finishing details for advanced practitioners.",
+  "description": "The Twister from Twister Control joins a leg hold on their lower body with a chin strap on the head. Check your legs first, then twist the spine slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

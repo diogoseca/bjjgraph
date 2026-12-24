@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Transition | BJJ Technique | BJJ Graph"
-description: "Learn the Crucifix Transition from standing back control. Capture opponent's arm while maintaining back exposure for high-percentage submissions."
+description: "The Crucifix Transition catches the arm they extend to fight your grip from Standing Back Control, traps it with your leg and takes them to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Crucifix Transition from standing back control. Capture 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Transition",
-  "description": "Learn the Crucifix Transition from standing back control. Capture opponent\u0027s arm while maintaining back exposure for high-percentage submissions.",
+  "description": "The Crucifix Transition catches the arm they extend to fight your grip from Standing Back Control, traps it with your leg and takes them to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

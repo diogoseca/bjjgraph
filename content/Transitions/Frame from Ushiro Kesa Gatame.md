@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the frame escape from Ushiro Kesa Gatame in BJJ. Complete guide to defensive framing mechanics, hip escape timing, and guard recovery from reverse pin."
+description: "Frame from Ushiro Kesa Gatame sets your far forearm on their near hip. A controlled bridge and repeated hip escapes add up until a knee fits between you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the frame escape from Ushiro Kesa Gatame in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Ushiro Kesa Gatame",
-  "description": "Master the frame escape from Ushiro Kesa Gatame in BJJ. Complete guide to defensive framing mechanics, hip escape timing, and guard recovery from reverse pin.",
+  "description": "Frame from Ushiro Kesa Gatame sets your far forearm on their near hip. A controlled bridge and repeated hip escapes add up until a knee fits between you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

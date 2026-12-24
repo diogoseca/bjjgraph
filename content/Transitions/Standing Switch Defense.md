@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Switch Defense | BJJ Technique | BJJ Graph"
-description: "Learn the Standing Switch Defense for BJJ rear clinch control. Counter switch escapes with hip pressure, base widening, and grip retention techniques."
+description: "Standing Switch Defense stops them turning out of your rear clinch. You widen your stance, drive your hips into them and trap the reaching hand."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Standing Switch Defense for BJJ rear clinch control. Cou
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Switch Defense",
-  "description": "Learn the Standing Switch Defense for BJJ rear clinch control. Counter switch escapes with hip pressure, base widening, and grip retention techniques.",
+  "description": "Standing Switch Defense stops them turning out of your rear clinch. You widen your stance, drive your hips into them and trap the reaching hand.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

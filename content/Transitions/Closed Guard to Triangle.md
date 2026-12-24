@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Triangle | BJJ Technique | BJJ Graph"
-description: "Learn the Triangle setup from Closed Guard in BJJ. Complete execution sequence with grip control, arm isolation, and angle creation for high-percentage finishes."
+description: "From Closed Guard to Triangle, pull one of their arms across your body, angle your hips, throw a leg over the back of their neck and lock a figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Triangle setup from Closed Guard in BJJ. Complete execut
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Triangle",
-  "description": "Learn the Triangle setup from Closed Guard in BJJ. Complete execution sequence with grip control, arm isolation, and angle creation for high-percentage finishes.",
+  "description": "From Closed Guard to Triangle, pull one of their arms across your body, angle your hips, throw a leg over the back of their neck and lock a figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control Escape | BJJ Technique | BJJ Graph"
-description: "Master New York Control Escape in BJJ. Systematic overhook extraction, posture recovery, and passing strategies against rubber guard control positions."
+description: "New York Control Escape frees your trapped arm before touching their leg. With the arm out, you push the leg off your shoulder and recover posture."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master New York Control Escape in BJJ. Systematic overhook extract
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control Escape",
-  "description": "Master New York Control Escape in BJJ. Systematic overhook extraction, posture recovery, and passing strategies against rubber guard control positions.",
+  "description": "New York Control Escape frees your trapped arm before touching their leg. With the arm out, you push the leg off your shoulder and recover posture.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

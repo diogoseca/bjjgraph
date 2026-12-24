@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve to Lasso | BJJ Technique | BJJ Graph"
-description: "Master the Double Sleeve to Lasso guard transition in BJJ. Learn grip threading mechanics, entry timing, and guard evolution from sleeve control."
+description: "Double Sleeve to Lasso threads your shin across the tricep of a trapped arm while you keep both cuffs. Straighten that leg as soon as the wrap is in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Sleeve to Lasso guard transition in BJJ. Learn g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve to Lasso",
-  "description": "Master the Double Sleeve to Lasso guard transition in BJJ. Learn grip threading mechanics, entry timing, and guard evolution from sleeve control.",
+  "description": "Double Sleeve to Lasso threads your shin across the tricep of a trapped arm while you keep both cuffs. Straighten that leg as soon as the wrap is in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

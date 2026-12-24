@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from North-South | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from North-South position. Complete guide covering unique perpendicular setup, grip mechanics, finishing details, and defenses."
+description: "The Americana from North-South traps their near elbow under your ribcage. With the figure four locked, you drive their hand to the mat in a smooth arc."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from North-South position. Comp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from North-South",
-  "description": "Master the Americana shoulder lock from North-South position. Complete guide covering unique perpendicular setup, grip mechanics, finishing details, and defenses.",
+  "description": "The Americana from North-South traps their near elbow under your ribcage. With the figure four locked, you drive their hand to the mat in a smooth arc.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

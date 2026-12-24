@@ -4,7 +4,7 @@
 
 ---
 title: "Peruvian Necktie Setup | BJJ Technique | BJJ Graph"
-description: "Learn Peruvian Necktie Setup in BJJ. Step-by-step execution from Front Headlock with leg threading mechanics, overhook control, and finishing sequences."
+description: "The Peruvian Necktie Setup starts in Front Headlock. You overhook their near arm, drop to your hip and thread a leg underneath to choke against their shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Peruvian Necktie Setup in BJJ. Step-by-step execution from F
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peruvian Necktie Setup",
-  "description": "Learn Peruvian Necktie Setup in BJJ. Step-by-step execution from Front Headlock with leg threading mechanics, overhook control, and finishing sequences.",
+  "description": "The Peruvian Necktie Setup starts in Front Headlock. You overhook their near arm, drop to your hip and thread a leg underneath to choke against their shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

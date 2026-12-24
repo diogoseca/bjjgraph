@@ -4,7 +4,7 @@
 
 ---
 title: "Upa Escape | BJJ Technique | BJJ Graph"
-description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. Complete guide to trapping, bridging mechanics, and reversal timing for all skill levels."
+description: "The Upa Escape answers Mount: when their weight shifts, block the arm and foot on that side so they cannot post, then drive your hips up and over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Upa Escape",
-  "description": "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. Complete guide to trapping, bridging mechanics, and reversal timing for all skill levels.",
+  "description": "The Upa Escape answers Mount: when their weight shifts, block the arm and foot on that side so they cannot post, then drive your hips up and over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

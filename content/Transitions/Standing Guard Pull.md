@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Guard Pull | BJJ Technique | BJJ Graph"
-description: "Master the standing guard pull in BJJ. Complete guide covering grip setup, pull timing, landing mechanics, and establishing open guard from standing engagement."
+description: "The Standing Guard Pull grips first, breaks their posture forward and sits you to a hip with your lead foot between their legs, ending in open guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the standing guard pull in BJJ. Complete guide covering gri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Guard Pull",
-  "description": "Master the standing guard pull in BJJ. Complete guide covering grip setup, pull timing, landing mechanics, and establishing open guard from standing engagement.",
+  "description": "The Standing Guard Pull grips first, breaks their posture forward and sits you to a hip with your lead foot between their legs, ending in open guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

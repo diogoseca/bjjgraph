@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Modified Mount | BJJ Submission | BJJ Graph"
-description: "Master the Cross Collar Choke from Modified Mount. Learn grip placement, weight distribution, and finishing mechanics unique to this asymmetric mount variation."
+description: "From Modified Mount, the Cross Collar Choke leans on your posted leg while both hands work. Feed the collar with each hand and expand your chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cross Collar Choke from Modified Mount. Learn grip plac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Modified Mount",
-  "description": "Master the Cross Collar Choke from Modified Mount. Learn grip placement, weight distribution, and finishing mechanics unique to this asymmetric mount variation.",
+  "description": "From Modified Mount, the Cross Collar Choke leans on your posted leg while both hands work. Feed the collar with each hand and expand your chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

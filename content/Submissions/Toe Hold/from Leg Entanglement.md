@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Leg Entanglement | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from leg entanglement positions in BJJ. Expert guide to figure-four grip mechanics, rotational finishing, and safe training protocols."
+description: "The Toe Hold from Leg Entanglement needs no open heel, so it works from nearly any tangle. Cup the foot, pull your elbows in and turn your torso."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from leg entanglement positions in BJJ. Expert
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Leg Entanglement",
-  "description": "Master the toe hold from leg entanglement positions in BJJ. Expert guide to figure-four grip mechanics, rotational finishing, and safe training protocols.",
+  "description": "The Toe Hold from Leg Entanglement needs no open heel, so it works from nearly any tangle. Cup the foot, pull your elbows in and turn your torso.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

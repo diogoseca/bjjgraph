@@ -4,7 +4,7 @@
 
 ---
 title: "Turn into Opponent from Back | BJJ Technique | BJJ Graph"
-description: "Master turning into your opponent from back control in BJJ. Complete guide to rotation mechanics, hand fighting, and closed guard recovery techniques."
+description: "Turn into Opponent from Back protects your neck, holds their choking arm with both hands and clears the bottom hook before you rotate to face them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master turning into your opponent from back control in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn into Opponent from Back",
-  "description": "Master turning into your opponent from back control in BJJ. Complete guide to rotation mechanics, hand fighting, and closed guard recovery techniques.",
+  "description": "Turn into Opponent from Back protects your neck, holds their choking arm with both hands and clears the bottom hook before you rotate to face them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

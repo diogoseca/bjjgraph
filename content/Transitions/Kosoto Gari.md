@@ -4,7 +4,7 @@
 
 ---
 title: "Kosoto Gari | BJJ Technique | BJJ Graph"
-description: "Master Kosoto Gari (Minor Outer Reap) in BJJ. Step-by-step execution from standing clinch to dominant position with setup, timing, and chain attacks."
+description: "Kosoto Gari is a minor outer reap from standing. Holding collar and sleeve, you pull them off balance, step outside and sweep the heel that bears their weight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kosoto Gari (Minor Outer Reap) in BJJ. Step-by-step executi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kosoto Gari",
-  "description": "Master Kosoto Gari (Minor Outer Reap) in BJJ. Step-by-step execution from standing clinch to dominant position with setup, timing, and chain attacks.",
+  "description": "Kosoto Gari is a minor outer reap from standing. Holding collar and sleeve, you pull them off balance, step outside and sweep the heel that bears their weight.",
   "alternateName": ["Minor Outer Reap", "Ko Soto Gari"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

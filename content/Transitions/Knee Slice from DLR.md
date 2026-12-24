@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from DLR | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slice from De La Riva Guard. Complete guide to DLR hook removal, knee cut mechanics, and pressure passing for effective guard pass completion."
+description: "Against De La Riva Guard, the Knee Slice from DLR first peels the ankle grip, clears the hook, then drops your knee over their thigh behind a crossface."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slice from De La Riva Guard. Complete guide to DLR
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from DLR",
-  "description": "Master the Knee Slice from De La Riva Guard. Complete guide to DLR hook removal, knee cut mechanics, and pressure passing for effective guard pass completion.",
+  "description": "Against De La Riva Guard, the Knee Slice from DLR first peels the ankle grip, clears the hook, then drops your knee over their thigh behind a crossface.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

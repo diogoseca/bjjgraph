@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Reverse X-Guard Sweep in BJJ. Complete guide to elevation sweep mechanics from Reverse X-Guard to Mount with hook placement and timing."
+description: "The Reverse X-Guard Sweep stacks both hooks on one of their legs. Pull the near sleeve, drive your hips up and turn to topple them, then come up into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse X-Guard Sweep in BJJ. Complete guide to elevati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard Sweep",
-  "description": "Master the Reverse X-Guard Sweep in BJJ. Complete guide to elevation sweep mechanics from Reverse X-Guard to Mount with hook placement and timing.",
+  "description": "The Reverse X-Guard Sweep stacks both hooks on one of their legs. Pull the near sleeve, drive your hips up and turn to topple them, then come up into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

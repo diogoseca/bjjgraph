@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Z-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slice from Z-Guard in BJJ. Complete guide covering shield collapse, passing mechanics, and defense for this essential half guard pass."
+description: "For the Knee Slice from Z-Guard, the high shield must fold first. Press it down with hips and chest, pin that leg, then slide your knee across the thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slice from Z-Guard in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Z-Guard",
-  "description": "Master the Knee Slice from Z-Guard in BJJ. Complete guide covering shield collapse, passing mechanics, and defense for this essential half guard pass.",
+  "description": "For the Knee Slice from Z-Guard, the high shield must fold first. Press it down with hips and chest, pin that leg, then slide your knee across the thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

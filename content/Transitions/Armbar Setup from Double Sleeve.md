@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Setup from Double Sleeve | BJJ Technique | BJJ Graph"
-description: "Master the armbar setup from double sleeve guard in BJJ. Complete guide to sleeve control, hip rotation mechanics, and high-percentage submission entries."
+description: "The Armbar Setup from Double Sleeve puts a foot on the bicep and pulls that sleeve across your body. Then you pivot your hips and bring a leg over the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the armbar setup from double sleeve guard in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Setup from Double Sleeve",
-  "description": "Master the armbar setup from double sleeve guard in BJJ. Complete guide to sleeve control, hip rotation mechanics, and high-percentage submission entries.",
+  "description": "The Armbar Setup from Double Sleeve puts a foot on the bicep and pulls that sleeve across your body. Then you pivot your hips and bring a leg over the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Lock | BJJ Technique | BJJ Graph"
-description: "Learn Body Triangle Lock from Gift Wrap in BJJ. Step-by-step execution for securing dominant leg control with complete attacker and defender analysis."
+description: "From Gift Wrap, the Body Triangle Lock drops your bottom hook, threads that leg across their midsection and locks it behind the knee of your other leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Body Triangle Lock from Gift Wrap in BJJ. Step-by-step execu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Lock",
-  "description": "Learn Body Triangle Lock from Gift Wrap in BJJ. Step-by-step execution for securing dominant leg control with complete attacker and defender analysis.",
+  "description": "From Gift Wrap, the Body Triangle Lock drops your bottom hook, threads that leg across their midsection and locks it behind the knee of your other leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

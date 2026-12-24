@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Armbar from Mounted Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm isolation finishing mechanics, step-by-step execution, escape defense, and safety protocols."
+description: "The Mounted Crucifix Armbar from Mounted Crucifix: pick a trapped arm, take the wrist, pivot your hips toward it and cross a leg over before straightening it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Armbar from Mounted Crucifix",
-  "description": "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm isolation finishing mechanics, step-by-step execution, escape defense, and safety protocols.",
+  "description": "The Mounted Crucifix Armbar from Mounted Crucifix: pick a trapped arm, take the wrist, pivot your hips toward it and cross a leg over before straightening it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

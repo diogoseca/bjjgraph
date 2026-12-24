@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Inverted Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Inverted Guard in BJJ. Learn how inverted hip mechanics create powerful sweeping angles for transitioning directly to back control."
+description: "The Sweep from Inverted Guard grips their pants, threads your leg behind their far leg and spins your hips until you come around behind them to their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Inverted Guard in BJJ. Learn how inverted hi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Inverted Guard",
-  "description": "Master the Sweep from Inverted Guard in BJJ. Learn how inverted hip mechanics create powerful sweeping angles for transitioning directly to back control.",
+  "description": "The Sweep from Inverted Guard grips their pants, threads your leg behind their far leg and spins your hips until you come around behind them to their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Overhook Control | BJJ Submission | BJJ Graph"
-description: "Master the Darce Choke from Overhook Control with expert finishing mechanics, defensive strategies, and training progressions for this arm triangle variant."
+description: "From Overhook Control, the Darce Choke starts with their arm already isolated. Keep the armpit seal, reach under the neck and grip your other biceps."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Darce Choke from Overhook Control with expert finishing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Overhook Control",
-  "description": "Master the Darce Choke from Overhook Control with expert finishing mechanics, defensive strategies, and training progressions for this arm triangle variant.",
+  "description": "From Overhook Control, the Darce Choke starts with their arm already isolated. Keep the armpit seal, reach under the neck and grip your other biceps.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

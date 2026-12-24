@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Squeeze | BJJ Technique | BJJ Graph"
-description: "Master the body triangle squeeze finish in BJJ. Detailed guide covering rib compression mechanics, breathing restriction tactics, and escape strategies."
+description: "The Body Triangle Squeeze turns your figure four into the finish. Press your hips into their back and tighten your legs gradually on the ribs and diaphragm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the body triangle squeeze finish in BJJ. Detailed guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Squeeze",
-  "description": "Master the body triangle squeeze finish in BJJ. Detailed guide covering rib compression mechanics, breathing restriction tactics, and escape strategies.",
+  "description": "The Body Triangle Squeeze turns your figure four into the finish. Press your hips into their back and tighten your legs gradually on the ribs and diaphragm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

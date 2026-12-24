@@ -4,7 +4,7 @@
 
 ---
 title: "Ouchi Gari | BJJ Technique | BJJ Graph"
-description: "Master Ouchi Gari inner reap takedown in BJJ. Step-by-step execution from standing clinch to side control with combinations, counters, and defense strategies."
+description: "Ouchi Gari, the major inner reap, sweeps their leg out from the inside as you drive them back to the rear corner. It usually lands you in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ouchi Gari inner reap takedown in BJJ. Step-by-step executi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ouchi Gari",
-  "description": "Master Ouchi Gari inner reap takedown in BJJ. Step-by-step execution from standing clinch to side control with combinations, counters, and defense strategies.",
+  "description": "Ouchi Gari, the major inner reap, sweeps their leg out from the inside as you drive them back to the rear corner. It usually lands you in Side Control.",
   "alternateName": ["Major Inner Reap", "O Uchi Gari"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

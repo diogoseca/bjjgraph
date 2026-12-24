@@ -4,7 +4,7 @@
 
 ---
 title: "Peruvian Necktie | BJJ Submission Family | BJJ Graph"
-description: "Master the Peruvian Necktie in BJJ. Complete guide covering front headlock setup, leg threading mechanics, finishing sequence, and defensive escapes with safety protocols."
+description: "The Peruvian Necktie is a choke from Front Headlock, often on someone in Turtle. A leg thrown over their back helps lever your forearm into the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Peruvian Necktie in BJJ. Complete guide covering front 
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Peruvian Necktie",
-  "description": "Master the Peruvian Necktie in BJJ. Complete guide covering front headlock setup, leg threading mechanics, finishing sequence, and defensive escapes with safety protocols.",
+  "description": "The Peruvian Necktie is a choke from Front Headlock, often on someone in Turtle. A leg thrown over their back helps lever your forearm into the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Hindulotine | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from Hindulotine in BJJ. Guide to hip realignment, grip conversion, and open guard reestablishment after a failed choke."
+description: "Guard Recovery from Hindulotine turns a stalled choke into an overhook or collar grip while you square your angled hips and bring your legs back in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from Hindulotine in BJJ. Guide to hip realig
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Hindulotine",
-  "description": "Master guard recovery from Hindulotine in BJJ. Guide to hip realignment, grip conversion, and open guard reestablishment after a failed choke.",
+  "description": "Guard Recovery from Hindulotine turns a stalled choke into an overhook or collar grip while you square your angled hips and bring your legs back in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

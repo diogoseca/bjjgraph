@@ -4,7 +4,7 @@
 
 ---
 title: "High Guard to Rubber Guard | BJJ Technique | BJJ Graph"
-description: "Master the High Guard to Rubber Guard transition in BJJ. Complete guide to entering Mission Control from closed guard with execution steps and defense."
+description: "High Guard to Rubber Guard breaks their posture, walks your closed guard up their back and, with an overhook set, threads your leg to reach Mission Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Guard to Rubber Guard transition in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Guard to Rubber Guard",
-  "description": "Master the High Guard to Rubber Guard transition in BJJ. Complete guide to entering Mission Control from closed guard with execution steps and defense.",
+  "description": "High Guard to Rubber Guard breaks their posture, walks your closed guard up their back and, with an overhook set, threads your leg to reach Mission Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

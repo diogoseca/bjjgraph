@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Single Leg X-Guard | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Single Leg X-Guard. Expert guide to this BJJ leg lock counter-attack with entry mechanics, finishing details, and safety protocols."
+description: "The Kneebar from Single Leg X-Guard is the top player's counter. Hold the hooking foot, backstep, sit down square to their leg and clamp the heel to your chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Single Leg X-Guard. Expert guide to this B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Single Leg X-Guard",
-  "description": "Master the kneebar from Single Leg X-Guard. Expert guide to this BJJ leg lock counter-attack with entry mechanics, finishing details, and safety protocols.",
+  "description": "The Kneebar from Single Leg X-Guard is the top player\u0027s counter. Hold the hooking foot, backstep, sit down square to their leg and clamp the heel to your chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

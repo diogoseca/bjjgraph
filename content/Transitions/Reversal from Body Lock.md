@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Body Lock | BJJ Technique | BJJ Graph"
-description: "Master the Reversal from Body Lock in BJJ. Systematic guide covering grip breaking, hip escapes, and guard recovery from the body lock bottom position."
+description: "The Reversal from Body Lock breaks their hands apart first. Drop your weight, wedge a hand inside, attack with two hands on one, then turn and insert your knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reversal from Body Lock in BJJ. Systematic guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Body Lock",
-  "description": "Master the Reversal from Body Lock in BJJ. Systematic guide covering grip breaking, hip escapes, and guard recovery from the body lock bottom position.",
+  "description": "The Reversal from Body Lock breaks their hands apart first. Drop your weight, wedge a hand inside, attack with two hands on one, then turn and insert your knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

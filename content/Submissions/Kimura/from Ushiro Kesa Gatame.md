@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Ushiro Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing mechanics, grip transitions, and defensive counters for this high-percentage shoulder lock."
+description: "The Kimura from Ushiro Kesa Gatame has you facing their legs with the far arm in reach. Take the wrist, pin the elbow to your hip and turn the forearm down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Ushiro Kesa Gatame",
-  "description": "Master the Kimura from Ushiro Kesa Gatame with expert finishing mechanics, grip transitions, and defensive counters for this high-percentage shoulder lock.",
+  "description": "The Kimura from Ushiro Kesa Gatame has you facing their legs with the far arm in reach. Take the wrist, pin the elbow to your hip and turn the forearm down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

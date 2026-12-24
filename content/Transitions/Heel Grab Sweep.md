@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Grab Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Heel Grab Sweep from Single Leg X Guard. Complete technical breakdown covering setup, timing, execution, and defensive strategies."
+description: "With the Heel Grab Sweep you cup their heel in both hands from Single Leg X-Guard, extend your legs, pull the heel and follow them down to come on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Heel Grab Sweep from Single Leg X Guard. Complete techn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Grab Sweep",
-  "description": "Master the Heel Grab Sweep from Single Leg X Guard. Complete technical breakdown covering setup, timing, execution, and defensive strategies.",
+  "description": "With the Heel Grab Sweep you cup their heel in both hands from Single Leg X-Guard, extend your legs, pull the heel and follow them down to come on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

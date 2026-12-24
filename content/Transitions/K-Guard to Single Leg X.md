@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard to Single Leg X | BJJ Technique | BJJ Graph"
-description: "Master the K-Guard to Single Leg X transition in BJJ. Step-by-step guide covering hook mechanics, timing, entries, and defensive counters for this guard flow."
+description: "K-Guard to Single Leg X follows them as they rise or pull the leg back. Scoot in, wrap the ankle with your inside leg and move the other foot to the hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the K-Guard to Single Leg X transition in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard to Single Leg X",
-  "description": "Master the K-Guard to Single Leg X transition in BJJ. Step-by-step guide covering hook mechanics, timing, entries, and defensive counters for this guard flow.",
+  "description": "K-Guard to Single Leg X follows them as they rise or pull the leg back. Scoot in, wrap the ankle with your inside leg and move the other foot to the hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

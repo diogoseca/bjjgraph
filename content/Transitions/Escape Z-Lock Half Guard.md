@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Z-Lock Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Escape Z-Lock Half Guard in BJJ. Learn systematic methods to disengage the Z-Lock leg configuration and recover standard Half Guard Bottom position."
+description: "Escape Z-Lock Half Guard is a reset for a stalling position: frame, unhook your butterfly leg, shrimp, release the lockdown and chase the underhook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape Z-Lock Half Guard in BJJ. Learn systematic metho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Z-Lock Half Guard",
-  "description": "Master the Escape Z-Lock Half Guard in BJJ. Learn systematic methods to disengage the Z-Lock leg configuration and recover standard Half Guard Bottom position.",
+  "description": "Escape Z-Lock Half Guard is a reset for a stalling position: frame, unhook your butterfly leg, shrimp, release the lockdown and chase the underhook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

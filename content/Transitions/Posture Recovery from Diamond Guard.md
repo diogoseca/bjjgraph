@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Learn posture recovery from diamond guard in BJJ. Systematic approach to breaking the overhook-head control frame, restoring upright posture, and neutralizing closed guard offense."
+description: "Posture Recovery from Diamond Guard breaks the head control before the overhook. Circle your head out, post on their hip and drive your hips back to sit up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn posture recovery from diamond guard in BJJ. Systematic appro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Diamond Guard",
-  "description": "Learn posture recovery from diamond guard in BJJ. Systematic approach to breaking the overhook-head control frame, restoring upright posture, and neutralizing closed guard offense.",
+  "description": "Posture Recovery from Diamond Guard breaks the head control before the overhook. Circle your head out, post on their hip and drive your hips back to sit up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

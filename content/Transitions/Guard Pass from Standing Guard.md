@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Standing Guard | BJJ Technique | BJJ Graph"
-description: "Master the standing guard pass in BJJ. Complete guide to breaking grips, controlling legs, and completing passes with systematic technique and timing."
+description: "Guard Pass from Standing Guard strips their grips, takes hold of both legs, picks a side and moves your feet fast to get around and settle on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the standing guard pass in BJJ. Complete guide to breaking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Standing Guard",
-  "description": "Master the standing guard pass in BJJ. Complete guide to breaking grips, controlling legs, and completing passes with systematic technique and timing.",
+  "description": "Guard Pass from Standing Guard strips their grips, takes hold of both legs, picks a side and moves your feet fast to get around and settle on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

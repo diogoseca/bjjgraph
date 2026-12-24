@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Inside Ashi-Garami | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from Inside Ashi-Garami. Complete guide covering leg disengagement timing, hip rotation mechanics, and guard recomposition."
+description: "Guard Recovery from Inside Ashi-Garami drops a defended leg lock: you unhook one leg at a time, face their torso and put your legs back in the way."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from Inside Ashi-Garami. Complete guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Inside Ashi-Garami",
-  "description": "Master guard recovery from Inside Ashi-Garami. Complete guide covering leg disengagement timing, hip rotation mechanics, and guard recomposition.",
+  "description": "Guard Recovery from Inside Ashi-Garami drops a defended leg lock: you unhook one leg at a time, face their torso and put your legs back in the way.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

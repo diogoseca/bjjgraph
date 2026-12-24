@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fight to Turtle from Back | BJJ Technique | BJJ Graph"
-description: "Master hand fighting to escape back control and reach turtle position in BJJ. Systematic guide to grip stripping, hip movement, and defensive transitions."
+description: "Hand Fight to Turtle from Back starts with your chin down. Strip and pin the choking arm, clear the bottom hook and rotate until you are on your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master hand fighting to escape back control and reach turtle posit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fight to Turtle from Back",
-  "description": "Master hand fighting to escape back control and reach turtle position in BJJ. Systematic guide to grip stripping, hip movement, and defensive transitions.",
+  "description": "Hand Fight to Turtle from Back starts with your chin down. Strip and pin the choking arm, clear the bottom hook and rotate until you are on your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

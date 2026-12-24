@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Setup | BJJ Technique | BJJ Graph"
-description: "Master Triangle Setup from guard in BJJ. Complete guide covering angle creation, posture breaking, arm isolation, and leg configuration for triangle control."
+description: "The Triangle Setup pulls their head down from Closed Guard, draws one arm across your centerline, then angles your hips and throws your leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Setup from guard in BJJ. Complete guide covering a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Setup",
-  "description": "Master Triangle Setup from guard in BJJ. Complete guide covering angle creation, posture breaking, arm isolation, and leg configuration for triangle control.",
+  "description": "The Triangle Setup pulls their head down from Closed Guard, draws one arm across your centerline, then angles your hips and throws your leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface Pass | BJJ Technique | BJJ Graph"
-description: "Master the Crossface Pass from half guard top to side control. Step-by-step pressure passing with crossface control, leg extraction, and common counter strategies."
+description: "The Crossface Pass drives your forearm across their jaw in Half Guard, turning their head away while you draw your trapped leg out to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Crossface Pass from half guard top to side control. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface Pass",
-  "description": "Master the Crossface Pass from half guard top to side control. Step-by-step pressure passing with crossface control, leg extraction, and common counter strategies.",
+  "description": "The Crossface Pass drives your forearm across their jaw in Half Guard, turning their head away while you draw your trapped leg out to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

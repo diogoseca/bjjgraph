@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Deep Half | BJJ Technique | BJJ Graph"
-description: "Master the knee slice pass from deep half guard in BJJ. Complete guide covering setup requirements, execution steps, counters, and defensive strategies."
+description: "Knee Slice from Deep Half is a pass for the person on top. Flatten them with a crossface, post your free leg wide and cut the trapped knee across."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee slice pass from deep half guard in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Deep Half",
-  "description": "Master the knee slice pass from deep half guard in BJJ. Complete guide covering setup requirements, execution steps, counters, and defensive strategies.",
+  "description": "Knee Slice from Deep Half is a pass for the person on top. Flatten them with a crossface, post your free leg wide and cut the trapped knee across.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

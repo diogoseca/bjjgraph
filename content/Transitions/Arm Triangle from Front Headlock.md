@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Front Headlock | BJJ Technique | BJJ Graph"
-description: "Learn Arm Triangle from Front Headlock in BJJ. Transition head-arm choke from front headlock control with systematic setup and finishing mechanics."
+description: "The Arm Triangle from Front Headlock traps the near arm while they are bent over. Wrap behind the neck, clasp your hands and circle to the trapped side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Arm Triangle from Front Headlock in BJJ. Transition head-arm
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Front Headlock",
-  "description": "Learn Arm Triangle from Front Headlock in BJJ. Transition head-arm choke from front headlock control with systematic setup and finishing mechanics.",
+  "description": "The Arm Triangle from Front Headlock traps the near arm while they are bent over. Wrap behind the neck, clasp your hands and circle to the trapped side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

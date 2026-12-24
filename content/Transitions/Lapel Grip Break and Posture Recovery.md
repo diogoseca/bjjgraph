@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Grip Break and Posture Recovery | BJJ Technique | BJJ Graph"
-description: "Master Lapel Grip Break and Posture Recovery from Ringworm Guard. Systematic grip stripping and posture restoration to neutralize lapel control."
+description: "Lapel Grip Break and Posture Recovery gets you out of Ringworm Guard. You strip the grip, take the lapel tail yourself, free your leg and stand back up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lapel Grip Break and Posture Recovery from Ringworm Guard. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Grip Break and Posture Recovery",
-  "description": "Master Lapel Grip Break and Posture Recovery from Ringworm Guard. Systematic grip stripping and posture restoration to neutralize lapel control.",
+  "description": "Lapel Grip Break and Posture Recovery gets you out of Ringworm Guard. You strip the grip, take the lapel tail yourself, free your leg and stand back up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

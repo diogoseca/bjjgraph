@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Single Leg X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Convert symmetrical leg entanglement into an asymmetrical sweeping platform."
+description: "Going from 50-50 Guard to Single Leg X-Guard, you hide your heel, hip away and pull your outside leg free. Set butterfly and X hooks, then slide underneath."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Single Leg X-Guard",
-  "description": "Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Convert symmetrical leg entanglement into an asymmetrical sweeping platform.",
+  "description": "Going from 50-50 Guard to Single Leg X-Guard, you hide your heel, hip away and pull your outside leg free. Set butterfly and X hooks, then slide underneath.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

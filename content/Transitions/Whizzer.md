@@ -4,7 +4,7 @@
 
 ---
 title: "Whizzer | BJJ Technique | BJJ Graph"
-description: "Master the Whizzer overhook control in BJJ. Essential defensive and offensive technique for back takes, takedown defense, and scramble control."
+description: "The Whizzer clamps your arm over their underhooking arm. Angle your hips away, press the shoulder down, control the head and work round to their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Whizzer overhook control in BJJ. Essential defensive an
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Whizzer",
-  "description": "Master the Whizzer overhook control in BJJ. Essential defensive and offensive technique for back takes, takedown defense, and scramble control.",
+  "description": "The Whizzer clamps your arm over their underhooking arm. Angle your hips away, press the shoulder down, control the head and work round to their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

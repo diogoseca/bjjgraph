@@ -4,7 +4,7 @@
 
 ---
 title: "High Crotch | BJJ Technique | BJJ Graph"
-description: "Master the High Crotch takedown in BJJ. Complete guide to penetration step mechanics, finishing variations, and defensive counters from standing."
+description: "High Crotch attacks one leg. Step in deep, drive your shoulder into the hip crease, wrap the leg with both arms and push them backward to finish on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Crotch takedown in BJJ. Complete guide to penetrat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Crotch",
-  "description": "Master the High Crotch takedown in BJJ. Complete guide to penetration step mechanics, finishing variations, and defensive counters from standing.",
+  "description": "High Crotch attacks one leg. Step in deep, drive your shoulder into the hip crease, wrap the leg with both arms and push them backward to finish on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

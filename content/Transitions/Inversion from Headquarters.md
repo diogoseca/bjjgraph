@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion from Headquarters | BJJ Technique | BJJ Graph"
-description: "Master the Inversion from Headquarters in BJJ. Complete guide to inverting under passing pressure to recover De La Riva Guard with technical detail."
+description: "Inversion from Headquarters uses a granby roll under the passer to slip a De La Riva hook in on the way through, then adds the ankle grip and tension."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inversion from Headquarters in BJJ. Complete guide to i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion from Headquarters",
-  "description": "Master the Inversion from Headquarters in BJJ. Complete guide to inverting under passing pressure to recover De La Riva Guard with technical detail.",
+  "description": "Inversion from Headquarters uses a granby roll under the passer to slip a De La Riva hook in on the way through, then adds the ankle grip and tension.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

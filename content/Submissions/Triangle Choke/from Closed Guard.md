@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master triangle choke from closed guard in BJJ. Complete guide covering setup, angle creation, finishing mechanics, and defense with safety protocols."
+description: "The Triangle Choke from Closed Guard traps their neck and one arm between your legs. Control posture, swing a leg up, lock, fix your angle and lift your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master triangle choke from closed guard in BJJ. Complete guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Closed Guard",
-  "description": "Master triangle choke from closed guard in BJJ. Complete guide covering setup, angle creation, finishing mechanics, and defense with safety protocols.",
+  "description": "The Triangle Choke from Closed Guard traps their neck and one arm between your legs. Control posture, swing a leg up, lock, fix your angle and lift your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

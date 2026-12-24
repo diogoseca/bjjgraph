@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Recovery from Jailbreak | BJJ Technique | BJJ Graph"
-description: "Master the North-South Recovery from Jailbreak in BJJ. Learn weight redistribution, hip clearing, and pressure consolidation to secure dominant north-south control."
+description: "North-South Recovery from Jailbreak stops pushing into their legs. From a crossface or collar tie, you walk in a circle around their head to North-South."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Recovery from Jailbreak in BJJ. Learn weigh
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Recovery from Jailbreak",
-  "description": "Master the North-South Recovery from Jailbreak in BJJ. Learn weight redistribution, hip clearing, and pressure consolidation to secure dominant north-south control.",
+  "description": "North-South Recovery from Jailbreak stops pushing into their legs. From a crossface or collar tie, you walk in a circle around their head to North-South.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

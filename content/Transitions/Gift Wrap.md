@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap | BJJ Technique | BJJ Graph"
-description: "Master the Gift Wrap setup from Mount in BJJ. Complete guide to arm isolation technique trapping opponent's arm across their body for back takes and submissions."
+description: "The Gift Wrap traps one of their arms from Mount. Take the wrist, pull the arm high across their chest and hold it there for back takes and armbars."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gift Wrap setup from Mount in BJJ. Complete guide to ar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap",
-  "description": "Master the Gift Wrap setup from Mount in BJJ. Complete guide to arm isolation technique trapping opponent\u0027s arm across their body for back takes and submissions.",
+  "description": "The Gift Wrap traps one of their arms from Mount. Take the wrist, pull the arm high across their chest and hold it there for back takes and armbars.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

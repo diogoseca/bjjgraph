@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Kesa Gatame in BJJ. Complete guide to bridge-and-turn mechanics, frame creation, and guard recovery from kesa gatame."
+description: "Escaping Kesa Gatame means bridging up at an angle and turning, not shrimping sideways. Frame on their head, hook their near leg and grab their far arm first."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Kesa Gatame in BJJ. Complete guide to bridg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Kesa Gatame",
-  "description": "Master the Escape from Kesa Gatame in BJJ. Complete guide to bridge-and-turn mechanics, frame creation, and guard recovery from kesa gatame.",
+  "description": "Escaping Kesa Gatame means bridging up at an angle and turning, not shrimping sideways. Frame on their head, hook their near leg and grab their far arm first.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

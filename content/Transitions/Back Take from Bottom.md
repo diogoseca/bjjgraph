@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Bottom | BJJ Technique | BJJ Graph"
-description: "Master the Back Take from Bottom Hindulotine in BJJ. Capitalize on opponent's turn to escape neck pressure and secure dominant back control."
+description: "Stuck attacking from a bottom Hindulotine? The Back Take from Bottom drops the choke as they turn away, takes a seat belt and follows them with hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Take from Bottom Hindulotine in BJJ. Capitalize on
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Bottom",
-  "description": "Master the Back Take from Bottom Hindulotine in BJJ. Capitalize on opponent\u0027s turn to escape neck pressure and secure dominant back control.",
+  "description": "Stuck attacking from a bottom Hindulotine? The Back Take from Bottom drops the choke as they turn away, takes a seat belt and follows them with hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

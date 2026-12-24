@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the Inside Sankaku heel hook finish with detailed grip mechanics, rotational pressure application, defensive counters, and essential safety protocols."
+description: "The Inside Heel Hook from Inside Sankaku puts the blade of your wrist on the heel and their foot in your armpit. Your torso turns away to twist the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Sankaku heel hook finish with detailed grip mech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Inside Sankaku",
-  "description": "Master the Inside Sankaku heel hook finish with detailed grip mechanics, rotational pressure application, defensive counters, and essential safety protocols.",
+  "description": "The Inside Heel Hook from Inside Sankaku puts the blade of your wrist on the heel and their foot in your armpit. Your torso turns away to twist the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

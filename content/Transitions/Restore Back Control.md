@@ -4,7 +4,7 @@
 
 ---
 title: "Restore Back Control | BJJ Technique | BJJ Graph"
-description: "Master Restore Back Control in BJJ. Re-establish hooks and seat belt when opponent partially escapes back control through hook re-insertion, grip recovery, and hip adjustment."
+description: "Restore Back Control wins the position back while they escape. Glue your chest to their back, follow their hips and put the bottom hook in before the top one."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Restore Back Control in BJJ. Re-establish hooks and seat be
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Restore Back Control",
-  "description": "Master Restore Back Control in BJJ. Re-establish hooks and seat belt when opponent partially escapes back control through hook re-insertion, grip recovery, and hip adjustment.",
+  "description": "Restore Back Control wins the position back while they escape. Glue your chest to their back, follow their hips and put the bottom hook in before the top one.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

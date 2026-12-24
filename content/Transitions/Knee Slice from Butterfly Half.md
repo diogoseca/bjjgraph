@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Butterfly Half | BJJ Technique | BJJ Graph"
-description: "Master the knee slice pass from butterfly half guard in BJJ. Learn to neutralize butterfly hooks, slice through half guard, and advance to side control."
+description: "Knee Slice from Butterfly Half deals with the butterfly hook before anything else. Crossface, kill the hook, then cut your knee over the trapped thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee slice pass from butterfly half guard in BJJ. Learn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Butterfly Half",
-  "description": "Master the knee slice pass from butterfly half guard in BJJ. Learn to neutralize butterfly hooks, slice through half guard, and advance to side control.",
+  "description": "Knee Slice from Butterfly Half deals with the butterfly hook before anything else. Crossface, kill the hook, then cut your knee over the trapped thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

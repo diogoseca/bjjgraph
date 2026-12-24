@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the calf slicer from inside sankaku. Complete guide covering setup, execution mechanics, defense strategies, and safety for this advanced compression."
+description: "The Calf Slicer from Inside Sankaku punishes a hidden heel. Put your near shin behind their knee, take the ankle with both hands and drive your hips in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the calf slicer from inside sankaku. Complete guide coverin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Inside Sankaku",
-  "description": "Master the calf slicer from inside sankaku. Complete guide covering setup, execution mechanics, defense strategies, and safety for this advanced compression.",
+  "description": "The Calf Slicer from Inside Sankaku punishes a hidden heel. Put your near shin behind their knee, take the ankle with both hands and drive your hips in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

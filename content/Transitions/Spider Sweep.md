@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Spider Sweep in BJJ. Complete guide to executing this high-percentage sweep from Spider Guard using sleeve grips and bicep pressure to Mount."
+description: "The Spider Sweep pulls one of their sleeves across your body as the opposite foot pushes up on the bicep, tipping them diagonally so you reach Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spider Sweep in BJJ. Complete guide to executing this h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Sweep",
-  "description": "Master the Spider Sweep in BJJ. Complete guide to executing this high-percentage sweep from Spider Guard using sleeve grips and bicep pressure to Mount.",
+  "description": "The Spider Sweep pulls one of their sleeves across your body as the opposite foot pushes up on the bicep, tipping them diagonally so you reach Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Twister Entry | BJJ Technique | BJJ Graph"
-description: "Learn the Twister entry from Cross Body Ride in BJJ. Step-by-step leg threading to Twister Control with figure-four mechanics and defensive counters."
+description: "From Cross Body Ride, the Twister Entry slides your near leg between their thighs from behind, then brings the other leg over to lock the figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Twister entry from Cross Body Ride in BJJ. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister Entry",
-  "description": "Learn the Twister entry from Cross Body Ride in BJJ. Step-by-step leg threading to Twister Control with figure-four mechanics and defensive counters.",
+  "description": "From Cross Body Ride, the Twister Entry slides your near leg between their thighs from behind, then brings the other leg over to lock the figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

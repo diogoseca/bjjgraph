@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Ezekiel Choke from Side Control with this complete BJJ guide covering sleeve grip setup, finishing mechanics, defense, and training drills."
+description: "From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, lay the free forearm on the throat and squeeze."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ezekiel Choke from Side Control with this complete BJJ 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Side Control",
-  "description": "Master the Ezekiel Choke from Side Control with this complete BJJ guide covering sleeve grip setup, finishing mechanics, defense, and training drills.",
+  "description": "From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, lay the free forearm on the throat and squeeze.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Modified Mount | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Modified Mount. Learn grip mechanics, rotational finishing details, and defensive strategies for this high-percentage submission."
+description: "The Kimura from Modified Mount leaves your posted leg to hold balance while both hands work. Take the near wrist, lock a figure four and rotate the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Modified Mount. Learn grip me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Modified Mount",
-  "description": "Master the Kimura shoulder lock from Modified Mount. Learn grip mechanics, rotational finishing details, and defensive strategies for this high-percentage submission.",
+  "description": "The Kimura from Modified Mount leaves your posted leg to hold balance while both hands work. Take the near wrist, lock a figure four and rotate the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

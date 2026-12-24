@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Entry from Top | BJJ Technique | BJJ Graph"
-description: "Master the Saddle Entry from Top in BJJ. Step-by-step leg entanglement technique for entering the Saddle from passing positions with expert execution details."
+description: "Saddle Entry from Top captures their near leg from a passing position, steps over it and threads your leg under, locking the Saddle as you fall to a hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Saddle Entry from Top in BJJ. Step-by-step leg entangle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Entry from Top",
-  "description": "Master the Saddle Entry from Top in BJJ. Step-by-step leg entanglement technique for entering the Saddle from passing positions with expert execution details.",
+  "description": "Saddle Entry from Top captures their near leg from a passing position, steps over it and threads your leg under, locking the Saddle as you fall to a hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

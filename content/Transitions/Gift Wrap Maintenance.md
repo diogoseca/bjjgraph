@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap Maintenance in BJJ. Learn arm trap retention, control cycling, and systematic methods to prevent escape from this dominant back position."
+description: "Gift Wrap Maintenance keeps their trapped arm high across the chest while you press your hips in, check your hooks and follow each turn they make."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap Maintenance in BJJ. Learn arm trap retention, con
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Maintenance",
-  "description": "Master Gift Wrap Maintenance in BJJ. Learn arm trap retention, control cycling, and systematic methods to prevent escape from this dominant back position.",
+  "description": "Gift Wrap Maintenance keeps their trapped arm high across the chest while you press your hips in, check your hooks and follow each turn they make.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

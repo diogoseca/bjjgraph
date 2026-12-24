@@ -4,7 +4,7 @@
 
 ---
 title: "S-Mount Transition | BJJ Technique | BJJ Graph"
-description: "Master S-Mount Transition in BJJ. Step-by-step execution from Modified Mount to S Mount for armbar setups with complete attacker and defender guides."
+description: "The S-Mount Transition leaves Modified Mount by sliding one leg under their far shoulder and swinging the other over their head to isolate the near arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master S-Mount Transition in BJJ. Step-by-step execution from Modi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S-Mount Transition",
-  "description": "Master S-Mount Transition in BJJ. Step-by-step execution from Modified Mount to S Mount for armbar setups with complete attacker and defender guides.",
+  "description": "The S-Mount Transition leaves Modified Mount by sliding one leg under their far shoulder and swinging the other over their head to isolate the near arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

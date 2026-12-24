@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Setup from De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the Triangle Setup from De La Riva Guard in BJJ. Complete guide to arm isolation, posture breaking, and triangle lock mechanics using DLR hooks."
+description: "The Triangle Setup from De La Riva pulls their far arm across with a cross sleeve grip, then your free foot leaves their hip and swings behind the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Triangle Setup from De La Riva Guard in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Setup from De La Riva",
-  "description": "Master the Triangle Setup from De La Riva Guard in BJJ. Complete guide to arm isolation, posture breaking, and triangle lock mechanics using DLR hooks.",
+  "description": "The Triangle Setup from De La Riva pulls their far arm across with a cross sleeve grip, then your free foot leaves their hip and swings behind the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Piranha Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Piranha Guard Sweep in BJJ. Lapel-based sweep to mount using collar tension and hip mechanics. Full attacker and defender breakdown included."
+description: "The Piranha Guard Sweep uses their lapel, fed through your legs, as a pulley. Pull them forward, hip out, add a butterfly hook and drive over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Piranha Guard Sweep in BJJ. Lapel-based sweep to mount 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Piranha Guard Sweep",
-  "description": "Master the Piranha Guard Sweep in BJJ. Lapel-based sweep to mount using collar tension and hip mechanics. Full attacker and defender breakdown included.",
+  "description": "The Piranha Guard Sweep uses their lapel, fed through your legs, as a pulley. Pull them forward, hip out, add a butterfly hook and drive over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

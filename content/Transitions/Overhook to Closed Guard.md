@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook to Closed Guard | BJJ Technique | BJJ Graph"
-description: "Master the Overhook to Closed Guard transition in BJJ. Learn guard consolidation techniques using overhook control to lock closed guard and expand your offense."
+description: "Overhook to Closed Guard trades a threatened overhook for locked legs. Pull their posture down, control the free arm, walk your hips in and cross your ankles."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Overhook to Closed Guard transition in BJJ. Learn guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook to Closed Guard",
-  "description": "Master the Overhook to Closed Guard transition in BJJ. Learn guard consolidation techniques using overhook control to lock closed guard and expand your offense.",
+  "description": "Overhook to Closed Guard trades a threatened overhook for locked legs. Pull their posture down, control the free arm, walk your hips in and cross your ankles.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

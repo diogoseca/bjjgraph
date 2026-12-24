@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Break | BJJ Technique | BJJ Graph"
-description: "Master grip breaking in BJJ with systematic hand fighting methods. Learn two-on-one control, directional force, and grip chains for guard play."
+description: "A Grip Break puts both your hands on one of theirs and pushes toward the thumb side, then you take a grip of your own before they grab again."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master grip breaking in BJJ with systematic hand fighting methods.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Break",
-  "description": "Master grip breaking in BJJ with systematic hand fighting methods. Learn two-on-one control, directional force, and grip chains for guard play.",
+  "description": "A Grip Break puts both your hands on one of theirs and pushes toward the thumb side, then you take a grip of your own before they grab again.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

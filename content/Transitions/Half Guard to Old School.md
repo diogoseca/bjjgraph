@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Old School | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Old School from half guard bottom. Learn lockdown setup, underhook establishment, and head control for this essential 10th Planet sweep position."
+description: "Half Guard to Old School starts from the bottom with the lockdown. Pump it to disrupt their base, turn to your side, dig a deep underhook and control the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Old School from half guard bottom. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Old School",
-  "description": "Master the Transition to Old School from half guard bottom. Learn lockdown setup, underhook establishment, and head control for this essential 10th Planet sweep position.",
+  "description": "Half Guard to Old School starts from the bottom with the lockdown. Pump it to disrupt their base, turn to your side, dig a deep underhook and control the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Fight Escape from Rear Triangle | BJJ Technique | BJJ Graph"
-description: "Master the grip fight escape from rear triangle in BJJ. Systematic hand fighting and arm extraction techniques to break free and recover to turtle position."
+description: "The Grip Fight Escape from Rear Triangle uses your free hand on their ankle where it hooks under the knee, opens the lock and draws your arm out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the grip fight escape from rear triangle in BJJ. Systematic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Fight Escape from Rear Triangle",
-  "description": "Master the grip fight escape from rear triangle in BJJ. Systematic hand fighting and arm extraction techniques to break free and recover to turtle position.",
+  "description": "The Grip Fight Escape from Rear Triangle uses your free hand on their ankle where it hooks under the knee, opens the lock and draws your arm out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

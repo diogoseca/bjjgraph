@@ -4,7 +4,7 @@
 
 ---
 title: "Tomahawk Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Tomahawk Sweep from X-Guard in BJJ. Dynamic hook leverage sweep using angular momentum and chopping motion to reach dominant mount position."
+description: "The Tomahawk Sweep chops your top X-Guard hook across a standing opponent's hip while the bottom hook extends, tipping them over so you follow into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Tomahawk Sweep from X-Guard in BJJ. Dynamic hook levera
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tomahawk Sweep",
-  "description": "Master the Tomahawk Sweep from X-Guard in BJJ. Dynamic hook leverage sweep using angular momentum and chopping motion to reach dominant mount position.",
+  "description": "The Tomahawk Sweep chops your top X-Guard hook across a standing opponent\u0027s hip while the bottom hook extends, tipping them over so you follow into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

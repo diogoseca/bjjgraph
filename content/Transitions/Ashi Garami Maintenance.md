@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Ashi Garami maintenance in BJJ. Complete guide to systematic leg entanglement retention, connection point management, and escape prevention drills."
+description: "Ashi Garami Maintenance keeps you on their leg from the bottom. Stay close with your hips, hold ankle grips, follow their turns and hook again when cleared."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ashi Garami maintenance in BJJ. Complete guide to systemati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami Maintenance",
-  "description": "Master Ashi Garami maintenance in BJJ. Complete guide to systematic leg entanglement retention, connection point management, and escape prevention drills.",
+  "description": "Ashi Garami Maintenance keeps you on their leg from the bottom. Stay close with your hips, hold ankle grips, follow their turns and hook again when cleared.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

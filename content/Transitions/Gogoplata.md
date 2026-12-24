@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata | BJJ Technique | BJJ Graph"
-description: "Master the Gogoplata submission from Rubber Guard in BJJ. Shin-across-throat choke from Mission Control with setup, finishing mechanics, and chain attacks."
+description: "The Gogoplata goes from Mission Control: let go of your shin, loop your foot over their shoulder and pull their head down onto the shin at the throat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gogoplata submission from Rubber Guard in BJJ. Shin-acr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata",
-  "description": "Master the Gogoplata submission from Rubber Guard in BJJ. Shin-across-throat choke from Mission Control with setup, finishing mechanics, and chain attacks.",
+  "description": "The Gogoplata goes from Mission Control: let go of your shin, loop your foot over their shoulder and pull their head down onto the shin at the throat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

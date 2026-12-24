@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar to Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Master the Kneebar to Ashi Garami transition in BJJ. Learn systematic leg reconfiguration from a defended kneebar into inside ashi-garami control position."
+description: "Kneebar to Ashi Garami leaves a defended kneebar for Inside Ashi-Garami. Your arms keep their lower leg while you thread one leg across their near hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar to Ashi Garami transition in BJJ. Learn systema
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar to Ashi Garami",
-  "description": "Master the Kneebar to Ashi Garami transition in BJJ. Learn systematic leg reconfiguration from a defended kneebar into inside ashi-garami control position.",
+  "description": "Kneebar to Ashi Garami leaves a defended kneebar for Inside Ashi-Garami. Your arms keep their lower leg while you thread one leg across their near hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

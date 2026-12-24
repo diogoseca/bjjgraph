@@ -4,7 +4,7 @@
 
 ---
 title: "Clock Choke from Rodeo Ride | BJJ Submission | BJJ Graph"
-description: "Master the Clock Choke from Rodeo Ride in BJJ. Learn gi-based blood choke mechanics using dynamic turtle control and circular walking pressure to finish."
+description: "From Rodeo Ride, the Clock Choke hides its collar feed behind a back take threat. Walk your hips in an arc around their head and sprawl your weight down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Clock Choke from Rodeo Ride in BJJ. Learn gi-based bloo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clock Choke from Rodeo Ride",
-  "description": "Master the Clock Choke from Rodeo Ride in BJJ. Learn gi-based blood choke mechanics using dynamic turtle control and circular walking pressure to finish.",
+  "description": "From Rodeo Ride, the Clock Choke hides its collar feed behind a back take threat. Walk your hips in an arc around their head and sprawl your weight down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

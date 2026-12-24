@@ -4,7 +4,7 @@
 
 ---
 title: "New York Entry from Rubber Guard | BJJ Technique | BJJ Graph"
-description: "Learn the New York entry from Rubber Guard position. Complete guide covering overhook threading mechanics, shin control, and 10th Planet system progression."
+description: "New York Entry from Rubber Guard lets your shin hold on its own while your arm swims deep around their trapped arm. Your other hand then takes the shin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the New York entry from Rubber Guard position. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Entry from Rubber Guard",
-  "description": "Learn the New York entry from Rubber Guard position. Complete guide covering overhook threading mechanics, shin control, and 10th Planet system progression.",
+  "description": "New York Entry from Rubber Guard lets your shin hold on its own while your arm swims deep around their trapped arm. Your other hand then takes the shin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

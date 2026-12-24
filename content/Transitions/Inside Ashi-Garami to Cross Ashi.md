@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami to Cross Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Inside Ashi-Garami to Cross Ashi transition in BJJ. Step-by-step leg reconfiguration mechanics for superior heel hook finishing angles."
+description: "Inside Ashi-Garami to Cross Ashi holds the heel while your inside leg anchors on their hip and the outside leg is drawn back and crossed over the shin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Ashi-Garami to Cross Ashi transition in BJJ. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami to Cross Ashi",
-  "description": "Master the Inside Ashi-Garami to Cross Ashi transition in BJJ. Step-by-step leg reconfiguration mechanics for superior heel hook finishing angles.",
+  "description": "Inside Ashi-Garami to Cross Ashi holds the heel while your inside leg anchors on their hip and the outside leg is drawn back and crossed over the shin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

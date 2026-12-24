@@ -4,7 +4,7 @@
 
 ---
 title: "Spine Lock | BJJ Submission Family | BJJ Graph"
-description: "Master the Spine Lock submission in BJJ. Learn advanced spinal compression techniques from truck and twister control positions targeting the lumbar spine."
+description: "The Spine Lock is a family of submissions from the Truck and Twister positions. It bends or twists the whole spine rather than one joint until they tap."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spine Lock submission in BJJ. Learn advanced spinal com
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Spine Lock",
-  "description": "Master the Spine Lock submission in BJJ. Learn advanced spinal compression techniques from truck and twister control positions targeting the lumbar spine.",
+  "description": "The Spine Lock is a family of submissions from the Truck and Twister positions. It bends or twists the whole spine rather than one joint until they tap.",
   "alternateName": ["Spinal Lock"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Combat Base | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slide from Combat Base in BJJ. High-percentage guard pass combining crossface pressure with knee cut mechanics to achieve side control."
+description: "Knee Slide from Combat Base angles your lead knee inward and cuts it over their thigh under a tight crossface, then swings the trailing foot free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slide from Combat Base in BJJ. High-percentage gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Combat Base",
-  "description": "Master the Knee Slide from Combat Base in BJJ. High-percentage guard pass combining crossface pressure with knee cut mechanics to achieve side control.",
+  "description": "Knee Slide from Combat Base angles your lead knee inward and cuts it over their thigh under a tight crossface, then swings the trailing foot free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Back Control | BJJ Submission | BJJ Graph"
-description: "Master the rear naked choke from back control. Complete guide to hand fighting, grip mechanics, choking sequences, and defensive strategies in BJJ."
+description: "The Rear Naked Choke from Back Control wins the hand fight, slides an arm across the neck, grips the other bicep and squeezes as your chest expands."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the rear naked choke from back control. Complete guide to h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Back Control",
-  "description": "Master the rear naked choke from back control. Complete guide to hand fighting, grip mechanics, choking sequences, and defensive strategies in BJJ.",
+  "description": "The Rear Naked Choke from Back Control wins the hand fight, slides an arm across the neck, grips the other bicep and squeezes as your chest expands.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

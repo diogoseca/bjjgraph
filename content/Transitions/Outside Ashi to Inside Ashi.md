@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi to Inside Ashi | BJJ Technique | BJJ Graph"
-description: "Master Outside Ashi to Inside Ashi counter-entanglement in BJJ. Guide to reversing leg lock position through leg threading, hip mechanics, and systematic reversal."
+description: "Outside Ashi to Inside Ashi answers being caught in their leg entanglement. Protect your heel, frame on their hips and thread your free leg across their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Outside Ashi to Inside Ashi counter-entanglement in BJJ. Gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi to Inside Ashi",
-  "description": "Master Outside Ashi to Inside Ashi counter-entanglement in BJJ. Guide to reversing leg lock position through leg threading, hip mechanics, and systematic reversal.",
+  "description": "Outside Ashi to Inside Ashi answers being caught in their leg entanglement. Protect your heel, frame on their hips and thread your free leg across their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

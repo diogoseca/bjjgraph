@@ -4,7 +4,7 @@
 
 ---
 title: "Ghost Escape from Side Control | BJJ Technique | BJJ Graph"
-description: "Learn the Ghost Escape from Side Control in BJJ. Expert guide covering turning mechanics, knee threading, and direct guard recovery techniques for all levels."
+description: "The Ghost Escape from Side Control turns your hips away with the crossface and threads your near knee during the turn, so you land in open guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Ghost Escape from Side Control in BJJ. Expert guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ghost Escape from Side Control",
-  "description": "Learn the Ghost Escape from Side Control in BJJ. Expert guide covering turning mechanics, knee threading, and direct guard recovery techniques for all levels.",
+  "description": "The Ghost Escape from Side Control turns your hips away with the crossface and threads your near knee during the turn, so you land in open guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

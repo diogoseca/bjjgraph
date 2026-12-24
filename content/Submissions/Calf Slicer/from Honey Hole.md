@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the calf slicer from Honey Hole position in BJJ. Complete guide covering compression mechanics, setup sequences, defensive counters, and training safety."
+description: "From Honey Hole, the Calf Slicer trades the heel hook for foot control. Keep your leg triangle tight, pull their foot to the buttock and press forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the calf slicer from Honey Hole position in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Honey Hole",
-  "description": "Master the calf slicer from Honey Hole position in BJJ. Complete guide covering compression mechanics, setup sequences, defensive counters, and training safety.",
+  "description": "From Honey Hole, the Calf Slicer trades the heel hook for foot control. Keep your leg triangle tight, pull their foot to the buttock and press forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pocket Half | BJJ Technique | BJJ Graph"
-description: "Master the Smash Pocket Half pass in BJJ. Pressure-based technique to neutralize the deep underhook pocket half guard and flatten the opponent for passing."
+description: "The Smash Pocket Half collapses their hip frame before removing the underhook, then pins the near shoulder to leave them in Flattened Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Smash Pocket Half pass in BJJ. Pressure-based technique
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pocket Half",
-  "description": "Master the Smash Pocket Half pass in BJJ. Pressure-based technique to neutralize the deep underhook pocket half guard and flatten the opponent for passing.",
+  "description": "The Smash Pocket Half collapses their hip frame before removing the underhook, then pins the near shoulder to leave them in Flattened Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

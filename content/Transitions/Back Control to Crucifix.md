@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Crucifix | BJJ Technique | BJJ Graph"
-description: "Learn Back Control to Crucifix in BJJ. Step-by-step execution from back mount to crucifix control with arm trapping mechanics and submissions."
+description: "Back Control to Crucifix baits a defending hand with a choke threat. Your knee goes over that near arm and your armpit gathers the far one, tying up both."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Back Control to Crucifix in BJJ. Step-by-step execution from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Crucifix",
-  "description": "Learn Back Control to Crucifix in BJJ. Step-by-step execution from back mount to crucifix control with arm trapping mechanics and submissions.",
+  "description": "Back Control to Crucifix baits a defending hand with a choke threat. Your knee goes over that near arm and your armpit gathers the far one, tying up both.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

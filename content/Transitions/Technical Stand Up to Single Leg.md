@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up to Single Leg | BJJ Technique | BJJ Graph"
-description: "Master the Technical Stand Up to Single Leg in BJJ. Chain defensive standup into offensive single leg takedown from turtle or seated positions."
+description: "Technical Stand Up to Single Leg takes you from Turtle or seated to your feet. As they reach or step in, change level and wrap both arms round a leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Technical Stand Up to Single Leg in BJJ. Chain defensiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up to Single Leg",
-  "description": "Master the Technical Stand Up to Single Leg in BJJ. Chain defensive standup into offensive single leg takedown from turtle or seated positions.",
+  "description": "Technical Stand Up to Single Leg takes you from Turtle or seated to your feet. As they reach or step in, change level and wrap both arms round a leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

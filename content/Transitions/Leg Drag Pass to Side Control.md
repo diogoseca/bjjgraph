@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Pass to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Leg Drag Pass to Side Control in BJJ. Step-by-step consolidation from leg drag position into stable side control with expert techniques."
+description: "Leg Drag Pass to Side Control locks in the pass. Get your crossface before letting go of the leg, then block their far hip and turn across their body."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Drag Pass to Side Control in BJJ. Step-by-step cons
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Pass to Side Control",
-  "description": "Master the Leg Drag Pass to Side Control in BJJ. Step-by-step consolidation from leg drag position into stable side control with expert techniques.",
+  "description": "Leg Drag Pass to Side Control locks in the pass. Get your crossface before letting go of the leg, then block their far hip and turn across their body.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

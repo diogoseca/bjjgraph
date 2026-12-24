@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Turtle to Back Take in BJJ. Complete guide covering seatbelt control, hook insertion sequence, and securing dominant back mount from turtle."
+description: "In the Turtle to Back Take you hook over their near hip, slide the bottom leg underneath, clear the way with your free leg and bring the top hook in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Turtle to Back Take in BJJ. Complete guide covering sea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Back Take",
-  "description": "Master the Turtle to Back Take in BJJ. Complete guide covering seatbelt control, hook insertion sequence, and securing dominant back mount from turtle.",
+  "description": "In the Turtle to Back Take you hook over their near hip, slide the bottom leg underneath, clear the way with your free leg and bring the top hook in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

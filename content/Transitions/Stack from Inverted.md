@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Inverted | BJJ Technique | BJJ Graph"
-description: "Master the stack pass from inverted guard in BJJ. Complete guide to stacking mechanics, pressure control, and passing against inverted guard opponents."
+description: "Stack from Inverted grips their pants or hips as they invert, then drives your chest down to fold them over their head and pass on one side into half."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the stack pass from inverted guard in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Inverted",
-  "description": "Master the stack pass from inverted guard in BJJ. Complete guide to stacking mechanics, pressure control, and passing against inverted guard opponents.",
+  "description": "Stack from Inverted grips their pants or hips as they invert, then drives your chest down to fold them over their head and pass on one side into half.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

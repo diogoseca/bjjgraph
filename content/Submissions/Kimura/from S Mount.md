@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from S Mount | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from S Mount in BJJ. Complete finishing guide covering figure-four grip mechanics, rotational pressure, and defensive counters for grapplers."
+description: "The Kimura from S Mount catches the near arm when they bend it against the armbar. Pin the elbow to the mat and move the hand toward their lower back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from S Mount in BJJ. Complete fini
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from S Mount",
-  "description": "Master the Kimura shoulder lock from S Mount in BJJ. Complete finishing guide covering figure-four grip mechanics, rotational pressure, and defensive counters for grapplers.",
+  "description": "The Kimura from S Mount catches the near arm when they bend it against the armbar. Pin the elbow to the mat and move the hand toward their lower back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

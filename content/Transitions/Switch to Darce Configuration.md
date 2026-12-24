@@ -4,7 +4,7 @@
 
 ---
 title: "Switch to Darce Configuration | BJJ Technique | BJJ Graph"
-description: "Learn Switch to Darce Configuration from bottom Buggy Choke: as the top player postures up, keep the head and arm, let go of the leg and come out to a front headlock."
+description: "Switch to Darce Configuration answers a top player lifting out of your Buggy Choke. Keep their head and arm, drop the leg link and spin out to their head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Switch to Darce Configuration from bottom Buggy Choke: as th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Switch to Darce Configuration",
-  "description": "Learn Switch to Darce Configuration from bottom Buggy Choke: as the top player postures up, keep the head and arm, let go of the leg and come out to a front headlock.",
+  "description": "Switch to Darce Configuration answers a top player lifting out of your Buggy Choke. Keep their head and arm, drop the leg link and spin out to their head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

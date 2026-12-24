@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Kesa Gatame to Mount transition in BJJ. Complete guide covering step-over mechanics, timing windows, and pressure maintenance for kesa gatame advancement."
+description: "From Kesa Gatame to Mount, you pin with hip pressure, take hold of the far hip and swing your far leg over their body while staying hip to hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kesa Gatame to Mount transition in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Mount",
-  "description": "Master the Kesa Gatame to Mount transition in BJJ. Complete guide covering step-over mechanics, timing windows, and pressure maintenance for kesa gatame advancement.",
+  "description": "From Kesa Gatame to Mount, you pin with hip pressure, take hold of the far hip and swing your far leg over their body while staying hip to hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

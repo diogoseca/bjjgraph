@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Shoulder of Justice | BJJ Technique | BJJ Graph"
-description: "Master framing from Shoulder of Justice in BJJ. Defensive guide to creating structural frames, relieving jaw pressure, and transitioning to side control bottom."
+description: "Frame from Shoulder of Justice only takes away the jaw pressure: your forearm bone shifts the angle of their shoulder, so you end up in plain Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master framing from Shoulder of Justice in BJJ. Defensive guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Shoulder of Justice",
-  "description": "Master framing from Shoulder of Justice in BJJ. Defensive guide to creating structural frames, relieving jaw pressure, and transitioning to side control bottom.",
+  "description": "Frame from Shoulder of Justice only takes away the jaw pressure: your forearm bone shifts the angle of their shoulder, so you end up in plain Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

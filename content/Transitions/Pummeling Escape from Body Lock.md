@@ -4,7 +4,7 @@
 
 ---
 title: "Pummeling Escape from Body Lock | BJJ Technique | BJJ Graph"
-description: "Master the pummeling escape from body lock in BJJ. Complete guide to underhook fighting mechanics for breaking free and recovering neutral standing position."
+description: "The Pummeling Escape from Body Lock works your elbows and forearms inside their grip. Lower your base, turn your hips and drive outward to break the lock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the pummeling escape from body lock in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pummeling Escape from Body Lock",
-  "description": "Master the pummeling escape from body lock in BJJ. Complete guide to underhook fighting mechanics for breaking free and recovering neutral standing position.",
+  "description": "The Pummeling Escape from Body Lock works your elbows and forearms inside their grip. Lower your base, turn your hips and drive outward to break the lock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

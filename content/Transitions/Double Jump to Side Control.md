@@ -4,7 +4,7 @@
 
 ---
 title: "Double Jump to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Double Jump to Side Control transition in BJJ. Systematic approach to consolidating side control from turtle top leg hooks when back take is defended."
+description: "When the back will not open, Double Jump to Side Control takes out your hooks one at a time and walks your hips around the turtle to flatten it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Jump to Side Control transition in BJJ. Systemat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Jump to Side Control",
-  "description": "Master the Double Jump to Side Control transition in BJJ. Systematic approach to consolidating side control from turtle top leg hooks when back take is defended.",
+  "description": "When the back will not open, Double Jump to Side Control takes out your hooks one at a time and walks your hips around the turtle to flatten it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

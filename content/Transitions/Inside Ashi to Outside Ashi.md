@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi to Outside Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Inside Ashi to Outside Ashi transition in BJJ. Learn systematic leg reconfiguration for outside heel hook access and advanced entanglement control."
+description: "Moving from Inside Ashi to Outside Ashi, you keep the heel, rotate your hips outward, take your inside leg off their hip and lock the triangle anew."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Ashi to Outside Ashi transition in BJJ. Learn sy
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi to Outside Ashi",
-  "description": "Master the Inside Ashi to Outside Ashi transition in BJJ. Learn systematic leg reconfiguration for outside heel hook access and advanced entanglement control.",
+  "description": "Moving from Inside Ashi to Outside Ashi, you keep the heel, rotate your hips outward, take your inside leg off their hip and lock the triangle anew.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

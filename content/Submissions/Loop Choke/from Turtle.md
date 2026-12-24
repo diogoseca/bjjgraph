@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Turtle | BJJ Submission | BJJ Graph"
-description: "Master the loop choke from turtle in BJJ. Learn cross-collar grip mechanics, rolling finishes, and defensive counters for this high-percentage gi submission."
+description: "The Loop Choke from Turtle feeds a deep cross collar grip into their far lapel. Control their head, then roll forward to tighten the loop around the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the loop choke from turtle in BJJ. Learn cross-collar grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Turtle",
-  "description": "Master the loop choke from turtle in BJJ. Learn cross-collar grip mechanics, rolling finishes, and defensive counters for this high-percentage gi submission.",
+  "description": "The Loop Choke from Turtle feeds a deep cross collar grip into their far lapel. Control their head, then roll forward to tighten the loop around the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag from Headquarters | BJJ Technique | BJJ Graph"
-description: "Master the leg drag pass from headquarters in BJJ. Step-by-step guide covering execution mechanics, defensive counters, and training drills for guard passing."
+description: "Leg Drag from Headquarters starts with their leg held between yours. You grip the ankle or heel, pull that leg across their body and pin it with your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the leg drag pass from headquarters in BJJ. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag from Headquarters",
-  "description": "Master the leg drag pass from headquarters in BJJ. Step-by-step guide covering execution mechanics, defensive counters, and training drills for guard passing.",
+  "description": "Leg Drag from Headquarters starts with their leg held between yours. You grip the ankle or heel, pull that leg across their body and pin it with your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

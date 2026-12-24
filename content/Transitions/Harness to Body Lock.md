@@ -4,7 +4,7 @@
 
 ---
 title: "Harness to Body Lock | BJJ Technique | BJJ Graph"
-description: "Master the Harness to Body Lock transition in BJJ. Learn grip switching mechanics, hip positioning, and control transfer for standing back control advancement."
+description: "Harness to Body Lock is for when they stand to shed your hooks. Stay chest to back, rise with them and slide your locked hands down around the waist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Harness to Body Lock transition in BJJ. Learn grip swit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness to Body Lock",
-  "description": "Master the Harness to Body Lock transition in BJJ. Learn grip switching mechanics, hip positioning, and control transfer for standing back control advancement.",
+  "description": "Harness to Body Lock is for when they stand to shed your hooks. Stay chest to back, rise with them and slide your locked hands down around the waist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

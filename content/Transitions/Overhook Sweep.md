@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Overhook Sweep from closed guard in BJJ. Complete guide covering execution, chain attacks, defense strategies, and training progressions."
+description: "The Overhook Sweep catches the arm they post on the mat in Closed Guard. Overhook it, angle your hips away, open your guard and roll them over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Overhook Sweep from closed guard in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Sweep",
-  "description": "Master the Overhook Sweep from closed guard in BJJ. Complete guide covering execution, chain attacks, defense strategies, and training progressions.",
+  "description": "The Overhook Sweep catches the arm they post on the mat in Closed Guard. Overhook it, angle your hips away, open your guard and roll them over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

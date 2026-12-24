@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Guard to Worm Guard | BJJ Technique | BJJ Graph"
-description: "Learn Ringworm Guard to Worm Guard transition in BJJ. Lapel reconfiguration for deeper control with systematic threading mechanics and timing."
+description: "Ringworm Guard to Worm Guard rebuilds a failing wrap. Secure another grip, hip away, release for a moment and pass the lapel under their thigh to your shin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Ringworm Guard to Worm Guard transition in BJJ. Lapel reconf
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Guard to Worm Guard",
-  "description": "Learn Ringworm Guard to Worm Guard transition in BJJ. Lapel reconfiguration for deeper control with systematic threading mechanics and timing.",
+  "description": "Ringworm Guard to Worm Guard rebuilds a failing wrap. Secure another grip, hip away, release for a moment and pass the lapel under their thigh to your shin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

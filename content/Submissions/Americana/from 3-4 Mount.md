@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from 3-4 Mount | BJJ Submission | BJJ Graph"
-description: "Master the Americana from 3-4 Mount in BJJ. Step-by-step shoulder lock setup, grip mechanics, finishing details, defensive counters, and safety protocols."
+description: "The Americana from 3-4 Mount puts a figure four on their near arm. Pin the wrist to the mat, settle chest weight and paint the wrist toward their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana from 3-4 Mount in BJJ. Step-by-step shoulder 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from 3-4 Mount",
-  "description": "Master the Americana from 3-4 Mount in BJJ. Step-by-step shoulder lock setup, grip mechanics, finishing details, defensive counters, and safety protocols.",
+  "description": "The Americana from 3-4 Mount puts a figure four on their near arm. Pin the wrist to the mat, settle chest weight and paint the wrist toward their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

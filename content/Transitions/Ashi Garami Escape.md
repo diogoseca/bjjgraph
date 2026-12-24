@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami Escape | BJJ Technique | BJJ Graph"
-description: "Master Ashi Garami escape techniques in BJJ. Learn systematic leg extraction, hip positioning, grip fighting, and defensive principles against leg locks."
+description: "The Ashi Garami Escape frees your leg in order: protect the heel, fight their grips, turn your hips away, clear the bottom leg, then the top, and pull out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ashi Garami escape techniques in BJJ. Learn systematic leg 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami Escape",
-  "description": "Master Ashi Garami escape techniques in BJJ. Learn systematic leg extraction, hip positioning, grip fighting, and defensive principles against leg locks.",
+  "description": "The Ashi Garami Escape frees your leg in order: protect the heel, fight their grips, turn your hips away, clear the bottom leg, then the top, and pull out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

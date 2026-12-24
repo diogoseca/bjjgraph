@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Outside Ashi | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from Outside Ashi-Garami in BJJ. Complete guide to rotational foot lock mechanics, safe finishing technique, and defensive strategies."
+description: "With your own leg caught, the Toe Hold from Outside Ashi attacks from the top. Reach for their near hooking foot and draw it tight against your chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from Outside Ashi-Garami in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Outside Ashi",
-  "description": "Master the toe hold from Outside Ashi-Garami in BJJ. Complete guide to rotational foot lock mechanics, safe finishing technique, and defensive strategies.",
+  "description": "With your own leg caught, the Toe Hold from Outside Ashi attacks from the top. Reach for their near hooking foot and draw it tight against your chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Quarter Guard | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Quarter Guard from Half Guard Top. Learn systematic leg extraction, pressure application, and passing progression to advance position."
+description: "Half Guard to Quarter Guard inches your trapped leg past their hips. Crossface, push down the knee shield and use the trapped knee as a wedge against them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Quarter Guard from Half Guard Top. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Quarter Guard",
-  "description": "Master the Transition to Quarter Guard from Half Guard Top. Learn systematic leg extraction, pressure application, and passing progression to advance position.",
+  "description": "Half Guard to Quarter Guard inches your trapped leg past their hips. Crossface, push down the knee shield and use the trapped knee as a wedge against them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

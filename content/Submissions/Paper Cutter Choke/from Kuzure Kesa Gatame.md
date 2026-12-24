@@ -4,7 +4,7 @@
 
 ---
 title: "Paper Cutter Choke from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the paper cutter choke from kuzure kesa-gatame. Complete guide covering lapel grip mechanics, finishing details, and defense strategies."
+description: "The Paper Cutter Choke from Kuzure Kesa Gatame passes the far lapel behind the neck into your near hand, then the bony forearm cuts down across the throat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the paper cutter choke from kuzure kesa-gatame. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Paper Cutter Choke from Kuzure Kesa Gatame",
-  "description": "Master the paper cutter choke from kuzure kesa-gatame. Complete guide covering lapel grip mechanics, finishing details, and defense strategies.",
+  "description": "The Paper Cutter Choke from Kuzure Kesa Gatame passes the far lapel behind the neck into your near hand, then the bony forearm cuts down across the throat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

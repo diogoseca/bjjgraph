@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount to Mount | BJJ Technique | BJJ Graph"
-description: "Master Technical Mount to Mount consolidation in BJJ. Learn leg retraction mechanics, pressure maintenance, and escape prevention for dominant mount cycling."
+description: "Technical Mount to Mount brings your posted leg back once the armbar or back take has passed. Drive your weight forward first, then slide the foot back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Technical Mount to Mount consolidation in BJJ. Learn leg re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount to Mount",
-  "description": "Master Technical Mount to Mount consolidation in BJJ. Learn leg retraction mechanics, pressure maintenance, and escape prevention for dominant mount cycling.",
+  "description": "Technical Mount to Mount brings your posted leg back once the armbar or back take has passed. Drive your weight forward first, then slide the foot back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

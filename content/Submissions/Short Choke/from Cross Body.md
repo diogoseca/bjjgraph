@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Cross Body | BJJ Submission | BJJ Graph"
-description: "Master the Short Choke from Cross Body Ride in BJJ. Complete guide covering forearm choke mechanics, finishing pressure, and defensive strategies with safety protocols."
+description: "The Short Choke from Cross Body slides your far forearm under a turtled opponent's chin. Control their head first, lock your hands and drive your weight down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Short Choke from Cross Body Ride in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Cross Body",
-  "description": "Master the Short Choke from Cross Body Ride in BJJ. Complete guide covering forearm choke mechanics, finishing pressure, and defensive strategies with safety protocols.",
+  "description": "The Short Choke from Cross Body slides your far forearm under a turtled opponent\u0027s chin. Control their head first, lock your hands and drive your weight down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

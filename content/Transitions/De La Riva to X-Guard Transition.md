@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva to X-Guard Transition | BJJ Technique | BJJ Graph"
-description: "Master the De La Riva to X-Guard transition in BJJ. Convert DLR hook control into powerful X-Guard elevation and sweeping position with systematic entries."
+description: "De La Riva to X-Guard Transition is for a passer standing upright: swap the single hook for two hooks under them and lift instead of pulling forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the De La Riva to X-Guard transition in BJJ. Convert DLR ho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva to X-Guard Transition",
-  "description": "Master the De La Riva to X-Guard transition in BJJ. Convert DLR hook control into powerful X-Guard elevation and sweeping position with systematic entries.",
+  "description": "De La Riva to X-Guard Transition is for a passer standing upright: swap the single hook for two hooks under them and lift instead of pulling forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

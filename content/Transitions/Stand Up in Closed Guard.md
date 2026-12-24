@@ -4,7 +4,7 @@
 
 ---
 title: "Stand Up in Closed Guard | BJJ Technique | BJJ Graph"
-description: "Master the stand up in closed guard in BJJ. Complete guide to standing guard breaks with proper mechanics, balance, and transitions to high-percentage passing."
+description: "Stand Up in Closed Guard rebuilds your posture, plants your hands on their hips and rises one foot at a time until their crossed ankles come apart."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the stand up in closed guard in BJJ. Complete guide to stan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stand Up in Closed Guard",
-  "description": "Master the stand up in closed guard in BJJ. Complete guide to standing guard breaks with proper mechanics, balance, and transitions to high-percentage passing.",
+  "description": "Stand Up in Closed Guard rebuilds your posture, plants your hands on their hips and rises one foot at a time until their crossed ankles come apart.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

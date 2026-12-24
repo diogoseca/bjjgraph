@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt to Full Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Seat Belt to Full Back Control transition in BJJ. Secure hooks and consolidate dominant 4-point back position from seat belt grip for maximum control."
+description: "Seat Belt to Full Back Control adds your hooks to the upper grip. The bottom hook goes inside their thigh first, then the top one inside the far thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Seat Belt to Full Back Control transition in BJJ. Secur
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt to Full Back Control",
-  "description": "Master the Seat Belt to Full Back Control transition in BJJ. Secure hooks and consolidate dominant 4-point back position from seat belt grip for maximum control.",
+  "description": "Seat Belt to Full Back Control adds your hooks to the upper grip. The bottom hook goes inside their thigh first, then the top one inside the far thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

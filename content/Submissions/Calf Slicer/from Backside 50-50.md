@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Backside 50-50 | BJJ Submission | BJJ Graph"
-description: "Master the calf slicer from backside 50-50 with expert finishing mechanics, defensive strategies, safety protocols, and progressive training methods."
+description: "A bent knee is the cue for the Calf Slicer from Backside 50-50. Your near shin goes in behind it, then you control their foot and push your hips up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the calf slicer from backside 50-50 with expert finishing m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Backside 50-50",
-  "description": "Master the calf slicer from backside 50-50 with expert finishing mechanics, defensive strategies, safety protocols, and progressive training methods.",
+  "description": "A bent knee is the cue for the Calf Slicer from Backside 50-50. Your near shin goes in behind it, then you control their foot and push your hips up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

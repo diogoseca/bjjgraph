@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from New York | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from New York rubber guard. Learn overhook arm isolation, prone rotation mechanics, and high-leverage finishing details."
+description: "From New York, the Belly Down Armbar turns your deep overhook into arm isolation. Swing your outside leg over their head, shrimp out and rotate prone."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from New York rubber guard. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from New York",
-  "description": "Master the belly down armbar finish from New York rubber guard. Learn overhook arm isolation, prone rotation mechanics, and high-leverage finishing details.",
+  "description": "From New York, the Belly Down Armbar turns your deep overhook into arm isolation. Swing your outside leg over their head, shrimp out and rotate prone.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Break and Pass | BJJ Technique | BJJ Graph"
-description: "Master Lockdown Break and Pass in BJJ. Systematic leg extraction from Electric Chair to Side Control with limp leg concept and immediate passing."
+description: "The Lockdown Break and Pass gets you out of the Electric Chair. Drive your chest forward, relax the trapped leg, open their foot triangle and pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lockdown Break and Pass in BJJ. Systematic leg extraction f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Break and Pass",
-  "description": "Master Lockdown Break and Pass in BJJ. Systematic leg extraction from Electric Chair to Side Control with limp leg concept and immediate passing.",
+  "description": "The Lockdown Break and Pass gets you out of the Electric Chair. Drive your chest forward, relax the trapped leg, open their foot triangle and pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

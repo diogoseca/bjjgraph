@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Escape to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the body triangle escape to side control in BJJ. Complete guide to clearing the figure-four lock, protecting your neck, and recovering position."
+description: "The Body Triangle Escape to Side Control goes after the foot tucked behind their knee. Guard your neck first, break the lock, then turn into them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the body triangle escape to side control in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Escape to Side Control",
-  "description": "Master the body triangle escape to side control in BJJ. Complete guide to clearing the figure-four lock, protecting your neck, and recovering position.",
+  "description": "The Body Triangle Escape to Side Control goes after the foot tucked behind their knee. Guard your neck first, break the lock, then turn into them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

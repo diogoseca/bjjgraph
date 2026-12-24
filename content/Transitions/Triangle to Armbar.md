@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Armbar | BJJ Technique | BJJ Graph"
-description: "Learn Triangle to Armbar transition in BJJ. Step-by-step execution from triangle control to armbar finish. High-percentage submission chain for guard players."
+description: "Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and fall back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Triangle to Armbar transition in BJJ. Step-by-step execution
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Armbar",
-  "description": "Learn Triangle to Armbar transition in BJJ. Step-by-step execution from triangle control to armbar finish. High-percentage submission chain for guard players.",
+  "description": "Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and fall back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

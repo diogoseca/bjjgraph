@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master the Loop Choke from Closed Guard in BJJ. Step-by-step guide covering collar grip setup, turning mechanics, and finishing this blood choke from guard bottom."
+description: "The Loop Choke from Closed Guard feeds a deep cross collar as the top player postures to open your legs. You hip out and turn under to tighten the loop."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Loop Choke from Closed Guard in BJJ. Step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Closed Guard",
-  "description": "Master the Loop Choke from Closed Guard in BJJ. Step-by-step guide covering collar grip setup, turning mechanics, and finishing this blood choke from guard bottom.",
+  "description": "The Loop Choke from Closed Guard feeds a deep cross collar as the top player postures to open your legs. You hip out and turn under to tighten the loop.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

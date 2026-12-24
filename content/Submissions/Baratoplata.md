@@ -4,7 +4,7 @@
 
 ---
 title: "Baratoplata | BJJ Submission Family | BJJ Graph"
-description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission from rubber guard combining omoplata mechanics with arm weave isolation for devastating finishing pressure."
+description: "The Baratoplata, a shoulder lock of the omoplata family, weaves your arm through their trapped one. It is usually set up from positions in rubber guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission f
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Baratoplata",
-  "description": "Master the Baratoplata shoulder lock in BJJ. Advanced submission from rubber guard combining omoplata mechanics with arm weave isolation for devastating finishing pressure.",
+  "description": "The Baratoplata, a shoulder lock of the omoplata family, weaves your arm through their trapped one. It is usually set up from positions in rubber guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Break Overhook Guard | BJJ Technique | BJJ Graph"
-description: "Master the Break Overhook Guard technique in BJJ. Complete guide to stripping overhook control from guard top with systematic grip breaking mechanics."
+description: "Break Overhook Guard frees your overhooked arm when you are on top: control their wrist, raise your posture and circle your elbow out, back to Closed Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Break Overhook Guard technique in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Break Overhook Guard",
-  "description": "Master the Break Overhook Guard technique in BJJ. Complete guide to stripping overhook control from guard top with systematic grip breaking mechanics.",
+  "description": "Break Overhook Guard frees your overhooked arm when you are on top: control their wrist, raise your posture and circle your elbow out, back to Closed Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

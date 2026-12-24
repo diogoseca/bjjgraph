@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar | BJJ Submission Family | BJJ Graph"
-description: "Master the Armbar submission in BJJ. Complete guide covering setups from mount, guard, back control, and side control with detailed mechanics and defense strategies."
+description: "The Armbar traps the opponent's straightened arm between your legs. Your hips act as the fulcrum against the elbow, and bridging them up forces the tap."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar submission in BJJ. Complete guide covering setup
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Armbar",
-  "description": "Master the Armbar submission in BJJ. Complete guide covering setups from mount, guard, back control, and side control with detailed mechanics and defense strategies.",
+  "description": "The Armbar traps the opponent\u0027s straightened arm between your legs. Your hips act as the fulcrum against the elbow, and bridging them up forces the tap.",
   "alternateName": ["Juji Gatame", "Arm Bar", "Straight Armbar"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

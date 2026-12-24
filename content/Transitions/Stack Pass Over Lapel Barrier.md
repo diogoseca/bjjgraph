@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass Over Lapel Barrier | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass Over Lapel Barrier in BJJ. Defeat lapel guard by driving forward pressure to fold opponent and pass despite fabric entanglement."
+description: "Stack Pass Over Lapel Barrier folds them instead of clearing the lapel. You drive a shoulder into their thighs, push the knees toward their face and walk past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass Over Lapel Barrier in BJJ. Defeat lapel guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass Over Lapel Barrier",
-  "description": "Master the Stack Pass Over Lapel Barrier in BJJ. Defeat lapel guard by driving forward pressure to fold opponent and pass despite fabric entanglement.",
+  "description": "Stack Pass Over Lapel Barrier folds them instead of clearing the lapel. You drive a shoulder into their thighs, push the knees toward their face and walk past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

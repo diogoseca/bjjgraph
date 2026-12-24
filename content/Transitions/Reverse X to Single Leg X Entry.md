@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X to Single Leg X Entry | BJJ Technique | BJJ Graph"
-description: "Master Reverse X to Single Leg X Entry in BJJ. Convert inverted guard hooks into linear leg control for sweeps and leg attacks with expert execution details."
+description: "Reverse X to Single Leg X Entry is for when they step back or go after your hooks. Hold the ankle, move your far leg to their hip and pinch your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse X to Single Leg X Entry in BJJ. Convert inverted gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X to Single Leg X Entry",
-  "description": "Master Reverse X to Single Leg X Entry in BJJ. Convert inverted guard hooks into linear leg control for sweeps and leg attacks with expert execution details.",
+  "description": "Reverse X to Single Leg X Entry is for when they step back or go after your hooks. Hold the ankle, move your far leg to their hip and pinch your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

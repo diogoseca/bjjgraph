@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape from Mount | BJJ Technique | BJJ Graph"
-description: "Master the Elbow Escape from Mount in BJJ. Systematic hip escape technique to recover half guard from bottom mount using frames and incremental movement."
+description: "The Elbow Escape from Mount frames on their hip and shrimps away in small steps until your knee wedges between you and them and you catch Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Elbow Escape from Mount in BJJ. Systematic hip escape t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape from Mount",
-  "description": "Master the Elbow Escape from Mount in BJJ. Systematic hip escape technique to recover half guard from bottom mount using frames and incremental movement.",
+  "description": "The Elbow Escape from Mount frames on their hip and shrimps away in small steps until your knee wedges between you and them and you catch Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

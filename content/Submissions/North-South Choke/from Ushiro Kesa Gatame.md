@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Ushiro Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the North-South Choke from Ushiro Kesa Gatame Hold. Complete finishing mechanics, escape strategies, and progressive training drills for BJJ grapplers."
+description: "The North-South Choke from Ushiro Kesa Gatame begins facing their legs. Pin the far arm, slip your near arm under the neck and swing your hips round."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Choke from Ushiro Kesa Gatame Hold. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Ushiro Kesa Gatame",
-  "description": "Master the North-South Choke from Ushiro Kesa Gatame Hold. Complete finishing mechanics, escape strategies, and progressive training drills for BJJ grapplers.",
+  "description": "The North-South Choke from Ushiro Kesa Gatame begins facing their legs. Pin the far arm, slip your near arm under the neck and swing your hips round.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

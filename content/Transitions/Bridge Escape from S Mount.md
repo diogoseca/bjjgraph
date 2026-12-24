@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from S Mount | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from S Mount in BJJ. Technical guide to timing, arm protection, bridge mechanics, and guard recovery from this dominant position."
+description: "Bridge Escape from S Mount hides your trapped arm, then bridges toward their posted leg. As their base breaks, shrimp out and get back to Closed Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from S Mount in BJJ. Technical guide to t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from S Mount",
-  "description": "Master the bridge escape from S Mount in BJJ. Technical guide to timing, arm protection, bridge mechanics, and guard recovery from this dominant position.",
+  "description": "Bridge Escape from S Mount hides your trapped arm, then bridges toward their posted leg. As their base breaks, shrimp out and get back to Closed Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

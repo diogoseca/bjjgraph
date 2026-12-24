@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Butterfly Hook Control | BJJ Technique | BJJ Graph"
-description: "Master passing butterfly hook control in BJJ. Step-by-step guide covering hook neutralization, upper body control, pressure management, and side control arrival."
+description: "Pass Butterfly Hook Control wins the grips and posture first. Pin the near hook, slide your knee through, then switch your hips to clear the far hook and pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing butterfly hook control in BJJ. Step-by-step guide c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Butterfly Hook Control",
-  "description": "Master passing butterfly hook control in BJJ. Step-by-step guide covering hook neutralization, upper body control, pressure management, and side control arrival.",
+  "description": "Pass Butterfly Hook Control wins the grips and posture first. Pin the near hook, slide your knee through, then switch your hips to clear the far hook and pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

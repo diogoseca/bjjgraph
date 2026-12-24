@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Kuzure Kesa Gatame with expert grip mechanics, finishing sequences, and counters for attacker and defender."
+description: "The Kimura from Kuzure Kesa Gatame turns an arm caught across your body into a figure four. Set it square, raise the elbow and rotate the wrist behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Kuzure Kesa Gatame with exper
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kuzure Kesa Gatame",
-  "description": "Master the Kimura shoulder lock from Kuzure Kesa Gatame with expert grip mechanics, finishing sequences, and counters for attacker and defender.",
+  "description": "The Kimura from Kuzure Kesa Gatame turns an arm caught across your body into a figure four. Set it square, raise the elbow and rotate the wrist behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

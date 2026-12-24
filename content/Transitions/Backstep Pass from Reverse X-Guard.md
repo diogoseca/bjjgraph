@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep Pass from Reverse X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Backstep Pass from Reverse X-Guard in BJJ. Complete guide covering execution, timing, and counters for clearing inverted guard hooks."
+description: "The Backstep Pass from Reverse X-Guard shifts your weight to the free leg and pushes down their hook. The caught leg arcs back and you land in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Backstep Pass from Reverse X-Guard in BJJ. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep Pass from Reverse X-Guard",
-  "description": "Master the Backstep Pass from Reverse X-Guard in BJJ. Complete guide covering execution, timing, and counters for clearing inverted guard hooks.",
+  "description": "The Backstep Pass from Reverse X-Guard shifts your weight to the free leg and pushes down their hook. The caught leg arcs back and you land in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

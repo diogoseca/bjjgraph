@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Footlock | BJJ Technique | BJJ Graph"
-description: "Master the Straight Footlock finish in BJJ. Complete guide to ankle lock finishing mechanics, hip extension technique, and defensive strategies from control."
+description: "The Straight Footlock finishes from Straight Ankle Lock Control. A forearm blade sits behind the Achilles while you clamp the legs, extend hips and arch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Straight Footlock finish in BJJ. Complete guide to ankl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Footlock",
-  "description": "Master the Straight Footlock finish in BJJ. Complete guide to ankle lock finishing mechanics, hip extension technique, and defensive strategies from control.",
+  "description": "The Straight Footlock finishes from Straight Ankle Lock Control. A forearm blade sits behind the Achilles while you clamp the legs, extend hips and arch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

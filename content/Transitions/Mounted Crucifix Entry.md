@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Entry | BJJ Technique | BJJ Graph"
-description: "Master Mounted Crucifix Entry from S Mount in BJJ. Step-by-step arm isolation to trap opponent's limbs and establish dominant crucifix control position."
+description: "The Mounted Crucifix Entry starts in S Mount. When their far arm crosses over, you shift forward, thread your leg over it and clamp your knees on both arms."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mounted Crucifix Entry from S Mount in BJJ. Step-by-step ar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Entry",
-  "description": "Master Mounted Crucifix Entry from S Mount in BJJ. Step-by-step arm isolation to trap opponent\u0027s limbs and establish dominant crucifix control position.",
+  "description": "The Mounted Crucifix Entry starts in S Mount. When their far arm crosses over, you shift forward, thread your leg over it and clamp your knees on both arms.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

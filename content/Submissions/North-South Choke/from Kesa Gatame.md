@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Complete guide to the North-South Choke from Kesa Gatame in BJJ. Detailed execution steps, defensive counters, safety protocols, and training progressions."
+description: "The North-South Choke from Kesa Gatame walks your headlock arm deep under the neck, pins the near arm and pivots toward their head before you sprawl."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Complete guide to the North-South Choke from Kesa Gatame in BJJ. D
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Kesa Gatame",
-  "description": "Complete guide to the North-South Choke from Kesa Gatame in BJJ. Detailed execution steps, defensive counters, safety protocols, and training progressions.",
+  "description": "The North-South Choke from Kesa Gatame walks your headlock arm deep under the neck, pins the near arm and pivots toward their head before you sprawl.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

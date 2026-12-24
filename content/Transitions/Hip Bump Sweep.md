@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Bump Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Hip Bump Sweep from Closed Guard. Step-by-step execution, chain attacks to Kimura and Guillotine, and defensive counters for BJJ practitioners."
+description: "In the Hip Bump Sweep you trap one of their arms from Closed Guard, sit up on your hand and drive your hip into their torso to tip them over into mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Hip Bump Sweep from Closed Guard. Step-by-step executio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Bump Sweep",
-  "description": "Master the Hip Bump Sweep from Closed Guard. Step-by-step execution, chain attacks to Kimura and Guillotine, and defensive counters for BJJ practitioners.",
+  "description": "In the Hip Bump Sweep you trap one of their arms from Closed Guard, sit up on your hand and drive your hip into their torso to tip them over into mount.",
   "alternateName": ["Sit-up Sweep", "Sitting Up Sweep"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

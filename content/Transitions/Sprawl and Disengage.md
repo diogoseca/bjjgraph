@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl and Disengage | BJJ Technique | BJJ Graph"
-description: "Learn Sprawl and Disengage in BJJ. Escape inverted guards safely by driving hips back and creating distance. Complete guide with execution steps and counters."
+description: "Sprawl and Disengage is for when they invert under you. Post on their hips or thighs, throw your hips back, pull your legs out and reset standing."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Sprawl and Disengage in BJJ. Escape inverted guards safely b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl and Disengage",
-  "description": "Learn Sprawl and Disengage in BJJ. Escape inverted guards safely by driving hips back and creating distance. Complete guide with execution steps and counters.",
+  "description": "Sprawl and Disengage is for when they invert under you. Post on their hips or thighs, throw your hips back, pull your legs out and reset standing.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

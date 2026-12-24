@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Z-Lock Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Z-Lock Half Guard in BJJ. Combine lockdown tension with butterfly elevation to execute this advanced half guard sweep to side control."
+description: "The Sweep from Z-Lock Half Guard waits for their weight to come forward: the lockdown leg whips down, the butterfly hook lifts and your underhook turns them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Z-Lock Half Guard in BJJ. Combine lockdown t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Z-Lock Half Guard",
-  "description": "Master the Sweep from Z-Lock Half Guard in BJJ. Combine lockdown tension with butterfly elevation to execute this advanced half guard sweep to side control.",
+  "description": "The Sweep from Z-Lock Half Guard waits for their weight to come forward: the lockdown leg whips down, the butterfly hook lifts and your underhook turns them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

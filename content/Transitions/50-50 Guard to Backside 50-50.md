@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Backside 50-50 | BJJ Technique | BJJ Graph"
-description: "Master the transition from 50-50 Guard to Backside 50-50 in BJJ. Learn rotational mechanics, inside control, and pressure shifting to gain dominant leg entanglement."
+description: "The 50-50 Guard to Backside 50-50 walks your hips behind your partner while your inside leg stays locked. Then settle control of the knee line."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition from 50-50 Guard to Backside 50-50 in BJJ. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Backside 50-50",
-  "description": "Master the transition from 50-50 Guard to Backside 50-50 in BJJ. Learn rotational mechanics, inside control, and pressure shifting to gain dominant leg entanglement.",
+  "description": "The 50-50 Guard to Backside 50-50 walks your hips behind your partner while your inside leg stays locked. Then settle control of the knee line.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

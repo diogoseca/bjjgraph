@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Up from Gogoplata | BJJ Technique | BJJ Graph"
-description: "Master the Posture Up escape from Gogoplata Control in BJJ. Learn systematic head extraction, posture recovery mechanics, and safe escape to open guard."
+description: "Posture Up from Gogoplata gets you out from under a shin across the throat. Turn your chin, hold their hips, work on the foot behind your head and rise."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Posture Up escape from Gogoplata Control in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Up from Gogoplata",
-  "description": "Master the Posture Up escape from Gogoplata Control in BJJ. Learn systematic head extraction, posture recovery mechanics, and safe escape to open guard.",
+  "description": "Posture Up from Gogoplata gets you out from under a shin across the throat. Turn your chin, hold their hips, work on the foot behind your head and rise.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

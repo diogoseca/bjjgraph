@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Inside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from inside ashi-garami. Learn hip positioning, foot control mechanics, and progressive finishing techniques for this powerful leg lock."
+description: "The Kneebar from Inside Ashi-Garami comes when they straighten the leg to get away. Hold the foot, pivot until your hips cover the knee line and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from inside ashi-garami. Learn hip positioning,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Inside Ashi-Garami",
-  "description": "Master the kneebar from inside ashi-garami. Learn hip positioning, foot control mechanics, and progressive finishing techniques for this powerful leg lock.",
+  "description": "The Kneebar from Inside Ashi-Garami comes when they straighten the leg to get away. Hold the foot, pivot until your hips cover the knee line and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

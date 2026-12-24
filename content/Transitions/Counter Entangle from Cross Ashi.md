@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Entangle from Cross Ashi | BJJ Technique | BJJ Graph"
-description: "Master Counter Entangle from Cross Ashi in BJJ. Learn to escape cross ashi-garami bottom by threading into 50-50 guard with precise timing and leg mechanics."
+description: "Counter Entangle from Cross Ashi threads your free leg between their legs and triangles it, turning a bad spot underneath into the even 50-50 Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Counter Entangle from Cross Ashi in BJJ. Learn to escape cr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Entangle from Cross Ashi",
-  "description": "Master Counter Entangle from Cross Ashi in BJJ. Learn to escape cross ashi-garami bottom by threading into 50-50 guard with precise timing and leg mechanics.",
+  "description": "Counter Entangle from Cross Ashi threads your free leg between their legs and triangles it, turning a bad spot underneath into the even 50-50 Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Triangle | BJJ Technique | BJJ Graph"
-description: "Master the Inverted Triangle in BJJ. Reverse-angle triangle choke when opponent defends standard triangle by turning shoulder inward. Complete execution guide."
+description: "When they turn the trapped shoulder inward in your triangle, the Inverted Triangle pivots on your shoulder, swings your hips around and locks in reverse."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inverted Triangle in BJJ. Reverse-angle triangle choke 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Triangle",
-  "description": "Master the Inverted Triangle in BJJ. Reverse-angle triangle choke when opponent defends standard triangle by turning shoulder inward. Complete execution guide.",
+  "description": "When they turn the trapped shoulder inward in your triangle, the Inverted Triangle pivots on your shoulder, swings your hips around and locks in reverse.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

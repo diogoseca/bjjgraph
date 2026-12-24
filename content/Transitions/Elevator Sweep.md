@@ -4,7 +4,7 @@
 
 ---
 title: "Elevator Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Elevator Sweep from butterfly guard. Complete guide to hook elevation, overhook control, and sweep execution for BJJ practitioners at all levels."
+description: "The Elevator Sweep sets both butterfly hooks inside their thighs and an overhook on one arm. You lift and pull at once, tipping them over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Elevator Sweep from butterfly guard. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elevator Sweep",
-  "description": "Master the Elevator Sweep from butterfly guard. Complete guide to hook elevation, overhook control, and sweep execution for BJJ practitioners at all levels.",
+  "description": "The Elevator Sweep sets both butterfly hooks inside their thighs and an overhook on one arm. You lift and pull at once, tipping them over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

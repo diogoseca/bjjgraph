@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Backside 50-50 | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Backside 50-50 in BJJ. Complete guide to opportunistic leg lock finishing from disadvantaged entanglement with expert breakdowns."
+description: "The Heel Hook from Backside 50-50 is a counter from underneath. When the top player commits to a pass or back control, you take the heel and twist the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Backside 50-50 in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Backside 50-50",
-  "description": "Master the heel hook from Backside 50-50 in BJJ. Complete guide to opportunistic leg lock finishing from disadvantaged entanglement with expert breakdowns.",
+  "description": "The Heel Hook from Backside 50-50 is a counter from underneath. When the top player commits to a pass or back control, you take the heel and twist the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

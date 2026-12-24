@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Anaconda Choke in BJJ. Complete guide covering setup from turtle and front headlock, finishing mechanics, safety protocols, and defensive strategies."
+description: "The Anaconda Choke traps their head and near arm in a figure four. Their own shoulder presses one side of the neck while your forearm presses the other."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Anaconda Choke",
-  "description": "Master the Anaconda Choke in BJJ. Complete guide covering setup from turtle and front headlock, finishing mechanics, safety protocols, and defensive strategies.",
+  "description": "The Anaconda Choke traps their head and near arm in a figure four. Their own shoulder presses one side of the neck while your forearm presses the other.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

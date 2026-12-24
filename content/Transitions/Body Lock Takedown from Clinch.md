@@ -4,7 +4,7 @@
 
 ---
 title: "Body Lock Takedown from Clinch | BJJ Technique | BJJ Graph"
-description: "Master the body lock takedown from clinch in BJJ. Complete guide covering grip mechanics, driving angles, and finishing details for reliable takedowns."
+description: "A Body Lock Takedown from Clinch clasps your hands around their ribs. Put your forehead on their chest and drive at an angle to land in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the body lock takedown from clinch in BJJ. Complete guide c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Lock Takedown from Clinch",
-  "description": "Master the body lock takedown from clinch in BJJ. Complete guide covering grip mechanics, driving angles, and finishing details for reliable takedowns.",
+  "description": "A Body Lock Takedown from Clinch clasps your hands around their ribs. Put your forehead on their chest and drive at an angle to land in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

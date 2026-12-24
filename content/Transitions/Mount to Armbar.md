@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Armbar | BJJ Technique | BJJ Graph"
-description: "Master the Mount to Armbar transition in BJJ. Complete guide to executing the armbar from mount with setup, pivot mechanics, and submission chains."
+description: "Mount to Armbar pins one of their pushing arms to your chest. You turn toward their head, slide a leg across the face and sit back into Armbar Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mount to Armbar transition in BJJ. Complete guide to ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Armbar",
-  "description": "Master the Mount to Armbar transition in BJJ. Complete guide to executing the armbar from mount with setup, pivot mechanics, and submission chains.",
+  "description": "Mount to Armbar pins one of their pushing arms to your chest. You turn toward their head, slide a leg across the face and sit back into Armbar Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

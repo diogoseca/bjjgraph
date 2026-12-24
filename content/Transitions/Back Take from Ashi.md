@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Ashi | BJJ Technique | BJJ Graph"
-description: "Master Back Take from Ashi Garami in BJJ. Step-by-step transition from leg entanglement to back control with systematic setup and execution."
+description: "The Back Take from Ashi waits for them to sit up or reach to guard their leg. Catch the upper body, keep the trapped leg and circle round behind."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Back Take from Ashi Garami in BJJ. Step-by-step transition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Ashi",
-  "description": "Master Back Take from Ashi Garami in BJJ. Step-by-step transition from leg entanglement to back control with systematic setup and execution.",
+  "description": "The Back Take from Ashi waits for them to sit up or reach to guard their leg. Catch the upper body, keep the trapped leg and circle round behind.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura | BJJ Submission Family | BJJ Graph"
-description: "Master the Kimura shoulder lock in BJJ. Complete guide covering grip mechanics, finishing technique, defensive escapes, and applications from multiple positions."
+description: "The Kimura locks their arm with a figure four and turns it behind their back to attack the shoulder. It works as a finish or as a grip to control them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock in BJJ. Complete guide covering gr
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Kimura",
-  "description": "Master the Kimura shoulder lock in BJJ. Complete guide covering grip mechanics, finishing technique, defensive escapes, and applications from multiple positions.",
+  "description": "The Kimura locks their arm with a figure four and turns it behind their back to attack the shoulder. It works as a finish or as a grip to control them.",
   "alternateName": ["Gyaku Ude Garami", "Double Wristlock"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

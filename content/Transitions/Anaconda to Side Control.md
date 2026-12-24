@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Anaconda to Side Control transition in BJJ. Learn gator roll mechanics, grip maintenance, and finishing details to secure dominant side control."
+description: "When the choke stalls, Anaconda to Side Control keeps the grip and rolls. Walk toward your choking arm, step over the back and land chest across them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Anaconda to Side Control transition in BJJ. Learn gator
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda to Side Control",
-  "description": "Master the Anaconda to Side Control transition in BJJ. Learn gator roll mechanics, grip maintenance, and finishing details to secure dominant side control.",
+  "description": "When the choke stalls, Anaconda to Side Control keeps the grip and rolls. Walk toward your choking arm, step over the back and land chest across them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Loop Choke in BJJ - deceptive collar choke from guard, mount, side control, turtle. Technical execution with grip mechanics and body positioning."
+description: "The Loop Choke is a gi strangle that looks like a plain collar tie. A lapel and your forearm circle the neck like a noose, then you snap their head down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Loop Choke in BJJ - deceptive collar choke from guard, 
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Loop Choke",
-  "description": "Master the Loop Choke in BJJ - deceptive collar choke from guard, mount, side control, turtle. Technical execution with grip mechanics and body positioning.",
+  "description": "The Loop Choke is a gi strangle that looks like a plain collar tie. A lapel and your forearm circle the neck like a noose, then you snap their head down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

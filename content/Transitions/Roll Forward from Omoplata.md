@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Forward from Omoplata | BJJ Technique | BJJ Graph"
-description: "Master the Roll Forward from Omoplata in BJJ. Complete guide covering sweep mechanics, timing, and execution to convert omoplata control into side control."
+description: "Roll Forward from Omoplata rides the pressure already on their shoulder. Read their base and free arm, shift your hips toward that shoulder, then roll over it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll Forward from Omoplata in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Forward from Omoplata",
-  "description": "Master the Roll Forward from Omoplata in BJJ. Complete guide covering sweep mechanics, timing, and execution to convert omoplata control into side control.",
+  "description": "Roll Forward from Omoplata rides the pressure already on their shoulder. Read their base and free arm, shift your hips toward that shoulder, then roll over it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

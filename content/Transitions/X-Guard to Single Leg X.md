@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard to Single Leg X | BJJ Technique | BJJ Graph"
-description: "Master the X-Guard to Single Leg X transition in BJJ. Learn leg reconfiguration mechanics, timing windows, and pathways to sweeps and leg entanglements."
+description: "X-Guard to Single Leg X swaps a double hook for a wrap round one ankle and a hip hook. The bottom player gains paths to sweeps and leg entanglements."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the X-Guard to Single Leg X transition in BJJ. Learn leg re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard to Single Leg X",
-  "description": "Master the X-Guard to Single Leg X transition in BJJ. Learn leg reconfiguration mechanics, timing windows, and pathways to sweeps and leg entanglements.",
+  "description": "X-Guard to Single Leg X swaps a double hook for a wrap round one ankle and a hip hook. The bottom player gains paths to sweeps and leg entanglements.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

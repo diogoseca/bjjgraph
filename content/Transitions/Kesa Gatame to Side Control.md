@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Kesa Gatame to Side Control transition in BJJ. Learn grip changes, hip repositioning, and crossface establishment for secure positional advancement."
+description: "Kesa Gatame to Side Control trades the scarf hold for a chest pin. Slide your far arm into a crossface, let go of the arm you trapped and turn your hips square."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kesa Gatame to Side Control transition in BJJ. Learn gr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Side Control",
-  "description": "Master the Kesa Gatame to Side Control transition in BJJ. Learn grip changes, hip repositioning, and crossface establishment for secure positional advancement.",
+  "description": "Kesa Gatame to Side Control trades the scarf hold for a chest pin. Slide your far arm into a crossface, let go of the arm you trapped and turn your hips square.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

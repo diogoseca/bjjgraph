@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag from Open Guard | BJJ Technique | BJJ Graph"
-description: "Master the collar drag from open guard in BJJ. Complete guide covering grip mechanics, timing windows, and systematic execution for front headlock control."
+description: "Collar Drag from Open Guard baits them forward, then sits up and pulls the deep collar grip down and across until their head drops into a headlock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the collar drag from open guard in BJJ. Complete guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag from Open Guard",
-  "description": "Master the collar drag from open guard in BJJ. Complete guide covering grip mechanics, timing windows, and systematic execution for front headlock control.",
+  "description": "Collar Drag from Open Guard baits them forward, then sits up and pulls the deep collar grip down and across until their head drops into a headlock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

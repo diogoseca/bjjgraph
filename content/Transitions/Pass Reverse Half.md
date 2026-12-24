@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Reverse Half | BJJ Technique | BJJ Graph"
-description: "Master passing Reverse Half Guard in BJJ. Complete guide to leg extraction, pressure passing, and systematic techniques for completing the pass to side control."
+description: "Pass Reverse Half finishes a pass begun by circling behind their guard. Pin the far hip, switch your hips, draw the knee out and turn into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing Reverse Half Guard in BJJ. Complete guide to leg ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Reverse Half",
-  "description": "Master passing Reverse Half Guard in BJJ. Complete guide to leg extraction, pressure passing, and systematic techniques for completing the pass to side control.",
+  "description": "Pass Reverse Half finishes a pass begun by circling behind their guard. Pin the far hip, switch your hips, draw the knee out and turn into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

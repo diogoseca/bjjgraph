@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kimura Escape | BJJ Technique | BJJ Graph"
-description: "Learn Rolling Kimura Escape in BJJ. Dynamic rolling technique from Kimura Trap to guard recovery with systematic execution and timing principles."
+description: "The Rolling Kimura Escape is for when grip fighting and hip escapes have failed. You roll forward over your trapped shoulder and recover Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Rolling Kimura Escape in BJJ. Dynamic rolling technique from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kimura Escape",
-  "description": "Learn Rolling Kimura Escape in BJJ. Dynamic rolling technique from Kimura Trap to guard recovery with systematic execution and timing principles.",
+  "description": "The Rolling Kimura Escape is for when grip fighting and hip escapes have failed. You roll forward over your trapped shoulder and recover Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

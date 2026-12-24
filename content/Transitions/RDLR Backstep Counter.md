@@ -4,7 +4,7 @@
 
 ---
 title: "RDLR Backstep Counter | BJJ Technique | BJJ Graph"
-description: "Learn the RDLR Backstep Counter for BJJ guard passing. Detailed guide covering backstep mechanics, hook neutralization, and Headquarters establishment."
+description: "The RDLR Backstep Counter beats the hook on your leg by stepping it back in an arc. Strip the ankle grip, load your other leg and settle into Headquarters."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the RDLR Backstep Counter for BJJ guard passing. Detailed gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "RDLR Backstep Counter",
-  "description": "Learn the RDLR Backstep Counter for BJJ guard passing. Detailed guide covering backstep mechanics, hook neutralization, and Headquarters establishment.",
+  "description": "The RDLR Backstep Counter beats the hook on your leg by stepping it back in an arc. Strip the ankle grip, load your other leg and settle into Headquarters.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

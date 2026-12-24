@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard to Russian Leg Lasso | BJJ Technique | BJJ Graph"
-description: "Master the transition to Russian Leg Lasso in BJJ. Learn double-leg threading mechanics, grip reconfiguration, timing cues, and sweep setups from lasso guard."
+description: "Lasso Guard to Russian Leg Lasso adds a second lasso. With the first still tight, you grip their free sleeve and thread your other leg through that arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to Russian Leg Lasso in BJJ. Learn double-le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard to Russian Leg Lasso",
-  "description": "Master the transition to Russian Leg Lasso in BJJ. Learn double-leg threading mechanics, grip reconfiguration, timing cues, and sweep setups from lasso guard.",
+  "description": "Lasso Guard to Russian Leg Lasso adds a second lasso. With the first still tight, you grip their free sleeve and thread your other leg through that arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

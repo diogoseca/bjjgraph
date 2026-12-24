@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Guard to Piranha Guard | BJJ Technique | BJJ Graph"
-description: "Learn how to transition from Lapel Guard to Piranha Guard in BJJ. Thread the collar through your legs for powerful sweeps, back takes, and control."
+description: "Lapel Guard to Piranha Guard feeds their collar through your own legs. You catch it behind your hip, keep both hands tight on it and close your legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn how to transition from Lapel Guard to Piranha Guard in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Guard to Piranha Guard",
-  "description": "Learn how to transition from Lapel Guard to Piranha Guard in BJJ. Thread the collar through your legs for powerful sweeps, back takes, and control.",
+  "description": "Lapel Guard to Piranha Guard feeds their collar through your own legs. You catch it behind your hip, keep both hands tight on it and close your legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

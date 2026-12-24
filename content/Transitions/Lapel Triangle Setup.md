@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Triangle Setup | BJJ Technique | BJJ Graph"
-description: "Master the Lapel Triangle Setup from Lapel Guard. Use lapel control to isolate the arm and create triangle entry. Complete guide with execution steps and defenses."
+description: "The Lapel Triangle Setup uses the wrapped lapel to leave one of their arms in and one out. You break posture, angle your hips and swing a leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel Triangle Setup from Lapel Guard. Use lapel contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Triangle Setup",
-  "description": "Master the Lapel Triangle Setup from Lapel Guard. Use lapel control to isolate the arm and create triangle entry. Complete guide with execution steps and defenses.",
+  "description": "The Lapel Triangle Setup uses the wrapped lapel to leave one of their arms in and one out. You break posture, angle your hips and swing a leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

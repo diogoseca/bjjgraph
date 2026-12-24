@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Cross Body Ride | BJJ Submission | BJJ Graph"
-description: "Master the Twister spinal lock from Cross Body Ride. Complete guide with finishing mechanics, safety protocols, and defensive strategies for advanced grapplers."
+description: "The Twister from Cross Body Ride first swaps the ride for a hold on their far leg. You pin the far wrist, snake your near arm under the chin and rotate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister spinal lock from Cross Body Ride. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Cross Body Ride",
-  "description": "Master the Twister spinal lock from Cross Body Ride. Complete guide with finishing mechanics, safety protocols, and defensive strategies for advanced grapplers.",
+  "description": "The Twister from Cross Body Ride first swaps the ride for a hold on their far leg. You pin the far wrist, snake your near arm under the chin and rotate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

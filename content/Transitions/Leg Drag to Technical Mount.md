@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Technical Mount | BJJ Technique | BJJ Graph"
-description: "Master the Leg Drag to Technical Mount transition in BJJ. Step-by-step execution from Leg Drag Control to dominant technical mount position."
+description: "Leg Drag to Technical Mount keeps them on their side. You slide your near knee behind their back, release the leg and post your other leg in front."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Drag to Technical Mount transition in BJJ. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Technical Mount",
-  "description": "Master the Leg Drag to Technical Mount transition in BJJ. Step-by-step execution from Leg Drag Control to dominant technical mount position.",
+  "description": "Leg Drag to Technical Mount keeps them on their side. You slide your near knee behind their back, release the leg and post your other leg in front.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

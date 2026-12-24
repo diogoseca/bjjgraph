@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Lasso to Lasso Guard | BJJ Technique | BJJ Graph"
-description: "Master the inverted lasso to lasso guard transition. Step-by-step guide covering grip maintenance, hip mechanics, and safe recovery to upright guard control."
+description: "Inverted Lasso to Lasso Guard is a calm way back upright. Tighten the lasso, place your free foot on their hip and turn your hips toward the lasso side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the inverted lasso to lasso guard transition. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Lasso to Lasso Guard",
-  "description": "Master the inverted lasso to lasso guard transition. Step-by-step guide covering grip maintenance, hip mechanics, and safe recovery to upright guard control.",
+  "description": "Inverted Lasso to Lasso Guard is a calm way back upright. Tighten the lasso, place your free foot on their hip and turn your hips toward the lasso side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Bolo Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Bolo Sweep from De La Riva Guard. Learn rotational inversion mechanics, back-take finishes, and chain attacks for advanced guard players."
+description: "The Bolo Sweep corkscrews from De La Riva Guard underneath their hooked leg. Depending on how they react, you either sweep them or climb to their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bolo Sweep from De La Riva Guard. Learn rotational inve
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bolo Sweep",
-  "description": "Master the Bolo Sweep from De La Riva Guard. Learn rotational inversion mechanics, back-take finishes, and chain attacks for advanced guard players.",
+  "description": "The Bolo Sweep corkscrews from De La Riva Guard underneath their hooked leg. Depending on how they react, you either sweep them or climb to their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Body Triangle | BJJ Submission | BJJ Graph"
-description: "Master the short choke from body triangle in BJJ. Learn lapel feeding mechanics, grip positioning, and finishing details for this high-percentage gi choke."
+description: "With the Short Choke from Body Triangle, your legs hold their torso while you feed their lapel under the chin, catch it with the other hand and pull to you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the short choke from body triangle in BJJ. Learn lapel feed
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Body Triangle",
-  "description": "Master the short choke from body triangle in BJJ. Learn lapel feeding mechanics, grip positioning, and finishing details for this high-percentage gi choke.",
+  "description": "With the Short Choke from Body Triangle, your legs hold their torso while you feed their lapel under the chin, catch it with the other hand and pull to you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

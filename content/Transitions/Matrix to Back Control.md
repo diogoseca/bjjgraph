@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix to Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Matrix to Back Control counter in BJJ. Follow your opponent's rotation from top position to secure dominant back control with hooks and seatbelt."
+description: "Matrix to Back Control answers their rolling back take by following it. Keep your chest glued to their back, put a hook in mid roll and lock the seatbelt."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Matrix to Back Control counter in BJJ. Follow your oppo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix to Back Control",
-  "description": "Master the Matrix to Back Control counter in BJJ. Follow your opponent\u0027s rotation from top position to secure dominant back control with hooks and seatbelt.",
+  "description": "Matrix to Back Control answers their rolling back take by following it. Keep your chest glued to their back, put a hook in mid roll and lock the seatbelt.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

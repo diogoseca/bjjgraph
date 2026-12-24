@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Combat Base | BJJ Technique | BJJ Graph"
-description: "Master sweeps against Combat Base in BJJ. Complete guide to exploiting the asymmetric stance with hook elevation, ankle picks, and grip-based reversals."
+description: "The Sweep from Combat Base hooks under their posted knee, pulls their weight onto that hook, then lifts and tips them toward their planted foot."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master sweeps against Combat Base in BJJ. Complete guide to exploi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Combat Base",
-  "description": "Master sweeps against Combat Base in BJJ. Complete guide to exploiting the asymmetric stance with hook elevation, ankle picks, and grip-based reversals.",
+  "description": "The Sweep from Combat Base hooks under their posted knee, pulls their weight onto that hook, then lifts and tips them toward their planted foot.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Double Sleeve Guard | BJJ Technique | BJJ Graph"
-description: "Master passing Double Sleeve Guard in BJJ. Complete guide to breaking bilateral sleeve grips, creating angles, and completing the pass to side control."
+description: "Pass Double Sleeve Guard breaks the shallower sleeve grip first. Grab a leg at once, step to that side, deal with the second grip and drive your hips past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing Double Sleeve Guard in BJJ. Complete guide to break
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Double Sleeve Guard",
-  "description": "Master passing Double Sleeve Guard in BJJ. Complete guide to breaking bilateral sleeve grips, creating angles, and completing the pass to side control.",
+  "description": "Pass Double Sleeve Guard breaks the shallower sleeve grip first. Grab a leg at once, step to that side, deal with the second grip and drive your hips past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

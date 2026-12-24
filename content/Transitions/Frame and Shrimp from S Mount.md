@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp from S Mount | BJJ Technique | BJJ Graph"
-description: "Master the Frame and Shrimp escape from S Mount in BJJ. Essential hip escape technique to recover half guard using frames and systematic shrimping mechanics."
+description: "Frame and Shrimp from S Mount first hides your threatened arm by gripping your own collar, then frames their hip and shrimps away from that side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Frame and Shrimp escape from S Mount in BJJ. Essential 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp from S Mount",
-  "description": "Master the Frame and Shrimp escape from S Mount in BJJ. Essential hip escape technique to recover half guard using frames and systematic shrimping mechanics.",
+  "description": "Frame and Shrimp from S Mount first hides your threatened arm by gripping your own collar, then frames their hip and shrimps away from that side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

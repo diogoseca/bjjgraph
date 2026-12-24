@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Twister Control | BJJ Submission | BJJ Graph"
-description: "Master the guillotine choke from Twister Control. Learn setup mechanics, finishing sequences, and defensive strategies for this 10th Planet submission chain."
+description: "The Guillotine Choke from Twister Control waits for them to turn into you to escape the twist. Keep your legs tangled and thread a forearm under the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the guillotine choke from Twister Control. Learn setup mech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Twister Control",
-  "description": "Master the guillotine choke from Twister Control. Learn setup mechanics, finishing sequences, and defensive strategies for this 10th Planet submission chain.",
+  "description": "The Guillotine Choke from Twister Control waits for them to turn into you to escape the twist. Keep your legs tangled and thread a forearm under the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

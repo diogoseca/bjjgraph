@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Toe Hold Control | BJJ Submission | BJJ Graph"
-description: "Master the toe hold finish from Toe Hold Control. Complete guide to figure-four grip mechanics, progressive rotational pressure, and safe application."
+description: "The Toe Hold from Toe Hold Control starts with the hold already set. Close the grip, angle off the trapped leg, turn your wrists in and add chest weight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold finish from Toe Hold Control. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Toe Hold Control",
-  "description": "Master the toe hold finish from Toe Hold Control. Complete guide to figure-four grip mechanics, progressive rotational pressure, and safe application.",
+  "description": "The Toe Hold from Toe Hold Control starts with the hold already set. Close the grip, angle off the trapped leg, turn your wrists in and add chest weight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

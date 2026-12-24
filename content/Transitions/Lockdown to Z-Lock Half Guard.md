@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown to Z-Lock Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Z-Lock Half Guard from Lockdown top in BJJ. Convert a trapped lockdown position into dominant Z-Lock control with systematic leg reconfiguration."
+description: "Lockdown to Z-Lock Half Guard is for the player on top. Circle your trapped knee inward until the Lockdown breaks, then drive that knee across their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Z-Lock Half Guard from Lockdown top in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown to Z-Lock Half Guard",
-  "description": "Master the Transition to Z-Lock Half Guard from Lockdown top in BJJ. Convert a trapped lockdown position into dominant Z-Lock control with systematic leg reconfiguration.",
+  "description": "Lockdown to Z-Lock Half Guard is for the player on top. Circle your trapped knee inward until the Lockdown breaks, then drive that knee across their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

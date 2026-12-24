@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Overhook Guard Sweep in BJJ. Step-by-step guide to executing this high-percentage closed guard sweep to mount using deep overhook arm control."
+description: "The Overhook Guard Sweep takes away one of their posts with a deep overhook. You control the free wrist, escape your hips to that side and roll them to Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Overhook Guard Sweep in BJJ. Step-by-step guide to exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Guard Sweep",
-  "description": "Master the Overhook Guard Sweep in BJJ. Step-by-step guide to executing this high-percentage closed guard sweep to mount using deep overhook arm control.",
+  "description": "The Overhook Guard Sweep takes away one of their posts with a deep overhook. You control the free wrist, escape your hips to that side and roll them to Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

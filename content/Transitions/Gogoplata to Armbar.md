@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata to Armbar | BJJ Technique | BJJ Graph"
-description: "Master the gogoplata to armbar chain in BJJ. Complete guide to transitioning from shin-across-throat control to armbar when opponents defend the choke."
+description: "Gogoplata to Armbar is for when they posture and reach out. You catch the wrist, unhook your foot, turn your hips and swing that leg over their head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the gogoplata to armbar chain in BJJ. Complete guide to tra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata to Armbar",
-  "description": "Master the gogoplata to armbar chain in BJJ. Complete guide to transitioning from shin-across-throat control to armbar when opponents defend the choke.",
+  "description": "Gogoplata to Armbar is for when they posture and reach out. You catch the wrist, unhook your foot, turn your hips and swing that leg over their head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

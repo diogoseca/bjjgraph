@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface from Dogfight | BJJ Technique | BJJ Graph"
-description: "Master the Crossface from Dogfight in BJJ. Drive shoulder pressure to flatten your opponent and complete the half guard pass to side control effectively."
+description: "A Crossface from Dogfight tightens your whizzer and drives your shoulder into their jaw, folding the kneeling player flat before you free your leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Crossface from Dogfight in BJJ. Drive shoulder pressure
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface from Dogfight",
-  "description": "Master the Crossface from Dogfight in BJJ. Drive shoulder pressure to flatten your opponent and complete the half guard pass to side control effectively.",
+  "description": "A Crossface from Dogfight tightens your whizzer and drives your shoulder into their jaw, folding the kneeling player flat before you free your leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

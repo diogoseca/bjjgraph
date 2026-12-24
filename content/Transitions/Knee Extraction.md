@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Extraction | BJJ Technique | BJJ Graph"
-description: "Learn Knee Extraction defense from straight ankle lock control. Step-by-step escape to standing or guard recovery with grip breaking details."
+description: "Knee Extraction escapes Straight Ankle Lock Control. Pull your knee to your chest, break the heel grip with both hands and push their leg with your foot."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Knee Extraction defense from straight ankle lock control. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Extraction",
-  "description": "Learn Knee Extraction defense from straight ankle lock control. Step-by-step escape to standing or guard recovery with grip breaking details.",
+  "description": "Knee Extraction escapes Straight Ankle Lock Control. Pull your knee to your chest, break the heel grip with both hands and push their leg with your foot.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

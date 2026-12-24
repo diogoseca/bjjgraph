@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Armbar Control | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from armbar control in BJJ. Learn prone finishing mechanics, grip transitions, and high-percentage completion."
+description: "From Armbar Control, the Belly Down Armbar turns you face down when they clasp hands or stack. Plant your far foot, roll over the arm and pinch knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from armbar control in BJJ. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Armbar Control",
-  "description": "Master the belly down armbar finish from armbar control in BJJ. Learn prone finishing mechanics, grip transitions, and high-percentage completion.",
+  "description": "From Armbar Control, the Belly Down Armbar turns you face down when they clasp hands or stack. Plant your far foot, roll over the arm and pinch knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Stand Up from Combat Base | BJJ Technique | BJJ Graph"
-description: "Master the stand up from combat base in BJJ. Complete guide to safely transitioning from kneeling to standing guard passing position with proper timing and base."
+description: "Stand Up from Combat Base takes you from your knees to your feet. With grips on their legs, you shift weight forward, step up and rise hips first."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the stand up from combat base in BJJ. Complete guide to saf
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stand Up from Combat Base",
-  "description": "Master the stand up from combat base in BJJ. Complete guide to safely transitioning from kneeling to standing guard passing position with proper timing and base.",
+  "description": "Stand Up from Combat Base takes you from your knees to your feet. With grips on their legs, you shift weight forward, step up and rise hips first.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

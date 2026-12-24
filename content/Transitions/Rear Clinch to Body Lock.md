@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Clinch to Body Lock | BJJ Technique | BJJ Graph"
-description: "Master the Rear Clinch to Body Lock transition in BJJ. Convert seatbelt control to locked body grip for dominant standing control and takedown setups."
+description: "Rear Clinch to Body Lock swaps a seatbelt or collar tie for both arms around the waist. You change one arm at a time and keep your chest on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Clinch to Body Lock transition in BJJ. Convert sea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Clinch to Body Lock",
-  "description": "Master the Rear Clinch to Body Lock transition in BJJ. Convert seatbelt control to locked body grip for dominant standing control and takedown setups.",
+  "description": "Rear Clinch to Body Lock swaps a seatbelt or collar tie for both arms around the waist. You change one arm at a time and keep your chest on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

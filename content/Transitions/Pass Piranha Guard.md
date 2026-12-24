@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Piranha Guard | BJJ Technique | BJJ Graph"
-description: "Learn how to pass Piranha Guard in BJJ. Systematic grip-breaking, posture management, and passing sequences against this advanced lapel-based guard."
+description: "Pass Piranha Guard strips the lapel threaded between their legs. Anchor on the pants, widen your base, clear the most dangerous grip first and pass to the side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn how to pass Piranha Guard in BJJ. Systematic grip-breaking, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Piranha Guard",
-  "description": "Learn how to pass Piranha Guard in BJJ. Systematic grip-breaking, posture management, and passing sequences against this advanced lapel-based guard.",
+  "description": "Pass Piranha Guard strips the lapel threaded between their legs. Anchor on the pants, widen your base, clear the most dangerous grip first and pass to the side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

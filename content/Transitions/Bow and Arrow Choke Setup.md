@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke Setup | BJJ Technique | BJJ Graph"
-description: "Master the Bow and Arrow Choke Setup from Gift Wrap in BJJ. Step-by-step collar grip transition to back control with perpendicular angle mechanics."
+description: "From Gift Wrap, the Bow and Arrow Choke Setup trades the trapped arm for a deep collar grip, then angles your hips out to build the choking position."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke Setup from Gift Wrap in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke Setup",
-  "description": "Master the Bow and Arrow Choke Setup from Gift Wrap in BJJ. Step-by-step collar grip transition to back control with perpendicular angle mechanics.",
+  "description": "From Gift Wrap, the Bow and Arrow Choke Setup trades the trapped arm for a deep collar grip, then angles your hips out to build the choking position.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

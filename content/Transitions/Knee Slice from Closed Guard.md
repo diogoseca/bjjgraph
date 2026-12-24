@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Closed Guard | BJJ Technique | BJJ Graph"
-description: "Master the knee slice pass from closed guard in BJJ. Complete guide covering guard opening, knee insertion, crossface pressure, and defense strategies."
+description: "Knee Slice from Closed Guard never pauses at open guard. As their ankles part, push down the near knee, cut yours over the thigh and take Half Guard top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee slice pass from closed guard in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Closed Guard",
-  "description": "Master the knee slice pass from closed guard in BJJ. Complete guide covering guard opening, knee insertion, crossface pressure, and defense strategies.",
+  "description": "Knee Slice from Closed Guard never pauses at open guard. As their ankles part, push down the near knee, cut yours over the thigh and take Half Guard top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

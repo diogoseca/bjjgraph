@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando from Headquarters | BJJ Technique | BJJ Graph"
-description: "Master the Toreando from Headquarters in BJJ. Systematic bullfighter pass using leg redirection, grip control, and explosive lateral movement to secure side control."
+description: "Toreando from Headquarters answers a bottom player who makes distance with the free leg. Grip both legs at or below the knee, push them aside and step past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toreando from Headquarters in BJJ. Systematic bullfight
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando from Headquarters",
-  "description": "Master the Toreando from Headquarters in BJJ. Systematic bullfighter pass using leg redirection, grip control, and explosive lateral movement to secure side control.",
+  "description": "Toreando from Headquarters answers a bottom player who makes distance with the free leg. Grip both legs at or below the knee, push them aside and step past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

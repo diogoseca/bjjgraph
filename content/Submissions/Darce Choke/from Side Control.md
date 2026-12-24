@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Learn the D'Arce head-and-arm choke from Side Control, including the rolling Marce finish, early defenses, and progressive partner practice."
+description: "The Darce Choke from Side Control passes your arm under an armpit and round the neck as they turn or frame. The Marce version rolls onto your shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the D'Arce head-and-arm choke from Side Control, including t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Side Control",
-  "description": "Learn the D\u0027Arce head-and-arm choke from Side Control, including the rolling Marce finish, early defenses, and progressive partner practice.",
+  "description": "The Darce Choke from Side Control passes your arm under an armpit and round the neck as they turn or frame. The Marce version rolls onto your shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Up from Mounted Triangle | BJJ Technique | BJJ Graph"
-description: "Master the posture up escape from mounted triangle in BJJ. Learn frame-based defense, triangle lock disruption, and systematic guard recovery."
+description: "Posture Up from Mounted Triangle frames on their hips before lifting. Break the angle of the lock, work your trapped arm out and recover to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the posture up escape from mounted triangle in BJJ. Learn f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Up from Mounted Triangle",
-  "description": "Master the posture up escape from mounted triangle in BJJ. Learn frame-based defense, triangle lock disruption, and systematic guard recovery.",
+  "description": "Posture Up from Mounted Triangle frames on their hips before lifting. Break the angle of the lock, work your trapped arm out and recover to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

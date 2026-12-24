@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to K-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Transition to K-Guard from Half Guard Bottom in BJJ. Complete guide with inverted hook entry mechanics, counters, and defensive strategies."
+description: "Half Guard to K-Guard swaps your inside hook for an inverted one across their trapped leg and adds a butterfly hook at the hip, all behind active frames."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to K-Guard from Half Guard Bottom in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to K-Guard",
-  "description": "Master the Transition to K-Guard from Half Guard Bottom in BJJ. Complete guide with inverted hook entry mechanics, counters, and defensive strategies.",
+  "description": "Half Guard to K-Guard swaps your inside hook for an inverted one across their trapped leg and adds a butterfly hook at the hip, all behind active frames.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

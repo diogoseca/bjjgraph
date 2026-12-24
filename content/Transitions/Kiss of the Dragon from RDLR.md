@@ -4,7 +4,7 @@
 
 ---
 title: "Kiss of the Dragon from RDLR | BJJ Technique | BJJ Graph"
-description: "Master the Kiss of the Dragon from Reverse De La Riva Guard. Complete guide to this inversion-based back take with execution steps and defensive counters."
+description: "Kiss of the Dragon from RDLR inverts you under a standing opponent. Duck between their legs, keep the hook working and come up behind to take the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kiss of the Dragon from Reverse De La Riva Guard. Compl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kiss of the Dragon from RDLR",
-  "description": "Master the Kiss of the Dragon from Reverse De La Riva Guard. Complete guide to this inversion-based back take with execution steps and defensive counters.",
+  "description": "Kiss of the Dragon from RDLR inverts you under a standing opponent. Duck between their legs, keep the hook working and come up behind to take the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

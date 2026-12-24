@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Setup | BJJ Technique | BJJ Graph"
-description: "Master Kneebar Setup from Outside Ashi-Garami. Step-by-step leg extension attack with chain submissions and defensive counters for all levels."
+description: "The Kneebar Setup from Outside Ashi-Garami uses their forward drive, which straightens the leg. Let go of the heel, turn across and clamp above the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kneebar Setup from Outside Ashi-Garami. Step-by-step leg ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Setup",
-  "description": "Master Kneebar Setup from Outside Ashi-Garami. Step-by-step leg extension attack with chain submissions and defensive counters for all levels.",
+  "description": "The Kneebar Setup from Outside Ashi-Garami uses their forward drive, which straightens the leg. Let go of the heel, turn across and clamp above the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

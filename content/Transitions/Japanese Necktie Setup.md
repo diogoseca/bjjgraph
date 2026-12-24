@@ -4,7 +4,7 @@
 
 ---
 title: "Japanese Necktie Setup | BJJ Technique | BJJ Graph"
-description: "Master the Japanese Necktie Setup from Front Headlock in BJJ. Step-by-step execution, arm threading mechanics, and rolling finish details for competition-proven results."
+description: "Japanese Necktie Setup threads an arm deep under the neck from Front Headlock, takes their far wrist, joins the hands and rolls to the side to choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Japanese Necktie Setup from Front Headlock in BJJ. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Japanese Necktie Setup",
-  "description": "Master the Japanese Necktie Setup from Front Headlock in BJJ. Step-by-step execution, arm threading mechanics, and rolling finish details for competition-proven results.",
+  "description": "Japanese Necktie Setup threads an arm deep under the neck from Front Headlock, takes their far wrist, joins the hands and rolls to the side to choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

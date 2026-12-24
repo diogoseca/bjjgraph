@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook | BJJ Submission Family | BJJ Graph"
-description: "Master Outside Heel Hook in BJJ. Safety guide covering proper application, knee rotation mechanics, injury prevention, and defensive strategies from leg entanglements."
+description: "The Outside Heel Hook twists the heel sideways to torque the knee and its ligaments. You control the leg from its outer side, as you do in Outside Ashi-Garami."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Outside Heel Hook in BJJ. Safety guide covering proper appl
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Outside Heel Hook",
-  "description": "Master Outside Heel Hook in BJJ. Safety guide covering proper application, knee rotation mechanics, injury prevention, and defensive strategies from leg entanglements.",
+  "description": "The Outside Heel Hook twists the heel sideways to torque the knee and its ligaments. You control the leg from its outer side, as you do in Outside Ashi-Garami.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

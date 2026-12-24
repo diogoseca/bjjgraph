@@ -4,7 +4,7 @@
 
 ---
 title: "Limp leg extraction to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master Limp Leg Extraction to Half Guard in BJJ. Escape leg entanglements using strategic relaxation and precise hip movement to reach guard safety."
+description: "Limp leg extraction to Half Guard starts in the Leg Knot. You frame on their hip, let your trapped leg go slack, hip escape and slide it out to recover."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Limp Leg Extraction to Half Guard in BJJ. Escape leg entang
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Limp leg extraction to Half Guard",
-  "description": "Master Limp Leg Extraction to Half Guard in BJJ. Escape leg entanglements using strategic relaxation and precise hip movement to reach guard safety.",
+  "description": "Limp leg extraction to Half Guard starts in the Leg Knot. You frame on their hip, let your trapped leg go slack, hip escape and slide it out to recover.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

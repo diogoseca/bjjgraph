@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips to De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the feet on hips to De La Riva guard transition in BJJ. Complete guide covering DLR hook threading, grip transfers, and optimal timing for guard changes."
+description: "Feet on Hips to De La Riva takes one foot off their hip and circles it behind their lead knee, then grips the ankle or pants to hold the new angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the feet on hips to De La Riva guard transition in BJJ. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips to De La Riva",
-  "description": "Master the feet on hips to De La Riva guard transition in BJJ. Complete guide covering DLR hook threading, grip transfers, and optimal timing for guard changes.",
+  "description": "Feet on Hips to De La Riva takes one foot off their hip and circles it behind their lead knee, then grips the ankle or pants to hold the new angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

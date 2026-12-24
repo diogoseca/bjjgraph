@@ -4,7 +4,7 @@
 
 ---
 title: "Spine Lock from Truck | BJJ Submission | BJJ Graph"
-description: "Master the Spine Lock submission in BJJ. Advanced spinal compression applied from the truck and twister control positions, targeting the lumbar vertebrae."
+description: "The Spine Lock from Truck keeps hold of one leg while your hips drive into the lower back. Upper body control stops them from turning out of the bend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spine Lock submission in BJJ. Advanced spinal compressi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spine Lock from Truck",
-  "description": "Master the Spine Lock submission in BJJ. Advanced spinal compression applied from the truck and twister control positions, targeting the lumbar vertebrae.",
+  "description": "The Spine Lock from Truck keeps hold of one leg while your hips drive into the lower back. Upper body control stops them from turning out of the bend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Cross Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Cross Ashi-Garami with expert finishing mechanics, safety protocols, and defensive strategies for this high-percentage leg lock."
+description: "The Heel Hook from Cross Ashi-Garami uses crossed legs as a wedge on their hip. Strip the hands guarding the heel, cup it and turn your body to twist the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Cross Ashi-Garami with expert finishing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Cross Ashi-Garami",
-  "description": "Master the heel hook from Cross Ashi-Garami with expert finishing mechanics, safety protocols, and defensive strategies for this high-percentage leg lock.",
+  "description": "The Heel Hook from Cross Ashi-Garami uses crossed legs as a wedge on their hip. Strip the hands guarding the heel, cup it and turn your body to twist the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

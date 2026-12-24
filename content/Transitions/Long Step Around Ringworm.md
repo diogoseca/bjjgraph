@@ -4,7 +4,7 @@
 
 ---
 title: "Long Step Around Ringworm | BJJ Technique | BJJ Graph"
-description: "Master Long Step Around Ringworm pass in BJJ. Navigate complex lapel configurations with long-step mechanics to reach side control or half guard."
+description: "Long Step Around Ringworm goes around the lapel wraps instead of clearing them. You control their far hip, take a wide arcing step and drive your shoulder in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Long Step Around Ringworm pass in BJJ. Navigate complex lap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Long Step Around Ringworm",
-  "description": "Master Long Step Around Ringworm pass in BJJ. Navigate complex lapel configurations with long-step mechanics to reach side control or half guard.",
+  "description": "Long Step Around Ringworm goes around the lapel wraps instead of clearing them. You control their far hip, take a wide arcing step and drive your shoulder in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Z-Lock | BJJ Technique | BJJ Graph"
-description: "Master passing Z-Lock Half Guard in BJJ. Systematic approach to neutralizing lockdown mechanics, freeing the trapped leg, and advancing to side control."
+description: "Pass Z-Lock sets the crossface and shoulder pressure first. You extend the trapped knee, strip the lockdown, then the butterfly hook, and cut your knee through."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing Z-Lock Half Guard in BJJ. Systematic approach to ne
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Z-Lock",
-  "description": "Master passing Z-Lock Half Guard in BJJ. Systematic approach to neutralizing lockdown mechanics, freeing the trapped leg, and advancing to side control.",
+  "description": "Pass Z-Lock sets the crossface and shoulder pressure first. You extend the trapped knee, strip the lockdown, then the butterfly hook, and cut your knee through.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

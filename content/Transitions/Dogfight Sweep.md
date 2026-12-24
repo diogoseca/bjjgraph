@@ -4,7 +4,7 @@
 
 ---
 title: "Dogfight Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Dogfight Sweep in BJJ. Complete guide to this underhook-driven half guard sweep with far leg control, execution steps, and defensive counters."
+description: "The Dogfight Sweep comes from your knees with a deep underhook. Hold their far leg so it cannot post, drive diagonally and land on top in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Dogfight Sweep in BJJ. Complete guide to this underhook
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Dogfight Sweep",
-  "description": "Master the Dogfight Sweep in BJJ. Complete guide to this underhook-driven half guard sweep with far leg control, execution steps, and defensive counters.",
+  "description": "The Dogfight Sweep comes from your knees with a deep underhook. Hold their far leg so it cannot post, drive diagonally and land on top in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

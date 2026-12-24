@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Butterfly Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Reguard from Butterfly Half Guard in BJJ. Recover full butterfly guard through precise hip mechanics, frames, and trapped leg extraction timing."
+description: "Reguard from Butterfly Half Guard frees your trapped leg to make a second hook. Frame on that side, shrimp away, work the knee through and sit up tall."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reguard from Butterfly Half Guard in BJJ. Recover full 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Butterfly Half Guard",
-  "description": "Master the Reguard from Butterfly Half Guard in BJJ. Recover full butterfly guard through precise hip mechanics, frames, and trapped leg extraction timing.",
+  "description": "Reguard from Butterfly Half Guard frees your trapped leg to make a second hook. Frame on that side, shrimp away, work the knee through and sit up tall.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

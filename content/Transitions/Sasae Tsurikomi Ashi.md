@@ -4,7 +4,7 @@
 
 ---
 title: "Sasae Tsurikomi Ashi | BJJ Technique | BJJ Graph"
-description: "Master Sasae Tsurikomi Ashi for BJJ. Complete guide to this judo foot sweep with kuzushi setup, timing, foot placement, and combination attacks from standing."
+description: "Sasae Tsurikomi Ashi is a judo throw. Your foot blocks their stepping ankle while your sleeve and collar grips lift and turn them over it to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Sasae Tsurikomi Ashi for BJJ. Complete guide to this judo f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sasae Tsurikomi Ashi",
-  "description": "Master Sasae Tsurikomi Ashi for BJJ. Complete guide to this judo foot sweep with kuzushi setup, timing, foot placement, and combination attacks from standing.",
+  "description": "Sasae Tsurikomi Ashi is a judo throw. Your foot blocks their stepping ankle while your sleeve and collar grips lift and turn them over it to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

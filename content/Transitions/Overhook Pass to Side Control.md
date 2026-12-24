@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Pass to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Overhook Pass to Side Control in BJJ. Complete guide to converting whizzer grip into dominant side position through systematic pressure passing."
+description: "The Overhook Pass to Side Control keeps your armpit sealed on their arm. Flatten them with your hips, walk toward their head and clear the legs to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Overhook Pass to Side Control in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Pass to Side Control",
-  "description": "Master the Overhook Pass to Side Control in BJJ. Complete guide to converting whizzer grip into dominant side position through systematic pressure passing.",
+  "description": "The Overhook Pass to Side Control keeps your armpit sealed on their arm. Flatten them with your hips, walk toward their head and clear the legs to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing up in Base | BJJ Technique | BJJ Graph"
-description: "Master the technical standup from turtle bottom in BJJ. Step-by-step base-building sequence to safely return to standing with defensive posture intact."
+description: "Standing up in Base posts a hand in Turtle, frames on their chest, plants a foot and raises your hips so the other leg can come through and you rise."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the technical standup from turtle bottom in BJJ. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing up in Base",
-  "description": "Master the technical standup from turtle bottom in BJJ. Step-by-step base-building sequence to safely return to standing with defensive posture intact.",
+  "description": "Standing up in Base posts a hand in Turtle, frames on their chest, plants a foot and raises your hips so the other leg can come through and you rise.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

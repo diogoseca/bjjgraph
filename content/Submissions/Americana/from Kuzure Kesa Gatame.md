@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from Kuzure Kesa Gatame. Complete guide covering finishing mechanics, defensive counters, and progressive training drills for BJJ."
+description: "The Americana from Kuzure Kesa Gatame is a shoulder lock on the near arm the pin already holds. Pin the wrist to the mat and thread your arm under the elbow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from Kuzure Kesa Gatame. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Kuzure Kesa Gatame",
-  "description": "Master the Americana shoulder lock from Kuzure Kesa Gatame. Complete guide covering finishing mechanics, defensive counters, and progressive training drills for BJJ.",
+  "description": "The Americana from Kuzure Kesa Gatame is a shoulder lock on the near arm the pin already holds. Pin the wrist to the mat and thread your arm under the elbow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

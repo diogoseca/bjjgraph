@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Worm Guard | BJJ Technique | BJJ Graph"
-description: "Master the Backstep from Worm Guard pass in BJJ. Step-by-step guide to clearing lapel entanglements and achieving side control with angular passing."
+description: "The Backstep from Worm Guard steps the wrapped leg behind them so the lapel slackens. Anchor their collar and far hip first, then drop into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Backstep from Worm Guard pass in BJJ. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Worm Guard",
-  "description": "Master the Backstep from Worm Guard pass in BJJ. Step-by-step guide to clearing lapel entanglements and achieving side control with angular passing.",
+  "description": "The Backstep from Worm Guard steps the wrapped leg behind them so the lapel slackens. Anchor their collar and far hip first, then drop into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

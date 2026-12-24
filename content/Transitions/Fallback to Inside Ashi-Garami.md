@@ -4,7 +4,7 @@
 
 ---
 title: "Fallback to Inside Ashi-Garami | BJJ Technique | BJJ Graph"
-description: "Learn the Fallback to Inside Ashi-Garami from Saddle. Master this strategic positional retreat to preserve leg control when saddle is compromised in BJJ."
+description: "The Fallback to Inside Ashi-Garami gives up a failing Saddle on purpose. Grip their ankle or heel first, then move your legs without losing contact."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Fallback to Inside Ashi-Garami from Saddle. Master this 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fallback to Inside Ashi-Garami",
-  "description": "Learn the Fallback to Inside Ashi-Garami from Saddle. Master this strategic positional retreat to preserve leg control when saddle is compromised in BJJ.",
+  "description": "The Fallback to Inside Ashi-Garami gives up a failing Saddle on purpose. Grip their ankle or heel first, then move your legs without losing contact.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

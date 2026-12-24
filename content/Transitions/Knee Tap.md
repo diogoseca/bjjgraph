@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Tap | BJJ Technique | BJJ Graph"
-description: "Master the Knee Tap takedown in BJJ. Wrestling-based technique from standing to side control with setup, execution, and defensive strategies."
+description: "The Knee Tap is a takedown from standing. You hold a collar tie, step outside their lead foot, then pull their near knee forward and drive into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Tap takedown in BJJ. Wrestling-based technique fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Tap",
-  "description": "Master the Knee Tap takedown in BJJ. Wrestling-based technique from standing to side control with setup, execution, and defensive strategies.",
+  "description": "The Knee Tap is a takedown from standing. You hold a collar tie, step outside their lead foot, then pull their near knee forward and drive into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

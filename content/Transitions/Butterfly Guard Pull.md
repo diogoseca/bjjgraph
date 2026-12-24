@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard Pull | BJJ Technique | BJJ Graph"
-description: "Master the Butterfly Guard Pull in BJJ. Step-by-step guide to grip sequences, timing, and hook insertion for pulling directly into butterfly guard from standing."
+description: "With the Butterfly Guard Pull you grip first, then sit between their feet and slide both hooks under their thighs on the way down, ready to sweep."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Butterfly Guard Pull in BJJ. Step-by-step guide to grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard Pull",
-  "description": "Master the Butterfly Guard Pull in BJJ. Step-by-step guide to grip sequences, timing, and hook insertion for pulling directly into butterfly guard from standing.",
+  "description": "With the Butterfly Guard Pull you grip first, then sit between their feet and slide both hooks under their thighs on the way down, ready to sweep.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

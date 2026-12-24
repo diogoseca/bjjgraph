@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Kneebar Control | BJJ Submission | BJJ Graph"
-description: "Learn the heel hook from kneebar control in BJJ. Complete guide covering grip transition mechanics, finishing details, defensive counters, and safety protocols."
+description: "The Heel Hook from Kneebar Control is for when they bend the knee against your kneebar. Thread your near arm under the ankle, take the heel and turn slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the heel hook from kneebar control in BJJ. Complete guide co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Kneebar Control",
-  "description": "Learn the heel hook from kneebar control in BJJ. Complete guide covering grip transition mechanics, finishing details, defensive counters, and safety protocols.",
+  "description": "The Heel Hook from Kneebar Control is for when they bend the knee against your kneebar. Thread your near arm under the ankle, take the heel and turn slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

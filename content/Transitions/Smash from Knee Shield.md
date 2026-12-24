@@ -4,7 +4,7 @@
 
 ---
 title: "Smash from Knee Shield | BJJ Technique | BJJ Graph"
-description: "Master the Smash from Knee Shield pass in BJJ. Complete guide to collapsing knee shield frames using angled pressure, grip control, and weight distribution techniques."
+description: "A Smash from Knee Shield grips their shield ankle, angles your body and drives your shoulder down, pushing the shin across until you sit in Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Smash from Knee Shield pass in BJJ. Complete guide to c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash from Knee Shield",
-  "description": "Master the Smash from Knee Shield pass in BJJ. Complete guide to collapsing knee shield frames using angled pressure, grip control, and weight distribution techniques.",
+  "description": "A Smash from Knee Shield grips their shield ankle, angles your body and drives your shoulder down, pushing the shin across until you sit in Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

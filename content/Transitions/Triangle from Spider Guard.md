@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Spider Guard | BJJ Technique | BJJ Graph"
-description: "Master the Triangle from Spider Guard in BJJ. Learn to convert sleeve control into high-percentage triangle submissions with systematic setup sequences."
+description: "Triangle from Spider Guard pushes one arm away with your foot while a sleeve grip pulls the other across. Lift your hips and swing a leg over their shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Triangle from Spider Guard in BJJ. Learn to convert sle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Spider Guard",
-  "description": "Master the Triangle from Spider Guard in BJJ. Learn to convert sleeve control into high-percentage triangle submissions with systematic setup sequences.",
+  "description": "Triangle from Spider Guard pushes one arm away with your foot while a sleeve grip pulls the other across. Lift your hips and swing a leg over their shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

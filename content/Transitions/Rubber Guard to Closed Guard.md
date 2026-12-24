@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard to Closed Guard | BJJ Technique | BJJ Graph"
-description: "Master the Rubber Guard to Closed Guard transition in BJJ. Step-by-step guide covering leg repositioning, grip management, and guard retention techniques."
+description: "Rubber Guard to Closed Guard swaps your high leg control for grips first, then slides that leg down their back so you can cross your ankles behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rubber Guard to Closed Guard transition in BJJ. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard to Closed Guard",
-  "description": "Master the Rubber Guard to Closed Guard transition in BJJ. Step-by-step guide covering leg repositioning, grip management, and guard retention techniques.",
+  "description": "Rubber Guard to Closed Guard swaps your high leg control for grips first, then slides that leg down their back so you can cross your ankles behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

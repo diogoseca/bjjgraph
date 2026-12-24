@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar to 50-50 Transition | BJJ Technique | BJJ Graph"
-description: "Master the kneebar to 50-50 transition in BJJ. Learn to flow from defended kneebar control into 50-50 guard for heel hooks and leg attack chains."
+description: "The Kneebar to 50-50 Transition answers a bent knee that stops your finish. You thread your legs into 50-50 Guard before letting the kneebar arm grips go."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar to 50-50 transition in BJJ. Learn to flow from 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar to 50-50 Transition",
-  "description": "Master the kneebar to 50-50 transition in BJJ. Learn to flow from defended kneebar control into 50-50 guard for heel hooks and leg attack chains.",
+  "description": "The Kneebar to 50-50 Transition answers a bent knee that stops your finish. You thread your legs into 50-50 Guard before letting the kneebar arm grips go.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

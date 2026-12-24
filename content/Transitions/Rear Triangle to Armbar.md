@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle to Armbar | BJJ Technique | BJJ Graph"
-description: "Master the Rear Triangle to Armbar transition in BJJ. Convert back triangle control into high-percentage armbar setups using hip rotation and arm isolation mechanics."
+description: "When the choke from Rear Triangle is defended, keep the trapped arm, turn your hips side on and swing a leg over their face to reach Armbar Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Triangle to Armbar transition in BJJ. Convert back
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle to Armbar",
-  "description": "Master the Rear Triangle to Armbar transition in BJJ. Convert back triangle control into high-percentage armbar setups using hip rotation and arm isolation mechanics.",
+  "description": "When the choke from Rear Triangle is defended, keep the trapped arm, turn your hips side on and swing a leg over their face to reach Armbar Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

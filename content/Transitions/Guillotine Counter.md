@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Counter | BJJ Technique | BJJ Graph"
-description: "Master the Guillotine Counter in BJJ. Systematic defense turning a dangerous choke into dominant Side Control through posture, pressure, and circular escape."
+description: "The Guillotine Counter tucks your chin, controls the choking arm and drives into them while you circle away, pull your head out and take Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guillotine Counter in BJJ. Systematic defense turning a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Counter",
-  "description": "Master the Guillotine Counter in BJJ. Systematic defense turning a dangerous choke into dominant Side Control through posture, pressure, and circular escape.",
+  "description": "The Guillotine Counter tucks your chin, controls the choking arm and drives into them while you circle away, pull your head out and take Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

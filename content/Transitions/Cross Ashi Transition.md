@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Ashi Transition | BJJ Technique | BJJ Graph"
-description: "Master the Cross Ashi Transition from Ushiro Ashi-Garami. Step-by-step mechanics for switching leg configurations to improve heel hook angles and control."
+description: "The Cross Ashi Transition moves your outside leg from Ushiro Ashi-Garami across their trapped shin, keeping the heel, for a better heel hook angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cross Ashi Transition from Ushiro Ashi-Garami. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Ashi Transition",
-  "description": "Master the Cross Ashi Transition from Ushiro Ashi-Garami. Step-by-step mechanics for switching leg configurations to improve heel hook angles and control.",
+  "description": "The Cross Ashi Transition moves your outside leg from Ushiro Ashi-Garami across their trapped shin, keeping the heel, for a better heel hook angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Double Sleeve Sweep in BJJ. Complete guide to executing and defending this high-percentage guard sweep from bilateral sleeve control to mount."
+description: "The Double Sleeve Sweep grips both sleeves with your feet on their hips. Pull one sleeve across you, push the opposite hip and tip them sideways into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Sleeve Sweep in BJJ. Complete guide to executing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve Sweep",
-  "description": "Master the Double Sleeve Sweep in BJJ. Complete guide to executing and defending this high-percentage guard sweep from bilateral sleeve control to mount.",
+  "description": "The Double Sleeve Sweep grips both sleeves with your feet on their hips. Pull one sleeve across you, push the opposite hip and tip them sideways into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide from Leg Drag Control to full Mount with execution details and defense strategies."
+description: "Leg Drag to Mount is for when they stay flat. You secure the upper body, drive your hips in, let go of the crossed leg and swing your far leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Mount",
-  "description": "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide from Leg Drag Control to full Mount with execution details and defense strategies.",
+  "description": "Leg Drag to Mount is for when they stay flat. You secure the upper body, drive your hips in, let go of the crossed leg and swing your far leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

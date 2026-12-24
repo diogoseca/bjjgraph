@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Butterfly Half Guard | BJJ Technique | BJJ Graph"
-description: "Learn to transition from butterfly guard top to butterfly half guard by clearing one hook. Master grip sequences, hip positioning, and timing to advance past butterfly guard."
+description: "Butterfly Guard to Butterfly Half Guard is a move for the top player: pin or compress one hook, step past it and keep that side from coming back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to transition from butterfly guard top to butterfly half gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Butterfly Half Guard",
-  "description": "Learn to transition from butterfly guard top to butterfly half guard by clearing one hook. Master grip sequences, hip positioning, and timing to advance past butterfly guard.",
+  "description": "Butterfly Guard to Butterfly Half Guard is a move for the top player: pin or compress one hook, step past it and keep that side from coming back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

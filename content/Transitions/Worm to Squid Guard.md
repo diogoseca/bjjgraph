@@ -4,7 +4,7 @@
 
 ---
 title: "Worm to Squid Guard | BJJ Technique | BJJ Graph"
-description: "Master the Worm to Squid Guard transition in BJJ. Complete guide to lapel reconfiguration, grip sequencing, and timing for advanced gi guard play."
+description: "Worm to Squid Guard unwinds the lapel from your shin while keeping it tight, threads a leg deep behind their knee and sets the other foot on their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Worm to Squid Guard transition in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm to Squid Guard",
-  "description": "Master the Worm to Squid Guard transition in BJJ. Complete guide to lapel reconfiguration, grip sequencing, and timing for advanced gi guard play.",
+  "description": "Worm to Squid Guard unwinds the lapel from your shin while keeping it tight, threads a leg deep behind their knee and sets the other foot on their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

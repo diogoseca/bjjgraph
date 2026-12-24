@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from North-South | BJJ Submission | BJJ Graph"
-description: "Master the North-South Choke from North-South in BJJ. Expert guide to grip mechanics, shoulder pressure, and finishing details for this powerful blood choke."
+description: "The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Choke from North-South in BJJ. Expert guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from North-South",
-  "description": "Master the North-South Choke from North-South in BJJ. Expert guide to grip mechanics, shoulder pressure, and finishing details for this powerful blood choke.",
+  "description": "The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

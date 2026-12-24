@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Collar Sleeve Guard | BJJ Technique | BJJ Graph"
-description: "Learn to pass collar sleeve guard in BJJ. Complete guide covering grip breaks, posture control, and systematic passing strategies against open guard grips."
+description: "Pass Collar Sleeve Guard removes their grips one at a time, collar first. Pin the freed hand, strip the sleeve grip and drive your chest through the middle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to pass collar sleeve guard in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Collar Sleeve Guard",
-  "description": "Learn to pass collar sleeve guard in BJJ. Complete guide covering grip breaks, posture control, and systematic passing strategies against open guard grips.",
+  "description": "Pass Collar Sleeve Guard removes their grips one at a time, collar first. Pin the freed hand, strip the sleeve grip and drive your chest through the middle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

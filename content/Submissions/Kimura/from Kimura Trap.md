@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kimura Trap | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Kimura Trap in BJJ. Complete guide to finishing the shoulder lock from figure-four control with attacking and defensive strategies."
+description: "The Kimura from Kimura Trap is finished from underneath. Lock their near leg in half guard, come up on your elbow and paint their hand behind their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Kimura Trap in BJJ. Complete guide to finis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kimura Trap",
-  "description": "Master the Kimura from Kimura Trap in BJJ. Complete guide to finishing the shoulder lock from figure-four control with attacking and defensive strategies.",
+  "description": "The Kimura from Kimura Trap is finished from underneath. Lock their near leg in half guard, come up on your elbow and paint their hand behind their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

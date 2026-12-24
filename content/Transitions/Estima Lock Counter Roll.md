@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock Counter Roll | BJJ Technique | BJJ Graph"
-description: "Master the Estima Lock Counter Roll in BJJ. Complete guide to escaping the Estima Lock through rolling mechanics, timing, and position reversal techniques."
+description: "The Estima Lock Counter Roll has you post your free foot and roll toward the trapped one, easing the ankle twist and coming up in their half guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Estima Lock Counter Roll in BJJ. Complete guide to esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock Counter Roll",
-  "description": "Master the Estima Lock Counter Roll in BJJ. Complete guide to escaping the Estima Lock through rolling mechanics, timing, and position reversal techniques.",
+  "description": "The Estima Lock Counter Roll has you post your free foot and roll toward the trapped one, easing the ankle twist and coming up in their half guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In from Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mechanics, framing sequences, and half guard recovery techniques to escape this crushing pin."
+description: "Instead of shrimping away, Turn In from Ushiro Kesa Gatame bridges and rotates toward the top player, slips a knee inside and clamps their leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mecha
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In from Ushiro Kesa Gatame",
-  "description": "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mechanics, framing sequences, and half guard recovery techniques to escape this crushing pin.",
+  "description": "Instead of shrimping away, Turn In from Ushiro Kesa Gatame bridges and rotates toward the top player, slips a knee inside and clamps their leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

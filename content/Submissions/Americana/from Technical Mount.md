@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Technical Mount | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from Technical Mount in BJJ. Complete guide with grip mechanics, finishing sequences, defensive counters, and training progressions."
+description: "The Americana from Technical Mount is the partner to the armbar when they tuck the elbow. Pin their wrist, thread a figure four and squeeze your elbows."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from Technical Mount in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Technical Mount",
-  "description": "Master the Americana shoulder lock from Technical Mount in BJJ. Complete guide with grip mechanics, finishing sequences, defensive counters, and training progressions.",
+  "description": "The Americana from Technical Mount is the partner to the armbar when they tuck the elbow. Pin their wrist, thread a figure four and squeeze your elbows.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

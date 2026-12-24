@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Backside 50-50 | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from Backside 50-50 in BJJ. Complete guide covering grip mechanics, rotational finishing details, and position-specific leg lock strategy."
+description: "In the Toe Hold from Backside 50-50, you sit on your hip behind the trapped leg. The angle lets you see the foot, cup it and turn it toward their midline."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from Backside 50-50 in BJJ. Complete guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Backside 50-50",
-  "description": "Master the toe hold from Backside 50-50 in BJJ. Complete guide covering grip mechanics, rotational finishing details, and position-specific leg lock strategy.",
+  "description": "In the Toe Hold from Backside 50-50, you sit on your hip behind the trapped leg. The angle lets you see the foot, cup it and turn it toward their midline.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Double Jump to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Double Jump to Mount transition in BJJ. Complete guide to step-over mechanics from turtle attack hooks to establishing dominant mount control."
+description: "When taking the back is off, Double Jump to Mount pulls your leg hooks out in turn and steps across the flattened, face down player to sit on them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Jump to Mount transition in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Jump to Mount",
-  "description": "Master the Double Jump to Mount transition in BJJ. Complete guide to step-over mechanics from turtle attack hooks to establishing dominant mount control.",
+  "description": "When taking the back is off, Double Jump to Mount pulls your leg hooks out in turn and steps across the flattened, face down player to sit on them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

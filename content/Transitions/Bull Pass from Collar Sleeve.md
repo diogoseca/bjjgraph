@@ -4,7 +4,7 @@
 
 ---
 title: "Bull Pass from Collar Sleeve | BJJ Technique | BJJ Graph"
-description: "Master the Bull Pass from Collar Sleeve Guard. Complete BJJ guide covering grip breaks, explosive leg redirection, and lateral passing mechanics for all levels."
+description: "The Bull Pass from Collar Sleeve breaks their sleeve grip, takes both pant legs at the knees and throws their legs to one side as you step around them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bull Pass from Collar Sleeve Guard. Complete BJJ guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bull Pass from Collar Sleeve",
-  "description": "Master the Bull Pass from Collar Sleeve Guard. Complete BJJ guide covering grip breaks, explosive leg redirection, and lateral passing mechanics for all levels.",
+  "description": "The Bull Pass from Collar Sleeve breaks their sleeve grip, takes both pant legs at the knees and throws their legs to one side as you step around them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

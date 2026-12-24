@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg Takedown | BJJ Technique | BJJ Graph"
-description: "Master the Single Leg Takedown in BJJ. Complete guide covering entries, finishing mechanics, and defensive counters for standing grappling exchanges."
+description: "The Single Leg Takedown captures one leg from the Clinch and controls their upper body. You drive, trip or dump them while they hop on the other foot."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Single Leg Takedown in BJJ. Complete guide covering ent
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg Takedown",
-  "description": "Master the Single Leg Takedown in BJJ. Complete guide covering entries, finishing mechanics, and defensive counters for standing grappling exchanges.",
+  "description": "The Single Leg Takedown captures one leg from the Clinch and controls their upper body. You drive, trip or dump them while they hop on the other foot.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

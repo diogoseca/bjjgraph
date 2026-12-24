@@ -4,7 +4,7 @@
 
 ---
 title: "Squid to Ringworm Guard | BJJ Technique | BJJ Graph"
-description: "Master the Squid to Ringworm Guard transition in BJJ. Learn lapel reconfiguration, timing, and grip management for advanced open guard cycling."
+description: "Squid to Ringworm Guard reroutes the gi lapel from one wrap into the other around the opponent's leg. It opens new angles for sweeps and back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Squid to Ringworm Guard transition in BJJ. Learn lapel 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid to Ringworm Guard",
-  "description": "Master the Squid to Ringworm Guard transition in BJJ. Learn lapel reconfiguration, timing, and grip management for advanced open guard cycling.",
+  "description": "Squid to Ringworm Guard reroutes the gi lapel from one wrap into the other around the opponent\u0027s leg. It opens new angles for sweeps and back takes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

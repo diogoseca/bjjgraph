@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Worm Guard Sweep in BJJ. Complete guide to this advanced lapel-based sweep covering setup, execution, counters, and defense for serious gi competitors."
+description: "The Worm Guard Sweep grips their far collar, angles your hips, pulls the wrapped lapel and lifts with your legs until you follow them over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Worm Guard Sweep in BJJ. Complete guide to this advance
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard Sweep",
-  "description": "Master the Worm Guard Sweep in BJJ. Complete guide to this advanced lapel-based sweep covering setup, execution, counters, and defense for serious gi competitors.",
+  "description": "The Worm Guard Sweep grips their far collar, angles your hips, pulls the wrapped lapel and lifts with your legs until you follow them over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

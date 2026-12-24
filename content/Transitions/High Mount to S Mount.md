@@ -4,7 +4,7 @@
 
 ---
 title: "High Mount to S Mount | BJJ Technique | BJJ Graph"
-description: "Master the High Mount to S Mount transition in BJJ. Learn leg positioning, weight transfer, and arm isolation to set up high-percentage armbar attacks."
+description: "High Mount to S Mount isolates one arm, loads your weight forward and swings your leg over their head until you sit perpendicular, hip into the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Mount to S Mount transition in BJJ. Learn leg posi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Mount to S Mount",
-  "description": "Master the High Mount to S Mount transition in BJJ. Learn leg positioning, weight transfer, and arm isolation to set up high-percentage armbar attacks.",
+  "description": "High Mount to S Mount isolates one arm, loads your weight forward and swings your leg over their head until you sit perpendicular, hip into the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

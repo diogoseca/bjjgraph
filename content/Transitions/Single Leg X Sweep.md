@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Single Leg X Sweep in BJJ. Complete guide to executing and defending sweeps from Single Leg X-Guard to top position with expert analysis."
+description: "The Single Leg X Sweep lifts their trapped leg while your top leg extends into the hip, so they fall and you come up after them to a standing finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Single Leg X Sweep in BJJ. Complete guide to executing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Sweep",
-  "description": "Master the Single Leg X Sweep in BJJ. Complete guide to executing and defending sweeps from Single Leg X-Guard to top position with expert analysis.",
+  "description": "The Single Leg X Sweep lifts their trapped leg while your top leg extends into the hip, so they fall and you come up after them to a standing finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

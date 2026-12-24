@@ -4,7 +4,7 @@
 
 ---
 title: "New York Pass to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the New York pass to side control in BJJ. Complete guide to escaping rubber guard with systematic posture recovery and pressure passing technique."
+description: "New York Pass to Side Control rebuilds from a folded posture. Widen your knees, fight their grip on the shin, corkscrew your arm out and drive the knee in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the New York pass to side control in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Pass to Side Control",
-  "description": "Master the New York pass to side control in BJJ. Complete guide to escaping rubber guard with systematic posture recovery and pressure passing technique.",
+  "description": "New York Pass to Side Control rebuilds from a folded posture. Widen your knees, fight their grip on the shin, corkscrew your arm out and drive the knee in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

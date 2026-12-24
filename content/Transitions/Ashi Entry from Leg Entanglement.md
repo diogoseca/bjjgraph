@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Entry from Leg Entanglement | BJJ Technique | BJJ Graph"
-description: "Master the Ashi Entry from Leg Entanglement in BJJ. Learn systematic transitions to Inside Ashi-Garami with heel control, hip positioning, and attack chains."
+description: "The Ashi Entry from Leg Entanglement picks a leg and fakes a submission to draw attention. Your inside leg crosses their hip before the outside hook goes in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ashi Entry from Leg Entanglement in BJJ. Learn systemat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Entry from Leg Entanglement",
-  "description": "Master the Ashi Entry from Leg Entanglement in BJJ. Learn systematic transitions to Inside Ashi-Garami with heel control, hip positioning, and attack chains.",
+  "description": "The Ashi Entry from Leg Entanglement picks a leg and fakes a submission to draw attention. Your inside leg crosses their hip before the outside hook goes in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Defend Old School Sweep | BJJ Technique | BJJ Graph"
-description: "Master defending the Old School Sweep in BJJ half guard. Counter lockdown sweeps with whizzer pressure, base management, and systematic recovery techniques."
+description: "To Defend Old School Sweep, act once the lockdown and underhook appear. A deep whizzer and a wide free leg let you stay up and rebuild your pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master defending the Old School Sweep in BJJ half guard. Counter l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defend Old School Sweep",
-  "description": "Master defending the Old School Sweep in BJJ half guard. Counter lockdown sweeps with whizzer pressure, base management, and systematic recovery techniques.",
+  "description": "To Defend Old School Sweep, act once the lockdown and underhook appear. A deep whizzer and a wide free leg let you stay up and rebuild your pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

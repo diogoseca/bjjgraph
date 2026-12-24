@@ -4,7 +4,7 @@
 
 ---
 title: "Push Sweep from Feet on Hips | BJJ Technique | BJJ Graph"
-description: "Master the push sweep from feet on hips guard in BJJ. Complete guide covering timing, leg extension mechanics, and follow-up strategies to top position."
+description: "The Push Sweep from Feet on Hips times a two-leg push to their weight coming forward. Grip, pull, extend both legs to send them back and sit up at once."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the push sweep from feet on hips guard in BJJ. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Push Sweep from Feet on Hips",
-  "description": "Master the push sweep from feet on hips guard in BJJ. Complete guide covering timing, leg extension mechanics, and follow-up strategies to top position.",
+  "description": "The Push Sweep from Feet on Hips times a two-leg push to their weight coming forward. Grip, pull, extend both legs to send them back and sit up at once.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

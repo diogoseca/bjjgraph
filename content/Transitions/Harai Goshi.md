@@ -4,7 +4,7 @@
 
 ---
 title: "Harai Goshi | BJJ Technique | BJJ Graph"
-description: "Learn Harai Goshi in BJJ. Step-by-step judo throw execution from standing position to dominant ground control. Success rates and defensive strategies."
+description: "Harai Goshi loads your partner onto your hip and sweeps away their weight bearing leg. Break their balance first, then follow them down to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Harai Goshi in BJJ. Step-by-step judo throw execution from s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harai Goshi",
-  "description": "Learn Harai Goshi in BJJ. Step-by-step judo throw execution from standing position to dominant ground control. Success rates and defensive strategies.",
+  "description": "Harai Goshi loads your partner onto your hip and sweeps away their weight bearing leg. Break their balance first, then follow them down to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

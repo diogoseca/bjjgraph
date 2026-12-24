@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook from Knee Shield | BJJ Technique | BJJ Graph"
-description: "Master the Underhook from Knee Shield in BJJ. Essential half guard transition to Dogfight with setup details, timing windows, and grip fighting strategy."
+description: "Underhook from Knee Shield provokes their forward push, then drops the shield as your arm swims under and drives you up to your knees in Dogfight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Underhook from Knee Shield in BJJ. Essential half guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook from Knee Shield",
-  "description": "Master the Underhook from Knee Shield in BJJ. Essential half guard transition to Dogfight with setup details, timing windows, and grip fighting strategy.",
+  "description": "Underhook from Knee Shield provokes their forward push, then drops the shield as your arm swims under and drives you up to your knees in Dogfight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

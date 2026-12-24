@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Heel Hook Counter | BJJ Technique | BJJ Graph"
-description: "Master the Reverse Heel Hook Counter from Ushiro Ashi-Garami. Counter-attack technique turning defensive leg entanglement into inside ashi-garami offense."
+description: "The Reverse Heel Hook Counter waits for their legs to loosen as they regrip. Turn to their attacking leg, thread yours between their legs and take the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse Heel Hook Counter from Ushiro Ashi-Garami. Coun
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Heel Hook Counter",
-  "description": "Master the Reverse Heel Hook Counter from Ushiro Ashi-Garami. Counter-attack technique turning defensive leg entanglement into inside ashi-garami offense.",
+  "description": "The Reverse Heel Hook Counter waits for their legs to loosen as they regrip. Turn to their attacking leg, thread yours between their legs and take the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

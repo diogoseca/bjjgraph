@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from S Mount | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from S Mount. Step-by-step guide covering setup, execution, defense, and safety for this high-percentage finishing technique."
+description: "In S Mount, the Americana starts by sliding your near hand under their elbow. Pin that elbow, paint the wrist toward the mat and drive your hips forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from S Mount. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from S Mount",
-  "description": "Master the Americana shoulder lock from S Mount. Step-by-step guide covering setup, execution, defense, and safety for this high-percentage finishing technique.",
+  "description": "In S Mount, the Americana starts by sliding your near hand under their elbow. Pin that elbow, paint the wrist toward the mat and drive your hips forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

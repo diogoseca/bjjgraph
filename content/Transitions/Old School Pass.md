@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Pass | BJJ Technique | BJJ Graph"
-description: "Master the Old School Pass in BJJ. Systematic guide to breaking lockdown control and passing half guard to side control with pressure techniques."
+description: "The Old School Pass starts with a deep whizzer and crossface. Flatten them, wear down the Lockdown, pull your leg free and slide through to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Old School Pass in BJJ. Systematic guide to breaking lo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Pass",
-  "description": "Master the Old School Pass in BJJ. Systematic guide to breaking lockdown control and passing half guard to side control with pressure techniques.",
+  "description": "The Old School Pass starts with a deep whizzer and crossface. Flatten them, wear down the Lockdown, pull your leg free and slide through to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

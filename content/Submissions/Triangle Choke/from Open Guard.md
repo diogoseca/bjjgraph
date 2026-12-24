@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Open Guard | BJJ Submission | BJJ Graph"
-description: "Master the Triangle Choke from Open Guard in BJJ. Expert guide covering setup, angle creation, finishing mechanics, defensive escapes, and safety protocols."
+description: "The Triangle Choke from Open Guard starts with collar and sleeve grips. Pull them down and angle off, draw one arm across and shoot a leg over their shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Triangle Choke from Open Guard in BJJ. Expert guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Open Guard",
-  "description": "Master the Triangle Choke from Open Guard in BJJ. Expert guide covering setup, angle creation, finishing mechanics, defensive escapes, and safety protocols.",
+  "description": "The Triangle Choke from Open Guard starts with collar and sleeve grips. Pull them down and angle off, draw one arm across and shoot a leg over their shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

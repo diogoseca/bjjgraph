@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Choke from Anaconda Control | BJJ Submission | BJJ Graph"
-description: "Master the Anaconda Choke in BJJ. Complete guide covering setup from turtle and front headlock, finishing mechanics, safety protocols, and defensive strategies."
+description: "From Anaconda Control, the Anaconda Choke threads your arm under their neck and near arm. Lock a figure four, roll to your side and drive your hips in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Choke from Anaconda Control",
-  "description": "Master the Anaconda Choke in BJJ. Complete guide covering setup from turtle and front headlock, finishing mechanics, safety protocols, and defensive strategies.",
+  "description": "From Anaconda Control, the Anaconda Choke threads your arm under their neck and near arm. Lock a figure four, roll to your side and drive your hips in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

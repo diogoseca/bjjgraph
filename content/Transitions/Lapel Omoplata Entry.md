@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Omoplata Entry | BJJ Technique | BJJ Graph"
-description: "Master Lapel Omoplata Entry from Lapel Guard bottom. Complete guide to trapping the posting arm for shoulder lock control with sweep-to-submission chains."
+description: "The Lapel Omoplata Entry starts in Lapel Guard. Trap the arm they post against your sweep, hip away and thread your leg over their shoulder to Omoplata Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lapel Omoplata Entry from Lapel Guard bottom. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Omoplata Entry",
-  "description": "Master Lapel Omoplata Entry from Lapel Guard bottom. Complete guide to trapping the posting arm for shoulder lock control with sweep-to-submission chains.",
+  "description": "The Lapel Omoplata Entry starts in Lapel Guard. Trap the arm they post against your sweep, hip away and thread your leg over their shoulder to Omoplata Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

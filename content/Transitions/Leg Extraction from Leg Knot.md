@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Leg Knot | BJJ Technique | BJJ Graph"
-description: "Master Leg Extraction from Leg Knot in BJJ. Systematic technique for disengaging from complex leg entanglements to establish dominant Half Guard Top position."
+description: "Leg Extraction from Leg Knot holds their upper body down while you peel their hooks off your leg, ankle first and then knee, to settle in Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Extraction from Leg Knot in BJJ. Systematic technique f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Leg Knot",
-  "description": "Master Leg Extraction from Leg Knot in BJJ. Systematic technique for disengaging from complex leg entanglements to establish dominant Half Guard Top position.",
+  "description": "Leg Extraction from Leg Knot holds their upper body down while you peel their hooks off your leg, ankle first and then knee, to settle in Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

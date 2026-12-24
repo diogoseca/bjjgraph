@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Reverse Half Guard | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from Reverse Half Guard in BJJ. Complete guide covering hip rotation, back protection, and knee shield recomposition techniques."
+description: "Guard Recovery from Reverse Half Guard keeps your leg hook while you bridge and turn to face them, put your head under their chin and win an underhook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from Reverse Half Guard in BJJ. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Reverse Half Guard",
-  "description": "Master guard recovery from Reverse Half Guard in BJJ. Complete guide covering hip rotation, back protection, and knee shield recomposition techniques.",
+  "description": "Guard Recovery from Reverse Half Guard keeps your leg hook while you bridge and turn to face them, put your head under their chin and win an underhook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Reverse Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Reverse Half Guard in BJJ. Learn hip rotation recovery, frame establishment, and guard retention to recover standard half guard."
+description: "Escape Reverse Half Guard turns you back toward your opponent. Frame on their hip, rotate hard while holding their trapped leg, then face their chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Reverse Half Guard in BJJ. Learn hip rotati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Reverse Half Guard",
-  "description": "Master the Escape from Reverse Half Guard in BJJ. Learn hip rotation recovery, frame establishment, and guard retention to recover standard half guard.",
+  "description": "Escape Reverse Half Guard turns you back toward your opponent. Frame on their hip, rotate hard while holding their trapped leg, then face their chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel to Lasso Guard | BJJ Technique | BJJ Graph"
-description: "Master the Lapel to Lasso Transition in BJJ. Convert lapel guard to lasso control when grips are stripped. Complete guide with attacker and defender perspectives."
+description: "Lapel to Lasso Guard is for a lapel hold that is failing. You keep the sleeve grip, turn your hips and bring your shin across their arm to form the lasso."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel to Lasso Transition in BJJ. Convert lapel guard t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel to Lasso Guard",
-  "description": "Master the Lapel to Lasso Transition in BJJ. Convert lapel guard to lasso control when grips are stripped. Complete guide with attacker and defender perspectives.",
+  "description": "Lapel to Lasso Guard is for a lapel hold that is failing. You keep the sleeve grip, turn your hips and bring your shin across their arm to form the lasso.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

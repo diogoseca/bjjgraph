@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Leg Hook | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Leg Hook in BJJ. Learn step-by-step execution, timing, counters, and defense for this high-percentage half guard reversal to mount."
+description: "From Leg Hook, the sweep hooks their near leg, underhooks them and blocks their posting hand. Lift with the hook and roll them, staying tight into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Leg Hook in BJJ. Learn step-by-step executio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Leg Hook",
-  "description": "Master the Sweep from Leg Hook in BJJ. Learn step-by-step execution, timing, counters, and defense for this high-percentage half guard reversal to mount.",
+  "description": "From Leg Hook, the sweep hooks their near leg, underhooks them and blocks their posting hand. Lift with the hook and roll them, staying tight into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

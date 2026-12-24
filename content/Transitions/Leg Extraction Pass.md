@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Pass | BJJ Technique | BJJ Graph"
-description: "Master the Leg Extraction Pass from leg entanglements. Step-by-step guide to freeing your trapped leg, clearing hooks, and advancing to half guard top."
+description: "The Leg Extraction Pass frees your leg from their entanglement. Clear the heel grip, drive your chest forward, put your trapped knee to the mat and pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Extraction Pass from leg entanglements. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Pass",
-  "description": "Master the Leg Extraction Pass from leg entanglements. Step-by-step guide to freeing your trapped leg, clearing hooks, and advancing to half guard top.",
+  "description": "The Leg Extraction Pass frees your leg from their entanglement. Clear the heel grip, drive your chest forward, put your trapped knee to the mat and pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Half Butterfly | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Half Butterfly in BJJ. Clear one butterfly hook to reach a dominant passing position with systematic pressure and hook neutralization."
+description: "Going from Butterfly Guard to Half Butterfly, you drive your knee to the mat inside one of their hooks and swim the leg past, leaving only one hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Half Butterfly in BJJ. Clear one butterfl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Half Butterfly",
-  "description": "Master the Transition to Half Butterfly in BJJ. Clear one butterfly hook to reach a dominant passing position with systematic pressure and hook neutralization.",
+  "description": "Going from Butterfly Guard to Half Butterfly, you drive your knee to the mat inside one of their hooks and swim the leg past, leaving only one hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

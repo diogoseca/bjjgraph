@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock to Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Master Estima Lock to Ashi Garami transition in BJJ. Step-by-step guide from footlock control to leg entanglement with chain attack strategy."
+description: "Estima Lock to Ashi Garami is for a footlock they are defending. You thread your legs around theirs and only then let go of your figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Estima Lock to Ashi Garami transition in BJJ. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock to Ashi Garami",
-  "description": "Master Estima Lock to Ashi Garami transition in BJJ. Step-by-step guide from footlock control to leg entanglement with chain attack strategy.",
+  "description": "Estima Lock to Ashi Garami is for a footlock they are defending. You thread your legs around theirs and only then let go of your figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

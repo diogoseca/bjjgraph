@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Half | BJJ Technique | BJJ Graph"
-description: "Master the Knee Slice from Half Guard pass in BJJ. High-percentage guard pass using knee pressure, crossface control, and 45-degree angle to reach side control."
+description: "The Knee Slice from Half flattens them with a crossface and underhook, then steps your trapped foot back and drives the knee on an angle over their legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Slice from Half Guard pass in BJJ. High-percentage
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Half",
-  "description": "Master the Knee Slice from Half Guard pass in BJJ. High-percentage guard pass using knee pressure, crossface control, and 45-degree angle to reach side control.",
+  "description": "The Knee Slice from Half flattens them with a crossface and underhook, then steps your trapped foot back and drives the knee on an angle over their legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

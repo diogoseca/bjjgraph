@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Pocket Half | BJJ Technique | BJJ Graph"
-description: "Master the Pocket Half Guard pass in BJJ. Complete guide to completing the pass from underhook control to side control with systematic pressure techniques."
+description: "Pass Pocket Half comes after you have won the underhook. Deepen it, drive your hips down to close the pocket, flatten them and only then pull your leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Pocket Half Guard pass in BJJ. Complete guide to comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Pocket Half",
-  "description": "Master the Pocket Half Guard pass in BJJ. Complete guide to completing the pass from underhook control to side control with systematic pressure techniques.",
+  "description": "Pass Pocket Half comes after you have won the underhook. Deepen it, drive your hips down to close the pocket, flatten them and only then pull your leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Reverse Mount | BJJ Technique | BJJ Graph"
-description: "Master the armbar from reverse mount in BJJ. Complete guide covering arm isolation, execution mechanics, counters, and defensive strategies from this unique position."
+description: "The Armbar from Reverse Mount is set while you face their feet, so you feel for the arm. Grip wrist and forearm, swing your far leg over and lean back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the armbar from reverse mount in BJJ. Complete guide coveri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Reverse Mount",
-  "description": "Master the armbar from reverse mount in BJJ. Complete guide covering arm isolation, execution mechanics, counters, and defensive strategies from this unique position.",
+  "description": "The Armbar from Reverse Mount is set while you face their feet, so you feel for the arm. Grip wrist and forearm, swing your far leg over and lean back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Meathook to Gogoplata Control | BJJ Technique | BJJ Graph"
-description: "Learn Meathook to Gogoplata Control in BJJ. Transition from Rubber Guard arm isolation to throat control with systematic execution and counter strategies."
+description: "Meathook to Gogoplata Control is for when they drive forward. You pull your shin off their arm, turn your hips and guide it diagonally across their throat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Meathook to Gogoplata Control in BJJ. Transition from Rubber
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Meathook to Gogoplata Control",
-  "description": "Learn Meathook to Gogoplata Control in BJJ. Transition from Rubber Guard arm isolation to throat control with systematic execution and counter strategies.",
+  "description": "Meathook to Gogoplata Control is for when they drive forward. You pull your shin off their arm, turn your hips and guide it diagonally across their throat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

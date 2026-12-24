@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Master the armbar from clamp guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into high-percentage armbar control position."
+description: "The Armbar from Clamp Guard keeps the wrist while you break posture and angle your hips. The free leg swings over the head and both knees pinch together."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the armbar from clamp guard in BJJ. Complete guide to conve
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Clamp Guard",
-  "description": "Master the armbar from clamp guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into high-percentage armbar control position.",
+  "description": "The Armbar from Clamp Guard keeps the wrist while you break posture and angle your hips. The free leg swings over the head and both knees pinch together.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

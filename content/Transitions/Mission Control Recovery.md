@@ -4,7 +4,7 @@
 
 ---
 title: "Mission Control Recovery | BJJ Technique | BJJ Graph"
-description: "Master Mission Control Recovery in BJJ. Learn to return to rubber guard control when a gogoplata attempt fails, preserving position and offensive cycling."
+description: "Mission Control Recovery is for a failing gogoplata. You keep the overhook, lower your hips a little, take your shin off their throat and set the guard again."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mission Control Recovery in BJJ. Learn to return to rubber 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mission Control Recovery",
-  "description": "Master Mission Control Recovery in BJJ. Learn to return to rubber guard control when a gogoplata attempt fails, preserving position and offensive cycling.",
+  "description": "Mission Control Recovery is for a failing gogoplata. You keep the overhook, lower your hips a little, take your shin off their throat and set the guard again.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

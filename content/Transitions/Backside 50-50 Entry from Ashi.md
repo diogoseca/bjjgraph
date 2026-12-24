@@ -4,7 +4,7 @@
 
 ---
 title: "Backside 50-50 Entry from Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Backside 50-50 Entry from Ashi Garami. Learn rotation mechanics, leg threading techniques, and strategies for securing dominant backside control."
+description: "The Backside 50-50 Entry from Ashi takes your inside leg off their hip and swings you round behind them. There you thread the legs and control the knee line."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Backside 50-50 Entry from Ashi Garami. Learn rotation m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backside 50-50 Entry from Ashi",
-  "description": "Master the Backside 50-50 Entry from Ashi Garami. Learn rotation mechanics, leg threading techniques, and strategies for securing dominant backside control.",
+  "description": "The Backside 50-50 Entry from Ashi takes your inside leg off their hip and swings you round behind them. There you thread the legs and control the knee line.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

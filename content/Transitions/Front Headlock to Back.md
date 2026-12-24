@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Back | BJJ Technique | BJJ Graph"
-description: "Master Front Headlock to Back Take in BJJ. Complete guide covering circling mechanics, hook insertion, and seat belt establishment for dominant back control."
+description: "Front Headlock to Back circles you toward your choking arm while you press their head down. You add one hook, then the other, and take a seat belt."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Front Headlock to Back Take in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Back",
-  "description": "Master Front Headlock to Back Take in BJJ. Complete guide covering circling mechanics, hook insertion, and seat belt establishment for dominant back control.",
+  "description": "Front Headlock to Back circles you toward your choking arm while you press their head down. You add one hook, then the other, and take a seat belt.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

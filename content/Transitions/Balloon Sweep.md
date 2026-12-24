@@ -4,7 +4,7 @@
 
 ---
 title: "Balloon Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Balloon Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, timing, setups, and defensive counters for all levels."
+description: "The Balloon Sweep pulls them in by the collar, sets an inside butterfly hook and drives your hips up. As they tip over your center, you follow into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Balloon Sweep from Closed Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Balloon Sweep",
-  "description": "Master the Balloon Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, timing, setups, and defensive counters for all levels.",
+  "description": "The Balloon Sweep pulls them in by the collar, sets an inside butterfly hook and drives your hips up. As they tip over your center, you follow into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

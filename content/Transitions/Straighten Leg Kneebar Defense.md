@@ -4,7 +4,7 @@
 
 ---
 title: "Straighten Leg Kneebar Defense | BJJ Technique | BJJ Graph"
-description: "Master the straighten leg kneebar defense in BJJ. Complete guide to leg extension mechanics, escape timing, and transitions from kneebar control."
+description: "The Straighten Leg Kneebar Defense turns your hips toward them, posts your free foot and rotates your ankle to spoil their grip so you can pull the leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the straighten leg kneebar defense in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straighten Leg Kneebar Defense",
-  "description": "Master the straighten leg kneebar defense in BJJ. Complete guide to leg extension mechanics, escape timing, and transitions from kneebar control.",
+  "description": "The Straighten Leg Kneebar Defense turns your hips toward them, posts your free foot and rotates your ankle to spoil their grip so you can pull the leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

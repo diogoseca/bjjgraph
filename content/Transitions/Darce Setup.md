@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Setup | BJJ Technique | BJJ Graph"
-description: "Learn Darce Setup in BJJ. Step-by-step execution from Front Headlock to Darce Control with arm threading, grip mechanics, and defensive counters."
+description: "The Darce Setup starts in Front Headlock. Pin their far arm in, thread your choking arm under the near armpit and across the neck, then grab your bicep."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Darce Setup in BJJ. Step-by-step execution from Front Headlo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Setup",
-  "description": "Learn Darce Setup in BJJ. Step-by-step execution from Front Headlock to Darce Control with arm threading, grip mechanics, and defensive counters.",
+  "description": "The Darce Setup starts in Front Headlock. Pin their far arm in, thread your choking arm under the near armpit and across the neck, then grab your bicep.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

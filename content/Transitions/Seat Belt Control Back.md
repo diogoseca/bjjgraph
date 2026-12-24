@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt Control Back | BJJ Technique | BJJ Graph"
-description: "Master the Seat Belt Control transition from Mounted Crucifix in BJJ. Step-by-step grip establishment for securing Back Control with immediate submission threat."
+description: "Seat Belt Control Back moves you from Mounted Crucifix to their back. The over-under grip is locked before your legs let go and go in as hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Seat Belt Control transition from Mounted Crucifix in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt Control Back",
-  "description": "Master the Seat Belt Control transition from Mounted Crucifix in BJJ. Step-by-step grip establishment for securing Back Control with immediate submission threat.",
+  "description": "Seat Belt Control Back moves you from Mounted Crucifix to their back. The over-under grip is locked before your legs let go and go in as hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

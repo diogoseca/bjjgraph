@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine Variation | BJJ Technique | BJJ Graph"
-description: "Master the Ten Finger Guillotine Variation from top control in BJJ. Expert guide to interlaced grip mechanics, finishing sequences, and counter defense."
+description: "The Ten Finger Guillotine Variation swaps your grip for interlaced fingers around their neck, then arches and drives your hips forward to finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ten Finger Guillotine Variation from top control in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine Variation",
-  "description": "Master the Ten Finger Guillotine Variation from top control in BJJ. Expert guide to interlaced grip mechanics, finishing sequences, and counter defense.",
+  "description": "The Ten Finger Guillotine Variation swaps your grip for interlaced fingers around their neck, then arches and drives your hips forward to finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

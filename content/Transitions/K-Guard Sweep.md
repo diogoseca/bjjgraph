@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the K-Guard Sweep in BJJ. Step-by-step execution guide covering inverted hook mechanics, sweep timing, defensive counters, and training progressions."
+description: "K-Guard Sweep drags their trapped leg across the centerline with the inverted hook while the butterfly hook lifts, so you come up into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the K-Guard Sweep in BJJ. Step-by-step execution guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard Sweep",
-  "description": "Master the K-Guard Sweep in BJJ. Step-by-step execution guide covering inverted hook mechanics, sweep timing, defensive counters, and training progressions.",
+  "description": "K-Guard Sweep drags their trapped leg across the centerline with the inverted hook while the butterfly hook lifts, so you come up into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

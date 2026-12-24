@@ -4,7 +4,7 @@
 
 ---
 title: "Clock Choke | BJJ Technique | BJJ Graph"
-description: "Master the Clock Choke in BJJ. Step-by-step gi choke from Turtle top using rotational pressure and body weight for a high-percentage blood choke finish."
+description: "The Clock Choke takes a deep collar grip on a turtled opponent. Control their far hip, walk around toward their head and sprawl to tighten the choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Clock Choke in BJJ. Step-by-step gi choke from Turtle t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clock Choke",
-  "description": "Master the Clock Choke in BJJ. Step-by-step gi choke from Turtle top using rotational pressure and body weight for a high-percentage blood choke finish.",
+  "description": "The Clock Choke takes a deep collar grip on a turtled opponent. Control their far hip, walk around toward their head and sprawl to tighten the choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

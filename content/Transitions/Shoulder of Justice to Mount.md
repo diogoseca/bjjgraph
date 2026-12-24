@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder of Justice to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Shoulder of Justice to Mount transition in BJJ. Complete guide to pressure maintenance, leg stepping mechanics, and securing dominant mount position."
+description: "Shoulder of Justice to Mount pins their near arm and keeps your shoulder pressing while your far leg steps over their torso and your knee finds the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Shoulder of Justice to Mount transition in BJJ. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder of Justice to Mount",
-  "description": "Master the Shoulder of Justice to Mount transition in BJJ. Complete guide to pressure maintenance, leg stepping mechanics, and securing dominant mount position.",
+  "description": "Shoulder of Justice to Mount pins their near arm and keeps your shoulder pressing while your far leg steps over their torso and your knee finds the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

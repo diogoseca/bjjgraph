@@ -4,7 +4,7 @@
 
 ---
 title: "Kosoto Gake | BJJ Technique | BJJ Graph"
-description: "Learn Kosoto Gake in BJJ. Master this minor outer reaping throw from standing to dominant top position. Complete guide with setup, execution, and defense."
+description: "Kosoto Gake is a standing throw. You pull their upper body back to load the rear leg, hook and reap that leg from outside and land in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Kosoto Gake in BJJ. Master this minor outer reaping throw fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kosoto Gake",
-  "description": "Learn Kosoto Gake in BJJ. Master this minor outer reaping throw from standing to dominant top position. Complete guide with setup, execution, and defense.",
+  "description": "Kosoto Gake is a standing throw. You pull their upper body back to load the rear leg, hook and reap that leg from outside and land in Side Control.",
   "alternateName": ["Minor Outer Hook", "Ko Soto Gake"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

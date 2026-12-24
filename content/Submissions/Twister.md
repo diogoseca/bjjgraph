@@ -4,7 +4,7 @@
 
 ---
 title: "Twister | BJJ Submission Family | BJJ Graph"
-description: "Master the Twister spinal lock in BJJ. Complete guide covering Truck position setup, spine rotation mechanics, safety protocols, and defense strategies for advanced practitioners."
+description: "The Twister is a spinal lock from the Truck position. Their lower body is pinned by a lockdown or body triangle while you turn their upper body the other way."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister spinal lock in BJJ. Complete guide covering Tru
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Twister",
-  "description": "Master the Twister spinal lock in BJJ. Complete guide covering Truck position setup, spine rotation mechanics, safety protocols, and defense strategies for advanced practitioners.",
+  "description": "The Twister is a spinal lock from the Truck position. Their lower body is pinned by a lockdown or body triangle while you turn their upper body the other way.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

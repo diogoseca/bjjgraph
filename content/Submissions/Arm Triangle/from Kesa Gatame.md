@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Arm Triangle from Kesa Gatame with step-by-step grip transitions, finishing angles, and chest compression mechanics. Complete attacker and defender guide."
+description: "Kesa Gatame already controls head and arm, so the Arm Triangle drives that trapped arm into their neck. Switch your grip behind the head and walk around."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Triangle from Kesa Gatame with step-by-step grip tr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Kesa Gatame",
-  "description": "Master the Arm Triangle from Kesa Gatame with step-by-step grip transitions, finishing angles, and chest compression mechanics. Complete attacker and defender guide.",
+  "description": "Kesa Gatame already controls head and arm, so the Arm Triangle drives that trapped arm into their neck. Switch your grip behind the head and walk around.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

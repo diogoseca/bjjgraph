@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Leg Hook | BJJ Technique | BJJ Graph"
-description: "Master the Escape Leg Hook in BJJ. Systematic hip escape and frame techniques to free your trapped leg from hook control and recover standard half guard position."
+description: "Escape Leg Hook frees your leg when a passer has hooked it. Frame on their neck, read how it is wrapped, then shrimp in small steps back to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape Leg Hook in BJJ. Systematic hip escape and frame
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Leg Hook",
-  "description": "Master the Escape Leg Hook in BJJ. Systematic hip escape and frame techniques to free your trapped leg from hook control and recover standard half guard position.",
+  "description": "Escape Leg Hook frees your leg when a passer has hooked it. Frame on their neck, read how it is wrapped, then shrimp in small steps back to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

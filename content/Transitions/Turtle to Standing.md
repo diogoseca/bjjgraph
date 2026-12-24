@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Standing | BJJ Technique | BJJ Graph"
-description: "Master the Turtle to Standing escape in BJJ. Learn systematic standup technique from turtle position with proper base, timing, and defensive posture."
+description: "Turtle to Standing posts a hand, lunges a leg forward and drives your hips up in one motion, then circles you away with your neck protected."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Turtle to Standing escape in BJJ. Learn systematic stan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Standing",
-  "description": "Master the Turtle to Standing escape in BJJ. Learn systematic standup technique from turtle position with proper base, timing, and defensive posture.",
+  "description": "Turtle to Standing posts a hand, lunges a leg forward and drives your hips up in one motion, then circles you away with your neck protected.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

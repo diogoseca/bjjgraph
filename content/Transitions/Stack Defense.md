@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Defense | BJJ Technique | BJJ Graph"
-description: "Learn Stack Defense in BJJ. Counter stack passes with frame management, hip escape mechanics, and angle recovery to maintain guard position effectively."
+description: "Stack Defense frames against their hips as your knees are driven back, angles your hips away and fits a knee shield to get your guard back underneath."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Stack Defense in BJJ. Counter stack passes with frame manage
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Defense",
-  "description": "Learn Stack Defense in BJJ. Counter stack passes with frame management, hip escape mechanics, and angle recovery to maintain guard position effectively.",
+  "description": "Stack Defense frames against their hips as your knees are driven back, angles your hips away and fits a knee shield to get your guard back underneath.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

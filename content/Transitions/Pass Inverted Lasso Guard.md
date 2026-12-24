@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Inverted Lasso Guard | BJJ Technique | BJJ Graph"
-description: "Master passing the inverted lasso guard in BJJ. Complete guide to arm extraction, stack passes, and counter-inversion techniques for defeating advanced sport guard systems."
+description: "Pass Inverted Lasso Guard begins by holding their free leg. You break the sleeve grip, press to flatten them, pull your arm out of the lasso and clear the legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing the inverted lasso guard in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Inverted Lasso Guard",
-  "description": "Master passing the inverted lasso guard in BJJ. Complete guide to arm extraction, stack passes, and counter-inversion techniques for defeating advanced sport guard systems.",
+  "description": "Pass Inverted Lasso Guard begins by holding their free leg. You break the sleeve grip, press to flatten them, pull your arm out of the lasso and clear the legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

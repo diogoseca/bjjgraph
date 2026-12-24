@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Reverse Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Reverse Half Guard in BJJ. Momentum-based reversal using inverted geometry to reach mount from an unconventional bottom position."
+description: "The Sweep from Reverse Half Guard keeps your legs clamped on theirs and rotates as they drive forward, carrying their weight over until you end in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Reverse Half Guard in BJJ. Momentum-based re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Reverse Half Guard",
-  "description": "Master the Sweep from Reverse Half Guard in BJJ. Momentum-based reversal using inverted geometry to reach mount from an unconventional bottom position.",
+  "description": "The Sweep from Reverse Half Guard keeps your legs clamped on theirs and rotates as they drive forward, carrying their weight over until you end in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

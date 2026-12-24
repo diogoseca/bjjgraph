@@ -4,7 +4,7 @@
 
 ---
 title: "Half Butterfly Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Half Butterfly Sweep in BJJ. Step-by-step guide to this sweep combining butterfly hook elevation with half guard control for side control top."
+description: "The Half Butterfly Sweep loads their weight with your underhook, lifts their free thigh with your hook and keeps the trapped leg, toppling them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Half Butterfly Sweep in BJJ. Step-by-step guide to this
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Butterfly Sweep",
-  "description": "Master the Half Butterfly Sweep in BJJ. Step-by-step guide to this sweep combining butterfly hook elevation with half guard control for side control top.",
+  "description": "The Half Butterfly Sweep loads their weight with your underhook, lifts their free thigh with your hook and keeps the trapped leg, toppling them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar Transition | BJJ Technique | BJJ Graph"
-description: "Master the belly down armbar transition from armbar control. Learn to follow rolling opponents, secure the finish, and defend against this dangerous position."
+description: "The Belly Down Armbar Transition chases their roll. When they turn to their stomach to escape the armbar, keep the wrist, follow with your hips and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar transition from armbar control. Learn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar Transition",
-  "description": "Master the belly down armbar transition from armbar control. Learn to follow rolling opponents, secure the finish, and defend against this dangerous position.",
+  "description": "The Belly Down Armbar Transition chases their roll. When they turn to their stomach to escape the armbar, keep the wrist, follow with your hips and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

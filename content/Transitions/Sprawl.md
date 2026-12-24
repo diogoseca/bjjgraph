@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl | BJJ Technique | BJJ Graph"
-description: "Master the Sprawl takedown defense in BJJ. Essential defensive technique against single and double leg attacks with front headlock follow-ups and submissions."
+description: "The Sprawl meets a takedown shot by throwing your hips back and down with your chest on their shoulders, then moves you to a front headlock as the shot stalls."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sprawl takedown defense in BJJ. Essential defensive tec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl",
-  "description": "Master the Sprawl takedown defense in BJJ. Essential defensive technique against single and double leg attacks with front headlock follow-ups and submissions.",
+  "description": "The Sprawl meets a takedown shot by throwing your hips back and down with your chest on their shoulders, then moves you to a front headlock as the shot stalls.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

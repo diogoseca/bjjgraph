@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Side Control | BJJ Technique | BJJ Graph"
-description: "Master the defensive frame from Side Control in BJJ. Complete guide to disrupting opponent's control, creating defensive space, and enabling escape sequences."
+description: "Frame from Side Control puts your forearm on their hip and your other elbow at their shoulder before they settle, keeping room to breathe and move."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the defensive frame from Side Control in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Side Control",
-  "description": "Master the defensive frame from Side Control in BJJ. Complete guide to disrupting opponent\u0027s control, creating defensive space, and enabling escape sequences.",
+  "description": "Frame from Side Control puts your forearm on their hip and your other elbow at their shoulder before they settle, keeping room to breathe and move.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

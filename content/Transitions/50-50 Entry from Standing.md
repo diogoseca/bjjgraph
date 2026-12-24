@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Entry from Standing | BJJ Technique | BJJ Graph"
-description: "Master the 50-50 Entry from Standing in BJJ. Step-by-step execution guide covering leg entanglement mechanics, timing, and grip sequences from standing."
+description: "The 50-50 Entry from Standing takes the opponent's lead leg and sits straight down into 50-50 Guard, leaving both players in a mirrored leg entanglement."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the 50-50 Entry from Standing in BJJ. Step-by-step executio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Entry from Standing",
-  "description": "Master the 50-50 Entry from Standing in BJJ. Step-by-step execution guide covering leg entanglement mechanics, timing, and grip sequences from standing.",
+  "description": "The 50-50 Entry from Standing takes the opponent\u0027s lead leg and sits straight down into 50-50 Guard, leaving both players in a mirrored leg entanglement.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

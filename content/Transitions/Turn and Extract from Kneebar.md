@@ -4,7 +4,7 @@
 
 ---
 title: "Turn and Extract from Kneebar | BJJ Technique | BJJ Graph"
-description: "Learn the turn and extract escape from kneebar control in BJJ. Complete guide covering rotation mechanics, leg extraction timing, and defensive transitions to turtle."
+description: "Caught in a kneebar, the Turn and Extract has you rotate your hips toward them first, bend the trapped knee, pull it free and settle into Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the turn and extract escape from kneebar control in BJJ. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn and Extract from Kneebar",
-  "description": "Learn the turn and extract escape from kneebar control in BJJ. Complete guide covering rotation mechanics, leg extraction timing, and defensive transitions to turtle.",
+  "description": "Caught in a kneebar, the Turn and Extract has you rotate your hips toward them first, bend the trapped knee, pull it free and settle into Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Rubber Guard | BJJ Submission | BJJ Graph"
-description: "Master the omoplata from Rubber Guard with entries from Mission Control and New York. Complete guide covering setup, execution, counters, and defense for no-gi."
+description: "The Omoplata from Rubber Guard goes from Mission Control to New York before your leg passes the shoulder. Turn your hips, sit up and hold their waist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata from Rubber Guard with entries from Mission Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Rubber Guard",
-  "description": "Master the omoplata from Rubber Guard with entries from Mission Control and New York. Complete guide covering setup, execution, counters, and defense for no-gi.",
+  "description": "The Omoplata from Rubber Guard goes from Mission Control to New York before your leg passes the shoulder. Turn your hips, sit up and hold their waist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Flower Sweep | BJJ Technique | BJJ Graph"
-description: "Learn the Flower Sweep in BJJ. Master this fundamental closed guard sweep with step-by-step execution from guard to mount. Complete attacker and defender guide."
+description: "The Flower Sweep grips a sleeve in Closed Guard, angles your hips and lifts with a hooking leg, swinging them over diagonally as you roll up into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Flower Sweep in BJJ. Master this fundamental closed guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flower Sweep",
-  "description": "Learn the Flower Sweep in BJJ. Master this fundamental closed guard sweep with step-by-step execution from guard to mount. Complete attacker and defender guide.",
+  "description": "The Flower Sweep grips a sleeve in Closed Guard, angles your hips and lifts with a hooking leg, swinging them over diagonally as you roll up into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Deep Half | BJJ Technique | BJJ Graph"
-description: "Learn Open Guard to Deep Half transition in BJJ. Step-by-step execution from Open Guard Bottom to Deep Half Guard with sweep setups and timing."
+description: "Open Guard to Deep Half is a dive under a passing opponent. You hip escape for an angle, get your head below their near leg and underhook the far one."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Open Guard to Deep Half transition in BJJ. Step-by-step exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Deep Half",
-  "description": "Learn Open Guard to Deep Half transition in BJJ. Step-by-step execution from Open Guard Bottom to Deep Half Guard with sweep setups and timing.",
+  "description": "Open Guard to Deep Half is a dive under a passing opponent. You hip escape for an angle, get your head below their near leg and underhook the far one.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

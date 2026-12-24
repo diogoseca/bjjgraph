@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Setup from Standing Back | BJJ Technique | BJJ Graph"
-description: "Master the Bow and Arrow Setup from Standing Back Control in BJJ. Learn collar grip mechanics, takedown timing, and grounded back control positioning."
+description: "Bow and Arrow Setup from Standing Back takes a deep collar grip while they defend their neck, then sits you to your hip and into grounded Back Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Setup from Standing Back Control in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Setup from Standing Back",
-  "description": "Master the Bow and Arrow Setup from Standing Back Control in BJJ. Learn collar grip mechanics, takedown timing, and grounded back control positioning.",
+  "description": "Bow and Arrow Setup from Standing Back takes a deep collar grip while they defend their neck, then sits you to your hip and into grounded Back Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

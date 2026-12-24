@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Guard to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Z-Guard to Half Guard transition in BJJ. Step-by-step guide to withdrawing your knee shield and establishing dominant underhook half guard."
+description: "Z-Guard to Half Guard secures an underhook, hip escapes and pulls the knee shield down, closing distance for old school sweeps and back attacks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Z-Guard to Half Guard transition in BJJ. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Guard to Half Guard",
-  "description": "Master the Z-Guard to Half Guard transition in BJJ. Step-by-step guide to withdrawing your knee shield and establishing dominant underhook half guard.",
+  "description": "Z-Guard to Half Guard secures an underhook, hip escapes and pulls the knee shield down, closing distance for old school sweeps and back attacks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

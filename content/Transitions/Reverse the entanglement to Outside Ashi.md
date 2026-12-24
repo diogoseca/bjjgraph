@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse the entanglement to Outside Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Leg Knot reversal to Outside Ashi in BJJ. Transform defensive entanglement into attacking position with systematic hip rotation mechanics."
+description: "Reverse the entanglement to Outside Ashi starts by gripping their far leg. Pump your knee toward your chest and switch your hips to free the trapped leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Knot reversal to Outside Ashi in BJJ. Transform def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse the entanglement to Outside Ashi",
-  "description": "Master the Leg Knot reversal to Outside Ashi in BJJ. Transform defensive entanglement into attacking position with systematic hip rotation mechanics.",
+  "description": "Reverse the entanglement to Outside Ashi starts by gripping their far leg. Pump your knee toward your chest and switch your hips to free the trapped leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Back Take | BJJ Technique | BJJ Graph"
-description: "Learn Rolling Back Take in BJJ. Step-by-step execution from Turtle to Back Control. Dynamic momentum-based technique bypassing defensive frames entirely."
+description: "The Rolling Back Take sends you from top Turtle over their shoulder to Back Control. Hold their upper body through the roll, then insert your hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Rolling Back Take in BJJ. Step-by-step execution from Turtle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Back Take",
-  "description": "Learn Rolling Back Take in BJJ. Step-by-step execution from Turtle to Back Control. Dynamic momentum-based technique bypassing defensive frames entirely.",
+  "description": "The Rolling Back Take sends you from top Turtle over their shoulder to Back Control. Hold their upper body through the roll, then insert your hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

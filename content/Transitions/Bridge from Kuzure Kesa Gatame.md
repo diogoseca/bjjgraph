@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Kuzure Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from Kuzure Kesa Gatame in BJJ. Step-by-step bridging mechanics, timing windows, and reversal technique for escaping this pin."
+description: "From Kuzure Kesa Gatame, the bridge drives your hips up and toward their weakest posting side as their weight shifts, rolling you through to the top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from Kuzure Kesa Gatame in BJJ. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Kuzure Kesa Gatame",
-  "description": "Master the bridge escape from Kuzure Kesa Gatame in BJJ. Step-by-step bridging mechanics, timing windows, and reversal technique for escaping this pin.",
+  "description": "From Kuzure Kesa Gatame, the bridge drives your hips up and toward their weakest posting side as their weight shifts, rolling you through to the top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Loop Choke from Half Guard Top in BJJ. Learn deep collar grip timing, sprawl finishing mechanics, and setups that exploit guard recovery attempts."
+description: "The Loop Choke from Half Guard is set from on top: as they shrimp, slip the collar under their chin, hold the head and sprawl your hips back to tighten it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Loop Choke from Half Guard Top in BJJ. Learn deep colla
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Half Guard",
-  "description": "Master the Loop Choke from Half Guard Top in BJJ. Learn deep collar grip timing, sprawl finishing mechanics, and setups that exploit guard recovery attempts.",
+  "description": "The Loop Choke from Half Guard is set from on top: as they shrimp, slip the collar under their chin, hold the head and sprawl your hips back to tighten it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin to Single Leg X | BJJ Technique | BJJ Graph"
-description: "Master the Shin-to-Shin to Single Leg X-Guard transition in BJJ. Learn entry mechanics, hip threading, hook placement, and pathways to sweeps and leg attacks."
+description: "Shin-to-Shin to Single Leg X loads their weight over the trapped leg, slides your hips under, threads your inside leg and plants a hook on the far hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Shin-to-Shin to Single Leg X-Guard transition in BJJ. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin to Single Leg X",
-  "description": "Master the Shin-to-Shin to Single Leg X-Guard transition in BJJ. Learn entry mechanics, hip threading, hook placement, and pathways to sweeps and leg attacks.",
+  "description": "Shin-to-Shin to Single Leg X loads their weight over the trapped leg, slides your hips under, threads your inside leg and plants a hook on the far hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

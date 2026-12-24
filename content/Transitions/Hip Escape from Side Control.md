@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Side Control | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from consolidated side control. Learn shrimping mechanics, frame timing, and knee insertion to recover half guard under top pressure."
+description: "Hip Escape from Side Control answers a settled pin. Frame with your far forearm, turn to your side, bridge, shrimp your hips out and slide in a knee shield."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from consolidated side control. Learn shrimp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Side Control",
-  "description": "Master the hip escape from consolidated side control. Learn shrimping mechanics, frame timing, and knee insertion to recover half guard under top pressure.",
+  "description": "Hip Escape from Side Control answers a settled pin. Frame with your far forearm, turn to your side, bridge, shrimp your hips out and slide in a knee shield.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

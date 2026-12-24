@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Russian Leg Lasso | BJJ Technique | BJJ Graph"
-description: "Master the Russian Leg Lasso guard pass in BJJ. Systematic approach to dismantling grips, neutralizing the lasso, and completing the pass to side control."
+description: "Pass Russian Leg Lasso works through the grips in order. You hold their free leg, break the collar grip, then the sleeve, step wide and push off the lasso."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Russian Leg Lasso guard pass in BJJ. Systematic approac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Russian Leg Lasso",
-  "description": "Master the Russian Leg Lasso guard pass in BJJ. Systematic approach to dismantling grips, neutralizing the lasso, and completing the pass to side control.",
+  "description": "Pass Russian Leg Lasso works through the grips in order. You hold their free leg, break the collar grip, then the sleeve, step wide and push off the lasso.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

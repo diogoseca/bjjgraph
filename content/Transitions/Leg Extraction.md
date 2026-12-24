@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction | BJJ Technique | BJJ Graph"
-description: "Master Leg Extraction escape from Estima Lock in BJJ. Step-by-step technique guide to free your trapped foot and recover guard position safely."
+description: "Leg Extraction frees your foot from the Estima Lock. You turn your ankle against the pressure, frame on their hips and use your free leg to make room."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Extraction escape from Estima Lock in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction",
-  "description": "Master Leg Extraction escape from Estima Lock in BJJ. Step-by-step technique guide to free your trapped foot and recover guard position safely.",
+  "description": "Leg Extraction frees your foot from the Estima Lock. You turn your ankle against the pressure, frame on their hips and use your free leg to make room.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

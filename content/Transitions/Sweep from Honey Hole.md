@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Honey Hole | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Honey Hole in BJJ. Escape dangerous leg entanglement by reversing to Side Control using momentum and leverage-based sweep mechanics."
+description: "From the Honey Hole, protect your heel, grip their far arm and post your free leg. The sweep bridges as they reach, using the leg triangle as a lever."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Honey Hole in BJJ. Escape dangerous leg enta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Honey Hole",
-  "description": "Master the Sweep from Honey Hole in BJJ. Escape dangerous leg entanglement by reversing to Side Control using momentum and leverage-based sweep mechanics.",
+  "description": "From the Honey Hole, protect your heel, grip their far arm and post your free leg. The sweep bridges as they reach, using the leg triangle as a lever.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

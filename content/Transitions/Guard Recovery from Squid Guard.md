@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Squid Guard | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from Squid Guard in BJJ. Complete guide covering lapel release timing, leg repositioning, and closed guard reestablishment techniques."
+description: "Guard Recovery from Squid Guard lets go of a failing lapel, pulls the threaded leg out and closes both legs around them, then breaks their posture."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from Squid Guard in BJJ. Complete guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Squid Guard",
-  "description": "Master guard recovery from Squid Guard in BJJ. Complete guide covering lapel release timing, leg repositioning, and closed guard reestablishment techniques.",
+  "description": "Guard Recovery from Squid Guard lets go of a failing lapel, pulls the threaded leg out and closes both legs around them, then breaks their posture.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

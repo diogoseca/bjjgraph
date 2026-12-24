@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield Retention | BJJ Technique | BJJ Graph"
-description: "Master Knee Shield Retention in BJJ. Essential half guard defensive framework for maintaining structure against passing pressure with dynamic frames."
+description: "Knee Shield Retention keeps you on your side with a shin across them, a hand on their sleeve or wrist and your lower leg locked round the trapped one."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Knee Shield Retention in BJJ. Essential half guard defensiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield Retention",
-  "description": "Master Knee Shield Retention in BJJ. Essential half guard defensive framework for maintaining structure against passing pressure with dynamic frames.",
+  "description": "Knee Shield Retention keeps you on your side with a shin across them, a hand on their sleeve or wrist and your lower leg locked round the trapped one.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

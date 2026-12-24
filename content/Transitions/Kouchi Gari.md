@@ -4,7 +4,7 @@
 
 ---
 title: "Kouchi Gari | BJJ Technique | BJJ Graph"
-description: "Master Kouchi Gari in BJJ. Small inner reap takedown from standing clinch with diagonal off-balancing. Complete guide with execution steps and combinations."
+description: "Kouchi Gari from the Clinch is a small inner reap. Off balance them diagonally backward, hook behind their near ankle and drive them down to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kouchi Gari in BJJ. Small inner reap takedown from standing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kouchi Gari",
-  "description": "Master Kouchi Gari in BJJ. Small inner reap takedown from standing clinch with diagonal off-balancing. Complete guide with execution steps and combinations.",
+  "description": "Kouchi Gari from the Clinch is a small inner reap. Off balance them diagonally backward, hook behind their near ankle and drive them down to Side Control.",
   "alternateName": ["Minor Inner Reap", "Ko Uchi Gari"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

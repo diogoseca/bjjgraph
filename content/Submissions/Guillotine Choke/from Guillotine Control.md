@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Guillotine Control | BJJ Submission | BJJ Graph"
-description: "Master the guillotine choke finish from guillotine control. Complete guide covering grip mechanics, finishing sequences, and defensive responses."
+description: "From Guillotine Control, the Guillotine Choke finishes a neck you already hold. Clasp your hands, pin your elbows to your ribs and curl your wrist up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the guillotine choke finish from guillotine control. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Guillotine Control",
-  "description": "Master the guillotine choke finish from guillotine control. Complete guide covering grip mechanics, finishing sequences, and defensive responses.",
+  "description": "From Guillotine Control, the Guillotine Choke finishes a neck you already hold. Clasp your hands, pin your elbows to your ribs and curl your wrist up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

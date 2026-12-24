@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Saddle | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from saddle with expert grip mechanics, finishing details, and defensive strategies for this powerful leg entanglement attack."
+description: "The Toe Hold from Saddle catches the foot as they turn their knee inward to hide the heel. Your legs hold the knee line while you twist toward their center."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from saddle with expert grip mechanics, finish
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Saddle",
-  "description": "Master the toe hold from saddle with expert grip mechanics, finishing details, and defensive strategies for this powerful leg entanglement attack.",
+  "description": "The Toe Hold from Saddle catches the foot as they turn their knee inward to hide the heel. Your legs hold the knee line while you twist toward their center.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag from DLR | BJJ Technique | BJJ Graph"
-description: "Master the leg drag pass from De La Riva Guard. Complete BJJ guide covering grip sequences, hook clearing, timing windows, and defensive counters for all levels."
+description: "Leg Drag from DLR starts with a pants grip on the hooked side. You circle your leg free of the De La Riva hook and pull their leg across the body."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the leg drag pass from De La Riva Guard. Complete BJJ guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag from DLR",
-  "description": "Master the leg drag pass from De La Riva Guard. Complete BJJ guide covering grip sequences, hook clearing, timing windows, and defensive counters for all levels.",
+  "description": "Leg Drag from DLR starts with a pants grip on the hooked side. You circle your leg free of the De La Riva hook and pull their leg across the body.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

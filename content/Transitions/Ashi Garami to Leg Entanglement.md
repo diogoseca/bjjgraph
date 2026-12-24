@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami to Leg Entanglement | BJJ Technique | BJJ Graph"
-description: "Master the transition to leg entanglement from Ashi Garami top position. Learn systematic entries, counter-entanglement setups, and positional advancement strategies."
+description: "Ashi Garami to Leg Entanglement is for a top player who cannot pull the trapped leg out. Grip their foot, drive forward and weave your free leg in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to leg entanglement from Ashi Garami top pos
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami to Leg Entanglement",
-  "description": "Master the transition to leg entanglement from Ashi Garami top position. Learn systematic entries, counter-entanglement setups, and positional advancement strategies.",
+  "description": "Ashi Garami to Leg Entanglement is for a top player who cannot pull the trapped leg out. Grip their foot, drive forward and weave your free leg in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

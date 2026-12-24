@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Overhook Control | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from overhook control. Complete guide to grip transitions, rotational finishing mechanics, and defensive counter-strategies."
+description: "The Kimura from Overhook Control starts with their arm already trapped. Slide your free hand to the wrist, form a figure-four and turn it toward their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from overhook control. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Overhook Control",
-  "description": "Master the Kimura shoulder lock from overhook control. Complete guide to grip transitions, rotational finishing mechanics, and defensive counter-strategies.",
+  "description": "The Kimura from Overhook Control starts with their arm already trapped. Slide your free hand to the wrist, form a figure-four and turn it toward their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

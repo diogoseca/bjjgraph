@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Mission Control | BJJ Technique | BJJ Graph"
-description: "Master posture recovery from Mission Control in BJJ. Complete guide to breaking rubber guard, fighting grips, and escaping shoulder isolation from top position."
+description: "Posture Recovery from Mission Control goes by small steps. You strip the head grips, shift weight off the trapped shoulder, raise your chin and free the arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master posture recovery from Mission Control in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Mission Control",
-  "description": "Master posture recovery from Mission Control in BJJ. Complete guide to breaking rubber guard, fighting grips, and escaping shoulder isolation from top position.",
+  "description": "Posture Recovery from Mission Control goes by small steps. You strip the head grips, shift weight off the trapped shoulder, raise your chin and free the arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

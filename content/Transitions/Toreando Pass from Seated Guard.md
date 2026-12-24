@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando Pass from Seated Guard | BJJ Technique | BJJ Graph"
-description: "Master the Toreando Pass from Seated Guard in BJJ. Complete guide covering grip fighting, leg control, and lateral passing mechanics to reach side control."
+description: "Passing Seated Guard with the Toreando means winning grips on both legs, breaking their frames, pinning the legs to one side and stepping around them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toreando Pass from Seated Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando Pass from Seated Guard",
-  "description": "Master the Toreando Pass from Seated Guard in BJJ. Complete guide covering grip fighting, leg control, and lateral passing mechanics to reach side control.",
+  "description": "Passing Seated Guard with the Toreando means winning grips on both legs, breaking their frames, pinning the legs to one side and stepping around them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

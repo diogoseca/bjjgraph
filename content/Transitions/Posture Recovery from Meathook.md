@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Meathook | BJJ Technique | BJJ Graph"
-description: "Master Posture Recovery from Meathook in BJJ. Learn systematic grip stripping, posture recovery mechanics, and guard passing from Rubber Guard control."
+description: "Posture Recovery from Meathook puts freeing the trapped arm first. Widen your base with the free arm, weaken their grip and spiral the arm out as they move."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Posture Recovery from Meathook in BJJ. Learn systematic gri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Meathook",
-  "description": "Master Posture Recovery from Meathook in BJJ. Learn systematic grip stripping, posture recovery mechanics, and guard passing from Rubber Guard control.",
+  "description": "Posture Recovery from Meathook puts freeing the trapped arm first. Widen your base with the free arm, weaken their grip and spiral the arm out as they move.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

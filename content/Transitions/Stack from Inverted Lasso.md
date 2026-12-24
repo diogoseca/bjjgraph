@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Inverted Lasso | BJJ Technique | BJJ Graph"
-description: "Master the stack pass from inverted lasso guard in BJJ. Complete guide to pressure mechanics, arm extraction, and passing technique for all levels."
+description: "Stack from Inverted Lasso folds them on their own spine to slacken the lasso hook, so you can pull your arm out and pass to half or side control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the stack pass from inverted lasso guard in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Inverted Lasso",
-  "description": "Master the stack pass from inverted lasso guard in BJJ. Complete guide to pressure mechanics, arm extraction, and passing technique for all levels.",
+  "description": "Stack from Inverted Lasso folds them on their own spine to slacken the lasso hook, so you can pull your arm out and pass to half or side control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

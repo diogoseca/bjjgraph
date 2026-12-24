@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Hook to Side Control | BJJ Technique | BJJ Graph"
-description: "Master Leg Hook to Side Control pass in BJJ. Complete guide to clearing leg entanglement and establishing dominant side control with systematic pressure mechanics."
+description: "Leg Hook to Side Control turns a leg hook in Half Guard into a finished pass, with upper body pressure growing while the hooked leg sweeps clear."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Hook to Side Control pass in BJJ. Complete guide to cle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Hook to Side Control",
-  "description": "Master Leg Hook to Side Control pass in BJJ. Complete guide to clearing leg entanglement and establishing dominant side control with systematic pressure mechanics.",
+  "description": "Leg Hook to Side Control turns a leg hook in Half Guard into a finished pass, with upper body pressure growing while the hooked leg sweeps clear.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

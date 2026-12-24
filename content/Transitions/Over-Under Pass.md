@@ -4,7 +4,7 @@
 
 ---
 title: "Over-Under Pass | BJJ Technique | BJJ Graph"
-description: "Master the Over-Under Pass in BJJ. Pressure-based guard pass from Half Guard Top to Side Control using stacking mechanics and lateral hip circulation."
+description: "The Over-Under Pass from Half Guard stacks their hips with one arm under a leg and the other over the far leg. You then circle your hips into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Over-Under Pass in BJJ. Pressure-based guard pass from 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Over-Under Pass",
-  "description": "Master the Over-Under Pass in BJJ. Pressure-based guard pass from Half Guard Top to Side Control using stacking mechanics and lateral hip circulation.",
+  "description": "The Over-Under Pass from Half Guard stacks their hips with one arm under a leg and the other over the far leg. You then circle your hips into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

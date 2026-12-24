@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Crucifix in BJJ. Learn how bilateral arm isolation creates devastating shoulder lock opportunities with expert finishing mechanics."
+description: "The Kimura from Crucifix works because their other arm is caught in your leg triangle and cannot help. Lock the free arm, pin its elbow to your ribs and turn."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Crucifix in BJJ. Learn how bilateral arm is
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Crucifix",
-  "description": "Master the Kimura from Crucifix in BJJ. Learn how bilateral arm isolation creates devastating shoulder lock opportunities with expert finishing mechanics.",
+  "description": "The Kimura from Crucifix works because their other arm is caught in your leg triangle and cannot help. Lock the free arm, pin its elbow to your ribs and turn.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

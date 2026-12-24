@@ -4,7 +4,7 @@
 
 ---
 title: "Break Clinch | BJJ Technique | BJJ Graph"
-description: "Master the clinch break in BJJ. Complete guide to grip fighting, frame creation, and separation techniques to escape clinch control and return to standing."
+description: "To Break Clinch, win inside position, strip their strongest grip and wedge both forearms into their chest, then push off and circle out to an angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the clinch break in BJJ. Complete guide to grip fighting, f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Break Clinch",
-  "description": "Master the clinch break in BJJ. Complete guide to grip fighting, frame creation, and separation techniques to escape clinch control and return to standing.",
+  "description": "To Break Clinch, win inside position, strip their strongest grip and wedge both forearms into their chest, then push off and circle out to an angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Back Turn from Technical Mount | BJJ Technique | BJJ Graph"
-description: "Master the Back Turn from Technical Mount in BJJ. Learn timing, arm protection, and rotation mechanics for this calculated defensive escape from armbar threat."
+description: "The Back Turn from Technical Mount trades your back for safety when an armbar is coming. Pin your elbow to your ribs, turn to your knees and tuck your chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Turn from Technical Mount in BJJ. Learn timing, ar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Turn from Technical Mount",
-  "description": "Master the Back Turn from Technical Mount in BJJ. Learn timing, arm protection, and rotation mechanics for this calculated defensive escape from armbar threat.",
+  "description": "The Back Turn from Technical Mount trades your back for safety when an armbar is coming. Pin your elbow to your ribs, turn to your knees and tuck your chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

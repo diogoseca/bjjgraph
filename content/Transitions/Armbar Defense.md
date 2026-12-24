@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Defense | BJJ Technique | BJJ Graph"
-description: "Master Armbar Defense in BJJ. Learn systematic escapes including stacking, hitchhiker, and rolling defenses with position-specific strategies."
+description: "Armbar Defense starts as soon as they pivot for the arm. Clasp your hands, turn your trapped shoulder toward them, stack their hips and draw the elbow out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Armbar Defense in BJJ. Learn systematic escapes including s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Defense",
-  "description": "Master Armbar Defense in BJJ. Learn systematic escapes including stacking, hitchhiker, and rolling defenses with position-specific strategies.",
+  "description": "Armbar Defense starts as soon as they pivot for the arm. Clasp your hands, turn your trapped shoulder toward them, stack their hips and draw the elbow out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

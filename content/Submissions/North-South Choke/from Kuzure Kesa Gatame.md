@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the North-South Choke from Kuzure Kesa Gatame with step-by-step entry mechanics, shoulder pressure finishing details, and proven defensive strategies."
+description: "The North-South Choke from Kuzure Kesa Gatame keeps your chest on theirs as you slide round to their head. The arm goes under the neck before you move."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Choke from Kuzure Kesa Gatame with step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Kuzure Kesa Gatame",
-  "description": "Master the North-South Choke from Kuzure Kesa Gatame with step-by-step entry mechanics, shoulder pressure finishing details, and proven defensive strategies.",
+  "description": "The North-South Choke from Kuzure Kesa Gatame keeps your chest on theirs as you slide round to their head. The arm goes under the neck before you move.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

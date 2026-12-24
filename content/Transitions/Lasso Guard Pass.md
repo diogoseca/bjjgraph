@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Pass | BJJ Technique | BJJ Graph"
-description: "Master the Lasso Guard Pass in BJJ. Complete breakdown of techniques to defeat lasso hooks and establish top control with systematic grip fighting."
+description: "The Lasso Guard Pass starts by gripping the sleeve on your lassoed arm and standing. Step outside the lasso leg, clear the hook and slide to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lasso Guard Pass in BJJ. Complete breakdown of techniqu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Pass",
-  "description": "Master the Lasso Guard Pass in BJJ. Complete breakdown of techniques to defeat lasso hooks and establish top control with systematic grip fighting.",
+  "description": "The Lasso Guard Pass starts by gripping the sleeve on your lassoed arm and standing. Step outside the lasso leg, clear the hook and slide to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

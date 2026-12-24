@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield Half Guard to Z-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Z-Guard from Knee Shield Half Guard. Learn to elevate your knee shield for superior distance control, sweep setups, and back take entries."
+description: "Knee Shield Half Guard to Z-Guard moves your shin up to their shoulder. Lift your hips to make room, keep the underhook deep and attack right away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Z-Guard from Knee Shield Half Guard. Lear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield Half Guard to Z-Guard",
-  "description": "Master the Transition to Z-Guard from Knee Shield Half Guard. Learn to elevate your knee shield for superior distance control, sweep setups, and back take entries.",
+  "description": "Knee Shield Half Guard to Z-Guard moves your shin up to their shoulder. Lift your hips to make room, keep the underhook deep and attack right away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

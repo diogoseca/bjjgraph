@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Leg Knot | BJJ Technique | BJJ Graph"
-description: "Master the Reversal from Leg Knot in BJJ. Learn this systematic sweep from bottom leg entanglement to mount with detailed execution and defense strategies."
+description: "The Reversal from Leg Knot sweeps into Mount without pulling your leg out first. Guard your heel, plant your free foot on their hip and turn your hips hard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reversal from Leg Knot in BJJ. Learn this systematic sw
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Leg Knot",
-  "description": "Master the Reversal from Leg Knot in BJJ. Learn this systematic sweep from bottom leg entanglement to mount with detailed execution and defense strategies.",
+  "description": "The Reversal from Leg Knot sweeps into Mount without pulling your leg out first. Guard your heel, plant your free foot on their hip and turn your hips hard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

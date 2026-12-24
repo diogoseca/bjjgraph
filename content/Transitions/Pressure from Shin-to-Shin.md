@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure from Shin-to-Shin | BJJ Technique | BJJ Graph"
-description: "Master the pressure pass from Shin-to-Shin Guard. Step-by-step guide covering weight application, shin clearing, and advancing to Half Guard for BJJ top players."
+description: "Pressure from Shin-to-Shin loads weight onto their shin until its angle gives way. Grip first, drop your hips, then slide your knee across their thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the pressure pass from Shin-to-Shin Guard. Step-by-step gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure from Shin-to-Shin",
-  "description": "Master the pressure pass from Shin-to-Shin Guard. Step-by-step guide covering weight application, shin clearing, and advancing to Half Guard for BJJ top players.",
+  "description": "Pressure from Shin-to-Shin loads weight onto their shin until its angle gives way. Grip first, drop your hips, then slide your knee across their thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

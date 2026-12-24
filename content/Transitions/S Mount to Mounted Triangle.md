@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount to Mounted Triangle | BJJ Technique | BJJ Graph"
-description: "Master the S Mount to Mounted Triangle transition in BJJ. Learn leg threading mechanics, triangle lock timing, submission chains, and how to counter defensive reactions."
+description: "S Mount to Mounted Triangle answers an armbar defense. You keep both hands on their arm, turn your hips and thread your head-side leg to lock the triangle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the S Mount to Mounted Triangle transition in BJJ. Learn le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount to Mounted Triangle",
-  "description": "Master the S Mount to Mounted Triangle transition in BJJ. Learn leg threading mechanics, triangle lock timing, submission chains, and how to counter defensive reactions.",
+  "description": "S Mount to Mounted Triangle answers an armbar defense. You keep both hands on their arm, turn your hips and thread your head-side leg to lock the triangle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

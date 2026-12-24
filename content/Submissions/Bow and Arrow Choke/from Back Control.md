@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Back Control | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from back control. Learn collar grip setup, leg leverage mechanics, finishing details, and defenses for this high-percentage gi submission."
+description: "From Back Control, the Bow and Arrow Choke feeds a deep collar grip, then drops one hook to take the far leg. Slide sideways and stretch them apart."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from back control. Learn collar gri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Back Control",
-  "description": "Master the Bow and Arrow Choke from back control. Learn collar grip setup, leg leverage mechanics, finishing details, and defenses for this high-percentage gi submission.",
+  "description": "From Back Control, the Bow and Arrow Choke feeds a deep collar grip, then drops one hook to take the far leg. Slide sideways and stretch them apart.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

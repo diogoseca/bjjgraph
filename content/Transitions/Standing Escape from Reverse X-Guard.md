@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape from Reverse X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Standing Escape from Reverse X-Guard in BJJ. Complete guide to extracting your legs, regaining base, and returning to neutral standing safely."
+description: "The Standing Escape from Reverse X-Guard controls their arms, widens your free leg and strips each hook before your caught leg steps out and away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing Escape from Reverse X-Guard in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape from Reverse X-Guard",
-  "description": "Master the Standing Escape from Reverse X-Guard in BJJ. Complete guide to extracting your legs, regaining base, and returning to neutral standing safely.",
+  "description": "The Standing Escape from Reverse X-Guard controls their arms, widens your free leg and strips each hook before your caught leg steps out and away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

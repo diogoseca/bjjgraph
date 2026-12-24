@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Honey Hole in BJJ. Complete guide to hip extension finishing mechanics, defensive counters, and critical safety protocols for knee locks."
+description: "The Kneebar from Honey Hole is for when they hide the heel. Let go of it, hug the leg tight to your chest, set your hips at the knee and drive them forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Honey Hole in BJJ. Complete guide to hip e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Honey Hole",
-  "description": "Master the kneebar from Honey Hole in BJJ. Complete guide to hip extension finishing mechanics, defensive counters, and critical safety protocols for knee locks.",
+  "description": "The Kneebar from Honey Hole is for when they hide the heel. Let go of it, hug the leg tight to your chest, set your hips at the knee and drive them forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

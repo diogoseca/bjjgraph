@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep from Dogfight | BJJ Technique | BJJ Graph"
-description: "Master the Underhook Sweep from Dogfight in BJJ. Use deep underhook control to topple opponents and achieve dominant top position. Step-by-step guide."
+description: "On your knees in Dogfight, this Underhook Sweep takes away their far post, then drives off your outside leg to tip them over into Side Control or Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Underhook Sweep from Dogfight in BJJ. Use deep underhoo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep from Dogfight",
-  "description": "Master the Underhook Sweep from Dogfight in BJJ. Use deep underhook control to topple opponents and achieve dominant top position. Step-by-step guide.",
+  "description": "On your knees in Dogfight, this Underhook Sweep takes away their far post, then drives off your outside leg to tip them over into Side Control or Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Recovery | BJJ Technique | BJJ Graph"
-description: "Master Single Leg X Recovery from Ushiro Ashi-Garami. Complete guide to leg extraction, Single Leg X-Guard establishment, and offensive transitions."
+description: "The Single Leg X Recovery turns a bad entanglement into an attacking base: your hips open an angle, the caught leg threads out and your hooks go back in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Single Leg X Recovery from Ushiro Ashi-Garami. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Recovery",
-  "description": "Master Single Leg X Recovery from Ushiro Ashi-Garami. Complete guide to leg extraction, Single Leg X-Guard establishment, and offensive transitions.",
+  "description": "The Single Leg X Recovery turns a bad entanglement into an attacking base: your hips open an angle, the caught leg threads out and your hooks go back in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

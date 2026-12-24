@@ -4,7 +4,7 @@
 
 ---
 title: "RDLR Pass | BJJ Technique | BJJ Graph"
-description: "Learn Reverse De La Riva Pass in BJJ. Step-by-step guard pass from RDLR top to Side Control with hook clearing, pressure, and circling mechanics."
+description: "The RDLR Pass clears the Reverse De La Riva hook and shuts down the berimbolo. Widen your base, press their inside thigh and break the ankle grip first."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Reverse De La Riva Pass in BJJ. Step-by-step guard pass from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "RDLR Pass",
-  "description": "Learn Reverse De La Riva Pass in BJJ. Step-by-step guard pass from RDLR top to Side Control with hook clearing, pressure, and circling mechanics.",
+  "description": "The RDLR Pass clears the Reverse De La Riva hook and shuts down the berimbolo. Widen your base, press their inside thigh and break the ankle grip first.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

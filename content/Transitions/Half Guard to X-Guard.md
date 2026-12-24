@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Half Guard to X-Guard transition in BJJ. Comprehensive guide covering entry mechanics, timing, sweep opportunities, and defensive counters."
+description: "Half Guard to X-Guard begins underneath. Hook behind their near knee, hold the trapped ankle, lay your outside leg across their hip, then open your half guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Half Guard to X-Guard transition in BJJ. Comprehensive 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to X-Guard",
-  "description": "Master the Half Guard to X-Guard transition in BJJ. Comprehensive guide covering entry mechanics, timing, sweep opportunities, and defensive counters.",
+  "description": "Half Guard to X-Guard begins underneath. Hook behind their near knee, hold the trapped ankle, lay your outside leg across their hip, then open your half guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

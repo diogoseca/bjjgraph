@@ -6123,15 +6123,15 @@ Master all BJJ transitions and techniques. Complete guide to sweeps, passes, tak
 
 ### [[Transitions/100% Sweep|100% Sweep]]
 
-Master the 100% Sweep from closed guard. Complete guide covering arm trap mechanics, hip angle creation, and sweep execution for competition.
+The 100% Sweep starts in Closed Guard: trap one arm across your body, shift your hips to that side and roll the opponent over that shoulder to reach Mount.
 
 ### [[Transitions/3-4 Mount to S Mount|3-4 Mount to S Mount]]
 
-Master the 3-4 Mount to S Mount transition in BJJ. Complete technical guide covering perpendicular positioning, arm isolation, and armbar setup mechanics.
+The 3-4 Mount to S Mount takes the near arm with both hands and pins the far one. Then you shift your weight, turn across them and swing a leg over the head.
 
 ### [[Transitions/3-4 Mount to Technical Mount|3-4 Mount to Technical Mount]]
 
-Master the 3-4 Mount to Technical Mount transition in BJJ. Complete execution guide with leg posting mechanics, back exposure reads, and drill progressions.
+Moving from 3-4 Mount to Technical Mount starts when they turn or frame. Secure the near arm, lean that way and slide your posted knee up toward the head.
 
 ### [[Transitions/50-50 Entry|50-50 Entry]]
 
@@ -6139,11 +6139,11 @@ The 50-50 Entry starts in Inverted Guard. Your outside leg goes behind the oppon
 
 ### [[Transitions/50-50 Entry from Standing|50-50 Entry from Standing]]
 
-Master the 50-50 Entry from Standing in BJJ. Step-by-step execution guide covering leg entanglement mechanics, timing, and grip sequences from standing.
+The 50-50 Entry from Standing takes the opponent's lead leg and sits straight down into 50-50 Guard, leaving both players in a mirrored leg entanglement.
 
 ### [[Transitions/50-50 Guard to Backside 50-50|50-50 Guard to Backside 50-50]]
 
-Master the transition from 50-50 Guard to Backside 50-50 in BJJ. Learn rotational mechanics, inside control, and pressure shifting to gain dominant leg entanglement.
+The 50-50 Guard to Backside 50-50 walks your hips behind your partner while your inside leg stays locked. Then settle control of the knee line.
 
 ### [[Transitions/50-50 Guard to Inside Ashi|50-50 Guard to Inside Ashi]]
 
@@ -6155,7 +6155,7 @@ From 50-50 Guard to Outside Ashi-Garami: let go of the inside control first, the
 
 ### [[Transitions/50-50 Guard to Single Leg X-Guard|50-50 Guard to Single Leg X-Guard]]
 
-Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Convert symmetrical leg entanglement into an asymmetrical sweeping platform.
+Going from 50-50 Guard to Single Leg X-Guard, you hide your heel, hip away and pull your outside leg free. Set butterfly and X hooks, then slide underneath.
 
 ### [[Transitions/50-50 Pass|50-50 Pass]]
 
@@ -6167,23 +6167,23 @@ Advancing to Chill Dog clears the head-side arm around the neck from New York wh
 
 ### [[Transitions/Anaconda Choke|Anaconda Choke]]
 
-Master the Anaconda Choke in BJJ. Step-by-step execution from Front Headlock to submission finish with gator roll mechanics and arm-in choke details.
+The Anaconda Choke locks their neck and near arm in one loop of your arms from Front Headlock. Clasp your hands on the far side and roll to tighten it.
 
 ### [[Transitions/Anaconda Grip Break to Front Headlock|Anaconda Grip Break to Front Headlock]]
 
-Master the anaconda grip break to front headlock in BJJ. Complete defensive guide for breaking anaconda control and transitioning to safer front headlock position.
+The Anaconda Grip Break to Front Headlock goes after their clasped hands first. Peel them as your hips move away, then pull your head and arm out of the loop.
 
 ### [[Transitions/Anaconda Setup|Anaconda Setup]]
 
-Master the Anaconda Setup from front headlock. Learn arm threading, grip mechanics, and control principles for securing anaconda control position.
+The Anaconda Setup traps their near arm against their neck from a front headlock. Thread your arm under the neck, meet it with your other hand and lock.
 
 ### [[Transitions/Anaconda from Turtle|Anaconda from Turtle]]
 
-Learn Anaconda from Turtle in BJJ. Step-by-step execution from Turtle Top to Anaconda Control with rolling mechanics, grip details, and defensive strategies.
+The Anaconda from Turtle starts on top with your arm under their neck and their near arm trapped. Grab your own bicep and roll to your side or back.
 
 ### [[Transitions/Anaconda to Side Control|Anaconda to Side Control]]
 
-Master the Anaconda to Side Control transition in BJJ. Learn gator roll mechanics, grip maintenance, and finishing details to secure dominant side control.
+When the choke stalls, Anaconda to Side Control keeps the grip and rolls. Walk toward your choking arm, step over the back and land chest across them.
 
 ### [[Transitions/Angle Change Escape|Angle Change Escape]]
 
@@ -6191,19 +6191,19 @@ The Angle Change Escape gets you out of Gogoplata Control. Moving sideways turns
 
 ### [[Transitions/Ankle Lock Escape to Standing|Ankle Lock Escape to Standing]]
 
-Master the ankle lock escape to standing in BJJ. Step-by-step guide to grip breaks, foot extraction, and safely returning to neutral standing position.
+The Ankle Lock Escape to Standing fights their grip and legs together. Turn your hip, draw the trapped knee in, plant your free foot and rise out.
 
 ### [[Transitions/Ankle Lock Finish|Ankle Lock Finish]]
 
-Master the Ankle Lock Finish from Ushiro Ashi-Garami. Step-by-step finishing mechanics, grip details, and transitions. Success rates by level included.
+The Ankle Lock Finish from Ushiro Ashi-Garami catches an opponent who inverts to escape. Pull the heel to your chest, arch back and extend your hips.
 
 ### [[Transitions/Ankle Pick|Ankle Pick]]
 
-Learn the Ankle Pick takedown in BJJ. Step-by-step execution from standing position to top control with setup, grip details, and defensive strategies.
+The Ankle Pick takes a standing opponent down. A collar tie draws their head forward, you drop, cup the lead heel and pull it while pushing them back.
 
 ### [[Transitions/Ankle Pick Sweep|Ankle Pick Sweep]]
 
-Master the Ankle Pick Sweep from seated guard. Step-by-step execution with grip control and off-balancing mechanics for sweeping standing opponents.
+The Ankle Pick Sweep works from Seated Guard on a standing passer. Pull their upper body across while your free hand scoops the opposite ankle, then come up.
 
 ### [[Transitions/Aoki Control Release to Ashi|Aoki Control Release to Ashi]]
 
@@ -6219,27 +6219,27 @@ Entering Aoki Lock Control from Ashi Garami captures an available outward-turned
 
 ### [[Transitions/Arm Drag|Arm Drag]]
 
-Master the Arm Drag in BJJ. Complete guide covering grip setup, angular back takes, and chain attacks with attacker and defender perspectives.
+The Arm Drag pulls their arm across their body with a wrist and tricep grip. Step outside as you drag, take the waist and work both hooks in from behind.
 
 ### [[Transitions/Arm Drag Escape|Arm Drag Escape]]
 
-Learn Arm Drag Escape from front headlock in BJJ. Use arm drag mechanics to clear head control and recover open guard. Complete attacker and defender guide.
+The Arm Drag Escape from Front Headlock grips their choking arm with both hands. Drag it across as your head circles free, then frame with your legs.
 
 ### [[Transitions/Arm Drag Sweep|Arm Drag Sweep]]
 
-Master the Arm Drag Sweep from closed guard in BJJ. Step-by-step execution, back take decision points, and defensive counters for this versatile sweep.
+The Arm Drag Sweep from Closed Guard pulls their arm across and moves your hips away from it. Sweep them as they fall, or take the back if they post.
 
 ### [[Transitions/Arm Drag from Clinch|Arm Drag from Clinch]]
 
-Master the arm drag from clinch in BJJ. Complete guide to grip mechanics, timing, and standing back take entries with systematic execution breakdowns.
+The Arm Drag from Clinch takes the wrist and then the upper arm. Your hips power the pull, your foot steps past their shoulder and you reach for the far hip.
 
 ### [[Transitions/Arm Drag from Clinch Bottom|Arm Drag from Clinch Bottom]]
 
-Master the arm drag from clinch bottom in BJJ. Complete guide to grip mechanics, back take entries, and wrestling-based transitions for gi and no-gi.
+With worse grips in the Clinch, the Arm Drag from Clinch Bottom drags their wrist to your near hip as you step off line. Lock the body and take them down.
 
 ### [[Transitions/Arm Drag to Back|Arm Drag to Back]]
 
-Master the Arm Drag to Back technique in BJJ. Complete guide covering setup, execution, and back take from butterfly guard with expert-level detail.
+From Butterfly Guard, the Arm Drag to Back holds their wrist and tricep. The pull takes away their post and lets you rotate round behind them for the hooks.
 
 ### [[Transitions/Arm Extraction|Arm Extraction]]
 
@@ -6251,11 +6251,11 @@ Against Crackhead Control, open the high-leg clinch and recover the elbow before
 
 ### [[Transitions/Arm Extraction from Clamp Guard|Arm Extraction from Clamp Guard]]
 
-Master arm extraction from clamp guard in BJJ. Complete guide to freeing your trapped arm safely while avoiding submissions and maintaining top position.
+Arm Extraction from Clamp Guard starts by sitting tall and stripping their wrist grip. Turn your thumb down, wedge your knee forward and pull the arm out.
 
 ### [[Transitions/Arm Recovery from Crucifix|Arm Recovery from Crucifix]]
 
-Master arm recovery from crucifix in BJJ. Systematic guide to freeing trapped arms through hip mechanics, angle changes, and guard recovery paths.
+Arm Recovery from Crucifix protects your neck before anything else. Hip away in small steps to change the angle on your trapped arm, then frame with it.
 
 ### [[Transitions/Arm Recovery to Guard|Arm Recovery to Guard]]
 
@@ -6263,67 +6263,67 @@ Arm Recovery to Guard answers Kuzure Kesa Gatame. Turn the shoulder inward, brid
 
 ### [[Transitions/Arm Triangle Setup|Arm Triangle Setup]]
 
-Learn the Arm Triangle Setup from North-South in BJJ. Step-by-step head-arm configuration, hip walk mechanics, and submission chain integration.
+The Arm Triangle Setup begins in North-South. You fold their near arm across the neck, slide your arm under, lock your hands and walk round to the side.
 
 ### [[Transitions/Arm Triangle from Front Headlock|Arm Triangle from Front Headlock]]
 
-Learn Arm Triangle from Front Headlock in BJJ. Transition head-arm choke from front headlock control with systematic setup and finishing mechanics.
+The Arm Triangle from Front Headlock traps the near arm while they are bent over. Wrap behind the neck, clasp your hands and circle to the trapped side.
 
 ### [[Transitions/Arm Triangle from Top|Arm Triangle from Top]]
 
-Master the Arm Triangle from Top in BJJ. Complete guide to setup from Side Control, walk-around finish, and chain attacks with defensive strategies.
+The Arm Triangle from Top starts with a crossface in Side Control. Push their near elbow across, tuck your head by it, lock your hands and walk around.
 
 ### [[Transitions/Arm in Guillotine Variation|Arm in Guillotine Variation]]
 
-Master the arm-in guillotine variation from top control in BJJ. Detailed guide to grip mechanics, trapped-arm finishing details, and escape strategies.
+The Arm in Guillotine Variation keeps the choke when their near arm ends up inside. Their own shoulder presses one side of the neck and your forearm the other.
 
 ### [[Transitions/Armbar Defense|Armbar Defense]]
 
-Master Armbar Defense in BJJ. Learn systematic escapes including stacking, hitchhiker, and rolling defenses with position-specific strategies.
+Armbar Defense starts as soon as they pivot for the arm. Clasp your hands, turn your trapped shoulder toward them, stack their hips and draw the elbow out.
 
 ### [[Transitions/Armbar Setup from Double Sleeve|Armbar Setup from Double Sleeve]]
 
-Master the armbar setup from double sleeve guard in BJJ. Complete guide to sleeve control, hip rotation mechanics, and high-percentage submission entries.
+The Armbar Setup from Double Sleeve puts a foot on the bicep and pulls that sleeve across your body. Then you pivot your hips and bring a leg over the head.
 
 ### [[Transitions/Armbar from Back Transition|Armbar from Back Transition]]
 
-Master the Armbar from Back Transition in BJJ. Step-by-step guide from Standing Back Control to Armbar Control with timing cues, counters, and defensive strategies.
+The Armbar from Back Transition begins standing behind them. When a hand comes up to guard the neck, you take that wrist, swing a leg over and go down.
 
 ### [[Transitions/Armbar from Clamp Guard|Armbar from Clamp Guard]]
 
-Master the armbar from clamp guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into high-percentage armbar control position.
+The Armbar from Clamp Guard keeps the wrist while you break posture and angle your hips. The free leg swings over the head and both knees pinch together.
 
 ### [[Transitions/Armbar from New York|Armbar from New York]]
 
-Master the armbar setup from New York rubber guard. Complete guide to hip pivoting, arm isolation, and transitioning to armbar control from bottom position.
+The Armbar from New York builds on the overhook in Rubber Guard. You take the wrist, pivot your hips and swing the leg off their back and over the head.
 
 ### [[Transitions/Armbar from North-South|Armbar from North-South]]
 
-Master the Armbar from North-South in BJJ. Complete guide covering setup from North-South position, execution steps, counters, and defensive strategies.
+The Armbar from North-South takes the near wrist and underhooks the elbow. You spin your hips toward that arm and land with a leg across their chest.
 
 ### [[Transitions/Armbar from Reverse Mount|Armbar from Reverse Mount]]
 
-Master the armbar from reverse mount in BJJ. Complete guide covering arm isolation, execution mechanics, counters, and defensive strategies from this unique position.
+The Armbar from Reverse Mount is set while you face their feet, so you feel for the arm. Grip wrist and forearm, swing your far leg over and lean back.
 
 ### [[Transitions/Armbar on Free Arm|Armbar on Free Arm]]
 
-Master the Armbar on Free Arm from Gift Wrap in BJJ. Detailed execution targeting opponent's defensive arm with systematic setup and finish.
+The Armbar on Free Arm comes from Gift Wrap, where one arm is already tied. When the other reaches to guard the neck, hold it and swing a leg over the face.
 
 ### [[Transitions/Ashi Entry from Leg Entanglement|Ashi Entry from Leg Entanglement]]
 
-Master the Ashi Entry from Leg Entanglement in BJJ. Learn systematic transitions to Inside Ashi-Garami with heel control, hip positioning, and attack chains.
+The Ashi Entry from Leg Entanglement picks a leg and fakes a submission to draw attention. Your inside leg crosses their hip before the outside hook goes in.
 
 ### [[Transitions/Ashi Garami Escape|Ashi Garami Escape]]
 
-Master Ashi Garami escape techniques in BJJ. Learn systematic leg extraction, hip positioning, grip fighting, and defensive principles against leg locks.
+The Ashi Garami Escape frees your leg in order: protect the heel, fight their grips, turn your hips away, clear the bottom leg, then the top, and pull out.
 
 ### [[Transitions/Ashi Garami Maintenance|Ashi Garami Maintenance]]
 
-Master Ashi Garami maintenance in BJJ. Complete guide to systematic leg entanglement retention, connection point management, and escape prevention drills.
+Ashi Garami Maintenance keeps you on their leg from the bottom. Stay close with your hips, hold ankle grips, follow their turns and hook again when cleared.
 
 ### [[Transitions/Ashi Garami to Leg Entanglement|Ashi Garami to Leg Entanglement]]
 
-Master the transition to leg entanglement from Ashi Garami top position. Learn systematic entries, counter-entanglement setups, and positional advancement strategies.
+Ashi Garami to Leg Entanglement is for a top player who cannot pull the trapped leg out. Grip their foot, drive forward and weave your free leg in.
 
 ### [[Transitions/Ashi Garami to Toe Hold Control|Ashi Garami to Toe Hold Control]]
 
@@ -6331,23 +6331,23 @@ Enter Toe Hold Control from Ashi Garami in BJJ. Switch from the straight ankle l
 
 ### [[Transitions/Back Control Maintenance|Back Control Maintenance]]
 
-Master Back Control Maintenance in BJJ. Systematic approach to preserving dominant back position through hook control, grip adjustments, and threat cycling.
+Back Control Maintenance is the work of staying on their back. Keep your hooks and chest close, switch grips and keep threatening chokes as they try to leave.
 
 ### [[Transitions/Back Control to Cross Body Ride|Back Control to Cross Body Ride]]
 
-Master the transition from back control to cross body ride in BJJ. Learn perpendicular pressure shifts, harness grip adjustments, and weight redistribution techniques.
+Back Control to Cross Body Ride suits an opponent who turtles and strips your hooks. Keep the harness, swing your hips out and lay your chest across the back.
 
 ### [[Transitions/Back Control to Crucifix|Back Control to Crucifix]]
 
-Learn Back Control to Crucifix in BJJ. Step-by-step execution from back mount to crucifix control with arm trapping mechanics and submissions.
+Back Control to Crucifix baits a defending hand with a choke threat. Your knee goes over that near arm and your armpit gathers the far one, tying up both.
 
 ### [[Transitions/Back Control to Reverse Half Guard|Back Control to Reverse Half Guard]]
 
-Master the transition from back control to reverse half guard in BJJ. Learn how to retain offensive advantage when hooks are cleared using backstep techniques.
+Back Control to Reverse Half Guard is a backstep for when your hooks are being cleared. Hold the upper body, swing the free leg between theirs and settle.
 
 ### [[Transitions/Back Control to Seat Belt Control Back|Back Control to Seat Belt Control Back]]
 
-Learn to transition from back control to seat belt configuration in BJJ. Complete guide covering grip establishment, hook maintenance, and submission setup.
+Back Control to Seat Belt Control Back upgrades your grip. One arm goes over the shoulder and the other under the far armpit, then your hands join.
 
 ### [[Transitions/Back Door Escape|Back Door Escape]]
 
@@ -6355,75 +6355,75 @@ The Back Door Escape leaves Darce Control from behind. Move toward the choke to 
 
 ### [[Transitions/Back Door Escape from Half Guard|Back Door Escape from Half Guard]]
 
-Master the Back Door Escape from Half Guard in BJJ. Complete guide to escaping flattened half guard by turning out to turtle with step-by-step technique.
+The Back Door Escape from Half Guard gives up the underhook fight when you are being flattened. Frame the hip, free their leg, turn away and rise to turtle.
 
 ### [[Transitions/Back Step|Back Step]]
 
-Master the Back Step pass in BJJ. Essential leg entanglement counter and pressure passing technique from outside ashi-garami to side control.
+The Back Step breaks Outside Ashi-Garami from on top. Your chest drives forward as the trapped leg circles back over their body, and you land in Side Control.
 
 ### [[Transitions/Back Step Pass|Back Step Pass]]
 
-Master the Back Step Pass in BJJ. Escape leg entanglements from Inverted Guard to Side Control with systematic extraction and pressure mechanics.
+The Back Step Pass takes your threatened leg out of Inverted Guard hooks. Shift onto the other leg, step back and away, then drive in with a crossface.
 
 ### [[Transitions/Back Take from 50-50|Back Take from 50-50]]
 
-Master the Back Take from 50-50 Guard in BJJ. Learn step-by-step execution for transitioning from leg entanglement to back control with expert techniques.
+The Back Take from 50-50 starts as they defend your leg attacks. Secure the upper body and near hip, let go of the legs, circle behind and add your hooks.
 
 ### [[Transitions/Back Take from Anaconda|Back Take from Anaconda]]
 
-Master the Back Take from Anaconda in BJJ. Learn to convert front headlock choke control into dominant back position with hooks and systematic grip exchange.
+The Back Take from Anaconda gives up the choke when they turn away. Swap to a seat belt grip, walk your hips in behind them and insert both hooks.
 
 ### [[Transitions/Back Take from Armbar|Back Take from Armbar]]
 
-Master the back take from armbar control in BJJ. Learn to convert failed armbar attempts into dominant back control using systematic grip and hook transitions.
+The Back Take from Armbar is for when they turn into you to save the arm. Free the leg over their face, hook as they rotate and wrap a seat belt grip.
 
 ### [[Transitions/Back Take from Ashi|Back Take from Ashi]]
 
-Master Back Take from Ashi Garami in BJJ. Step-by-step transition from leg entanglement to back control with systematic setup and execution.
+The Back Take from Ashi waits for them to sit up or reach to guard their leg. Catch the upper body, keep the trapped leg and circle round behind.
 
 ### [[Transitions/Back Take from Bottom|Back Take from Bottom]]
 
-Master the Back Take from Bottom Hindulotine in BJJ. Capitalize on opponent's turn to escape neck pressure and secure dominant back control.
+Stuck attacking from a bottom Hindulotine? The Back Take from Bottom drops the choke as they turn away, takes a seat belt and follows them with hooks.
 
 ### [[Transitions/Back Take from Kesa Gatame|Back Take from Kesa Gatame]]
 
-Master the Back Take from Kesa Gatame in BJJ. Learn to exploit the scarf hold's inherent back exposure for high-percentage reversals from bottom.
+The Back Take from Kesa Gatame works from underneath, as the pin leaves the top player's back exposed. Frame, hold their far arm, bridge and turn into them.
 
 ### [[Transitions/Back Take from Lockdown Defense|Back Take from Lockdown Defense]]
 
-Master Back Take from Lockdown Defense in BJJ. Counter the Electric Chair with backstep technique to establish dominant back control position.
+The Back Take from Lockdown Defense is for when you are on top, caught in the Electric Chair. As their hips extend, backstep your leg free and circle behind.
 
 ### [[Transitions/Back Turn from Technical Mount|Back Turn from Technical Mount]]
 
-Master the Back Turn from Technical Mount in BJJ. Learn timing, arm protection, and rotation mechanics for this calculated defensive escape from armbar threat.
+The Back Turn from Technical Mount trades your back for safety when an armbar is coming. Pin your elbow to your ribs, turn to your knees and tuck your chin.
 
 ### [[Transitions/Backside 50-50 Entry from Ashi|Backside 50-50 Entry from Ashi]]
 
-Master the Backside 50-50 Entry from Ashi Garami. Learn rotation mechanics, leg threading techniques, and strategies for securing dominant backside control.
+The Backside 50-50 Entry from Ashi takes your inside leg off their hip and swings you round behind them. There you thread the legs and control the knee line.
 
 ### [[Transitions/Backstep Around Worm Guard|Backstep Around Worm Guard]]
 
-Master the backstep pass against worm guard in BJJ. Navigate lapel configurations by circling behind opponent's guard structure for dominant position.
+Backstep Around Worm Guard frees a leg tied by your own lapel. Press with your shoulder, swing that leg back and circle to the top of Turtle or Side Control.
 
 ### [[Transitions/Backstep Pass from Reverse X-Guard|Backstep Pass from Reverse X-Guard]]
 
-Master the Backstep Pass from Reverse X-Guard in BJJ. Complete guide covering execution, timing, and counters for clearing inverted guard hooks.
+The Backstep Pass from Reverse X-Guard shifts your weight to the free leg and pushes down their hook. The caught leg arcs back and you land in Side Control.
 
 ### [[Transitions/Backstep from De La Riva|Backstep from De La Riva]]
 
-Master the backstep from De La Riva Guard. Learn to clear the DLR hook through rotational passing, neutralize guard retention, and establish headquarters.
+The Backstep from De La Riva answers their hook by stepping that leg back wide and turning your hips. Peel the ankle grip first and end in Headquarters.
 
 ### [[Transitions/Backstep from Deep Half|Backstep from Deep Half]]
 
-Master the backstep from deep half guard in BJJ. Complete guide to setup mechanics, step-by-step execution, defensive counters, and training progressions.
+The Backstep from Deep Half stops trying to pry the leg out forward. With crossface and a hand posted, swing the free leg over them and take the back.
 
 ### [[Transitions/Backstep from K-Guard|Backstep from K-Guard]]
 
-Master the Backstep from K-Guard in BJJ. Extract your trapped leg using backstep mechanics to clear the inverted hook system and advance to dominant passing positions.
+When pressing forward keeps failing against K-Guard, the Backstep from K-Guard changes direction. Shift to your free leg and circle the other out backward.
 
 ### [[Transitions/Backstep from Leg Knot|Backstep from Leg Knot]]
 
-Master the Backstep from Leg Knot in BJJ. A systematic guide to disengaging from leg entanglements and establishing dominant side control position.
+The Backstep from Leg Knot gives up the leg lock battle for side control. Grip the far hip, switch your hips, free the trapped leg and step across theirs.
 
 ### [[Transitions/Backstep from Leg Weave|Backstep from Leg Weave]]
 
@@ -6431,51 +6431,51 @@ Backstep from Leg Weave uses the passer's woven arm and upper-body control to ch
 
 ### [[Transitions/Backstep from Reverse Half|Backstep from Reverse Half]]
 
-Master the backstep from reverse half guard in BJJ. Complete guide covering back take mechanics, timing, execution steps, and counters for both roles.
+The Backstep from Reverse Half takes a seat belt grip while one leg is still caught. Your free leg arcs over them, a hook goes in and the other leg follows.
 
 ### [[Transitions/Backstep from Single Leg X|Backstep from Single Leg X]]
 
-Master the Backstep from Single Leg X-Guard pass in BJJ. Step-by-step guide covering rotational hip mechanics, timing, and systematic guard clearing techniques.
+The Backstep from Single Leg X strips their grips and hip hook, then turns you away from their sweep. The leg spirals free and you drop into a crossface.
 
 ### [[Transitions/Backstep from Worm Guard|Backstep from Worm Guard]]
 
-Master the Backstep from Worm Guard pass in BJJ. Step-by-step guide to clearing lapel entanglements and achieving side control with angular passing.
+The Backstep from Worm Guard steps the wrapped leg behind them so the lapel slackens. Anchor their collar and far hip first, then drop into Side Control.
 
 ### [[Transitions/Balloon Sweep|Balloon Sweep]]
 
-Master the Balloon Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, timing, setups, and defensive counters for all levels.
+The Balloon Sweep pulls them in by the collar, sets an inside butterfly hook and drives your hips up. As they tip over your center, you follow into Mount.
 
 ### [[Transitions/Baratoplata Setup|Baratoplata Setup]]
 
-Master the Baratoplata Setup from Meathook. Step-by-step shoulder lock entry using shin control and figure-four grip for rotational shoulder attack.
+The Baratoplata Setup starts from the Meathook with your shin pressing their arm. You thread your arm through, grab your own wrist and turn toward that side.
 
 ### [[Transitions/Basic Butterfly Sweep|Basic Butterfly Sweep]]
 
-Learn the Basic Butterfly Sweep in BJJ. Step-by-step execution from Butterfly Guard to Mount with defense strategies, counters, and variations.
+The Basic Butterfly Sweep uses one butterfly hook under their free thigh, with an underhook and grips, to roll them from Half Butterfly and end in Mount.
 
 ### [[Transitions/Belly Down Armbar Transition|Belly Down Armbar Transition]]
 
-Master the belly down armbar transition from armbar control. Learn to follow rolling opponents, secure the finish, and defend against this dangerous position.
+The Belly Down Armbar Transition chases their roll. When they turn to their stomach to escape the armbar, keep the wrist, follow with your hips and extend.
 
 ### [[Transitions/Berimbolo Entry|Berimbolo Entry]]
 
-Master the Berimbolo Entry in BJJ. Dynamic inversion technique from De La Riva Guard to Back Control with systematic execution steps and defense strategies.
+The Berimbolo Entry inverts from De La Riva Guard. You spin underneath them, driven by the De La Riva hook and a far hip grip, and come out on their back.
 
 ### [[Transitions/Body Lock Pass|Body Lock Pass]]
 
-Master the Body Lock Pass in BJJ. Step-by-step pressure passing from Half Guard Top to Side Control with systematic connection and leg clearing mechanics.
+With the Body Lock Pass you clasp your hands behind their back in Half Guard, flatten them, then free your trapped leg and arrive in Side Control.
 
 ### [[Transitions/Body Lock Takedown|Body Lock Takedown]]
 
-Master the Body Lock Takedown in BJJ. Step-by-step guide to execution, common counters, and defensive strategies for this essential standing technique.
+The Body Lock Takedown starts with your arms locked around their torso. Step outside their near foot, block that leg and drive through into Side Control.
 
 ### [[Transitions/Body Lock Takedown from Clinch|Body Lock Takedown from Clinch]]
 
-Master the body lock takedown from clinch in BJJ. Complete guide covering grip mechanics, driving angles, and finishing details for reliable takedowns.
+A Body Lock Takedown from Clinch clasps your hands around their ribs. Put your forehead on their chest and drive at an angle to land in Side Control.
 
 ### [[Transitions/Body Lock to Standing|Body Lock to Standing]]
 
-Master the Body Lock to Standing transition in BJJ. Complete guide to disengaging body lock control and resetting to neutral standing with proper timing.
+Body Lock to Standing is a deliberate reset. You swap the locked grip for frames on their hips, then push off in one burst back to neutral standing.
 
 ### [[Transitions/Body Triangle Escape to Half Guard|Body Triangle Escape to Half Guard]]
 
@@ -6483,111 +6483,111 @@ Escape the body triangle to half guard in BJJ. Complete guide to systematic tria
 
 ### [[Transitions/Body Triangle Escape to Side Control|Body Triangle Escape to Side Control]]
 
-Master the body triangle escape to side control in BJJ. Complete guide to clearing the figure-four lock, protecting your neck, and recovering position.
+The Body Triangle Escape to Side Control goes after the foot tucked behind their knee. Guard your neck first, break the lock, then turn into them.
 
 ### [[Transitions/Body Triangle Lock|Body Triangle Lock]]
 
-Learn Body Triangle Lock from Gift Wrap in BJJ. Step-by-step execution for securing dominant leg control with complete attacker and defender analysis.
+From Gift Wrap, the Body Triangle Lock drops your bottom hook, threads that leg across their midsection and locks it behind the knee of your other leg.
 
 ### [[Transitions/Body Triangle Squeeze|Body Triangle Squeeze]]
 
-Master the body triangle squeeze finish in BJJ. Detailed guide covering rib compression mechanics, breathing restriction tactics, and escape strategies.
+The Body Triangle Squeeze turns your figure four into the finish. Press your hips into their back and tighten your legs gradually on the ribs and diaphragm.
 
 ### [[Transitions/Bodylock Pass from Seated|Bodylock Pass from Seated]]
 
-Master the Bodylock Pass from Seated Guard in BJJ. Learn grip strategies, level changes, and pressure mechanics to complete this high-percentage pass.
+Bodylock Pass from Seated locks your arms around their lower torso, drives the seated player back and swings your hips past their legs to Side Control.
 
 ### [[Transitions/Bolo Sweep|Bolo Sweep]]
 
-Master the Bolo Sweep from De La Riva Guard. Learn rotational inversion mechanics, back-take finishes, and chain attacks for advanced guard players.
+The Bolo Sweep corkscrews from De La Riva Guard underneath their hooked leg. Depending on how they react, you either sweep them or climb to their back.
 
 ### [[Transitions/Boot Defense from Toe Hold|Boot Defense from Toe Hold]]
 
-Master the Boot Defense from Toe Hold in BJJ. Complete guide covering ankle rigidity mechanics, grip escape sequences, and guard recovery from leg entanglement.
+Boot Defense from Toe Hold points your toes and turns the foot inward, making it rigid. That buys time to strip their grips and recover Open Guard.
 
 ### [[Transitions/Boot Scoot Escape from Saddle|Boot Scoot Escape from Saddle]]
 
-Master the Boot Scoot Escape from Saddle in BJJ. Learn systematic hip retreat, heel protection, and leg extraction to escape dangerous leg locks.
+The Boot Scoot Escape from Saddle makes distance. Protect your heel, put your free foot on their hip and scoot back until the entanglement loosens.
 
 ### [[Transitions/Bow and Arrow Choke Setup|Bow and Arrow Choke Setup]]
 
-Master the Bow and Arrow Choke Setup from Gift Wrap in BJJ. Step-by-step collar grip transition to back control with perpendicular angle mechanics.
+From Gift Wrap, the Bow and Arrow Choke Setup trades the trapped arm for a deep collar grip, then angles your hips out to build the choking position.
 
 ### [[Transitions/Bow and Arrow Setup from Standing Back|Bow and Arrow Setup from Standing Back]]
 
-Master the Bow and Arrow Setup from Standing Back Control in BJJ. Learn collar grip mechanics, takedown timing, and grounded back control positioning.
+Bow and Arrow Setup from Standing Back takes a deep collar grip while they defend their neck, then sits you to your hip and into grounded Back Control.
 
 ### [[Transitions/Break Clinch|Break Clinch]]
 
-Master the clinch break in BJJ. Complete guide to grip fighting, frame creation, and separation techniques to escape clinch control and return to standing.
+To Break Clinch, win inside position, strip their strongest grip and wedge both forearms into their chest, then push off and circle out to an angle.
 
 ### [[Transitions/Break Overhook Guard|Break Overhook Guard]]
 
-Master the Break Overhook Guard technique in BJJ. Complete guide to stripping overhook control from guard top with systematic grip breaking mechanics.
+Break Overhook Guard frees your overhooked arm when you are on top: control their wrist, raise your posture and circle your elbow out, back to Closed Guard.
 
 ### [[Transitions/Bridge Defense from Mounted Triangle|Bridge Defense from Mounted Triangle]]
 
-Master bridge defense from mounted triangle in BJJ. Explosive escape using bridge mechanics to disrupt triangle configuration and recover to safer position.
+Bridge Defense from Mounted Triangle times an angled bridge at their weak side. As the lock loosens you free your arm, back under Mount or into Half Guard.
 
 ### [[Transitions/Bridge Escape from 3-4 Mount|Bridge Escape from 3-4 Mount]]
 
-Master the bridge escape from 3-4 mount in BJJ. Complete guide to exploiting asymmetric weight distribution for mount reversals and guard recovery.
+The Bridge Escape from 3-4 Mount attacks an uneven base. Trap their arm and leg, bridge toward the side of the posted leg and roll them to come on top.
 
 ### [[Transitions/Bridge Escape from Kesa Gatame|Bridge Escape from Kesa Gatame]]
 
-Master the bridge escape from Kesa Gatame in BJJ. Complete guide to hip mechanics, timing, and half guard recovery from the scarf hold position.
+Bridge Escape from Kesa Gatame controls their posting arm, bridges toward your trapped arm side and slides a knee in to close Half Guard around them.
 
 ### [[Transitions/Bridge Escape from Kuzure Kesa Gatame|Bridge Escape from Kuzure Kesa Gatame]]
 
-Master the bridge escape from Kuzure Kesa Gatame in BJJ. Complete guide to timing, hip mechanics, and guard recovery from this oppressive chest-pressure pin.
+Bridge Escape from Kuzure Kesa Gatame waits for their weight to shift. Bridge at an angle toward their head, turn in and wedge a knee to reach Half Guard.
 
 ### [[Transitions/Bridge Escape from Modified Mount|Bridge Escape from Modified Mount]]
 
-Master the bridge escape from Modified Mount in BJJ. Learn to exploit asymmetric weight distribution for half guard recovery and systematic escape chains.
+The Bridge Escape from Modified Mount bridges toward their posted leg. As you shrimp out from under them, catch that leg between yours for Half Guard.
 
 ### [[Transitions/Bridge Escape from Mounted Crucifix|Bridge Escape from Mounted Crucifix]]
 
-Master the bridge escape from mounted crucifix in BJJ. Learn explosive bridging mechanics, arm extraction timing, and systematic guard recovery methods.
+In a Bridge Escape from Mounted Crucifix you protect your neck, bridge toward the side of your trapped arm, free it and get a knee in for Half Guard.
 
 ### [[Transitions/Bridge Escape from S Mount|Bridge Escape from S Mount]]
 
-Master the bridge escape from S Mount in BJJ. Technical guide to timing, arm protection, bridge mechanics, and guard recovery from this dominant position.
+Bridge Escape from S Mount hides your trapped arm, then bridges toward their posted leg. As their base breaks, shrimp out and get back to Closed Guard.
 
 ### [[Transitions/Bridge Escape from Ushiro Kesa Gatame|Bridge Escape from Ushiro Kesa Gatame]]
 
-Master the Bridge Escape from Ushiro Kesa Gatame in BJJ. Step-by-step guide to bridge timing, directional mechanics, and half guard recovery techniques.
+Bridge Escape from Ushiro Kesa Gatame answers a reverse scarf hold. Bridge at an angle toward their back, turn your hips and slide a knee in for Half Guard.
 
 ### [[Transitions/Bridge and Roll|Bridge and Roll]]
 
-Master the Bridge and Roll escape from Mount in BJJ. Complete breakdown of hip elevation, trapping mechanics, and 45-degree bridging angle for reliable mount reversals.
+The Bridge and Roll, or Upa, traps their arm and foot on one side, then bridges over that shoulder. They roll and you come up on top inside their guard.
 
 ### [[Transitions/Bridge and Turn to Turtle|Bridge and Turn to Turtle]]
 
-Master the Bridge and Turn to Turtle escape from North-South. Step-by-step execution with timing cues and defensive counters for both perspectives.
+Bridge and Turn to Turtle answers North-South. Bridge as their weight shifts, turn toward them onto hands and knees, and keep moving from the turtle.
 
 ### [[Transitions/Bridge from Kesa Gatame|Bridge from Kesa Gatame]]
 
-Master the bridge-and-roll reversal from scarf hold in BJJ. Step-by-step guide to arm trapping, leg hooking, and explosive bridging for a full kesa gatame reversal.
+The Bridge from Kesa Gatame traps the arm around your head, hooks their near leg and rolls them over their shoulder, ending with you in top position.
 
 ### [[Transitions/Bridge from Kuzure Kesa Gatame|Bridge from Kuzure Kesa Gatame]]
 
-Master the bridge escape from Kuzure Kesa Gatame in BJJ. Step-by-step bridging mechanics, timing windows, and reversal technique for escaping this pin.
+From Kuzure Kesa Gatame, the bridge drives your hips up and toward their weakest posting side as their weight shifts, rolling you through to the top.
 
 ### [[Transitions/Bridge from Reverse Mount|Bridge from Reverse Mount]]
 
-Master the Bridge from Reverse Mount escape in BJJ. Complete guide to explosive bridging mechanics, timing windows, and escape sequences to turtle.
+Bridge from Reverse Mount displaces a top player who faces your legs. Shift your hips for an angle, bridge and rotate your shoulders into Turtle.
 
 ### [[Transitions/Bridge from Technical Mount|Bridge from Technical Mount]]
 
-Master the bridge escape from technical mount in BJJ. Complete guide to timing, hip mechanics, guard recovery, and countering armbar threats from bottom.
+The Bridge from Technical Mount aims at their inside leg, never the posted side. Keep your elbows tight, bridge, shrimp out and slide a knee between.
 
 ### [[Transitions/Bridge from Ushiro Kesa Gatame|Bridge from Ushiro Kesa Gatame]]
 
-Master the bridge escape from Ushiro Kesa Gatame in BJJ. Complete guide to bridge timing, hip mechanics, and transitions for escaping reverse scarf hold.
+Bridge from Ushiro Kesa Gatame drives your hips toward your trapped arm side. You turn onto hands and knees or recover Half Guard, and keep moving.
 
 ### [[Transitions/Bridge to Mount from High Mount|Bridge to Mount from High Mount]]
 
-Master the Bridge to Mount escape from High Mount in BJJ. Explosive hip mechanics, timing windows, and bridging technique to regress opponent's position.
+Bridge to Mount from High Mount drives their high knees back with your hips. You are still mounted afterwards, but in standard Mount, where escapes open up.
 
 ### [[Transitions/Buggy Choke from Bottom Side Control|Buggy Choke from Bottom Side Control]]
 
@@ -6611,27 +6611,27 @@ The Buggy loop holder releases the choke, restores inside frames, and inserts a 
 
 ### [[Transitions/Bull Pass from Collar Sleeve|Bull Pass from Collar Sleeve]]
 
-Master the Bull Pass from Collar Sleeve Guard. Complete BJJ guide covering grip breaks, explosive leg redirection, and lateral passing mechanics for all levels.
+The Bull Pass from Collar Sleeve breaks their sleeve grip, takes both pant legs at the knees and throws their legs to one side as you step around them.
 
 ### [[Transitions/Bull Pass from Seated|Bull Pass from Seated]]
 
-Master the Bull Pass from Seated Guard in BJJ. Learn this pressure-based passing technique for driving through opponent's legs to achieve side control.
+A Bull Pass from Seated grips both of their legs at the knees or shins and pushes them to one side while your hips and chest drive past into control.
 
 ### [[Transitions/Butterfly Guard Pull|Butterfly Guard Pull]]
 
-Master the Butterfly Guard Pull in BJJ. Step-by-step guide to grip sequences, timing, and hook insertion for pulling directly into butterfly guard from standing.
+With the Butterfly Guard Pull you grip first, then sit between their feet and slide both hooks under their thighs on the way down, ready to sweep.
 
 ### [[Transitions/Butterfly Guard to Butterfly Half Guard|Butterfly Guard to Butterfly Half Guard]]
 
-Learn to transition from butterfly guard top to butterfly half guard by clearing one hook. Master grip sequences, hip positioning, and timing to advance past butterfly guard.
+Butterfly Guard to Butterfly Half Guard is a move for the top player: pin or compress one hook, step past it and keep that side from coming back.
 
 ### [[Transitions/Butterfly Guard to Butterfly Hook Control|Butterfly Guard to Butterfly Hook Control]]
 
-Master the transition to Butterfly Hook Control in BJJ. Learn to consolidate double hooks from butterfly guard for powerful sweeps and back takes.
+Butterfly Guard to Butterfly Hook Control tightens a loose guard. Sit up, drive both hooks deep toward the hip crease and lock down your upper body grips.
 
 ### [[Transitions/Butterfly Guard to Half Butterfly|Butterfly Guard to Half Butterfly]]
 
-Master the Transition to Half Butterfly in BJJ. Clear one butterfly hook to reach a dominant passing position with systematic pressure and hook neutralization.
+Going from Butterfly Guard to Half Butterfly, you drive your knee to the mat inside one of their hooks and swim the leg past, leaving only one hook.
 
 ### [[Transitions/Butterfly Guard to Williams Guard|Butterfly Guard to Williams Guard]]
 
@@ -6643,7 +6643,7 @@ From Butterfly Guard to X-Guard: lift with the hooks until the opponent posts a 
 
 ### [[Transitions/Butterfly Half Guard Sweep|Butterfly Half Guard Sweep]]
 
-Master the Butterfly Half Guard Sweep in BJJ. Learn setup, execution, and timing for this high-percentage sweep combining butterfly hook elevation with half guard control.
+The Butterfly Half Guard Sweep hooks under their free leg while your half guard traps the other, tipping them over the trapped side into Side Control.
 
 ### [[Transitions/Butterfly Hook Recovery|Butterfly Hook Recovery]]
 
@@ -6651,19 +6651,19 @@ Butterfly Hook Recovery answers Double Unders. Frame and hip escape until there 
 
 ### [[Transitions/Butterfly Hook Sweep|Butterfly Hook Sweep]]
 
-Master the Butterfly Hook Sweep in BJJ. Complete guide covering execution mechanics, timing windows, grip strategy, and counters for this essential sweep.
+A Butterfly Hook Sweep pulls their weight onto a deep instep hook, then lifts while your grips steer them to the side. You follow over into Mount.
 
 ### [[Transitions/Butterfly Pass|Butterfly Pass]]
 
-Master the Butterfly Pass in BJJ. Complete guide to neutralizing butterfly guard with pressure, base control, and systematic hook removal for side control.
+The Butterfly Pass keeps a wide base and presses your chest forward. You remove one butterfly hook, then the other, and finish across in Side Control.
 
 ### [[Transitions/Butterfly Smash|Butterfly Smash]]
 
-Master the Butterfly Smash pass in BJJ. Collapse butterfly hooks with systematic pressure, weight distribution, and crossface control to reach side control.
+Butterfly Smash pushes a seated butterfly player flat with your chest, drives a knee to the mat beside their hip and clears the hooks one at a time.
 
 ### [[Transitions/Butterfly Sweep|Butterfly Sweep]]
 
-Master the Butterfly Sweep in BJJ. Complete guide covering setup, execution from Butterfly Guard to Mount, defensive strategies, and counters.
+The Butterfly Sweep from Butterfly Guard pulls their weight forward, posts a hand and lifts with a hook on their thigh, rolling them over into Mount.
 
 ### [[Transitions/Carni Release to Guard|Carni Release to Guard]]
 
@@ -6675,7 +6675,7 @@ A Carni-to-Gogoplata setup changes a shoulder-lock configuration into a shin-und
 
 ### [[Transitions/Cartwheel Escape from Omoplata|Cartwheel Escape from Omoplata]]
 
-Master the Cartwheel Escape from Omoplata in BJJ. Complete guide to forward roll mechanics, timing windows, and counter strategies for shoulder lock escape.
+The Cartwheel Escape from Omoplata follows your shoulder's rotation. Post your free hand, roll over it past their legs, pull the arm out and land on your knees.
 
 ### [[Transitions/Cartwheel Pass|Cartwheel Pass]]
 
@@ -6683,7 +6683,7 @@ The Cartwheel Pass goes over Inverted Guard into Side Control. Plant the lead ha
 
 ### [[Transitions/Chair Sit to Back|Chair Sit to Back]]
 
-Master the Chair Sit to Back Take in BJJ. Control opponent from turtle, establish seatbelt grip, and climb to dominant back control with hooks.
+Chair Sit to Back wedges your shin across their near thigh. Sit beside the turtled player, take a seatbelt grip, then pull them over and add hooks.
 
 ### [[Transitions/Chill Dog to Gogoplata Control|Chill Dog to Gogoplata Control]]
 
@@ -6699,7 +6699,7 @@ From Leg Knot to X-Guard: hold the ankle and turn your hips to free the trapped 
 
 ### [[Transitions/Clock Choke|Clock Choke]]
 
-Master the Clock Choke in BJJ. Step-by-step gi choke from Turtle top using rotational pressure and body weight for a high-percentage blood choke finish.
+The Clock Choke takes a deep collar grip on a turtled opponent. Control their far hip, walk around toward their head and sprawl to tighten the choke.
 
 ### [[Transitions/Closed Guard to Hindulotine|Closed Guard to Hindulotine]]
 
@@ -6711,27 +6711,27 @@ Closed Guard to Omoplata isolates an arm, moves the hips out to an angle and put
 
 ### [[Transitions/Closed Guard to Overhook Guard|Closed Guard to Overhook Guard]]
 
-Master the transition to overhook guard from closed guard in BJJ. Complete guide covering grip establishment, posture breaking, and offensive control setup.
+Closed Guard to Overhook Guard starts by breaking their posture. When an arm comes forward, wrap over it deeply, grip their back and angle your hips.
 
 ### [[Transitions/Closed Guard to Triangle|Closed Guard to Triangle]]
 
-Learn the Triangle setup from Closed Guard in BJJ. Complete execution sequence with grip control, arm isolation, and angle creation for high-percentage finishes.
+From Closed Guard to Triangle, pull one of their arms across your body, angle your hips, throw a leg over the back of their neck and lock a figure four.
 
 ### [[Transitions/Collar Drag|Collar Drag]]
 
-Master the Collar Drag in BJJ. Essential standing technique for creating angles and transitioning to back control through collar and arm manipulation.
+The Collar Drag from standing yanks their collar across their body as you hold the arm and step outside, turning them until you can reach their back.
 
 ### [[Transitions/Collar Drag from Open Guard|Collar Drag from Open Guard]]
 
-Master the collar drag from open guard in BJJ. Complete guide covering grip mechanics, timing windows, and systematic execution for front headlock control.
+Collar Drag from Open Guard baits them forward, then sits up and pulls the deep collar grip down and across until their head drops into a headlock.
 
 ### [[Transitions/Collar Drag from Worm Guard|Collar Drag from Worm Guard]]
 
-Master the collar drag from worm guard in BJJ. Step-by-step guide to converting lapel guard control into a powerful drag to dominant front headlock position.
+With the Collar Drag from Worm Guard, the wrapped lapel holds their lead leg while your collar grip pulls them forward and down into Front Headlock.
 
 ### [[Transitions/Collar Sleeve Sweep|Collar Sleeve Sweep]]
 
-Master the Collar Sleeve Sweep in BJJ. Step-by-step guide covering grip mechanics, off-balancing principles, and timing for this high-percentage guard sweep.
+The Collar Sleeve Sweep pairs a cross collar grip with their sleeve. With a foot on the hip and a hook behind the far leg, tip them over into Side Control.
 
 ### [[Transitions/Collar Sleeve to De La Riva|Collar Sleeve to De La Riva]]
 
@@ -6743,79 +6743,79 @@ Transition from collar sleeve to spider guard in BJJ. Master grip conversion mec
 
 ### [[Transitions/Combat Base to Headquarters|Combat Base to Headquarters]]
 
-Master the Combat Base to Headquarters transition in BJJ. Systematic leg control entry for guard passing with knee pinning mechanics and base structure.
+Combat Base to Headquarters grips one of their legs, drives your posted knee past it and pins it between your legs while your other leg posts wide.
 
 ### [[Transitions/Complete Leg Weave Pass|Complete Leg Weave Pass]]
 
-Complete Leg Weave Pass clears the remaining foot or half-guard hook after the passer's arm folds the knees together. Secure chest control before settling.
+The Complete Leg Weave Pass threads your arm between their legs to bring the knees together, then clears the last foot or hook before Side Control.
 
 ### [[Transitions/Complete Pass from Flattened Half|Complete Pass from Flattened Half]]
 
-Master the complete guard pass from flattened half guard to side control. Step-by-step leg extraction, pressure maintenance, and pass completion techniques.
+The Complete Pass from Flattened Half ends in Side Control. Keep chest pressure and the crossface, block the far hip and cut your trapped knee across.
 
 ### [[Transitions/Complete Pass from Quarter|Complete Pass from Quarter]]
 
-Master the Complete Pass from Quarter Guard in BJJ. Expert guide to leg extraction, crossface pressure, and finishing the pass to dominant side control.
+A Complete Pass from Quarter keeps the crossface on while you free the trapped leg in a circle, drive that knee over their hips and settle chest down.
 
 ### [[Transitions/Complete Triangle Escape|Complete Triangle Escape]]
 
-Master the complete triangle escape in BJJ. Step-by-step guide to posture recovery, stacking mechanics, and arm extraction for reliable triangle defense.
+The Complete Triangle Escape stacks forward and circles toward your trapped arm side until there is space to rotate the arm out and pull your head clear.
 
 ### [[Transitions/Consolidate Mount|Consolidate Mount]]
 
-Master mount consolidation in BJJ. Learn to secure dominant position with systematic pressure, frame elimination, and high mount advancement techniques.
+Consolidate Mount secures a fresh mount. Drop your weight, grapevine their legs and beat their frames before walking your knees up into High Mount.
 
 ### [[Transitions/Controlled Descent|Controlled Descent]]
 
-Learn Controlled Descent from standing back control in BJJ. Strategic technique to safely reach turtle or guard on your terms, not your opponent's.
+Controlled Descent answers standing back control. Instead of being thrown, you guard your neck and pick how you drop to your knees and into Turtle.
 
 ### [[Transitions/Counter Ashi Entry|Counter Ashi Entry]]
 
-Learn Counter Ashi Entry in BJJ. Establish your own leg entanglement from defensive position. Complete guide with execution steps and counters.
+Counter Ashi Entry answers Ashi Garami on your leg. Keep weight on the caught leg, thread your free leg between theirs and take Outside Ashi.
 
 ### [[Transitions/Counter Entangle from Cross Ashi|Counter Entangle from Cross Ashi]]
 
-Master Counter Entangle from Cross Ashi in BJJ. Learn to escape cross ashi-garami bottom by threading into 50-50 guard with precise timing and leg mechanics.
+Counter Entangle from Cross Ashi threads your free leg between their legs and triangles it, turning a bad spot underneath into the even 50-50 Guard.
 
 ### [[Transitions/Counter Entangle to 50-50 from Ashi|Counter Entangle to 50-50 from Ashi]]
 
-Master the counter entangle to 50-50 from ashi garami. Complete guide to leg threading mechanics, timing windows, and attack transitions in leg lock systems.
+From Inside Ashi-Garami, the Counter Entangle to 50-50 from Ashi passes your free leg over their near thigh when your first attack has been defended.
 
 ### [[Transitions/Counter Entry to Opponent's Leg|Counter Entry to Opponent's Leg]]
 
-Learn Counter Entry to Opponent's Leg in BJJ. Neutralize ankle lock attacks by entering 50-50 Guard with counter-offense from defensive position.
+Counter Entry to Opponent's Leg is for a leg caught in an ankle lock. Deal with the threat, turn toward them and thread through to take their far leg.
 
 ### [[Transitions/Counter Leg Attack|Counter Leg Attack]]
 
-Learn Counter Leg Attack from Inside Sankaku Bottom. Turn defense into offense by attacking opponent's free leg to reach 50-50 Guard or Ashi Garami.
+The Counter Leg Attack from Inside Sankaku hides your trapped heel and threads your free leg around their spare one, into 50-50 Guard or Ashi Garami.
 
 ### [[Transitions/Counter Leg Hook|Counter Leg Hook]]
 
-Master the Counter Leg Hook in BJJ. Defensive counter from leg hook bottom using explosive hip movement and frames to escape to turtle or recover guard.
+The Counter Leg Hook strips their hook before the pass is complete. Keep a frame on their upper body, hip escape and go to Turtle or recover Half Guard.
 
 ### [[Transitions/Counter Roll from Matrix|Counter Roll from Matrix]]
 
-Master the Counter Roll from Matrix in BJJ. Complete guide to redirecting failed back take momentum into half guard recovery with expert analysis.
+Counter Roll from Matrix is the bail out when your back take stalls. Keep the shoulder down, swing your legs low and catch their near leg instead.
 
 ### [[Transitions/Counter Roll to Top|Counter Roll to Top]]
 
-Master Counter Roll to Top reversal from Gift Wrap Bottom in BJJ. Complete guide to timing, bridge mechanics, and position reversal from back control.
+The Counter Roll to Top grips the arm wrapping you in Gift Wrap and bridges toward your trapped side, taking their weight over and putting you on top.
 
 ### [[Transitions/Counter Rotation from Toe Hold|Counter Rotation from Toe Hold]]
 
-Master the Counter Rotation from Toe Hold in BJJ. Learn to neutralize ankle torque by rotating with the submission pressure, transitioning into 50-50 Guard.
+Counter Rotation from Toe Hold spins with the pressure on your ankle, removing the torque. Your free leg hooks in and you finish in 50-50 Guard.
 
 ### [[Transitions/Counter Sweep|Counter Sweep]]
 
-Master Counter Sweep defense in BJJ. Transform opponent's sweep attempts into your offensive advantage with precise timing and base mechanics.
+A Counter Sweep reads their sweep from guard early, widens your base or breaks the key grip, then uses their committed weight to pass into control.
 
 ### [[Transitions/Counter Sweep from Leg Entanglement|Counter Sweep from Leg Entanglement]]
 
-Master the counter sweep from leg entanglement in BJJ. Complete guide to reversing leg lock attacks, sweeping to side control, and punishing overcommitted ashi garami players.
+Counter Sweep from Leg Entanglement waits for the attacker's balance to tip, then posts a hand and drives your hips forward to end up on top of them.
 
 ### [[Transitions/Counter Sweep from Outside Ashi|Counter Sweep from Outside Ashi]]
 
-Master the Counter Sweep from Outside Ashi-Garami in BJJ. Complete guide covering sweep mechanics, timing, setups, and transitions to dominant side control.
+A Counter Sweep from Outside Ashi punishes the top player for leaving. As they stand or drive to free a leg, your entangled legs tip them over.
 
 ### [[Transitions/Counter Throw from Standing Rear Clinch|Counter Throw from Standing Rear Clinch]]
 
@@ -6823,27 +6823,27 @@ The Counter Throw from Standing Rear Clinch starts with the arm that holds you. 
 
 ### [[Transitions/Counter from Ankle Lock|Counter from Ankle Lock]]
 
-Master the ankle lock counter in BJJ. Complete guide to neutralizing straight ankle lock control and passing to side control with boot defense and grip fighting.
+Counter from Ankle Lock starts with boot defense and two hands on their grip, then drives forward over their legs so you can pass into Side Control.
 
 ### [[Transitions/Counter from Estima Lock|Counter from Estima Lock]]
 
-Master the Counter from Estima Lock in BJJ. Complete guide to counter-rotation mechanics, systematic grip breaking, and guard recovery from inverted footlock.
+The Counter from Estima Lock turns the trapped ankle against the twist, frames on their hips and breaks the grip before you pull the foot free.
 
 ### [[Transitions/Counter heel hook|Counter heel hook]]
 
-Learn Counter Heel Hook from 50-50 Guard Bottom. Defensive leg attack that exploits opponent's overcommitment to their heel hook, turning defense into offense.
+A Counter heel hook in 50-50 Guard hides your own heel behind a turned knee while you grab theirs, racing to finish as they commit to their attack.
 
 ### [[Transitions/Counter-entangle to 50-50 Guard|Counter-entangle to 50-50 Guard]]
 
-Learn Counter-entangle to 50-50 Guard in BJJ. Defensive leg reversal from Leg Knot to symmetric 50-50 position. Complete execution and defense guide.
+Counter-entangle to 50-50 Guard escapes a Leg Knot. Wait for their hip frame to loosen, weave your free leg through theirs and lock your ankles.
 
 ### [[Transitions/Crab Ride Escape to Guard|Crab Ride Escape to Guard]]
 
-Master the Crab Ride Escape to Guard in BJJ. Complete guide to hook stripping, hip turning mechanics, and guard recovery from crab ride bottom position.
+The Crab Ride Escape to Guard protects your neck, strips the hook under your hip, then turns your hips into them and gets your legs back between.
 
 ### [[Transitions/Crab Ride to Back|Crab Ride to Back]]
 
-Master the Crab Ride to Back transition in BJJ. Complete guide to executing the back take from crab ride with hook insertion, seat belt grip, and consolidation.
+Crab Ride to Back builds on a single hook. Get a seat belt, keep their near arm from posting, insert the other hook and roll or slide in behind them.
 
 ### [[Transitions/Crackhead Control Entry|Crackhead Control Entry]]
 
@@ -6863,39 +6863,39 @@ Reaching New York from Crackhead Control requires preserving Mission Control, cl
 
 ### [[Transitions/Cross Ashi Transition|Cross Ashi Transition]]
 
-Master the Cross Ashi Transition from Ushiro Ashi-Garami. Step-by-step mechanics for switching leg configurations to improve heel hook angles and control.
+The Cross Ashi Transition moves your outside leg from Ushiro Ashi-Garami across their trapped shin, keeping the heel, for a better heel hook angle.
 
 ### [[Transitions/Cross Ashi to 50-50|Cross Ashi to 50-50]]
 
-Master the Cross Ashi to 50-50 transition in BJJ. Learn leg repositioning mechanics, grip transfers, and timing for strategic leg entanglement changes.
+Cross Ashi to 50-50 uncrosses your outside leg and hooks it into the mirror position. You give up twisting pressure for even, steadier control.
 
 ### [[Transitions/Cross Body to Back Control|Cross Body to Back Control]]
 
-Master Cross Body to Back Control in BJJ. Step-by-step guide to taking the back from perpendicular turtle ride with proven techniques and counter strategies.
+Cross Body to Back Control takes the seatbelt from a side-on ride on their turtle, walks your hips behind them and inserts one hook, then the other.
 
 ### [[Transitions/Cross Body to Side Control|Cross Body to Side Control]]
 
-Master Cross Body to Side Control in BJJ. Complete guide to flattening turtled opponents into side control using perpendicular pressure and weight transfer.
+Cross Body to Side Control gives up the back take. Shoulder pressure from a perpendicular ride folds their turtle, and you pin them on their back.
 
 ### [[Transitions/Cross Face Pass from Flattened Half|Cross Face Pass from Flattened Half]]
 
-Master the cross face pass from flattened half guard. Complete guide covering crossface pressure mechanics, leg extraction timing, and side control finish.
+Cross Face Pass from Flattened Half turns their head with your shoulder, walks toward the trapped leg and wipes that leg free to reach Side Control.
 
 ### [[Transitions/Crossface Pass|Crossface Pass]]
 
-Master the Crossface Pass from half guard top to side control. Step-by-step pressure passing with crossface control, leg extraction, and common counter strategies.
+The Crossface Pass drives your forearm across their jaw in Half Guard, turning their head away while you draw your trapped leg out to Side Control.
 
 ### [[Transitions/Crossface from Dogfight|Crossface from Dogfight]]
 
-Master the Crossface from Dogfight in BJJ. Drive shoulder pressure to flatten your opponent and complete the half guard pass to side control effectively.
+A Crossface from Dogfight tightens your whizzer and drives your shoulder into their jaw, folding the kneeling player flat before you free your leg.
 
 ### [[Transitions/Crossface from Old School|Crossface from Old School]]
 
-Master the Crossface from Old School in BJJ. Flatten your opponent's lockdown guard with systematic crossface pressure to complete the pass to side control.
+The Crossface from Old School anchors a whizzer, grinds your shoulder across their jaw until they flatten, then deals with the lockdown to pass.
 
 ### [[Transitions/Crossface to Combat Base|Crossface to Combat Base]]
 
-Learn Crossface to Combat Base in BJJ. Transition from half guard top using crossface pressure to establish combat base for systematic passing.
+Crossface to Combat Base flattens them in Half Guard, draws your leg out and plants that foot, giving you a stable stance to choose your next pass.
 
 ### [[Transitions/Crucifix Choke Defense|Crucifix Choke Defense]]
 
@@ -6903,27 +6903,27 @@ Defend chokes from crucifix bottom in BJJ. Complete guide to grip fighting, chin
 
 ### [[Transitions/Crucifix Maintenance|Crucifix Maintenance]]
 
-Master Crucifix Maintenance in BJJ. Learn systematic control adjustments to retain arm-trapping dominance and prevent escapes for submission setups.
+Crucifix Maintenance keeps both arms trapped: re-squeeze the leg triangle, hold the far arm, stay heavy on their back and tighten before they move.
 
 ### [[Transitions/Crucifix Transition|Crucifix Transition]]
 
-Learn the Crucifix Transition from standing back control. Capture opponent's arm while maintaining back exposure for high-percentage submissions.
+The Crucifix Transition catches the arm they extend to fight your grip from Standing Back Control, traps it with your leg and takes them to the mat.
 
 ### [[Transitions/Crucifix from Turtle|Crucifix from Turtle]]
 
-Learn the Crucifix from Turtle transition in BJJ. Step-by-step guide to trapping both arms from turtle top for dominant crucifix control and submissions.
+Crucifix from Turtle traps their near arm first and adds a hook, then swims for the far arm and brings a leg over that shoulder to lock them up.
 
 ### [[Transitions/Crucifix to Mount|Crucifix to Mount]]
 
-Master the Crucifix to Mount transition in BJJ. Learn systematic leg extraction, weight transfer, and mount establishment from dominant crucifix control.
+From Crucifix to Mount, anchor the crossface and hold the far arm, then open the legs trapping them and swing one across the body to sit on top.
 
 ### [[Transitions/Darce Control Maintenance|Darce Control Maintenance]]
 
-Master Darce Control maintenance in BJJ. Complete guide to grip retention, pressure adjustments, and systematic position management to prevent escapes.
+Darce Control Maintenance holds the choke position as they fight it. Keep the arm deep, your shoulder on their head and your hips at a right angle to the spine.
 
 ### [[Transitions/Darce Setup|Darce Setup]]
 
-Learn Darce Setup in BJJ. Step-by-step execution from Front Headlock to Darce Control with arm threading, grip mechanics, and defensive counters.
+The Darce Setup starts in Front Headlock. Pin their far arm in, thread your choking arm under the near armpit and across the neck, then grab your bicep.
 
 ### [[Transitions/Darce from Lockdown Counter|Darce from Lockdown Counter]]
 
@@ -6931,11 +6931,11 @@ The Darce from Lockdown Counter answers the Electric Chair. When the opponent co
 
 ### [[Transitions/Darce from Turtle|Darce from Turtle]]
 
-Learn Darce from Turtle in BJJ. Step-by-step execution from Turtle Top to Darce Control. Master front headlock threading, grip locks, and finishing mechanics.
+Darce from Turtle threads one arm under their near armpit and across the neck, traps the far arm and locks a figure-four to reach Darce Control.
 
 ### [[Transitions/Darce to Anaconda Switch|Darce to Anaconda Switch]]
 
-Master the Darce to Anaconda Switch in BJJ. Complete guide to grip reconfiguration mechanics, timing windows, and chain attacks from front headlock control.
+When a Darce is defended, the Darce to Anaconda Switch releases the lock, re-threads the choking arm under their near arm and clasps a new grip.
 
 ### [[Transitions/De La Riva Inversion Entry|De La Riva Inversion Entry]]
 
@@ -6947,15 +6947,15 @@ The De La Riva Sweep starts with the hook deep behind the opponent's knee. Tip t
 
 ### [[Transitions/De La Riva to Inverted Guard|De La Riva to Inverted Guard]]
 
-Master the De La Riva to Inverted Guard entry in BJJ. Step-by-step inversion mechanics, berimbolo setups, neck safety, and counters for modern guard players.
+De La Riva to Inverted Guard keeps the outside hook on their lead leg while you tuck your chin, pull on your grip and roll onto your shoulders below.
 
 ### [[Transitions/De La Riva to Lapel Guard|De La Riva to Lapel Guard]]
 
-Learn the De La Riva to Lapel Guard entry in BJJ. Extract the opponent's lapel from De La Riva and feed it around their leg to establish worm-style lapel control.
+The De La Riva to Lapel Guard change pulls their lapel out of the belt, passes it under your hooking leg and wraps it behind their knee to hold them.
 
 ### [[Transitions/De La Riva to X-Guard Transition|De La Riva to X-Guard Transition]]
 
-Master the De La Riva to X-Guard transition in BJJ. Convert DLR hook control into powerful X-Guard elevation and sweeping position with systematic entries.
+De La Riva to X-Guard Transition is for a passer standing upright: swap the single hook for two hooks under them and lift instead of pulling forward.
 
 ### [[Transitions/Deashi Harai|Deashi Harai]]
 
@@ -6963,31 +6963,31 @@ Deashi Harai is a foot sweep from standing. Time it as the opponent's weight com
 
 ### [[Transitions/Deep Half Entry|Deep Half Entry]]
 
-Master the Deep Half Entry from Half Guard in BJJ. Complete guide with execution steps, counters, and defensive strategies for this high-percentage guard transition.
+Deep Half Entry goes under them from Half Guard. Frame for space, underhook the near leg and rotate until your head sits below the line of their hips.
 
 ### [[Transitions/Deep Half Entry from Flattened|Deep Half Entry from Flattened]]
 
-Master the Deep Half Entry from Flattened Half Guard. Complete guide to escaping crushing pressure by diving underneath your opponent into deep half guard.
+Deep Half Entry from Flattened waits for their weight to shift, then dives under their hips and hugs the far leg, so their pressure works for you.
 
 ### [[Transitions/Deep Half Sweep|Deep Half Sweep]]
 
-Master the Deep Half Sweep in BJJ. Step-by-step guide to hip-lift sweep mechanics from deep half guard with setup, counters, and defensive strategies.
+The Deep Half Sweep hugs their far leg, walks your feet toward their head and drives your hips up, tipping them over so you arrive in Side Control.
 
 ### [[Transitions/Deep Half to X-Guard|Deep Half to X-Guard]]
 
-Master the Deep Half to X-Guard transition in BJJ. Complete guide covering entry mechanics, hook placement, and timing from attacker and defender perspectives.
+Deep Half to X-Guard begins when the top player starts pulling their leg out. You rotate, slide hooks around it and across their hip, and lift.
 
 ### [[Transitions/Defend Old School Sweep|Defend Old School Sweep]]
 
-Master defending the Old School Sweep in BJJ half guard. Counter lockdown sweeps with whizzer pressure, base management, and systematic recovery techniques.
+To Defend Old School Sweep, act once the lockdown and underhook appear. A deep whizzer and a wide free leg let you stay up and rebuild your pass.
 
 ### [[Transitions/Defend Vaporizer Sweep|Defend Vaporizer Sweep]]
 
-Master Vaporizer sweep defense in BJJ. Learn to counter lockdown whip-up sweeps, maintain top position, and escape to half guard with proven defensive techniques.
+Defend Vaporizer Sweep is the top player's answer to that lockdown attack: widen your base, press your shoulder into their chest and work your leg free.
 
 ### [[Transitions/Defense from Standing Rear Clinch|Defense from Standing Rear Clinch]]
 
-Master Defense from Standing Rear Clinch in BJJ. Essential escape techniques covering grip breaking, hip movement, and reversals from standing back control.
+Defense from Standing Rear Clinch fights their clasped hands first. Drop your hips, break the grip, step to the side and turn to face them for a takedown.
 
 ### [[Transitions/Defensive Roll|Defensive Roll]]
 
@@ -7015,79 +7015,79 @@ The bottom player counters a leg-weave pass by establishing an underhook and far
 
 ### [[Transitions/Dogfight Sweep|Dogfight Sweep]]
 
-Master the Dogfight Sweep in BJJ. Complete guide to this underhook-driven half guard sweep with far leg control, execution steps, and defensive counters.
+The Dogfight Sweep comes from your knees with a deep underhook. Hold their far leg so it cannot post, drive diagonally and land on top in Side Control.
 
 ### [[Transitions/Double Jump to Mount|Double Jump to Mount]]
 
-Master the Double Jump to Mount transition in BJJ. Complete guide to step-over mechanics from turtle attack hooks to establishing dominant mount control.
+When taking the back is off, Double Jump to Mount pulls your leg hooks out in turn and steps across the flattened, face down player to sit on them.
 
 ### [[Transitions/Double Jump to Side Control|Double Jump to Side Control]]
 
-Master the Double Jump to Side Control transition in BJJ. Systematic approach to consolidating side control from turtle top leg hooks when back take is defended.
+When the back will not open, Double Jump to Side Control takes out your hooks one at a time and walks your hips around the turtle to flatten it.
 
 ### [[Transitions/Double Leg Entry|Double Leg Entry]]
 
-Learn Double Leg Entry in BJJ. Step-by-step execution from standing position to dominant takedown setup with level change and penetration mechanics.
+The Double Leg Entry changes level, steps deep between their feet and wraps both legs with your head on their body, turning standing into a clinch.
 
 ### [[Transitions/Double Leg Finish|Double Leg Finish]]
 
-Master the Double Leg Finish in BJJ. Complete guide from penetration step to dominant top position with finish variations and defensive counters.
+The Double Leg Finish completes the takedown once you hold both legs: drive through your hips, angle them over, control the fall and land on top.
 
 ### [[Transitions/Double Leg Setup|Double Leg Setup]]
 
-Learn Double Leg Setup in BJJ. Step-by-step execution from Standing Position to dominant clinch position. Success rates and defensive strategies included.
+The Double Leg Setup is your standing entry: take a collar tie, step outside their lead foot, feint, change levels and drive in to grab both of their legs.
 
 ### [[Transitions/Double Sleeve Sweep|Double Sleeve Sweep]]
 
-Master the Double Sleeve Sweep in BJJ. Complete guide to executing and defending this high-percentage guard sweep from bilateral sleeve control to mount.
+The Double Sleeve Sweep grips both sleeves with your feet on their hips. Pull one sleeve across you, push the opposite hip and tip them sideways into Mount.
 
 ### [[Transitions/Double Sleeve to De La Riva|Double Sleeve to De La Riva]]
 
-Master the Double Sleeve to De La Riva Guard transition in BJJ. Learn grip conversion, DLR hook insertion, and guard flow for effective open guard chaining.
+Double Sleeve to De La Riva starts when their leg steps forward. You hook it with your near foot and trade that side's sleeve grip for their ankle.
 
 ### [[Transitions/Double Sleeve to Lasso|Double Sleeve to Lasso]]
 
-Master the Double Sleeve to Lasso guard transition in BJJ. Learn grip threading mechanics, entry timing, and guard evolution from sleeve control.
+Double Sleeve to Lasso threads your shin across the tricep of a trapped arm while you keep both cuffs. Straighten that leg as soon as the wrap is in.
 
 ### [[Transitions/Double Sleeve to Spider|Double Sleeve to Spider]]
 
-Master the Double Sleeve to Spider Guard transition in BJJ. Learn grip transfer, bicep hook placement, and systematic foot positioning for effective guard control.
+Double Sleeve to Spider moves your feet from their hips to their biceps, one at a time. Your sleeve pulls draw their arms out to meet each new hook.
 
 ### [[Transitions/Double Sleeve to Spider Guard|Double Sleeve to Spider Guard]]
 
-Master the Double Sleeve to Spider Guard transition in BJJ. Complete guide to grip mechanics, bicep hook placement, and timing for this essential guard evolution.
+With Double Sleeve to Spider Guard, you yank both cuffs until their arms stretch, then lift one foot to a bicep while the other still frames their hip.
 
 ### [[Transitions/Double Under Pass|Double Under Pass]]
 
-Master the Double Under Pass in BJJ. Pressure-based guard pass using bilateral underhooks to neutralize hip movement and clear legs for side control.
+The Double Under Pass threads both your arms under their thighs. You stack their hips toward their head and walk around the legs into Side Control.
 
 ### [[Transitions/Duck Under from Clinch|Duck Under from Clinch]]
 
-Master the Duck Under from Clinch in BJJ. Complete guide to level changes, arm clearance, and circling behind opponents for Standing Rear Clinch control.
+The Duck Under from Clinch drops your head beneath their arm so you can circle behind. Bend at the knees, clear the elbow and connect your chest to their back.
 
 ### [[Transitions/Elbow Escape from 3-4 Mount|Elbow Escape from 3-4 Mount]]
 
-Master the Elbow Escape from 3-4 Mount in BJJ. Complete guide to hip escape mechanics, frame creation, and half guard recovery from asymmetric mount.
+The Elbow Escape from 3-4 Mount bridges toward the mounted knee, then shrimps to the lighter posted leg side so your knee slips in for Half Guard.
 
 ### [[Transitions/Elbow Escape from Back|Elbow Escape from Back]]
 
-Master the elbow escape from back control in BJJ. Complete guide to clearing hooks, framing techniques, and recovering half guard from this critical position.
+The Elbow Escape from Back guards your neck first, then frames an elbow on the top hook and slides your hips down until you can turn into Half Guard.
 
 ### [[Transitions/Elbow Escape from Flattened Half|Elbow Escape from Flattened Half]]
 
-Master the elbow escape from flattened half guard in BJJ. Systematic frame insertion and hip movement technique to recover active half guard under pressure.
+The Elbow Escape from Flattened Half wedges your bottom elbow between your hip and their body, then adds small hip escapes and frames to get off your back.
 
 ### [[Transitions/Elbow Escape from Mount|Elbow Escape from Mount]]
 
-Master the Elbow Escape from Mount in BJJ. Systematic hip escape technique to recover half guard from bottom mount using frames and incremental movement.
+The Elbow Escape from Mount frames on their hip and shrimps away in small steps until your knee wedges between you and them and you catch Half Guard.
 
 ### [[Transitions/Elbow Escape to Guard|Elbow Escape to Guard]]
 
-Learn the Elbow Escape to Guard from Buggy Choke defense in BJJ. Step-by-step technique for recovering open guard using elbow wedge mechanics and hip escape.
+The Elbow Escape to Guard wedges your near elbow between your neck and their choking forearm, then shrimps diagonally away until a knee gets in for guard.
 
 ### [[Transitions/Electric Chair Entry from Deep Half|Electric Chair Entry from Deep Half]]
 
-Master the Electric Chair entry from Deep Half Guard in BJJ. Lockdown mechanics, hip extension timing, and sweep-submission chains for advanced grapplers.
+The Electric Chair Entry from Deep Half adds a lockdown to your underhook. You pull their far ankle and stretch your legs to split their base apart.
 
 ### [[Transitions/Electric Chair Transition|Electric Chair Transition]]
 
@@ -7099,11 +7099,11 @@ The Elevation Sweep to Mount starts in Reverse X-Guard. Get your hips right unde
 
 ### [[Transitions/Elevator Sweep|Elevator Sweep]]
 
-Master the Elevator Sweep from butterfly guard. Complete guide to hook elevation, overhook control, and sweep execution for BJJ practitioners at all levels.
+The Elevator Sweep sets both butterfly hooks inside their thighs and an overhook on one arm. You lift and pull at once, tipping them over into Mount.
 
 ### [[Transitions/Escape Body Lock|Escape Body Lock]]
 
-Master the Escape Body Lock in BJJ. Complete guide to breaking locked grip control, creating space with hip movement, and recovering position from body lock.
+Escape Body Lock fights a rear clasp while you are standing: widen your base, pull on the weak side of their grip and switch your hips to break free.
 
 ### [[Transitions/Escape Chill Dog|Escape Chill Dog]]
 
@@ -7115,63 +7115,63 @@ The top player escapes Dead Orchard by protecting both captured arms, opening th
 
 ### [[Transitions/Escape Double Jump|Escape Double Jump]]
 
-Master Escape Double Jump in BJJ. Safely retreat from a failed double jump entry to half guard with systematic leg extraction and frame recovery techniques.
+Escape Double Jump backs out of a stalled entry. You frame first, pull your inside leg out, set a knee shield and settle back into a half guard.
 
 ### [[Transitions/Escape Kesa Gatame|Escape Kesa Gatame]]
 
-Master the Escape from Kesa Gatame in BJJ. Complete guide to bridge-and-turn mechanics, frame creation, and guard recovery from kesa gatame.
+Escaping Kesa Gatame means bridging up at an angle and turning, not shrimping sideways. Frame on their head, hook their near leg and grab their far arm first.
 
 ### [[Transitions/Escape Kuzure Kesa Gatame|Escape Kuzure Kesa Gatame]]
 
-Learn the frame-and-hip escape from Kuzure Kesa Gatame in BJJ. Systematic guide to creating space, freeing the trapped arm, and recovering guard position.
+Escape Kuzure Kesa Gatame keeps a forearm frame on their near hip and your near elbow tight while you shrimp again and again until your knee fits between you.
 
 ### [[Transitions/Escape Leg Hook|Escape Leg Hook]]
 
-Master the Escape Leg Hook in BJJ. Systematic hip escape and frame techniques to free your trapped leg from hook control and recover standard half guard position.
+Escape Leg Hook frees your leg when a passer has hooked it. Frame on their neck, read how it is wrapped, then shrimp in small steps back to Half Guard.
 
 ### [[Transitions/Escape Matrix Position|Escape Matrix Position]]
 
-Master escaping the Matrix position in BJJ. Technical guide to recovering from stalled rotations, transitioning safely to turtle, and preventing back takes.
+The Escape Matrix Position is your way out when the back take roll gets blocked: tuck your chin, drop your hips, post your hands and turtle up.
 
 ### [[Transitions/Escape Reverse Half Guard|Escape Reverse Half Guard]]
 
-Master the Escape from Reverse Half Guard in BJJ. Learn hip rotation recovery, frame establishment, and guard retention to recover standard half guard.
+Escape Reverse Half Guard turns you back toward your opponent. Frame on their hip, rotate hard while holding their trapped leg, then face their chest.
 
 ### [[Transitions/Escape Reverse Mount|Escape Reverse Mount]]
 
-Learn to escape Reverse Mount in BJJ. Complete guide covering hip escape mechanics, half guard recovery, and critical defensive strategies against back takes.
+Escape Reverse Mount starts by guarding your collar. You shrimp to build an angle, then bridge, turn your shoulders to face them and trap a leg.
 
 ### [[Transitions/Escape Seat Belt Control|Escape Seat Belt Control]]
 
-Learn to escape seat belt back control in BJJ. Systematic grip breaking, hip movement, and turtle recovery techniques for escaping this dominant position.
+The Escape Seat Belt Control grips the arm over your shoulder with both hands, pulls it across you, then shrimps and turns you face down toward Turtle.
 
 ### [[Transitions/Escape Shoulder of Justice|Escape Shoulder of Justice]]
 
-Master the Escape from Shoulder of Justice in BJJ. Complete guide to relieving jaw pressure, creating frames, and recovering half guard position.
+The Escape Shoulder of Justice keeps a small forearm frame near your chest and waits for their weight to shift before shrimping out to Half Guard.
 
 ### [[Transitions/Escape Technical Mount to Half Guard|Escape Technical Mount to Half Guard]]
 
-Master the Escape from Technical Mount to Half Guard in BJJ. Complete guide covering hip escape timing, arm protection, and guard recovery from this dominant pin.
+The Escape Technical Mount to Half Guard tucks the arm nearest their stepped leg, bridges as their weight moves and shrimps your knee into the gap.
 
 ### [[Transitions/Escape Twister Side Control|Escape Twister Side Control]]
 
-Master the escape from twister side control in BJJ. Complete guide covering frame creation, leg extraction, and systematic escape mechanics for bottom players.
+Escape Twister Side Control deals with your spine first: grab your own knee or thigh to stop the twist, then frame and start to free the trapped leg.
 
 ### [[Transitions/Escape Ushiro Kesa Gatame|Escape Ushiro Kesa Gatame]]
 
-Master the hip escape from Ushiro Kesa Gatame in BJJ. Systematic guide covering frame establishment, shrimping mechanics, and half guard recovery.
+The Escape Ushiro Kesa Gatame frames with your far arm, turns you onto your far hip and chains shrimps until your near knee slides between your bodies.
 
 ### [[Transitions/Escape Vaporizer|Escape Vaporizer]]
 
-Master the Escape Vaporizer in BJJ. Strategic lockdown disengagement guide covering release mechanics, frame establishment, and safe open guard recovery.
+Escape Vaporizer gives up a stalled lockdown on purpose. From bottom, put a foot on their hip, uncross your legs and rebuild an Open Guard to attack again.
 
 ### [[Transitions/Escape Z-Lock Half Guard|Escape Z-Lock Half Guard]]
 
-Master the Escape Z-Lock Half Guard in BJJ. Learn systematic methods to disengage the Z-Lock leg configuration and recover standard Half Guard Bottom position.
+Escape Z-Lock Half Guard is a reset for a stalling position: frame, unhook your butterfly leg, shrimp, release the lockdown and chase the underhook.
 
 ### [[Transitions/Escape from Crab Ride|Escape from Crab Ride]]
 
-Master the Escape from Crab Ride in BJJ. Learn systematic techniques to strip hooks, recover guard, and prevent back takes from this critical defensive position.
+The Escape from Crab Ride works from turtle: drive your hips away from their hook, peel it off with your hand and stop the second one from going in.
 
 ### [[Transitions/Escape from Cross Body Ride|Escape from Cross Body Ride]]
 
@@ -7183,39 +7183,39 @@ Leaving Dead Orchard from bottom releases the high both-arm leg triangle and res
 
 ### [[Transitions/Escape from Rodeo Ride|Escape from Rodeo Ride]]
 
-Master the Escape from Rodeo Ride in BJJ. Complete guide covering grip disruption, weight shift exploitation, and systematic transition to side control top.
+The Escape from Rodeo Ride fights their grip on your near arm, knocks out their posted base and rotates you under them until you come out on top.
 
 ### [[Transitions/Escape from Russian Cowboy|Escape from Russian Cowboy]]
 
-Master escaping Russian Cowboy in BJJ. Complete guide covering frame creation, hook removal, guard recovery, and reversal techniques from back control.
+Escape from Russian Cowboy protects the neck first, then peels the seatbelt grip, clears the single hook and turns in, to come out on top in Side Control.
 
 ### [[Transitions/Escape from Truck|Escape from Truck]]
 
-Master the Escape from Truck position in BJJ. Complete guide covering boot clearing, leg extraction, granby roll mechanics, and scramble recovery techniques.
+The Escape from Truck protects your neck, pushes their boot foot off your hip, then pulls your trapped leg free so you can roll out with a Granby.
 
 ### [[Transitions/Escape from Vaporizer|Escape from Vaporizer]]
 
-Master escaping the Vaporizer in BJJ. Complete guide to clearing lockdown control, neutralizing whip-up pressure, and recovering dominant top position.
+The Escape from Vaporizer is for the top player: sprawl your free leg, whizzer their underhook and circle your trapped knee out of the lockdown.
 
 ### [[Transitions/Estima Lock Counter Roll|Estima Lock Counter Roll]]
 
-Master the Estima Lock Counter Roll in BJJ. Complete guide to escaping the Estima Lock through rolling mechanics, timing, and position reversal techniques.
+The Estima Lock Counter Roll has you post your free foot and roll toward the trapped one, easing the ankle twist and coming up in their half guard.
 
 ### [[Transitions/Estima Lock to Ashi Garami|Estima Lock to Ashi Garami]]
 
-Master Estima Lock to Ashi Garami transition in BJJ. Step-by-step guide from footlock control to leg entanglement with chain attack strategy.
+Estima Lock to Ashi Garami is for a footlock they are defending. You thread your legs around theirs and only then let go of your figure four.
 
 ### [[Transitions/Estima Lock to Saddle|Estima Lock to Saddle]]
 
-Learn Estima Lock to Saddle in BJJ. Backstep from footlock control to Inside Sankaku leg entanglement for heel hooks, kneebars, and calf slicers.
+Estima Lock to Saddle backsteps around their trapped leg. Your inside leg slips between theirs, your outside leg locks over it and you take the heel.
 
 ### [[Transitions/Explosive Bridge to Guard Recovery|Explosive Bridge to Guard Recovery]]
 
-Master the Explosive Bridge to Guard Recovery from North-South bottom. Learn the bridging mechanics, timing windows, and frames to recompose closed or half guard.
+The Explosive Bridge to Guard Recovery waits for their weight to shift in North-South, then drives your hips up at an angle and brings your legs in.
 
 ### [[Transitions/Explosive Bridge to Turtle|Explosive Bridge to Turtle]]
 
-Master the Explosive Bridge to Turtle escape from Mounted Crucifix in BJJ. Emergency escape with bridge mechanics, arm extraction, and turtle recovery sequence.
+The Explosive Bridge to Turtle is an emergency exit from Mounted Crucifix: bridge toward your trapped arm, rip it loose and turn onto your knees.
 
 ### [[Transitions/Explosive Forward Roll|Explosive Forward Roll]]
 
@@ -7223,7 +7223,7 @@ The Explosive Forward Roll escapes Standing Back Control. Hold the wrist, bend t
 
 ### [[Transitions/Extract leg and establish Single Leg X|Extract leg and establish Single Leg X]]
 
-Learn leg extraction from Leg Knot to Single Leg X-Guard in BJJ. Escape entanglement and establish offensive guard control with systematic technique.
+When you Extract leg and establish Single Leg X, you relax the caught leg, slide it out of Leg Knot and hook their leg with your inside foot at once.
 
 ### [[Transitions/Extract legs and stand up|Extract legs and stand up]]
 
@@ -7231,47 +7231,47 @@ Extract legs and stand up leaves 50-50 Guard on your feet. Keep your heel hidden
 
 ### [[Transitions/Fallback to Inside Ashi-Garami|Fallback to Inside Ashi-Garami]]
 
-Learn the Fallback to Inside Ashi-Garami from Saddle. Master this strategic positional retreat to preserve leg control when saddle is compromised in BJJ.
+The Fallback to Inside Ashi-Garami gives up a failing Saddle on purpose. Grip their ankle or heel first, then move your legs without losing contact.
 
 ### [[Transitions/Far Side Armbar from KOB|Far Side Armbar from KOB]]
 
-Master the far side armbar from knee on belly in BJJ. Complete guide covering setup, execution, counters, and defense for this dynamic submission attack.
+The Far Side Armbar from KOB starts when their far arm pushes against your knee. Take that wrist, swing your leg over their head and sit back.
 
 ### [[Transitions/Feet on Hips Sickle Sweep|Feet on Hips Sickle Sweep]]
 
-Master the Feet on Hips Sickle Sweep in BJJ. Step-by-step guide to setup, execution, timing, and counters for this essential open guard sweep technique.
+The Feet on Hips Sickle Sweep pushes one hip with your foot while your other leg reaps behind their far ankle, felling them sideways for Side Control.
 
 ### [[Transitions/Feet on Hips Tripod Sweep|Feet on Hips Tripod Sweep]]
 
-Master the Feet on Hips Tripod Sweep in BJJ. Learn setup, execution, timing, and counter strategies for this foundational high-percentage open guard sweep.
+The Feet on Hips Tripod Sweep pushes their hip with one foot, hooks the near ankle with the other and pulls the far ankle so they fall backward.
 
 ### [[Transitions/Feet on Hips to De La Riva|Feet on Hips to De La Riva]]
 
-Master the feet on hips to De La Riva guard transition in BJJ. Complete guide covering DLR hook threading, grip transfers, and optimal timing for guard changes.
+Feet on Hips to De La Riva takes one foot off their hip and circles it behind their lead knee, then grips the ankle or pants to hold the new angle.
 
 ### [[Transitions/Fight to Inside Ashi from Saddle|Fight to Inside Ashi from Saddle]]
 
-Master the fight from Saddle bottom to Inside Ashi-Garami. Systematic leg pummeling, hip clearing, and entanglement degradation for safer positioning in BJJ.
+Fight to Inside Ashi from Saddle hides your heel, frames with your free leg and strips their grips before you work your knee out of the figure four.
 
 ### [[Transitions/Fireman's Carry|Fireman's Carry]]
 
-Master the Fireman's Carry takedown in BJJ. Complete guide covering setup from clinch, explosive lifting mechanics, and landing in side control.
+The Fireman's Carry traps one of their arms, drops you under their hips and loads them across your shoulders before you roll them down to the mat.
 
 ### [[Transitions/Float Passing|Float Passing]]
 
-Master Float Passing in BJJ. Dynamic guard passing using movement, timing, and minimal pressure to bypass defensive frames and leg configurations.
+Float Passing keeps you light on your feet, circling and steering their legs by your grips until a gap opens and you dive in to settle on top.
 
 ### [[Transitions/Flower Sweep|Flower Sweep]]
 
-Learn the Flower Sweep in BJJ. Master this fundamental closed guard sweep with step-by-step execution from guard to mount. Complete attacker and defender guide.
+The Flower Sweep grips a sleeve in Closed Guard, angles your hips and lifts with a hooking leg, swinging them over diagonally as you roll up into Mount.
 
 ### [[Transitions/Follow to Back Control|Follow to Back Control]]
 
-Master Follow to Back Control from Ushiro Ashi-Garami. Learn timing, hip positioning, and hook insertion for this critical leg-to-back transition.
+Follow to Back Control lets the heel go when they invert and turn away from Ushiro Ashi-Garami. Your hips chase theirs and you lock a seat belt.
 
 ### [[Transitions/Foot Grab Sweep|Foot Grab Sweep]]
 
-Master the Foot Grab Sweep from seated guard. Step-by-step execution covering grip control, off-balancing mechanics, and follow-through to top position.
+The Foot Grab Sweep catches one of their feet from your open guard while you pull their posture down, taking away a base point so they topple over.
 
 ### [[Transitions/Forward Drive Sweep from Dogfight|Forward Drive Sweep from Dogfight]]
 
@@ -7279,27 +7279,27 @@ The Forward Drive Sweep from Dogfight needs a deep underhook and the head tight 
 
 ### [[Transitions/Forward Roll|Forward Roll]]
 
-Master the Forward Roll escape from Turtle in BJJ. Complete guide to rolling mechanics, guard recovery, and defensive repositioning with attacker and defender perspectives.
+The Forward Roll gets you out of Turtle: tuck your chin, push off both feet and roll diagonally over one shoulder to come up sitting in guard.
 
 ### [[Transitions/Forward Roll from Saddle|Forward Roll from Saddle]]
 
-Learn the forward roll escape from saddle in BJJ. Complete guide covering inversion mechanics, timing windows, leg extraction, and counter-defense strategies.
+The Forward Roll from Saddle spins your trapped leg out by rolling diagonally over that side's shoulder. Protect your heel right up to the launch.
 
 ### [[Transitions/Frame Escape from Darce|Frame Escape from Darce]]
 
-Master the Frame Escape from Darce in BJJ. Complete guide to framing techniques, space creation, and guard recovery when caught in Darce choke control.
+The Frame Escape from Darce works before the choke is tight: frame on their far hip, shrimp, turn toward them and draw your trapped arm out to Half Guard.
 
 ### [[Transitions/Frame Escape from High Mount|Frame Escape from High Mount]]
 
-Master the Frame Escape from High Mount in BJJ. Learn frame creation, hip movement, and timing to reduce positional severity and create escape opportunities.
+The Frame Escape from High Mount sets short forearm frames in their hip creases and walks them down from your armpits until your knees can block.
 
 ### [[Transitions/Frame Escape from Kuzure Kesa Gatame|Frame Escape from Kuzure Kesa Gatame]]
 
-Master the frame escape from Kuzure Kesa Gatame in BJJ. Learn systematic framing mechanics, hip escape timing, and guard recovery from modified scarf hold.
+The Frame Escape from Kuzure Kesa Gatame braces your free forearm on their hip, bridges, shrimps twice and slips in a knee to reach Half Guard.
 
 ### [[Transitions/Frame Escape from Shoulder of Justice|Frame Escape from Shoulder of Justice]]
 
-Master the Frame Escape from Shoulder of Justice in BJJ. Learn systematic framing, timing, and hip escape mechanics to recover guard under intense pressure.
+The Frame Escape from Shoulder of Justice puts one forearm on their hip and one on their chest, then shrimps out the moment their weight moves.
 
 ### [[Transitions/Frame and Distance Creation|Frame and Distance Creation]]
 
@@ -7307,11 +7307,11 @@ Frame and Distance Creation answers Straight Ankle Lock Control. Frame with bone
 
 ### [[Transitions/Frame and Escape Mounted Triangle|Frame and Escape Mounted Triangle]]
 
-Master the frame and escape from mounted triangle in BJJ. Essential defensive technique combining framing, bridging, and hip movement to recover half guard.
+You escape a Mounted Triangle by framing on their hip and thigh and shrimping toward your trapped arm, which opens the triangle so you can recover a guard.
 
 ### [[Transitions/Frame and Extract to Half Guard|Frame and Extract to Half Guard]]
 
-Learn Frame and Extract to Half Guard escape from Inside Sankaku in BJJ. Step-by-step defensive technique to recover Half Guard safely and protect against heel hooks.
+Frame and Extract to Half Guard pins your heel to your own hip, frames on their hip and knee, then draws your trapped leg out of Inside Sankaku.
 
 ### [[Transitions/Frame and Posture Escape from Buggy Choke|Frame and Posture Escape from Buggy Choke]]
 
@@ -7319,19 +7319,19 @@ The caught top player uses inside frames to open the Buggy loop, clears the head
 
 ### [[Transitions/Frame and Posture from Anaconda|Frame and Posture from Anaconda]]
 
-Master the Frame and Posture escape from Anaconda Control in BJJ. Learn defensive framing, posture recovery, and space creation to transition to Front Headlock safely.
+Frame and Posture from Anaconda wedges your free forearm into their shoulder to ease the squeeze, so you can raise your posture and slide your head out.
 
 ### [[Transitions/Frame and Shrimp from Knee on Belly|Frame and Shrimp from Knee on Belly]]
 
-Master the Frame and Shrimp escape from Knee on Belly in BJJ. Complete guide covering framing technique, hip escape mechanics, and half guard recovery.
+Frame and Shrimp from Knee on Belly braces on their knee and hip. You turn toward them, bridge and slide your hips away until your knee gets inside.
 
 ### [[Transitions/Frame and Shrimp from S Mount|Frame and Shrimp from S Mount]]
 
-Master the Frame and Shrimp escape from S Mount in BJJ. Essential hip escape technique to recover half guard using frames and systematic shrimping mechanics.
+Frame and Shrimp from S Mount first hides your threatened arm by gripping your own collar, then frames their hip and shrimps away from that side.
 
 ### [[Transitions/Frame and Shrimp to Guard|Frame and Shrimp to Guard]]
 
-Master Frame and Shrimp to Guard escape from Leg Drag Control in BJJ. Step-by-step guard recovery using framing and explosive hip escape mechanics.
+Frame and Shrimp to Guard escapes Leg Drag Control from the bottom. Frame their shoulder and hip, shrimp away and pull your trapped leg back into Open Guard.
 
 ### [[Transitions/Frame and Turn|Frame and Turn]]
 
@@ -7339,23 +7339,23 @@ Frame and Turn escapes Twister Control. Build the frames before you move, guard 
 
 ### [[Transitions/Frame from Shoulder of Justice|Frame from Shoulder of Justice]]
 
-Master framing from Shoulder of Justice in BJJ. Defensive guide to creating structural frames, relieving jaw pressure, and transitioning to side control bottom.
+Frame from Shoulder of Justice only takes away the jaw pressure: your forearm bone shifts the angle of their shoulder, so you end up in plain Side Control.
 
 ### [[Transitions/Frame from Side Control|Frame from Side Control]]
 
-Master the defensive frame from Side Control in BJJ. Complete guide to disrupting opponent's control, creating defensive space, and enabling escape sequences.
+Frame from Side Control puts your forearm on their hip and your other elbow at their shoulder before they settle, keeping room to breathe and move.
 
 ### [[Transitions/Frame from Twister Side Control|Frame from Twister Side Control]]
 
-Master the frame escape from twister side control. Complete guide to systematic framing, hip movement, and half guard recovery with step-by-step execution.
+Frame from Twister Side Control grips your own leg to stop the spine twist, frames on their shoulder and hip, then works the trapped leg loose.
 
 ### [[Transitions/Frame from Ushiro Kesa Gatame|Frame from Ushiro Kesa Gatame]]
 
-Master the frame escape from Ushiro Kesa Gatame in BJJ. Complete guide to defensive framing mechanics, hip escape timing, and guard recovery from reverse pin.
+Frame from Ushiro Kesa Gatame sets your far forearm on their near hip. A controlled bridge and repeated hip escapes add up until a knee fits between you.
 
 ### [[Transitions/Frame to Guard from Kesa Gatame|Frame to Guard from Kesa Gatame]]
 
-Master the frame to guard escape from Kesa Gatame in BJJ. Complete guide covering frame placement, hip escape mechanics, and guard recovery techniques.
+Frame to Guard from Kesa Gatame lays your far forearm across their jaw, frees the near arm and pushes out space to thread a knee shield inside.
 
 ### [[Transitions/Front Headlock to Anaconda|Front Headlock to Anaconda]]
 
@@ -7363,59 +7363,59 @@ From Front Headlock to Anaconda Control: drive the head down with your shoulder,
 
 ### [[Transitions/Front Headlock to Back|Front Headlock to Back]]
 
-Master Front Headlock to Back Take in BJJ. Complete guide covering circling mechanics, hook insertion, and seat belt establishment for dominant back control.
+Front Headlock to Back circles you toward your choking arm while you press their head down. You add one hook, then the other, and take a seat belt.
 
 ### [[Transitions/Front Headlock to Darce|Front Headlock to Darce]]
 
-Learn Front Headlock to Darce transition in BJJ. Step-by-step execution from Front Headlock to Darce Control with chain attacks and defense.
+Front Headlock to Darce threads your arm under their near arm and locks a figure four around head and arm, then you circle and drop to your hip.
 
 ### [[Transitions/Front Headlock to Guillotine|Front Headlock to Guillotine]]
 
-Master the Front Headlock to Guillotine transition in BJJ. Complete technical breakdown with step-by-step execution, timing cues, and finishing mechanics.
+Front Headlock to Guillotine waits for them to move, then slides your choking arm under the chin and clasps it with your other hand from below.
 
 ### [[Transitions/Ghost Escape from Side Control|Ghost Escape from Side Control]]
 
-Learn the Ghost Escape from Side Control in BJJ. Expert guide covering turning mechanics, knee threading, and direct guard recovery techniques for all levels.
+The Ghost Escape from Side Control turns your hips away with the crossface and threads your near knee during the turn, so you land in open guard.
 
 ### [[Transitions/Gift Wrap|Gift Wrap]]
 
-Master the Gift Wrap setup from Mount in BJJ. Complete guide to arm isolation technique trapping opponent's arm across their body for back takes and submissions.
+The Gift Wrap traps one of their arms from Mount. Take the wrist, pull the arm high across their chest and hold it there for back takes and armbars.
 
 ### [[Transitions/Gift Wrap Arm Recovery|Gift Wrap Arm Recovery]]
 
-Master Gift Wrap Arm Recovery in BJJ. Step-by-step escape from trapped arm position with coordinated hip and shoulder mechanics for systematic extraction.
+Gift Wrap Arm Recovery lets your trapped arm go loose, then shrimps and turns that shoulder down so the arm can slide out while you guard your neck.
 
 ### [[Transitions/Gift Wrap Control|Gift Wrap Control]]
 
-Master Gift Wrap Control in BJJ. Complete guide to arm trapping from Kuzure Kesa Gatame with attacker execution steps and defender escape strategies.
+Gift Wrap Control feeds their far arm across their own throat from Kuzure Kesa Gatame. You thread under that arm and grab your own bicep to lock it there.
 
 ### [[Transitions/Gift Wrap Maintenance|Gift Wrap Maintenance]]
 
-Master Gift Wrap Maintenance in BJJ. Learn arm trap retention, control cycling, and systematic methods to prevent escape from this dominant back position.
+Gift Wrap Maintenance keeps their trapped arm high across the chest while you press your hips in, check your hooks and follow each turn they make.
 
 ### [[Transitions/Gift Wrap Transition|Gift Wrap Transition]]
 
-Master Gift Wrap Transition from High Mount in BJJ. Arm isolation technique to Gift Wrap control with systematic setup and execution strategies.
+The Gift Wrap Transition picks an exposed arm from High Mount, threads your arm under their armpit and drags that wrist across to the other shoulder.
 
 ### [[Transitions/Gift Wrap from Back|Gift Wrap from Back]]
 
-Master the Gift Wrap from Back transition in BJJ. Learn arm threading technique, wrist isolation, and systematic control upgrade from back control position.
+Gift Wrap from Back lets go of the seat belt on one side, threads that arm under their armpit and pulls their captured wrist across their chest.
 
 ### [[Transitions/Gift Wrap to Back|Gift Wrap to Back]]
 
-Master Gift Wrap to Back in BJJ. Transition from S Mount to Back Control using arm control. Complete guide with setup, execution, and defense.
+Gift Wrap to Back pins their near arm across their own neck from S Mount. You walk around their head until they turn and you can set your hooks.
 
 ### [[Transitions/Gift Wrap to Technical Mount|Gift Wrap to Technical Mount]]
 
-Master Gift Wrap to Technical Mount transition in BJJ. Step-by-step guide covering rotation timing, knee clearance, and mount consolidation with arm trap.
+Gift Wrap to Technical Mount rides their turn toward you: drop the far hook, clear their hips and post that leg over, never freeing the trapped arm.
 
 ### [[Transitions/Gogoplata|Gogoplata]]
 
-Master the Gogoplata submission from Rubber Guard in BJJ. Shin-across-throat choke from Mission Control with setup, finishing mechanics, and chain attacks.
+The Gogoplata goes from Mission Control: let go of your shin, loop your foot over their shoulder and pull their head down onto the shin at the throat.
 
 ### [[Transitions/Gogoplata to Armbar|Gogoplata to Armbar]]
 
-Master the gogoplata to armbar chain in BJJ. Complete guide to transitioning from shin-across-throat control to armbar when opponents defend the choke.
+Gogoplata to Armbar is for when they posture and reach out. You catch the wrist, unhook your foot, turn your hips and swing that leg over their head.
 
 ### [[Transitions/Granby Roll to Guard|Granby Roll to Guard]]
 
@@ -7423,7 +7423,7 @@ The turtled player rolls across the shoulder and upper back, keeps weight off th
 
 ### [[Transitions/Grip Break|Grip Break]]
 
-Master grip breaking in BJJ with systematic hand fighting methods. Learn two-on-one control, directional force, and grip chains for guard play.
+A Grip Break puts both your hands on one of theirs and pushes toward the thumb side, then you take a grip of your own before they grab again.
 
 ### [[Transitions/Grip Break and Face|Grip Break and Face]]
 
@@ -7431,7 +7431,7 @@ Grip Break and Face gets you out of Standing Back Control. Both hands pull the c
 
 ### [[Transitions/Grip Fight Escape from Rear Triangle|Grip Fight Escape from Rear Triangle]]
 
-Master the grip fight escape from rear triangle in BJJ. Systematic hand fighting and arm extraction techniques to break free and recover to turtle position.
+The Grip Fight Escape from Rear Triangle uses your free hand on their ankle where it hooks under the knee, opens the lock and draws your arm out.
 
 ### [[Transitions/Grip Strip from Buggy Choke|Grip Strip from Buggy Choke]]
 
@@ -7439,7 +7439,7 @@ Grip Strip from Buggy Choke opens the bottom player's arm-and-leg loop. Recover 
 
 ### [[Transitions/Guard Opening Sequence|Guard Opening Sequence]]
 
-Master guard opening in BJJ. Systematic approaches to opening closed guard using posture, grips, and leverage for high-percentage passing entries. Essential fundamental.
+The Guard Opening Sequence sets your posture, strips their grips and takes your own, then builds distance until their ankles unlock and you can pass.
 
 ### [[Transitions/Guard Pass from Chill Dog|Guard Pass from Chill Dog]]
 
@@ -7447,79 +7447,79 @@ Passing Chill Dog requires clearing the isolated arm and high-leg posture contro
 
 ### [[Transitions/Guard Pass from Diamond Guard|Guard Pass from Diamond Guard]]
 
-Master the Guard Pass from Diamond Guard in BJJ. Systematic techniques for breaking the overhook-head control frame and passing to dominant side control.
+Guard Pass from Diamond Guard goes in order: circle your head free, strip the overhook, then stand to open their legs and drive into Side Control.
 
 ### [[Transitions/Guard Pass from Leg Entanglement|Guard Pass from Leg Entanglement]]
 
-Master the Guard Pass from Leg Entanglement in BJJ. Complete guide to leg extraction, hook clearing, and systematic passing to side control from top leg lock positions.
+Guard Pass from Leg Entanglement leaves the leg locks behind. You anchor on their upper body, strip the worst hook first and drive your hips past.
 
 ### [[Transitions/Guard Pass from New York Control|Guard Pass from New York Control]]
 
-Master the guard pass from New York Control. Step-by-step system for escaping rubber guard overhook, extracting posture, and completing the pass to side control.
+Guard Pass from New York Control rotates your shoulder to pull the trapped arm free, then pushes their leg off your shoulder and closes chest to chest.
 
 ### [[Transitions/Guard Pass from Standing Guard|Guard Pass from Standing Guard]]
 
-Master the standing guard pass in BJJ. Complete guide to breaking grips, controlling legs, and completing passes with systematic technique and timing.
+Guard Pass from Standing Guard strips their grips, takes hold of both legs, picks a side and moves your feet fast to get around and settle on top.
 
 ### [[Transitions/Guard Pass from Williams Guard|Guard Pass from Williams Guard]]
 
-Master the guard pass from Williams Guard in BJJ. Complete guide to extracting trapped arm, neutralizing shoulder lock threats, and completing passes to side control.
+Guard Pass from Williams Guard circles your trapped arm out of their shoulder lock first, then stacks or presses past their legs into Side Control.
 
 ### [[Transitions/Guard Pull|Guard Pull]]
 
-Master the Guard Pull transition in BJJ. Complete guide from standing to seated guard with grip control, timing, and position-specific entries.
+The Guard Pull trades top position for your own guard: you take grips while standing, sit down under control and draw them in with your legs ready.
 
 ### [[Transitions/Guard Pull from Clinch|Guard Pull from Clinch]]
 
-Master the guard pull from clinch in BJJ. Complete guide covering grip setup, hip mechanics, timing cues, and establishing closed guard from clinch exchanges.
+With the Guard Pull from Clinch, you grip collar and sleeve, step outside their lead foot, sit to your hip and close both legs around them at once.
 
 ### [[Transitions/Guard Recovery from Combat Base|Guard Recovery from Combat Base]]
 
-Master guard recovery from combat base in BJJ. Step-by-step guide to reestablishing closed guard using frames, hip escapes, and leg reattachment.
+Guard Recovery from Combat Base frames on their collarbone, shrimps to open an angle, slips a shin inside and swings the far leg around their back.
 
 ### [[Transitions/Guard Recovery from Double Sleeve Guard|Guard Recovery from Double Sleeve Guard]]
 
-Master guard recovery from Double Sleeve Guard in BJJ. Step-by-step guide covering grip transitions, leg retraction, and closed guard reestablishment.
+Guard Recovery from Double Sleeve Guard is for stripped grips: pull your near leg back, use any sleeve still held and lock your ankles behind them.
 
 ### [[Transitions/Guard Recovery from Double Unders|Guard Recovery from Double Unders]]
 
-Master guard recovery from double unders in BJJ. Learn frame creation, hip escape mechanics, and guard retention techniques to escape crushing pressure passes.
+Guard Recovery from Double Unders answers a stack with both legs trapped. Frame, shrimp to one side, push their arm off one leg, then pull the other out.
 
 ### [[Transitions/Guard Recovery from Guillotine Control|Guard Recovery from Guillotine Control]]
 
-Master guard recovery from guillotine control in BJJ. Step-by-step guide to reestablishing open guard with frames and hip movement after a failed guillotine.
+Guard Recovery from Guillotine Control gives up a failing choke. You set your legs as a barrier first, then let go, frame with your hands and shrimp out.
 
 ### [[Transitions/Guard Recovery from Hindulotine|Guard Recovery from Hindulotine]]
 
-Master guard recovery from Hindulotine in BJJ. Guide to hip realignment, grip conversion, and open guard reestablishment after a failed choke.
+Guard Recovery from Hindulotine turns a stalled choke into an overhook or collar grip while you square your angled hips and bring your legs back in.
 
 ### [[Transitions/Guard Recovery from Inside Ashi-Garami|Guard Recovery from Inside Ashi-Garami]]
 
-Master guard recovery from Inside Ashi-Garami. Complete guide covering leg disengagement timing, hip rotation mechanics, and guard recomposition.
+Guard Recovery from Inside Ashi-Garami drops a defended leg lock: you unhook one leg at a time, face their torso and put your legs back in the way.
 
 ### [[Transitions/Guard Recovery from Jailbreak|Guard Recovery from Jailbreak]]
 
-Master guard recovery from the Jailbreak position in BJJ. Complete guide to post-inversion framing, hip escape mechanics, and open guard recomposition techniques.
+Guard Recovery from Jailbreak is for a stalled roll. Check where your hips point, frame on their upper body, square up and bring your near knee in.
 
 ### [[Transitions/Guard Recovery from Leg Entanglement|Guard Recovery from Leg Entanglement]]
 
-Master guard recovery from leg entanglement in BJJ. Complete guide to extracting legs, reguarding techniques, and defending against leg lock advancement.
+Guard Recovery from Leg Entanglement starts by stripping their grip on your heel. Frame, push off the inside hook, clear the knee line and pull your leg out.
 
 ### [[Transitions/Guard Recovery from Reverse Half Guard|Guard Recovery from Reverse Half Guard]]
 
-Master guard recovery from Reverse Half Guard in BJJ. Complete guide covering hip rotation, back protection, and knee shield recomposition techniques.
+Guard Recovery from Reverse Half Guard keeps your leg hook while you bridge and turn to face them, put your head under their chin and win an underhook.
 
 ### [[Transitions/Guard Recovery from Spider Guard|Guard Recovery from Spider Guard]]
 
-Master guard recovery from Spider Guard to closed guard in BJJ. Step-by-step guide covering grip transitions, leg retraction timing, and guard closure technique.
+Guard Recovery from Spider Guard grabs a collar or cross grip before your feet leave their biceps, then pulls them in and locks your ankles low.
 
 ### [[Transitions/Guard Recovery from Squid Guard|Guard Recovery from Squid Guard]]
 
-Master guard recovery from Squid Guard in BJJ. Complete guide covering lapel release timing, leg repositioning, and closed guard reestablishment techniques.
+Guard Recovery from Squid Guard lets go of a failing lapel, pulls the threaded leg out and closes both legs around them, then breaks their posture.
 
 ### [[Transitions/Guard Recovery from Triangle Control|Guard Recovery from Triangle Control]]
 
-Master guard recovery from triangle control in BJJ. Step-by-step guide to escaping triangle choke and recovering to closed guard with systematic arm extraction.
+Guard Recovery from Triangle Control pushes your trapped arm past their middle, so you can drive into them, slip your head out and reset on top.
 
 ### [[Transitions/Guard Recovery from Zombie|Guard Recovery from Zombie]]
 
@@ -7527,23 +7527,23 @@ Guard recovery after a blocked Zombie pummel restores inside frames and a comfor
 
 ### [[Transitions/Guillotine Counter|Guillotine Counter]]
 
-Master the Guillotine Counter in BJJ. Systematic defense turning a dangerous choke into dominant Side Control through posture, pressure, and circular escape.
+The Guillotine Counter tucks your chin, controls the choking arm and drives into them while you circle away, pull your head out and take Side Control.
 
 ### [[Transitions/Guillotine Defense|Guillotine Defense]]
 
-Master Guillotine Defense in BJJ. Systematic escape from guillotine choke covering fulcrum control, hip distance, and head extraction to side control.
+Guillotine Defense tucks your chin, hooks a hand on the choking wrist and steps your legs back from their hips, then circles until your head comes free.
 
 ### [[Transitions/Guillotine Escape to Von Flue|Guillotine Escape to Von Flue]]
 
-Master the Guillotine Escape to Von Flue choke in BJJ. Complete guide to countering bottom guillotine attempts with shoulder pressure from side control.
+The Guillotine Escape to Von Flue turns their own grip on them: pass their guard while they hold on, then drive your shoulder into the side of their neck.
 
 ### [[Transitions/Guillotine Escape via Posture|Guillotine Escape via Posture]]
 
-Learn the Guillotine Escape via Posture in BJJ. Master posture mechanics, grip breaking, and head extraction to escape guillotine chokes from bottom guard.
+The Guillotine Escape via Posture tucks your chin, holds the choking wrist and walks your knees past their hips so you can straighten up and slip out.
 
 ### [[Transitions/Guillotine Setup|Guillotine Setup]]
 
-Learn Guillotine Setup in BJJ. Step-by-step execution from Front Headlock to Guillotine Control with grip mechanics, angle creation, and finishing paths.
+The Guillotine Setup starts in Front Headlock: your arm goes far under their chin, your other hand joins it and you turn off to the side, elbow tight.
 
 ### [[Transitions/Guillotine from Turtle|Guillotine from Turtle]]
 
@@ -7551,27 +7551,27 @@ The Guillotine from Turtle starts with a front headlock on top of Turtle. Set th
 
 ### [[Transitions/Half Butterfly Sweep|Half Butterfly Sweep]]
 
-Master the Half Butterfly Sweep in BJJ. Step-by-step guide to this sweep combining butterfly hook elevation with half guard control for side control top.
+The Half Butterfly Sweep loads their weight with your underhook, lifts their free thigh with your hook and keeps the trapped leg, toppling them over.
 
 ### [[Transitions/Half Butterfly to Dogfight|Half Butterfly to Dogfight]]
 
-Master the Half Butterfly to Dogfight transition. Learn underhook mechanics, butterfly hook elevation, and timing to rise from half guard to dynamic dogfight.
+Half Butterfly to Dogfight rises from the bottom. Dig a deep underhook, load the butterfly hook, turn onto your side and lift up to your inside knee.
 
 ### [[Transitions/Half Guard Pass|Half Guard Pass]]
 
-Master the Half Guard Pass in BJJ. Systematic approach to passing from Half Guard Top to Side Control with pressure, underhook control, and leg extraction.
+The Half Guard Pass takes you from Half Guard to Side Control. Win the upper body and the underhook first, then work your trapped leg free of their legs.
 
 ### [[Transitions/Half Guard Recovery|Half Guard Recovery]]
 
-Master Half Guard Recovery from leg drag bottom. Step-by-step defense to recover knee shield position with precise timing and frame mechanics.
+Half Guard Recovery rebuilds your guard from under Leg Drag Control. Frame, wait for their passing motion, shrimp toward them and insert a knee shield.
 
 ### [[Transitions/Half Guard Whizzer Counter|Half Guard Whizzer Counter]]
 
-Master the Half Guard Whizzer Counter in BJJ. Kill the bottom player's underhook with an overhook (whizzer) from half guard top to establish overhook control, flatten, and pass.
+The Half Guard Whizzer Counter answers their underhook from the top. Wrap your arm over theirs, clamp the armpit, flatten them and settle in the overhook.
 
 ### [[Transitions/Half Guard to Back Take|Half Guard to Back Take]]
 
-Master the Half Guard to Back Take in BJJ. Complete guide to underhook mechanics, angle creation, and hook insertion for this high-percentage back take.
+Half Guard to Back Take starts under your partner. Use a deep far underhook to angle out, block their hip, free your inside leg and climb onto their back.
 
 ### [[Transitions/Half Guard to Demi Guard|Half Guard to Demi Guard]]
 
@@ -7579,11 +7579,11 @@ Half Guard to Demi Guard in gi BJJ: learn the starting controls, movement sequen
 
 ### [[Transitions/Half Guard to Double Jump|Half Guard to Double Jump]]
 
-Master the Transition to Double Jump from Half Guard Top. Establish bilateral leg hooks for back control entries using explosive timing and systematic weight transfer.
+Half Guard to Double Jump catches a bottom player turning to turtle. Free your trapped leg, follow chest to back and put both hooks inside their thighs.
 
 ### [[Transitions/Half Guard to Flattened Half Guard|Half Guard to Flattened Half Guard]]
 
-Learn how to flatten your opponent from half guard top in BJJ. Master crossface pressure, frame destruction, and weight distribution to neutralize bottom defense.
+With Half Guard to Flattened Half Guard you crossface, deny their underhook and walk your hips forward until the knee shield folds and your chest is down.
 
 ### [[Transitions/Half Guard to Jailbreak|Half Guard to Jailbreak]]
 
@@ -7591,15 +7591,15 @@ Enter the 10th Planet Jailbreak from bottom half guard. Secure the underhook, tu
 
 ### [[Transitions/Half Guard to K-Guard|Half Guard to K-Guard]]
 
-Master the Transition to K-Guard from Half Guard Bottom in BJJ. Complete guide with inverted hook entry mechanics, counters, and defensive strategies.
+Half Guard to K-Guard swaps your inside hook for an inverted one across their trapped leg and adds a butterfly hook at the hip, all behind active frames.
 
 ### [[Transitions/Half Guard to Kimura Trap|Half Guard to Kimura Trap]]
 
-Learn Half Guard to Kimura Trap in BJJ. Thread the inside arm, lock the figure-four grip, and enter the Kimura Trap control system from half guard bottom.
+Half Guard to Kimura Trap waits for their arm to commit. Stay on your side, thread your inside arm under their tricep and grip your own wrist to trap it.
 
 ### [[Transitions/Half Guard to Leg Hook|Half Guard to Leg Hook]]
 
-Master the Transition to Leg Hook from Half Guard Top in BJJ. Learn systematic leg hooking mechanics to advance your passing position and control opponent's base.
+Half Guard to Leg Hook works from the top. Pin their upper body, post your free leg and thread the trapped one as a hook that wedges their knees apart.
 
 ### [[Transitions/Half Guard to Leg Weave|Half Guard to Leg Weave]]
 
@@ -7607,51 +7607,51 @@ Entering Leg Weave from half guard threads an arm through the leg gap to control
 
 ### [[Transitions/Half Guard to Old School|Half Guard to Old School]]
 
-Master the Transition to Old School from half guard bottom. Learn lockdown setup, underhook establishment, and head control for this essential 10th Planet sweep position.
+Half Guard to Old School starts from the bottom with the lockdown. Pump it to disrupt their base, turn to your side, dig a deep underhook and control the head.
 
 ### [[Transitions/Half Guard to Pocket Half Guard|Half Guard to Pocket Half Guard]]
 
-Master the Transition to Pocket Half Guard from Half Guard Top. Establish deep underhook control and flattening pressure to create dominant passing position in BJJ.
+In Half Guard to Pocket Half Guard you clear a lane, swim your arm under their far armpit, crossface and drive your hips down to close the pocket.
 
 ### [[Transitions/Half Guard to Quarter Guard|Half Guard to Quarter Guard]]
 
-Master the Transition to Quarter Guard from Half Guard Top. Learn systematic leg extraction, pressure application, and passing progression to advance position.
+Half Guard to Quarter Guard inches your trapped leg past their hips. Crossface, push down the knee shield and use the trapped knee as a wedge against them.
 
 ### [[Transitions/Half Guard to Triangle Escape Position|Half Guard to Triangle Escape Position]]
 
-Learn how to recognize and transition into triangle escape position from half guard top in BJJ. Covers posture recovery, defensive frames, and escape mechanics.
+Half Guard to Triangle Escape Position is for a top player caught in a triangle. Pin the trapped elbow to your ribs, post the other hand and drive upright.
 
 ### [[Transitions/Half Guard to X-Guard|Half Guard to X-Guard]]
 
-Master the Half Guard to X-Guard transition in BJJ. Comprehensive guide covering entry mechanics, timing, sweep opportunities, and defensive counters.
+Half Guard to X-Guard begins underneath. Hook behind their near knee, hold the trapped ankle, lay your outside leg across their hip, then open your half guard.
 
 ### [[Transitions/Hand Control to Extract|Hand Control to Extract]]
 
-Master hand control extraction from gogoplata in BJJ. Systematic grip fighting and head extraction technique for escaping shin-across-throat control.
+Hand Control to Extract escapes the gogoplata from the top. Strip the hands holding their own foot behind your head, then shift your hips and pull free.
 
 ### [[Transitions/Hand Fight from Seat Belt Control|Hand Fight from Seat Belt Control]]
 
-Master hand fighting defense from seat belt back control in BJJ. Systematic grip-breaking techniques to neutralize choke threats and create escape paths.
+Hand Fight from Seat Belt Control works on their over-shoulder arm first. Peel it with both hands, trap it, then attack the arm underneath and separate.
 
 ### [[Transitions/Hand Fight to Turtle from Back|Hand Fight to Turtle from Back]]
 
-Master hand fighting to escape back control and reach turtle position in BJJ. Systematic guide to grip stripping, hip movement, and defensive transitions.
+Hand Fight to Turtle from Back starts with your chin down. Strip and pin the choking arm, clear the bottom hook and rotate until you are on your knees.
 
 ### [[Transitions/Hand Fighting from Back|Hand Fighting from Back]]
 
-Master hand fighting defense from back control in BJJ. Two-on-one grip breaking, chin protection, and systematic choke prevention techniques.
+Hand Fighting from Back protects you when they have your back. Tuck your chin, take the choking arm in both hands, drag it across and hip escape.
 
 ### [[Transitions/Harai Goshi|Harai Goshi]]
 
-Learn Harai Goshi in BJJ. Step-by-step judo throw execution from standing position to dominant ground control. Success rates and defensive strategies.
+Harai Goshi loads your partner onto your hip and sweeps away their weight bearing leg. Break their balance first, then follow them down to Side Control.
 
 ### [[Transitions/Harness Escape to Half Guard|Harness Escape to Half Guard]]
 
-Master the Harness Escape to Half Guard in BJJ. Complete guide to escaping back control through systematic grip fighting, hip movement, and half guard recovery.
+The Harness Escape to Half Guard holds the choking arm, clears the bottom hook and hip escapes toward the underhook side to catch their leg as you turn.
 
 ### [[Transitions/Harness to Body Lock|Harness to Body Lock]]
 
-Master the Harness to Body Lock transition in BJJ. Learn grip switching mechanics, hip positioning, and control transfer for standing back control advancement.
+Harness to Body Lock is for when they stand to shed your hooks. Stay chest to back, rise with them and slide your locked hands down around the waist.
 
 ### [[Transitions/Head Extraction to Posture|Head Extraction to Posture]]
 
@@ -7663,35 +7663,35 @@ The Headquarters Pass goes from Headquarters Position to Side Control. The cross
 
 ### [[Transitions/Heel Drag Escape|Heel Drag Escape]]
 
-Master the Heel Drag Escape from mount in BJJ. Learn precise heel hooking mechanics, optimal timing windows, and systematic half guard recovery chains.
+The Heel Drag Escape gets you out from under Mount. Bump your hips, swing your heel over their planted foot and drag it across to catch Half Guard.
 
 ### [[Transitions/Heel Grab Sweep|Heel Grab Sweep]]
 
-Master the Heel Grab Sweep from Single Leg X Guard. Complete technical breakdown covering setup, timing, execution, and defensive strategies.
+With the Heel Grab Sweep you cup their heel in both hands from Single Leg X-Guard, extend your legs, pull the heel and follow them down to come on top.
 
 ### [[Transitions/Heel Hook Defense Escape|Heel Hook Defense Escape]]
 
-Master the heel hook defense escape from Honey Hole in BJJ. Complete guide covering grip fighting, rotational escape mechanics, and survival protocols.
+The Heel Hook Defense Escape hides your heel first. Fight their grip, post your free foot on their hip and roll with the direction of the twist to get out.
 
 ### [[Transitions/Heel Strip from Ashi Garami|Heel Strip from Ashi Garami]]
 
-Master the heel strip escape from Ashi Garami in BJJ. Step-by-step guide to stripping heel hooks, freeing your leg, and recovering to open guard safely.
+Heel Strip from Ashi Garami takes on the hand holding your heel. Get two hands on that wrist, peel it below the ankle line and straighten your leg out.
 
 ### [[Transitions/High Crotch|High Crotch]]
 
-Master the High Crotch takedown in BJJ. Complete guide to penetration step mechanics, finishing variations, and defensive counters from standing.
+High Crotch attacks one leg. Step in deep, drive your shoulder into the hip crease, wrap the leg with both arms and push them backward to finish on top.
 
 ### [[Transitions/High Guard to Rubber Guard|High Guard to Rubber Guard]]
 
-Master the High Guard to Rubber Guard transition in BJJ. Complete guide to entering Mission Control from closed guard with execution steps and defense.
+High Guard to Rubber Guard breaks their posture, walks your closed guard up their back and, with an overhook set, threads your leg to reach Mission Control.
 
 ### [[Transitions/High Mount Transition|High Mount Transition]]
 
-Master the High Mount Transition from Gogoplata Control. Learn to convert gogoplata defense into dominant high mount with systematic execution and timing.
+The High Mount Transition leaves Gogoplata Control when they drive forward. Free your foot from behind their head and swing that leg over into mount.
 
 ### [[Transitions/High Mount to S Mount|High Mount to S Mount]]
 
-Master the High Mount to S Mount transition in BJJ. Learn leg positioning, weight transfer, and arm isolation to set up high-percentage armbar attacks.
+High Mount to S Mount isolates one arm, loads your weight forward and swings your leg over their head until you sit perpendicular, hip into the shoulder.
 
 ### [[Transitions/Hindu Control Head and Leg Release|Hindu Control Head and Leg Release]]
 
@@ -7707,47 +7707,47 @@ This exploratory Hindu Control continuation retains New York while seeking deepe
 
 ### [[Transitions/Hip Bump Sweep|Hip Bump Sweep]]
 
-Master the Hip Bump Sweep from Closed Guard. Step-by-step execution, chain attacks to Kimura and Guillotine, and defensive counters for BJJ practitioners.
+In the Hip Bump Sweep you trap one of their arms from Closed Guard, sit up on your hand and drive your hip into their torso to tip them over into mount.
 
 ### [[Transitions/Hip Escape from Back Control|Hip Escape from Back Control]]
 
-Master the hip escape from back control in BJJ. Step-by-step guide to neck defense, grip stripping, hook removal, and systematic half guard recovery.
+Hip Escape from Back Control guards the neck, strips the seatbelt and slides your hips below their hooks before you turn toward the underhook side.
 
 ### [[Transitions/Hip Escape from Cross Body Ride|Hip Escape from Cross Body Ride]]
 
-Master Hip Escape from Cross Body Ride in BJJ. Essential escape technique using shrimp movement to recover turtle or half guard from perpendicular back pressure.
+Hip Escape from Cross Body Ride frames on their hip before anything moves. Shrimp away from the chest pressure and slide your near knee into the space.
 
 ### [[Transitions/Hip Escape from Crucifix|Hip Escape from Crucifix]]
 
-Master the hip escape from crucifix in BJJ. Complete guide to shrimping mechanics, arm extraction timing, and turtle recovery from bottom position.
+The Hip Escape from Crucifix shrimps in small steps away from the arm their legs trap. Guard your neck, work the arm out of the slack and turn onto your knees.
 
 ### [[Transitions/Hip Escape from Front Headlock|Hip Escape from Front Headlock]]
 
-Master the hip escape from front headlock in BJJ. Complete guide to guard recovery with timing, execution mechanics, common mistakes, and counter-strategies.
+For the Hip Escape from Front Headlock, tuck your chin, frame on their hip, bridge and shrimp sideways. Bring your knee inside and close your guard.
 
 ### [[Transitions/Hip Escape from Mounted Crucifix|Hip Escape from Mounted Crucifix]]
 
-Master the hip escape from mounted crucifix in BJJ. Complete guide to arm extraction, hip movement timing, and escape sequences from this dominant control.
+Hip Escape from Mounted Crucifix bridges toward your trapped arms, then shifts your hips as you come down, loosening their legs so the arms can slide out.
 
 ### [[Transitions/Hip Escape from Russian Cowboy|Hip Escape from Russian Cowboy]]
 
-Master the hip escape from Russian Cowboy in BJJ. Learn systematic escape mechanics, frame creation, and half guard recovery from single-hook back control.
+Hip Escape from Russian Cowboy attacks the lone hook. Hold the hooking ankle, turn your hips to their free leg side, shrimp out and trap a leg in Half Guard.
 
 ### [[Transitions/Hip Escape from Side Control|Hip Escape from Side Control]]
 
-Master the hip escape from consolidated side control. Learn shrimping mechanics, frame timing, and knee insertion to recover half guard under top pressure.
+Hip Escape from Side Control answers a settled pin. Frame with your far forearm, turn to your side, bridge, shrimp your hips out and slide in a knee shield.
 
 ### [[Transitions/Hip Escape from Truck|Hip Escape from Truck]]
 
-Master the hip escape from truck position in BJJ. Step-by-step escape mechanics to recover half guard while defending against twister and calf slicer.
+Hip Escape from Truck protects the neck, fights the boot with your free hand and frames on their upper body, then shrimps twice to draw the leg out.
 
 ### [[Transitions/Hip Escape to Guard|Hip Escape to Guard]]
 
-Master the Hip Escape to Guard escape from Gift Wrap Bottom in BJJ. Complete guide to shrimping mechanics, frame insertion, and arm extraction for guard recovery.
+Hip Escape to Guard is a way out of the Gift Wrap. Cover your neck, shrimp as their weight shifts, wedge your knee in and then free the trapped arm.
 
 ### [[Transitions/Hip Escape to Turtle|Hip Escape to Turtle]]
 
-Learn Hip Escape to Turtle from Body Triangle. Systematic escape using hip movement to clear the figure-four lock and reach turtle position safely.
+Hip Escape to Turtle gets you out of a Body Triangle. Turn toward the locked leg, shrimp, push the figure-four open and get to your knees before it resets.
 
 ### [[Transitions/Hip Rotation Defense|Hip Rotation Defense]]
 
@@ -7755,43 +7755,43 @@ Hip Rotation Defense answers Straight Ankle Lock Control. Bend the trapped knee,
 
 ### [[Transitions/Hip Rotation Escape from Electric Chair|Hip Rotation Escape from Electric Chair]]
 
-Master the hip rotation escape from Electric Chair in BJJ. Learn this critical bail-out technique for transitioning a stalled lockdown attack into turtle recovery.
+The Hip Rotation Escape from Electric Chair gives up a stalled attack. Post a hand, drop the lockdown and spin your hips on the underhook into turtle.
 
 ### [[Transitions/Hitchhiker Escape from Armbar|Hitchhiker Escape from Armbar]]
 
-Master the Hitchhiker Escape from Armbar in BJJ. Learn the rotational escape mechanics, thumb positioning, and body rotation to safely free your arm and recover guard.
+Hitchhiker Escape from Armbar turns your thumb toward your head. Hold their top leg, bridge and roll that way until your elbow slides free of the lock.
 
 ### [[Transitions/Homer Simpson Sweep|Homer Simpson Sweep]]
 
-Master the Homer Simpson Sweep from deep half guard. Detailed technical guide covering leverage mechanics, timing cues, defensive counters, and drill progressions.
+The Homer Simpson Sweep comes up from Deep Half Guard. Keep the deep underhook, grip over their back and drive straight through until they fall backward.
 
 ### [[Transitions/Honey Hole to Saddle|Honey Hole to Saddle]]
 
-Master the Honey Hole to Saddle transition in BJJ. Refine leg entanglement control through hip repositioning and alignment for optimal submission access.
+Honey Hole to Saddle tightens a loose leg catch. Grip their far leg or hip, drive your hips into the thigh, deepen the inside triangle and turn perpendicular.
 
 ### [[Transitions/Hook Sweep|Hook Sweep]]
 
-Master the Hook Sweep from Butterfly Guard in BJJ. Complete guide covering angle creation, hook placement, and sweep execution to Side Control.
+For the Hook Sweep, angle your hips in Butterfly Guard, load one hook deep under their thigh, then lift with that leg as your grips pull them over.
 
 ### [[Transitions/Inside Ashi Entry|Inside Ashi Entry]]
 
-Master Inside Ashi Entry in BJJ. Systematic leg entanglement entry from open guard with setup, timing, and control mechanics for heel hook systems.
+Inside Ashi Entry threads your inside leg across their near hip from Open Guard, hooks around with the outside leg and then moves your grip to the heel.
 
 ### [[Transitions/Inside Ashi to Outside Ashi|Inside Ashi to Outside Ashi]]
 
-Master the Inside Ashi to Outside Ashi transition in BJJ. Learn systematic leg reconfiguration for outside heel hook access and advanced entanglement control.
+Moving from Inside Ashi to Outside Ashi, you keep the heel, rotate your hips outward, take your inside leg off their hip and lock the triangle anew.
 
 ### [[Transitions/Inside Ashi-Garami to Cross Ashi|Inside Ashi-Garami to Cross Ashi]]
 
-Master the Inside Ashi-Garami to Cross Ashi transition in BJJ. Step-by-step leg reconfiguration mechanics for superior heel hook finishing angles.
+Inside Ashi-Garami to Cross Ashi holds the heel while your inside leg anchors on their hip and the outside leg is drawn back and crossed over the shin.
 
 ### [[Transitions/Inside Ashi-Garami to Honey Hole|Inside Ashi-Garami to Honey Hole]]
 
-Master the Inside Ashi-Garami to Honey Hole transition in BJJ. Threading inside leg to saddle position for dominant heel hook control and finishing.
+From Inside Ashi-Garami to Honey Hole, lift your hips, unhook your outside leg, feed it between their legs and close a triangle on the far side.
 
 ### [[Transitions/Inside Ashi-Garami to Ushiro Ashi|Inside Ashi-Garami to Ushiro Ashi]]
 
-Master Inside Ashi-Garami to Ushiro Ashi transition in BJJ. Follow opponent rotation to maintain leg control and access reversed heel hook finishing angles.
+Inside Ashi-Garami to Ushiro Ashi follows their hips when they roll away. Secure the heel, turn with them and lock your legs again in a reversed figure four.
 
 ### [[Transitions/Inside Heel Hook from Ushiro|Inside Heel Hook from Ushiro]]
 
@@ -7799,51 +7799,51 @@ The Inside Heel Hook from Ushiro Ashi-Garami keeps the grip close to your own hi
 
 ### [[Transitions/Inside Position Recovery|Inside Position Recovery]]
 
-Master Inside Position Recovery from Leg Drag Control bottom. Step-by-step escape to Butterfly Guard covering frame mechanics, hip escape timing, and butterfly hook insertion.
+Caught in Leg Drag Control, use Inside Position Recovery: push off your posted foot, draw the trapped knee back to you and put butterfly hooks inside.
 
 ### [[Transitions/Inside Sankaku Heel Hook|Inside Sankaku Heel Hook]]
 
-Master the Inside Sankaku Heel Hook in BJJ. Comprehensive guide to grip sequences, rotational breaking mechanics, and proven defensive counter strategies.
+The Inside Sankaku Heel Hook sets the pinky side of your wrist on the heel, locks a second hand to it and twists as you arch with the foot in your armpit.
 
 ### [[Transitions/Inside Sankaku to Saddle|Inside Sankaku to Saddle]]
 
-Master the Inside Sankaku to Saddle transition in BJJ. Learn systematic leg reconfiguration for deeper control and higher-percentage heel hook finishes.
+Inside Sankaku to Saddle waits for their movement, then turns your hips perpendicular, opens the figure four and puts both legs to work on their one leg.
 
 ### [[Transitions/Inversion Escape|Inversion Escape]]
 
-Master Inversion Escape from Honey Hole in BJJ. Step-by-step technique for escaping leg entanglements using explosive rotational movement and hip mechanics.
+The Inversion Escape answers the Honey Hole early. Post your free foot, drive off it and roll over your shoulder to draw your heel out before they grip it.
 
 ### [[Transitions/Inversion Escape from Leg Entanglement|Inversion Escape from Leg Entanglement]]
 
-Master the inversion escape from leg entanglement in BJJ. Complete guide to rolling mechanics, heel protection, timing windows, and butterfly guard recovery.
+Inversion Escape from Leg Entanglement rolls over the shoulder on the trapped side, with a foot on their hip, to carry your knee past their legs and sit up.
 
 ### [[Transitions/Inversion from Headquarters|Inversion from Headquarters]]
 
-Master the Inversion from Headquarters in BJJ. Complete guide to inverting under passing pressure to recover De La Riva Guard with technical detail.
+Inversion from Headquarters uses a granby roll under the passer to slip a De La Riva hook in on the way through, then adds the ankle grip and tension.
 
 ### [[Transitions/Inversion to Turtle|Inversion to Turtle]]
 
-Master the Inversion to Turtle escape from Ushiro Ashi-Garami. Complete guide covering rotational mechanics, heel protection, and turtle recovery options.
+Inversion to Turtle leaves Ushiro Ashi-Garami by turning all the way. Flex your foot, hold their inside knee, push off their hip and land on your knees.
 
 ### [[Transitions/Invert from Reverse Half Guard|Invert from Reverse Half Guard]]
 
-Master the inversion escape from reverse half guard bottom. Complete guide covering granby roll mechanics, timing, guard recovery, and defensive awareness.
+Invert from Reverse Half Guard granby rolls you away from the passer. Frame on their hip, free the hook, go over your near shoulder and face them again.
 
 ### [[Transitions/Inverted Guard Elevation Sweep|Inverted Guard Elevation Sweep]]
 
-Master Inverted Guard Elevation Sweep in BJJ. Inverted guard sweep using hip elevation and leg hooks to transition from Inverted Guard directly to Mount.
+The Inverted Guard Elevation Sweep bases on your shoulders, hooks behind their knees and holds the ankles, then drives your hips up to tip them back.
 
 ### [[Transitions/Inverted Lasso Sweep|Inverted Lasso Sweep]]
 
-Master the Inverted Lasso Sweep in BJJ. Complete guide to sweep mechanics, overhead entries, berimbolo chains, and counter-defense from inverted lasso guard.
+With the Inverted Lasso Sweep you roll onto your shoulders and use the leg threaded through their arm to tip them forward, steering with the free leg.
 
 ### [[Transitions/Inverted Lasso to Lasso Guard|Inverted Lasso to Lasso Guard]]
 
-Master the inverted lasso to lasso guard transition. Step-by-step guide covering grip maintenance, hip mechanics, and safe recovery to upright guard control.
+Inverted Lasso to Lasso Guard is a calm way back upright. Tighten the lasso, place your free foot on their hip and turn your hips toward the lasso side.
 
 ### [[Transitions/Inverted Triangle|Inverted Triangle]]
 
-Master the Inverted Triangle in BJJ. Reverse-angle triangle choke when opponent defends standard triangle by turning shoulder inward. Complete execution guide.
+When they turn the trapped shoulder inward in your triangle, the Inverted Triangle pivots on your shoulder, swings your hips around and locks in reverse.
 
 ### [[Transitions/Invisible Collar Guard Reset|Invisible Collar Guard Reset]]
 
@@ -7859,23 +7859,23 @@ The bottom holder opens the second Invisible Collar leg while retaining the neck
 
 ### [[Transitions/Ippon Seoi Nage|Ippon Seoi Nage]]
 
-Master Ippon Seoi Nage in BJJ. Complete judo-to-BJJ adaptation covering grip fighting, entry mechanics, throwing execution, and ground transitions.
+Ippon Seoi Nage is a judo shoulder throw on one arm. Break their balance forward, turn in with low hips, load them on your back and land in Side Control.
 
 ### [[Transitions/Jailbreak to Back Take|Jailbreak to Back Take]]
 
-Master the Jailbreak to Back Take in BJJ. Convert defensive half guard escape into dominant back control using rolling momentum and underhook mechanics.
+Jailbreak to Back Take punishes a top player who chases your roll. Hold the underhook, speed up the rotation, come out behind them and put both hooks in.
 
 ### [[Transitions/Jailbreak to Deep Half Entry|Jailbreak to Deep Half Entry]]
 
-Master the Jailbreak to Deep Half Entry in BJJ. Transition from compromised half guard to powerful sweeping position using underhook redirection.
+Jailbreak to Deep Half Entry reads a wide base that stalls your roll. Keep the underhook, drop your hips, dive beneath them and hug the far leg tight.
 
 ### [[Transitions/Jailbreak to Turtle|Jailbreak to Turtle]]
 
-Master the Jailbreak to Turtle escape in BJJ. Step-by-step inversion mechanics from half guard bottom to turtle with counters and chain options.
+Jailbreak to Turtle rolls out of a tight half guard. Take a deep underhook, tuck your chin, push off your free leg and granby over onto your knees.
 
 ### [[Transitions/Japanese Necktie Setup|Japanese Necktie Setup]]
 
-Master the Japanese Necktie Setup from Front Headlock in BJJ. Step-by-step execution, arm threading mechanics, and rolling finish details for competition-proven results.
+Japanese Necktie Setup threads an arm deep under the neck from Front Headlock, takes their far wrist, joins the hands and rolls to the side to choke.
 
 ### [[Transitions/John Wayne Sweep|John Wayne Sweep]]
 
@@ -7883,207 +7883,207 @@ The John Wayne Sweep is a half-guard knee-lever reversal that anchors the oppone
 
 ### [[Transitions/Jumping Guard|Jumping Guard]]
 
-Master Jumping Guard in BJJ. Dynamic guard pull from standing to Closed Guard with step-by-step execution, setup timing, and defensive counters.
+Jumping Guard goes from standing to Closed Guard in one leap. Grip the collar, step in, jump while their weight is neutral or forward and lock your ankles.
 
 ### [[Transitions/K-Guard Sweep|K-Guard Sweep]]
 
-Master the K-Guard Sweep in BJJ. Step-by-step execution guide covering inverted hook mechanics, sweep timing, defensive counters, and training progressions.
+K-Guard Sweep drags their trapped leg across the centerline with the inverted hook while the butterfly hook lifts, so you come up into Side Control.
 
 ### [[Transitions/K-Guard to Single Leg X|K-Guard to Single Leg X]]
 
-Master the K-Guard to Single Leg X transition in BJJ. Step-by-step guide covering hook mechanics, timing, entries, and defensive counters for this guard flow.
+K-Guard to Single Leg X follows them as they rise or pull the leg back. Scoot in, wrap the ankle with your inside leg and move the other foot to the hip.
 
 ### [[Transitions/KOB to Mount|KOB to Mount]]
 
-Master the Knee on Belly to Mount transition in BJJ. Learn weight transfer mechanics, grip control, and timing to advance to the highest-scoring position.
+KOB to Mount goes from Knee on Belly to full Mount. Keep the driving knee heavy, hold the collar and far hip, step your posted leg over them and settle.
 
 ### [[Transitions/KOB to Side Control|KOB to Side Control]]
 
-Master the KOB to Side Control transition in BJJ. Learn to consolidate from knee on belly into stable side control while denying guard recovery attempts.
+KOB to Side Control gives up the mobile knee pin for a steadier hold. Block the far hip, slide your knee to the mat and lower your chest with a crossface.
 
 ### [[Transitions/Kesa Gatame to Kuzure Kesa Gatame|Kesa Gatame to Kuzure Kesa Gatame]]
 
-Master the transition from Kesa Gatame to Kuzure Kesa Gatame in BJJ. Step-by-step guide covering chest pressure transfer, arm control, and positional adjustment.
+Kesa Gatame to Kuzure Kesa Gatame walks your hips forward and lowers your chest onto them, keeping the near arm trapped, so your back is less exposed.
 
 ### [[Transitions/Kesa Gatame to Mount|Kesa Gatame to Mount]]
 
-Master the Kesa Gatame to Mount transition in BJJ. Complete guide covering step-over mechanics, timing windows, and pressure maintenance for kesa gatame advancement.
+From Kesa Gatame to Mount, you pin with hip pressure, take hold of the far hip and swing your far leg over their body while staying hip to hip.
 
 ### [[Transitions/Kesa Gatame to Side Control|Kesa Gatame to Side Control]]
 
-Master the Kesa Gatame to Side Control transition in BJJ. Learn grip changes, hip repositioning, and crossface establishment for secure positional advancement.
+Kesa Gatame to Side Control trades the scarf hold for a chest pin. Slide your far arm into a crossface, let go of the arm you trapped and turn your hips square.
 
 ### [[Transitions/Kesa Gatame to Ushiro Kesa Gatame|Kesa Gatame to Ushiro Kesa Gatame]]
 
-Master the transition from Kesa Gatame to Ushiro Kesa Gatame. Complete guide covering rotation mechanics, arm isolation, pressure maintenance, and defensive counters.
+Kesa Gatame to Ushiro Kesa Gatame turns you around to face their legs. Keep your chest down as the pivot and trap their far arm under your own armpit.
 
 ### [[Transitions/Kimura Counter via Roll|Kimura Counter via Roll]]
 
-Master the Kimura Counter via Roll in BJJ. Defensive rolling technique from Kimura Trap bottom to re-establish closed guard when opponent escapes the grip.
+When your grip is failing, Kimura Counter via Roll turns it into a roll from the bottom, swinging your legs round their waist to close your guard.
 
 ### [[Transitions/Kimura Defense|Kimura Defense]]
 
-Master Kimura Defense in BJJ. Complete defensive framework covering grip breaking, rolling escapes, and counter-attacks from Kimura Trap positions.
+Kimura Defense starts at the wrist, with your elbow tight to your ribs. If the lock is on, circle with it, unbalance them and roll over that shoulder.
 
 ### [[Transitions/Kimura Defense Arm Extraction|Kimura Defense Arm Extraction]]
 
-Master the Kimura Defense Arm Extraction in BJJ. Step-by-step guide to freeing your trapped arm from the Kimura grip and returning to half guard safely.
+Kimura Defense Arm Extraction straightens your caught arm toward the mat while your chest stays heavy and your hips walk back, ending in Half Guard.
 
 ### [[Transitions/Kimura Sweep|Kimura Sweep]]
 
-Master the Kimura Sweep in BJJ. Execute from Closed Guard to Mount using figure-four grip mechanics. Complete guide with attacker and defender perspectives.
+The Kimura Sweep holds a figure four from Closed Guard. Pull the elbow across, shift your hips out, plant a foot and roll them over to finish in Mount.
 
 ### [[Transitions/Kimura Trap to Ushiro Kesa Gatame|Kimura Trap to Ushiro Kesa Gatame]]
 
-Master the Kimura Trap to Ushiro Kesa Gatame transition in BJJ. Learn hip rotation mechanics, arm control retention, and pressure transfer for dominant pinning control.
+Kimura Trap to Ushiro Kesa Gatame keeps the grip as a pivot. Walk your feet in an arc until you face their legs and settle into a heavy reverse scarf hold.
 
 ### [[Transitions/Kimura from Back|Kimura from Back]]
 
-Learn Kimura from Back in BJJ. Attack opponent's shoulder from rear triangle position with systematic grip sequences, finishing mechanics, and defensive strategies.
+From Rear Triangle, the Kimura from Back takes the trapped wrist, threads your top arm for a figure four and turns their hand toward the spine.
 
 ### [[Transitions/Kimura from Crab Ride|Kimura from Crab Ride]]
 
-Master the Kimura from Crab Ride in BJJ. Complete guide to isolating the far arm, securing the figure-four grip, and transitioning to Kimura Trap control.
+Kimura from Crab Ride goes after the far arm a turtled player posts. Catch the wrist, peel it off their body and thread your other hand into a figure four.
 
 ### [[Transitions/Kimura from Diamond Guard|Kimura from Diamond Guard]]
 
-Master the Kimura from Diamond Guard in BJJ. Convert overhook control into a powerful Kimura grip attack for sweeps and submission entries from closed guard.
+Kimura from Diamond Guard builds on your overhook. Let go of the head, take their wrist, close the figure four and hip bump them before you finish.
 
 ### [[Transitions/Kimura on Trapped Arm|Kimura on Trapped Arm]]
 
-Master Kimura on Trapped Arm from Gift Wrap in BJJ. Step-by-step shoulder lock execution on isolated arm with complete attacker and defender guides.
+Kimura on Trapped Arm uses the arm Gift Wrap already holds across their chest. Add a figure four, clamp your elbows and lift the wrist as your hips drive.
 
 ### [[Transitions/Kimura to Back Take|Kimura to Back Take]]
 
-Master the Kimura to Back Take transition in BJJ. Learn to convert Kimura grip control into dominant back position with hooks and seat belt.
+Kimura to Back Take turns their escape into your route. Lift the hand until they roll, follow with the grip, set both hooks and then take the seat belt.
 
 ### [[Transitions/Kiss of the Dragon from RDLR|Kiss of the Dragon from RDLR]]
 
-Master the Kiss of the Dragon from Reverse De La Riva Guard. Complete guide to this inversion-based back take with execution steps and defensive counters.
+Kiss of the Dragon from RDLR inverts you under a standing opponent. Duck between their legs, keep the hook working and come up behind to take the back.
 
 ### [[Transitions/Knee Cut from Feet on Hips|Knee Cut from Feet on Hips]]
 
-Master the knee cut pass from feet on hips guard in BJJ. Setup, execution steps, defensive counters, and training progressions for intermediate to advanced.
+Knee Cut from Feet on Hips controls both knees, pushes the near foot off your hip, pins that leg and slides your knee across to Half Guard or Side Control.
 
 ### [[Transitions/Knee Cut from Headquarters|Knee Cut from Headquarters]]
 
-Master the Knee Cut from Headquarters in BJJ. A high-percentage guard pass combining knee pressure and crossface control to slice through into side control.
+The Knee Cut from Headquarters starts with a leg already trapped. Take the upper body, read their hips and drop yours as the knee crosses the thigh.
 
 ### [[Transitions/Knee Extraction|Knee Extraction]]
 
-Learn Knee Extraction defense from straight ankle lock control. Step-by-step escape to standing or guard recovery with grip breaking details.
+Knee Extraction escapes Straight Ankle Lock Control. Pull your knee to your chest, break the heel grip with both hands and push their leg with your foot.
 
 ### [[Transitions/Knee Pin from X-Guard|Knee Pin from X-Guard]]
 
-Learn the Knee Pin from X-Guard pass in BJJ. Detailed guide covering hook neutralization, knee pinning mechanics, weight transfer, and Half Guard entry.
+The Knee Pin from X-Guard is a pressure pass against a deep inside hook. The top player forces that knee to the mat and frees the trapped leg into Half Guard.
 
 ### [[Transitions/Knee Shield Half Guard to Z-Guard|Knee Shield Half Guard to Z-Guard]]
 
-Master the Transition to Z-Guard from Knee Shield Half Guard. Learn to elevate your knee shield for superior distance control, sweep setups, and back take entries.
+Knee Shield Half Guard to Z-Guard moves your shin up to their shoulder. Lift your hips to make room, keep the underhook deep and attack right away.
 
 ### [[Transitions/Knee Shield Retention|Knee Shield Retention]]
 
-Master Knee Shield Retention in BJJ. Essential half guard defensive framework for maintaining structure against passing pressure with dynamic frames.
+Knee Shield Retention keeps you on your side with a shin across them, a hand on their sleeve or wrist and your lower leg locked round the trapped one.
 
 ### [[Transitions/Knee Shield from Quarter Guard|Knee Shield from Quarter Guard]]
 
-Master Knee Shield recovery from Quarter Guard in BJJ. Complete guide to frame creation, hip escape timing, knee insertion mechanics, and half guard retention.
+Knee Shield from Quarter Guard saves a nearly passed guard. Frame, shrimp away and drive your near knee across their body before the pressure settles.
 
 ### [[Transitions/Knee Shield to Closed Guard|Knee Shield to Closed Guard]]
 
-Master the Knee Shield to Closed Guard recovery in BJJ. Complete guide covering leg extraction, hip mechanics, and guard closure from half guard bottom.
+Knee Shield to Closed Guard uses the frame to make room. Hip escape, draw your bottom leg out, bring it around their back and lock your ankles.
 
 ### [[Transitions/Knee Slice Despite Lapel|Knee Slice Despite Lapel]]
 
-Master the Knee Slice Despite Lapel pass in BJJ. Complete guide to cutting through lapel guard configurations with precise angles and timing.
+Knee Slice Despite Lapel passes a lapel guard without stripping it all. Loosen the fabric just enough, crossface and cut your knee across the thigh.
 
 ### [[Transitions/Knee Slice Pass|Knee Slice Pass]]
 
-Master the Knee Slice Pass in BJJ. High-percentage guard passing technique from Half Guard to Side Control with systematic breakdowns for attackers and defenders.
+The Knee Slice Pass cuts one knee across their trapped thighs while you hold the upper body, then frees your shin and drops your hips into Side Control.
 
 ### [[Transitions/Knee Slice from Butterfly Half|Knee Slice from Butterfly Half]]
 
-Master the knee slice pass from butterfly half guard in BJJ. Learn to neutralize butterfly hooks, slice through half guard, and advance to side control.
+Knee Slice from Butterfly Half deals with the butterfly hook before anything else. Crossface, kill the hook, then cut your knee over the trapped thigh.
 
 ### [[Transitions/Knee Slice from Closed Guard|Knee Slice from Closed Guard]]
 
-Master the knee slice pass from closed guard in BJJ. Complete guide covering guard opening, knee insertion, crossface pressure, and defense strategies.
+Knee Slice from Closed Guard never pauses at open guard. As their ankles part, push down the near knee, cut yours over the thigh and take Half Guard top.
 
 ### [[Transitions/Knee Slice from DLR|Knee Slice from DLR]]
 
-Master the Knee Slice from De La Riva Guard. Complete guide to DLR hook removal, knee cut mechanics, and pressure passing for effective guard pass completion.
+Against De La Riva Guard, the Knee Slice from DLR first peels the ankle grip, clears the hook, then drops your knee over their thigh behind a crossface.
 
 ### [[Transitions/Knee Slice from Deep Half|Knee Slice from Deep Half]]
 
-Master the knee slice pass from deep half guard in BJJ. Complete guide covering setup requirements, execution steps, counters, and defensive strategies.
+Knee Slice from Deep Half is a pass for the person on top. Flatten them with a crossface, post your free leg wide and cut the trapped knee across.
 
 ### [[Transitions/Knee Slice from Half|Knee Slice from Half]]
 
-Master the Knee Slice from Half Guard pass in BJJ. High-percentage guard pass using knee pressure, crossface control, and 45-degree angle to reach side control.
+The Knee Slice from Half flattens them with a crossface and underhook, then steps your trapped foot back and drives the knee on an angle over their legs.
 
 ### [[Transitions/Knee Slice from Knee Shield|Knee Slice from Knee Shield]]
 
-Master the knee slice pass from knee shield half guard. Expert guide to defeating the knee shield frame, driving through, and finishing the pass to side control.
+Knee Slice from Knee Shield grips their ankle to pin the shin down, turns your torso to an angle and only then cuts your knee across the thigh.
 
 ### [[Transitions/Knee Slice from Reverse X-Guard|Knee Slice from Reverse X-Guard]]
 
-Master the Knee Slice from Reverse X-Guard pass in BJJ. Complete guide to cutting through inverted hooks with precise technique for passing to side control.
+Knee Slice from Reverse X-Guard weakens the main hook before cutting. Widen your base, strip that hook, crossface and drive your knee over their thigh.
 
 ### [[Transitions/Knee Slice from Seated Guard|Knee Slice from Seated Guard]]
 
-Master the knee slice from seated guard in BJJ. Complete guide covering execution, timing, counters, and defensive strategies for this essential guard passing technique.
+Knee Slice from Seated Guard pins the near leg to the mat, steps between their legs and drops your knee across as the crossface arrives with it.
 
 ### [[Transitions/Knee Slice from Z-Guard|Knee Slice from Z-Guard]]
 
-Master the Knee Slice from Z-Guard in BJJ. Complete guide covering shield collapse, passing mechanics, and defense for this essential half guard pass.
+For the Knee Slice from Z-Guard, the high shield must fold first. Press it down with hips and chest, pin that leg, then slide your knee across the thigh.
 
 ### [[Transitions/Knee Slide from Combat Base|Knee Slide from Combat Base]]
 
-Master the Knee Slide from Combat Base in BJJ. High-percentage guard pass combining crossface pressure with knee cut mechanics to achieve side control.
+Knee Slide from Combat Base angles your lead knee inward and cuts it over their thigh under a tight crossface, then swings the trailing foot free.
 
 ### [[Transitions/Knee Slide from Flattened Half|Knee Slide from Flattened Half]]
 
-Master the knee slide from flattened half guard in BJJ. Step-by-step passing mechanics, crossface pressure, and hip movement for completing the guard pass.
+Knee Slide from Flattened Half starts with them already flat. Move your hips aside first, then angle the trapped knee over the thigh and stay chest down.
 
 ### [[Transitions/Knee Slide from Jailbreak|Knee Slide from Jailbreak]]
 
-Master the Knee Slide from Jailbreak in BJJ. Complete passing guide with execution steps, defensive counters, and training drills for this advanced technique.
+The Knee Slide from Jailbreak passes by driving your angled knee across the thigh line of their extended leg, pinning with your hips and ending in Side Control.
 
 ### [[Transitions/Knee Tap|Knee Tap]]
 
-Master the Knee Tap takedown in BJJ. Wrestling-based technique from standing to side control with setup, execution, and defensive strategies.
+The Knee Tap is a takedown from standing. You hold a collar tie, step outside their lead foot, then pull their near knee forward and drive into Side Control.
 
 ### [[Transitions/Knee Through|Knee Through]]
 
-Master the Knee Through pass in BJJ. Systematic half guard passing technique using knee insertion and forward pressure to achieve side control.
+Knee Through passes Shin-to-Shin Guard. With a crossface and their near arm controlled, you drive your trapped knee straight through and settle in Side Control.
 
 ### [[Transitions/Knee Through from Quarter|Knee Through from Quarter]]
 
-Master Knee Through from Quarter Guard in BJJ. Complete guide to driving your knee past remaining leg control to achieve full mount from quarter guard top.
+Knee Through from Quarter takes you from Quarter Guard to Mount. Hold the crossface, post your far hand and drive your knee straight past their leg control.
 
 ### [[Transitions/Knee Torque Sweep|Knee Torque Sweep]]
 
-Master the Knee Torque Sweep from half guard bottom. Learn rotational knee mechanics to off-balance opponents and sweep to mount with step-by-step technique.
+The Knee Torque Sweep from Half Guard twists their trapped knee inward with your legs while you drive on the underhook and bridge, then follow them to Mount.
 
 ### [[Transitions/Knee on Belly|Knee on Belly]]
 
-Master the Knee on Belly transition in BJJ. Learn proper knee placement, grips, and balance from Side Control to create pressure and submissions.
+Knee on Belly is reached from Side Control by driving your near knee across their torso and planting your far foot wide, your weight going through the knee.
 
 ### [[Transitions/Kneebar|Kneebar]]
 
-Master the Kneebar from Backside 50-50 in BJJ. Complete technique guide covering execution steps, defensive counters, and leg lock system integration for competition.
+The Kneebar from Backside 50-50 traps their leg against your hips. You pin their hip, turn across the leg and arch into it to straighten the knee too far.
 
 ### [[Transitions/Kneebar Control Maintenance|Kneebar Control Maintenance]]
 
-Master kneebar control maintenance in BJJ. Learn grip adjustments, hip positioning, and pressure mechanics to retain top kneebar control against escape attempts.
+Kneebar Control Maintenance keeps their leg yours while they fight. Check your grips, close the gap from your hips to their knee and break down their frames.
 
 ### [[Transitions/Kneebar Entry from Inverted Guard|Kneebar Entry from Inverted Guard]]
 
-Master Kneebar Entry from Inverted Guard Guard. Complete execution guide with inverted entry mechanics, defensive counters, and chain attack options.
+Kneebar Entry from Inverted Guard goes under a standing passer. Turn your hips beneath their lead leg, hold the heel, pinch your knees and bridge into it.
 
 ### [[Transitions/Kneebar Setup|Kneebar Setup]]
 
-Master Kneebar Setup from Outside Ashi-Garami. Step-by-step leg extension attack with chain submissions and defensive counters for all levels.
+The Kneebar Setup from Outside Ashi-Garami uses their forward drive, which straightens the leg. Let go of the heel, turn across and clamp above the knee.
 
 ### [[Transitions/Kneebar entry|Kneebar entry]]
 
@@ -8091,7 +8091,7 @@ The Kneebar entry starts in 50-50 Guard. Angle your hips, thread the inside leg 
 
 ### [[Transitions/Kneebar from Estima Lock|Kneebar from Estima Lock]]
 
-Master the Kneebar from Estima Lock in BJJ. Convert defended footlock attempts into devastating kneebar attacks through hip repositioning and chain attacks.
+Kneebar from Estima Lock starts when they defend the footlock. You let go of the foot, hold the thigh and swing your hips across their knee for the kneebar.
 
 ### [[Transitions/Kneebar from Ushiro|Kneebar from Ushiro]]
 
@@ -8099,31 +8099,31 @@ The Kneebar from Ushiro Ashi-Garami comes when the opponent straightens the leg 
 
 ### [[Transitions/Kneebar to 50-50 Transition|Kneebar to 50-50 Transition]]
 
-Master the kneebar to 50-50 transition in BJJ. Learn to flow from defended kneebar control into 50-50 guard for heel hooks and leg attack chains.
+The Kneebar to 50-50 Transition answers a bent knee that stops your finish. You thread your legs into 50-50 Guard before letting the kneebar arm grips go.
 
 ### [[Transitions/Kneebar to Ashi Garami|Kneebar to Ashi Garami]]
 
-Master the Kneebar to Ashi Garami transition in BJJ. Learn systematic leg reconfiguration from a defended kneebar into inside ashi-garami control position.
+Kneebar to Ashi Garami leaves a defended kneebar for Inside Ashi-Garami. Your arms keep their lower leg while you thread one leg across their near hip.
 
 ### [[Transitions/Kosoto Gake|Kosoto Gake]]
 
-Learn Kosoto Gake in BJJ. Master this minor outer reaping throw from standing to dominant top position. Complete guide with setup, execution, and defense.
+Kosoto Gake is a standing throw. You pull their upper body back to load the rear leg, hook and reap that leg from outside and land in Side Control.
 
 ### [[Transitions/Kosoto Gari|Kosoto Gari]]
 
-Master Kosoto Gari (Minor Outer Reap) in BJJ. Step-by-step execution from standing clinch to dominant position with setup, timing, and chain attacks.
+Kosoto Gari is a minor outer reap from standing. Holding collar and sleeve, you pull them off balance, step outside and sweep the heel that bears their weight.
 
 ### [[Transitions/Kouchi Gari|Kouchi Gari]]
 
-Master Kouchi Gari in BJJ. Small inner reap takedown from standing clinch with diagonal off-balancing. Complete guide with execution steps and combinations.
+Kouchi Gari from the Clinch is a small inner reap. Off balance them diagonally backward, hook behind their near ankle and drive them down to Side Control.
 
 ### [[Transitions/Kuzure Kesa Gatame to Kesa Gatame|Kuzure Kesa Gatame to Kesa Gatame]]
 
-Master the Kuzure Kesa Gatame to Kesa Gatame transition in BJJ. Step-by-step guide covering hip rotation, head control transfer, and arm trapping mechanics.
+Kuzure Kesa Gatame to Kesa Gatame changes your pin. Thread your arm around their head, secure the near arm, then turn your hips and sit into the scarf hold.
 
 ### [[Transitions/Kuzure Kesa Gatame to Mount|Kuzure Kesa Gatame to Mount]]
 
-Master the Modified Kesa Gatame to Mount transition in BJJ. Learn weight transfer, leg clearance timing, and pressure maintenance to secure full mount control.
+Kuzure Kesa Gatame to Mount swings your far leg over their torso. Before that, drive your chest weight in and block their far knee with your near hip or thigh.
 
 ### [[Transitions/Lapel Clear from Demi Guard|Lapel Clear from Demi Guard]]
 
@@ -8135,75 +8135,75 @@ The Lapel Clear to Toreando Pass starts in Lapel Guard. Unwind the lapel all the
 
 ### [[Transitions/Lapel Elevator Sweep|Lapel Elevator Sweep]]
 
-Master the Lapel Elevator Sweep from Lapel Guard to Mount. Learn setup, execution, and chain attacks using gi lapel mechanics for high-percentage reversals.
+The Lapel Elevator Sweep from Lapel Guard uses their own lapel and your butterfly hook. You pull their posture forward, lift, turn and follow them to Mount.
 
 ### [[Transitions/Lapel Grip Break and Posture Recovery|Lapel Grip Break and Posture Recovery]]
 
-Master Lapel Grip Break and Posture Recovery from Ringworm Guard. Systematic grip stripping and posture restoration to neutralize lapel control.
+Lapel Grip Break and Posture Recovery gets you out of Ringworm Guard. You strip the grip, take the lapel tail yourself, free your leg and stand back up.
 
 ### [[Transitions/Lapel Guard to Piranha Guard|Lapel Guard to Piranha Guard]]
 
-Learn how to transition from Lapel Guard to Piranha Guard in BJJ. Thread the collar through your legs for powerful sweeps, back takes, and control.
+Lapel Guard to Piranha Guard feeds their collar through your own legs. You catch it behind your hip, keep both hands tight on it and close your legs.
 
 ### [[Transitions/Lapel Omoplata Entry|Lapel Omoplata Entry]]
 
-Master Lapel Omoplata Entry from Lapel Guard bottom. Complete guide to trapping the posting arm for shoulder lock control with sweep-to-submission chains.
+The Lapel Omoplata Entry starts in Lapel Guard. Trap the arm they post against your sweep, hip away and thread your leg over their shoulder to Omoplata Control.
 
 ### [[Transitions/Lapel Strip from Worm Guard|Lapel Strip from Worm Guard]]
 
-Master the Lapel Strip from Worm Guard in BJJ. Systematic guide to breaking lapel control, neutralizing worm guard, and transitioning to open guard passing.
+The Lapel Strip from Worm Guard starts with a wide base. Trace the lapel, break their helping grips, then the main one, and pull the cloth from under your leg.
 
 ### [[Transitions/Lapel Sweep to Back|Lapel Sweep to Back]]
 
-Master the Lapel Sweep to Back in BJJ. Step-by-step execution from Lapel Guard to Back Control with dilemma-based sweep-to-back-take mechanics.
+Lapel Sweep to Back starts as a sweep threat from Lapel Guard. When they turn to defend it, you follow with the lapel grip and put in hooks on their back.
 
 ### [[Transitions/Lapel Triangle Setup|Lapel Triangle Setup]]
 
-Master the Lapel Triangle Setup from Lapel Guard. Use lapel control to isolate the arm and create triangle entry. Complete guide with execution steps and defenses.
+The Lapel Triangle Setup uses the wrapped lapel to leave one of their arms in and one out. You break posture, angle your hips and swing a leg over.
 
 ### [[Transitions/Lapel to De La Riva|Lapel to De La Riva]]
 
-Master the Lapel to De La Riva transition in BJJ. Convert lapel guard configurations to DLR hook control for sweeps, berimbolo entries, and back takes.
+Lapel to De La Riva keeps your lapel grip while you angle your hips and hook your outside leg around their near leg, then take control of the far sleeve.
 
 ### [[Transitions/Lapel to Lasso Guard|Lapel to Lasso Guard]]
 
-Master the Lapel to Lasso Transition in BJJ. Convert lapel guard to lasso control when grips are stripped. Complete guide with attacker and defender perspectives.
+Lapel to Lasso Guard is for a lapel hold that is failing. You keep the sleeve grip, turn your hips and bring your shin across their arm to form the lasso.
 
 ### [[Transitions/Lapel to Spider Guard|Lapel to Spider Guard]]
 
-Master the Lapel to Spider Transition in BJJ. Convert lapel guard to spider control when grips are stripped. Complete guide with attacker and defender perspectives.
+Lapel to Spider Guard starts as they strip your lapel grip. You secure both sleeves, let the lapel go and plant your feet in their biceps before they pass.
 
 ### [[Transitions/Lasso Guard Backstep Pass|Lasso Guard Backstep Pass]]
 
-Master the Lasso Guard Backstep Pass in BJJ. Learn rotational passing mechanics, grip management, and timing to defeat lasso guard control effectively.
+The Lasso Guard Backstep Pass loosens their sleeve grip, then steps your free leg behind you. Turning away from the lasso slides your trapped arm out.
 
 ### [[Transitions/Lasso Guard Pass|Lasso Guard Pass]]
 
-Master the Lasso Guard Pass in BJJ. Complete breakdown of techniques to defeat lasso hooks and establish top control with systematic grip fighting.
+The Lasso Guard Pass starts by gripping the sleeve on your lassoed arm and standing. Step outside the lasso leg, clear the hook and slide to Side Control.
 
 ### [[Transitions/Lasso Guard Stack Pass|Lasso Guard Stack Pass]]
 
-Master the Lasso Guard Stack Pass in BJJ. Complete guide to neutralizing lasso control through stacking pressure, clearing the guard, and securing side control.
+The Lasso Guard Stack Pass holds their free leg, then drives their hips over their shoulders. As the lasso gives, you walk around the head and clear the legs.
 
 ### [[Transitions/Lasso Guard to Inverted Lasso Guard|Lasso Guard to Inverted Lasso Guard]]
 
-Master the transition to inverted lasso guard in BJJ. Learn inversion mechanics, grip retention, timing cues, and how to chain berimbolo entries from lasso.
+Lasso Guard to Inverted Lasso Guard rolls you back onto your shoulders. You keep the lasso hook and sleeve grip tight and lift your hips once inverted.
 
 ### [[Transitions/Lasso Guard to Russian Leg Lasso|Lasso Guard to Russian Leg Lasso]]
 
-Master the transition to Russian Leg Lasso in BJJ. Learn double-leg threading mechanics, grip reconfiguration, timing cues, and sweep setups from lasso guard.
+Lasso Guard to Russian Leg Lasso adds a second lasso. With the first still tight, you grip their free sleeve and thread your other leg through that arm.
 
 ### [[Transitions/Lasso Sweep|Lasso Sweep]]
 
-Master the Lasso Sweep in BJJ. Step-by-step guide to sweeping from lasso guard to mount, including grip setups, timing windows, and defensive counters.
+The Lasso Sweep from Lasso Guard traps their posting arm with your extended leg while a collar or pants grip pulls them over. You come up on top.
 
 ### [[Transitions/Leg Drag Counter to Half Guard|Leg Drag Counter to Half Guard]]
 
-Master the leg drag counter to half guard escape. Step-by-step defense from leg drag bottom to half guard with timing, frames, and leg threading.
+The Leg Drag Counter to Half Guard starts with frames on the passer. You shrimp away, pull your trapped knee back and thread your outside leg through.
 
 ### [[Transitions/Leg Drag Escape to Closed Guard|Leg Drag Escape to Closed Guard]]
 
-Master Leg Drag Escape to Closed Guard in BJJ. Frame, hip escape, and leg recovery sequence to neutralize leg drag passing and recover offensive guard.
+Leg Drag Escape to Closed Guard frames on their shoulder and hip. You hip escape away, pull your trapped knee to your chest and cross your ankles behind them.
 
 ### [[Transitions/Leg Drag Pass|Leg Drag Pass]]
 
@@ -8211,23 +8211,23 @@ The Leg Drag Pass beats Open Guard by the near leg. Hold it with both hands, dra
 
 ### [[Transitions/Leg Drag Pass to Side Control|Leg Drag Pass to Side Control]]
 
-Master the Leg Drag Pass to Side Control in BJJ. Step-by-step consolidation from leg drag position into stable side control with expert techniques.
+Leg Drag Pass to Side Control locks in the pass. Get your crossface before letting go of the leg, then block their far hip and turn across their body.
 
 ### [[Transitions/Leg Drag While Clearing Lapel|Leg Drag While Clearing Lapel]]
 
-Master the Leg Drag While Clearing Lapel pass in BJJ. Simultaneous lapel clearing and leg drag technique for passing modern lapel guard systems.
+Leg Drag While Clearing Lapel passes Lapel Guard in one motion. You hold their lapel hand, grip the pants and pull the legs across as the wrap comes off.
 
 ### [[Transitions/Leg Drag from DLR|Leg Drag from DLR]]
 
-Master the leg drag pass from De La Riva Guard. Complete BJJ guide covering grip sequences, hook clearing, timing windows, and defensive counters for all levels.
+Leg Drag from DLR starts with a pants grip on the hooked side. You circle your leg free of the De La Riva hook and pull their leg across the body.
 
 ### [[Transitions/Leg Drag from Headquarters|Leg Drag from Headquarters]]
 
-Master the leg drag pass from headquarters in BJJ. Step-by-step guide covering execution mechanics, defensive counters, and training drills for guard passing.
+Leg Drag from Headquarters starts with their leg held between yours. You grip the ankle or heel, pull that leg across their body and pin it with your hips.
 
 ### [[Transitions/Leg Drag to Back Take|Leg Drag to Back Take]]
 
-Master Leg Drag to Back Take in BJJ. Execute this high-percentage transition from leg drag control to back control with systematic grip changes and hook insertion.
+Leg Drag to Back Take follows them as they turn away from your Leg Drag. You release the leg, take the seatbelt and put in the bottom hook, then the other.
 
 ### [[Transitions/Leg Drag to Crucifix|Leg Drag to Crucifix]]
 
@@ -8247,7 +8247,7 @@ From Leg Drag Control to Knee on Belly: hold the shoulder or the head so they ca
 
 ### [[Transitions/Leg Drag to Mount|Leg Drag to Mount]]
 
-Master the Leg Drag to Mount transition in BJJ. Step-by-step guide from Leg Drag Control to full Mount with execution details and defense strategies.
+Leg Drag to Mount is for when they stay flat. You secure the upper body, drive your hips in, let go of the crossed leg and swing your far leg over.
 
 ### [[Transitions/Leg Drag to North-South|Leg Drag to North-South]]
 
@@ -8255,11 +8255,11 @@ From Leg Drag Control to North-South: when the frames stop you, do not push thro
 
 ### [[Transitions/Leg Drag to Technical Mount|Leg Drag to Technical Mount]]
 
-Master the Leg Drag to Technical Mount transition in BJJ. Step-by-step execution from Leg Drag Control to dominant technical mount position.
+Leg Drag to Technical Mount keeps them on their side. You slide your near knee behind their back, release the leg and post your other leg in front.
 
 ### [[Transitions/Leg Extraction|Leg Extraction]]
 
-Master Leg Extraction escape from Estima Lock in BJJ. Step-by-step technique guide to free your trapped foot and recover guard position safely.
+Leg Extraction frees your foot from the Estima Lock. You turn your ankle against the pressure, frame on their hips and use your free leg to make room.
 
 ### [[Transitions/Leg Extraction Escape|Leg Extraction Escape]]
 
@@ -8267,55 +8267,55 @@ The Leg Extraction Escape leaves Gogoplata Control. Push the hips down, move the
 
 ### [[Transitions/Leg Extraction Escape from Entanglement|Leg Extraction Escape from Entanglement]]
 
-Master the Leg Extraction Escape from leg entanglements in BJJ. Step-by-step guide to freeing your trapped leg, protecting the heel, and recovering guard.
+Leg Extraction Escape from Entanglement clears their hold one point at a time: guard your heel, strip the grip, clear the inside hook and pull the leg out.
 
 ### [[Transitions/Leg Extraction Pass|Leg Extraction Pass]]
 
-Master the Leg Extraction Pass from leg entanglements. Step-by-step guide to freeing your trapped leg, clearing hooks, and advancing to half guard top.
+The Leg Extraction Pass frees your leg from their entanglement. Clear the heel grip, drive your chest forward, put your trapped knee to the mat and pass.
 
 ### [[Transitions/Leg Extraction from Cross Ashi|Leg Extraction from Cross Ashi]]
 
-Master Leg Extraction from Cross Ashi-Garami in BJJ. Systematic escape clearing crossed hooks, stripping heel grips, and recovering open guard safely.
+Leg Extraction from Cross Ashi starts by straightening your trapped leg. Strip the heel grip, push down their crossing leg, clear the hook and pull free.
 
 ### [[Transitions/Leg Extraction from Inside Ashi|Leg Extraction from Inside Ashi]]
 
-Learn the leg extraction escape from Inside Ashi-Garami in BJJ. Step-by-step guide to freeing your trapped leg and recovering safe guard position.
+Leg Extraction from Inside Ashi gets you out in order: turn your knee in to hide the heel, strip their grip, push off the inside leg, then the outside.
 
 ### [[Transitions/Leg Extraction from Lapel Wrap|Leg Extraction from Lapel Wrap]]
 
-Master Leg Extraction from Lapel Wrap in BJJ. Systematic method to escape Ringworm Guard lapel control and restore neutral passing position.
+Leg Extraction from Lapel Wrap is your way out of Ringworm Guard. Control their hand, make slack, peel the lapel off your leg and step back to a wide base.
 
 ### [[Transitions/Leg Extraction from Leg Knot|Leg Extraction from Leg Knot]]
 
-Master Leg Extraction from Leg Knot in BJJ. Systematic technique for disengaging from complex leg entanglements to establish dominant Half Guard Top position.
+Leg Extraction from Leg Knot holds their upper body down while you peel their hooks off your leg, ankle first and then knee, to settle in Half Guard.
 
 ### [[Transitions/Leg Extraction from Truck|Leg Extraction from Truck]]
 
-Master the leg extraction escape from Truck position in BJJ. Complete guide to freeing trapped legs, clearing boot pressure, and recovering to Turtle position.
+Leg Extraction from Truck frees you from their figure four. Protect your neck, clear the boot, circle your ankle, push the knee out and turtle up.
 
 ### [[Transitions/Leg Extraction to Combat Base|Leg Extraction to Combat Base]]
 
-Master leg extraction from lockdown in BJJ. Systematic method to free trapped leg and establish combat base for guard passing with proven techniques.
+Leg Extraction to Combat Base gets you out of Lockdown. With a crossface and hip control, you drive your hips forward and circle your leg out, not back.
 
 ### [[Transitions/Leg Extraction to Guard|Leg Extraction to Guard]]
 
-Master Leg Extraction to Guard from Ushiro Ashi-Garami. Learn systematic leg clearing to recover guard position with heel protection principles.
+Leg Extraction to Guard is your exit from Ushiro Ashi-Garami. Pull your toes back to guard the heel, hold their inside knee and push their hips away.
 
 ### [[Transitions/Leg Hook to Half Guard|Leg Hook to Half Guard]]
 
-Master the Leg Hook to Half Guard consolidation in BJJ. Learn weight transfer, upper body control, and systematic techniques to stabilize passing position.
+Leg Hook to Half Guard gives up a shaky hook on purpose. You keep the crossface and chest pressure, hold their far hip and reset to plain Half Guard.
 
 ### [[Transitions/Leg Hook to Side Control|Leg Hook to Side Control]]
 
-Master Leg Hook to Side Control pass in BJJ. Complete guide to clearing leg entanglement and establishing dominant side control with systematic pressure mechanics.
+Leg Hook to Side Control turns a leg hook in Half Guard into a finished pass, with upper body pressure growing while the hooked leg sweeps clear.
 
 ### [[Transitions/Leg Pummeling from Saddle|Leg Pummeling from Saddle]]
 
-Master leg pummeling from saddle position in BJJ. Step-by-step escape technique for downgrading dangerous entanglements to inside ashi-garami safely.
+Leg Pummeling from Saddle works your free leg inside their figure four. You guard your heel, make room with your hips and end in Inside Ashi-Garami.
 
 ### [[Transitions/Leg Recovery to De La Riva|Leg Recovery to De La Riva]]
 
-Master Leg Recovery to De La Riva from leg drag bottom. Extract trapped leg, insert DLR hook to re-establish offensive guard with sweeps and back takes.
+Leg Recovery to De La Riva gets you out of leg drag control. Frame on their shoulder, hip escape, circle the trapped leg free and hook it in at once.
 
 ### [[Transitions/Leg Weave Escape to Half Guard|Leg Weave Escape to Half Guard]]
 
@@ -8327,23 +8327,23 @@ Leg Weave Pass from half guard threads an arm between the legs to fold the knee 
 
 ### [[Transitions/Level Change Takedown|Level Change Takedown]]
 
-Master the level change takedown in BJJ. Complete guide to penetration steps, finishing mechanics, counters, and chain wrestling from standing position.
+The Level Change Takedown starts standing. You bend your knees to get your hips below theirs, step in, take their legs and drive through to Side Control.
 
 ### [[Transitions/Limp Leg Escape to Pass|Limp Leg Escape to Pass]]
 
-Master the Limp Leg Escape from Electric Chair in BJJ. Nullify lockdown pressure through deliberate leg relaxation and systematic extraction to pass.
+The Limp Leg Escape to Pass counters the Electric Chair. Get a crossface, relax your trapped leg fully, part their feet and pull your knee through to pass.
 
 ### [[Transitions/Limp leg extraction to Half Guard|Limp leg extraction to Half Guard]]
 
-Master Limp Leg Extraction to Half Guard in BJJ. Escape leg entanglements using strategic relaxation and precise hip movement to reach guard safety.
+Limp leg extraction to Half Guard starts in the Leg Knot. You frame on their hip, let your trapped leg go slack, hip escape and slide it out to recover.
 
 ### [[Transitions/Lockdown Break and Pass|Lockdown Break and Pass]]
 
-Master Lockdown Break and Pass in BJJ. Systematic leg extraction from Electric Chair to Side Control with limp leg concept and immediate passing.
+The Lockdown Break and Pass gets you out of the Electric Chair. Drive your chest forward, relax the trapped leg, open their foot triangle and pass.
 
 ### [[Transitions/Lockdown Break from Z-Lock|Lockdown Break from Z-Lock]]
 
-Master the Lockdown Break from Z-Lock Half Guard. Systematic leg extraction to neutralize lockdown control and restore standard half guard passing options.
+Lockdown Break from Z-Lock starts with a crossface and heavy hips. You remove their butterfly hook, straighten your leg slowly and strip the ankle hook.
 
 ### [[Transitions/Lockdown Escape to Half Guard Pass|Lockdown Escape to Half Guard Pass]]
 
@@ -8355,23 +8355,23 @@ Lockdown Recovery answers Modified Mount. The opponent's posted leg is the one t
 
 ### [[Transitions/Lockdown Whizzer Pass|Lockdown Whizzer Pass]]
 
-Master the Lockdown Whizzer Pass in BJJ. Use overhook control to counter the lockdown underhook, flatten your opponent, and complete the pass to side control.
+The Lockdown Whizzer Pass lets the bottom player take the underhook, then traps it with an overhook. Flatten them, free your leg and settle in Side Control.
 
 ### [[Transitions/Lockdown to Vaporizer|Lockdown to Vaporizer]]
 
-Master the Transition to Vaporizer from Lockdown in BJJ. Learn whip-up mechanics, underhook control, and hip drive to advance into this 10th Planet attacking platform.
+Lockdown to Vaporizer adds a deep underhook to your Lockdown. Pull in close, drive your hips up to whip them onto their side and settle the Vaporizer.
 
 ### [[Transitions/Lockdown to Z-Lock Half Guard|Lockdown to Z-Lock Half Guard]]
 
-Master the Transition to Z-Lock Half Guard from Lockdown top in BJJ. Convert a trapped lockdown position into dominant Z-Lock control with systematic leg reconfiguration.
+Lockdown to Z-Lock Half Guard is for the player on top. Circle your trapped knee inward until the Lockdown breaks, then drive that knee across their hip.
 
 ### [[Transitions/Long Step Around Ringworm|Long Step Around Ringworm]]
 
-Master Long Step Around Ringworm pass in BJJ. Navigate complex lapel configurations with long-step mechanics to reach side control or half guard.
+Long Step Around Ringworm goes around the lapel wraps instead of clearing them. You control their far hip, take a wide arcing step and drive your shoulder in.
 
 ### [[Transitions/Long Step Pass|Long Step Pass]]
 
-Master the Long Step Pass in BJJ. Complete guide to pressure passing open guard with step-by-step execution, defensive counters, and training progressions.
+The Long Step Pass beats Open Guard. You grip their pants or legs, step your outside leg deep past their hip, crossface and circle to Side Control.
 
 ### [[Transitions/Lumberjack Sweep|Lumberjack Sweep]]
 
@@ -8379,95 +8379,95 @@ The Lumberjack Sweep works from the underhook in half guard. Dig it deep on the 
 
 ### [[Transitions/Mat Return from Standing Rear Clinch|Mat Return from Standing Rear Clinch]]
 
-Master the mat return from standing rear clinch in BJJ. Complete guide to taking opponents down while maintaining dominant back control throughout the transition.
+Mat Return from Standing Rear Clinch takes a standing opponent down. You keep your chest on their back, sit your hip to the mat and put your hooks in.
 
 ### [[Transitions/Mat Return to Back Mount|Mat Return to Back Mount]]
 
-Learn Mat Return to Back Mount in BJJ. Step-by-step execution from Standing Back Control to grounded Back Control with hook establishment and control consolidation.
+Mat Return to Back Mount takes your standing back control to the floor. Tighten the harness, break their base, land connected and drive your heels inside.
 
 ### [[Transitions/Matrix Back Take|Matrix Back Take]]
 
-Master the Matrix Back Take from turtle. Step-by-step execution with control maintenance, weight distribution, and dynamic hip slide mechanics for securing back control.
+The Matrix Back Take threads your arm and leg between their elbow and knee. You slide your hips under them and come out the far side with a hook ready.
 
 ### [[Transitions/Matrix to Back Control|Matrix to Back Control]]
 
-Master the Matrix to Back Control counter in BJJ. Follow your opponent's rotation from top position to secure dominant back control with hooks and seatbelt.
+Matrix to Back Control answers their rolling back take by following it. Keep your chest glued to their back, put a hook in mid roll and lock the seatbelt.
 
 ### [[Transitions/Matrix to Side Control|Matrix to Side Control]]
 
-Master the Matrix to Side Control pass in BJJ. Learn to convert a defended Matrix back take into dominant side control with pressure, timing, and technique.
+Matrix to Side Control punishes a stopped Matrix roll. You break their grips, set the crossface, flatten them and hold the far hip as you free your legs.
 
 ### [[Transitions/Meathook Entry from Rubber Guard|Meathook Entry from Rubber Guard]]
 
-Master the Meathook Entry from Rubber Guard. Complete 10th Planet guide to climbing the shin over the trapped arm into Meathook overhook control with setup and counters.
+Meathook Entry from Rubber Guard walks your shin up their back until it clears the shoulder, then hooks over the trapped arm to break their posture.
 
 ### [[Transitions/Meathook to Gogoplata Control|Meathook to Gogoplata Control]]
 
-Learn Meathook to Gogoplata Control in BJJ. Transition from Rubber Guard arm isolation to throat control with systematic execution and counter strategies.
+Meathook to Gogoplata Control is for when they drive forward. You pull your shin off their arm, turn your hips and guide it diagonally across their throat.
 
 ### [[Transitions/Mission Control Entry from Rubber Guard|Mission Control Entry from Rubber Guard]]
 
-Master Mission Control entry from Rubber Guard in BJJ. Learn grip transitions, hip elevation mechanics, and timing to secure this dominant 10th Planet position.
+Mission Control Entry from Rubber Guard breaks posture, then threads your arm under your own raised shin and locks it against their trapped shoulder.
 
 ### [[Transitions/Mission Control Recovery|Mission Control Recovery]]
 
-Master Mission Control Recovery in BJJ. Learn to return to rubber guard control when a gogoplata attempt fails, preserving position and offensive cycling.
+Mission Control Recovery is for a failing gogoplata. You keep the overhook, lower your hips a little, take your shin off their throat and set the guard again.
 
 ### [[Transitions/Morote Seoi Nage|Morote Seoi Nage]]
 
-Master Morote Seoi Nage in BJJ. Complete two-handed shoulder throw guide with setup, execution steps, counters, and defensive strategies from standing.
+Morote Seoi Nage is a throw from standing with both of their sleeves held. You pull them forward, turn in low under their hips and throw them over your back.
 
 ### [[Transitions/Mount Control|Mount Control]]
 
-Master mount control in BJJ. Maintain dominant position against escapes using base adjustments, pressure distribution, and frame elimination techniques.
+Mount Control is the work of holding Mount as they try to escape. Post a hand against bridges, block shrimps with your knee, swim past frames and recenter.
 
 ### [[Transitions/Mount Escape to Half Guard Back Take|Mount Escape to Half Guard Back Take]]
 
-Master Mount Escape to Half Guard Back Take in BJJ. Multi-step escape combining bridge, half guard recovery, and back take during opponent's leg extraction.
+Mount Escape to Half Guard Back Take recovers Half Guard with an underhook from under Mount. As they pull their leg out, you come up and take the back.
 
 ### [[Transitions/Mount to 3-4 Mount|Mount to 3-4 Mount]]
 
-Master the Transition to 3-4 Mount from standard mount. Learn asymmetric leg repositioning, weight shifting mechanics, and setup conditions for this BJJ mount variation.
+Mount to 3-4 Mount loads your weight on one knee, then slides the other leg out and plants that foot outside their body, opening ways to S Mount.
 
 ### [[Transitions/Mount to Armbar|Mount to Armbar]]
 
-Master the Mount to Armbar transition in BJJ. Complete guide to executing the armbar from mount with setup, pivot mechanics, and submission chains.
+Mount to Armbar pins one of their pushing arms to your chest. You turn toward their head, slide a leg across the face and sit back into Armbar Control.
 
 ### [[Transitions/Mount to Knee on Belly|Mount to Knee on Belly]]
 
-Master the Mount to Knee on Belly transition in BJJ. Complete guide covering setup, weight shift mechanics, and establishing dynamic KOB pressure control.
+Mount to Knee on Belly trades your straddle for one knee on the solar plexus. Take your grips, post one foot wide, shift forward and lift the other knee.
 
 ### [[Transitions/Mount to Modified Mount|Mount to Modified Mount]]
 
-Master the Mount to Modified Mount transition in BJJ. Post one leg, climb the hips high, and convert symmetric mount into a bridge-resistant armbar platform.
+Mount to Modified Mount climbs your hips high, posts one leg out wide and keeps the other knee across their torso, ready for an attack on the arm.
 
 ### [[Transitions/Mount to Technical Mount|Mount to Technical Mount]]
 
-Master the Mount to Technical Mount transition in BJJ. Complete guide to posting the leg, shifting hips, and creating armbar and back take angles from mount.
+Mount to Technical Mount follows them as they turn away. You get upper body control, post your far leg out and slide your near leg under as a hook.
 
 ### [[Transitions/Mounted Crucifix Entry|Mounted Crucifix Entry]]
 
-Master Mounted Crucifix Entry from S Mount in BJJ. Step-by-step arm isolation to trap opponent's limbs and establish dominant crucifix control position.
+The Mounted Crucifix Entry starts in S Mount. When their far arm crosses over, you shift forward, thread your leg over it and clamp your knees on both arms.
 
 ### [[Transitions/Mounted Crucifix to S Mount|Mounted Crucifix to S Mount]]
 
-Learn the Mounted Crucifix to S Mount transition in BJJ. Step-by-step execution for arm isolation attacks and positional advancement to high-percentage submissions.
+Mounted Crucifix to S Mount turns your hips toward the arm you keep, takes one leg out of the crucifix and brings it across their neck and chest.
 
 ### [[Transitions/Mounted Triangle|Mounted Triangle]]
 
-Master Mounted Triangle from Modified Mount. Step-by-step entry from mount to triangle control with arm isolation, angle cutting, and finishing mechanics.
+The Mounted Triangle starts in Modified Mount. You isolate one arm, angle your hips toward it, swing your posted leg over their head and lock a figure four.
 
 ### [[Transitions/Mounted Triangle Squeeze|Mounted Triangle Squeeze]]
 
-Master the mounted triangle squeeze in BJJ. Expert guide to tightening triangle pressure, optimizing angle mechanics, and building finishing pressure from top.
+The Mounted Triangle Squeeze tightens a triangle from on top. Check the lock, pull their head toward the trapped arm, angle your hips and squeeze bit by bit.
 
 ### [[Transitions/Mounted Triangle to S Mount|Mounted Triangle to S Mount]]
 
-Master the mounted triangle to S mount transition in BJJ. Learn systematic leg repositioning and arm isolation to convert triangle control into armbar setup.
+Mounted Triangle to S Mount gives up a defended choke for an armbar position. Hold the wrist, uncross your ankles, move your legs and keep the arm isolated.
 
 ### [[Transitions/Muscle Sweep|Muscle Sweep]]
 
-Master the Muscle Sweep from Closed Guard to Mount. Learn setup, grip mechanics, hip angle creation, explosive timing, and defensive counter-strategies.
+The Muscle Sweep from Closed Guard uses collar and sleeve grips. Break their posture, angle your hips, then lift and pull to roll them and land in Mount.
 
 ### [[Transitions/New York Control Entry from Rubber Guard|New York Control Entry from Rubber Guard]]
 
@@ -8475,7 +8475,7 @@ The New York Control Entry from Rubber Guard keeps a deep overhook locked as the
 
 ### [[Transitions/New York Control Escape|New York Control Escape]]
 
-Master New York Control Escape in BJJ. Systematic overhook extraction, posture recovery, and passing strategies against rubber guard control positions.
+New York Control Escape frees your trapped arm before touching their leg. With the arm out, you push the leg off your shoulder and recover posture.
 
 ### [[Transitions/New York Control to Invisible Collar|New York Control to Invisible Collar]]
 
@@ -8483,11 +8483,11 @@ New York Control to Invisible Collar isolates an arm and clears the neck before 
 
 ### [[Transitions/New York Entry from Rubber Guard|New York Entry from Rubber Guard]]
 
-Learn the New York entry from Rubber Guard position. Complete guide covering overhook threading mechanics, shin control, and 10th Planet system progression.
+New York Entry from Rubber Guard lets your shin hold on its own while your arm swims deep around their trapped arm. Your other hand then takes the shin.
 
 ### [[Transitions/New York Pass to Side Control|New York Pass to Side Control]]
 
-Master the New York pass to side control in BJJ. Complete guide to escaping rubber guard with systematic posture recovery and pressure passing technique.
+New York Pass to Side Control rebuilds from a folded posture. Widen your knees, fight their grip on the shin, corkscrew your arm out and drive the knee in.
 
 ### [[Transitions/New York to Invisible Collar|New York to Invisible Collar]]
 
@@ -8499,55 +8499,55 @@ The North-South Escape starts with frames, before the chest settles on you. Guar
 
 ### [[Transitions/North-South Recovery from Jailbreak|North-South Recovery from Jailbreak]]
 
-Master the North-South Recovery from Jailbreak in BJJ. Learn weight redistribution, hip clearing, and pressure consolidation to secure dominant north-south control.
+North-South Recovery from Jailbreak stops pushing into their legs. From a crossface or collar tie, you walk in a circle around their head to North-South.
 
 ### [[Transitions/North-South to Kimura|North-South to Kimura]]
 
-Master North-South to Kimura transition in BJJ. Step-by-step arm isolation and figure-four grip control from dominant top position to Kimura Trap.
+North-South to Kimura takes the near arm from your pin. You pull the wrist across their body, lock a figure four grip and move into the Kimura Trap.
 
 ### [[Transitions/Old School Pass|Old School Pass]]
 
-Master the Old School Pass in BJJ. Systematic guide to breaking lockdown control and passing half guard to side control with pressure techniques.
+The Old School Pass starts with a deep whizzer and crossface. Flatten them, wear down the Lockdown, pull your leg free and slide through to Side Control.
 
 ### [[Transitions/Old School Position Sweep|Old School Position Sweep]]
 
-Master the Old School Position Sweep from half guard lockdown. Expert guide to sweep mechanics, timing, counters, and drilling progressions for BJJ athletes.
+The Old School Position Sweep is done from your side with Lockdown, underhook and head wrap. Stretch their trapped leg, drive in a circle and roll up to Mount.
 
 ### [[Transitions/Old School Sweep|Old School Sweep]]
 
-Master the Old School Sweep from half guard lockdown. Step-by-step execution guide with timing, counters, and defensive strategies for this 10th Planet sweep.
+The Old School Sweep reverses them from Half Guard. Lock their leg in Lockdown, dig the underhook, wrap the head, pump and roll them over to land in Mount.
 
 ### [[Transitions/Old School to Half Guard|Old School to Half Guard]]
 
-Master the Old School to Half Guard transition in BJJ. Recover from a stalled lockdown to standard half guard with improved framing and sweep options.
+Old School to Half Guard gives up a stalled Lockdown. You set a forearm frame, let go of the head, unhook your bottom foot and bring in a knee shield.
 
 ### [[Transitions/Omoplata Sweep|Omoplata Sweep]]
 
-Master the Omoplata Sweep from closed guard in BJJ. Step-by-step execution combining shoulder lock threat with sweeping mechanics to reach mount.
+The Omoplata Sweep from Closed Guard threatens the shoulder lock first. When they commit to defending it, you use that motion to roll them and take Mount.
 
 ### [[Transitions/Omoplata from Lasso|Omoplata from Lasso]]
 
-Master the Omoplata from Lasso Guard in BJJ. Complete guide to converting lasso control into shoulder lock position with sweep chains and transitions.
+Omoplata from Lasso starts with a deep lasso and sleeve grip. Break their posture, swing the lasso leg over the trapped shoulder and turn your hips around.
 
 ### [[Transitions/Omoplata to Back|Omoplata to Back]]
 
-Master the Omoplata to Back transition in BJJ. Convert your opponent's forward roll escape into dominant back control with hooks and seatbelt grip.
+Omoplata to Back follows their forward roll out of the shoulder lock. You ride the trapped shoulder through, then add a hook, the seatbelt and a second hook.
 
 ### [[Transitions/Omoplata to Sweep|Omoplata to Sweep]]
 
-Learn the Omoplata to Sweep transition in BJJ. Step-by-step execution from Omoplata Control to Mount with defensive counters and training drills.
+Omoplata to Sweep waits for them to roll forward or post their free hand. Control that arm, drive your hips up and follow them over to finish in Mount.
 
 ### [[Transitions/Open Guard to Collar Sleeve Guard|Open Guard to Collar Sleeve Guard]]
 
-Learn to establish collar sleeve guard from open guard bottom. Master grip sequencing, foot placement, and angle creation to build a powerful attacking platform.
+Open Guard to Collar Sleeve Guard is a grip sequence from bottom: your feet keep distance, you take the cross collar first, then the sleeve on that side.
 
 ### [[Transitions/Open Guard to De La Riva|Open Guard to De La Riva]]
 
-Master the Open Guard to De La Riva Guard transition in BJJ. DLR hook establishment, grip sequencing, and guard upgrade techniques for serious grapplers.
+Open Guard to De La Riva threads your outside foot around their lead leg. Take the ankle or pants first, angle your hips and set the hook behind the knee.
 
 ### [[Transitions/Open Guard to Deep Half|Open Guard to Deep Half]]
 
-Learn Open Guard to Deep Half transition in BJJ. Step-by-step execution from Open Guard Bottom to Deep Half Guard with sweep setups and timing.
+Open Guard to Deep Half is a dive under a passing opponent. You hip escape for an angle, get your head below their near leg and underhook the far one.
 
 ### [[Transitions/Open Guard to Demi Guard|Open Guard to Demi Guard]]
 
@@ -8555,7 +8555,7 @@ Open Guard to Demi Guard in gi BJJ: learn the starting controls, movement sequen
 
 ### [[Transitions/Open Guard to Double Sleeve Guard|Open Guard to Double Sleeve Guard]]
 
-Master the transition to Double Sleeve Guard in BJJ. Learn grip sequencing, foot placement, and distance control to establish bilateral sleeve dominance from open guard.
+Open Guard to Double Sleeve Guard takes one cuff and then the other while your feet frame on their hips. With both held, you pull your elbows tight.
 
 ### [[Transitions/Open Guard to Double Unders|Open Guard to Double Unders]]
 
@@ -8563,143 +8563,143 @@ Establish the Double Unders stacking control from Open Guard top. Setup, both-le
 
 ### [[Transitions/Open Guard to Feet on Hips Guard|Open Guard to Feet on Hips Guard]]
 
-Master the transition to feet on hips guard in BJJ. Learn setup mechanics, grip sequences, and hip positioning to establish distance control from open guard.
+Open Guard to Feet on Hips Guard lifts your hips and plants the balls of both feet on their hip bones. You push with your legs while fighting for grips.
 
 ### [[Transitions/Osoto Gari|Osoto Gari]]
 
-Master Osoto Gari, the fundamental judo throw adapted for BJJ. Step-by-step takedown from Standing Position to Side Control with complete attacker and defender guides.
+Osoto Gari is a throw from standing. You take collar and sleeve, load their weight onto one leg and reap it from outside while driving them backward.
 
 ### [[Transitions/Ouchi Gari|Ouchi Gari]]
 
-Master Ouchi Gari inner reap takedown in BJJ. Step-by-step execution from standing clinch to side control with combinations, counters, and defense strategies.
+Ouchi Gari, the major inner reap, sweeps their leg out from the inside as you drive them back to the rear corner. It usually lands you in Side Control.
 
 ### [[Transitions/Outside Ashi Entry|Outside Ashi Entry]]
 
-Master the Outside Ashi Entry from standing to leg entanglements. Complete guide covering setup, execution, counters, and defensive strategies for modern no-gi.
+The Outside Ashi Entry goes from standing to the mat. Grip, drop your level, hold their lead leg tight and lower your outside hip into Outside Ashi-Garami.
 
 ### [[Transitions/Outside Ashi to Inside Ashi|Outside Ashi to Inside Ashi]]
 
-Master Outside Ashi to Inside Ashi counter-entanglement in BJJ. Guide to reversing leg lock position through leg threading, hip mechanics, and systematic reversal.
+Outside Ashi to Inside Ashi answers being caught in their leg entanglement. Protect your heel, frame on their hips and thread your free leg across their hip.
 
 ### [[Transitions/Outside Ashi to Leg Knot|Outside Ashi to Leg Knot]]
 
-Master the Outside Ashi to Leg Knot entry in BJJ. Weave your legs through the opponent's to consolidate the knotted entanglement and open heel hook and saddle attacks.
+Outside Ashi to Leg Knot weaves your legs through theirs. Pinch the trapped leg, step your free leg over their far leg and hook that foot back underneath.
 
 ### [[Transitions/Outside Heel Hook Adjustment|Outside Heel Hook Adjustment]]
 
-Master the Outside Heel Hook Adjustment from Ushiro Ashi-Garami. Grip changes, hip repositioning, and finishing mechanics for advanced leg lock systems.
+The Outside Heel Hook Adjustment restores the finish once they invert and leave you in Ushiro Ashi-Garami. Pinch your knees, catch the heel and turn your hips.
 
 ### [[Transitions/Outside to Ushiro Ashi|Outside to Ushiro Ashi]]
 
-Master the Outside to Ushiro Ashi-Garami transition. Complete guide covering leg entanglement rotation, grip maintenance, and control through inversion.
+Outside to Ushiro Ashi follows their inversion instead of losing the leg. You tighten the figure-four, turn your hips with theirs and keep your inside hook.
 
 ### [[Transitions/Over-Under Pass|Over-Under Pass]]
 
-Master the Over-Under Pass in BJJ. Pressure-based guard pass from Half Guard Top to Side Control using stacking mechanics and lateral hip circulation.
+The Over-Under Pass from Half Guard stacks their hips with one arm under a leg and the other over the far leg. You then circle your hips into Side Control.
 
 ### [[Transitions/Overhook Control Sweep|Overhook Control Sweep]]
 
-Master the Overhook Control Sweep in BJJ. Complete guide to sweeping from bottom whizzer grip to mount with execution steps, counters, and defense strategies.
+The Overhook Control Sweep starts with their arm clamped under your armpit. Add a butterfly hook, angle your hips to that side and roll them over into Mount.
 
 ### [[Transitions/Overhook Escape|Overhook Escape]]
 
-Master Overhook Escape from New York Control. Step-by-step arm extraction mechanics with timing cues and spiral motion technique for rubber guard defense.
+The Overhook Escape frees your arm from New York Control. Widen your knees, wait for their grip to adjust, turn your shoulder forward and drive elbow to hip.
 
 ### [[Transitions/Overhook Extraction|Overhook Extraction]]
 
-Master Overhook Extraction from New York Top. Step-by-step arm extraction against rubber guard control with corkscrew mechanics and guard passing chains.
+Overhook Extraction gets your arm out of the New York overhook. Set a wide base, point your elbow at your own hip and corkscrew it free, never straight back.
 
 ### [[Transitions/Overhook Guard Sweep|Overhook Guard Sweep]]
 
-Master the Overhook Guard Sweep in BJJ. Step-by-step guide to executing this high-percentage closed guard sweep to mount using deep overhook arm control.
+The Overhook Guard Sweep takes away one of their posts with a deep overhook. You control the free wrist, escape your hips to that side and roll them to Mount.
 
 ### [[Transitions/Overhook Pass to Side Control|Overhook Pass to Side Control]]
 
-Master the Overhook Pass to Side Control in BJJ. Complete guide to converting whizzer grip into dominant side position through systematic pressure passing.
+The Overhook Pass to Side Control keeps your armpit sealed on their arm. Flatten them with your hips, walk toward their head and clear the legs to Side Control.
 
 ### [[Transitions/Overhook Strip from Diamond Guard|Overhook Strip from Diamond Guard]]
 
-Master the Overhook Strip from Diamond Guard in BJJ. Learn systematic grip-stripping mechanics to neutralize the overhook and escape diamond guard to closed guard top.
+Overhook Strip from Diamond Guard takes away the arm trap. Hold the wrist of the overhooking arm, keep your hips forward and circle your elbow free.
 
 ### [[Transitions/Overhook Sweep|Overhook Sweep]]
 
-Master the Overhook Sweep from closed guard in BJJ. Complete guide covering execution, chain attacks, defense strategies, and training progressions.
+The Overhook Sweep catches the arm they post on the mat in Closed Guard. Overhook it, angle your hips away, open your guard and roll them over into Mount.
 
 ### [[Transitions/Overhook to Closed Guard|Overhook to Closed Guard]]
 
-Master the Overhook to Closed Guard transition in BJJ. Learn guard consolidation techniques using overhook control to lock closed guard and expand your offense.
+Overhook to Closed Guard trades a threatened overhook for locked legs. Pull their posture down, control the free arm, walk your hips in and cross your ankles.
 
 ### [[Transitions/Overhook to Half Guard|Overhook to Half Guard]]
 
-Master the Overhook to Half Guard transition in BJJ. Learn to convert bottom whizzer control into half guard for sweeps, back takes, and guard offense.
+Overhook to Half Guard is for an overhook that is losing its hold. Tighten it once more, hip out diagonally and thread your inside leg between their legs.
 
 ### [[Transitions/Pass Butterfly Hook Control|Pass Butterfly Hook Control]]
 
-Master passing butterfly hook control in BJJ. Step-by-step guide covering hook neutralization, upper body control, pressure management, and side control arrival.
+Pass Butterfly Hook Control wins the grips and posture first. Pin the near hook, slide your knee through, then switch your hips to clear the far hook and pass.
 
 ### [[Transitions/Pass Collar Sleeve Guard|Pass Collar Sleeve Guard]]
 
-Learn to pass collar sleeve guard in BJJ. Complete guide covering grip breaks, posture control, and systematic passing strategies against open guard grips.
+Pass Collar Sleeve Guard removes their grips one at a time, collar first. Pin the freed hand, strip the sleeve grip and drive your chest through the middle.
 
 ### [[Transitions/Pass Double Sleeve Guard|Pass Double Sleeve Guard]]
 
-Master passing Double Sleeve Guard in BJJ. Complete guide to breaking bilateral sleeve grips, creating angles, and completing the pass to side control.
+Pass Double Sleeve Guard breaks the shallower sleeve grip first. Grab a leg at once, step to that side, deal with the second grip and drive your hips past.
 
 ### [[Transitions/Pass Feet on Hips Guard|Pass Feet on Hips Guard]]
 
-Master passing the feet on hips guard in BJJ. Complete guide to breaking leg frames, establishing grip control, and executing systematic passes from top.
+Pass Feet on Hips Guard starts with both pant legs gripped at the knees. You push one foot off your hip, pin that leg to the mat and then deal with the other.
 
 ### [[Transitions/Pass Half Butterfly|Pass Half Butterfly]]
 
-Master the Pass Half Butterfly guard pass in BJJ. Learn to neutralize the butterfly hook and complete the pass to side control with systematic technique.
+Pass Half Butterfly takes the lift out of their one hook. Set the crossface, put your weight forward, hips low, then slide your knee through to Side Control.
 
 ### [[Transitions/Pass Inverted Lasso Guard|Pass Inverted Lasso Guard]]
 
-Master passing the inverted lasso guard in BJJ. Complete guide to arm extraction, stack passes, and counter-inversion techniques for defeating advanced sport guard systems.
+Pass Inverted Lasso Guard begins by holding their free leg. You break the sleeve grip, press to flatten them, pull your arm out of the lasso and clear the legs.
 
 ### [[Transitions/Pass K-Guard|Pass K-Guard]]
 
-Master the K-Guard pass in BJJ. Systematic approach to neutralizing inverted hook systems, breaking guard retention, and advancing to side control.
+Pass K-Guard takes apart both hooks before moving on. Win the grips, drive your trapped knee to the mat, deal with the butterfly hook and flatten their back.
 
 ### [[Transitions/Pass Overhook Guard|Pass Overhook Guard]]
 
-Master passing Overhook Guard in BJJ. Complete technical guide covering grip stripping, shoulder pressure mechanics, and systematic passing to side control.
+Passing Overhook Guard means dealing with the overhook first: strip it or drive your shoulder through it, then clear the legs and settle into Side Control.
 
 ### [[Transitions/Pass Piranha Guard|Pass Piranha Guard]]
 
-Learn how to pass Piranha Guard in BJJ. Systematic grip-breaking, posture management, and passing sequences against this advanced lapel-based guard.
+Pass Piranha Guard strips the lapel threaded between their legs. Anchor on the pants, widen your base, clear the most dangerous grip first and pass to the side.
 
 ### [[Transitions/Pass Pocket Half|Pass Pocket Half]]
 
-Master the Pocket Half Guard pass in BJJ. Complete guide to completing the pass from underhook control to side control with systematic pressure techniques.
+Pass Pocket Half comes after you have won the underhook. Deepen it, drive your hips down to close the pocket, flatten them and only then pull your leg out.
 
 ### [[Transitions/Pass Reverse Half|Pass Reverse Half]]
 
-Master passing Reverse Half Guard in BJJ. Complete guide to leg extraction, pressure passing, and systematic techniques for completing the pass to side control.
+Pass Reverse Half finishes a pass begun by circling behind their guard. Pin the far hip, switch your hips, draw the knee out and turn into Side Control.
 
 ### [[Transitions/Pass Russian Leg Lasso|Pass Russian Leg Lasso]]
 
-Master the Russian Leg Lasso guard pass in BJJ. Systematic approach to dismantling grips, neutralizing the lasso, and completing the pass to side control.
+Pass Russian Leg Lasso works through the grips in order. You hold their free leg, break the collar grip, then the sleeve, step wide and push off the lasso.
 
 ### [[Transitions/Pass Shin-to-Shin Guard|Pass Shin-to-Shin Guard]]
 
-Master passing Shin-to-Shin Guard in BJJ. Learn shin clearing mechanics, pressure passing sequences, and countering guard transitions to secure side control.
+Pass Shin-to-Shin Guard starts with the grip fight. Then circle away from their shin to clear it instead of pushing forward, and drive your lead knee across.
 
 ### [[Transitions/Pass Squid Guard|Pass Squid Guard]]
 
-Master passing Squid Guard in BJJ. Complete guide to clearing lapel entanglements, maintaining posture, and systematically completing the pass to side control.
+Pass Squid Guard deals with the lapel before any passing. Stay upright, hold their free hand, strip the wrap, remove the threading hook and then drive past.
 
 ### [[Transitions/Pass Vaporizer Position|Pass Vaporizer Position]]
 
-Master passing the Vaporizer position in BJJ. Step-by-step guide to clearing the lockdown, countering whip-up pressure, and establishing side control top.
+Pass Vaporizer Position fights the underhook and the lockdown together. Set a deep whizzer, point your trapped knee to the mat and work your heel free to pass.
 
 ### [[Transitions/Pass Z-Guard|Pass Z-Guard]]
 
-Master passing the Z-Guard in BJJ. Complete guide to collapsing the knee shield, winning the underhook battle, and completing the pass to side control.
+Pass Z-Guard attacks their raised knee shield from an angle. Win the underhook or crossface, press the shield down, clear the legs and take Side Control.
 
 ### [[Transitions/Pass Z-Lock|Pass Z-Lock]]
 
-Master passing Z-Lock Half Guard in BJJ. Systematic approach to neutralizing lockdown mechanics, freeing the trapped leg, and advancing to side control.
+Pass Z-Lock sets the crossface and shoulder pressure first. You extend the trapped knee, strip the lockdown, then the butterfly hook, and cut your knee through.
 
 ### [[Transitions/Pass from Demi Guard|Pass from Demi Guard]]
 
@@ -8715,23 +8715,23 @@ The Pendulum Sweep goes from Closed Guard to Mount. Hold sleeve and collar, open
 
 ### [[Transitions/Peruvian Necktie Setup|Peruvian Necktie Setup]]
 
-Learn Peruvian Necktie Setup in BJJ. Step-by-step execution from Front Headlock with leg threading mechanics, overhook control, and finishing sequences.
+The Peruvian Necktie Setup starts in Front Headlock. You overhook their near arm, drop to your hip and thread a leg underneath to choke against their shoulder.
 
 ### [[Transitions/Peterson Roll|Peterson Roll]]
 
-Master the Peterson Roll escape from turtle in BJJ. Step-by-step execution for reversing position and achieving top control with expert technique.
+The Peterson Roll answers a reach from behind when you are in Turtle. Catch their wrist, post your far arm and shoot your near hip through to roll on top.
 
 ### [[Transitions/Piranha Guard Sweep|Piranha Guard Sweep]]
 
-Master the Piranha Guard Sweep in BJJ. Lapel-based sweep to mount using collar tension and hip mechanics. Full attacker and defender breakdown included.
+The Piranha Guard Sweep uses their lapel, fed through your legs, as a pulley. Pull them forward, hip out, add a butterfly hook and drive over into Mount.
 
 ### [[Transitions/Piranha to Worm Guard|Piranha to Worm Guard]]
 
-Master the Piranha to Worm Guard transition in BJJ. Learn to convert lapel threading into a worm wrap for enhanced sweeping power and back take setups.
+Piranha to Worm Guard moves their lapel from between your legs to around their lead leg. Set a De La Riva hook, feed the tail around and trap it with your shin.
 
 ### [[Transitions/Pocket Half Pass|Pocket Half Pass]]
 
-Master the Pocket Half Pass in BJJ. Complete guide to passing from pocket half guard using underhook pressure, leg extraction, and systematic side control advancement.
+The Pocket Half Pass finishes what a deep underhook and chest pressure began. Free your trapped leg with a knee slice or windshield wiper into Side Control.
 
 ### [[Transitions/Position reversal sweep to top|Position reversal sweep to top]]
 
@@ -8739,11 +8739,11 @@ The Position reversal sweep to top stays in 50-50 Guard but puts you above. Win 
 
 ### [[Transitions/Posture Break from Mission Control|Posture Break from Mission Control]]
 
-Master the posture break from Mission Control in BJJ. Learn to dismantle rubber guard control, strip grips, recover posture, and escape to closed guard.
+The Posture Break from Mission Control strips their head control first. Then post on their hip and drive up with your hips, turning the trapped shoulder out.
 
 ### [[Transitions/Posture Defense from Rear Triangle|Posture Defense from Rear Triangle]]
 
-Master posture defense from rear triangle in BJJ. Learn systematic posture recovery, frame creation, and escape mechanics from this dangerous choke position.
+Posture Defense from Rear Triangle starts with a tucked chin. Push their locking ankle down, drive your shoulders back and walk your hips away.
 
 ### [[Transitions/Posture Recovery|Posture Recovery]]
 
@@ -8755,15 +8755,15 @@ Against Carni, release the shoulder clamp, triceps control and head-side leg bef
 
 ### [[Transitions/Posture Recovery from Diamond Guard|Posture Recovery from Diamond Guard]]
 
-Learn posture recovery from diamond guard in BJJ. Systematic approach to breaking the overhook-head control frame, restoring upright posture, and neutralizing closed guard offense.
+Posture Recovery from Diamond Guard breaks the head control before the overhook. Circle your head out, post on their hip and drive your hips back to sit up.
 
 ### [[Transitions/Posture Recovery from Meathook|Posture Recovery from Meathook]]
 
-Master Posture Recovery from Meathook in BJJ. Learn systematic grip stripping, posture recovery mechanics, and guard passing from Rubber Guard control.
+Posture Recovery from Meathook puts freeing the trapped arm first. Widen your base with the free arm, weaken their grip and spiral the arm out as they move.
 
 ### [[Transitions/Posture Recovery from Mission Control|Posture Recovery from Mission Control]]
 
-Master posture recovery from Mission Control in BJJ. Complete guide to breaking rubber guard, fighting grips, and escaping shoulder isolation from top position.
+Posture Recovery from Mission Control goes by small steps. You strip the head grips, shift weight off the trapped shoulder, raise your chin and free the arm.
 
 ### [[Transitions/Posture Recovery from Zombie|Posture Recovery from Zombie]]
 
@@ -8775,15 +8775,15 @@ Posture recovery from Crackhead Control opens the two-leg high clinch before the
 
 ### [[Transitions/Posture Up from Gogoplata|Posture Up from Gogoplata]]
 
-Master the Posture Up escape from Gogoplata Control in BJJ. Learn systematic head extraction, posture recovery mechanics, and safe escape to open guard.
+Posture Up from Gogoplata gets you out from under a shin across the throat. Turn your chin, hold their hips, work on the foot behind your head and rise.
 
 ### [[Transitions/Posture Up from Mounted Triangle|Posture Up from Mounted Triangle]]
 
-Master the posture up escape from mounted triangle in BJJ. Learn frame-based defense, triangle lock disruption, and systematic guard recovery.
+Posture Up from Mounted Triangle frames on their hips before lifting. Break the angle of the lock, work your trapped arm out and recover to Half Guard.
 
 ### [[Transitions/Posture Up from Triangle|Posture Up from Triangle]]
 
-Master the Posture Up from Triangle escape in BJJ. Break triangle control with systematic posture recovery to reach open guard safely and effectively.
+Posture Up from Triangle starts with your hands connected behind their hips. Tuck your chin, drive your hips forward and up, and pull your head free.
 
 ### [[Transitions/Posture from Chill Dog|Posture from Chill Dog]]
 
@@ -8791,31 +8791,31 @@ Posture recovery from Chill Dog frees the isolated arm and high-leg connection b
 
 ### [[Transitions/Posture from Williams Guard|Posture from Williams Guard]]
 
-Master posture recovery from Williams Guard in BJJ. Complete guide to neutralizing shoulder lock control, extracting your arm, and returning to closed guard.
+Posture from Williams Guard protects your shoulder first. Base on your free hand, circle the trapped elbow out in small movements and shift your weight back.
 
 ### [[Transitions/Posture in Triangle Escape|Posture in Triangle Escape]]
 
-Master posture recovery to escape triangle chokes in BJJ. Step-by-step guide covering spinal alignment, stacking pressure, and transitions to half guard top.
+Posture in Triangle Escape drives your hips up and forward to sit tall inside their triangle. Tuck your chin, pin your elbow in and hold their hip down.
 
 ### [[Transitions/Pressure Pass|Pressure Pass]]
 
-Master the Pressure Pass in BJJ. Complete guide to heavy pressure guard passing with systematic weight distribution, crossface control, and incremental advancement.
+The Pressure Pass works from Combat Base by weight, not speed. You pin their legs, drive your chest in, take a crossface or underhook and clear the near leg.
 
 ### [[Transitions/Pressure Pass Through Squid|Pressure Pass Through Squid]]
 
-Master pressure passing through squid guard in BJJ. Defeat arm lapel configurations with heavy chest pressure and systematic angle changes to reach side control.
+The Pressure Pass Through Squid starts with a deep collar grip. Drive your chest in until the hip space is gone, walk your legs around and take the crossface.
 
 ### [[Transitions/Pressure Pass from Leg Knot|Pressure Pass from Leg Knot]]
 
-Master the Pressure Pass from Leg Knot in BJJ. Systematic guide to disengaging leg entanglements and advancing to half guard through pressure-based passing.
+The Pressure Pass from Leg Knot gives up the leg locks to pass. You set a crossface, put your chest weight forward and slide the trapped knee across to get out.
 
 ### [[Transitions/Pressure Through Squid Guard|Pressure Through Squid Guard]]
 
-Master pressure passing through Squid Guard in BJJ. Systematic approach to neutralizing lapel control and advancing to half guard using weight and posture.
+Pressure Through Squid Guard loosens the lapel wrap gradually. Base wide, hold their free hand, drive your shoulder in and collapse the guard into Half Guard.
 
 ### [[Transitions/Pressure from Shin-to-Shin|Pressure from Shin-to-Shin]]
 
-Master the pressure pass from Shin-to-Shin Guard. Step-by-step guide covering weight application, shin clearing, and advancing to Half Guard for BJJ top players.
+Pressure from Shin-to-Shin loads weight onto their shin until its angle gives way. Grip first, drop your hips, then slide your knee across their thigh.
 
 ### [[Transitions/Progression to Zombie|Progression to Zombie]]
 
@@ -8823,107 +8823,107 @@ Progression to Zombie starts the contested hand-clearing pummel from Mission Con
 
 ### [[Transitions/Pull Guard from Combat Base|Pull Guard from Combat Base]]
 
-Learn to pull closed guard from combat base bottom in BJJ. Complete guide to breaking posture, closing guard, and establishing bottom control effectively.
+Pull Guard from Combat Base trades the open exchange for Closed Guard. Grip their upper body, break the kneeling posture and walk your feet up to cross them.
 
 ### [[Transitions/Pull Guard from Ground|Pull Guard from Ground]]
 
-Master pulling guard from ground position in BJJ. Complete guide covering grip strategy, hip mechanics, and timing for seated and grounded guard pull entries.
+Pull Guard from Ground is for when you are already sitting or kneeling. Take collar and sleeve, pull them forward, bridge and lock your legs behind their back.
 
 ### [[Transitions/Pull Guard from Standing|Pull Guard from Standing]]
 
-Master pulling guard from standing in BJJ. Complete guide covering grip requirements, hip mechanics, closed guard landing, and defensive counters.
+Pulling guard from standing puts the fight on the mat without a takedown. Grip before you sit, step your lead foot outside, drop your hip and close your legs.
 
 ### [[Transitions/Pummeling Escape from Body Lock|Pummeling Escape from Body Lock]]
 
-Master the pummeling escape from body lock in BJJ. Complete guide to underhook fighting mechanics for breaking free and recovering neutral standing position.
+The Pummeling Escape from Body Lock works your elbows and forearms inside their grip. Lower your base, turn your hips and drive outward to break the lock.
 
 ### [[Transitions/Push Knee and Reguard from Knee on Belly|Push Knee and Reguard from Knee on Belly]]
 
-Master the push knee reguard escape from Knee on Belly in BJJ. Essential bottom escape technique using frames and hip movement to recover closed guard.
+Push Knee and Reguard from Knee on Belly attacks the pinning knee itself. Turn toward it, push it across your body with both hands as your hips move away.
 
 ### [[Transitions/Push Sweep from Feet on Hips|Push Sweep from Feet on Hips]]
 
-Master the push sweep from feet on hips guard in BJJ. Complete guide covering timing, leg extension mechanics, and follow-up strategies to top position.
+The Push Sweep from Feet on Hips times a two-leg push to their weight coming forward. Grip, pull, extend both legs to send them back and sit up at once.
 
 ### [[Transitions/RDLR Backstep Counter|RDLR Backstep Counter]]
 
-Learn the RDLR Backstep Counter for BJJ guard passing. Detailed guide covering backstep mechanics, hook neutralization, and Headquarters establishment.
+The RDLR Backstep Counter beats the hook on your leg by stepping it back in an arc. Strip the ankle grip, load your other leg and settle into Headquarters.
 
 ### [[Transitions/RDLR Pass|RDLR Pass]]
 
-Learn Reverse De La Riva Pass in BJJ. Step-by-step guard pass from RDLR top to Side Control with hook clearing, pressure, and circling mechanics.
+The RDLR Pass clears the Reverse De La Riva hook and shuts down the berimbolo. Widen your base, press their inside thigh and break the ankle grip first.
 
 ### [[Transitions/RDLR to Crab Ride|RDLR to Crab Ride]]
 
-Master RDLR to Crab Ride in BJJ. Complete guide covering inversion mechanics, hook insertion, and systematic back exposure from reverse De La Riva guard.
+RDLR to Crab Ride inverts under them but stops short of the full back take. You lift your hips, roll beneath and come out sideways to their spine with one hook.
 
 ### [[Transitions/Re-Guard from Headquarters|Re-Guard from Headquarters]]
 
-Master re-guard recovery from Headquarters position in BJJ. Systematic guard recovery using frames, hip escapes, and leg reinsertion against passing pressure.
+Re-Guard from Headquarters uses the moment before their control settles. Frame on their hips, shrimp away, bring your near knee back and then the far leg.
 
 ### [[Transitions/Re-flatten from Dogfight|Re-flatten from Dogfight]]
 
-Master the Re-flatten from Dogfight in BJJ. Learn crossface pressure, whizzer mechanics, and hip drive techniques to collapse your opponent back to half guard.
+The Re-flatten from Dogfight puts a kneeling opponent flat in Half Guard. Set whizzer and crossface, drop your level, torque the whizzer and drive forward.
 
 ### [[Transitions/Re-pull Half Guard from Dogfight|Re-pull Half Guard from Dogfight]]
 
-Master the Re-pull Half Guard from Dogfight in BJJ. Learn when to safely retreat from dogfight to half guard with proper frames and retention.
+The Re-pull Half Guard from Dogfight is a chosen retreat when the underhook fight is slipping. Frame with your knee, post a hand and sit back onto your side.
 
 ### [[Transitions/Rear Clinch to Body Lock|Rear Clinch to Body Lock]]
 
-Master the Rear Clinch to Body Lock transition in BJJ. Convert seatbelt control to locked body grip for dominant standing control and takedown setups.
+Rear Clinch to Body Lock swaps a seatbelt or collar tie for both arms around the waist. You change one arm at a time and keep your chest on their back.
 
 ### [[Transitions/Rear Naked Choke Setup|Rear Naked Choke Setup]]
 
-Master the Rear Naked Choke Setup from back control. Complete guide to arm insertion, grip stripping, figure-four mechanics, and systematic neck exposure.
+The Rear Naked Choke Setup clears the way to their neck from Back Control. Take the harness, peel their hands off, slide your arm under the chin and lock it.
 
 ### [[Transitions/Rear Triangle Choke Finish|Rear Triangle Choke Finish]]
 
-Master the Rear Triangle Choke Finish in BJJ. Learn squeeze mechanics, angle optimization, and defensive counters for this high-percentage back submission.
+The Rear Triangle Choke Finish squeezes with the legs, not the hands. Walk your hips toward their trapped arm, break their posture and pinch your knees.
 
 ### [[Transitions/Rear Triangle to Armbar|Rear Triangle to Armbar]]
 
-Master the Rear Triangle to Armbar transition in BJJ. Convert back triangle control into high-percentage armbar setups using hip rotation and arm isolation mechanics.
+When the choke from Rear Triangle is defended, keep the trapped arm, turn your hips side on and swing a leg over their face to reach Armbar Control.
 
 ### [[Transitions/Recover Full Guard from Quarter Guard|Recover Full Guard from Quarter Guard]]
 
-Master Recover Full Guard from Quarter Guard in BJJ. Expert guide to hip escape mechanics, frame creation, and leg replacement from quarter guard.
+Recover Full Guard from Quarter Guard gets you back to Half Guard before the pass ends. Frame on their chest, shrimp away and put your inside knee between you.
 
 ### [[Transitions/Recover Knee Shield from Flattened Half|Recover Knee Shield from Flattened Half]]
 
-Master recovering knee shield from flattened half guard in BJJ. Complete guide to frame recovery, hip escape sequences, and shield reinsertion for escaping pressure.
+Recover Knee Shield from Flattened Half starts with calm breathing and a fight for the underhook. Shrimp in small steps and bring your shin across their hips.
 
 ### [[Transitions/Recovery from Failed Sweep|Recovery from Failed Sweep]]
 
-Master the recovery from a failed sweep in BJJ. Convert unsuccessful sweep attempts into standing position recovery using momentum and timing.
+Recovery from Failed Sweep turns a stuffed attempt into a scramble. Keep one grip, move your hips sideways to the sweep, post a hand and come up to your knees.
 
 ### [[Transitions/Reestablish Side Control from Jailbreak|Reestablish Side Control from Jailbreak]]
 
-Master reestablishing Side Control from Jailbreak in BJJ. Systematic approach to countering explosive escapes with pressure control and weight redistribution.
+Reestablishing Side Control from Jailbreak stops their roll early. Drive the crossface, whizzer the underhook, drop your chest and walk your hips to square.
 
 ### [[Transitions/Reguard from Butterfly Half Guard|Reguard from Butterfly Half Guard]]
 
-Master the Reguard from Butterfly Half Guard in BJJ. Recover full butterfly guard through precise hip mechanics, frames, and trapped leg extraction timing.
+Reguard from Butterfly Half Guard frees your trapped leg to make a second hook. Frame on that side, shrimp away, work the knee through and sit up tall.
 
 ### [[Transitions/Reguard from Double Jump|Reguard from Double Jump]]
 
-Master reguard from Double Jump in BJJ. Complete guide to recovering closed guard from bottom with defensive framing, hip movement, and guard closure techniques.
+Reguard from Double Jump gives up the sweep threats to reset. You frame, hip escape, pull your inside leg out from under them and close both legs on the waist.
 
 ### [[Transitions/Reguard from Half Butterfly|Reguard from Half Butterfly]]
 
-Master the Reguard from Half Butterfly in BJJ. Learn to recover full butterfly guard through precise hook insertion, hip escape mechanics, and guard retention.
+Reguard from Half Butterfly is for when your single hook has stalled. Frame, lift with that hook, shrimp away and circle your trapped knee out to add a second.
 
 ### [[Transitions/Reguard from Pocket Half Guard|Reguard from Pocket Half Guard]]
 
-Master the Reguard from Pocket Half Guard in BJJ. Recover standard half guard through frame creation, hip escapes, and knee shield insertion timing.
+Reguard from Pocket Half Guard gives up the deep underhook for a forearm frame. You add a second frame, move your hips back and slide your knee shield in.
 
 ### [[Transitions/Reguard to Butterfly Guard|Reguard to Butterfly Guard]]
 
-Learn the Reguard to Butterfly Guard transition in BJJ. Recover full butterfly guard from compromised hook control with proper hip mechanics and grip work.
+Reguard to Butterfly Guard rebuilds hooks that are slipping. Frame on their shoulders or biceps, shrimp sideways, reset one hook deep, sit up and add the other.
 
 ### [[Transitions/Restore Back Control|Restore Back Control]]
 
-Master Restore Back Control in BJJ. Re-establish hooks and seat belt when opponent partially escapes back control through hook re-insertion, grip recovery, and hip adjustment.
+Restore Back Control wins the position back while they escape. Glue your chest to their back, follow their hips and put the bottom hook in before the top one.
 
 ### [[Transitions/Return to Outside Ashi|Return to Outside Ashi]]
 
@@ -8931,43 +8931,43 @@ Return to Outside Ashi answers an opponent who inverts into Ushiro Ashi-Garami. 
 
 ### [[Transitions/Reversal from Body Lock|Reversal from Body Lock]]
 
-Master the Reversal from Body Lock in BJJ. Systematic guide covering grip breaking, hip escapes, and guard recovery from the body lock bottom position.
+The Reversal from Body Lock breaks their hands apart first. Drop your weight, wedge a hand inside, attack with two hands on one, then turn and insert your knee.
 
 ### [[Transitions/Reversal from Flattened Half Guard|Reversal from Flattened Half Guard]]
 
-Master the reversal from flattened half guard in BJJ. Learn underhook-based sweeps, bridge mechanics, and timing to escape bottom and achieve top position.
+The Reversal from Flattened Half Guard needs the far underhook first. Then bridge diagonally to that side, using your leg hook as a lever, and follow them over.
 
 ### [[Transitions/Reversal from Kneebar Control|Reversal from Kneebar Control]]
 
-Master the reversal from kneebar control in BJJ. Step-by-step guide covering escape mechanics, timing, and transitions to dominant side control position.
+The reversal from kneebar control uses your grip on their leg as a sweep handle. Threaten the finish, watch how they defend and drive up into Side Control.
 
 ### [[Transitions/Reversal from Leg Knot|Reversal from Leg Knot]]
 
-Master the Reversal from Leg Knot in BJJ. Learn this systematic sweep from bottom leg entanglement to mount with detailed execution and defense strategies.
+The Reversal from Leg Knot sweeps into Mount without pulling your leg out first. Guard your heel, plant your free foot on their hip and turn your hips hard.
 
 ### [[Transitions/Reversal from Triangle Escape|Reversal from Triangle Escape]]
 
-Master the reversal from triangle escape position in BJJ. Learn stacking mechanics and lateral passing to convert triangle defense into dominant side control.
+The Reversal from Triangle Escape turns stacking into a pass. Hold their far hip, circle toward your trapped arm and go past the legs when the arm comes free.
 
 ### [[Transitions/Reverse De La Riva Recovery|Reverse De La Riva Recovery]]
 
-Master Reverse De La Riva Recovery in BJJ. Learn how to re-establish guard control from compromised positions using hip escapes and hook reinsertion.
+Reverse De La Riva Recovery saves a guard that is about to be passed. Frame at once, shrimp from the pressure, thread your inside leg back and grip their leg.
 
 ### [[Transitions/Reverse Heel Hook Counter|Reverse Heel Hook Counter]]
 
-Master the Reverse Heel Hook Counter from Ushiro Ashi-Garami. Counter-attack technique turning defensive leg entanglement into inside ashi-garami offense.
+The Reverse Heel Hook Counter waits for their legs to loosen as they regrip. Turn to their attacking leg, thread yours between their legs and take the heel.
 
 ### [[Transitions/Reverse Mount Transition|Reverse Mount Transition]]
 
-Master the Reverse Mount Transition from North-South. Step-by-step guide to securing reverse mount for armbar attacks and positional advancement.
+The Reverse Mount Transition spins you from North-South to sit on their torso facing their legs. Slide your weight to their hips and turn without stepping over.
 
 ### [[Transitions/Reverse Mount to Mount|Reverse Mount to Mount]]
 
-Master the Reverse Mount to Mount transition in BJJ. Complete guide to rotating from reverse mount into standard mount with control retention.
+Reverse Mount to Mount turns you to face their head. Sink your hips, post a hand on the side you pick, pivot on the inside knee and swing the other leg over.
 
 ### [[Transitions/Reverse Mount to Side Control|Reverse Mount to Side Control]]
 
-Master the Reverse Mount to Side Control transition in BJJ. Step-by-step hip rotation, weight transfer, and crossface techniques for dominant side control.
+Reverse Mount to Side Control is a quarter turn of your hips into a chest-on-chest pin. Pick a side from their arm position, block the far hip and rotate.
 
 ### [[Transitions/Reverse X to Ashi Garami Entry|Reverse X to Ashi Garami Entry]]
 
@@ -8975,11 +8975,11 @@ The Reverse X to Ashi Garami Entry keeps the main hook behind the knee the whole
 
 ### [[Transitions/Reverse X to Back Take|Reverse X to Back Take]]
 
-Master the Reverse X to Back Take in BJJ. Complete guide to inverting from Reverse X-Guard to Back Control with setup, execution, and defense.
+Reverse X to Back Take punishes a backstep or retreat. Keep their near sleeve, invert beneath them toward your far shoulder, rise to their back and set hooks.
 
 ### [[Transitions/Reverse X to Single Leg X Entry|Reverse X to Single Leg X Entry]]
 
-Master Reverse X to Single Leg X Entry in BJJ. Convert inverted guard hooks into linear leg control for sweeps and leg attacks with expert execution details.
+Reverse X to Single Leg X Entry is for when they step back or go after your hooks. Hold the ankle, move your far leg to their hip and pinch your knees.
 
 ### [[Transitions/Reverse X-Guard Entry|Reverse X-Guard Entry]]
 
@@ -8987,55 +8987,55 @@ The Reverse X-Guard Entry starts in Inverted Guard. Keep your hips high so you a
 
 ### [[Transitions/Reverse X-Guard Sweep|Reverse X-Guard Sweep]]
 
-Master the Reverse X-Guard Sweep in BJJ. Complete guide to elevation sweep mechanics from Reverse X-Guard to Mount with hook placement and timing.
+The Reverse X-Guard Sweep stacks both hooks on one of their legs. Pull the near sleeve, drive your hips up and turn to topple them, then come up into Mount.
 
 ### [[Transitions/Reverse X-Guard to Standard X-Guard|Reverse X-Guard to Standard X-Guard]]
 
-Master the Reverse X-Guard to Standard X-Guard transition in BJJ. Step-by-step hook reconfiguration for improved sweep angles and continuous threat cycling.
+Reverse X-Guard to Standard X-Guard moves your hooks from same side to opposite side when attacks stall. Hold the sleeve, lift your hips and rotate them.
 
 ### [[Transitions/Reverse the entanglement to Outside Ashi|Reverse the entanglement to Outside Ashi]]
 
-Master the Leg Knot reversal to Outside Ashi in BJJ. Transform defensive entanglement into attacking position with systematic hip rotation mechanics.
+Reverse the entanglement to Outside Ashi starts by gripping their far leg. Pump your knee toward your chest and switch your hips to free the trapped leg.
 
 ### [[Transitions/Ringworm Guard Entry|Ringworm Guard Entry]]
 
-Master Ringworm Guard Entry in BJJ. Advanced lapel configuration combining worm and squid guard elements for devastating sweeps and back takes.
+Ringworm Guard Entry wraps one lapel around both their leg and their posting arm. Set the leg wrap first, catch the sleeve, then loop the fabric over the arm.
 
 ### [[Transitions/Ringworm Guard to Worm Guard|Ringworm Guard to Worm Guard]]
 
-Learn Ringworm Guard to Worm Guard transition in BJJ. Lapel reconfiguration for deeper control with systematic threading mechanics and timing.
+Ringworm Guard to Worm Guard rebuilds a failing wrap. Secure another grip, hip away, release for a moment and pass the lapel under their thigh to your shin.
 
 ### [[Transitions/Ringworm Sweep to Back Control|Ringworm Sweep to Back Control]]
 
-Master the Ringworm Sweep to Back Control in BJJ. Execute from Ringworm Guard to secure dominant back position with lapel leverage and rotational momentum.
+The Ringworm Sweep to Back Control blocks their post with the wrapped lapel. Add a collar grip, hip away, drive them over and follow the turn onto their back.
 
 ### [[Transitions/Ringworm to Spider Guard|Ringworm to Spider Guard]]
 
-Master the Ringworm to Spider Guard transition in BJJ. Convert lapel wrap control into sleeve grips and bicep hooks for versatile open guard sweeps and attacks.
+Ringworm to Spider Guard trades the lapel wrap for both sleeves and feet on their biceps. Take one sleeve before letting go of the lapel, then get the other.
 
 ### [[Transitions/Rodeo Ride to Back Control|Rodeo Ride to Back Control]]
 
-Master the Rodeo Ride to Back Control transition in BJJ. Learn hook insertion, seat belt mechanics, and systematic back take techniques from turtle top.
+Rodeo Ride to Back Control moves you from a sideways ride to chest on back. Trap the near arm, slide one hook in, lock the seat belt and then add the second.
 
 ### [[Transitions/Rodeo Ride to Turtle|Rodeo Ride to Turtle]]
 
-Master the Rodeo Ride to Turtle transition in BJJ. Learn to convert dynamic ride control into stable turtle top for systematic back attacks and submissions.
+Rodeo Ride to Turtle gives up sharp attack angles for a steadier base. Anchor one grip, walk your hips in behind them and switch to a seatbelt or harness.
 
 ### [[Transitions/Roll Defense from Anaconda|Roll Defense from Anaconda]]
 
-Master the Roll Defense from Anaconda in BJJ. Counter the anaconda roll-through finish with proper posting, hip positioning, and escape timing to recover turtle.
+The Roll Defense from Anaconda stops the finishing roll as it starts. Post your free hand on the side they roll to, sprawl wide and push your hips away.
 
 ### [[Transitions/Roll Escape from Cross Body Ride|Roll Escape from Cross Body Ride]]
 
-Master the Roll Escape from Cross Body Ride in BJJ. Complete guide to recovering half guard through explosive rolling mechanics from turtle bottom position.
+The Roll Escape from Cross Body Ride rolls into the rider's weight to throw it off. Tuck your chin, load your knee, commit fully and clamp Half Guard.
 
 ### [[Transitions/Roll Escape from Russian Cowboy|Roll Escape from Russian Cowboy]]
 
-Master the Roll Escape from Russian Cowboy position in BJJ. Complete guide to rolling mechanics, escape timing, and turtle recovery with expert analysis.
+The Roll Escape from Russian Cowboy always rolls toward the leg with no hook. Strip the choke grips, hold the hooking ankle, roll and land in a tight Turtle.
 
 ### [[Transitions/Roll Forward from Omoplata|Roll Forward from Omoplata]]
 
-Master the Roll Forward from Omoplata in BJJ. Complete guide covering sweep mechanics, timing, and execution to convert omoplata control into side control.
+Roll Forward from Omoplata rides the pressure already on their shoulder. Read their base and free arm, shift your hips toward that shoulder, then roll over it.
 
 ### [[Transitions/Roll Through Escape|Roll Through Escape]]
 
@@ -9043,27 +9043,27 @@ The Roll Through Escape uses the pressure of Twister Control against itself: mak
 
 ### [[Transitions/Roll Through to Reversal|Roll Through to Reversal]]
 
-Learn Roll Through to Reversal from Front Headlock in BJJ. Escape technique that reverses position using opponent's forward momentum for complete control.
+The Roll Through to Reversal escapes a Front Headlock as they lean in. Hold the choking arm, post your inside hand, tuck your chin and roll to end up on top.
 
 ### [[Transitions/Roll from Rodeo Ride|Roll from Rodeo Ride]]
 
-Master the Roll from Rodeo Ride escape in BJJ. Learn defensive rolling mechanics to recover half guard from turtle against dynamic Rodeo Ride pressure.
+Roll from Rodeo Ride uses the rider's forward weight from Turtle. Free your posting arm, angle your hips away, roll through and thread your legs into guard.
 
 ### [[Transitions/Roll from Vaporizer|Roll from Vaporizer]]
 
-Master the Roll from Vaporizer transition in BJJ. Complete guide to this lockdown-to-turtle technique with steps, timing, counters, and offensive chain attacks.
+The Roll from Vaporizer lets go of the lockdown to roll underneath them into Turtle. Keep your underhook, drive your hips forward and attack again as you land.
 
 ### [[Transitions/Roll to Deep Half Guard|Roll to Deep Half Guard]]
 
-Learn Roll to Deep Half Guard escape from Buggy Choke. Defensive transition using momentum to enter Deep Half Guard with sweep opportunities and leg attacks.
+Roll to Deep Half Guard escapes a buggy choke by rolling toward their near leg. Catch that leg with your far arm, then slide your hooks in underneath them.
 
 ### [[Transitions/Roll to Guard|Roll to Guard]]
 
-Learn Roll to Guard escape from back control in BJJ. Forward roll from harness bottom to guard recovery. Complete attacker and defender perspectives.
+Roll to Guard escapes Harness in one diagonal forward roll. Hold their choking arm with both hands, deal with the hooks, keep that grip and finish facing them.
 
 ### [[Transitions/Roll to Guard from Truck|Roll to Guard from Truck]]
 
-Master the Roll to Guard escape from Truck position in BJJ. Complete guide covering timing, rolling mechanics, leg extraction, and guard recovery.
+Roll to Guard from Truck leaves before the attack is set. Push their boot off your hip, roll forward as they lean in and pull your trapped leg free on the way.
 
 ### [[Transitions/Roll to Turtle|Roll to Turtle]]
 
@@ -9071,15 +9071,15 @@ Roll to Turtle leaves Side Control from the bottom. Tuck the near elbow and turn
 
 ### [[Transitions/Rolling Back Take|Rolling Back Take]]
 
-Learn Rolling Back Take in BJJ. Step-by-step execution from Turtle to Back Control. Dynamic momentum-based technique bypassing defensive frames entirely.
+The Rolling Back Take sends you from top Turtle over their shoulder to Back Control. Hold their upper body through the roll, then insert your hooks.
 
 ### [[Transitions/Rolling Back Take Reversal|Rolling Back Take Reversal]]
 
-Master Rolling Back Take Reversal from body triangle defense. Counter back control with rolling escape to top position achieving back take reversal.
+The Rolling Back Take Reversal answers a body triangle. Hold the choking arm two on one, turn your hips to the triangle side and roll over your shoulder.
 
 ### [[Transitions/Rolling Back Take from Half Butterfly|Rolling Back Take from Half Butterfly]]
 
-Master the Rolling Back Take from Half Butterfly guard in BJJ. Complete guide to setup, rolling mechanics, and back control entry from this hybrid position.
+The Rolling Back Take from Half Butterfly skips the sweep. Take a deep underhook, lift with your butterfly hook, duck under their arm and roll to their back.
 
 ### [[Transitions/Rolling Escape from Anaconda|Rolling Escape from Anaconda]]
 
@@ -9087,23 +9087,23 @@ An Anaconda escape must first address the head-and-arm enclosure; a roll is cond
 
 ### [[Transitions/Rolling Guard Pull|Rolling Guard Pull]]
 
-Master the Rolling Guard Pull in BJJ. Dynamic momentum-based entry from standing to guard using rotational mechanics for immediate offensive positioning.
+The Rolling Guard Pull goes from standing to guard by a backward roll. Grip first, step in, sit back and roll over your shoulder, then catch their legs.
 
 ### [[Transitions/Rolling Kimura|Rolling Kimura]]
 
-Master the Rolling Kimura from Kimura Trap bottom in BJJ. Use the figure-four grip to roll through, threatening the shoulder lock while sweeping up to back control.
+The Rolling Kimura uses your figure-four grip on their arm to roll them from Kimura Trap, threatening the shoulder while you come up to the back or top.
 
 ### [[Transitions/Rolling Kimura Escape|Rolling Kimura Escape]]
 
-Learn Rolling Kimura Escape in BJJ. Dynamic rolling technique from Kimura Trap to guard recovery with systematic execution and timing principles.
+The Rolling Kimura Escape is for when grip fighting and hip escapes have failed. You roll forward over your trapped shoulder and recover Open Guard.
 
 ### [[Transitions/Rolling Kneebar|Rolling Kneebar]]
 
-Master the Rolling Kneebar Entry from Inverted Guard Guard. Dynamic leg attack using rotational momentum and inversion to capture the knee for hyperextension.
+The Rolling Kneebar starts in Inverted Guard. You hook behind their knee, roll underneath them and thread your legs, ending belly down to extend the knee.
 
 ### [[Transitions/Rolling to Guard|Rolling to Guard]]
 
-Master Rolling to Guard in BJJ. Defensive recovery from turtle using rotational hip mechanics to reestablish guard position against top control.
+Rolling to Guard takes you from bottom Turtle back to facing them. Frame for space, roll diagonally over a shoulder and land with your legs in between.
 
 ### [[Transitions/Rotate to Carni|Rotate to Carni]]
 
@@ -9115,7 +9115,7 @@ Rubber Guard Clear to Pass deals with the leg before the arm, so no submission o
 
 ### [[Transitions/Rubber Guard Sweep|Rubber Guard Sweep]]
 
-Master the Rubber Guard Sweep in BJJ. Complete guide to sweeping from rubber guard to mount position using 10th Planet control mechanics and leverage.
+The Rubber Guard Sweep uses their trapped arm and your angled hip bridge to topple them as their weight moves back, so you follow over into Mount.
 
 ### [[Transitions/Rubber Guard Top Posture Escape|Rubber Guard Top Posture Escape]]
 
@@ -9123,67 +9123,67 @@ Escape Rubber Guard from top by recovering posture and extracting trapped arm. S
 
 ### [[Transitions/Rubber Guard to Closed Guard|Rubber Guard to Closed Guard]]
 
-Master the Rubber Guard to Closed Guard transition in BJJ. Step-by-step guide covering leg repositioning, grip management, and guard retention techniques.
+Rubber Guard to Closed Guard swaps your high leg control for grips first, then slides that leg down their back so you can cross your ankles behind them.
 
 ### [[Transitions/Russian Cowboy to Back Control|Russian Cowboy to Back Control]]
 
-Master the Russian Cowboy to Back Control transition. Learn to convert single-hook back position into full back control with both hooks for maximum dominance.
+Russian Cowboy to Back Control keeps your seatbelt and deep hook, draws a reaction with a choke threat, then threads your free leg in as the second hook.
 
 ### [[Transitions/Russian Lasso Sweep|Russian Lasso Sweep]]
 
-Master the Russian Lasso Sweep from lasso guard in BJJ. Step-by-step execution guide covering grips, hip mechanics, and sweep timing for side control.
+The Russian Lasso Sweep turns your lasso leg into a fulcrum. Collar and sleeve grips pull while your other leg pushes their hip, tipping them over.
 
 ### [[Transitions/Russian Lasso to De La Riva|Russian Lasso to De La Riva]]
 
-Master the Russian Lasso to De La Riva Guard transition in BJJ. Complete guide to grip changes, leg repositioning, and timing for seamless guard switching.
+Russian Lasso to De La Riva keeps your collar grip while you take the lasso leg off their arm and set it as a new hook behind their lead knee.
 
 ### [[Transitions/Russian Tie to Back Take|Russian Tie to Back Take]]
 
-Master the Russian Tie to Back Take in BJJ. Step-by-step execution from standing to back control with wrestling-based 2-on-1 grip and angular movement.
+The Russian Tie to Back Take controls one of their arms with both hands and forehead pressure, then circles past their hip to reach the back from standing.
 
 ### [[Transitions/S Mount Armbar Setup|S Mount Armbar Setup]]
 
-Master the S Mount Armbar Setup in BJJ. Complete guide to transitioning from S Mount control into armbar position with expert mechanics and defense strategies.
+The S Mount Armbar Setup gives up S Mount to fall back with their arm. You keep the wrist, pinch your knees and bring your leg across their face.
 
 ### [[Transitions/S Mount to Mounted Triangle|S Mount to Mounted Triangle]]
 
-Master the S Mount to Mounted Triangle transition in BJJ. Learn leg threading mechanics, triangle lock timing, submission chains, and how to counter defensive reactions.
+S Mount to Mounted Triangle answers an armbar defense. You keep both hands on their arm, turn your hips and thread your head-side leg to lock the triangle.
 
 ### [[Transitions/S-Mount Transition|S-Mount Transition]]
 
-Master S-Mount Transition in BJJ. Step-by-step execution from Modified Mount to S Mount for armbar setups with complete attacker and defender guides.
+The S-Mount Transition leaves Modified Mount by sliding one leg under their far shoulder and swinging the other over their head to isolate the near arm.
 
 ### [[Transitions/SLX to Ashi Garami|SLX to Ashi Garami]]
 
-Master SLX to Ashi Garami in BJJ. Complete guide to transitioning from Single Leg X-Guard to Inside Ashi-Garami for systematic leg lock attack entries.
+SLX to Ashi Garami leaves Single Leg X for a leg lock position. You take their heel, release your hip hook, fall to your side and lay a leg across their hip.
 
 ### [[Transitions/SLX to X-Guard|SLX to X-Guard]]
 
-Master the SLX to X-Guard transition in BJJ. Learn leg threading mechanics, hook placement, and how to upgrade from single leg X to full X-Guard control.
+SLX to X-Guard keeps your inside hook on their trapped leg while your outside foot leaves their hip and threads behind the free knee to hook both legs.
 
 ### [[Transitions/Saddle Entry from Outside Ashi|Saddle Entry from Outside Ashi]]
 
-Master the Saddle Entry from Outside Ashi in BJJ. Advanced counter-entanglement technique converting defensive leg position into dominant saddle control.
+A Saddle Entry from Outside Ashi turns their leg lock around. You guard your heel, backstep over their body and thread your legs into the Saddle on top.
 
 ### [[Transitions/Saddle Entry from Top|Saddle Entry from Top]]
 
-Master the Saddle Entry from Top in BJJ. Step-by-step leg entanglement technique for entering the Saddle from passing positions with expert execution details.
+Saddle Entry from Top captures their near leg from a passing position, steps over it and threads your leg under, locking the Saddle as you fall to a hip.
 
 ### [[Transitions/Saddle Fallback to Inside Ashi|Saddle Fallback to Inside Ashi]]
 
-Master the Saddle Fallback to Inside Ashi in BJJ. Learn when and how to retreat from a compromised saddle to preserve leg entanglement control.
+The Saddle Fallback to Inside Ashi is a retreat when your Saddle is breaking. You hold the ankle or heel while your legs shift to Inside Ashi-Garami.
 
 ### [[Transitions/Sasae Tsurikomi Ashi|Sasae Tsurikomi Ashi]]
 
-Master Sasae Tsurikomi Ashi for BJJ. Complete guide to this judo foot sweep with kuzushi setup, timing, foot placement, and combination attacks from standing.
+Sasae Tsurikomi Ashi is a judo throw. Your foot blocks their stepping ankle while your sleeve and collar grips lift and turn them over it to the mat.
 
 ### [[Transitions/Scissor Sweep|Scissor Sweep]]
 
-Master the Scissor Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, defense strategies, and systematic integration for sweeping to Mount.
+The Scissor Sweep starts by breaking their posture in Closed Guard. You angle off, then drive one shin while chopping with the other leg to reach Mount.
 
 ### [[Transitions/Scissor Sweep from Open Guard|Scissor Sweep from Open Guard]]
 
-Master the Scissor Sweep from Open Guard in BJJ. Learn grip setup, scissoring mechanics, timing, counters, and training drills for this essential sweep.
+A Scissor Sweep from Open Guard uses a cross-collar grip and sleeve control. You pull them forward, scissor your legs across them and follow to Mount.
 
 ### [[Transitions/Scoot Hips to Guard from Back|Scoot Hips to Guard from Back]]
 
@@ -9195,7 +9195,7 @@ Scramble to Guard is an early way out of Twister Control. Guard the neck, fight 
 
 ### [[Transitions/Seat Belt Control Back|Seat Belt Control Back]]
 
-Master the Seat Belt Control transition from Mounted Crucifix in BJJ. Step-by-step grip establishment for securing Back Control with immediate submission threat.
+Seat Belt Control Back moves you from Mounted Crucifix to their back. The over-under grip is locked before your legs let go and go in as hooks.
 
 ### [[Transitions/Seat Belt Peel Escape|Seat Belt Peel Escape]]
 
@@ -9203,19 +9203,19 @@ The Seat Belt Peel Escape takes the arm over your shoulder with both hands and p
 
 ### [[Transitions/Seat Belt to Body Triangle|Seat Belt to Body Triangle]]
 
-Master the Seat Belt to Body Triangle transition in BJJ. Learn to lock figure-four legs from back control for superior retention and submission pressure.
+Seat Belt to Body Triangle keeps your grip while one leg crosses their torso and locks behind your other knee, for a squeeze that makes breathing harder.
 
 ### [[Transitions/Seat Belt to Full Back Control|Seat Belt to Full Back Control]]
 
-Master the Seat Belt to Full Back Control transition in BJJ. Secure hooks and consolidate dominant 4-point back position from seat belt grip for maximum control.
+Seat Belt to Full Back Control adds your hooks to the upper grip. The bottom hook goes inside their thigh first, then the top one inside the far thigh.
 
 ### [[Transitions/Shake Off Rodeo Ride|Shake Off Rodeo Ride]]
 
-Master the Shake Off Rodeo Ride escape in BJJ. Learn explosive base disruption mechanics to dislodge rider control and recover turtle position for guard recovery.
+The Shake Off Rodeo Ride waits for light pressure, then pops your hips up and to the side from Turtle to shake the rider loose and rebuild your base.
 
 ### [[Transitions/Shin Removal to Pass|Shin Removal to Pass]]
 
-Master Shin Removal to Pass escape from Gogoplata Control. Systematic extraction technique to Side Control with lateral head movement and pass completion.
+Shin Removal to Pass gets your head out of Gogoplata Control. You manage their hips and foot, slide your head sideways and drive on to Side Control.
 
 ### [[Transitions/Shin Shield Recovery|Shin Shield Recovery]]
 
@@ -9227,15 +9227,15 @@ The Shin to Shin Pull takes you from standing to Shin-to-Shin Guard. Grip first,
 
 ### [[Transitions/Shin-to-Shin Sweep|Shin-to-Shin Sweep]]
 
-Master the Shin-to-Shin Sweep in BJJ. Learn to convert shin connection into a powerful off-balancing sweep to mount with detailed execution steps.
+The Shin-to-Shin Sweep combines your upper body pull with a rising shin and hip drive, toppling them backward so you can follow straight into Mount.
 
 ### [[Transitions/Shin-to-Shin from Headquarters|Shin-to-Shin from Headquarters]]
 
-Learn Shin-to-Shin entry from Headquarters Position in BJJ. Step-by-step guide to inserting shin connection, disrupting passing pressure, and establishing guard.
+Shin-to-Shin from Headquarters lets you stop their pass from underneath. You hip escape as their weight shifts and set your shin across their lead shin.
 
 ### [[Transitions/Shin-to-Shin to Single Leg X|Shin-to-Shin to Single Leg X]]
 
-Master the Shin-to-Shin to Single Leg X-Guard transition in BJJ. Learn entry mechanics, hip threading, hook placement, and pathways to sweeps and leg attacks.
+Shin-to-Shin to Single Leg X loads their weight over the trapped leg, slides your hips under, threads your inside leg and plants a hook on the far hip.
 
 ### [[Transitions/Short Choke Attack|Short Choke Attack]]
 
@@ -9243,15 +9243,15 @@ The Short Choke Attack starts in Gift Wrap. The opponent's own trapped arm becom
 
 ### [[Transitions/Shoulder Walk Escape from Back|Shoulder Walk Escape from Back]]
 
-Master the shoulder walk escape from back control in BJJ. Complete guide to sliding below hooks and recovering position using systematic shoulder movement.
+The shoulder walk escape inches your torso down by driving off each shoulder in turn while you protect your neck, until their hooks are loose to clear.
 
 ### [[Transitions/Shoulder of Justice Kimura Setup|Shoulder of Justice Kimura Setup]]
 
-Master the Kimura setup from Shoulder of Justice in BJJ. Learn how shoulder pressure forces arm exposure for high-percentage Kimura Trap entries.
+The Shoulder of Justice Kimura Setup presses their jaw until the near arm lifts away, then threads your arm under it for a figure-four grip from the top.
 
 ### [[Transitions/Shoulder of Justice to Mount|Shoulder of Justice to Mount]]
 
-Master the Shoulder of Justice to Mount transition in BJJ. Complete guide to pressure maintenance, leg stepping mechanics, and securing dominant mount position.
+Shoulder of Justice to Mount pins their near arm and keeps your shoulder pressing while your far leg steps over their torso and your knee finds the mat.
 
 ### [[Transitions/Shrimp Escape|Shrimp Escape]]
 
@@ -9263,19 +9263,19 @@ The Sickle Sweep starts in De La Riva Guard. Hold the collar, keep the hook tigh
 
 ### [[Transitions/Side Control Escape|Side Control Escape]]
 
-Master the Side Control Escape in BJJ. Frame-based guard recovery from side control bottom with systematic hip movement, timing, and defensive principles.
+The Side Control Escape frames on your attacker, bridges and shrimps away, then turns in and fits a knee shield or hook to recover half or full guard.
 
 ### [[Transitions/Side Control to Kesa Gatame|Side Control to Kesa Gatame]]
 
-Master the side control to Kesa Gatame transition in BJJ. Step-by-step guide covering hip rotation, head control, arm trapping, and scarf hold establishment.
+Side Control to Kesa Gatame wraps their head and traps the near arm, then turns your hips toward their head until you sit in the judo scarf hold.
 
 ### [[Transitions/Side Control to Knee on Belly|Side Control to Knee on Belly]]
 
-Master the Side Control to Knee on Belly transition in BJJ. Learn optimal timing, grip transfers, and explosive knee placement for dynamic top advancement.
+Side Control to Knee on Belly swaps chest pressure for a knee across their torso in one quick hip pop, with your far leg posted wide for base.
 
 ### [[Transitions/Side Control to Kuzure Kesa Gatame|Side Control to Kuzure Kesa Gatame]]
 
-Master the side control to Kuzure Kesa Gatame transition in BJJ. Step-by-step guide to arm isolation, hip shift, and establishing the modified scarf hold pin.
+Side Control to Kuzure Kesa Gatame scoops their near arm across their own body, clamps it under your armpit and angles your hips toward their head.
 
 ### [[Transitions/Side Control to Mount|Side Control to Mount]]
 
@@ -9283,35 +9283,35 @@ From Side Control to Mount: keep your shoulder heavy all the way, isolate the ne
 
 ### [[Transitions/Side Control to North-South|Side Control to North-South]]
 
-Master the Side Control to North-South transition in BJJ. Maintain crushing pressure while advancing position for kimuras, chokes, and armbars.
+Side Control to North-South walks your feet around their head while your chest stays on theirs, until your head is near their hips and arms can be taken.
 
 ### [[Transitions/Side Control to Shoulder of Justice|Side Control to Shoulder of Justice]]
 
-Master the transition from Side Control to Shoulder of Justice in BJJ. Step-by-step guide to establishing devastating jaw pressure for submissions and control.
+Side Control to Shoulder of Justice walks your chest forward and angles your shoulder blade into their jaw, while your hips stay tight to block shrimps.
 
 ### [[Transitions/Single Leg Entry|Single Leg Entry]]
 
-Master the Single Leg Entry in BJJ. Complete guide to level changes, penetration steps, and leg capture from standing. Covers setups, finishes, and defenses.
+The Single Leg Entry drops your level from standing, steps deep, wraps one of their thighs with your head tight, then lifts and drives to get on top.
 
 ### [[Transitions/Single Leg Takedown|Single Leg Takedown]]
 
-Master the Single Leg Takedown in BJJ. Complete guide covering entries, finishing mechanics, and defensive counters for standing grappling exchanges.
+The Single Leg Takedown captures one leg from the Clinch and controls their upper body. You drive, trip or dump them while they hop on the other foot.
 
 ### [[Transitions/Single Leg X Entry|Single Leg X Entry]]
 
-Master Single Leg X Entry in BJJ. Step-by-step execution from seated guard to Single Leg X-Guard with sweeps and leg lock entries. Complete technical guide.
+A Single Leg X Entry catches their standing leg from Seated Guard. You grip the ankle, hook behind the knee and frame on the hip as you lift yours.
 
 ### [[Transitions/Single Leg X Recovery|Single Leg X Recovery]]
 
-Master Single Leg X Recovery from Ushiro Ashi-Garami. Complete guide to leg extraction, Single Leg X-Guard establishment, and offensive transitions.
+The Single Leg X Recovery turns a bad entanglement into an attacking base: your hips open an angle, the caught leg threads out and your hooks go back in.
 
 ### [[Transitions/Single Leg X Sweep|Single Leg X Sweep]]
 
-Master the Single Leg X Sweep in BJJ. Complete guide to executing and defending sweeps from Single Leg X-Guard to top position with expert analysis.
+The Single Leg X Sweep lifts their trapped leg while your top leg extends into the hip, so they fall and you come up after them to a standing finish.
 
 ### [[Transitions/Single Leg X Transition|Single Leg X Transition]]
 
-Master Single Leg X Transition from Inverted Guard in BJJ. Complete guide to entry mechanics, leg threading, and X configuration with sweep and leg lock pathways.
+The Single Leg X Transition leaves Inverted Guard. You grip their near ankle, hook your outside leg behind the knee and set your other foot on their hip.
 
 ### [[Transitions/Single Leg X to Estima Lock|Single Leg X to Estima Lock]]
 
@@ -9319,19 +9319,19 @@ Enter the Estima Lock from Single Leg X-Guard in BJJ. Trap the foot, invert your
 
 ### [[Transitions/Single Leg X-Guard to Inside Sankaku|Single Leg X-Guard to Inside Sankaku]]
 
-Master the Single Leg X-Guard to Inside Sankaku entry in BJJ. Elevate, off-balance, and spin under to lock the Honey Hole figure-four with inside heel exposure.
+Single Leg X-Guard to Inside Sankaku off-balances them, spins you underneath and folds your outside leg over the trapped one to lock a figure-four.
 
 ### [[Transitions/Single Leg to Back Take|Single Leg to Back Take]]
 
-Learn the Single Leg to Back Take in BJJ. Convert a defended single leg into dominant back control by exploiting your opponent's defensive turn.
+The Single Leg to Back Take waits for them to turn away from your takedown. You release the leg, put in a hook at once and climb on for the seat belt.
 
 ### [[Transitions/Sit Out from Side Control|Sit Out from Side Control]]
 
-Master the sit-out escape from side control in BJJ. Wrestling-based hip rotation technique with posting mechanics, scramble recovery, and chain attacks.
+The sit-out from side control posts a hand once you have framed and built a base, then swings your legs through and turns you around to face your partner.
 
 ### [[Transitions/Sit Out from Turtle|Sit Out from Turtle]]
 
-Master the sit out escape from turtle in BJJ. Learn hip rotation mechanics, posting technique, guard recovery timing, and complete attacker-defender strategies.
+A Sit Out from Turtle posts your near hand, kicks your far leg through underneath and turns your hips so you face them and pull your guard back in.
 
 ### [[Transitions/Sit Through Escape|Sit Through Escape]]
 
@@ -9339,147 +9339,147 @@ The Sit Through Escape leaves Crab Ride. Put your weight on the hands and the fa
 
 ### [[Transitions/Sit Through to Guard|Sit Through to Guard]]
 
-Master the Sit Through to Guard escape from turtle. Complete guide with setup, execution steps, timing cues, and defensive counters for all levels.
+The Sit Through to Guard posts your near hand, frames with the far arm and threads your near leg through, so you turn to face them and close a guard.
 
 ### [[Transitions/Sit to Half Guard|Sit to Half Guard]]
 
-Learn Sit to Half Guard escape from Buggy Choke. Step-by-step defensive transition to recover guard position with setup, timing, and counter strategies.
+Sit to Half Guard escapes the Buggy Choke. You post, drop your near hip to the mat, fit a knee shield and hook their far leg as you turn to face them.
 
 ### [[Transitions/Sitting Guard Pull|Sitting Guard Pull]]
 
-Learn the Sitting Guard Pull in BJJ. Step-by-step guide to safely transition from standing to seated open guard with grip control and active feet.
+The Sitting Guard Pull takes your grips first, then lowers you under control onto your seat with bent knees and active feet, so you land in open guard.
 
 ### [[Transitions/Smash Half Butterfly|Smash Half Butterfly]]
 
-Master the Smash Half Butterfly pass in BJJ. Learn to neutralize the butterfly hook using pressure and weight distribution to advance to half guard top.
+The Smash Half Butterfly drives your hips below their butterfly hook and flattens them with diagonal chest pressure, then clears your leg to Half Guard.
 
 ### [[Transitions/Smash Pass|Smash Pass]]
 
-Master the Smash Pass in BJJ. Complete guide covering pressure passing mechanics from Half Guard Top to Side Control with attacker and defender strategies.
+The Smash Pass flattens them in Half Guard with a crossface and heavy shoulder, controls their inside leg and frees your trapped one into Side Control.
 
 ### [[Transitions/Smash Pass Counter|Smash Pass Counter]]
 
-Master Smash Pass Counter from Ringworm Guard Top. Extract leg from lapel wrap and drive to Side Control with pressure-based passing technique.
+The Smash Pass Counter drops your weight into Ringworm Guard. You crossface, strip their grip on the lapel tail and pull your leg free to pass.
 
 ### [[Transitions/Smash Pass from Knee Shield|Smash Pass from Knee Shield]]
 
-Master the Smash Pass from Knee Shield in BJJ. Step-by-step guide covering pressure mechanics, hip switching, and shield collapse to reach side control.
+A Smash Pass from Knee Shield angles your torso, drives their shin across their own body and pins it with a hip switch before your legs walk past.
 
 ### [[Transitions/Smash Pass from X-Guard|Smash Pass from X-Guard]]
 
-Master the Smash Pass from X-Guard in BJJ. Step-by-step guide covering pressure passing mechanics, counters, and defensive strategies for all levels.
+The Smash Pass from X-Guard sinks your hips below their hooks and drives forward to flatten their legs, so you can extract yours and settle in Side Control.
 
 ### [[Transitions/Smash Pocket Half|Smash Pocket Half]]
 
-Master the Smash Pocket Half pass in BJJ. Pressure-based technique to neutralize the deep underhook pocket half guard and flatten the opponent for passing.
+The Smash Pocket Half collapses their hip frame before removing the underhook, then pins the near shoulder to leave them in Flattened Half Guard.
 
 ### [[Transitions/Smash from Butterfly Half|Smash from Butterfly Half]]
 
-Master the smash pass from butterfly half guard. Learn to kill the butterfly hook, apply crushing pressure, and complete the pass to dominant side control.
+Smash from Butterfly Half breaks their posture, pins the butterfly hook under your hips and chest, then slides your trapped leg out toward Side Control.
 
 ### [[Transitions/Smash from Butterfly Hook Control|Smash from Butterfly Hook Control]]
 
-Master the Butterfly Smash in BJJ. Learn to collapse butterfly hooks with pressure passing, transitioning to half guard for systematic guard passing success.
+Smash from Butterfly Hook Control loads your weight onto one hook and drives your knee down along the mat past it, collapsing the hook into Half Guard.
 
 ### [[Transitions/Smash from Knee Shield|Smash from Knee Shield]]
 
-Master the Smash from Knee Shield pass in BJJ. Complete guide to collapsing knee shield frames using angled pressure, grip control, and weight distribution techniques.
+A Smash from Knee Shield grips their shield ankle, angles your body and drives your shoulder down, pushing the shin across until you sit in Half Guard.
 
 ### [[Transitions/Snap Down from Dogfight|Snap Down from Dogfight]]
 
-Master the snap down from dogfight position in BJJ. Wrestling-based technique to establish front headlock control with detailed setup and execution guide.
+The Snap Down from Dogfight lets go of the whizzer to grab their head, pulls it down as your hips sprawl back and ends with front headlock control.
 
 ### [[Transitions/Snap Down from Standing|Snap Down from Standing]]
 
-Master the snap down from standing in BJJ. Complete guide to breaking posture, establishing head control, and transitioning to front headlock submissions.
+The Snap Down from Standing cups the back of their head, waits for weight to come forward and pulls it down as you step back to take a front headlock.
 
 ### [[Transitions/Snap Down to Front Headlock|Snap Down to Front Headlock]]
 
-Master the Snap Down to Front Headlock in BJJ. Complete guide covering clinch entries, execution mechanics, and front headlock control transitions.
+Snap Down to Front Headlock starts in the Clinch. You take the back of their head and a second grip, draw their weight forward and pull the head down hard.
 
 ### [[Transitions/Spider Guard Pass|Spider Guard Pass]]
 
-Master the Spider Guard Pass in BJJ. Complete guide covering grip breaking, posture control, pressure passing, and defensive retention from both perspectives.
+The Spider Guard Pass strips one of their grips at a time, pins the knee on each freed side and drives forward to flatten the hips and reach Side Control.
 
 ### [[Transitions/Spider Guard to Omoplata|Spider Guard to Omoplata]]
 
-Master the Spider Guard to Omoplata transition in BJJ. Complete guide covering sleeve control setup, leg swing execution, and defensive counters for both roles.
+Spider Guard to Omoplata controls a sleeve, uses your feet to stretch the arm and swings a leg over that shoulder, attacking it as you sit up.
 
 ### [[Transitions/Spider Sweep|Spider Sweep]]
 
-Master the Spider Sweep in BJJ. Complete guide to executing this high-percentage sweep from Spider Guard using sleeve grips and bicep pressure to Mount.
+The Spider Sweep pulls one of their sleeves across your body as the opposite foot pushes up on the bicep, tipping them diagonally so you reach Mount.
 
 ### [[Transitions/Spider to Lasso Guard|Spider to Lasso Guard]]
 
-Master the Spider to Lasso Guard transition in BJJ. Learn grip mechanics, shin threading technique, and timing windows to upgrade your open guard game.
+Spider to Lasso Guard keeps the sleeve grip, takes your foot off that bicep and circles it under their arm until your shin lies across the tricep.
 
 ### [[Transitions/Sprawl|Sprawl]]
 
-Master the Sprawl takedown defense in BJJ. Essential defensive technique against single and double leg attacks with front headlock follow-ups and submissions.
+The Sprawl meets a takedown shot by throwing your hips back and down with your chest on their shoulders, then moves you to a front headlock as the shot stalls.
 
 ### [[Transitions/Sprawl Defense|Sprawl Defense]]
 
-Master the sprawl defense in BJJ. Essential takedown defense technique with hip drive, cross-face pressure, and front headlock transitions for competition success.
+With the Sprawl Defense you shoot both legs straight back out of their grip, crossface, wrap the head and drop your hips to keep the shooter flat.
 
 ### [[Transitions/Sprawl and Disengage|Sprawl and Disengage]]
 
-Learn Sprawl and Disengage in BJJ. Escape inverted guards safely by driving hips back and creating distance. Complete guide with execution steps and counters.
+Sprawl and Disengage is for when they invert under you. Post on their hips or thighs, throw your hips back, pull your legs out and reset standing.
 
 ### [[Transitions/Squid Guard Entry|Squid Guard Entry]]
 
-Learn Squid Guard Entry in BJJ. Step-by-step lapel wrap around opponent's arm from guard. Complete guide with setup, execution, and defense.
+A Squid Guard Entry threads their own lapel around their posting arm as they pressure forward, then adds a collar grip, leg frames and an angle.
 
 ### [[Transitions/Squid Guard Sweep|Squid Guard Sweep]]
 
-Master the Squid Guard Sweep in BJJ. Complete guide to lapel-based sweep mechanics, timing windows, and finishing to mount from this advanced open guard.
+The Squid Guard Sweep joins lapel tension with your threading hook behind their knee. You load them onto that side, turn your hips and follow to Mount.
 
 ### [[Transitions/Squid to Ringworm Guard|Squid to Ringworm Guard]]
 
-Master the Squid to Ringworm Guard transition in BJJ. Learn lapel reconfiguration, timing, and grip management for advanced open guard cycling.
+Squid to Ringworm Guard reroutes the gi lapel from one wrap into the other around the opponent's leg. It opens new angles for sweeps and back takes.
 
 ### [[Transitions/Stack Defense|Stack Defense]]
 
-Learn Stack Defense in BJJ. Counter stack passes with frame management, hip escape mechanics, and angle recovery to maintain guard position effectively.
+Stack Defense frames against their hips as your knees are driven back, angles your hips away and fits a knee shield to get your guard back underneath.
 
 ### [[Transitions/Stack Defense from Omoplata|Stack Defense from Omoplata]]
 
-Master the stack defense from omoplata in BJJ. Complete guide covering hip angle adjustments, grip control against stacking, and counter-sweep techniques.
+Stack Defense from Omoplata turns a stacking escape against the person doing it. Their forward drive is steered sideways until the bottom player comes up.
 
 ### [[Transitions/Stack Escape from Triangle|Stack Escape from Triangle]]
 
-Master the Stack Escape from Triangle choke in BJJ. Step-by-step guide covering stacking mechanics, posture recovery, and passing to half guard or side control.
+The Stack Escape from Triangle tucks your chin and drives their hips up over their shoulders, then opens the locked legs so your knee can slide across.
 
 ### [[Transitions/Stack Pass|Stack Pass]]
 
-Master the Stack Pass in BJJ. High-pressure guard passing technique that drives opponent's hips over their shoulders to eliminate guard retention and secure side control.
+The Stack Pass opens Closed Guard, drives their knees toward their chest until the hips lift and holds both legs together while you go around one side.
 
 ### [[Transitions/Stack Pass Over Lapel Barrier|Stack Pass Over Lapel Barrier]]
 
-Master the Stack Pass Over Lapel Barrier in BJJ. Defeat lapel guard by driving forward pressure to fold opponent and pass despite fabric entanglement.
+Stack Pass Over Lapel Barrier folds them instead of clearing the lapel. You drive a shoulder into their thighs, push the knees toward their face and walk past.
 
 ### [[Transitions/Stack Pass from Clamp Guard|Stack Pass from Clamp Guard]]
 
-Master the Stack Pass from Clamp Guard in BJJ. Learn to neutralize shin-on-bicep control through stacking pressure and systematic passing to side control.
+The Stack Pass from Clamp Guard moves your head away from the trapped arm, folds their hips over their shoulders and walks you around to free the arm.
 
 ### [[Transitions/Stack Pass from Double Unders|Stack Pass from Double Unders]]
 
-Master the Stack Pass from Double Unders in BJJ. Learn to stack opponents onto their shoulders and drive through to side control using pressure mechanics.
+A Stack Pass from Double Unders keeps both underhooks locked and walks your knees forward until the opponent folds onto their shoulders, then clears the legs.
 
 ### [[Transitions/Stack Pass from Inversion|Stack Pass from Inversion]]
 
-Master the Stack Pass from Inversion in BJJ. Defeat inverted guards like inverted guard by driving the hips over the shoulders to compress the spine and kill leg mobility.
+The Stack Pass from Inversion folds an inverted guard player's hips over their own shoulders. Pin their legs, drive forward and slide past to Side Control.
 
 ### [[Transitions/Stack Pass from Meathook|Stack Pass from Meathook]]
 
-Master the Stack Pass from Meathook in BJJ. Complete guide to escaping Rubber Guard control through stacking pressure, arm extraction, and passing.
+The Stack Pass from Meathook tucks your chin and drives your shoulder forward, folding their hips so the shin hook weakens and your trapped arm comes out.
 
 ### [[Transitions/Stack Pass from Mission Control|Stack Pass from Mission Control]]
 
-Master the Stack Pass from Mission Control in BJJ. Learn stacking pressure mechanics to collapse rubber guard and advance to half guard top position.
+The Stack Pass from Mission Control drives your hips forward with elbows tight until the high guard collapses, then frees your arm and clears to Half Guard.
 
 ### [[Transitions/Stack Pass from Spider|Stack Pass from Spider]]
 
-Master the Stack Pass from Spider Guard in BJJ. Learn timing, stacking mechanics, defensive counters, and execution details for effective guard passing.
+The Stack Pass from Spider Guard strikes when they lift their hips to attack. You strip the grips, drive under, fold them onto their neck and go around.
 
 ### [[Transitions/Stack Pass with Lapel Control Negation|Stack Pass with Lapel Control Negation]]
 
@@ -9491,31 +9491,31 @@ Defending Chill Dog opens the high-leg enclosure before advancing through guard.
 
 ### [[Transitions/Stack from Inverted|Stack from Inverted]]
 
-Master the stack pass from inverted guard in BJJ. Complete guide to stacking mechanics, pressure control, and passing against inverted guard opponents.
+Stack from Inverted grips their pants or hips as they invert, then drives your chest down to fold them over their head and pass on one side into half.
 
 ### [[Transitions/Stack from Inverted Lasso|Stack from Inverted Lasso]]
 
-Master the stack pass from inverted lasso guard in BJJ. Complete guide to pressure mechanics, arm extraction, and passing technique for all levels.
+Stack from Inverted Lasso folds them on their own spine to slacken the lasso hook, so you can pull your arm out and pass to half or side control.
 
 ### [[Transitions/Stack from Williams Guard|Stack from Williams Guard]]
 
-Master the Stack from Williams Guard in BJJ. Learn to neutralize shoulder lock control and advance position using systematic stacking pressure techniques.
+The Stack from Williams Guard guards your trapped shoulder while you walk in and fold their hips over, then circles the arm free into Half Guard Top.
 
 ### [[Transitions/Stand Up from Combat Base|Stand Up from Combat Base]]
 
-Master the stand up from combat base in BJJ. Complete guide to safely transitioning from kneeling to standing guard passing position with proper timing and base.
+Stand Up from Combat Base takes you from your knees to your feet. With grips on their legs, you shift weight forward, step up and rise hips first.
 
 ### [[Transitions/Stand Up in Closed Guard|Stand Up in Closed Guard]]
 
-Master the stand up in closed guard in BJJ. Complete guide to standing guard breaks with proper mechanics, balance, and transitions to high-percentage passing.
+Stand Up in Closed Guard rebuilds your posture, plants your hands on their hips and rises one foot at a time until their crossed ankles come apart.
 
 ### [[Transitions/Stand and Circle Away|Stand and Circle Away]]
 
-Learn Stand and Circle Away escape from Front Headlock. Step-by-step technique to regain standing position with angular movement and grip stripping.
+Stand and Circle Away escapes a front headlock. With your chin tucked, you drive up with your legs and step away from the choking arm to strip it.
 
 ### [[Transitions/Standing Back Control Entry|Standing Back Control Entry]]
 
-Master the Standing Back Control Entry in BJJ. Learn to follow opponents to standing while maintaining hooks, seatbelt grip, and chest-to-back connection.
+Standing Back Control Entry follows their stand-up. You cinch the seatbelt, drive your hooks deeper and rise with them, chest on their back.
 
 ### [[Transitions/Standing Escape|Standing Escape]]
 
@@ -9523,15 +9523,15 @@ Standing Escape starts on top in Invisible Collar. Clear the high head-and-arm c
 
 ### [[Transitions/Standing Escape from Reverse X-Guard|Standing Escape from Reverse X-Guard]]
 
-Master the Standing Escape from Reverse X-Guard in BJJ. Complete guide to extracting your legs, regaining base, and returning to neutral standing safely.
+The Standing Escape from Reverse X-Guard controls their arms, widens your free leg and strips each hook before your caught leg steps out and away.
 
 ### [[Transitions/Standing Escape from SLX|Standing Escape from SLX]]
 
-Master the Standing Escape from Single Leg X-Guard. Learn proper base mechanics, hook clearing sequences, and leg extraction to safely return to standing.
+A Standing Escape from SLX plants your free foot, breaks their grips and clears the hip hook before the ankle wrap, so your leg can step back and out.
 
 ### [[Transitions/Standing Escape from X-Guard|Standing Escape from X-Guard]]
 
-Master the Standing Escape from X-Guard in BJJ. Systematic techniques for breaking hooks, recovering base, and returning to neutral standing safely.
+The Standing Escape from X-Guard peels the grip off your ankle, pushes away the outside leg and then turns your knee out to release the inside hook.
 
 ### [[Transitions/Standing Guard Pass with Distance Creation|Standing Guard Pass with Distance Creation]]
 
@@ -9539,7 +9539,7 @@ The Standing Guard Pass with Distance Creation beats Ringworm Guard from your fe
 
 ### [[Transitions/Standing Guard Pull|Standing Guard Pull]]
 
-Master the standing guard pull in BJJ. Complete guide covering grip setup, pull timing, landing mechanics, and establishing open guard from standing engagement.
+The Standing Guard Pull grips first, breaks their posture forward and sits you to a hip with your lead foot between their legs, ending in open guard.
 
 ### [[Transitions/Standing Reset to Open Guard|Standing Reset to Open Guard]]
 
@@ -9547,31 +9547,31 @@ Standing Reset to Open Guard answers Ringworm Guard by starting over: stand up, 
 
 ### [[Transitions/Standing Switch Defense|Standing Switch Defense]]
 
-Learn the Standing Switch Defense for BJJ rear clinch control. Counter switch escapes with hip pressure, base widening, and grip retention techniques.
+Standing Switch Defense stops them turning out of your rear clinch. You widen your stance, drive your hips into them and trap the reaching hand.
 
 ### [[Transitions/Standing Switch from Rear Clinch|Standing Switch from Rear Clinch]]
 
-Master the Standing Switch from Rear Clinch in BJJ. Wrestling-based reversal escaping standing back control to reverse position or achieve neutral clinch.
+The Standing Switch from Rear Clinch sinks your hips below their grip, reaches an arm back behind their hip and pivots hard until you are behind them.
 
 ### [[Transitions/Standing Up from Ashi Garami|Standing Up from Ashi Garami]]
 
-Learn how to stand up from Ashi Garami in BJJ. Complete guide to disengaging leg entanglements, recovering standing position, and strategic repositioning.
+Standing Up from Ashi Garami releases your lesser hooks, frames on the mat or body, drives your hips up and back and steps out of the leg exchange.
 
 ### [[Transitions/Standing Up from Combat Base|Standing Up from Combat Base]]
 
-Master standing up from combat base in BJJ. Learn grip retention, posture mechanics, and balance control for transitioning to effective standing guard passes.
+Standing Up from Combat Base takes you from a knee to your feet for standing passes. Grip their legs, strip any collar grip and drive up, back straight.
 
 ### [[Transitions/Standing Up from Inside Ashi|Standing Up from Inside Ashi]]
 
-Master standing up from Inside Ashi-Garami in BJJ. Complete guide to standup mechanics, base recovery, and strategic position resets from leg entanglements.
+Standing Up from Inside Ashi posts a free hand, lifts your hips and tucks a knee under you to rise, either to leave or keep hold of the heel standing.
 
 ### [[Transitions/Standing to Single Leg X|Standing to Single Leg X]]
 
-Learn Standing to Single Leg X transition in BJJ. Step-by-step entry from standing to leg entanglement with sweeps and leg lock setups for all skill levels.
+Standing to Single Leg X drops your hips under their lead leg as they step, hooks behind it and puts your other foot on the hip to sweep from below.
 
 ### [[Transitions/Standing up in Base|Standing up in Base]]
 
-Master the technical standup from turtle bottom in BJJ. Step-by-step base-building sequence to safely return to standing with defensive posture intact.
+Standing up in Base posts a hand in Turtle, frames on their chest, plants a foot and raises your hips so the other leg can come through and you rise.
 
 ### [[Transitions/Step Over Escape|Step Over Escape]]
 
@@ -9579,7 +9579,7 @@ The Step Over Escape answers Darce Control. Turn in with the chin tucked, bridge
 
 ### [[Transitions/Step Over from X-Guard|Step Over from X-Guard]]
 
-Master the Step Over pass from X-Guard in BJJ. Complete technical guide covering execution mechanics, timing windows, and defensive counters to side control.
+The Step Over from X-Guard breaks their grip on your ankle, drives that knee down and swings your free leg over them in one arc to Side Control.
 
 ### [[Transitions/Step Over to Mount|Step Over to Mount]]
 
@@ -9591,15 +9591,15 @@ The Straight Ankle Lock Entry starts in Inverted Guard. High hips carry you to t
 
 ### [[Transitions/Straight Footlock|Straight Footlock]]
 
-Master the Straight Footlock finish in BJJ. Complete guide to ankle lock finishing mechanics, hip extension technique, and defensive strategies from control.
+The Straight Footlock finishes from Straight Ankle Lock Control. A forearm blade sits behind the Achilles while you clamp the legs, extend hips and arch.
 
 ### [[Transitions/Straighten Leg Defense from Electric Chair|Straighten Leg Defense from Electric Chair]]
 
-Learn the Straighten Leg Defense from Electric Chair in BJJ. Counter the lockdown split by extending your trapped leg to escape back to half guard top.
+The Straighten Leg Defense answers the Electric Chair. You secure your upper body, extend the trapped leg with your hips and pull it back to half guard.
 
 ### [[Transitions/Straighten Leg Kneebar Defense|Straighten Leg Kneebar Defense]]
 
-Master the straighten leg kneebar defense in BJJ. Complete guide to leg extension mechanics, escape timing, and transitions from kneebar control.
+The Straighten Leg Kneebar Defense turns your hips toward them, posts your free foot and rotates your ankle to spoil their grip so you can pull the leg out.
 
 ### [[Transitions/Strip Grip from Zombie|Strip Grip from Zombie]]
 
@@ -9607,19 +9607,19 @@ Defending the Zombie pummel recovers the hand and elbow inside before New York i
 
 ### [[Transitions/Strip Lapel from Piranha|Strip Lapel from Piranha]]
 
-Master the Strip Lapel from Piranha technique. Essential grip-fighting skill for neutralizing Piranha Guard's lapel control and restoring open guard passing.
+Strip Lapel from Piranha takes hip control, breaks their main grip with both hands and pulls the collar back out from between their legs before you pass.
 
 ### [[Transitions/Strip Russian Leg Lasso|Strip Russian Leg Lasso]]
 
-Master Strip Russian Leg Lasso in BJJ. Complete step-by-step guide to dismantling this advanced guard and restoring your open guard passing position.
+Strip Russian Leg Lasso breaks their collar and sleeve grips first. Then you step your hips back, rotate the trapped arm out and take control of their legs.
 
 ### [[Transitions/Sumi Gaeshi|Sumi Gaeshi]]
 
-Master Sumi Gaeshi sacrifice throw in BJJ. Learn proper entry, execution, and sweep mechanics from standing or seated guard with complete attacker and defender guides.
+Sumi Gaeshi is a sacrifice throw from Judo. Grip, step offline, bring your lifting leg to their inner thigh, drop to your back and roll them over into Mount.
 
 ### [[Transitions/Suplex from Rear Clinch|Suplex from Rear Clinch]]
 
-Master the Suplex from Rear Clinch in BJJ. High-impact takedown converting standing back control to side control with explosive lifting and arc mechanics.
+The Suplex from Rear Clinch locks your hands around their midsection. Drop your hips, lift them off the mat, turn the arc to the side and land on top.
 
 ### [[Transitions/Sweep from Chill Dog|Sweep from Chill Dog]]
 
@@ -9627,55 +9627,55 @@ A sweep from Chill Dog needs a controlled posting arm and an off-balanced base; 
 
 ### [[Transitions/Sweep from Clamp Guard|Sweep from Clamp Guard]]
 
-Master the Sweep from Clamp Guard in BJJ. Complete guide to exploiting arm isolation for high-percentage sweeps to mount using compromised opponent base.
+With one of their arms clamped between your legs, the Sweep from Clamp Guard drives your hips toward that side, where they cannot post, and ends in Mount.
 
 ### [[Transitions/Sweep from Combat Base|Sweep from Combat Base]]
 
-Master sweeps against Combat Base in BJJ. Complete guide to exploiting the asymmetric stance with hook elevation, ankle picks, and grip-based reversals.
+The Sweep from Combat Base hooks under their posted knee, pulls their weight onto that hook, then lifts and tips them toward their planted foot.
 
 ### [[Transitions/Sweep from Cross Ashi-Garami|Sweep from Cross Ashi-Garami]]
 
-Master the Sweep from Cross Ashi-Garami in BJJ. Complete guide to reversing leg entanglements and reaching Side Control using systematic leverage principles.
+The Sweep from Cross Ashi-Garami starts with upper body control. Post your free foot, bridge or sit up to topple them, then free your trapped leg on top.
 
 ### [[Transitions/Sweep from Diamond Guard|Sweep from Diamond Guard]]
 
-Master the Sweep from Diamond Guard in BJJ. Learn to leverage the diamond guard structure to off-balance opponents and achieve mount position.
+The Sweep from Diamond Guard keeps your overhook deep while you sit up and drive them over the trapped side. Open your guard and swing over into Mount.
 
 ### [[Transitions/Sweep from Double Jump|Sweep from Double Jump]]
 
-Master the Sweep from Double Jump in BJJ. Explosive technique converting bottom leg insertion into mount through systematic hip elevation and sweep mechanics.
+The Sweep from Double Jump grips their near arm while both your legs sit under their hips. Bridge up, turn the force sideways and follow them into Mount.
 
 ### [[Transitions/Sweep from Double Unders|Sweep from Double Unders]]
 
-Master the Sweep from Double Unders in BJJ. Learn to use your opponent's stacking pressure against them with overhead and hip-based counter-sweeps to reverse.
+With their arms under both your legs, the Sweep from Double Unders grips belt or pants and uses their forward drive to tip them, then you come up on top.
 
 ### [[Transitions/Sweep from Electric Chair|Sweep from Electric Chair]]
 
-Master the Sweep from Electric Chair in BJJ. Complete lockdown sweep guide covering setup, execution mechanics, and defensive counters for all levels.
+In the Sweep from Electric Chair you hold the lockdown, an underhook and their near ankle. Extend your hips, then drive them over and follow them on top.
 
 ### [[Transitions/Sweep from Headquarters|Sweep from Headquarters]]
 
-Master the Sweep from Headquarters in BJJ. Complete guide to reversing headquarters guard passing with underhook sweeps, hooks, and technical entries.
+The Sweep from Headquarters starts with frames and a moving free leg. Get an underhook or grip, hip escape, then bridge and topple them off their base.
 
 ### [[Transitions/Sweep from Honey Hole|Sweep from Honey Hole]]
 
-Master the Sweep from Honey Hole in BJJ. Escape dangerous leg entanglement by reversing to Side Control using momentum and leverage-based sweep mechanics.
+From the Honey Hole, protect your heel, grip their far arm and post your free leg. The sweep bridges as they reach, using the leg triangle as a lever.
 
 ### [[Transitions/Sweep from Inside Sankaku|Sweep from Inside Sankaku]]
 
-Master the Sweep from Inside Sankaku in BJJ. Learn to reverse leg entanglements using hip mechanics and leverage to achieve mount from bottom position.
+The Sweep from Inside Sankaku begins by hiding your heel. Grip their upper body, wait for their weight to shift, bridge and rotate over their far shoulder.
 
 ### [[Transitions/Sweep from Inverted Guard|Sweep from Inverted Guard]]
 
-Master the Sweep from Inverted Guard in BJJ. Learn how inverted hip mechanics create powerful sweeping angles for transitioning directly to back control.
+The Sweep from Inverted Guard grips their pants, threads your leg behind their far leg and spins your hips until you come around behind them to their back.
 
 ### [[Transitions/Sweep from Knee Shield|Sweep from Knee Shield]]
 
-Master the Sweep from Knee Shield in BJJ. Complete guide covering underhook mechanics, angle creation, and finishing on top from half guard position.
+The Sweep from Knee Shield pairs a deep underhook with a grip on their far side. Your shield leg turns into a lever as you drive forward and come on top.
 
 ### [[Transitions/Sweep from Leg Hook|Sweep from Leg Hook]]
 
-Master the Sweep from Leg Hook in BJJ. Learn step-by-step execution, timing, counters, and defense for this high-percentage half guard reversal to mount.
+From Leg Hook, the sweep hooks their near leg, underhooks them and blocks their posting hand. Lift with the hook and roll them, staying tight into Mount.
 
 ### [[Transitions/Sweep from Leg Weave|Sweep from Leg Weave]]
 
@@ -9683,47 +9683,47 @@ This gi-only leg-weave counter uses sleeve and far-trouser grips to reverse the 
 
 ### [[Transitions/Sweep from Matrix|Sweep from Matrix]]
 
-Master the Sweep from Matrix in BJJ. Complete guide to rotational sweep mechanics, timing windows, and back take completion from the bottom Matrix position.
+Unlike the rolling back take, the Sweep from Matrix lifts your hips high while you hold their belt or hips, tips them off base and lands you on their back.
 
 ### [[Transitions/Sweep from Meathook|Sweep from Meathook]]
 
-Master the Sweep from Meathook in BJJ. Convert Rubber Guard arm isolation into a high-percentage reversal to mount using systematic hip mechanics.
+The Sweep from Meathook drives them over the arm your shin has hooked. Shrimp toward that side, lift your hips, extend your legs and finish in Mount.
 
 ### [[Transitions/Sweep from New York|Sweep from New York]]
 
-Master the Sweep from New York in BJJ's Rubber Guard system. Complete guide to hip bump mechanics, overhook leverage, and mount acquisition from 10th Planet control.
+Timing drives the Sweep from New York: hold the overhook and shin grip until they try to posture, then plant your feet and bridge toward the trapped arm.
 
 ### [[Transitions/Sweep from Pocket Half Guard|Sweep from Pocket Half Guard]]
 
-Master the Sweep from Pocket Half Guard in BJJ. Hip-drive sweep using deep underhook and pocket frame to reach side control. Setup, timing, and counters.
+In the Sweep from Pocket Half Guard your foot frames their near hip. With a deep underhook you bridge at an angle, come to your knees and free your leg.
 
 ### [[Transitions/Sweep from Quarter Guard|Sweep from Quarter Guard]]
 
-Master the Sweep from Quarter Guard in BJJ. Learn underhook-driven reversals from compromised half guard with step-by-step execution and defensive counters.
+When your guard is nearly passed, the Sweep from Quarter Guard digs an underhook, hip escapes, holds their far hip and lifts them over into Side Control.
 
 ### [[Transitions/Sweep from Reverse Half Guard|Sweep from Reverse Half Guard]]
 
-Master the Sweep from Reverse Half Guard in BJJ. Momentum-based reversal using inverted geometry to reach mount from an unconventional bottom position.
+The Sweep from Reverse Half Guard keeps your legs clamped on theirs and rotates as they drive forward, carrying their weight over until you end in Mount.
 
 ### [[Transitions/Sweep from Saddle|Sweep from Saddle]]
 
-Master the sweep from saddle bottom in BJJ. Use leg entanglement leverage, precise timing, and explosive bridges to reverse position into side control.
+The Sweep from Saddle uses the tangled legs as a lever. Hide your heel, frame on their hip and shoulder, then bridge off your free foot and roll them over.
 
 ### [[Transitions/Sweep from Standing Guard|Sweep from Standing Guard]]
 
-Master the Sweep from Standing Guard in BJJ. Complete guide to off-balancing a standing opponent from guard position and achieving dominant top control.
+The Sweep from Standing Guard sets both feet on their hips and grips their far ankle. One foot drops behind the ankle while the other pushes them over.
 
 ### [[Transitions/Sweep from Ushiro Ashi-Garami|Sweep from Ushiro Ashi-Garami]]
 
-Master the sweep from Ushiro Ashi-Garami bottom position. Expert guide to reversing leg entanglements using timing and hip mechanics to achieve mount.
+The Sweep from Ushiro Ashi-Garami catches a top player leaning forward to finish a heel hook. Control their posting hand, drive your hips and end in Mount.
 
 ### [[Transitions/Sweep from Z-Guard|Sweep from Z-Guard]]
 
-Master the Z-Guard sweep in BJJ. Complete guide covering knee shield leverage, underhook mechanics, and off-balancing techniques from half guard.
+The Sweep from Z-Guard drives your high knee shield into their shoulder while you pull with the underhook, so they tip over the trapped leg into Mount.
 
 ### [[Transitions/Sweep from Z-Lock Half Guard|Sweep from Z-Lock Half Guard]]
 
-Master the Sweep from Z-Lock Half Guard in BJJ. Combine lockdown tension with butterfly elevation to execute this advanced half guard sweep to side control.
+The Sweep from Z-Lock Half Guard waits for their weight to come forward: the lockdown leg whips down, the butterfly hook lifts and your underhook turns them.
 
 ### [[Transitions/Sweep from Zombie Guard|Sweep from Zombie Guard]]
 
@@ -9731,59 +9731,59 @@ A sweep from Zombie needs a controlled posting arm and an off-balanced base; the
 
 ### [[Transitions/Switch to Darce Configuration|Switch to Darce Configuration]]
 
-Learn Switch to Darce Configuration from bottom Buggy Choke: as the top player postures up, keep the head and arm, let go of the leg and come out to a front headlock.
+Switch to Darce Configuration answers a top player lifting out of your Buggy Choke. Keep their head and arm, drop the leg link and spin out to their head.
 
 ### [[Transitions/Switch to Triangle|Switch to Triangle]]
 
-Master the Switch to Triangle in BJJ. Learn to chain failed attacks into triangle choke from closed guard with step-by-step execution and defense.
+Switch to Triangle turns their defense of your armbar, kimura, omoplata or sweep into a new attack: angle your hips and throw a leg across their neck.
 
 ### [[Transitions/Tai Otoshi|Tai Otoshi]]
 
-Master Tai Otoshi (body drop) in BJJ and Judo. Complete execution from standing clinch to dominant position with kuzushi, blocking mechanics, and follow-ups.
+Tai Otoshi, or body drop, is a forward throw over your extended leg. Pull them off balance, step across, block their shins and turn them down to the mat.
 
 ### [[Transitions/Takedown from Bottom|Takedown from Bottom]]
 
-Master takedown techniques from disadvantaged standing positions in BJJ. Complete guide covering level changes, penetration steps, and finishing details.
+Takedown from Bottom is for when you are losing the grip fight on your feet. Change level, step in deep and drive through them until you land in Side Control.
 
 ### [[Transitions/Takedown from Standing Guard|Takedown from Standing Guard]]
 
-Master the Takedown from Standing Guard in BJJ. Learn level changes, penetration steps, grip setups, and finishing mechanics for competition takedowns.
+A Takedown from Standing Guard wins a grip, changes level and attacks with a single leg, double leg, body lock or trip, to land in Half Guard or Side Control.
 
 ### [[Transitions/Takedown to Grounded Back Control|Takedown to Grounded Back Control]]
 
-Learn the Takedown to Grounded Back Control in BJJ. Step-by-step mat return from standing back exposure to dominant hooks-in position with seatbelt grip.
+The Takedown to Grounded Back Control keeps your seatbelt while you break their standing base, sit down to the side and thread your hooks on the way.
 
 ### [[Transitions/Tani Otoshi|Tani Otoshi]]
 
-Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice throw execution from standing to side control with setup, timing, and defensive strategies.
+Tani Otoshi, or Valley Drop, steps to the side, drops you to a seat and blocks their leg with yours. Pull them back over it and come up in Side Control.
 
 ### [[Transitions/Tarikoplata Setup|Tarikoplata Setup]]
 
-Master the Tarikoplata Setup from Meathook in BJJ. Shoulder lock entry combining omoplata with wrist control for compound submission pressure.
+The Tarikoplata Setup leaves Meathook by swinging your hooking leg over their shoulder. Hold the wrist, turn it and drive your hips into the shoulder.
 
 ### [[Transitions/Technical Mount to Back Control|Technical Mount to Back Control]]
 
-Master the Technical Mount to Back Control transition in BJJ. Step-by-step guide covering back takes, hook insertion, seatbelt control, and defensive counters.
+Technical Mount to Back Control follows them as they turn away from the armbar. Your posted leg becomes a hook, then you add a seatbelt and the other hook.
 
 ### [[Transitions/Technical Mount to Mount|Technical Mount to Mount]]
 
-Master Technical Mount to Mount consolidation in BJJ. Learn leg retraction mechanics, pressure maintenance, and escape prevention for dominant mount cycling.
+Technical Mount to Mount brings your posted leg back once the armbar or back take has passed. Drive your weight forward first, then slide the foot back.
 
 ### [[Transitions/Technical Mount to S Mount|Technical Mount to S Mount]]
 
-Master the Technical Mount to S Mount transition in BJJ. Learn perpendicular hip rotation, arm isolation mechanics, and body angle adjustments for armbar setups.
+Technical Mount to S Mount turns your hips around their isolated arm. Secure the arm, shift weight to the posted leg and swing the other across the torso.
 
 ### [[Transitions/Technical Stand Up from Ground|Technical Stand Up from Ground]]
 
-Master the Technical Stand Up from Ground in BJJ. Essential guide covering safe standing mechanics, proper base, hand posting, and maintaining distance.
+The Technical Stand Up from Ground begins with frames for distance. Post a hand behind your hip, push off your planted foot and pull the other leg through.
 
 ### [[Transitions/Technical Stand Up from Open Guard|Technical Stand Up from Open Guard]]
 
-Master the Technical Stand Up from Open Guard in BJJ. Complete guide covering proper base mechanics, timing, and defensive frames for safely returning to standing.
+The Technical Stand Up from Open Guard frames with your feet on their hips or knees, then posts a hand behind you, lifts your hips and swings a leg back under.
 
 ### [[Transitions/Technical Stand Up to Single Leg|Technical Stand Up to Single Leg]]
 
-Master the Technical Stand Up to Single Leg in BJJ. Chain defensive standup into offensive single leg takedown from turtle or seated positions.
+Technical Stand Up to Single Leg takes you from Turtle or seated to your feet. As they reach or step in, change level and wrap both arms round a leg.
 
 ### [[Transitions/Technical Stand-up|Technical Stand-up]]
 
@@ -9791,23 +9791,23 @@ The Technical Stand-up takes you from Seated Guard to your feet. A hand behind t
 
 ### [[Transitions/Ten Finger Guillotine Variation|Ten Finger Guillotine Variation]]
 
-Master the Ten Finger Guillotine Variation from top control in BJJ. Expert guide to interlaced grip mechanics, finishing sequences, and counter defense.
+The Ten Finger Guillotine Variation swaps your grip for interlaced fingers around their neck, then arches and drives your hips forward to finish.
 
 ### [[Transitions/Toe Hold to Ashi Garami|Toe Hold to Ashi Garami]]
 
-Master Toe Hold to Ashi Garami in BJJ. Complete guide to transitioning from toe hold control into inside ashi-garami for expanded leg lock attack chains.
+Toe Hold to Ashi Garami lets go of a defended toe hold and moves into Inside Ashi-Garami. Clamp with your legs, hook behind the knee and grip the heel.
 
 ### [[Transitions/Toe Hold to Straight Ankle Lock|Toe Hold to Straight Ankle Lock]]
 
-Master the Toe Hold to Straight Ankle Lock transition in BJJ. Complete guide to grip switching, timing windows, and leg lock chain attacks for all levels.
+When their boot defends the rotation, Toe Hold to Straight Ankle Lock moves your forearm to the Achilles while your legs keep hold of the trapped leg.
 
 ### [[Transitions/Tomahawk Sweep|Tomahawk Sweep]]
 
-Master the Tomahawk Sweep from X-Guard in BJJ. Dynamic hook leverage sweep using angular momentum and chopping motion to reach dominant mount position.
+The Tomahawk Sweep chops your top X-Guard hook across a standing opponent's hip while the bottom hook extends, tipping them over so you follow into Mount.
 
 ### [[Transitions/Tomoe Nage|Tomoe Nage]]
 
-Learn Tomoe Nage sacrifice throw for BJJ. Master execution from standing, guard transitions, and follow-up attacks. Complete guide with defense strategies.
+With collar and sleeve grips, Tomoe Nage pulls them forward as you sit back, plants a foot on their hip or stomach and throws them over your head.
 
 ### [[Transitions/Toreando Pass|Toreando Pass]]
 
@@ -9815,43 +9815,43 @@ The Toreando Pass beats Open Guard with grips on the knees or pants. Step to the
 
 ### [[Transitions/Toreando Pass from De La Riva|Toreando Pass from De La Riva]]
 
-Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-step guide covering DLR hook removal, grip strategies, and explosive passing to side control.
+The Toreando Pass from De La Riva strips their ankle grip before the hook. Then you grip both pant legs, throw the legs to one side and circle past.
 
 ### [[Transitions/Toreando Pass from Seated Guard|Toreando Pass from Seated Guard]]
 
-Master the Toreando Pass from Seated Guard in BJJ. Complete guide covering grip fighting, leg control, and lateral passing mechanics to reach side control.
+Passing Seated Guard with the Toreando means winning grips on both legs, breaking their frames, pinning the legs to one side and stepping around them.
 
 ### [[Transitions/Toreando from Double Sleeve|Toreando from Double Sleeve]]
 
-Master the Toreando pass from Double Sleeve Guard. Step-by-step guide covering grip transitions, lateral passing mechanics, and side control finishing.
+The Toreando from Double Sleeve breaks their grips on your sleeves and takes hold of the pants. Swing both legs aside and circle round to Side Control.
 
 ### [[Transitions/Toreando from Headquarters|Toreando from Headquarters]]
 
-Master the Toreando from Headquarters in BJJ. Systematic bullfighter pass using leg redirection, grip control, and explosive lateral movement to secure side control.
+Toreando from Headquarters answers a bottom player who makes distance with the free leg. Grip both legs at or below the knee, push them aside and step past.
 
 ### [[Transitions/Toss Pass from Double Unders|Toss Pass from Double Unders]]
 
-Master the Toss Pass from Double Unders in BJJ. Explosive guard pass redirecting opponent's legs laterally to establish dominant side control position.
+Faster than a stack, the Toss Pass from Double Unders presses into their thighs, then turns your hips to throw both legs aside and drops you into Side Control.
 
 ### [[Transitions/Transition to Clamp Guard|Transition to Clamp Guard]]
 
-Learn the Transition to Clamp Guard in BJJ. Complete guide to establishing shin-on-bicep arm isolation from open guard for armbars, triangles, and sweeps.
+Transition to Clamp Guard catches a reaching arm. Grip the wrist, hip escape, lay your shin across their bicep and close the clamp with your far leg.
 
 ### [[Transitions/Transition to Diamond Guard|Transition to Diamond Guard]]
 
-Master the transition to Diamond Guard from closed guard. Complete guide to establishing the overhook-head control frame for superior submission offense.
+The Transition to Diamond Guard breaks their posture in Closed Guard, swims an overhook over one arm and only then adds a hand behind their neck.
 
 ### [[Transitions/Trap and Roll from High Mount|Trap and Roll from High Mount]]
 
-Master the Trap and Roll escape from High Mount in BJJ. Learn timing, arm trapping mechanics, and bridge techniques to reverse this dominant position.
+From under High Mount, the Trap and Roll waits for a posting hand or weight shift. Trap that arm and foot, bridge diagonally and get your knee shield in.
 
 ### [[Transitions/Trap and Roll from Mount|Trap and Roll from Mount]]
 
-Master the Trap and Roll escape from bottom Mount in BJJ. Complete guide to arm trapping, bridge mechanics, and reversal timing for effective mount escapes.
+The Trap and Roll reverses Mount by trapping one arm and the foot on that side. Bridge over the trapped shoulder and land on top inside their Closed Guard.
 
 ### [[Transitions/Trap and Roll from S Mount|Trap and Roll from S Mount]]
 
-Master the Trap and Roll from S Mount in BJJ. Complete guide to bridging mechanics, arm trapping, and escape timing from this dominant submission position.
+Escaping S Mount with the Trap and Roll means guarding your near arm, controlling their wrist, hooking their far leg and bridging toward the posted foot.
 
 ### [[Transitions/Triangle Clear to Side|Triangle Clear to Side]]
 
@@ -9863,27 +9863,27 @@ The Triangle Escape starts with posture. Keep the trapped arm tight to your body
 
 ### [[Transitions/Triangle Setup|Triangle Setup]]
 
-Master Triangle Setup from guard in BJJ. Complete guide covering angle creation, posture breaking, arm isolation, and leg configuration for triangle control.
+The Triangle Setup pulls their head down from Closed Guard, draws one arm across your centerline, then angles your hips and throws your leg over.
 
 ### [[Transitions/Triangle Setup from De La Riva|Triangle Setup from De La Riva]]
 
-Master the Triangle Setup from De La Riva Guard in BJJ. Complete guide to arm isolation, posture breaking, and triangle lock mechanics using DLR hooks.
+The Triangle Setup from De La Riva pulls their far arm across with a cross sleeve grip, then your free foot leaves their hip and swings behind the neck.
 
 ### [[Transitions/Triangle from Armbar|Triangle from Armbar]]
 
-Master the Triangle from Armbar transition in BJJ. Exploit armbar defense reactions to secure a high-percentage triangle choke from armbar control.
+Triangle from Armbar answers clasped hands, a bent arm or stacking. Keep the arm, uncross your legs, swing one behind their neck and lock the triangle.
 
 ### [[Transitions/Triangle from Back|Triangle from Back]]
 
-Learn Triangle from Back in BJJ. Step-by-step setup from Harness to Rear Triangle control. Master the leg threading sequence and chain attacks.
+The Triangle from Back answers hands buried on your choking arm. Thread a leg over the shoulder from the harness and lock the head and one arm inside.
 
 ### [[Transitions/Triangle from Clamp Guard|Triangle from Clamp Guard]]
 
-Master the Triangle from Clamp Guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into a high-percentage triangle choke setup.
+Triangle from Clamp Guard strikes while they circle the trapped arm free. Shoot a leg over their shoulder, angle your hips and pull the arm across their neck.
 
 ### [[Transitions/Triangle from Diamond Guard|Triangle from Diamond Guard]]
 
-Master the triangle setup from Diamond Guard in BJJ. Convert overhook and head control into a locked triangle through systematic grip switching and hip angling.
+For the Triangle from Diamond Guard, trade the hand on their head for a wrist grip, open your guard, angle your hips and shoot a leg over the neck.
 
 ### [[Transitions/Triangle from Guard|Triangle from Guard]]
 
@@ -9895,19 +9895,19 @@ The Triangle from Mount starts in 3-4 Mount. Isolate an arm first, shift your we
 
 ### [[Transitions/Triangle from Spider Guard|Triangle from Spider Guard]]
 
-Master the Triangle from Spider Guard in BJJ. Learn to convert sleeve control into high-percentage triangle submissions with systematic setup sequences.
+Triangle from Spider Guard pushes one arm away with your foot while a sleeve grip pulls the other across. Lift your hips and swing a leg over their shoulder.
 
 ### [[Transitions/Triangle to Armbar|Triangle to Armbar]]
 
-Learn Triangle to Armbar transition in BJJ. Step-by-step execution from triangle control to armbar finish. High-percentage submission chain for guard players.
+Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and fall back.
 
 ### [[Transitions/Triangle to Back|Triangle to Back]]
 
-Master the Triangle to Back take in BJJ. Convert defended triangle chokes into dominant back control by following opponent rotation and establishing hooks.
+Triangle to Back begins as they turn out of your choke. Angle off, hold the far shoulder, move your choking leg over their hip and insert both hooks.
 
 ### [[Transitions/Triangle to Omoplata|Triangle to Omoplata]]
 
-Learn the Triangle to Omoplata transition in BJJ. Convert failed triangle chokes into omoplata shoulder locks using opponent's defensive reactions as entry.
+Against a stacking defense, Triangle to Omoplata controls the wrist, unlocks your legs and swings one over their back to attack the shoulder.
 
 ### [[Transitions/Tripod Sweep|Tripod Sweep]]
 
@@ -9915,11 +9915,11 @@ The Tripod Sweep starts in Spider Guard. One foot and a hand on the mat make the
 
 ### [[Transitions/Truck Entry|Truck Entry]]
 
-Master Truck Entry in BJJ. Step-by-step guide to transitioning from Turtle to Truck position with leg hook control, upper body connection, and roll mechanics.
+The Truck Entry works from the side of a Turtle. Lift their far hip, thread your inside leg under it, secure the upper body and roll them into the Truck.
 
 ### [[Transitions/Truck Maintenance|Truck Maintenance]]
 
-Master Truck Maintenance in BJJ. Learn boot pressure retention, leg entanglement control, and dilemma creation to hold this dominant back-attack position.
+Truck Maintenance keeps your foot pressing their hip and the figure four tight. Read escape cues, re-lock loose legs and switch threats to hold them.
 
 ### [[Transitions/Truck Position Entry|Truck Position Entry]]
 
@@ -9927,11 +9927,11 @@ The Truck Position Entry starts in Standing Back Control. When the opponent drop
 
 ### [[Transitions/Truck to Back Control|Truck to Back Control]]
 
-Master the Truck to Back Control transition in BJJ. Learn hook insertion timing, seatbelt transfer, and systematic progression to the dominant back position.
+Truck to Back Control slides you from across their body to behind it. Keep the chest connection, set the bottom hook first, then free your top leg.
 
 ### [[Transitions/Truck to Twister Side Control|Truck to Twister Side Control]]
 
-Master the Truck to Twister Side Control transition in BJJ. Step-by-step guide covering leg repositioning, shoulder pressure, and lateral control mechanics.
+Truck to Twister Side Control keeps your leg hook while you walk your upper body in small steps around their head and drive your shoulder down.
 
 ### [[Transitions/Turn In and Face|Turn In and Face]]
 
@@ -9939,23 +9939,23 @@ Turn In and Face answers the Buggy Choke. Turn toward the choking arm, not away 
 
 ### [[Transitions/Turn In from Twister Side Control|Turn In from Twister Side Control]]
 
-Master the turn-in escape from twister side control in BJJ. Learn frame creation, hip rotation, and leg extraction techniques to recover half guard safely.
+Turn In from Twister Side Control rotates you toward them, not away. Frame on shoulder and hip, bridge, fight for the underhook and free your near leg.
 
 ### [[Transitions/Turn In from Ushiro Kesa Gatame|Turn In from Ushiro Kesa Gatame]]
 
-Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mechanics, framing sequences, and half guard recovery techniques to escape this crushing pin.
+Instead of shrimping away, Turn In from Ushiro Kesa Gatame bridges and rotates toward the top player, slips a knee inside and clamps their leg.
 
 ### [[Transitions/Turn and Extract from Kneebar|Turn and Extract from Kneebar]]
 
-Learn the turn and extract escape from kneebar control in BJJ. Complete guide covering rotation mechanics, leg extraction timing, and defensive transitions to turtle.
+Caught in a kneebar, the Turn and Extract has you rotate your hips toward them first, bend the trapped knee, pull it free and settle into Turtle.
 
 ### [[Transitions/Turn into Opponent from Back|Turn into Opponent from Back]]
 
-Master turning into your opponent from back control in BJJ. Complete guide to rotation mechanics, hand fighting, and closed guard recovery techniques.
+Turn into Opponent from Back protects your neck, holds their choking arm with both hands and clears the bottom hook before you rotate to face them.
 
 ### [[Transitions/Turn to Turtle from Knee on Belly|Turn to Turtle from Knee on Belly]]
 
-Master the Turn to Turtle escape from Knee on Belly in BJJ. Complete guide covering timing, rotational mechanics, and back defense for this critical pressure escape.
+Turn to Turtle from Knee on Belly frames on their hip, bridges, then spins you away on your near shoulder onto your knees, at the risk of a back take.
 
 ### [[Transitions/Turtle Attack Sequence|Turtle Attack Sequence]]
 
@@ -9971,27 +9971,27 @@ Escape back control to turtle position in BJJ. Step-by-step guide covering syste
 
 ### [[Transitions/Turtle from Side Control Bottom|Turtle from Side Control Bottom]]
 
-Master the turtle turn escape from side control bottom in BJJ. Complete guide covering turning mechanics, timing, and grip fighting for positional recovery.
+Turtle from Side Control Bottom gets you off your back to hands and knees. Frame on their hip, bridge, turn and join elbow to knee, then keep moving.
 
 ### [[Transitions/Turtle to Back Control|Turtle to Back Control]]
 
-Master the Turtle to Back Control transition in BJJ. Essential back take from turtle with seatbelt control, hook insertion, and systematic breakdown.
+Turtle to Back Control starts with your chest on their upper back and a seatbelt. Your knee blocks the near hip while you pull them and add the hooks.
 
 ### [[Transitions/Turtle to Back Take|Turtle to Back Take]]
 
-Master the Turtle to Back Take in BJJ. Complete guide covering seatbelt control, hook insertion sequence, and securing dominant back mount from turtle.
+In the Turtle to Back Take you hook over their near hip, slide the bottom leg underneath, clear the way with your free leg and bring the top hook in.
 
 ### [[Transitions/Turtle to Guard|Turtle to Guard]]
 
-Master Turtle to Guard recovery in BJJ. Essential defensive transition covering guard pull mechanics, hip rotation, and grip fighting from turtle position.
+Turtle to Guard keeps your elbows by your knees, fights off their grips, shifts your hips sideways and spins you to face them with legs in front.
 
 ### [[Transitions/Turtle to Matrix|Turtle to Matrix]]
 
-Master the Transition to Matrix position from turtle top in BJJ. Setup mechanics, hip threading, and rotational entry for establishing the dynamic back take platform.
+Turtle to Matrix walks your knees toward the far side, threads your near arm under the armpit and a leg between elbow and knee, setting you crosswise.
 
 ### [[Transitions/Turtle to Rodeo Ride|Turtle to Rodeo Ride]]
 
-Master the Transition to Rodeo Ride from turtle top in BJJ. Learn asymmetric control entry, dynamic pressure mechanics, and systematic attack sequencing.
+Turtle to Rodeo Ride trades level chest pressure for your hip across their torso. Hold the near arm, anchor the far side and walk around your posted leg.
 
 ### [[Transitions/Turtle to Russian Cowboy|Turtle to Russian Cowboy]]
 
@@ -9999,75 +9999,75 @@ Enter the Russian Cowboy single-hook back ride from Turtle Top. Setup, deep-hook
 
 ### [[Transitions/Turtle to Standing|Turtle to Standing]]
 
-Master the Turtle to Standing escape in BJJ. Learn systematic standup technique from turtle position with proper base, timing, and defensive posture.
+Turtle to Standing posts a hand, lunges a leg forward and drives your hips up in one motion, then circles you away with your neck protected.
 
 ### [[Transitions/Turtle to Truck|Turtle to Truck]]
 
-Master the Turtle to Truck transition in BJJ. Step-by-step execution from Turtle to Truck position with complete attacker and defender analysis.
+Turtle to Truck starts at their side. Grip the far knee or shin, thread your near leg, lock it with the other and press your free foot into their hip.
 
 ### [[Transitions/Turtle to Truck Entry|Turtle to Truck Entry]]
 
-Learn the Turtle to Truck Entry in BJJ. Step-by-step hook insertion from Turtle to Truck position with complete attacker and defender perspectives.
+The Turtle to Truck Entry is the hook stage of the Truck: reach for their far leg while threading your near leg behind the thigh, then start the triangle.
 
 ### [[Transitions/Twister Entry|Twister Entry]]
 
-Learn the Twister entry from Cross Body Ride in BJJ. Step-by-step leg threading to Twister Control with figure-four mechanics and defensive counters.
+From Cross Body Ride, the Twister Entry slides your near leg between their thighs from behind, then brings the other leg over to lock the figure four.
 
 ### [[Transitions/Twister SC to Back Take|Twister SC to Back Take]]
 
-Master the Twister Side Control to Back Take in BJJ. Complete guide with step-by-step execution, defensive counters, and training strategies for this 10th Planet transition.
+Twister SC to Back Take follows their turn away. Get the seatbelt before your legs come loose, hook behind the near hip and square your chest behind.
 
 ### [[Transitions/Twister SC to Truck|Twister SC to Truck]]
 
-Master the Twister Side Control to Truck transition. Learn to deepen leg entanglement and achieve dominant truck position for twister and calf slicer attacks.
+Twister SC to Truck deepens the leg hook you hold. Set a boot on their hip, pivot on it to get behind them and triangle your legs into a figure four.
 
 ### [[Transitions/Two-on-One to Back Take|Two-on-One to Back Take]]
 
-Master the Two-on-One to Back Take in BJJ. Step-by-step execution from standing clinch using Russian tie control to access the back with multiple pathway options.
+Two-on-One to Back Take traps one arm with both your hands. Drag it across their centerline, circle behind them and lock a seat belt around the back.
 
 ### [[Transitions/Uchi Mata|Uchi Mata]]
 
-Master Uchi Mata in BJJ. Complete standing throw from Clinch to Side Control with setup, execution, and defense. Judo-based inner thigh technique.
+Uchi Mata is a judo throw: pull them forward off balance, step in between their legs, turn your hips and sweep your leg up the inside of their thigh.
 
 ### [[Transitions/Underhook Pass|Underhook Pass]]
 
-Master the Underhook Pass from Half Guard. Complete guide with step-by-step execution, pressure mechanics, and counter strategies for all skill levels.
+For the Underhook Pass, dig under their far arm, put your head on their chest, hold the near hip and flatten them before you pull your trapped leg out.
 
 ### [[Transitions/Underhook Pummeling from Clinch|Underhook Pummeling from Clinch]]
 
-Master underhook pummeling from the clinch in BJJ. Complete guide to pummel sequences, timing windows, and hand fighting for dominant inside position control.
+Underhook pummeling from the clinch swims your arm back inside theirs. Make an opening, drop your elbow tight, thread through and drive your head in.
 
 ### [[Transitions/Underhook Recovery from Flattened|Underhook Recovery from Flattened]]
 
-Master underhook recovery from flattened half guard in BJJ. Complete guide to frame creation, hip escape timing, and underhook insertion for guard recovery.
+Underhook Recovery from Flattened starts by framing on hip or shoulder. Shrimp to make room, thread your arm under their far armpit and turn onto your side.
 
 ### [[Transitions/Underhook Sweep|Underhook Sweep]]
 
-Master the Underhook Sweep from Butterfly Guard in BJJ. Complete breakdown of setup, hook-elevation mechanics, counters, and defenses to come up on top.
+The Underhook Sweep loads them onto your Butterfly Guard hook. Fall to your shoulder as that hook lifts, pull their far arm across and come up on top.
 
 ### [[Transitions/Underhook Sweep from Dogfight|Underhook Sweep from Dogfight]]
 
-Master the Underhook Sweep from Dogfight in BJJ. Use deep underhook control to topple opponents and achieve dominant top position. Step-by-step guide.
+On your knees in Dogfight, this Underhook Sweep takes away their far post, then drives off your outside leg to tip them over into Side Control or Mount.
 
 ### [[Transitions/Underhook Sweep from Half|Underhook Sweep from Half]]
 
-Master the Underhook Sweep from Half Guard in BJJ. Step-by-step execution from Half Guard Bottom to top position with systematic counters and chains.
+The Underhook Sweep from Half Guard shifts your hips out, grips their far hip and bridges onto your shoulder before driving the underhook arm up.
 
 ### [[Transitions/Underhook Sweep from Pocket Half|Underhook Sweep from Pocket Half]]
 
-Master the Underhook Sweep from Pocket Half Guard. Step-by-step guide covering deep underhook mechanics, timing windows, and counter defense for BJJ practitioners.
+From Pocket Half, this Underhook Sweep comes up in stages: onto your elbow, then your hand, then your knees, driving through them as they push in.
 
 ### [[Transitions/Underhook from Knee Shield|Underhook from Knee Shield]]
 
-Master the Underhook from Knee Shield in BJJ. Essential half guard transition to Dogfight with setup details, timing windows, and grip fighting strategy.
+Underhook from Knee Shield provokes their forward push, then drops the shield as your arm swims under and drives you up to your knees in Dogfight.
 
 ### [[Transitions/Upa Escape|Upa Escape]]
 
-Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. Complete guide to trapping, bridging mechanics, and reversal timing for all skill levels.
+The Upa Escape answers Mount: when their weight shifts, block the arm and foot on that side so they cannot post, then drive your hips up and over.
 
 ### [[Transitions/Ushiro Ashi-Garami Escape|Ushiro Ashi-Garami Escape]]
 
-Learn Ushiro Ashi-Garami Escape in BJJ. Systematic leg extraction from reversed entanglement to Open Guard with heel protection and sequential clearing.
+The Ushiro Ashi-Garami Escape guards your heel by flexing your foot, holds their inside knee, clears the outside leg and then draws your leg free.
 
 ### [[Transitions/Ushiro Ashi-Garami to Deep Half|Ushiro Ashi-Garami to Deep Half]]
 
@@ -10075,11 +10075,11 @@ From Ushiro Ashi-Garami to Deep Half Guard: send the turn down toward the oppone
 
 ### [[Transitions/Ushiro Kesa Gatame to North-South|Ushiro Kesa Gatame to North-South]]
 
-Master the Ushiro Kesa Gatame to North-South transition in BJJ. Complete guide to rotation mechanics, pressure maintenance, and counters for pin advancement.
+Ushiro Kesa Gatame to North-South walks your feet around their head, keeping your chest heavy on them and switching your arm control halfway through.
 
 ### [[Transitions/Ushiro Kesa Gatame to Side Control|Ushiro Kesa Gatame to Side Control]]
 
-Master the Ushiro Kesa Gatame to Side Control transition in BJJ. Complete guide covering rotation mechanics, pressure maintenance, and grip transitions for top control.
+Ushiro Kesa Gatame to Side Control pivots on your chest, stepping the far leg toward their head, then adds a crossface and a block at the hip.
 
 ### [[Transitions/Waiter Sweep|Waiter Sweep]]
 
@@ -10091,23 +10091,23 @@ The Whip-up Sweep starts in Lockdown with an underhook. Stretch the legs and dri
 
 ### [[Transitions/Whizzer|Whizzer]]
 
-Master the Whizzer overhook control in BJJ. Essential defensive and offensive technique for back takes, takedown defense, and scramble control.
+The Whizzer clamps your arm over their underhooking arm. Angle your hips away, press the shoulder down, control the head and work round to their back.
 
 ### [[Transitions/Whizzer from Deep Half|Whizzer from Deep Half]]
 
-Master the Whizzer from Deep Half Guard in BJJ. Complete guide to using the overhook to neutralize sweeps, extract your trapped leg, and pass to side control.
+Whizzer from Deep Half stops the sweep threat: overhook the arm under your leg, post wide, sprawl, crossface and circle the trapped leg free.
 
 ### [[Transitions/Williams Guard Sweep|Williams Guard Sweep]]
 
-Master the Williams Guard Sweep in BJJ. Complete guide to executing this shoulder lock-powered sweep to mount with setup, mechanics, and counter strategies.
+The Williams Guard Sweep holds their arm in a shoulder lock so they cannot post on that side, then lifts with a butterfly hook and rolls them into Mount.
 
 ### [[Transitions/Worm Guard Entry|Worm Guard Entry]]
 
-Learn Worm Guard Entry in BJJ. Step-by-step lapel threading from Lapel Guard to Worm Guard with sweeps and back takes. Essential gi guard transition.
+For the Worm Guard Entry, pull out their lapel, hip escape, feed it under their lead thigh, catch it around your shin and take up all the slack.
 
 ### [[Transitions/Worm Guard Sweep|Worm Guard Sweep]]
 
-Master the Worm Guard Sweep in BJJ. Complete guide to this advanced lapel-based sweep covering setup, execution, counters, and defense for serious gi competitors.
+The Worm Guard Sweep grips their far collar, angles your hips, pulls the wrapped lapel and lifts with your legs until you follow them over into Mount.
 
 ### [[Transitions/Worm Guard to Demi Guard|Worm Guard to Demi Guard]]
 
@@ -10119,7 +10119,7 @@ Counter a worm-wrestling attempt with controlled forward engagement in gi BJJ. R
 
 ### [[Transitions/Worm to Squid Guard|Worm to Squid Guard]]
 
-Master the Worm to Squid Guard transition in BJJ. Complete guide to lapel reconfiguration, grip sequencing, and timing for advanced gi guard play.
+Worm to Squid Guard unwinds the lapel from your shin while keeping it tight, threads a leg deep behind their knee and sets the other foot on their hip.
 
 ### [[Transitions/X Pass|X Pass]]
 
@@ -10131,11 +10131,11 @@ The X-Guard Elevation Sweep goes from Inverted Guard to Mount. The hooks go in w
 
 ### [[Transitions/X-Guard Sweep|X-Guard Sweep]]
 
-Master X-Guard Sweep in BJJ. Complete technical guide with step-by-step execution from X-Guard to Mount or Side Control with leverage-based off-balancing.
+The X-Guard Sweep pulls on their ankle while your hooks lift a standing opponent. Rotate until they fall, then follow them up into a passing stance.
 
 ### [[Transitions/X-Guard Technical Stand Up|X-Guard Technical Stand Up]]
 
-Master the X-Guard Technical Stand Up in BJJ. Complete guide covering posting mechanics, hip drive timing, and progressions for standing from X-Guard.
+The X-Guard Technical Stand Up freezes their base with your hooks, posts a hand behind your hip and brings you to your feet still holding their leg.
 
 ### [[Transitions/X-Guard to Ashi Garami|X-Guard to Ashi Garami]]
 
@@ -10143,7 +10143,7 @@ From X-Guard to Inside Ashi-Garami: stay hip to hip the whole way, let the botto
 
 ### [[Transitions/X-Guard to Single Leg X|X-Guard to Single Leg X]]
 
-Master the X-Guard to Single Leg X transition in BJJ. Learn leg reconfiguration mechanics, timing windows, and pathways to sweeps and leg entanglements.
+X-Guard to Single Leg X swaps a double hook for a wrap round one ankle and a hip hook. The bottom player gains paths to sweeps and leg entanglements.
 
 ### [[Transitions/Z Guard to Carni|Z Guard to Carni]]
 
@@ -10151,15 +10151,15 @@ From bottom Z-Guard, the Carni entry passes through the Jersey shoulder connecti
 
 ### [[Transitions/Z-Guard Pass|Z-Guard Pass]]
 
-Master the Z-Guard Pass in BJJ. Complete guide to collapsing the knee shield, establishing crossface control, and completing the pass to side control.
+The Z-Guard Pass gets a crossface or underhook, controls their far arm and presses down into the knee shield, then slides your knee through the gap.
 
 ### [[Transitions/Z-Guard Sweep|Z-Guard Sweep]]
 
-Master the Z-Guard Sweep in BJJ. Step-by-step guide to using knee shield leverage and frame control to sweep opponents from half guard to side control.
+The Z-Guard Sweep holds their far collar or sleeve, loads the knee shield and pushes with it as you pull, so a forward leaning opponent tips over.
 
 ### [[Transitions/Z-Guard to Half Guard|Z-Guard to Half Guard]]
 
-Master the Z-Guard to Half Guard transition in BJJ. Step-by-step guide to withdrawing your knee shield and establishing dominant underhook half guard.
+Z-Guard to Half Guard secures an underhook, hip escapes and pulls the knee shield down, closing distance for old school sweeps and back attacks.
 
 ### [[Transitions/Zombie to New York|Zombie to New York]]
 

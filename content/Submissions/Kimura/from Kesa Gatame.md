@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Kesa Gatame. Complete guide covering grip transition mechanics, finishing rotation, defense, and safety for BJJ practitioners."
+description: "The Kimura from Kesa Gatame begins with their near arm held under your armpit. Shift your weight, swap the headlock for a figure four and pull the wrist round."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Kesa Gatame. Complete guide c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kesa Gatame",
-  "description": "Master the Kimura shoulder lock from Kesa Gatame. Complete guide covering grip transition mechanics, finishing rotation, defense, and safety for BJJ practitioners.",
+  "description": "The Kimura from Kesa Gatame begins with their near arm held under your armpit. Shift your weight, swap the headlock for a figure four and pull the wrist round.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Choke from Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Choke from Crucifix in BJJ. Complete guide covering blood choke mechanics, arm-trap finishing, safety protocols, and defensive escapes from crucifix."
+description: "The Choke from Crucifix attacks the neck while both their arms are trapped and unable to help. Flatten them, snake in your choking arm and tighten it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Choke from Crucifix in BJJ. Complete guide covering blo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Choke from Crucifix",
-  "description": "Master the Choke from Crucifix in BJJ. Complete guide covering blood choke mechanics, arm-trap finishing, safety protocols, and defensive escapes from crucifix.",
+  "description": "The Choke from Crucifix attacks the neck while both their arms are trapped and unable to help. Flatten them, snake in your choking arm and tighten it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

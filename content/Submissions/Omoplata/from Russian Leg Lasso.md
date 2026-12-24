@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Russian Leg Lasso | BJJ Submission | BJJ Graph"
-description: "Master the omoplata from Russian Leg Lasso. Complete guide covering finishing mechanics, defensive counters, and progressive training for advanced grapplers."
+description: "The Omoplata from Russian Leg Lasso starts with your leg already threaded past their arm. Break posture by the collar, pivot and swing the leg over their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata from Russian Leg Lasso. Complete guide coverin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Russian Leg Lasso",
-  "description": "Master the omoplata from Russian Leg Lasso. Complete guide covering finishing mechanics, defensive counters, and progressive training for advanced grapplers.",
+  "description": "The Omoplata from Russian Leg Lasso starts with your leg already threaded past their arm. Break posture by the collar, pivot and swing the leg over their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

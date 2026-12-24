@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield to Closed Guard | BJJ Technique | BJJ Graph"
-description: "Master the Knee Shield to Closed Guard recovery in BJJ. Complete guide covering leg extraction, hip mechanics, and guard closure from half guard bottom."
+description: "Knee Shield to Closed Guard uses the frame to make room. Hip escape, draw your bottom leg out, bring it around their back and lock your ankles."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Shield to Closed Guard recovery in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield to Closed Guard",
-  "description": "Master the Knee Shield to Closed Guard recovery in BJJ. Complete guide covering leg extraction, hip mechanics, and guard closure from half guard bottom.",
+  "description": "Knee Shield to Closed Guard uses the frame to make room. Hip escape, draw your bottom leg out, bring it around their back and lock your ankles.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Ushiro Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from ushiro ashi-garami. Expert guide covering reversed-angle grip mechanics, finishing details, and safety for this leg lock."
+description: "The Outside Heel Hook from Ushiro Ashi-Garami strikes while they invert to escape. Pin their free leg, seat the heel in a figure four and extend slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from ushiro ashi-garami. Expert guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Ushiro Ashi-Garami",
-  "description": "Master the outside heel hook from ushiro ashi-garami. Expert guide covering reversed-angle grip mechanics, finishing details, and safety for this leg lock.",
+  "description": "The Outside Heel Hook from Ushiro Ashi-Garami strikes while they invert to escape. Pin their free leg, seat the heel in a figure four and extend slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

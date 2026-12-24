@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Lasso to De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the Russian Lasso to De La Riva Guard transition in BJJ. Complete guide to grip changes, leg repositioning, and timing for seamless guard switching."
+description: "Russian Lasso to De La Riva keeps your collar grip while you take the lasso leg off their arm and set it as a new hook behind their lead knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Russian Lasso to De La Riva Guard transition in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Lasso to De La Riva",
-  "description": "Master the Russian Lasso to De La Riva Guard transition in BJJ. Complete guide to grip changes, leg repositioning, and timing for seamless guard switching.",
+  "description": "Russian Lasso to De La Riva keeps your collar grip while you take the lasso leg off their arm and set it as a new hook behind their lead knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

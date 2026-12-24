@@ -4,7 +4,7 @@
 
 ---
 title: "Duck Under from Clinch | BJJ Technique | BJJ Graph"
-description: "Master the Duck Under from Clinch in BJJ. Complete guide to level changes, arm clearance, and circling behind opponents for Standing Rear Clinch control."
+description: "The Duck Under from Clinch drops your head beneath their arm so you can circle behind. Bend at the knees, clear the elbow and connect your chest to their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Duck Under from Clinch in BJJ. Complete guide to level 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Duck Under from Clinch",
-  "description": "Master the Duck Under from Clinch in BJJ. Complete guide to level changes, arm clearance, and circling behind opponents for Standing Rear Clinch control.",
+  "description": "The Duck Under from Clinch drops your head beneath their arm so you can circle behind. Bend at the knees, clear the elbow and connect your chest to their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

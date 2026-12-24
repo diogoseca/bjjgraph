@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando Pass from De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-step guide covering DLR hook removal, grip strategies, and explosive passing to side control."
+description: "The Toreando Pass from De La Riva strips their ankle grip before the hook. Then you grip both pant legs, throw the legs to one side and circle past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando Pass from De La Riva",
-  "description": "Master the Toreando Pass from De La Riva Guard in BJJ. Step-by-step guide covering DLR hook removal, grip strategies, and explosive passing to side control.",
+  "description": "The Toreando Pass from De La Riva strips their ankle grip before the hook. Then you grip both pant legs, throw the legs to one side and circle past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

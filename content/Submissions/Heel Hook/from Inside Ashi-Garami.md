@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Inside Ashi-Garami with expert finishing mechanics, grip configurations, safety protocols, and defensive strategies for serious BJJ practitioners."
+description: "The Heel Hook from Inside Ashi-Garami first catches the heel with your fingers wrapped round it, then builds a figure four, clamps the knees and turns inward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Inside Ashi-Garami with expert finishing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inside Ashi-Garami",
-  "description": "Master the heel hook from Inside Ashi-Garami with expert finishing mechanics, grip configurations, safety protocols, and defensive strategies for serious BJJ practitioners.",
+  "description": "The Heel Hook from Inside Ashi-Garami first catches the heel with your fingers wrapped round it, then builds a figure four, clamps the knees and turns inward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Consolidate Mount | BJJ Technique | BJJ Graph"
-description: "Master mount consolidation in BJJ. Learn to secure dominant position with systematic pressure, frame elimination, and high mount advancement techniques."
+description: "Consolidate Mount secures a fresh mount. Drop your weight, grapevine their legs and beat their frames before walking your knees up into High Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master mount consolidation in BJJ. Learn to secure dominant positi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Consolidate Mount",
-  "description": "Master mount consolidation in BJJ. Learn to secure dominant position with systematic pressure, frame elimination, and high mount advancement techniques.",
+  "description": "Consolidate Mount secures a fresh mount. Drop your weight, grapevine their legs and beat their frames before walking your knees up into High Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

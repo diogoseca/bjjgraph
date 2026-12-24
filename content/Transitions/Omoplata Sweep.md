@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Omoplata Sweep from closed guard in BJJ. Step-by-step execution combining shoulder lock threat with sweeping mechanics to reach mount."
+description: "The Omoplata Sweep from Closed Guard threatens the shoulder lock first. When they commit to defending it, you use that motion to roll them and take Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Omoplata Sweep from closed guard in BJJ. Step-by-step e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata Sweep",
-  "description": "Master the Omoplata Sweep from closed guard in BJJ. Step-by-step execution combining shoulder lock threat with sweeping mechanics to reach mount.",
+  "description": "The Omoplata Sweep from Closed Guard threatens the shoulder lock first. When they commit to defending it, you use that motion to roll them and take Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

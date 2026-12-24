@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Sweep to Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Ringworm Sweep to Back Control in BJJ. Execute from Ringworm Guard to secure dominant back position with lapel leverage and rotational momentum."
+description: "The Ringworm Sweep to Back Control blocks their post with the wrapped lapel. Add a collar grip, hip away, drive them over and follow the turn onto their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ringworm Sweep to Back Control in BJJ. Execute from Rin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Sweep to Back Control",
-  "description": "Master the Ringworm Sweep to Back Control in BJJ. Execute from Ringworm Guard to secure dominant back position with lapel leverage and rotational momentum.",
+  "description": "The Ringworm Sweep to Back Control blocks their post with the wrapped lapel. Add a collar grip, hip away, drive them over and follow the turn onto their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

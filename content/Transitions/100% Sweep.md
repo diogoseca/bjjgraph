@@ -4,7 +4,7 @@
 
 ---
 title: "100% Sweep | BJJ Technique | BJJ Graph"
-description: "Master the 100% Sweep from closed guard. Complete guide covering arm trap mechanics, hip angle creation, and sweep execution for competition."
+description: "The 100% Sweep starts in Closed Guard: trap one arm across your body, shift your hips to that side and roll the opponent over that shoulder to reach Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the 100% Sweep from closed guard. Complete guide covering a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "100% Sweep",
-  "description": "Master the 100% Sweep from closed guard. Complete guide covering arm trap mechanics, hip angle creation, and sweep execution for competition.",
+  "description": "The 100% Sweep starts in Closed Guard: trap one arm across your body, shift your hips to that side and roll the opponent over that shoulder to reach Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

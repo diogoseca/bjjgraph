@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Modified Mount | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from Modified Mount. Learn grip mechanics, finishing details, and defensive counters for this high-percentage submission."
+description: "Modified Mount lets you attack the Americana on the arm by your across-body knee. Pin the wrist, thread the figure four and drag the wrist toward their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from Modified Mount. Learn grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Modified Mount",
-  "description": "Master the Americana shoulder lock from Modified Mount. Learn grip mechanics, finishing details, and defensive counters for this high-percentage submission.",
+  "description": "Modified Mount lets you attack the Americana on the arm by your across-body knee. Pin the wrist, thread the figure four and drag the wrist toward their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the side control to Kesa Gatame transition in BJJ. Step-by-step guide covering hip rotation, head control, arm trapping, and scarf hold establishment."
+description: "Side Control to Kesa Gatame wraps their head and traps the near arm, then turns your hips toward their head until you sit in the judo scarf hold."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the side control to Kesa Gatame transition in BJJ. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Kesa Gatame",
-  "description": "Master the side control to Kesa Gatame transition in BJJ. Step-by-step guide covering hip rotation, head control, arm trapping, and scarf hold establishment.",
+  "description": "Side Control to Kesa Gatame wraps their head and traps the near arm, then turns your hips toward their head until you sit in the judo scarf hold.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Up from Combat Base | BJJ Technique | BJJ Graph"
-description: "Master standing up from combat base in BJJ. Learn grip retention, posture mechanics, and balance control for transitioning to effective standing guard passes."
+description: "Standing Up from Combat Base takes you from a knee to your feet for standing passes. Grip their legs, strip any collar grip and drive up, back straight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master standing up from combat base in BJJ. Learn grip retention, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Up from Combat Base",
-  "description": "Master standing up from combat base in BJJ. Learn grip retention, posture mechanics, and balance control for transitioning to effective standing guard passes.",
+  "description": "Standing Up from Combat Base takes you from a knee to your feet for standing passes. Grip their legs, strip any collar grip and drive up, back straight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

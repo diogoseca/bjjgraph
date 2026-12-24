@@ -4,7 +4,7 @@
 
 ---
 title: "Trap and Roll from Mount | BJJ Technique | BJJ Graph"
-description: "Master the Trap and Roll escape from bottom Mount in BJJ. Complete guide to arm trapping, bridge mechanics, and reversal timing for effective mount escapes."
+description: "The Trap and Roll reverses Mount by trapping one arm and the foot on that side. Bridge over the trapped shoulder and land on top inside their Closed Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Trap and Roll escape from bottom Mount in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Trap and Roll from Mount",
-  "description": "Master the Trap and Roll escape from bottom Mount in BJJ. Complete guide to arm trapping, bridge mechanics, and reversal timing for effective mount escapes.",
+  "description": "The Trap and Roll reverses Mount by trapping one arm and the foot on that side. Bridge over the trapped shoulder and land on top inside their Closed Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

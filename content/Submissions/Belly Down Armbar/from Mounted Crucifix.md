@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Mounted Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from mounted crucifix. Learn prone armbar mechanics, elbow hyperextension control, and safe finishing techniques from this dominant position."
+description: "From Mounted Crucifix, the Belly Down Armbar picks one of the arms your legs have trapped. Slide your hips past that shoulder and rotate face down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from mounted crucifix. Learn p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Mounted Crucifix",
-  "description": "Master the belly down armbar finish from mounted crucifix. Learn prone armbar mechanics, elbow hyperextension control, and safe finishing techniques from this dominant position.",
+  "description": "From Mounted Crucifix, the Belly Down Armbar picks one of the arms your legs have trapped. Slide your hips past that shoulder and rotate face down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

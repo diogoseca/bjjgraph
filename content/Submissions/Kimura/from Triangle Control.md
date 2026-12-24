@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Triangle Control | BJJ Submission | BJJ Graph"
-description: "Learn Kimura from Triangle Control: retain the triangle entanglement while attacking the arm, recognize defensive responses, and connect the finish to other attacks."
+description: "The Kimura from Triangle Control switches the threat to a bent arm while your legs still hold the triangle. If the arm escapes, the choke may remain."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Kimura from Triangle Control: retain the triangle entangleme
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Triangle Control",
-  "description": "Learn Kimura from Triangle Control: retain the triangle entanglement while attacking the arm, recognize defensive responses, and connect the finish to other attacks.",
+  "description": "The Kimura from Triangle Control switches the threat to a bent arm while your legs still hold the triangle. If the arm escapes, the choke may remain.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

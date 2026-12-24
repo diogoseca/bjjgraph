@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Harness | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from Harness position in BJJ. Learn collar grip mechanics, leg hook extension, and finishing details for this high-percentage gi choke."
+description: "From Harness, the Bow and Arrow Choke sends your choking hand deep into the far lapel. Hook their far leg, fall to the choking side and stretch out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from Harness position in BJJ. Learn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Harness",
-  "description": "Master the Bow and Arrow Choke from Harness position in BJJ. Learn collar grip mechanics, leg hook extension, and finishing details for this high-percentage gi choke.",
+  "description": "From Harness, the Bow and Arrow Choke sends your choking hand deep into the far lapel. Hook their far leg, fall to the choking side and stretch out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

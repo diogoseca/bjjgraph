@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X-Guard to Inside Sankaku | BJJ Technique | BJJ Graph"
-description: "Master the Single Leg X-Guard to Inside Sankaku entry in BJJ. Elevate, off-balance, and spin under to lock the Honey Hole figure-four with inside heel exposure."
+description: "Single Leg X-Guard to Inside Sankaku off-balances them, spins you underneath and folds your outside leg over the trapped one to lock a figure-four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Single Leg X-Guard to Inside Sankaku entry in BJJ. Elev
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X-Guard to Inside Sankaku",
-  "description": "Master the Single Leg X-Guard to Inside Sankaku entry in BJJ. Elevate, off-balance, and spin under to lock the Honey Hole figure-four with inside heel exposure.",
+  "description": "Single Leg X-Guard to Inside Sankaku off-balances them, spins you underneath and folds your outside leg over the trapped one to lock a figure-four.",
   "alternateName": ["SLX to Honey Hole", "Single Leg X to 411"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

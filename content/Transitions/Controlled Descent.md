@@ -4,7 +4,7 @@
 
 ---
 title: "Controlled Descent | BJJ Technique | BJJ Graph"
-description: "Learn Controlled Descent from standing back control in BJJ. Strategic technique to safely reach turtle or guard on your terms, not your opponent's."
+description: "Controlled Descent answers standing back control. Instead of being thrown, you guard your neck and pick how you drop to your knees and into Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Controlled Descent from standing back control in BJJ. Strate
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Controlled Descent",
-  "description": "Learn Controlled Descent from standing back control in BJJ. Strategic technique to safely reach turtle or guard on your terms, not your opponent\u0027s.",
+  "description": "Controlled Descent answers standing back control. Instead of being thrown, you guard your neck and pick how you drop to your knees and into Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

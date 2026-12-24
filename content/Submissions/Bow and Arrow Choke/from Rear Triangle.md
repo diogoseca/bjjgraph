@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Rear Triangle | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn collar grip mechanics, leg extension finish, and defensive strategies for this gi technique."
+description: "The Bow and Arrow Choke from Rear Triangle keeps your legs locked round their neck and arm. Grip the far collar, take the pants at the knee and arch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Rear Triangle",
-  "description": "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn collar grip mechanics, leg extension finish, and defensive strategies for this gi technique.",
+  "description": "The Bow and Arrow Choke from Rear Triangle keeps your legs locked round their neck and arm. Grip the far collar, take the pants at the knee and arch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Trap and Roll from High Mount | BJJ Technique | BJJ Graph"
-description: "Master the Trap and Roll escape from High Mount in BJJ. Learn timing, arm trapping mechanics, and bridge techniques to reverse this dominant position."
+description: "From under High Mount, the Trap and Roll waits for a posting hand or weight shift. Trap that arm and foot, bridge diagonally and get your knee shield in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Trap and Roll escape from High Mount in BJJ. Learn timi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Trap and Roll from High Mount",
-  "description": "Master the Trap and Roll escape from High Mount in BJJ. Learn timing, arm trapping mechanics, and bridge techniques to reverse this dominant position.",
+  "description": "From under High Mount, the Trap and Roll waits for a posting hand or weight shift. Trap that arm and foot, bridge diagonally and get your knee shield in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

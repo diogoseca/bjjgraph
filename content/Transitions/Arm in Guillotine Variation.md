@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine Variation | BJJ Technique | BJJ Graph"
-description: "Master the arm-in guillotine variation from top control in BJJ. Detailed guide to grip mechanics, trapped-arm finishing details, and escape strategies."
+description: "The Arm in Guillotine Variation keeps the choke when their near arm ends up inside. Their own shoulder presses one side of the neck and your forearm the other."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm-in guillotine variation from top control in BJJ. De
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine Variation",
-  "description": "Master the arm-in guillotine variation from top control in BJJ. Detailed guide to grip mechanics, trapped-arm finishing details, and escape strategies.",
+  "description": "The Arm in Guillotine Variation keeps the choke when their near arm ends up inside. Their own shoulder presses one side of the neck and your forearm the other.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

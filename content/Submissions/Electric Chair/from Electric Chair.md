@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair from Electric Chair | BJJ Submission | BJJ Graph"
-description: "Master the Electric Chair in BJJ. Complete lockdown submission guide targeting the hip and groin. Systematic setup, execution, and defense strategies."
+description: "The Electric Chair attacks the hip and groin from the lockdown. Underhook their back, extend your hips, take the far ankle and split their legs apart."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Electric Chair in BJJ. Complete lockdown submission gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair from Electric Chair",
-  "description": "Master the Electric Chair in BJJ. Complete lockdown submission guide targeting the hip and groin. Systematic setup, execution, and defense strategies.",
+  "description": "The Electric Chair attacks the hip and groin from the lockdown. Underhook their back, extend your hips, take the far ankle and split their legs apart.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

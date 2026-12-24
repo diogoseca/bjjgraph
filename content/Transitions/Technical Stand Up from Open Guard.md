@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up from Open Guard | BJJ Technique | BJJ Graph"
-description: "Master the Technical Stand Up from Open Guard in BJJ. Complete guide covering proper base mechanics, timing, and defensive frames for safely returning to standing."
+description: "The Technical Stand Up from Open Guard frames with your feet on their hips or knees, then posts a hand behind you, lifts your hips and swings a leg back under."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Technical Stand Up from Open Guard in BJJ. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up from Open Guard",
-  "description": "Master the Technical Stand Up from Open Guard in BJJ. Complete guide covering proper base mechanics, timing, and defensive frames for safely returning to standing.",
+  "description": "The Technical Stand Up from Open Guard frames with your feet on their hips or knees, then posts a hand behind you, lifts your hips and swings a leg back under.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

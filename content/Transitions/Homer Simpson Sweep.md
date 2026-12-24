@@ -4,7 +4,7 @@
 
 ---
 title: "Homer Simpson Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Homer Simpson Sweep from deep half guard. Detailed technical guide covering leverage mechanics, timing cues, defensive counters, and drill progressions."
+description: "The Homer Simpson Sweep comes up from Deep Half Guard. Keep the deep underhook, grip over their back and drive straight through until they fall backward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Homer Simpson Sweep from deep half guard. Detailed tech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Homer Simpson Sweep",
-  "description": "Master the Homer Simpson Sweep from deep half guard. Detailed technical guide covering leverage mechanics, timing cues, defensive counters, and drill progressions.",
+  "description": "The Homer Simpson Sweep comes up from Deep Half Guard. Keep the deep underhook, grip over their back and drive straight through until they fall backward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

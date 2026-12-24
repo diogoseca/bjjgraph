@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag from Worm Guard | BJJ Technique | BJJ Graph"
-description: "Master the collar drag from worm guard in BJJ. Step-by-step guide to converting lapel guard control into a powerful drag to dominant front headlock position."
+description: "With the Collar Drag from Worm Guard, the wrapped lapel holds their lead leg while your collar grip pulls them forward and down into Front Headlock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the collar drag from worm guard in BJJ. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag from Worm Guard",
-  "description": "Master the collar drag from worm guard in BJJ. Step-by-step guide to converting lapel guard control into a powerful drag to dominant front headlock position.",
+  "description": "With the Collar Drag from Worm Guard, the wrapped lapel holds their lead leg while your collar grip pulls them forward and down into Front Headlock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

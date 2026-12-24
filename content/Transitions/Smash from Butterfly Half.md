@@ -4,7 +4,7 @@
 
 ---
 title: "Smash from Butterfly Half | BJJ Technique | BJJ Graph"
-description: "Master the smash pass from butterfly half guard. Learn to kill the butterfly hook, apply crushing pressure, and complete the pass to dominant side control."
+description: "Smash from Butterfly Half breaks their posture, pins the butterfly hook under your hips and chest, then slides your trapped leg out toward Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the smash pass from butterfly half guard. Learn to kill the
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash from Butterfly Half",
-  "description": "Master the smash pass from butterfly half guard. Learn to kill the butterfly hook, apply crushing pressure, and complete the pass to dominant side control.",
+  "description": "Smash from Butterfly Half breaks their posture, pins the butterfly hook under your hips and chest, then slides your trapped leg out toward Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

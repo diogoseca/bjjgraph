@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Mount | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Mount in BJJ. Complete guide with safety protocols, setup requirements, and execution steps for this high-percentage shoulder lock."
+description: "The Kimura from Mount isolates a bent arm with a figure four. Lean to that side, lift the elbow off the mat and walk their hand in an arc toward the hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Mount in BJJ. Complete guide with safety pr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Mount",
-  "description": "Master the Kimura from Mount in BJJ. Complete guide with safety protocols, setup requirements, and execution steps for this high-percentage shoulder lock.",
+  "description": "The Kimura from Mount isolates a bent arm with a figure four. Lean to that side, lift the elbow off the mat and walk their hand in an arc toward the hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

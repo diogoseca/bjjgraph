@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Vaporizer Position | BJJ Technique | BJJ Graph"
-description: "Master passing the Vaporizer position in BJJ. Step-by-step guide to clearing the lockdown, countering whip-up pressure, and establishing side control top."
+description: "Pass Vaporizer Position fights the underhook and the lockdown together. Set a deep whizzer, point your trapped knee to the mat and work your heel free to pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing the Vaporizer position in BJJ. Step-by-step guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Vaporizer Position",
-  "description": "Master passing the Vaporizer position in BJJ. Step-by-step guide to clearing the lockdown, countering whip-up pressure, and establishing side control top.",
+  "description": "Pass Vaporizer Position fights the underhook and the lockdown together. Set a deep whizzer, point your trapped knee to the mat and work your heel free to pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

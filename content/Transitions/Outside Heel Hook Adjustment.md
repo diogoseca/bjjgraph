@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook Adjustment | BJJ Technique | BJJ Graph"
-description: "Master the Outside Heel Hook Adjustment from Ushiro Ashi-Garami. Grip changes, hip repositioning, and finishing mechanics for advanced leg lock systems."
+description: "The Outside Heel Hook Adjustment restores the finish once they invert and leave you in Ushiro Ashi-Garami. Pinch your knees, catch the heel and turn your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Outside Heel Hook Adjustment from Ushiro Ashi-Garami. G
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook Adjustment",
-  "description": "Master the Outside Heel Hook Adjustment from Ushiro Ashi-Garami. Grip changes, hip repositioning, and finishing mechanics for advanced leg lock systems.",
+  "description": "The Outside Heel Hook Adjustment restores the finish once they invert and leave you in Ushiro Ashi-Garami. Pinch your knees, catch the heel and turn your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

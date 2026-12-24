@@ -4,7 +4,7 @@
 
 ---
 title: "Old School to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Old School to Half Guard transition in BJJ. Recover from a stalled lockdown to standard half guard with improved framing and sweep options."
+description: "Old School to Half Guard gives up a stalled Lockdown. You set a forearm frame, let go of the head, unhook your bottom foot and bring in a knee shield."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Old School to Half Guard transition in BJJ. Recover fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School to Half Guard",
-  "description": "Master the Old School to Half Guard transition in BJJ. Recover from a stalled lockdown to standard half guard with improved framing and sweep options.",
+  "description": "Old School to Half Guard gives up a stalled Lockdown. You set a forearm frame, let go of the head, unhook your bottom foot and bring in a knee shield.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

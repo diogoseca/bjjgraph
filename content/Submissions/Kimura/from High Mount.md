@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from High Mount | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from High Mount. Complete finishing guide with figure-four grip mechanics, rotational force application, and defensive counters."
+description: "The Kimura from High Mount traps one arm while your weight on their chest limits the bridge. Grip the wrist, pin the elbow to the mat and rotate the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from High Mount. Complete finishin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from High Mount",
-  "description": "Master the Kimura shoulder lock from High Mount. Complete finishing guide with figure-four grip mechanics, rotational force application, and defensive counters.",
+  "description": "The Kimura from High Mount traps one arm while your weight on their chest limits the bridge. Grip the wrist, pin the elbow to the mat and rotate the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Inside Sankaku in BJJ. Complete finishing guide covering setup mechanics, hip extension technique, defensive counters, and safety protocols."
+description: "The Kneebar from Inside Sankaku is there when they hide their heel. Grip the ankle under your armpit, squeeze the thigh and extend your hips into the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Inside Sankaku in BJJ. Complete finishing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Inside Sankaku",
-  "description": "Master the kneebar from Inside Sankaku in BJJ. Complete finishing guide covering setup mechanics, hip extension technique, defensive counters, and safety protocols.",
+  "description": "The Kneebar from Inside Sankaku is there when they hide their heel. Grip the ankle under your armpit, squeeze the thigh and extend your hips into the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

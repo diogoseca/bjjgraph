@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Pocket Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Pocket Half Guard from Half Guard Top. Establish deep underhook control and flattening pressure to create dominant passing position in BJJ."
+description: "In Half Guard to Pocket Half Guard you clear a lane, swim your arm under their far armpit, crossface and drive your hips down to close the pocket."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Pocket Half Guard from Half Guard Top. Es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Pocket Half Guard",
-  "description": "Master the Transition to Pocket Half Guard from Half Guard Top. Establish deep underhook control and flattening pressure to create dominant passing position in BJJ.",
+  "description": "In Half Guard to Pocket Half Guard you clear a lane, swim your arm under their far armpit, crossface and drive your hips down to close the pocket.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

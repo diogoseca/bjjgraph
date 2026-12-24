@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Recovery from Crucifix | BJJ Technique | BJJ Graph"
-description: "Master arm recovery from crucifix in BJJ. Systematic guide to freeing trapped arms through hip mechanics, angle changes, and guard recovery paths."
+description: "Arm Recovery from Crucifix protects your neck before anything else. Hip away in small steps to change the angle on your trapped arm, then frame with it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master arm recovery from crucifix in BJJ. Systematic guide to free
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Recovery from Crucifix",
-  "description": "Master arm recovery from crucifix in BJJ. Systematic guide to freeing trapped arms through hip mechanics, angle changes, and guard recovery paths.",
+  "description": "Arm Recovery from Crucifix protects your neck before anything else. Hip away in small steps to change the angle on your trapped arm, then frame with it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

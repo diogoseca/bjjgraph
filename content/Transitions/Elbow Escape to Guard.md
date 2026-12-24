@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape to Guard | BJJ Technique | BJJ Graph"
-description: "Learn the Elbow Escape to Guard from Buggy Choke defense in BJJ. Step-by-step technique for recovering open guard using elbow wedge mechanics and hip escape."
+description: "The Elbow Escape to Guard wedges your near elbow between your neck and their choking forearm, then shrimps diagonally away until a knee gets in for guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Elbow Escape to Guard from Buggy Choke defense in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape to Guard",
-  "description": "Learn the Elbow Escape to Guard from Buggy Choke defense in BJJ. Step-by-step technique for recovering open guard using elbow wedge mechanics and hip escape.",
+  "description": "The Elbow Escape to Guard wedges your near elbow between your neck and their choking forearm, then shrimps diagonally away until a knee gets in for guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

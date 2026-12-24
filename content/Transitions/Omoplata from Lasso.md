@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Lasso | BJJ Technique | BJJ Graph"
-description: "Master the Omoplata from Lasso Guard in BJJ. Complete guide to converting lasso control into shoulder lock position with sweep chains and transitions."
+description: "Omoplata from Lasso starts with a deep lasso and sleeve grip. Break their posture, swing the lasso leg over the trapped shoulder and turn your hips around."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Omoplata from Lasso Guard in BJJ. Complete guide to con
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Lasso",
-  "description": "Master the Omoplata from Lasso Guard in BJJ. Complete guide to converting lasso control into shoulder lock position with sweep chains and transitions.",
+  "description": "Omoplata from Lasso starts with a deep lasso and sleeve grip. Break their posture, swing the lasso leg over the trapped shoulder and turn your hips around.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

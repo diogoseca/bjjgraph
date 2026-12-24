@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Williams Guard Sweep in BJJ. Complete guide to executing this shoulder lock-powered sweep to mount with setup, mechanics, and counter strategies."
+description: "The Williams Guard Sweep holds their arm in a shoulder lock so they cannot post on that side, then lifts with a butterfly hook and rolls them into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Williams Guard Sweep in BJJ. Complete guide to executin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Williams Guard Sweep",
-  "description": "Master the Williams Guard Sweep in BJJ. Complete guide to executing this shoulder lock-powered sweep to mount with setup, mechanics, and counter strategies.",
+  "description": "The Williams Guard Sweep holds their arm in a shoulder lock so they cannot post on that side, then lifts with a butterfly hook and rolls them into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

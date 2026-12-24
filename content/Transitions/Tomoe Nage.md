@@ -4,7 +4,7 @@
 
 ---
 title: "Tomoe Nage | BJJ Technique | BJJ Graph"
-description: "Learn Tomoe Nage sacrifice throw for BJJ. Master execution from standing, guard transitions, and follow-up attacks. Complete guide with defense strategies."
+description: "With collar and sleeve grips, Tomoe Nage pulls them forward as you sit back, plants a foot on their hip or stomach and throws them over your head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Tomoe Nage sacrifice throw for BJJ. Master execution from st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tomoe Nage",
-  "description": "Learn Tomoe Nage sacrifice throw for BJJ. Master execution from standing, guard transitions, and follow-up attacks. Complete guide with defense strategies.",
+  "description": "With collar and sleeve grips, Tomoe Nage pulls them forward as you sit back, plants a foot on their hip or stomach and throws them over your head.",
   "alternateName": ["Circle Throw", "Wheel Throw"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

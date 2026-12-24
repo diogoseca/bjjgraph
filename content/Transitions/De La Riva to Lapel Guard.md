@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva to Lapel Guard | BJJ Technique | BJJ Graph"
-description: "Learn the De La Riva to Lapel Guard entry in BJJ. Extract the opponent's lapel from De La Riva and feed it around their leg to establish worm-style lapel control."
+description: "The De La Riva to Lapel Guard change pulls their lapel out of the belt, passes it under your hooking leg and wraps it behind their knee to hold them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the De La Riva to Lapel Guard entry in BJJ. Extract the oppo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva to Lapel Guard",
-  "description": "Learn the De La Riva to Lapel Guard entry in BJJ. Extract the opponent\u0027s lapel from De La Riva and feed it around their leg to establish worm-style lapel control.",
+  "description": "The De La Riva to Lapel Guard change pulls their lapel out of the belt, passes it under your hooking leg and wraps it behind their knee to hold them.",
   "alternateName": ["De La Riva Worm Guard Entry", "DLR Lapel Extraction"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }

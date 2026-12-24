@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling to Guard | BJJ Technique | BJJ Graph"
-description: "Master Rolling to Guard in BJJ. Defensive recovery from turtle using rotational hip mechanics to reestablish guard position against top control."
+description: "Rolling to Guard takes you from bottom Turtle back to facing them. Frame for space, roll diagonally over a shoulder and land with your legs in between."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Rolling to Guard in BJJ. Defensive recovery from turtle usi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling to Guard",
-  "description": "Master Rolling to Guard in BJJ. Defensive recovery from turtle using rotational hip mechanics to reestablish guard position against top control.",
+  "description": "Rolling to Guard takes you from bottom Turtle back to facing them. Frame for space, roll diagonally over a shoulder and land with your legs in between.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

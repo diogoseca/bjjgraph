@@ -4,7 +4,7 @@
 
 ---
 title: "Mat Return from Standing Rear Clinch | BJJ Technique | BJJ Graph"
-description: "Master the mat return from standing rear clinch in BJJ. Complete guide to taking opponents down while maintaining dominant back control throughout the transition."
+description: "Mat Return from Standing Rear Clinch takes a standing opponent down. You keep your chest on their back, sit your hip to the mat and put your hooks in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the mat return from standing rear clinch in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mat Return from Standing Rear Clinch",
-  "description": "Master the mat return from standing rear clinch in BJJ. Complete guide to taking opponents down while maintaining dominant back control throughout the transition.",
+  "description": "Mat Return from Standing Rear Clinch takes a standing opponent down. You keep your chest on their back, sit your hip to the mat and put your hooks in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

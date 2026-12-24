@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp to Guard | BJJ Technique | BJJ Graph"
-description: "Master Frame and Shrimp to Guard escape from Leg Drag Control in BJJ. Step-by-step guard recovery using framing and explosive hip escape mechanics."
+description: "Frame and Shrimp to Guard escapes Leg Drag Control from the bottom. Frame their shoulder and hip, shrimp away and pull your trapped leg back into Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Frame and Shrimp to Guard escape from Leg Drag Control in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp to Guard",
-  "description": "Master Frame and Shrimp to Guard escape from Leg Drag Control in BJJ. Step-by-step guard recovery using framing and explosive hip escape mechanics.",
+  "description": "Frame and Shrimp to Guard escapes Leg Drag Control from the bottom. Frame their shoulder and hip, shrimp away and pull your trapped leg back into Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

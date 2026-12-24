@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke Setup | BJJ Technique | BJJ Graph"
-description: "Master the Rear Naked Choke Setup from back control. Complete guide to arm insertion, grip stripping, figure-four mechanics, and systematic neck exposure."
+description: "The Rear Naked Choke Setup clears the way to their neck from Back Control. Take the harness, peel their hands off, slide your arm under the chin and lock it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke Setup from back control. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke Setup",
-  "description": "Master the Rear Naked Choke Setup from back control. Complete guide to arm insertion, grip stripping, figure-four mechanics, and systematic neck exposure.",
+  "description": "The Rear Naked Choke Setup clears the way to their neck from Back Control. Take the harness, peel their hands off, slide your arm under the chin and lock it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
