@@ -115,6 +115,9 @@ for (const width of [1366, 390]) {
     const j = journey(page)
     await j.boot(LOOP)
     await expect(page.locator(READY)).toBeVisible()
+    // An untouched hand sorts itself once, when its win chances land, and the article can be ready before that. So the cards are
+    // kept after the sort: any other order, or another element, at the end is then a hand that was built again.
+    await expect(page.locator('[data-choice-value-status]').first(), "premise: the hand's win chances landed and it sorted itself").toHaveText('Sorted by win chance', { timeout: 30_000 })
     const snapshot = await page.evaluate(() => {
       const a = (window as any).__neural; (window as any).__sectionsHand = a.optionsRef.current;
       (window as any).__sectionsCards = [...a.optionsRef.current.querySelectorAll('.ngchoice-title')]
