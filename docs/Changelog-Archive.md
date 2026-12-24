@@ -29313,3 +29313,21 @@ The first card of "Master the game" waits in an empty frame, 3 seconds at most (
 What a player can do with practice still open was measured by pressing every control of the page at 1440x900 and 390x844: Feedback is the one field; Settings, the account and the legal pages hold the focus the same way; "/" leaves practice for the search, so no card comes there. A card the player opens takes the focus as before.
 
 **Tests.** `e2e/journeys/practice-card-frame.spec.ts` 5 to 9, and its header's list of what was not covered is one line shorter.
+
+## v1.429.0 — After a counter you sit where the move's own text puts you (24 Dec 2026)
+
+**The fault.** An outcome names a position AND a seat, always the attacker's (`docs/Architecture.md`, "from the authored attacker's perspective"). In 172 of the 287 submissions and 224 of the 984 other moves that can be countered, the seat after the counter was the opponent's; so it was in 23 outcomes of a move that simply fails. Toe Hold from Saddle: the defender frees the leg and closes their guard around the attacker, and the outcome said the closed guard was the attacker's. The roll went on from the wrong side, with the other player's moves in hand, and the win chance on the card was worked out with that seat. The pages never showed it: they print the position without the seat.
+
+**The rule.** The sentence written for that very outcome decides (`defender.favorable_outcomes[].how`). A seat turned only where two readings gave the other seat, the second without sight of the first or of the seat in the file. With each outcome turn the places in the same file that name it (`targets_outcome`, `outcome`) and the listings that carry outcomes of their own for that move, so every text stays tied to its own outcome. Kimura from Guard is a commit of its own: its counter ends at the bottom of open guard, because the opponent stands up and breaks out.
+
+**Left as they are.** Six throws and shots whose failure ends standing: both are on their feet again, and grips alone do not make a bottom seat. Everything at Omoplata Control and Guillotine Control: both seats are written as the one who holds the lock, so there is no seat for the caught player yet.
+
+**The leg locks, one seat for one role.** At Outside Ashi-Garami and Straight Ankle Lock Control the player who holds the leg is at the bottom. The entries, starts and listings around them follow that now, and three more moves start where their own text does (Gogoplata to Armbar, Ankle Lock Escape to Standing, Heel Strip from Ashi Garami). The other attempt shares of those hands make room in proportion.
+
+**What it does to the numbers.** No success rate and no outcome's share moves. The win chances do, mostly down, because the wrong seat was mostly the kinder one: the average seat loses 1.6 points, all ten of the most visited fall (0.6 to 9.2 points). The bottom of half guard falls most, 82 to 73, since it stood on one card, Kneebar from Half Guard. Moves whose failure had handed the lock to the opponent rise: Body Triangle Squeeze 57 to 75, Gogoplata from Gogoplata Control 64 to 81. A level once reached is kept, so nobody loses a stripe or a belt.
+
+**The two lists.** `tests/artifacts/flow_validation_baseline.json`: four successes are new on it, five grew, five cleared; none of the nine moves changed, the seats around them did, and each carries its reason. `tests/artifacts/success_reachability_baseline.json`: the top seats of Outside Ashi-Garami and Straight Ankle Lock Control, where the caught player sits, are reached by a failure or a counter only.
+
+**Five defending decks enter the flow game.** Two escapes from the body triangle, Hip Escape to Turtle, Rolling Back Take Reversal and Triangle Clear to Side (20 cards) had no value for the practice plan, because a miss stood you on the wrong side and the opponent never had the turn there. Now every new card is priced; `tests/plan_blend.test.mjs` pins the zero and plants a deck the game does not hold.
+
+**Not covered.** The other moves were read once, with 273 controls drawn by chance among the second reading; one control was wrong, so about five wrong seats may be left among them. Seven files name both players the wrong way round in their own sentence and wait for new text.
