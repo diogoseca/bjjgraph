@@ -53,10 +53,12 @@ INDEX = '''<!DOCTYPE html><html><head><meta charset="utf-8"/>
 <title>Study BJJ</title><link rel="canonical" href="https://bjjgraph.org/"/>
 <meta property="og:title" content="Study BJJ"/>
 <meta property="og:description" content="Study techniques"/>
+<meta property="og:image" content="https://bjjgraph.org/static/og-image.png"/>
 <meta property="og:url" content="https://bjjgraph.org/"/>
 <meta property="og:type" content="website"/>
 <meta name="twitter:title" content="Study BJJ"/>
 <meta name="twitter:description" content="Study techniques"/>
+<meta name="twitter:image" content="https://bjjgraph.org/static/og-image.png"/>
 <meta name="description" content="Study techniques"/>
 <meta property="article:published_time" content="2026-09-20T00:00:00Z"/>
 <meta property="article:modified_time" content="2026-09-20T01:00:00Z"/>
@@ -690,7 +692,10 @@ class PostprocessorContractTest(unittest.TestCase):
             shell = (public / 'l.html').read_text()
             self.assertIn('<title data-share-title="1">', shell)
             self.assertIn('<svg><title>Search</title></svg>', shell)
-            self.assertEqual(shell.count('data-share-og='), 5)
+            # title and description twice, the address, and since v1.423.0 the two pictures, which keep the site's own until the Function has one
+            self.assertEqual(shell.count('data-share-og='), 7)
+            for tag in ('property="og:image"', 'name="twitter:image"'):
+                self.assertIn(f'<meta {tag} content="https://bjjgraph.org/static/og-image.png" data-share-og="image"/>', shell)
 
 
 class PostprocessorPublicationEligibilityTest(unittest.TestCase):

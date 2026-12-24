@@ -14,6 +14,7 @@ MUTANTS: the list at the foot of this file.
 import contextlib
 import copy
 import datetime
+import importlib
 import io
 import json
 import math
@@ -25,6 +26,7 @@ import struct
 import subprocess
 import sys
 import tempfile
+import types
 import unittest
 import urllib.error
 from pathlib import Path
@@ -423,6 +425,72 @@ class Deploy(unittest.TestCase):
         self.assertEqual(self.named_on("Positions/Mount"), {f"https://bjjgraph.org/static/og/{self.address['Positions/Mount']}.jpg"})
 
 
+class Drawing(unittest.TestCase):
+    """What the drawing run decides (pack_share_pictures.py), with a stand-in for the painter, which needs cairo."""
+
+    def run_it(self, *args, old=None, problems=(), lose=0, fetch=None):
+        """(what it said or raised, the archives it wrote, the step's outputs, how many places it painted)"""
+        painted = []
+
+        def drawn(wire, folder, places):
+            for p in places[lose:]:
+                painted.append(p); yield p, None, f"new {p}".encode()
+        painter = types.SimpleNamespace(WIRE=self.dir / "wire.json", begin=lambda scene: None, drawn=drawn, check=lambda wire, folder: (list(problems), "all looked at"))
+
+        class Pool:
+            __init__ = lambda self, *a: None
+            __enter__ = lambda self: self
+            __exit__ = lambda self, *a: None
+            imap_unordered = staticmethod(map)
+        sys.modules.pop("pack_share_pictures", None)
+        with mock.patch.dict(sys.modules, render_share_pictures=painter):
+            run = importlib.import_module("pack_share_pictures")
+        out, outputs, said = self.dir / "out", self.dir / "outputs", io.StringIO()
+        shutil.rmtree(out, ignore_errors=True); outputs.write_text("")
+        with mock.patch.multiple(run, Pool=Pool, version=lambda folder: "v", fetch=fetch or (lambda folder: old)), contextlib.redirect_stdout(said), \
+                mock.patch.object(sys, "argv", ["pack", "--out", str(out), *args]), mock.patch.dict(os.environ, GITHUB_OUTPUT=str(outputs)):
+            try:
+                run.main()
+            except (SystemExit, OSError) as e:
+                print(f"raised {e}")
+        return said.getvalue(), sorted(out.iterdir()) if out.is_dir() else [], outputs.read_text(), len(painted)
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup); self.dir = Path(self.tmp.name)
+        (self.dir / "wire.json").write_text(json.dumps(WIRE))
+        self.wanted = store.keys(SCENE, "v")
+
+    def stored(self, but=()):
+        path = self.dir / f"{store.PREFIX}20260101T000000Z.tar"
+        store.pack(path, "v", self.wanted, {key: f"old {p}".encode() for p, key in self.wanted.items() if p not in but}, None, TODAY)
+        return path
+
+    def test_an_empty_store_draws_everything_and_hands_over_one_archive(self):
+        said, archives, outputs, painted = self.run_it()
+        self.assertEqual((len(archives), painted), (1, len(self.wanted)), said)
+        self.assertEqual(outputs, f"archive={archives[0].name}\n")
+        self.assertRegex(archives[0].name, r"^share-pictures-\d{8}T\d{6}Z\.tar$")
+        self.assertEqual(set(store.Archive(archives[0]).pictures), set(self.wanted.values()))
+
+    def test_only_what_is_missing_is_drawn_and_nothing_missing_hands_over_nothing(self):
+        said, archives, _, painted = self.run_it(old=self.stored(but=("Positions/Mount",)))
+        got = store.Archive(archives[0])
+        self.assertEqual((painted, got.read(self.wanted["Positions/Mount"])), (1, b"new Positions/Mount"))
+        self.assertEqual(got.read(self.wanted["Positions/Mount/Bottom"]), b"old Positions/Mount/Bottom")
+        self.assertEqual(self.run_it(old=self.stored())[1:], ([], "", 0))
+        self.assertEqual(self.run_it("--all", old=self.stored())[3], len(self.wanted))
+
+    def test_a_fault_a_lost_picture_or_a_store_out_of_reach_hands_over_nothing(self):
+        def down(folder):
+            raise OSError("no network")
+        said, archives, outputs, painted = self.run_it(problems=["Positions/Mount: no name"])
+        self.assertEqual((archives, outputs, painted), ([], "", 0)); self.assertIn("nothing drawn: Positions/Mount: no name", said)
+        said, archives, outputs, _ = self.run_it(lose=1)
+        self.assertEqual((archives, outputs), ([], "")); self.assertIn(f"pictures of {len(self.wanted)}", said)
+        said, archives, outputs, painted = self.run_it(fetch=down)
+        self.assertEqual((archives, outputs, painted), ([], "", 0)); self.assertIn("no network", said)
+
+
 class Workflows(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -476,6 +544,8 @@ class Workflows(unittest.TestCase):
 #   Deploy: only the first address; an address in the body; "%" kept; the folder page forgotten; the seats swapped; red for an older
 #     archive, for one match or for none in reach (a wrong reason); never red; any size; a missing page skipped; a place without a number;
 #     a Bottom for a shared link; red that does not stop the deploy; a broken archive that does; no summary.
+#   Drawing, pack_share_pictures.py: everything drawn each time; nothing missing and still an archive; `--all` ignored; drawn in spite of a
+#     fault; a lost picture let through; the step's output written before the archive is whole.
 #   Workflows: the drawing may write; the upload checks us out; one archive kept; runs cancel each other; neural/src starts no run; a
 #     real release; the preview without the step.
 
