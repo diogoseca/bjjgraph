@@ -199,10 +199,10 @@
       "ci_s": 3.1
     },
     {
-      "file": "game-value-live.spec.ts",
-      "title": "@curated real MDP values reach the first playable hand at 390px",
+      "file": "hand-sorted.spec.ts",
+      "title": "phone › @curated every hand of a roll comes sorted, with its numbers, and lies still (phone)",
       "tier": "S",
-      "reason": "smoke, real win values reach the first hand (390px)",
+      "reason": "smoke, the hands of a roll come sorted with their win chances (390x631)",
       "ci_s": 12.5
     },
     {

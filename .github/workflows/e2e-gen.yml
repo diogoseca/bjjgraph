@@ -66,6 +66,7 @@ jobs:
       # The same two steps e2e-full.yml's build job runs: regenerate:neural emits the payload AND
       # copies the bundle into source/quartz/static/neural/app, so the site build carries both.
       - name: Regenerate Neural app and data
+        id: neural
         run: npm run regenerate:neural
 
       - name: Build site
@@ -104,6 +105,13 @@ jobs:
       # step's log name every red, whether the ledger tolerates it, and who owns it.
       - name: Run the generated suite against the ledger
         run: npm run e2e:gen
+
+      # Every change judges a sample of hands (test:units); here all of them, whatever the suite above said.
+      - name: Judge the win chances of every hand by the solver
+        if: ${{ !cancelled() && steps.neural.outcome == 'success' }}
+        env:
+          HAND_ODDS_HANDS: all
+        run: node --test tests/hand_odds.test.mjs
 
       - name: Upload failure artifacts
         if: failure()

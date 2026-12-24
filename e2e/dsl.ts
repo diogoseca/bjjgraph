@@ -241,6 +241,12 @@ export async function lateSettingsGlide(page: Page) {
  *  test's look and its press, and the press then found nothing there (26 places in 19 specs until v1.424.3). The look stops that timer in the
  *  same turn. Whoever asks presses the ✕: `Journey.dismissReward`, or the spec's own press. harness-reward.spec.ts holds this;
  *  tests/reward_look.test.mjs refuses a look that does not come here. */
+/** This hand's own win chances are on the table and none are on their way (`_handNumbers`, hand-odds.src.js). Most hands are dealt with
+ *  them; an answer, a deck that lands or a jump to another place works them out again under the hand. */
+export const handNumbersIn = (page: Page, message = "this hand's win chances are in") => expect.poll(() => page.evaluate(() => {
+  const a = (window as W).__neural;
+  return !!(a?._handNumbers?.() && !a._odds.busy() && !a._choiceValueQueued && !a._residencyHold && !a._execution);
+}), { timeout: 60_000, message }).toBe(true);
 export const heldReward = (page: Page) => page.evaluate((): [number, number] | null => {
   const el = document.querySelector("[data-reward-close]"), r = el?.getBoundingClientRect();
   if (!el || !r || !r.width || !r.height || getComputedStyle(el).visibility !== "visible") return null;
@@ -566,14 +572,18 @@ export class Journey {
     // does not (the fetch is fire-and-forget, app_ready fires right after the graph ingest), and the
     // whole point of the delay is to play the first hand without decks, exactly as a 4G visitor does.
     const needDecks = !this.delayedNow("flashcards/_index.json");
-    const ready = (want: boolean) => {
+    // The hand's win chances come from a file of their own, and a landing waits for it in REAL time (`_waitForOdds`), which a pumped
+    // clock knows nothing of: so it is in (or has failed) before a journey starts. Unless the spec holds it back.
+    const needOdds = !this.delayedNow("app/hand-odds.js");
+    const ready = ([want, odds]: boolean[]) => {
       const a = (window as W).__neural;
       return !!(
         a &&
         a.nodes &&
         a.nodes.length &&
         typeof a.advance === "function" &&
-        (!want || (a.flashcards && a.flashcards.decks))
+        (!want || (a.flashcards && a.flashcards.decks)) &&
+        (!odds || a._oddsLate || (a._odds && /^(verified|unavailable)$/.test(a._gameValueGraph?.status)))
       );
     };
     const snapshot = async () =>
@@ -583,6 +593,7 @@ export class Journey {
           hasNeural: !!(window as any).__neural,
           nodes: (window as any).__neural?.nodes?.length ?? null,
           hasFlashcards: !!(window as any).__neural?.flashcards,
+          odds: (window as any).__neural?._oddsLate ? "late" : !!(window as any).__neural?._odds,
           hasDecks: !!(window as any).__neural?.flashcards?.decks, // every predicate clause, so a stall names its blocker exactly
           advanceType: typeof (window as any).__neural?.advance,
           pending: performance
@@ -594,7 +605,7 @@ export class Journey {
         new Promise((res) => setTimeout(() => res("diag-evaluate-hung"), 5000)),
       ]).catch((x) => String(x));
     try {
-      await this.page.waitForFunction(ready, needDecks, {
+      await this.page.waitForFunction(ready, [needDecks, needOdds], {
         timeout: 120_000,
       });
     } catch {
@@ -611,7 +622,7 @@ export class Journey {
             .catch(() => {});
         }
         await this.page.reload({ waitUntil: "commit" });
-        await this.page.waitForFunction(ready, needDecks, {
+        await this.page.waitForFunction(ready, [needDecks, needOdds], {
           timeout: 120_000,
         });
       } catch {

@@ -392,17 +392,6 @@ test("retiring the arrival also ends beat 1's wide view (re-review m-a)", () => 
   });
 });
 
-test("while the reader is awaited the hand reads preparing, never unavailable (re-review m-c)", () => {
-  const a = make();
-  Object.assign(a, { choiceValueRuntime: () => null, choiceValueRecord: () => ({ immediateExecutionChance: 0.5, kind: "move" }),
-    choiceImmediateFallback: () => ({}), _gameValueState: "idle", _choiceRuntimeState: "unavailable" });
-  a._readerAwaited = () => true;
-  const v = a.choiceValueView({});
-  assert.deepEqual([v.status, v.state], ["pending", "Preparing…"], "the reader's first layout is still coming");
-  a._readerAwaited = () => false;
-  assert.equal(a.choiceValueView({}).state, "Unavailable", "and once it is not, the old honest answer");
-});
-
 test("a release fades to full in 0.2s and its own transitionend clears it, leaving nothing behind", () => {
   withDocument(() => {
     const { a, wrap } = boardApp(); a.now = 2.5;
@@ -452,9 +441,9 @@ test("the last resort: a faint board whose clock stops brings its rows back; a l
   });
 });
 
-test("the Win chance is asked again when the board shows and when it ends: a refusal while faint is never final (D-354)", () => {
+test("what waits for the first hand is asked again when the board shows and when it ends: a refusal while faint is never final (D-354)", () => {
   withDocument(() => {
-    const { a, wrap } = boardApp(); let asked = 0; const said = []; a._ensureGameValues = () => { asked++; }; a.paintChoiceValues = () => said.push(asked);
+    const { a, wrap } = boardApp(); let asked = 0; a._afterFirstHand = () => { asked++; };
     const op = a._camOpen = { pick: 0, restart: true, cancelled: false, rise: 0.05, riseDy: 200 };
     a.now = 2.05; a._openingBoard(op);
     assert.equal(wrap.dataset.ngOpen, "faint"); assert.equal(asked, 0, "a faint board's hand is hidden: nothing to ask yet");
@@ -464,13 +453,14 @@ test("the Win chance is asked again when the board shows and when it ends: a ref
     op.rise = 0.4; a.now = 2.4; a._openingBoard(op); assert.equal(asked, 1, "once, on the transition");
     a._openBoardEnd(false);
     assert.equal(asked, 2, "and when the board is the player's");
-    assert.deepEqual(said, [1, 2], "each time its line is painted after the asking: painted while hidden, it says a file nobody asked for is unavailable (v1.422.0)");
+    // (v1.422.0 also had the line above the hand painted again here: it called a file nobody had asked for yet unavailable. The win chances' file
+    // is asked for with the graph now, before any hand: e2e/journeys/hand-sorted.spec.ts holds the line from its first frame.)
     clearTimeout(a._openStall);
   });
 });
 
 test("a landing's hand waits for the reader's first layout of it, and that layout asks again (D-354 + D-351 as an order)", async () => {
-  const a = make(); let asked = 0; a._ensureGameValues = () => { asked++; }; a.paintChoiceValues = () => {};
+  const a = make(); let asked = 0; a._afterFirstHand = () => { asked++; }; a.paintChoiceValues = () => {};
   a._landIdx = 7; a._readerQueued = { path: "/Positions/Mount/Top", idx: 7, t0: performance.now() };
   assert.equal(a._readerAwaited(), true, "asked for its article, not yet laid out: not playable");
   a._readerQueued.skip = true; assert.equal(a._readerAwaited(), false, "a skipped article releases it"); delete a._readerQueued.skip;
@@ -485,7 +475,7 @@ test("a landing's hand waits for the reader's first layout of it, and that layou
   assert.equal(a._readerQueued.laid, true, "the reader's first layout of the landing marks it");
   assert.equal(a._readerAwaited(), false);
   await Promise.resolve();
-  assert.equal(asked, 1, "and asks the Win chance again once that layout has adopted (and held, or not) the hand");
+  assert.equal(asked, 1, "and asks again for what waits for the first hand, once that layout has adopted (and held, or not) the hand");
 });
 
 test("reduced motion: a restart shows the whole graph until its board, one cut; its board is never styled", () => {

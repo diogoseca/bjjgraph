@@ -20,7 +20,7 @@ import { test, expect, type Page } from "@playwright/test"
  *   UNSEEN  an answer key does nothing while the board is out of sight: nothing is graded, nothing stored, and the question's clock starts
  *           with the board
  *   SAID    ...and the loading line, not painted, is said to a screen reader while the board is hidden
- *   LINE    the line under "Your moves" says the win chances are being prepared until they have failed; then it offers Retry
+ *   LINE    the line under "Your moves" calls the win chances unavailable only once their file has failed, and then offers Retry beside it
  *   SOON    it is named with more than half of the zoom still to come (read on the last frame that does not name it yet)
  *   EARLY   the film's file is asked for before the reader is in: a film whose file comes 0.8 s after the board was laid out is left out
  *           until the next landing (D-352 S2), and asked for only once the place was seated it was so in 2 of 24 runs on a busy machine
@@ -251,13 +251,13 @@ test("an address with a section, its article in before the board: its heading ta
   expect(await page.evaluate(() => { const f = document.activeElement as HTMLElement; return [f.closest(".ng-section-card")?.querySelector("[data-source-id=key-offensive-principles]") != null, f.checkVisibility()] }), "FOCUS: the section named in the address has it").toEqual([true, true])
 })
 
-// THE LINE UNDER "YOUR MOVES" is painted with the hand, out of sight, before the win chances may be asked for: shown like that it said
-// "Win chance unavailable", with no Retry, of a file nobody had asked for yet (0.1 to 0.3 s; as long as decks were landing, 1.5 s, since
-// nothing repaints it meanwhile, `_residencyHold`)
+// THE LINE UNDER "YOUR MOVES" is painted with the hand, out of sight. It once said "Win chance unavailable", with no Retry, of a file nobody
+// had asked for yet. The file is asked for with the graph now, so by the time the board shows it has come or failed (hand-sorted.spec.ts
+// has it come late); what is held here is a file that failed: one text, with Retry, while decks go on landing.
 for (const size of SIZES) test.describe(`a place's own page, ${size.name}`, () => {
   test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
   test("LINE: the win chances are called unavailable only once they are, and then Retry stands beside it", async ({ page }) => {
-    await page.route(/\/app\/game-values\.js(?:\?|$)/, (r) => r.abort("failed"))
+    await page.route(/\/app\/hand-odds\.js(?:\?|$)/, (r) => r.abort("failed"))
     await page.addInitScript(() => {
       const L: string[] = ((window as W).__line = []); let n = 0, t0 = 0
       const tick = () => {
@@ -270,7 +270,7 @@ for (const size of SIZES) test.describe(`a place's own page, ${size.name}`, () =
     })
     await page.goto(PLACE, { waitUntil: "commit" })
     await expect.poll(() => page.evaluate(() => (window as W).__line.at(-1)), { message: "LINE: it ends with Retry", timeout: 20_000 }).toBe("Win chance unavailable · Retry win chances")
-    expect(await page.evaluate(() => (window as W).__line), "LINE: every text it has shown").toEqual(["Preparing win chances…", "Win chance unavailable · Retry win chances"])
+    expect(await page.evaluate(() => (window as W).__line), "LINE: every text it has shown").toEqual(["Win chance unavailable · Retry win chances"])
   })
 })
 

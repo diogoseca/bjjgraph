@@ -199,7 +199,7 @@ test('a played transition replaces the URL with its revealed landing', async ({ 
   await j.advance(8000);
   // Simulated time does not await the deferred reader that prepares this hand.
   await expect(page.locator('[data-tech]').first()).toBeVisible();
-  await expect(page.locator('[data-choice-value-status]').first(), "premise: the hand's win chances landed and it sorted itself").toHaveText('Sorted by win chance', { timeout: 30_000 });
+  await expect(page.locator('[data-choice-value-status]').first(), "premise: the hand came with its win chances, sorted").toHaveText('Sorted by win chance', { timeout: 30_000 });
   const pick = await page.evaluate(() => {
     const a = (window as any).__neural;
     const opt = a._optList.find((o: any) => o.node.ty === 'transitions' && o.res >= 0 && o.res !== a.currentPos);

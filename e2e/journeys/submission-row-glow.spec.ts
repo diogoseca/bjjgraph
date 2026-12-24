@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handNumbersIn, journey } from "../dsl"
 
 /**
  * A SUBMISSION'S HAND DOES NOT GLOW (v1.214.1). Owner, 2026-10-01: "there's this strange glowing
@@ -85,8 +85,7 @@ test("a submission's hand keeps its beacon state but not its light, like every o
   expect(row.anim, "the row does not run the beacon animation").toBe("none")
   expect(row.shadow, "the row casts no shadow").toBe("none")
   // values settled first, so nothing repaints between the two shots but the beacon itself
-  await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural, s = a._choiceValues?.snapshot()
-    return !!(s && s.handId === a._choiceHandId && ["ready", "bounded"].includes(s.status)) }), { timeout: 120_000 }).toBe(true)
+  await handNumbersIn(page)
   const delta = await regionDelta(page)
   expect(delta, "the row and its surroundings look the same with and without the beacon (mean channel delta)").toBeLessThan(0.5)
 })

@@ -79,7 +79,7 @@ test('triangle defender sees escape actions and can preview the opponent finish 
   const finishOdds=await finish.locator('.ngodds').textContent()
   await page.evaluate(()=>(window as any).__neural.refreshEscapeOdds())
   await expect(finish.locator('.ngodds')).toHaveText(finishOdds!)
-  // The hand sorted itself ONCE when its values arrived (owner, 2026-09-29), so an escape's key is
+  // The hand is laid down sorted by win chance, not in the order dealt, so an escape's key is
   // its CURRENT place in the tray, read off the tray.
   const key=String((await own.locator('.ngchoice-title').allTextContents()).findIndex(t=>t.trim()==='Posture up')+1)
   expect(key,'Posture up is in the tray').not.toBe('0')

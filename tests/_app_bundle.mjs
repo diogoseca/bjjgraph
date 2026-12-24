@@ -10,7 +10,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 
 const ROOT = resolve(import.meta.dirname, "..");
-const GAME = ["game-values.js", "game-model.worker.js", "choice-values.js", "gameplan.js"];
+const GAME = ["hand-odds.js", "game-values.js", "game-model.worker.js", "choice-values.js", "gameplan.js"];
 
 export function appBundle() {
   const dir = mkdtempSync(join(tmpdir(), "app-bundle-"));

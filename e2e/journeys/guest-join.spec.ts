@@ -113,7 +113,7 @@ async function story(page: Page, touch: boolean) {
   await page.evaluate(() => (window as any).__neural.closeModal())
 
   // 2. once: the same account again, from a fresh page load, keeps the practice and is told nothing
-  await j.boot("/", { preserveStorage: true, beforeNavigate: async (p) => { await p.route(/\/app\/game-values\.js(?:\?|$)/, (r) => r.abort("failed")) } })
+  await j.boot("/", { preserveStorage: true })
   await waitNeuralAuthOwner(page, "guest-join-a")
   await j.land("Mount Top")
   expect(await held(page), "the practice stayed with the account").toBe(3)

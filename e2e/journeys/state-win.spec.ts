@@ -4,10 +4,10 @@ import { journey } from "../dsl"
 /**
  * v1.253.0 (owner, 2026-11-09): "where's my Win% off of this state i'm in?". The film's seat row has carried a "Win %" slot since
  * v1.231.0, and it printed "—" on every film: it asked `currentWinView`, which nothing defined. The state's own number, V(s), was
- * only on the bottom-left win bar (owner, 2026-09-29: the win chance is one number, full-game P(win)). `currentWinView` hands on
- * the view the app publishes once (`_publishWinView`, §6.5, one question, one place). WINBAR3 (owner, 2026-12-22) retired the bar:
+ * only on the bottom-left win bar (owner, 2026-09-29: the win chance is one number, full-game P(win)). `currentWinView` reads the
+ * one sum the hand's cards are painted from (`_handNumbers`, §6.5, one question, one place). WINBAR3 (owner, 2026-12-22) retired the bar:
  * "The Win % on each move card stays". So the seat row is read against the move cards, the other print of the same solve: under
- * max-win the suggested card's Win % IS V(s) (game-value-live.spec.ts; winbar-retired.spec.ts reads it at a landing and after a move).
+ * max-win the suggested card's Win % IS V(s) (tests/hand_paint_app.test.mjs; winbar-retired.spec.ts reads it at a landing and after a move).
  *
  * THE CLAIM, from what the page EMITTED once the solve lands: the seat row's number is the suggested move card's Win %, it is a
  * number, and it is the app's own published view without its "%". (Until WINBAR3 the seat row was read against the bar's label.)

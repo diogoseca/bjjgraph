@@ -28,6 +28,8 @@
 //     broke, and v1.422.0's opening frames the place itself and lifts nothing. All 24 cases of camera-continuity stay green under each, and so do
 //     pane-camera, dual-pair and landing-reveal under the three of the lift. The claim they stood for is open-lands-low-page's now.
 //   noride-roll-start: the same; open-lands-low-roll has its claim, noride-restart its edit.
+// Removed when the hand came with its win chances: winbarf-off-publishes-late (a study that asked a solver and published its number seconds
+//   later): no number comes late any more, and a study's hand is never worked out (hand-odds.src.js `begin`; tests/hand_odds_app.test.mjs).
 //   slowclear: its journey went with the map view (v1.253.0); a band that shrinks under the node is camera_motion.test.mjs's, "THE LIFT".
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -132,9 +134,10 @@ export const controls = [
   // D-354 (Delta 8, B1): parts the reader adopted follow the pane's slide in the same frame.
   ['d354-pane-follow-lag', 'pane-keyboard.spec.ts', 'D-354: the landing deck and its arrows follow the pane',
     [[',this.uiShift!==s&&this._reader?.layoutNow()', '']], 'the card and its arrows follow the pane in the same frame'],
-  // D-354 (H95, H97): REAL BREAK from D-351. A hand the reader held starts its Win chance when it publishes.
-  ['d354-held-hand-no-value', 'article-sections.spec.ts', 'D-354: a hand the reader held starts its Win chance',
-    [['return l&&a<=0&&this._ensureGameValues(),this._readerAway&&', 'return this._readerAway&&']], 'the Win chance starts in the frame the held hand publishes'],
+  // D-354 (H95, H97): REAL BREAK from D-351. A hand the reader held starts what waits for the first hand when it publishes (its Win chance
+  // then, the belt's drawing now: the win chances come with the hand).
+  ['d354-held-hand-asks-nobody', 'article-sections.spec.ts', 'D-354: a hand the reader held has its win chances',
+    [['return l&&a<=0&&this._afterFirstHand(),this._readerAway&&', 'return this._readerAway&&']], 'what waits for the first hand starts in the frame the held hand publishes'],
   // RETIRED (D-368, layout C): d354-play-film-left-home; the game film never enters the Videos slot.
   // D-354 N3: the film's only remover ends the reader's media-home observation.
   ['d354-removed-film-observed', 'defending-landing.spec.ts', 'D-354 N3: a removed film',
@@ -329,7 +332,7 @@ export const controls = [
   // v1.253.0: the film's seat row prints the win bar's own number. WINBAR3 (v1.415.0) retired the bar: the claim is now the
   // suggested card's Win % (the other print of the same V(s)); same mutation, its target unmoved.
   ['seat-win-unwired', 'state-win.spec.ts', 'seat row prints',
-    [['currentWinView(){return this._winView||', 'currentWinView(){return null||']], "the seat row prints the suggested card's Win %"],
+    [['currentWinView(){let t=this._handNumbers();return{text:t&&!this._odds.busy()?t.best.value:"\\u2014"', 'currentWinView(){return{text:"\\u2014"']], "the seat row prints the suggested card's Win %"],
   // BGCLOSE (v1.294.0) RETIRED land-away-unrestored with its subject (v1.253.0, #354's review, finding 1: a landing the background
   // tap took away comes back from its index row): one press on the map closes the whole page; restoreLanding is gone.
   // v1.253.0 (U114 a): with the shelf retired, nothing reserves the bottom where no chrome falls under the grid.
@@ -404,31 +407,36 @@ export const controls = [
   ['winbar3-win-off-cards', 'winbar-retired.spec.ts', 'a roll, a number due.*\\(1440\\)',
     [['+(this._studyRoll?"":e("Win",t.value,"data-choice-win",t.stale))', '+""']],
     'a landing: every move card gets its Win %'],
-  // The state's own Win % never published (`_publishWinView` writes null): the film's seat row and `currentWinView` print "—".
+  // THE HAND COMES SORTED (hand-sorted.spec.ts): laid down as dealt; sorted once more when its numbers change or come; a landing that waits
+  // for ever, and one that waits for nothing.
+  ['hand-laid-as-dealt', 'hand-sorted.spec.ts', 'every hand of a roll.*\\(computer\\)',
+    [['a&&(e=a.order,r||(s=a.danger))', 'a&&0']], 'SORTED'],
+  ['hand-sorts-itself-late', 'hand-sorted.spec.ts', 'the file comes after the hand.*\\(computer\\)',
+    [['this._readHand(),this.paintChoiceValues(),this._afterFirstHand()', 'this._readHand(),this.paintChoiceValues(),this.sortChoiceValues(),this._afterFirstHand()']], 'STILL, a late file'],
+  ['hand-sorts-itself-after-an-answer', 'hand-sorted.spec.ts', 'an answer changes the numbers',
+    [['this._readHand(),this.paintChoiceValues(),this._afterFirstHand()', 'this._readHand(),this.paintChoiceValues(),this.sortChoiceValues(),this._afterFirstHand()']], 'ANSWER: no card moves'],
+  ['hand-waits-for-ever', 'hand-sorted.spec.ts', 'the file comes after the hand.*\\(computer\\)',
+    [['this.fx("hand_odds_late",{}),o()', 'this.fx("hand_odds_late",{})']], 'the first hand comes'],
+  ['hand-never-waits', 'hand-sorted.spec.ts', 'the file comes after the hand.*\\(computer\\)',
+    [['this._oddsGo||!this._oddsLoad||s())return!1', 'this._oddsGo||!this._oddsLoad||s()||1)return!1']], 'LATE: the landing waited for the file'],
+  // The state's own Win % never there (`currentWinView`): the film's seat row prints "—".
   ['winbar3-view-unpublished', 'winbar-retired.spec.ts', 'a roll, a number due.*\\(1440\\)',
-    [['this._winView={text:r,handId:t.handId}}currentWinView', 'this._winView=null}currentWinView']],
+    [['currentWinView(){let t=this._handNumbers();return{text:t&&!this._odds.busy()?t.best.value:"\\u2014"', 'currentWinView(){return{text:"\\u2014"']],
     "a landing: the state's own Win % (the film's seat row's) is the suggested card's"],
-  // The state's own Win % kept from the first decision (published only while none is held): stale after a move.
+  // The state's own Win % kept from the first hand that had one: stale after a move.
   ['winbar3-view-sticks', 'winbar-retired.spec.ts', 'a move to the next place.*\\(1440\\)',
-    [['this._publishWinView(i?t:null),this._paintCurrentFilmWin()', 'this._winView||this._publishWinView(i?t:null),this._paintCurrentFilmWin()']],
+    [['currentWinView(){let t=this._handNumbers();', 'currentWinView(){let t=this._wv||=this._handNumbers();']],
     "the next decision: the state's own Win % (the film's seat row's) is the suggested card's"],
-  // OFF5 (opponent-off), replacing the two bar rows of its header: a study that publishes a Win % for the state, and Normal's
-  // state never published.
+  // OFF5 (opponent-off), replacing the two bar rows of its header: a study with a Win % for the state, and Normal's state without.
   ['winbar3-off-view-published', 'opponent-off.spec.ts', 'at 1440x900: Off: every move lands',
-    [['currentWinView(){return this._winView||{text:"\\u2014"', 'currentWinView(){return this._winView||{text:this._studyRoll?"55%":"\\u2014"']],
+    [['currentWinView(){let t=this._handNumbers();return{text:t&&', 'currentWinView(){let t=this._handNumbers();return{text:this._studyRoll?"55%":t&&']],
     "the state's own Win % is blank"],
   ['winbar3-normal-view-unpublished', 'opponent-off.spec.ts', 'OFF5: Normal control: at the moment Off shows no Win %.*1440x900',
-    [['_publishWinView(t){let e=t&&t.root', '_publishWinView(t){if(!this._studyRoll){this._winView=null;return}let e=t&&t.root']],
+    [['currentWinView(){let t=this._handNumbers();return{text:t&&', 'currentWinView(){let t=this._handNumbers();return{text:t&&this._studyRoll&&']],
     'the state gets its Win %'],
-  // WINBAR-F (finding 6): a study that asks for the solve and publishes the state's number when it returns, seconds after the landing.
-  // The spec's old read, once and 200 ms after landing, let it survive.
-  ['winbarf-off-publishes-late', 'opponent-off.spec.ts', 'at 1440x900: Off: every move lands',
-    [['if(this._studyRoll){this.paintChoiceValues();return}this._ensureGameValues()', 'this._ensureGameValues()'],
-      ['every(r=>r.opt.threat||["ready","bounded"].includes(this.choiceValueView(r.opt).status))', 'every(r=>this._studyRoll||r.opt.threat||["ready","bounded"].includes(this.choiceValueView(r.opt).status))']],
-    "the state's own Win % is blank"],
   // esc-leaves-roll's R2, retargeted: `_bareMap` without the line that blanks the left roll's Win % (the bar's line until WINBAR3).
   ['winbar3-baremap-keeps-view', 'esc-leaves-roll.spec.ts', '1440x900 Esc at your turn, its Win % worked out',
-    [['this.holdChallengeReward?.(),this._publishWinView(null),this._combo=0', 'this.holdChallengeReward?.(),this._combo=0']],
+    [['this.holdChallengeReward?.(),this._handOdds=null,this._combo=0', 'this.holdChallengeReward?.(),this._combo=0']],
     "no win bar, and the state's Win % blank"],
   // WINBAR3: map-sleeps' windows open on `restsFor` (asleep, no deadline of the map's own inside the window, the page's hand
   // settled) where they waited for the bar's fade (`barRests`); its header's M14, built alone from source on v1.390.0, is a row

@@ -1,13 +1,13 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handNumbersIn, journey } from "../dsl"
 
 /** MOVES MASTERY, STAGE 2 (v1.256.0, owner U124 a and U122 a, 11 Nov 2026).
  *
  * A move you KNOW (its last "Did you get it?" / "Still got it?" answer was a Yes) counts like a fully learned deck:
  * +15 on its technique deck, and up to +15 on its seat by the share of the seat's dealt moves you know, under the one
- * 0.15 cap with the flashcards. The card's Works %, the dice and the Win % worker read the same figure; a No takes it
+ * 0.15 cap with the flashcards. The card's Works %, the dice and the Win % read the same figure; a No takes it
  * back. Gold: thin on a move you know, twice as thick once its deck's flashcards are learned too, on the card and on
  * the map. "Moves known N of M" sits under "Mastered N · X%" in Settings' Account, which the badge opens, and the card at the
  * sidebar's foot says "N moves" once N is above 0 (SIDE2, v1.409.0; the badge's menu held the line until then).
@@ -34,10 +34,6 @@ import { journey } from "../dsl"
  * docs/Changelog-Archive.md (v1.256.0). Mouse: the technique part · the republish · the No · the account line · the
  * card's level 2 (the app's attribute, the CSS ring, the hand's repaint) · the map's outline · the map's level 2 (x1.10
  * against x1.92). Touch: the technique part on a tap · the seat stood in before the first landing (`moves_hand_failed`).
- * The effective count handed to the worker is killed at `settled`: with the worker's figure short of the card's own,
- * the value provider refuses the hand (`evaluation-failed`) and every card prints "—" (its exact claim is the unit's).
- * Review round 1: the first build's own formula (the sum in the app, figure / 0.03 to the worker), restored exactly,
- * is killed by "a seat known in part, below the cap" with its own message (every card refused, "—").
  * NOT COVERED here: the ruleset switch, the seat share and the cap (units), the study presenter's descriptor (unit).
  *
  * THE CARD'S GOLD BECAME A SEAL (v1.272.0, the owner, 13 Nov: "The mastered cards show up with a golden outline, and
@@ -87,12 +83,7 @@ const seed = { v: 2, prep: { "Mount|Top": 5 }, settings: { hideMoves: true }, se
 /** the grade buttons answer only a press that began NG_GRADE_ARM_MS (500 ms) after the strip appeared */
 const ARM = 600
 
-const settled = (page: Page) => expect.poll(() => page.evaluate(() => {
-  const a: W = (window as W).__neural, s = a._choiceValues?.snapshot()
-  return !!(s && s.handId === a._choiceHandId && ["ready", "bounded"].includes(s.status)
-    && !a._choiceValueQueued && !a._residencyHold
-    && a._choiceValueSource?.isCurrent(a, s.request, a._choiceHandId))
-}), { timeout: 180_000, intervals: [400], message: "this hand's worker values are current" }).toBe(true)
+const settled = (page: Page) => handNumbersIn(page)
 
 async function seat(page: Page) {
   await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
@@ -106,7 +97,6 @@ async function seat(page: Page) {
   // Yes adds exactly its deck's 15); "z" the seat's best move of all (the one its Win % rides on); "due" the seeded one
   const picked = await page.evaluate((due) => {
     const a = (window as W).__neural, own = a._optionCards.filter((c: W) => !c.opt.threat)
-    a._handTouched = true
     const n = (c: W, sel: string) => parseInt(c.card.querySelector(sel)?.textContent || "", 10)
     const free = own.filter((c: W) => c.opt.node.id !== due && !a._moveMastered(c.opt) && n(c, ".ngodds") <= 65)
     free.sort((p: W, q: W) => n(q, "[data-choice-win]") - n(p, "[data-choice-win]") || (p.opt.node.id < q.opt.node.id ? -1 : 1))
@@ -120,14 +110,14 @@ async function seat(page: Page) {
   return j
 }
 
-/** what the screen and the worker say now */
+/** what the screen and the hand's win chances say now (`numbers`: them unrounded, per card) */
 const read = (page: Page) => page.evaluate(() => {
-  const a = (window as W).__neural, s = a._choiceValues.snapshot(), P = a.knowledgeProfile()
+  const a = (window as W).__neural, P = a.knowledgeProfile()
   const own = a._optionCards.filter((c: W) => !c.opt.threat)
   const card = (c: W) => ({ id: c.opt.node.id, hk: c.card.getAttribute("data-hk"), key: a.deckKeyFor(c.opt.node).key,
     works: parseInt(c.card.querySelector(".ngodds").textContent, 10), seal: c.card.getAttribute("data-seal") })
   return { cards: own.map(card), seatWin: parseInt(String(a.currentWinView().text), 10),
-    sent: s.request.profileHash, profile: P.fingerprint, permanent: { ...P.permanent } }
+    numbers: own.map((c: W) => c.opt.node.id + " " + a._handNumbers().cards.get(c.opt).win).join("|"), permanent: { ...P.permanent } }
 })
 const by = (r: W, hk: string) => r.cards.find((c: W) => c.hk === hk)
 
@@ -213,7 +203,7 @@ const mapGold = (page: Page, knownId: string, unknownId: string, alsoKnown: stri
   return { near, goldPx, mean, hue: Math.round(hue), gold: hue >= 25 && hue <= 55 && sat > 0.35, nearU, nearO, elsewhere, repeat, apart: Math.hypot(pk.x - pu.x, pk.y - pu.y) / dpr }
 }, { knownId, unknownId, alsoKnown })
 
-test("a Yes adds 15 to that card's Works % and sends the worker a new profile; a No takes it back; gold and the line follow", async ({ page }) => {
+test("a Yes adds 15 to that card's Works % and the hand gets new win chances; a No takes it back; gold and the line follow", async ({ page }) => {
   test.setTimeout(300_000)
   const j = await seat(page)
   const r0 = await read(page), y0 = by(r0, "y"), due0 = by(r0, "due"), line0 = await line(page, j)
@@ -237,9 +227,8 @@ test("a Yes adds 15 to that card's Works % and sends the worker a new profile; a
   expect(y1.works - y0.works, `${y0.id}: the Yes adds exactly 15 to its painted Works %`).toBe(15)
   for (const c of r1.cards.filter((c: W) => c.hk !== "y" && c.key !== y0.key))
     expect(c.works, `${c.id}: the seat part is already at the cap, so every other card stays where it was`).toBe(r0.cards.find((x: W) => x.id === c.id).works)
-  expect(r1.permanent[y0.key], "the worker's profile carries the move's +0.15").toBe(0.15)
-  expect(r1.sent, "the worker was sent the NEW profile").toBe(r1.profile)
-  expect(r1.sent, "...which is not the one it held before").not.toBe(r0.sent)
+  expect(r1.permanent[y0.key], "the record the win chances are made from carries the move's +0.15").toBe(0.15)
+  expect(r1.numbers, "and the hand's win chances are not the ones from before").not.toBe(r0.numbers)
   // v1.272.0: was "thin gold on the card" (""); v1.280.0: was the filled seal ("known"), now the ring
   expect(y1.seal, "the ring on the card: recalled").toBe("recalled")
   expect((await line(page, j)).known, "the line counts the Yes").toBe(line0.known + 1)
@@ -271,8 +260,8 @@ test("a Yes adds 15 to that card's Works % and sends the worker a new profile; a
   await settled(page)
   const r2 = await read(page), due2 = by(r2, "due")
   expect(due2.works - due0.works, `${DUE}: the No takes exactly 15 off its painted Works %`).toBe(-15)
-  expect(r2.permanent[due0.key] || 0, "...and its permanent bonus off the worker's profile").toBe(0)
-  expect([r2.sent === r2.profile, r2.sent !== rz.sent], "the worker was sent that profile too").toEqual([true, true])
+  expect(r2.permanent[due0.key] || 0, "...and its permanent bonus off the record").toBe(0)
+  expect(r2.numbers, "and the win chances follow that too").not.toBe(rz.numbers)
   // v1.272.0: was "the No takes the gold away"; it was due, so it had no seal, and the No gives it none
   expect(due2.seal, "after the No: no seal").toBeNull()
   expect((await line(page, j)).known, "the line counts it down: two Yeses, one No").toBe(line0.known + 1)
@@ -353,11 +342,11 @@ test("the card's seal and the map's gold: known, then the flashcards learned too
   expect(ratio, `the inside fills the orb when the deck is learned too: ${m1.near} -> ${m2.near} px (x${ratio.toFixed(2)})`).toBeGreaterThan(1.6)
 })
 
-test("a seat known in part, below the cap: every card's Win % prints, and the worker reads the card's own figure", async ({ page }) => {
-  // review STAGE2E/F: the provider compares the card's chance with the worker's by `!==` and one card that differs makes
-  // every card print "—". The first build differed by an ulp on 29 of 6,648 partly known gi seat states; this is one of
-  // them (Back Control Top, 7 of its 17 dealt moves known, no flashcards: app 0.06176470588235294, worker
-  // 0.06176470588235293), red on that build with `live-knowledge-probability-mismatch`. The cases above sit on the cap.
+test("a seat known in part, below the cap: every card's Win % prints, and the record holds the card's own figure", async ({ page }) => {
+  // review STAGE2E/F: a solver once compared the card's chance with its own by `!==`, and one card that differed made every card print
+  // "—"; the first build differed by an ulp on 29 of 6,648 partly known gi seat states, and this is one of them (Back Control Top, 7 of its
+  // 17 dealt moves known, no flashcards: 0.06176470588235294). The win chances are made from the app's own figures now
+  // (hand-odds.src.js), so what is left to hold is that figure and a number on every card. The cases above sit on the cap.
   test.setTimeout(240_000)
   const known = ["Submissions/Rear-Naked-Choke/from-Back-Control", "Submissions/Suloev-Stretch/from-Half-Guard",
     "Transitions/Back-Control-to-Seat-Belt-Control-Back", "Submissions/Rear-Triangle-Choke/from-Back-Control",
@@ -365,12 +354,6 @@ test("a seat known in part, below the cap: every card's Win % prints, and the wo
   const j = journey(page)
   await j.boot("/", { initialState: { v: 2, moves: { [ORD["Positions/Back-Control"] + "/top"]: Object.fromEntries(known.map((id) => [String(ORD[id]), [DAY + 3, 3, DAY - 1, 1]])) } } })
   await j.land("Back Control Top")
-  // the hand's values reach a final status: the claim is that it is a number, never "evaluation-failed" (which a one-
-  // card mismatch turns every card into)
-  await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural, s = a._choiceValues?.snapshot()
-    return s && s.handId === a._choiceHandId && s.status !== "pending" && s.reason !== "preparing" && !a._choiceValueQueued && !a._residencyHold ? s.status : "waiting" }), { timeout: 180_000 }).not.toBe("waiting")
-  const status = await page.evaluate(() => (window as W).__neural._choiceValues.snapshot().status)   // "preparing" is the model still loading
-  expect(status, "the hand's Win % is computed, not refused (live-knowledge-probability-mismatch prints \"—\" on every card)").toMatch(/^(ready|bounded)$/)
   await settled(page)
   const r = await page.evaluate(() => {
     const a = (window as W).__neural, own = a._optionCards.filter((c: W) => !c.opt.threat)
@@ -378,14 +361,14 @@ test("a seat known in part, below the cap: every card's Win % prints, and the wo
       wins: own.map((c: W) => c.card.querySelector("[data-choice-win]")?.textContent || "") }
   })
   expect(r.share > 0 && r.share < 1 && r.m < 0.15, `a part of the seat known, below the cap (share ${r.share}, ${r.m})`).toBe(true)
-  expect(Object.is(r.perm, r.m), `the worker reads the card's own figure: ${r.perm} vs ${r.m}`).toBe(true)
+  expect(Object.is(r.perm, r.m), `the record holds the card's own figure: ${r.perm} vs ${r.m}`).toBe(true)
   expect(r.wins.filter((w: string) => !/^\d+$/.test(w)), `every one of the ${r.n} cards prints its Win %`).toEqual([])
 })
 
 test.describe("touch", () => {
   test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } })
 
-  test("a tap on Yes adds 15 to that card's Works %, sends the new profile, and counts in the line", async ({ page }) => {
+  test("a tap on Yes adds 15 to that card's Works %, the win chances follow, and it counts in the line", async ({ page }) => {
     test.setTimeout(300_000)
     const j = await seat(page)
     const r0 = await read(page), y0 = by(r0, "y")
@@ -399,7 +382,7 @@ test.describe("touch", () => {
     await settled(page)
     const r1 = await read(page), y1 = by(r1, "y")
     expect(y1.works - y0.works, `${y0.id}: +15 on its painted Works %`).toBe(15)
-    expect([r1.permanent[y0.key], r1.sent === r1.profile, r1.sent !== r0.sent], "the worker's new profile carries it").toEqual([0.15, true, true])
+    expect([r1.permanent[y0.key], r1.numbers !== r0.numbers], "the record carries it, and the win chances follow").toEqual([0.15, true])
     // v1.272.0: was "thin gold" (""); v1.280.0: was the filled seal ("known")
     expect(y1.seal, "the ring: recalled").toBe("recalled")
     expect(await page.evaluate(() => !!(window as W).__neural._execution), "a tap on Yes plays nothing").toBe(false)

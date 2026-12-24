@@ -6,6 +6,7 @@ import { createHash } from "node:crypto";
 import { resolve } from "node:path";
 import { buildStudyBundles } from "./study-bundles.mjs";
 import { buildGameWorkerCore } from "./worker-core.mjs";
+import { handOddsWays } from "./hand-odds-ways.mjs";
 
 const digest = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const stable = (v) => v && typeof v === "object"
@@ -133,10 +134,18 @@ export async function buildGameBundles({ root, build }) {
     target: "es2020", format: "iife", outfile: resolve(dist, "game-model.worker.js") });
   await build({ ...common, entryPoints: [resolve(src, "choice-value.src.js")],
     target: "es2020", format: "esm", outfile: resolve(dist, "choice-values.js") });
+  // THE HAND'S WIN CHANCES, asked for beside the graph (hand-odds.src.js): the sum, where the ways out of every finish lead, and the graph
+  // file they were read from; on another graph file the app shows no win chance.
+  const ways = handOddsWays(data), law = /^const NG_HAND_ODDS_KNOWLEDGE = \{([^}]*)\};$/m.exec(readFileSync(resolve(root, "neural/build/build.mjs"), "utf8"));
+  const given = (law?.[1] || "").split(",").map(k => k.trim()), used = new Set([...readFileSync(resolve(src, "hand-odds.src.js"), "utf8").matchAll(/\bK\.(ngKnowledge\w+)/g)].map(m => m[1]));
+  if (!used.size || given.length !== used.size || given.some(k => !used.has(k))) throw new Error("game-bundles: hand-odds uses " + [...used] + ", build.mjs gives " + given);
+  await build({ ...common, stdin: { contents: 'export { ngHandOdds } from "./hand-odds.src.js";\nexport const NG_ODDS_WAYS = ' + JSON.stringify(ways.text)
+    + ', NG_ODDS_GRAPH = "' + provenance.graphHash + '";\n', resolveDir: src, sourcefile: "hand-odds.js" },
+    target: "es2020", format: "esm", outfile: resolve(dist, "hand-odds.js") });
   await build({ ...common, entryPoints: [resolve(src, "gameplan.src.js")],
     target: "es2020", format: "esm", outfile: resolve(dist, "gameplan.js") });
   const study = await buildStudyBundles({ root, build, common, expected, runtimeBuild, joinSources, computation, core });
-  const files = ["game-values.js", "game-model.worker.js", "choice-values.js", "gameplan.js", ...study.files, core.file];
+  const files = ["hand-odds.js", "game-values.js", "game-model.worker.js", "choice-values.js", "gameplan.js", ...study.files, core.file];
   const receipt = { version: 1, sharedCore: { file: core.file, sha256: core.sha256, bytes: core.bytes, sourceKey: core.sourceKey, sourceHashes: core.sourceHashes }, expected, study: study.config, manifestHash: runtimeBuild.manifestHash,
     files: Object.fromEntries(files.map(file => { const bytes = readFileSync(resolve(dist, file));
       return [file, { bytes: bytes.length, sha256: digest(bytes) }]; })) };

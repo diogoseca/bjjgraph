@@ -60,7 +60,6 @@ async function roundTrip(page: Page) {
       return client
     } }
   })
-  await page.route(/\/app\/game-values\.js(?:\?|$)/, route => route.abort("failed"))
 }
 async function press(page: Page, sel: string, what: string, touch: boolean) {
   const j = journey(page)

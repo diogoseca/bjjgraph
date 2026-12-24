@@ -134,7 +134,7 @@ async function seat(page: Page, title: string, role: "top" | "bottom", initialSt
   // a CSS transition) while this harness pumps the game clock, so wait for the fade a player's eye would have seen end;
   // and the badge toast the DSL's tutorial skip raises (White Foundations) is not part of the map: removed.
   await expect.poll(() => page.evaluate(() => +getComputedStyle((window as W).__neural.evCenterRef.current).opacity), { message: "the arrival heading has faded" }).toBeLessThan(0.05)
-  await page.evaluate(() => { document.querySelectorAll("[data-reward]").forEach((e) => e.remove()); (window as W).__neural._handTouched = true })   // the row keeps its order (no re-sort when win chances land)
+  await page.evaluate(() => { document.querySelectorAll("[data-reward]").forEach((e) => e.remove()) })
   await j.advance(34)
   expect(await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos]; return n.t + "/" + a.playerRole }), "seated where asked").toBe(title + "/" + role)
   return j

@@ -137,7 +137,7 @@ async function seat(page: Page, hidden = true) {
   await j.boot("/", { initialState: { v: 2, settings: { hideMoves: hidden }, settingsAt: { hideMoves: 1 }, moves: { [S]: ROWS }, stage, srs } })
   await j.land("Mount Top")
   await expect.poll(() => page.evaluate(() => ((window as W).__neural._optionCards || []).filter((c: W) => !c.opt.threat).length)).toBeGreaterThan(3)
-  // by IDENTITY (§6.3): a hand can re-sort once when its win chances land, and the tag rides the card
+  // by IDENTITY (§6.3): a place is not a card, and the tag rides the card
   const n = await page.evaluate((id) => {
     const a = (window as W).__neural
     let n = 0
@@ -179,7 +179,6 @@ const named = (page: Page, k: string) => page.evaluate((k) => {
 async function pointOn(page: Page, k: string) {
   const at = await page.evaluate((k) => {
     const c = document.querySelector(`[data-ks="${k}"]`) as HTMLElement
-    ;(window as W).__neural._handTouched = true   // the hand keeps its order from here (a peek touches it anyway)
     c.scrollIntoView({ inline: "nearest", block: "nearest" })
     const r = c.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + 22
     const top = document.elementFromPoint(x, y)

@@ -512,7 +512,7 @@ content are inputs to what the bots write, and a change here changes their outpu
 |---|---|---|
 | `ci-validate.yml` | PR, push to dev | schemas, units, ordinals, MC viability, graph ratchet, **this file's budget + refs** |
 | `e2e-full.yml` | PR, push to dev, weekly, manual | five core shards, `e2e:gen` vs its ledger, `@curated` keyed |
-| `e2e-gen.yml` | weekly, manual | `e2e:gen` on **dev**, judged by its ledger |
+| `e2e-gen.yml` | weekly, manual | `e2e:gen` on dev vs its ledger; all win chances |
 | `deploy.yaml` / `deploy-dev.yaml` | push | build, stamp deploy-time values, all gates, Cloudflare Pages, the gate's time; production adds Lighthouse and IndexNow |
 | `share-pictures.yml` | push to dev | draws both deploys' share pictures |
 | `content-improvement-bot.yml` † | Sat 18:00 UTC | improves 2 content files: select by git age → validate → Claude fills TODOs → revalidate (3 tries) → regenerate → PR |

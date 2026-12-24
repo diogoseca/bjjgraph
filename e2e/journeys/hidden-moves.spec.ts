@@ -39,8 +39,8 @@ import { bootVideoCards, CARD } from "../fixtures/video-cards"
  * a pointer sweeping along the row turned nothing up, and the hover test pinned exactly that. His words reverse the
  * rule, so the test now pins the opposite, and says so: "at 120ms ... still face down" became "on the FIRST frame
  * after the pointer enters, face up and asking"; "a sweep counts no peek" (0) became four peeks, one per card the
- * pointer crossed; "...and does not touch the hand" became touched, because every crossed card showed its name and a
- * hand must never re-sort under a name it showed. What a sweep still may not do is pinned beside them: every card
+ * pointer crossed; "...and does not touch the hand" became its opposite, because every crossed card showed its name and a
+ * hand must never re-sort under a name it showed (now: every card in its place; a hand never re-sorts itself). What a sweep still may not do is pinned beside them: every card
  * back down once the pointer has left, no strip left open, no grade, no play. NG_GRADE_ARM_MS's pin (review R3, the
  * two "before it could be seen" tests) is unchanged: it is now the only wait on a hidden card. Mutant (v1.256.7):
  * the reveal deferred again (`setTimeout(() => this._peek(card, true), 250)` in pointerenter) is killed by the hover
@@ -108,8 +108,8 @@ async function seatMount(page: Page, hidden = true) {
   return j
 }
 
-/** Tag your dealt cards by IDENTITY (`data-hm` = their dealt order now): a hand can re-sort once when
- *  its win chances land, so a position read later is another card (§6.3). `[data-hm="1"]` is the
+/** Tag your dealt cards by IDENTITY (`data-hm` = their dealt order now): a place in
+ *  the tray is not a card (§6.3). `[data-hm="1"]` is the
  *  same card for the whole test. */
 const tag = (page: Page) => page.evaluate(() => (window as W).__neural._optionCards.filter((c: W) => !c.opt.threat).forEach((c: W, i: number) => c.card.setAttribute("data-hm", String(i))))
 const hm = (i: number) => `[data-hm="${i}"]`
@@ -138,7 +138,6 @@ const face = (page: Page, sel: string) => page.evaluate((sel) => {
 async function pointOn(page: Page, sel: string) {
   const at = await page.evaluate((sel) => {
     const c = document.querySelector(sel) as HTMLElement
-    ;(window as W).__neural._handTouched = true
     c.scrollIntoView({ inline: "nearest", block: "nearest" })
     const r = c.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + 22
     const top = document.elementFromPoint(x, y)
@@ -151,7 +150,7 @@ async function pointOn(page: Page, sel: string) {
 const appState = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, s = document.querySelector("[data-executing-tech]") as HTMLElement | null
   return {
-    executing: !!a._execution, touched: !!a._handTouched, peeks: a._hmPeeks ? a._hmPeeks.size : 0, moves: a.moves || {},
+    executing: !!a._execution, order: [...document.querySelectorAll('[data-hm]')].map((c) => c.getAttribute('data-hm')).join(), peeks: a._hmPeeks ? a._hmPeeks.size : 0, moves: a.moves || {},
     stand: s ? { label: s.getAttribute("data-executing-tech"), hidden: !!s.querySelector("[data-hide], .ng-choice-back, [data-choice-grade]"),
       title: getComputedStyle(s.querySelector(".ngchoice-title")!).visibility } : null,
   }
@@ -241,7 +240,7 @@ async function firstFrame(page: Page, sel: string, at: { x: number; y: number })
 test("hover: the card turns up the moment the pointer is on it, and a sweep turns each card back down as it leaves (owner, 11 Nov)", async ({ page }) => {
   await seatMount(page)
   const p = await pointOn(page, hm(1))
-  await page.evaluate(() => { (window as W).__neural._handTouched = false })
+  const { order } = await appState(page)
   const boxes = () => page.evaluate(() => ["0", "2", "3"].map((i) => { const r = document.querySelector(`[data-hm="${i}"]`)!.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map((v) => Math.round(v * 10) / 10) }))
   const before = await boxes()
   // the reveal is the pointer arriving: no dwell (it was NG_PEEK_DWELL_MS, 250 ms, until v1.256.7)
@@ -255,7 +254,7 @@ test("hover: the card turns up the moment the pointer is on it, and a sweep turn
   expect([up.yes, up.no], 'Yes only: "Did you get it?" has no No').toEqual([1, 0])
   expect(up.aria, "face up, it is announced by name").toMatch(/^Attack /)
   const s = await appState(page)
-  expect([s.peeks, s.touched], "one peek, and a peek touches the hand (it never re-sorts under a peek)").toEqual([1, true])
+  expect([s.peeks, s.order], "one peek, and no card changes its place under it").toEqual([1, order])
   expect(await boxes(), "no layout shift: the neighbours' boxes are where they were (review T1)").toEqual(before)
   await page.mouse.move(p.x, p.y - 160)
   await expect.poll(async () => (await face(page, hm(1))).title, { message: "leaving turns it back down" }).toBe("hidden")
@@ -267,7 +266,6 @@ test("hover: the card turns up the moment the pointer is on it, and a sweep turn
   await page.mouse.move(pts[0].x, pts[0].y - 160)
   await page.evaluate(() => {
     const a = (window as W).__neural
-    a._handTouched = false
     a.__sweptUp = new Set()
     a.__sweepObs = new MutationObserver((ms) => { for (const m of ms) if ((m.target as HTMLElement).hasAttribute("data-revealed")) a.__sweptUp.add((m.target as HTMLElement).getAttribute("data-hm")) })
     for (let i = 0; i < 4; i++) a.__sweepObs.observe(document.querySelector(`[data-hm="${i}"]`), { attributes: true, attributeFilter: ["data-revealed"] })
@@ -281,7 +279,7 @@ test("hover: the card turns up the moment the pointer is on it, and a sweep turn
   expect(await page.locator("[data-asking]").count(), 'no "Did you get it?" strip is left open behind the sweep').toBe(0)
   const swept = await appState(page)
   expect([await graded(page), swept.executing], "a sweep grades nothing and plays nothing").toEqual([0, false])
-  expect([swept.peeks, swept.touched], "each crossed card was a look: four peeks, and the hand is touched").toEqual([4, true])
+  expect([swept.peeks, swept.order], "each crossed card was a look: four peeks, and every card in its place").toEqual([4, order])
 })
 
 test("@curated Yes files the move as mastered: gold in every row, kept across a reload, and never a play", async ({ page }) => {
@@ -368,7 +366,7 @@ test("the film button has its own animation: the card's hover leaves it still, i
   // a real approved front, served through the real dossier fetch (the fixture video-cards.spec.ts uses)
   await bootVideoCards(page, "approved")
   await page.evaluate(() => (window as W).__neural.set("hideMoves", true))
-  await page.evaluate((c) => { (window as W).__neural._handTouched = true; document.querySelector(c)!.scrollIntoView({ inline: "nearest", block: "nearest" }) }, CARD)
+  await page.evaluate((c) => { document.querySelector(c)!.scrollIntoView({ inline: "nearest", block: "nearest" }) }, CARD)
   const p = await pointOn(page, CARD)
   await page.mouse.move(p.x, p.y)
   await expect.poll(async () => (await face(page, CARD)).watch, { message: "face up, the film button shows" }).toBe("visible")

@@ -465,6 +465,9 @@ const NG_RESIDENCY_MAX_HOLD_MS = 2000;
 // (its module hung) is waited for this long, wall clock: its module took ~0.7 s locally on a cold load, and CI
 // runs ~4x slower.
 const NG_READER_FIRST_LAYOUT_MS = 3000;
+// How long a landing waits for its hand's win chances (`_waitForOdds`), wall clock. A sum takes about 0.3 s on a computer and up to
+// 1.5 s on a phone four times slower, most of it spent while the exchange plays out; a hand that is not ready by then comes without.
+const NG_ODDS_WAIT_MS = 1500;
 // THE PANE'S VIEWS — `setViewMode` validates against this set. Since v1.242.0 (owner A5/E1) they are no
 // longer tabs: "explore" is the drawer's home list, and Last rolls (`history`) opens from its row, the brand leading
 // back ("‹ Last rolls"). THE PATH (`challenges`) LEFT THE DRAWER in v1.287.0 (owner 15 Nov: "it's time to remove the Path
@@ -694,14 +697,7 @@ class Component extends DCLogic {
     if (typeof this._authUnsubscribe === "function") this._authUnsubscribe();
     this._authUnsubscribe = null;
     this._gameValueGraph = null;
-    this._stopGameValueActivation();
-    this._gameValueLoading = null;
-    if (this._gameValueVisible) document.removeEventListener("visibilitychange", this._gameValueVisible);
-    if (this._gameValueRuntime) this._gameValueRuntime.destroy();
-    if (this._choiceValueSource) this.setChoiceValueSource(null);
-    this._gameValueRuntime = null;
-    this.cancelChoiceValues("destroyed");
-    if (this._choiceValues) this._choiceValues.destroy();
+    this._odds = null; this._choiceValueQueued = null;
     this.clearExecution();
     this._stopSystemPreview();
     // Q001: SPA soft-navs never fire pagehide, so without this the 400ms-debounced save is
@@ -1879,6 +1875,7 @@ class Component extends DCLogic {
     // LEGAL3: on /privacy, /terms or /contact the box is the page. It opens here, from the article the server sent, before the graph is fetched.
     { const k = NG_LEGAL_PAGE.exec(location.pathname); if (k) { this._legalHold = true; this.openLegal(k[1], { arrival: true, hash: location.hash }); } }
     let data = null, graphBytes = null;
+    this._loadHandOdds();   // beside the graph, so that the first hand can be dealt sorted
     for (let attempt = 0; attempt < 5 && !data; attempt++) {
       try {
         // no `cache: "no-cache"`: these files are content-stable between deploys and the edge
@@ -10433,8 +10430,7 @@ class Component extends DCLogic {
    * THE BELT DRAWN AND THE SLAB'S PACE, AFTER THE FIRST HAND (v1.401.0, the owner's U264 a: the boot payload trimmed to fit
    * under his 400,000 B line). belt-art.src.js is a deferred module (`app/belt-art.js`), never on the boot path (the first-hand
    * gate bans it by name). It is imported, once, at the first of:
-   *   - the value modules' own start after the first playable hand (`_ensureGameValues`' activation task: the hand painted,
-   *     one frame and a task later, `_gameValuePlayable` asked again), so it rides their schedule and adds none of its own;
+   *   - the first hand the player can play, painted (`_afterFirstHand`: one frame and a task later, `_gameValuePlayable` asked again);
    *   - intent: the drawer opened (its foot wears the belt), Master the game open (the slab's days), the first press or key
    *     anywhere (a visit that never deals a hand: a held board, an article, a roll left before its hand).
    * Until it lands the avatars wear their disc and the slab its count; then `_paintYou` draws the belt from the attributes
@@ -11147,8 +11143,6 @@ class Component extends DCLogic {
     catch (e) { this._beltTest = null; throw e; }
     finally { this._beltStarting = false; }
     if (staged === false) { this._beltTest = was || null; this.hideCenter(); return; }
-    // the authored budget overrides the roll seeder's randomized default
-    this.maxMoves = this._beltTest.maxMoves;
     this._gameValueChanged("capstone-context");
   }
 
@@ -15517,7 +15511,7 @@ class Component extends DCLogic {
    *    shows one on the bare map. Its LIFTERS: a roll beginning (`startRoll`, `rollFromPosition`: `_noticesBack`) and a
    *    reward earned after the close (`queueChallengeReward`). Nothing is lost: the card shows then, whole.
    *  · THE STATE'S WIN %, MOMENTUM, THE DIM AND THE FLASH (ESC2-R2, the reader of PR #508: F2, F10 and its low notes). The
-   *    left roll's Win % (`_publishWinView`, the film's seat row's figure) is blanked as free roam has it (WINBAR3 retired the
+   *    left roll's Win % (`currentWinView`, the film's seat row's figure) is blanked as free roam has it (WINBAR3 retired the
    *    Win/Lose bar that also printed it). The momentum chip ("×2 momentum · +N%") and its pop stayed top right: `_combo` goes to 0 as
    *    the reference page leaves it (`_leaveRollForReference`). NO ODDS MOVE: `momentumMod` reads `_combo` only in a roll,
    *    and both roll starts zero it already (`startRoll`, `rollFromPosition`: momentum is per roll). The slow-motion dim
@@ -15547,7 +15541,7 @@ class Component extends DCLogic {
     this._chain = null;   // already ended by `clearTimers` (`_chainEnd`); only its fade is left, and none is
     this._rewardBare = true;
     this.holdChallengeReward?.();
-    this._publishWinView(null);
+    this._handOdds = null;
     this._combo = 0; this._landPending = false; this._updateComboChip(); this._comboPopEl?.remove(); this._comboPopEl = null;
     this._slowmo = 0; this.flash = null; if (this.fxRef.current) this.fxRef.current.style.opacity = "0";
     if (!this._sessionShown()) this._sessionNodes = null;
@@ -17463,7 +17457,7 @@ class Component extends DCLogic {
     // WINBAR3 (owner, 2026-12-22: "Retire the bar entirely: with your rule it would never show a number anyway. The Win % on each
     // move card stays"): the Win/Lose bar this writer also put away (OFF1, WINBAR1, WINPRAC's `_winbarShown`) and faded (WINFADE's
     // 3 s, `_winAt`) is gone, element and all; the state's own Win % is on the suggested move card and the film's seat row
-    // (`_publishWinView`). Only the key is written here now.
+    // (`currentWinView`). Only the key is written here now.
     // THE MAP SLEEPS (SLEEP1, dev v1.388.0): this writer runs only in a frame, so the key's 3 s are asked through `_within` (THE
     // INVENTORY, `startLoop`): a map asleep before they end wakes at them (`due`) and the key goes on time, then the map sleeps
     // again. No boot measured sleeps inside them today (the opening and the first landing keep it awake past them: "/" sleeps at
@@ -17504,7 +17498,7 @@ class Component extends DCLogic {
   }
   clearOptions() {
     this._choiceMediaObserver?.disconnect(); this._choiceMediaQueue = []; this._closeChoiceWatch(false);
-    this.cancelChoiceValues("hand-ended");
+    this._choiceValueQueued = null;
     this.clearExecution();
     // any commit/teardown consumes a staged exchange (rollFromPosition sets it AFTER this runs)
     this._stagedTech = null;
@@ -17855,18 +17849,17 @@ class Component extends DCLogic {
   choiceOddsColor(pct, threat) {
     return pct >= 60 ? (threat ? "#e8956b" : "#7ee0a8") : pct >= 38 ? "#cbd24e" : (threat ? "#7ee0a8" : "#e8956b");
   }
-  // The integration owner installs a real provider after model/profile initialization:
-  // capture(app, options, handId) -> {request, actions:[{actionId, kind,
-  //   immediateExecutionChance?, explanation?}]} (actions in the supplied option order).
-  // request carries ngMdpContractHash(request); evaluate(request) is the MDP client.
-  // isCurrent(app, request, handId) MUST check the complete live stamp, including changes
-  // not yet repainted. cancel(reason) retires work. There is no fixture/default solver.
+  /**
+   * SOMETHING THE WIN CHANCES ARE MADE OF MAY HAVE CHANGED: the graph, the ruleset, the roll, what you know, which decks are loaded.
+   * The sum looks for itself whether anything really did (hand-odds.src.js `fits`). The three counters are the plan's
+   * (game-study-inputs.src.js): a plan worked out for another context is never shown.
+   */
   _gameValueChanged(reason, kind) {
     if (this.__ngDestroyed) return;
     this._gameValueContextRevision = (this._gameValueContextRevision || 0) + 1;
     this._gameValueRollRevision = (this._gameValueRollRevision || 0) + (kind === "roll" ? 1 : 0);
     this._gameValueResidencyRevision = (this._gameValueResidencyRevision || 0) + (kind === "residency" ? 1 : 0);
-    if (this._gameValueRuntime) this._gameValueRuntime.changed(reason);
+    this._odds?.changed();
     this._gameStudyChanged(reason, kind);
     // an explicit change always reaches the solve at once, even inside a hydration burst (FGHYD1)
     const forced = this._valueRefreshForced; this._valueRefreshForced = true;
@@ -17935,7 +17928,7 @@ class Component extends DCLogic {
     if (!q || q.laid || q.skip || q.pub || q.idx !== this._landIdx || this._readerFailed || q.t0 == null) return false;
     const left = q.t0 + NG_READER_FIRST_LAYOUT_MS - performance.now();
     if (left <= 0) return false;
-    if (!q.armed) { q.armed = true; setTimeout(() => { this._ensureGameValues(); if (!this.__ngDestroyed) this.paintChoiceValues?.(); }, left + 1); }   // once per landing
+    if (!q.armed) { q.armed = true; setTimeout(() => this._afterFirstHand(), left + 1); }   // once per landing
     return true;
   }
   _gameValuePlayable() {
@@ -17955,353 +17948,198 @@ class Component extends DCLogic {
       return r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < window.innerHeight && r.right > 0 && r.left < window.innerWidth;
     });
   }
-  _stopGameValueActivation() {
-    if (this._gameValueActivationFrame != null) cancelAnimationFrame(this._gameValueActivationFrame);
-    if (this._gameValueActivationTask != null) clearTimeout(this._gameValueActivationTask);
-    this._gameValueActivationFrame = null; this._gameValueActivationTask = null;
-  }
-  _ensureGameValues() {
-    if (this.__ngDestroyed || this._choiceValueSource || this._gameValueRuntime || this._gameValueLoading || this._gameValueFailed
-      || this._gameValueActivationFrame != null || this._gameValueActivationTask != null
-      || typeof window === "undefined" || typeof Worker === "undefined" || typeof requestAnimationFrame !== "function") return;
-    if (!this._gameValueVisible) {
-      this._gameValueVisible = () => this._ensureGameValues();
-      this._on(document, "visibilitychange", this._gameValueVisible);
-    }
+  /**
+   * AFTER THE FIRST HAND THE PLAYER CAN PLAY HAS PAINTED, once: what may come late and must not weigh on it. Today the belt's drawing
+   * and the slab's pace (`_ensureBeltArt`, v1.401.0). A hand that is hidden asks again when it shows (`_boardShown`, `_readerHold`).
+   */
+  _afterFirstHand() {
+    if (this.__ngDestroyed || this._firstHandDone || this._firstHandTask || typeof window === "undefined" || typeof requestAnimationFrame !== "function") return;
+    if (!this._firstHandVisible) this._on(document, "visibilitychange", this._firstHandVisible = () => this._afterFirstHand());
     if (!this._gameValuePlayable()) return;
-    if (this._gameValueFirstHandAt == null) this._gameValueFirstHandAt = performance.now();
-    this._gameValueState = "scheduled"; this._gameStudyPriorityChanged();
-    // A real hand paints first. No arbitrary delay or alternate payload threshold:
-    // root measures activation and first returned values separately from that paint.
-    this._gameValueActivationFrame = requestAnimationFrame(() => {
-      this._gameValueActivationFrame = null;
-      this._gameValueActivationTask = setTimeout(() => {
-        this._gameValueActivationTask = null;
-        if (!this._gameValuePlayable()) { if (!this.__ngDestroyed) this._gameValueState = "idle"; return; }
-        this._ensureBeltArt();   // the belt drawn and the slab's pace ride this start (v1.401.0, `_ensureBeltArt`)
-        this._gameValueActivationAt = performance.now();
-        this._gameValueContextRevision = this._gameValueContextRevision || 0;
-        this._gameValueRollRevision = this._gameValueRollRevision || 0;
-        this._gameValueResidencyRevision = this._gameValueResidencyRevision || 0;
-        const version = typeof NG_APP_VERSION === "undefined" ? "dev" : NG_APP_VERSION;
-        const attempt = this._gameValueImportAttempt || 0;
-        const sourceEpoch = this._choiceValueSourceEpoch || 0;
-        const base = new URL(this._dataBase() || "./", document.baseURI);
-        if (!base.pathname.endsWith("/")) base.pathname += "/";
-        const url = file => { const u = new URL(file, base); u.searchParams.set("v", version); u.searchParams.set("attempt", String(attempt)); return u.href; };
-        this._gameValueState = "loading"; this._gameStudyPriorityChanged();
-        this.setChoiceValueRuntime(null, "loading");
-        const load = Promise.all([import(url("app/game-values.js")), import(url("app/choice-values.js"))]).then(([model, choice]) => {
-          if (this.__ngDestroyed || this._gameValueLoading !== load || (this._choiceValueSourceEpoch || 0) !== sourceEpoch || this._choiceValueSource) return;
-          if (typeof model.ngGameValueInstallRuntime !== "function" || typeof NG_GAME_VALUE_KNOWLEDGE === "undefined") throw new Error("game-value runtime unavailable");
-          this._gameValueRuntime = model.ngGameValueInstallRuntime(this, { model, choice,
-            knowledge: NG_GAME_VALUE_KNOWLEDGE, version, attempt, dataBase: base.href,
-            documentURL: document.baseURI, createWorker: workerURL => new Worker(workerURL) });
-        }).catch(error => {
-          if (this.__ngDestroyed || this._gameValueLoading !== load) return;
-          this._gameValueFailed = true; this._gameValueState = "error";
-          this._gameValueReason = error.message; this._gameValueRetryable = true;
-          this.setChoiceValueRuntime(null, "error");
-        }).finally(() => { if (this._gameValueLoading === load) this._gameValueLoading = null; this._gameStudyPriorityChanged(); });
-        this._gameValueLoading = load;
-      }, 0);
+    this._firstHandTask = true;
+    requestAnimationFrame(() => setTimeout(() => {
+      this._firstHandTask = false;
+      if (!this._gameValuePlayable()) return;
+      this._firstHandDone = true; this._ensureBeltArt();
+    }, 0));
+  }
+  /**
+   * THE HAND COMES SORTED, WITH ITS WIN CHANCES ON IT. They are worked out on the page before the hand is dealt
+   * (hand-odds.src.js, `app/hand-odds.js`: asked for together with the graph, before the first landing), so a card never has to
+   * change its place under the player's finger. Until this version a solver worked them out behind a hand already on the table, about
+   * two seconds later, and the hand then sorted itself: nine first hands in ten jumped.
+   * `this._odds`: the sum, from the moment its file is in. `_oddsLate`: the file is not coming (Retry asks again).
+   */
+  _loadHandOdds() {
+    const url = this._appAsset("hand-odds.js"), again = this._oddsAsked = (this._oddsAsked || 0) + 1;
+    this._odds = null; this._oddsLate = false;
+    const load = this._oddsLoad = import(again > 1 ? url + (url.includes("?") ? "&" : "?") + "retry=" + again : url).then((m) => {
+      if (this.__ngDestroyed || this._oddsLoad !== load) return;
+      this._odds = m.ngHandOdds(this, NG_HAND_ODDS_KNOWLEDGE, m.NG_ODDS_WAYS, m.NG_ODDS_GRAPH, () => this._oddsRest());
+      this._odds.changed();
+    }).catch((error) => {
+      if (this.__ngDestroyed || this._oddsLoad !== load) return;
+      this._oddsLate = true; console.warn("[neural] win chances did not load", error); this.fx("hand_odds_missing", {});
+      this._oddsRest();
     });
   }
-  _retryGameValues() {
-    if (!this._gameValuePlayable()) return false;
-    this._stopGameValueActivation();
-    this._gameValueImportAttempt = (this._gameValueImportAttempt || 0) + 1;
-    if (this._gameValueRuntime) this._gameValueRuntime.destroy();
-    this._gameValueRuntime = null; this._gameValueLoading = null; this._gameValueFailed = false;
-    this._gameValueRetryable = false; this._gameValueState = "idle";
-    this.setChoiceValueRuntime(null, "loading");
-    this._ensureGameValues();
+  /** The sum has come to rest (or there will be none): the landing that waits for it goes on, and a hand on the table takes its new numbers. */
+  _oddsRest() {
+    this._oddsLanding?.(); this.refreshChoiceValues(); this._gameStudyPriorityChanged();
+  }
+  /**
+   * A LANDING WAITS FOR ITS HAND'S NUMBERS, and is told so by nobody: most have them ready, because the sum runs while the
+   * exchange plays out. True while it waits; `go` lands it then. Never longer than NG_ODDS_WAIT_MS: then the hand comes in its dealt
+   * order, with a dash for each win chance, and KEEPS that order (numbers that come after all are written on the cards where they lie).
+   * The wait is `waitForSubmissionChoices`' kind, with its token and its lifters: a new journey, a new hand and the end of the app
+   * end it. `later`: 1 when this landing's own arrival is still to be counted (`decaySharp`).
+   */
+  _waitForOdds(later, go) {
+    // a pumped clock (tests) has no time to wait in: the same sum, in one go
+    const ready = () => this._oddsLate || !!this._odds && (this._odds.ready(later) || this.isTest() && this._odds.finish(later));
+    if (this._studyRoll || this._oddsGo || !this._oddsLoad || ready()) return false;
+    const staged = this._stagedTech; this.clearOptions(); this._stagedTech = staged;   // a wait is not a teardown (`waitForSubmissionChoices`)
+    this._optPick = null; this._optList = null; this._decision = null;
+    const token = this._waitingSubmission = {}, journey = this._journeyId, own = this._ownSeat() && this._camOpen;
+    const land = () => {
+      clearTimeout(bound); if (this._oddsLanding === ask) this._oddsLanding = null;
+      if (this._waitingSubmission !== token || this._journeyId !== journey || this.__ngDestroyed) return;
+      this._waitingSubmission = null; this._oddsGo = true; if (own) own.mine = true;   // a page's own seat is not over while it waits
+      try { go(); } finally { this._oddsGo = false; if (own) own.mine = false; }
+    };
+    const ask = this._oddsLanding = () => { if (this._waitingSubmission !== token || ready()) land(); else this._odds?.want(later); };
+    const bound = setTimeout(() => { this.fx("hand_odds_late", {}); land(); }, NG_ODDS_WAIT_MS);
+    this._odds?.want(later); this._gameStudyPriorityChanged();   // the plan's own sums stand back
     return true;
   }
-  setChoiceValueSource(source) {
-    const prior = this._choiceValueSource, next = source || null;
-    if (prior === next) { this.refreshChoiceValues(); return; }
-    this._choiceValueSourceEpoch = (this._choiceValueSourceEpoch || 0) + 1;
-    this.cancelChoiceValues("provider-changed");
-    this._choiceValueSource = next;
-    if (this._gameValueRuntime?.provider === prior) this._gameValueRuntime = null;
-    if (prior && prior !== next && typeof prior.destroy === "function") prior.destroy();
-    // An explicitly installed source owns this surface. A pending lazy import
-    // cannot replace it, and retiring an old owner cannot clear the new source.
-    if (!next || this._gameValueInstalling !== next) {
-      this._stopGameValueActivation(); this._gameValueLoading = null;
-      this._gameValueState = "idle"; this._gameValueRetryable = false;
-    }
-    this.refreshChoiceValues();
-  }
-  choiceValueRuntime() {
-    if (this._choiceValueRuntime !== undefined) return this._choiceValueRuntime;
-    return typeof NG_CHOICE_VALUE_RUNTIME === "undefined" ? null : NG_CHOICE_VALUE_RUNTIME;
-  }
-  setChoiceValueRuntime(runtime, state = "unavailable") {
-    if (this.__ngDestroyed) return false;
-    const valid = runtime && ["ngChoiceValueController", "ngChoiceValueView", "ngChoiceValueOrder"].every(k => typeof runtime[k] === "function");
-    this.cancelChoiceValues("runtime-changed");
-    if (this._choiceValues) this._choiceValues.destroy();
-    this._choiceValues = null;
-    this._choiceValueRuntime = valid ? runtime : null;
-    this._choiceRuntimeState = valid ? "ready" : runtime ? "error" : state;
-    this.refreshChoiceValues();
-    return !!valid;
-  }
-  cancelChoiceValues(reason) {
-    this._choiceValueQueued = null;
-    if (this._choiceValues) this._choiceValues.cancel(reason);
-    this._choiceValueToken = null;
-    this._choiceValueBindings = null;
-    this._gameStudyPriorityChanged();
-  }
-  choiceValueRecord(opt) {
-    const binding = (this._choiceValueBindings || []).find(b => b.opt === opt);
-    const snapshot = this._choiceValues && this._choiceValues.snapshot();
-    const record = binding && snapshot?.handId === this._choiceHandId && snapshot.actions.find(r => r.actionId === binding.actionId);
-    if (record) return record;
-    const kind = opt.action === "escape" ? "escape" : opt.action === "finish" ? "finish" : opt.node.ty === "submissions" ? "entry" : "transition";
-    // Entry is deterministic in the live game. Other immediate rates use its existing
-    // arithmetic even before the optional future-value module has loaded. An entry's card prints
-    // its FOLLOW-UP finish, which only the solve knows (`ngChoiceValueImmediate`): "Works —" here.
-    return { status: "unavailable", reason: snapshot?.reason || "not-wired", immediateExecutionChance: kind === "entry" ? 1 : this.choiceChance(opt), kind };
-  }
-  // The card's small line before the lazily loaded choice-value module is here: the SAME words as
-  // its `ngChoiceValueImmediate`, which owns them once loaded. Two copies in two bundles, so
-  // tests/choice_value.test.mjs pins them equal for every kind ("Works —" for an entry, never 100%).
-  choiceImmediateFallback(kind, p) {
-    const entry = kind === "entry" || kind === "enter";
-    const label = entry ? "Works" : ({ finish: "Finish", escape: "Escape", transition: "Move" })[kind] || "Move";
-    const immediate = entry || typeof p !== "number" || !Number.isFinite(p) || p < 0 || p > 1 ? "—" : p > 0 && p < .005 ? "<1%" : p < 1 && p >= .995 ? ">99%" : Math.round(p * 100) + "%";
-    return { immediateLabel: label, immediate, immediateKind: entry ? "entry" : kind || "transition",
-      immediateText: entry ? "Works " + immediate : label + " chance " + immediate,
-      immediateLine: entry ? "Works " + immediate + ": the finish's chance once you are in. Stepping in is certain, with no roll."
-        : label + " chance now: " + immediate };
-  }
+  /** What kind of card it is: a way out of a finish, the finish itself, a step into one, or a move. */
+  choiceKind(opt) { return opt.action === "escape" || opt.action === "finish" ? opt.action : opt.node.ty === "submissions" ? "entry" : "transition"; }
+  /** Whole percentages with honest ends: a small chance is not none, and a rounded 100 is no promise. The cards' one formatter. */
+  choicePercent(p) { return typeof p !== "number" || !(p >= 0 && p <= 1) ? "—" : p > 0 && p < .005 ? "<1%" : p < 1 && p >= .995 ? ">99%" : Math.round(p * 100) + "%"; }
+  /** The numbers of the hand on the table (hand-odds.src.js `hand`), or null. */
+  _handNumbers() { return this._handOdds?.id === this._choiceHandId ? this._handOdds : null; }
+  /** Why there are none: "file" (not loaded), "broken" or "graph" (hand-odds.src.js `lost`); "" while they are being worked out. */
+  _oddsLost() { return this._oddsLate || !this._oddsLoad ? "file" : this._odds ? this._odds.lost() : ""; }
+  /** What a card says of its win chance and of its own chance. While a new sum runs the last numbers stay, marked as updating (WINLAT1). */
   choiceValueView(opt) {
-    const runtime = this.choiceValueRuntime(), record = this.choiceValueRecord(opt);
-    // OFF1: a study's card is its move's own odds and nothing else (no "Preparing…", no "unavailable": nothing is missing).
-    // An ENTRY's "Works" is the finish's chance once you are in, which on Normal only the solve gives (so "Works —" before it);
-    // a study asks no solve, so the card prints the submission's own chance as priced from where you stand. Once you are in,
-    // the submission's own position and deck can move its Finish card a few points (the reader of #470 measured 24 of 260
-    // no-gi entries with no prep differing, e.g. Triangle Choke from De La Riva 44 here, 52 once in).
-    if (this._studyRoll) {
-      const entry = record.kind === "entry", sub = entry ? this.submissionNode(opt.node) || opt.node : null;
-      const f = this.choiceImmediateFallback(entry ? "finish" : record.kind, entry ? this.moveChance(sub) : record.immediateExecutionChance);
-      if (entry) Object.assign(f, { immediateLabel: "Works", immediateKind: "entry", immediateText: "Works " + f.immediate,
-        immediateLine: "Works " + f.immediate + ": the finish's chance once you are in." });
-      return { label: "Win chance", value: "—", status: "study", state: "No opponent", detail: "", recommended: false, ...f };
-    }
-    // waiting for the reader's first layout (`_readerAwaited`) is preparing too, never "unavailable" (re-review m-c)
-    const preparing = ["scheduled", "loading", "preparing"].includes(this._gameValueState) || this._readerAwaited();
-    if (runtime && !preparing) return runtime.ngChoiceValueView(record, this._choiceValues && this._choiceValues.snapshot(), this._choiceValueBindings, () => this.flowCounts());
-    const p = record.immediateExecutionChance, loading = preparing || this._choiceRuntimeState === "loading", error = this._choiceRuntimeState === "error";
-    return { label: "Win chance", value: "—", status: loading ? "pending" : error ? "error" : "unavailable",
-      state: loading ? "Preparing…" : error ? "Could not calculate" : "Unavailable", recommended: false,
-      detail: loading ? "Preparing win chances. You can choose a move now." : "Win chance is unavailable for this roll. You can still choose this move.",
-      ...this.choiceImmediateFallback(record.kind, p) };
+    const kind = this.choiceKind(opt), entry = kind === "entry", numbers = this._handNumbers(), n = numbers?.cards.get(opt), study = this._studyRoll, stale = !!n && this._odds.busy();
+    // A STEP INTO A FINISH is certain, so it prints how often the finish works that follows, never its own 100%, which read as "this
+    // always works"; without that number it prints "Works —".
+    // OFF1: a study's card is its move's own odds and nothing else (no "unavailable": nothing is missing). Its step into a finish prints the
+    // finish's own chance as priced from where you stand. Once you are in, the submission's own position and deck can move its Finish card
+    // a few points (the reader of #470 measured 24 of 260 no-gi entries with no prep differing, e.g. Triangle Choke from De La Riva 44 here,
+    // 52 once in).
+    const immediate = this.choicePercent(!entry ? this.choiceChance(opt) : study ? this.moveChance(this.submissionNode(opt.node) || opt.node) : n?.works);
+    const label = { entry: "Works", finish: "Finish", escape: "Escape", transition: "Move" }[kind];
+    const [status, state, tooltip] = study ? ["study", "No opponent"] : stale ? ["pending", "updating"] : n ? ["ready", "This roll", n.tooltip]
+      : this._oddsLost() ? ["unavailable", "Unavailable", "Win chance is unavailable for this roll. You can still choose this move."]
+      : ["pending", "Calculating…", "Calculating for this roll and your current practice. You can choose a move now."];
+    return { label: "Win chance", value: study || !n ? "—" : n.value, status, state, stale, tooltip: tooltip || "Win chance: " + state + ".", recommended: !study && !!n?.suggested && !stale,
+      immediateLabel: label, immediate, immediateKind: kind, immediateText: label + (entry ? " " : " chance ") + immediate, immediateStale: stale && entry };
   }
-  // THE CARD AS SHOWN (WINLAT1): its view, or, while the SAME hand re-solves, its last ready view,
-  // dimmed and named as updating (ngChoiceValueUpdating in choice-value.src.js says why). The pairing
-  // is by card object within one hand id, so a new deal starts from "—"; a failure (any status but
-  // pending) forgets the old number rather than show it beside "unavailable". Sorting, the legend and
-  // the suggestion still read `choiceValueView`, the CURRENT view.
-  _choiceShownMemo() {
-    if (!this._choiceLastShown || this._choiceLastShown.hand !== this._choiceHandId)
-      this._choiceLastShown = { hand: this._choiceHandId, own: new Map(), threat: new Map() };
-    return this._choiceLastShown;
-  }
-  choiceValueShown(opt) {
-    const view = this.choiceValueView(opt), runtime = this.choiceValueRuntime(), last = this._choiceShownMemo();
-    if (["ready", "bounded"].includes(view.status) && view.value !== "—") { last.own.set(opt, view); return view; }
-    if (view.status !== "pending") { last.own.delete(opt); return view; }
-    return runtime && runtime.ngChoiceValueUpdating ? runtime.ngChoiceValueUpdating(view, last.own.get(opt)) : view;
-  }
+  /**
+   * THE HAND ON THE TABLE TAKES ITS NUMBERS AGAIN: an answer, a deck that came in, the momentum. The numbers change, the cards keep
+   * their places; the slot then offers "Sort by win chance" if that is no longer the order they lie in.
+   */
   refreshChoiceValues() {
     if (this.__ngDestroyed || this._execution || !(this._optionCards || []).some(c => !c.opt.threat)) return;
-    // INSIDE A HYDRATION BURST (FGHYD1) a re-render's refresh would re-describe the residency that
-    // keeps changing and mint a new request per call: hold it for the burst's trailing restart.
+    // INSIDE A HYDRATION BURST (FGHYD1) the decks that are loaded keep changing: hold this for the burst's trailing restart.
     // Explicit changes come through `_gameValueChanged` and are never held.
     if (this._residencyHold && !this._valueRefreshForced) { this._residencyHold.dirty = true; return; }
-    // Grade transactions call several odds refreshers. One microtask reads the completed
-    // transaction and issues one solve, never a half-updated prep/sharpness snapshot.
+    // Grade transactions call several odds refreshers. One microtask reads the completed transaction, never a half-updated record.
     if (this._choiceValueQueued) return;
-    const queued = {}; this._choiceValueQueued = queued;
-    this._gameStudyPriorityChanged();
+    const queued = this._choiceValueQueued = {};
     queueMicrotask(() => {
-      if (this._choiceValueQueued !== queued || this.__ngDestroyed || this._execution) return;
+      if (this._choiceValueQueued !== queued) return;
       this._choiceValueQueued = null;
-      const dealt = this._choiceDealt, at = c => (dealt && dealt.has(c.opt) ? dealt.get(c.opt) : Infinity);
-      const cards = (this._optionCards || []).filter(c => !c.opt.threat).sort((x, y) => at(x) - at(y));
-      if (!cards.length) return;
-      // OFF1: A STUDY HAS NO WIN %, so it asks for no solve: Win % is the chance of beating an opponent, and there is none.
-      // (The value module may still load through its other callers, the reader's first layout and the board's opening; it
-      // computes nothing for a study, because this is the one requester.) The cards' own move % still follows a grade, painted from `choiceValueView`'s study view.
-      if (this._studyRoll) { this.paintChoiceValues(); return; }
-      this._ensureGameValues();
-      const runtime = this.choiceValueRuntime();
-      if (!runtime) { this.paintChoiceValues(); return; }
-      const source = this._choiceValueSource, handId = this._choiceHandId;
-      if (!this._choiceValues) this._choiceValues = runtime.ngChoiceValueController({
-        publish: () => this.paintChoiceValues(),
-        cancel: (reason) => this._choiceValueSource?.cancel?.(reason),
-        isCurrent: (request, hand) => !this.__ngDestroyed && !this._execution && hand === this._choiceHandId
-          && !!this._choiceValueSource?.isCurrent?.(this, request, hand),
-      });
-      if (!source?.capture || !source.evaluate || !source.isCurrent) {
-        this._choiceValues.unavailable(handId, "not-wired");
-        return;
-      }
-      let capture;
-      try { capture = source.capture(this, cards.map(c => c.opt), handId); }
-      catch (e) { this._choiceValues.unavailable(handId, ["root-metadata-pending", "live-graph-pending"].includes(e.code) ? "preparing" : "evaluation-failed"); return; }
-      if (!capture?.request || !Array.isArray(capture.actions) || capture.actions.length !== cards.length
-        || capture.actions.some((r, i) => r.actionId !== capture.request.requestedActionIds?.[i])) {
-        this._choiceValues.unavailable(handId, "requires-context"); return;
-      }
-      this._choiceValueBindings = cards.map((c, i) => ({ opt: c.opt, actionId: capture.actions[i].actionId }));
-      const immediate = Object.fromEntries(capture.actions.map(r => [r.actionId, r]));
-      const previous = this._choiceValueToken;
-      const token = this._choiceValues.begin(capture.request, { handId, immediate });
-      this._choiceValueToken = token;
-      this._gameStudyPriorityChanged();
-      if (!token || token === previous) return;
-      Promise.resolve().then(() => {
-        if (this._choiceValueToken !== token || source !== this._choiceValueSource) return null;
-        return source.evaluate(token.request);
-      }).then(response => {
-        if (response && this._choiceValueToken === token && this._choiceValues && source === this._choiceValueSource) {
-          this._choiceValues.accept(token, response);
-          // A late deck/context change may occur before its host notification. Do not
-          // paint the stale result or leave the current hand waiting on a retired solve.
-          if (this._choiceValueToken === token && this._choiceHandId === token.handId && !source.isCurrent(this, token.request, token.handId)) this.refreshChoiceValues();
-        }
-      }).catch(() => { if (this._choiceValueToken === token && source === this._choiceValueSource) this._choiceValues?.fail(token); }).finally(() => this._gameStudyPriorityChanged());
+      if (this.__ngDestroyed || this._execution || !this._choiceDealt) return;
+      this._readHand(); this.paintChoiceValues(); this._afterFirstHand();
     });
+  }
+  /** Reads the dealt hand's numbers, in its dealt order. With none to be had the last ones stay only while new ones are on their way. */
+  _readHand() {
+    const odds = this._studyRoll ? null : this._odds, now = odds?.hand([...this._choiceDealt.keys()], this._threatsDealt);
+    if (now) this._handOdds = { id: this._choiceHandId, ...now };
+    else { odds?.want(0); if (!odds?.busy()) this._handOdds = null; }
+    return now;
   }
   paintChoiceValues() {
     this._gameStudyPriorityChanged();
     if (this.__ngDestroyed || this._execution) return;
-    const snapshot = this._choiceValues && this._choiceValues.snapshot();
-    let updating = false;
     for (const oc of (this._optionCards || [])) {
-      if (oc.opt.threat) { this._paintThreatValue(oc, snapshot); continue; }
-      const view = this.choiceValueShown(oc.opt), value = oc.card.querySelector("[data-choice-value]");
-      const previousImmediate = oc.card.querySelector(".ngodds")?.textContent;
-      if (view.stale) updating = true;
+      if (oc.opt.threat) { this._paintThreatValue(oc); continue; }
+      const view = this.choiceValueView(oc.opt), value = oc.card.querySelector("[data-choice-value]"), text = this.choiceNumber(view.immediate);
+      const was = oc.card.querySelector(".ngodds")?.textContent;
       if (value) {
         value.innerHTML = this.choiceStatsHTML(view);
         value.dataset.status = view.status;
-        value.title = view.tooltip || (view.state + ". " + view.detail);
+        value.title = view.tooltip;
+        if (was !== text) this._cardHit(oc, value.querySelector(".ngodds"), was, text, view.immediateLabel === "Finish" ? "Submit" : view.immediateLabel);
       }
-      const chance = oc.card.querySelector(".ngodds"), label = oc.card.querySelector("[data-immediate-label]");
-      if (chance) {
-        const was = previousImmediate;
-        chance.textContent = this.choiceNumber(view.immediate);
-        chance.toggleAttribute("data-choice-stale", !!view.immediateStale);
-        if (view.immediateStale) chance.setAttribute("aria-label", view.immediateLabel + " chance " + view.immediate + ", updating"); else chance.removeAttribute("aria-label");
-        if (was !== this.choiceNumber(view.immediate)) this._cardHit(oc, chance, was, this.choiceNumber(view.immediate), view.immediateLabel === "Finish" ? "Submit" : view.immediateLabel);
-      }
-      if (label) label.textContent = view.immediateLabel === "Finish" ? "Submit" : view.immediateLabel;
       const execute = oc.card.querySelector("[data-choice-execute]");
-      if (execute) oc.card.querySelectorAll("[data-choice-execute]").forEach(button => { button._ngFull = this.choiceLabel(oc.opt) + ". " + (view.recommended ? (view.recommendationLabel || "Recommended") + ". " : "") + (this._studyRoll ? "" : "Win chance " + view.value + ", " + view.state + ". ") + (view.immediateText || view.immediateLabel + " chance " + view.immediate) + "."; this._cardAria(oc.card); });
+      if (execute) {
+        execute._ngFull = this.choiceLabel(oc.opt) + ". " + (view.recommended ? "Suggested. " : "") + (this._studyRoll ? "" : "Win chance " + view.value + ", " + view.state + ". ") + view.immediateText + ".";
+        this._cardAria(oc.card);
+      }
       const best = oc.card.querySelector("[data-choice-recommended]");
-      if (best) best.textContent = view.recommended ? (view.recommendationLabel || "Recommended") : "";
+      if (best) best.textContent = view.recommended ? "Suggested" : "";
     }
     const title = this.optionsRef.current?.querySelector('[data-choice-group="you"] > div');
-    if (title) this._paintValueSlot(title, snapshot, updating);
-    const complete = ["ready", "bounded"].includes(snapshot?.status) && (this._optionCards || []).some(c => !c.opt.threat)
-      && (this._optionCards || []).every(c => c.opt.threat || ["ready", "bounded"].includes(this.choiceValueView(c.opt).status));
-    this._publishWinView(complete ? snapshot : null);
+    if (title) this._paintValueSlot(title);
     this._paintCurrentFilmWin();
-    if (complete && !this._handTouched && this._autoSortedHand !== this._choiceHandId) {
-      this._autoSortedHand = this._choiceHandId;
-      this.sortChoiceValues(true);
-    }
-    const threatsDone = snapshot && snapshot.handId === this._choiceHandId && !this._handEscape && Array.isArray(snapshot.threats)
-      && snapshot.threats.length > 1 && snapshot.threats.every(t => ["ready", "bounded"].includes(t.status));
-    if (threatsDone && !this._handTouched && this._autoSortedThreats !== this._choiceHandId) {
-      this._autoSortedThreats = this._choiceHandId;
-      this.sortThreatValues();
-    }
   }
-  // V(s), THE STATE'S OWN WIN % (owner, 2026-09-29: the win chance is one number, full-game P(win)): the current decision's own win
-  // chance, the root of the same solve the cards come from, and nothing else: never the position's dominance, never a stale value
-  // dressed as current. INVARIANT: under max-win the best card's Win chance IS this number (root = backup of the selected action);
-  // it holds only when every own card has a value, which is why `complete` gates the call. Published once here as a view
-  // (`_winView`), which `currentWinView` hands to its one consumer, the film's seat row (`_paintCurrentFilmWin`). WAS
-  // `_paintWinThermometer`, which also moved the Win/Lose bar's marker, glow and label; WINBAR3 (owner, 2026-12-22) retired the bar,
-  // and this keeps exactly the view the seat row read: the same snapshot, gate, formatter and blank moments.
-  _publishWinView(snapshot) {
-    const root = snapshot && snapshot.root, runtime = this.choiceValueRuntime();
-    if (!root || !runtime || !root.outcomes || typeof root.outcomes.win !== "number") { this._winView = null; return; }
-    // Formatted by the SAME rule as a card (certified: its outcome enclosure), so the best card and
-    // this number can never print differently at a display-bin edge.
-    const certified = snapshot.quality && snapshot.quality.numericalStatus === "certified";
-    const win = root.outcomes.win, text = runtime.ngChoiceValuePercent(win, certified && root.outcomeBounds ? root.outcomeBounds.win : root.winBounds);
-    this._winView = { text, handId: snapshot.handId };
-  }
-  // The state's own Win %, V(s): `_publishWinView` is the one place it is worked out, and this only hands its view on (§6.5). The
-  // film's seat row has asked for it since v1.231.0, and nothing defined it, so the row printed "—" on every film until v1.253.0
-  // (owner, 2026-11-09: "where's my Win% off of this state i'm in?").
-  currentWinView() { return this._winView || { text: "—", handId: this._choiceHandId }; }
+  // V(s), THE STATE'S OWN WIN % (owner, 2026-09-29: the win chance is one number, full-game P(win)): the win chance of the best card on
+  // the table, from the same sum, and nothing else: never the position's dominance, never a stale value dressed as current. Its one
+  // consumer is the film's seat row (`_paintCurrentFilmWin`; owner, 2026-11-09: "where's my Win% off of this state i'm in?"). The
+  // Win/Lose bar that showed it too is retired (WINBAR3, owner, 2026-12-22).
+  currentWinView() { const n = this._handNumbers(); return { text: n && !this._odds.busy() ? n.best.value : "—", handId: this._choiceHandId }; }
   // THE ONE STATUS SLOT (v1.258.0, the owner's note on U130: "'calculating win chances' shouldn't come into conflict
   // with 'sort by win chances' ... it should only show as a replacement for 'calculating win chances' and should say
   // 'sorted by win chances'"; hidetoggle round 2, s2). Beside "Your moves" and its switch there is ONE line in the
   // status's quiet type, and at most one press after it, in the same type with a dotted underline:
-  //   "Preparing…" / "Calculating…" / "Updating win chances…"   while a value is being worked out (as before)
-  //   "Sorted by win chance"                                     the hand stands in its win-chance ranking
-  //   "Sort by win chance" (a press)                             it does not: a hand touched before its values landed
-  //                                                              never re-sorts itself (§5), so this is the way back
-  //   "Win chance unavailable · Retry" (Retry a press)           a failed load
-  //   nothing                                                    values in, but the hand has no ranking to report
-  // The bold "Sort by win chance" and "Retry win chances" buttons are gone. "Sorted" is asked of
-  // ngChoiceValueOrder's `ranked` form (null for a hand with no ranking), never read off "the order came back
-  // unchanged": an unrankable hand returns its dealt order there, and the line would claim a sort that never happened. The status span stays the live region, so a hand
-  // sorting itself is announced; the press is its own button ("Sort by win chance", "Retry win chances").
-  _paintValueSlot(title, snapshot, updating) {
+  //   "Sorted by win chance"                                     the hand lies in its win-chance ranking, as it is dealt
+  //   "Sort by win chance" (a press)                             it does not: an answer has changed the numbers, or they came after the hand.
+  //                                                              A hand on the table never sorts itself, so this is the way
+  //   "Calculating…" / "Updating win chances…"                   while a sum runs under a hand that is on the table
+  //   "Win chance unavailable · Retry" (Retry a press)           the file did not load, or the sum broke
+  // The status span is the live region; the press is its own button ("Sort by win chance", "Retry win chances").
+  _paintValueSlot(title) {
     const status = title.querySelector("[data-choice-value-status]"), press = title.querySelector("[data-choice-value-press]");
     if (!status || !press) return;
-    if (this._studyRoll) { status.textContent = ""; press.innerHTML = ""; press.style.display = "none"; press.removeAttribute("data-act"); return; }   // OFF1: no Win %
-    const said = snapshot?.status === "pending" ? (updating ? "Updating win chances…" : "Calculating win chances…") : (["scheduled", "loading", "preparing"].includes(this._gameValueState) || this._choiceRuntimeState === "loading" || this._readerAwaited()) ? "Preparing win chances…" : ["ready", "bounded"].includes(snapshot?.status) ? "" : "Win chance unavailable";
-    const retryable = !/^live-graph-/.test(this._gameValueReason || "") && !["scheduled", "loading", "preparing"].includes(this._gameValueState) && (this._gameValueRetryable || (this._gameValueRuntime && ["unavailable", "error"].includes(snapshot?.status)));
-    const ids = (this._optionCards || []).filter(c => !c.opt.threat).map(c => (this._choiceValueBindings || []).find(b => b.opt === c.opt)?.actionId);
-    const ranked = said ? null : this.choiceValueRuntime()?.ngChoiceValueOrder(ids, snapshot, true) || null;
-    let text = said, act = null, word = "";
-    if (said === "Win chance unavailable" && retryable) { act = "retry"; word = "Retry"; }
-    else if (ranked) { if (ranked.every((id, i) => id === ids[i])) text = "Sorted by win chance"; else { act = "sort"; word = "Sort by win chance"; } }
+    const n = this._handNumbers(), lost = this._oddsLost(), own = (this._optionCards || []).filter(c => !c.opt.threat);
+    let text = "", act = null, word = "";
+    if (this._studyRoll) { /* OFF1: no Win % */ }
+    else if (!n && lost) { text = "Win chance unavailable"; if (lost !== "graph") { act = "retry"; word = "Retry"; } }
+    else if (!n || this._odds.busy()) text = n ? "Updating win chances…" : "Calculating win chances…";
+    else if (n.order.every((o, i) => own[i]?.opt === o)) text = "Sorted by win chance";
+    else { act = "sort"; word = "Sort by win chance"; }
     if (status.textContent !== text) status.textContent = text;
     press.innerHTML = word ? (text ? '<span aria-hidden="true">\u00a0·\u00a0</span>' : "") + '<span class="ng-value-press-word">' + word + "</span>" : "";
     press.style.display = word ? "" : "none";
     if (act) press.setAttribute("data-act", act); else press.removeAttribute("data-act");
     if (act === "retry") press.setAttribute("aria-label", "Retry win chances"); else press.removeAttribute("aria-label");
   }
-  sortChoiceValues(auto = false) {
-    // An explicit player action is a safe reorder boundary, and so is the ONE automatic sort when
-    // values arrive on an untouched hand (paintChoiceValues). Keep the exact opt objects/pick
-    // closures and update digits together with DOM. The automatic sort never moves focus.
-    const runtime = this.choiceValueRuntime();
-    if (!runtime || this._execution || !this._optList || !this._choiceValueBindings) return;
-    const cards = (this._optionCards || []).filter(c => !c.opt.threat);
-    const byId = new Map(cards.map(c => [(this._choiceValueBindings.find(b => b.opt === c.opt) || {}).actionId, c]));
-    const order = runtime.ngChoiceValueOrder([...byId.keys()], this._choiceValues?.snapshot());
-    const sorted = order.map(id => byId.get(id));
+  // The player's own press, and the only thing that moves a card of a hand on the table. The options, their picks and the cards stay
+  // the same objects; the digits move with the places.
+  sortChoiceValues() {
+    const order = this._handNumbers()?.order, cards = this._optionCards || [];
+    if (!order || this._execution || !this._optList) return;
+    const sorted = order.map(o => cards.find(c => c.opt === o));
     if (sorted.length !== this._optList.length || sorted.some(c => !c)) return;
-    this._optList = sorted.map(c => c.opt);
+    this._optList = order;
     sorted.forEach((c, i) => {
       c.num = i + 1;
       c.card.parentElement.appendChild(c.card);
       const number = c.card.querySelector("[data-choice-number]");
       if (number) number.textContent = c.num <= 9 && this.get("cardNumbers", true) ? c.num : "";
     });
-    this._optionCards = sorted.concat(this._optionCards.filter(c => c.opt.threat));
+    this._optionCards = sorted.concat(cards.filter(c => c.opt.threat));
     if (this._decision) this._decision.opts = this._optList;
     this.paintChoiceValues();
-    if (!auto) sorted[0]?.card.querySelector("[data-choice-execute]")?.focus({ preventScroll: true });
+    sorted[0]?.card.querySelector("[data-choice-execute]")?.focus({ preventScroll: true });
   }
   renderChoiceGroups(el, own, threats, pick, seconds, escape) {
-    this.cancelChoiceValues("new-hand");
+    this._choiceValueQueued = null;
     // EVERY DEALT HAND CENTRES (v1.213.1, owner 2026-10-01: "the choices row when in submissions
     // nodes are not centered but left aligned"). `startExecution` sets the row to flex-start so the
     // chosen card stays under the pointer while it executes, and only `clearOptions` set it back. A
@@ -18316,6 +18154,12 @@ class Component extends DCLogic {
     this._handEscape = !!escape;
     this._hmLit = new Set(); this._hmPeeks = new Set(); this._hmAt = this.currentPos;
     this._choiceHandId = "hand-" + (this._choiceHandSerial = (this._choiceHandSerial || 0) + 1);
+    // SORTED BEFORE IT IS LAID DOWN, once: your cards by win chance, the threats with the most dangerous first. After that no card
+    // changes its place but by the player's own press ("Sort by win chance"). Without numbers (`_waitForOdds`) it lies as dealt.
+    // The sum reads the DEALT order (equal cards keep it), so that order is kept beside the hand.
+    this._choiceDealt = new Map(own.map((o, i) => [o, i])); this._threatsDealt = escape ? [] : threats;
+    const sorted = this._readHand();
+    if (sorted) { own = sorted.order; if (!escape) threats = sorted.danger; }
     const add = (label, list, threat) => {
       if (!list.length) return;
       const group = document.createElement("div");
@@ -18339,7 +18183,7 @@ class Component extends DCLogic {
         press.onclick = e => {
           e.stopPropagation();
           const act = press.getAttribute("data-act");
-          if (act === "retry") this._retryGameValues(); else if (act === "sort") this.sortChoiceValues();
+          if (act === "retry") { this._loadHandOdds(); this.paintChoiceValues(); } else if (act === "sort") this.sortChoiceValues();
         };
         title.appendChild(press);
         this._hideSwitch(title);
@@ -18354,27 +18198,11 @@ class Component extends DCLogic {
     // one orb) stays singular.
     add("Your moves", own, false);
     add("Opponent threats", threats, true);
-    // THE DEALT ORDER IS THE VALUE REQUEST'S ORDER (v1.207.7). A sort (the automatic one, or the
-    // button) reorders the tray, and the request is keyed by action order, so capturing in TRAY order
-    // re-solved an unchanged hand after every sort — seconds of worker time on a phone, for the same
-    // numbers. `refreshChoiceValues` captures in this order; the tray order is presentation only.
-    this._choiceDealt = new Map(own.map((o, i) => [o, i]));
-    // SORT ONCE, WHILE UNTOUCHED (owner, 2026-09-29). When every own card has its Win chance, the
-    // hand re-orders itself by it exactly once — unless the player has already reached into it
-    // (pointer, key, wheel, focus, or an activate via a shortcut), because moving a card the player
-    // is aiming at is the one thing a hand must never do (frozen deal order, CLAUDE.md §5). After
-    // that it never re-sorts; the status slot offers "Sort by win chance" for a hand that was touched.
-    // A PRESS ON THE TITLE IS NOT A REACH INTO THE HAND (v1.258.0, hidetoggle round 2's finding): the switch and the
-    // slot's press (Retry) sit in the title row inside this tray, so their pointerdown, key and focus used to latch
-    // "touched" and a hand whose values had not landed yet never sorted itself, after nothing but a Hidden/Shown press
-    // or a Retry. Those three are skipped for the title's controls; a wheel anywhere still counts (it scrolls the hand).
-    this._handTouched = false;
-    const touched = e => { if (e.type !== "wheel" && e.target?.closest?.("[data-hide-switch], [data-choice-value-press]")) return; this._handTouched = true; };
-    for (const type of ["pointerdown", "keydown", "wheel", "touchstart", "focusin"]) el.addEventListener(type, touched, { capture: true, passive: true });
     this.fitChoiceTitles();
     this._observeChoiceMedia();
     this._syncEdgeFade(el);
     this.refreshChoiceValues();
+    return own;
   }
   optionsFor(posIdx, role) {
     role = role || this.playerRole;
@@ -18544,7 +18372,6 @@ class Component extends DCLogic {
     return clip?.front === true ? clip : null;
   }
   _choiceLearn() {
-    this._handTouched = true;
     this._declineLandQ("reading");
     this.setPaused(true);
   }
@@ -18623,7 +18450,7 @@ class Component extends DCLogic {
     card.setAttribute("data-choice-action", opt.action || "transition");
     card.dataset.choiceFront = "suppressed";
     if (isThreat) card.setAttribute("data-opponent-threat", "1");
-    const value = isThreat ? null : this.choiceValueShown(opt), target = this._choiceMediaTarget(opt);
+    const value = isThreat ? null : this.choiceValueView(opt), target = this._choiceMediaTarget(opt);
     card._choiceOpt = opt; card._choiceTarget = target; card._place = num;
     const chance = isThreat ? this.choiceChance(opt) : null;
     const immediateLabel = opt.action === "escape" ? "Escape" : opt.action === "finish" ? "Submit" : n.ty === "submissions" ? "Works" : "Move";
@@ -18864,10 +18691,6 @@ class Component extends DCLogic {
     card.setAttribute("data-revealed", "");
     lit.add(opt.idx); if (opt.res != null) lit.add(opt.res);
     this._cardAria(card);
-    // A PEEK IS A TOUCH. The hand sorts itself once when its win chances land, unless touched; a
-    // hover is not one of the latch's events, and with every card face down the reorder is
-    // invisible — a blind `3` would then play a different move from the one peeked at as 3.
-    this._handTouched = true;
     (this._hmPeeks || (this._hmPeeks = new Set())).add(opt);
     // WHAT A FACE-UP CARD ASKS (owner U116, HIDE1A: "breaks … when he answers again No, similar to
     // Anki"; "what matters most is the last time he answered it"):
@@ -19136,56 +18959,23 @@ class Component extends DCLogic {
   // repaint ONE dealt threat card's odds in place
   _paintEdge(oc) {
     if (!oc || oc.esc || !oc.opt.threat) return;
-    this._paintThreatValue(oc, this._choiceValues && this._choiceValues.snapshot());
+    this._paintThreatValue(oc);
   }
-  // A threat card's number: YOUR win chance if the opponent tries that move now, from the same solve
+  // A threat card's number: YOUR win chance if the opponent tries that move now, from the same sum
   // as your own cards. While you are defending a submission, the threat IS the finish you are in,
   // so its number is this decision's own win chance (your best escape's), and the tooltip says so.
-  _paintThreatValue(oc, snapshot) {
+  _paintThreatValue(oc) {
     const el = oc && oc.card.querySelector("[data-threat-win]"); if (!el) return;
-    const runtime = this.choiceValueRuntime(), current = runtime && snapshot && snapshot.handId === this._choiceHandId;
-    let text = "—", tip = "Your win chance if they try this: calculating…", win = null;
-    if (current && this._handEscape && snapshot.root && runtime.ngChoiceValuePercent) {
-      const r = snapshot.root, certified = snapshot.quality && snapshot.quality.numericalStatus === "certified";
-      if (r.outcomes && typeof r.outcomes.win === "number") {
-        win = r.outcomes.win; text = runtime.ngChoiceValuePercent(win, certified && r.outcomeBounds ? r.outcomeBounds.win : r.winBounds);
-        tip = "You are defending this now. Your win chance is your best escape's: " + text + ".";
-      }
-    } else if (current && runtime.ngChoiceValueThreatView) {
-      const tid = this.threatIdOf(oc.opt), record = (snapshot.threats || []).find(t => t.techniqueId === tid);
-      const view = runtime.ngChoiceValueThreatView(record, snapshot);
-      text = view.value; tip = view.tooltip;
-      if (record && record.outcomes && typeof record.outcomes.win === "number" && view.value !== "—") win = record.outcomes.win;
-    }
-    // While the SAME hand re-solves, a threat keeps its last number too, dimmed (choiceValueShown).
-    const last = this._choiceShownMemo();
-    let stale = false;
-    if (win != null) last.threat.set(oc.opt, { text, win });
-    else if (current && snapshot.status === "pending" && last.threat.has(oc.opt)) {
-      ({ text, win } = last.threat.get(oc.opt)); tip = "Your win chance if they try this: " + text + ", updating"; stale = true;
-    } else last.threat.delete(oc.opt);
+    const numbers = this._handNumbers(), n = numbers && (this._handEscape ? numbers.best : numbers.cards.get(oc.opt)), stale = !!n && this._odds.busy();
+    const tip = !n ? "Your win chance if they try this" + (this._oddsLost() ? " is unavailable." : ": calculating…") : stale ? "Your win chance if they try this: " + n.value + ", updating"
+      : this._handEscape ? "You are defending this now. Your win chance is your best escape's: " + n.value + "." : n.tooltip;
+    // While the SAME hand is worked out again, a threat keeps its last number too, dimmed ("…, updating", said as well as shown).
     el.toggleAttribute("data-choice-stale", stale);
-    if (stale) el.setAttribute("aria-label", tip); else el.removeAttribute("aria-label");   // "…, updating", said as well as dimmed
-    el.textContent = this.choiceNumber(text); el.title = tip;
-    const col = win == null ? "#b3c6ea" : this.hex(this.domColor(win * 2 - 1));
+    if (stale) el.setAttribute("aria-label", tip); else el.removeAttribute("aria-label");
+    el.textContent = this.choiceNumber(n ? n.value : "—"); el.title = tip;
+    const col = n ? this.hex(this.domColor(n.win * 2 - 1)) : "#b3c6ea";
     el.style.color = col;
     if (oc.bar) oc.bar.style.background = col;
-  }
-  // Threats sort once too — most dangerous first — under the same untouched-hand rule.
-  sortThreatValues() {
-    const runtime = this.choiceValueRuntime(), snapshot = this._choiceValues && this._choiceValues.snapshot();
-    if (!runtime || !runtime.ngChoiceValueThreatOrder || this._execution || !snapshot) return;
-    const cards = (this._optionCards || []).filter(c => c.opt.threat);
-    if (cards.length < 2) return;
-    // Two escapes to one place share an id and a value, so ids are ordered once and each id's
-    // cards follow in their dealt order.
-    const keyed = cards.map(c => [this.threatIdOf(c.opt), c]);
-    if (keyed.some(k => !k[0])) return;
-    const order = runtime.ngChoiceValueThreatOrder([...new Set(keyed.map(k => k[0]))], snapshot)
-      .flatMap(id => keyed.filter(k => k[0] === id).map(k => k[1]));
-    if (order.length !== cards.length) return;
-    order.forEach(c => c.card.parentElement.appendChild(c.card));
-    this._optionCards = this._optionCards.filter(c => !c.opt.threat).concat(order);
   }
   // THE NUMBERS MOVE, THE CARDS DO NOT (v1.118.0). Grading during a decision raises this
   // move's odds, and EDGE is a function of those odds, so the corner number and its colour MUST
@@ -20428,7 +20218,7 @@ class Component extends DCLogic {
     const q = this._readerQueued, pin = this._readerPin, card = this._landEl;
     // the landing's first layout: the hand is adopted and held (or not) by the time this layout returns, so the
     // Win chance it waited for (`_readerAwaited`) is asked again then, held or not
-    if (q && !q.laid && q.idx === this._landIdx) { q.laid = true; queueMicrotask(() => this._ensureGameValues()); }
+    if (q && !q.laid && q.idx === this._landIdx) { q.laid = true; queueMicrotask(() => this._afterFirstHand()); }
     // Settled: graded (the event: a reading decline also marks the question answered, and must not
     // release live parts), the card or hand closed, the next landing, the article put away, a new viewport.
     if (pin && (pin.q !== q || pin.W !== W || pin.H !== H || !this._handShown() || pin.graded || card && !this._layerOn("card"))) {
@@ -20461,7 +20251,7 @@ class Component extends DCLogic {
     // D-354: the game-value activation refuses a hidden hand (_gameValuePlayable), and a pending hand is
     // hidden, so an activation that came while the hold kept it pending went idle with nothing to retry it:
     // the Win chance never started. Publication starts it (idempotent once loading, loaded or failed).
-    if (held && hold <= 0) this._ensureGameValues();
+    if (held && hold <= 0) this._afterFirstHand();
     if (this._readerAway) this._putReaderAway(this._readerAway === "practice" ? "practice" : hold > 0 || this._landIdx == null);   // the free-roam latch's backstop and repaint
     return hold;
   }
@@ -20493,7 +20283,7 @@ class Component extends DCLogic {
       .then((m) => { if (!this.__ngDestroyed) return m.installReader(this); })
       .catch((error) => {
         this._readerFailed = true;
-        this._ensureGameValues();   // nothing will lay the landing out now (`_readerAwaited`)
+        this._afterFirstHand();   // nothing will lay the landing out now (`_readerAwaited`)
         this._landEl?.removeAttribute("data-reader-pending");
         this._readerLoad = null; this._readerRetry = (this._readerRetry || 0) + 1;
         console.warn("[reader] load failed", error);
@@ -21954,6 +21744,7 @@ class Component extends DCLogic {
     this._lastActor = null;
     if (!(pageArrival && this._sessionShown())) { this._sessionNodes = null; this._session = null; this._inSession = false; }   // REFSEARCH-2
     this.moveCount = 0; this.maxMoves = 9 + ((this.rng("max-moves") * 4) | 0);
+    if (this._beltStarting) this.maxMoves = this._beltTest.maxMoves;   // the authored budget, before the deal: the hand is worked out for it
     // THE OPPONENT'S "OFF" IS A STUDY, NOT A WEAKER OPPONENT (OFF1, v1.302.0; the owner's U218 b, 25 Nov 2026: "Two choices:
     // Normal · Off (new)"). Until this, "off" only zeroed the opponent's sampled skill: moves still missed (the opponent's position
     // still counted, the 95% cap held) and the opponent's turn ran after every miss. `_studyRoll` is latched here and in `startRoll`, beside the
@@ -22915,6 +22706,8 @@ class Component extends DCLogic {
       } else this.currentPos = sub.idx;
     }
     this._flushLandSkipDebt(); // a new arrival settles the previous landing's deferred verdict
+    // the hand comes sorted, with its numbers (`_waitForOdds`); a staged defence deals none yet
+    if (this._stagedDefense == null && this._waitForOdds(first ? 0 : 1, () => this.enterLand(first, arriving, catchArrival))) return;
     this._prefetchLandDeck(this.currentPos); // idempotent; covers outcome landings' render window
     this._qMod = 0; // a new arrival forgives the last exchange's wrong answer
     this.fx("land", { position: pos ? pos.t : null, first: !!first });
@@ -23063,14 +22856,14 @@ class Component extends DCLogic {
     const el = this.optionsRef.current; if (el) el.innerHTML = "";
     let picked = false;
     const pick = (opt) => { if (picked || opt.threat) return; picked = true; const card = this.executionCard(opt); this._optPick = null; this._optList = null; this._decision = null; this.clearTimers(); this.clearOptions(); this.setPaused(false); this.enterAttempt(opt, card); };
-    this.renderChoiceGroups(el, opts, this._studyRoll ? [] : this.opponentThreats(this.currentPos), pick, this._decisionDsec, false);   // OFF1: a study has no threats
+    const laid = this.renderChoiceGroups(el, opts, this._studyRoll ? [] : this.opponentThreats(this.currentPos), pick, this._decisionDsec, false);   // OFF1: a study has no threats
     if (el) el.style.pointerEvents = "auto";
     this._syncHandLayer();               // the hand LAYER (v1.171.0): dealt either way, shown by preference
-    this._optPick = pick; this._optList = opts;
+    this._optPick = pick; this._optList = laid;
     this._highlightStagedCard(); // a dormant choice keeps its static accent, without moving the tray
     // the landing's decision CONTEXT — pick/opts for the hand, plus the QUESTION window's timer
     // fields, disarmed until a question mounts (_armLandClock). gdt-driven, so pauses freeze it.
-    this._decision = { remaining: null, total: null, warned: 0, pick: pick, opts: opts };
+    this._decision = { remaining: null, total: null, warned: 0, pick: pick, opts: laid };
     this.setBeacon("options", el); // beat beacon: your move — read the hand
     // a staged EXCHANGE reads as itself: the card is the technique's, in the position card's
     // exact anatomy (v1.132.0 — "using the positions … as good guides", owner)
@@ -23413,12 +23206,6 @@ class Component extends DCLogic {
   _canPlay(opt, card, key) { return this._playState(opt, card, key) === "play"; }
   /**
    * The card brought whole into the row's view by the row's own scroll (the nearest edge, no further), and marked.
-   * THE MARK IS ALSO WHAT FREEZES THE HAND. The focus it puts on the card reaches the tray's own `focusin` listener
-   * (`_handTouched`, where the hand is dealt): a hand whose win chances have not landed yet does not sort itself after
-   * it, so the card the second press plays is the card the first one showed. No line here says so, on purpose (it
-   * would be a second writer of that latch, and one that survives its own removal); it is pinned instead, by
-   * choice-value.spec.ts: with the latch undone after a show, the values landing re-sorted the hand and the second 7
-   * played ANOTHER card than the one shown (the reader of PR #443, its mutant M3: 2 of 2).
    */
   _showCard(card) {
     const row = this.optionsRef.current, { lo, hi } = this._handView(row), r = card.getBoundingClientRect();
@@ -23430,7 +23217,6 @@ class Component extends DCLogic {
     const how = this._playState(opt, card, key);
     if (how === "show") this._showCard(card);
     if (how !== "play") return;
-    this._handTouched = true;
     if (pick) { this.setPaused(false); pick(opt); }
   }
   executionCard(opt) {
@@ -24247,11 +24033,10 @@ class Component extends DCLogic {
     this._stagedDefense = null; // any defense entry supersedes a deferred catch (enterLand)
     this.clearExecution();
     const sub = this.submissionNode(this.nodes[subIdx]);
-    if (!sub.cal.defenses) {
-      this.currentPos = sub.pi >= 0 ? sub.pi : sub.idx;
-      this.playerRole = sub.fromRole === "top" ? "bottom" : "top";
-      this.waitForSubmissionChoices(sub, () => this.enterDefense(sub.idx, catchArrival)); return;
-    }
+    this.currentPos = sub.pi >= 0 ? sub.pi : sub.idx;
+    this.playerRole = sub.fromRole === "top" ? "bottom" : "top";
+    const again = () => this.enterDefense(sub.idx, catchArrival);
+    if (this.waitForSubmissionChoices(sub, again) || this._waitForOdds(0, again)) return;
     this._chainEnd();   // OPP1: the drill starts here (after any wait for its choices, above): a moment he can act
     this._declineLandQ("defense"); // the rush owns the screen — the landing question stands down, free
     this.clearLandCard();
@@ -24357,7 +24142,7 @@ class Component extends DCLogic {
         } else { finish(); }
       });
     };
-    this.renderChoiceGroups(el, escapes, this._studyRoll ? [] : this.opponentThreats(this.currentPos), pick, dsec, true);   // OFF1
+    const laid = this.renderChoiceGroups(el, escapes, this._studyRoll ? [] : this.opponentThreats(this.currentPos), pick, dsec, true);   // OFF1
     if (el) el.style.pointerEvents = "auto";
     this._syncHandLayer();               // the escapes obey the hand layer too (v1.171.1, owner)
     // A calm article arrival centres its current pair (D-318). A late defender
@@ -24370,12 +24155,12 @@ class Component extends DCLogic {
     // picked after it is followed (camera-continuity 380/427, DEVMV31-CAM; CI 48be3a910). No target
     // is captured: at a URL arrival camTarget can still be the intro's overview.
     if (live) this.frameNodes(nodes); else this._calmCatchUntil = Number.isFinite(this.now) ? this.now + this.camHoldSec : -1;
-    this._optPick = pick; this._optList = escapes;
+    this._optPick = pick; this._optList = laid;
     if (live) this._startDefensePressure(catchArrival);
     // The drill runs on the shared card's question clock; the ESCAPES are
     // untimed — expiry no longer taps you out, it reveals the drill's answer as a miss and the
     // player still chooses. `finish` survives as the failed-escape / tap-out path only.
-    this._decision = { remaining: null, total: null, warned: 0, pick: pick, opts: escapes };
+    this._decision = { remaining: null, total: null, warned: 0, pick: pick, opts: laid };
     // Use the DEFENDER member, including the reader's link arrival. The shared
     // renderer owns hydration/backfill, stack, paging and this half's own films.
     this.renderLandCard(this.nodes[this.currentPos], "defense");
@@ -25083,7 +24868,7 @@ class Component extends DCLogic {
    *  not from a player who has taken the camera or put the focus somewhere meanwhile. (An address the reader could not read threw there
    *  too, and said so; here it must not stop the frame.) */
   _boardShown(op) {
-    this._ensureGameValues(); this.paintChoiceValues();
+    this._afterFirstHand();
     if (op?.url && !op.cancelled && document.activeElement === document.body) try { this._reader?.anchor(location.hash); } catch {}
   }
   /** A first opening's board has everything it will show, where it will stand: its rows are mounted (a submission's

@@ -173,14 +173,14 @@ test("active due queue survives deferred planner arrival and study notifications
   }
 });
 
-test("live queue notification occurs before deferred card evaluation and render notification sees pending state", async () => {
-  const { app } = fixture(), seen = [];
-  app._gameStudyHost = { reconcile() { seen.push({ queued: !!app._choiceValueQueued, status: app._choiceValues?.snapshot?.()?.status }); } };
-  app._optionCards = [{ opt: {} }]; app._ensureGameValues = () => {}; app.choiceValueRuntime = () => null;
-  app.paintChoiceValues = () => app._gameStudyPriorityChanged();
-  app.refreshChoiceValues(); assert.equal(seen[0].queued, true); await flush();
-  app._choiceValues = { snapshot: () => ({ status: "pending" }) }; app._gameStudyPriorityChanged();
-  assert.equal(seen.at(-1).status, "pending");
+test("the plan's queue is told of the hand's sum whenever one starts or rests, and finds it busy or at rest by then", async () => {
+  const { app } = fixture(), seen = []; let busy = false;
+  app._gameStudyHost = { reconcile(reason) { seen.push([reason, app._odds.busy()]); } };
+  app._odds = { busy: () => busy, changed: () => { busy = true; }, want: () => { busy = true; }, ready: () => false, hand: () => null, lost: () => "" };
+  app._optionCards = []; app._gameValueChanged("answer"); assert.deepEqual(seen.at(-1), ["answer", true], "a changed record, with no hand on the table");
+  Object.assign(app, { _oddsLoad: Promise.resolve(), isTest: () => false, clearOptions() {}, _ownSeat: () => null }); busy = false; let landed = 0;
+  assert.equal(app._waitForOdds(1, () => landed++), true); assert.deepEqual(seen.at(-1), ["live-choice-priority", true], "a landing that waits");
+  busy = false; app._odds.ready = () => true; app._oddsRest(); assert.equal(landed, 1); assert.deepEqual(seen.at(-1), ["live-choice-priority", false], "and the end of the sum");
 });
 
 

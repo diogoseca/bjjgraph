@@ -450,7 +450,7 @@ for (const V of SIZES) {
  * claim; the rows are in tests/artifacts/neural_app_mutants.mjs, `winbar3-*`), all at 1440:
  *   winbar3-bar-back (the bar's element back in the legend, before its key) ... killed: "a roll, a number due: there is no win bar"
  *   winbar3-win-off-cards (a card's Win slot left out) .......................... killed: "a landing: every move card gets its Win %"
- *   winbar3-view-unpublished (`_publishWinView` publishes nothing) ............ killed: "a landing: the state's own Win % (the film's
+ *   winbar3-view-unpublished (`currentWinView` always "—") .................... killed: "a landing: the state's own Win % (the film's
  *                                                                                seat row's) is the suggested card's"
  *   winbar3-view-sticks (the first decision's view never replaced) ............. killed: "the next decision: the state's own Win % ...
  *                                                                                is the suggested card's"

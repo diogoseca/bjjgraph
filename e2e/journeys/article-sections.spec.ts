@@ -905,18 +905,17 @@ test('D-352: at arrival Home and PageUp never move the reader down, and Moves pr
   expect(await top(), 'premise: the keys reach the reader (End moves it to the question)').toBeGreaterThan(top0)
 })
 
-// D-354 (found by H95/H97: choice-value's setup poll "native host module must actually be requested" red 3 of
-// 20 isolated): REAL BREAK from D-351. The reader holds a reading-view hand pending, and so hidden, until
-// its article renders; the game-value activation refuses a hidden hand (_gameValuePlayable), so one that
-// came during the hold went idle, and only a later refreshChoiceValues (a deck load, a layer change) could
-// retry it. When the hand published after the last of those, the Win chance never started. Publication
-// now starts it. (choice-value.spec.ts refuses a mutated bundle, so the gate lives here.) Mount Top's role page is held past the 800ms ceiling, so the activation meets the held
+// D-354 (found by H95/H97): REAL BREAK from D-351. The reader holds a reading-view hand pending, and so hidden, until its article
+// renders; what starts after the first hand the player can play refuses a hidden hand (_gameValuePlayable), so one that came during the
+// hold was refused, and only a later repaint (a deck load, a layer change) could ask again. When the hand published after the last of
+// those, it never started: the Win chance itself then, today the belt's drawing (`_afterFirstHand`; the win chances come with the hand, and
+// this holds that too). Mount Top's role page is held past the 800ms ceiling, so the asking meets the held
 // hand; the claim reads the publication frame itself, before any later refresh could rescue it.
 // FROM A PAGE WITHOUT AN OPENING (v1.422.0; it was the front page's first landing): an opening keeps its board out of sight past the
-// publication and asks for the values itself the frame it shows, which would hide the very fault this holds.
-test('D-354: a hand the reader held starts its Win chance once it publishes', async ({ page }) => {
+// publication and asks itself the frame it shows, which would hide the very fault this holds.
+test('D-354: a hand the reader held has its win chances, and starts what waits for the first hand once it publishes', async ({ page }) => {
   const requested: string[] = []
-  page.on('request', request => { if (/\/app\/game-values\.js(?:\?|$)/.test(request.url())) requested.push(request.url()) })
+  page.on('request', request => { if (/\/app\/belt-art\.js(?:\?|$)/.test(request.url())) requested.push(request.url()) })
   const j = journey(page)
   await j.boot('/Principles/Frames')
   await expect(page.locator(READY)).toBeVisible()
@@ -930,7 +929,7 @@ test('D-354: a hand the reader held starts its Win chance once it publishes', as
     const tick = () => {
       const a = w.__neural, row = a?.optionsRef?.current
       if (row?.isConnected) out.push({ pending: row.hasAttribute('data-reader-pending'),
-        active: !!(a._gameValueLoading || a._gameValueRuntime || a._gameValueFailed || a._gameValueActivationFrame != null || a._gameValueActivationTask != null) })
+        active: !!(a._firstHandTask || a._firstHandDone), wins: [...row.querySelectorAll('[data-choice-group="you"] [data-choice-win]')].map((e: any) => e.textContent) })
       if (out.length < 900) requestAnimationFrame(tick)
     }
     requestAnimationFrame(tick)
@@ -945,8 +944,9 @@ test('D-354: a hand the reader held starts its Win chance once it publishes', as
   const S: any[] = await page.evaluate(() => (window as any).__d354gv)
   const pub = S.findIndex((x, i) => i > 0 && S[i - 1].pending && !x.pending)
   expect(held.length, 'premise: the Mount Top article fetch was held 1.5s').toBeGreaterThan(0)
-  expect(before, 'premise: no game-value import before the held landing').toBe(0)
-  expect(S.slice(0, pub).some(x => x.pending && !x.active), 'premise: the held hand had no game-value activation').toBe(true)
-  expect(S[pub].active, 'the Win chance starts in the frame the held hand publishes').toBe(true)
-  await expect.poll(() => requested.length, { message: 'the Win chance starts once the held hand publishes', timeout: 10_000 }).toBeGreaterThan(0)
+  expect(before, 'premise: nothing asked for the belt before the held landing').toBe(0)
+  expect(S.slice(0, pub).some(x => x.pending && !x.active), 'premise: the held hand had started nothing').toBe(true)
+  expect(S[pub].wins.length > 1 && S[pub].wins.every((w: string) => /\d/.test(w)), `the held hand shows with its win chances: ${S[pub].wins}`).toBe(true)
+  expect(S[pub].active, 'what waits for the first hand starts in the frame the held hand publishes').toBe(true)
+  await expect.poll(() => requested.length, { message: 'and the belt is asked for', timeout: 10_000 }).toBeGreaterThan(0)
 })
