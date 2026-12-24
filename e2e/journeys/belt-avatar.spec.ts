@@ -395,8 +395,10 @@ const forecast = (page: Page, to: number) => page.evaluate((to) => {
 // TWO RECORDS AUTHORED BY RULE (tests/_rating_fixture.mjs `forecastFixture`: 110 things held and more, by the payload's own weights) on
 // which each thing the days are made of tells: after ten days away, the reviews owed and the faded points; on a big day after a
 // good week, his own pace and today's answers. Each is asserted to tell (`without`), so a slab that dropped one goes red here.
+// (The first one's three weeks are of 15 cards a day since v1.423.0, 10 before: with a new thing counted at half a held one the days
+// came down from over 81 to 66, too near the old line's 54 at 10 a day; at 15 that line says 36. The ten days away leave the pace at the goal.)
 for (const v of [
-  { name: "three weeks of practice, then ten days away: the days if he meets the goal", away: 10, today: 0, days: [...Array(21).fill(10), ...Array(10).fill(0)], own: false },
+  { name: "three weeks of practice, then ten days away: the days if he meets the goal", away: 10, today: 0, days: [...Array(21).fill(15), ...Array(10).fill(0)], own: false },
   { name: "a good week and a big day: the days at his own pace, today in it", away: 0, today: 70, days: [...Array(14).fill(10), ...Array(7).fill(20)], own: true },
 ]) test(`with a number, practising: ${v.name}`, async ({ page }) => {
   const { forecastFixture } = await import("../../tests/_rating_fixture.mjs")
