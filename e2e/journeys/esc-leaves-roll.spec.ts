@@ -22,7 +22,7 @@ import { journey } from "../dsl"
  * 0.6 s fade after the close (`_chainEnd` ends it; `_bareMap` now drops it).
  *
  * THE CLAIMS, at 1440x900 (mouse, and Esc) and 390x631 (touch, and Esc), each pressed once by a player's input:
- *  SINCE v1.421.0 (the opening turns about its place) the start is drawn on the first frame that holds curriculum.json, so the moment
+ *  SINCE v1.422.0 (the opening turns about its place) the start is drawn on the first frame that holds curriculum.json, so the moment
  *  before it holds that file back; "Starting the roll" leaves as the board mounts (0.8 s after the pick), so the two moments after it
  *  are told by what the board does; and the pick comes while the map is still wider than the whole map, so "its radius never grows" is
  *  asked against the whole map's own scale (`curR`'s `whole`): the pull-back to the whole map may draw it up to that size, no larger.
@@ -190,7 +190,7 @@ const points = (page: Page, skip: number[] = []) => page.evaluate((skip) => {
       const x = innerWidth * fx, y = innerHeight * fy, ring = [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14]]
       if (ring.every(([dx, dy]) => owns({ x: x + dx, y: y + dy }) && picks({ x: x + dx, y: y + dy }) < 0)) { out.bare = { x, y }; break outer }
     }
-    // ...and the rest of the visible map when none of those is bare: on a phone the hand is up while the map is still wide (v1.421.0)
+    // ...and the rest of the visible map when none of those is bare: on a phone the hand is up while the map is still wide (v1.422.0)
     if (!out.bare) finer: for (let y = 76; y <= innerHeight - 40; y += 9) for (let x = 24; x <= innerWidth - 24; x += 9)
       if ([[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14]].every(([dx, dy]) => owns({ x: x + dx, y: y + dy }) && picks({ x: x + dx, y: y + dy }) < 0)) { out.bare = { x, y }; break finer }
   } finally { a._hover = was }

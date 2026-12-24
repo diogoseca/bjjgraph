@@ -249,7 +249,7 @@ const NG_ESC_PULL = 2.5;
 // The old arrival panned the WIDE graph up for 2s (beat 1's pre-lift aims at `_predictBottom`'s H*0.1
 // guess, which the reading view never corrects: 317px up at 390x844, 95px past the landing) before the
 // reader section it makes room for had mounted, and held the zoom still while it did. Four variants
-// were built and shown side by side; the owner picked S2 · Z2. `_openingPose` is that law, on ONE clock (`now`). SINCE v1.421.0 IT IS A
+// were built and shown side by side; the owner picked S2 · Z2. `_openingPose` is that law, on ONE clock (`now`). SINCE v1.422.0 IT IS A
 // RESTART'S; the first opening has its own (NG_CAM_OPEN_GLIDE, below), with the same zoom curve and the same clock:
 //   ZOOM  one log-width curve from the first frame to the landing (equal ratios read as equal speed,
 //         so log is the perceptual axis): z'(u) = (1-u)(v0 + b u + c u^2), its peak placed on the
@@ -274,7 +274,7 @@ const NG_CAM_OPEN_RISE = 0.8;      // the rise and the board's entrance, from th
 const NG_CAM_OPEN_EASE = [0.4, 0, 0.2, 1]; // the rise; its velocity peaks at 30% of NG_CAM_OPEN_RISE
 const NG_CAM_OPEN_V0 = 0.15;       // the first opening's zoom speed at frame 0, of the mean: under the fade-in
 const NG_CAM_OPEN_UP = 0.5;        // ...and where in its flight it is fastest: the gentlest peak, with two thirds of the zoom left when the place lights
-// THE FIRST OPENING TURNS ABOUT ITS PLACE (v1.421.0, the owner's pick of 23 Dec 2026: the zoom "turns about the place", lit and
+// THE FIRST OPENING TURNS ABOUT ITS PLACE (v1.422.0, the owner's pick of 23 Dec 2026: the zoom "turns about the place", lit and
 // named, "only the distance changes"). The whole map is there first, centred, where the page's own outline of it stood; on it no
 // place stands where it will end (0 of 133 on a phone, 1 on a computer), so the map glides once, as one piece, with nothing lit or
 // named, until the place is at its point of the screen; then it lights, and from that frame only the distance changes. One law for
@@ -283,7 +283,7 @@ const NG_CAM_OPEN_GLIDE = 0.9;     // s
 // ...AND ITS BOARD COMES ONCE (`_openingBoard`): the hand, the film and the article together, when the reader has placed them and the
 // article is in. s: how long a placed board waits for its article; past it the board shows, the article's room left empty.
 const NG_CAM_OPEN_HOLD = 0.8;
-// s: ...and how long it waits for a reader whose script never answers (v1.421.0): then the hand shows as it stands and refuses taps
+// s: ...and how long it waits for a reader whose script never answers (v1.422.0): then the hand shows as it stands and refuses taps
 // (`_rowsLate`). Long, because a reader that comes after it moves what the player already sees.
 const NG_CAM_OPEN_LOST = 8;
 // s: a restart's breath out to the overview, rest to rest (sine). NOT ALWAYS ITS TIME: a long one is held to the zoom speed
@@ -305,7 +305,7 @@ const NG_CAM_REST_PX = 0.02;   // (SLEEP1) a camera this close to its target, in
 const NG_AMBIENT_WAKES = false;
 const NG_CAM_OPEN_GOAL_W = 14;     // rad/s: the landing framing is followed through a spring, as a flight's goal is
 // ROWS THAT ARE LATE (OPEN2, v1.306.2) refuse taps until they are placed, or until nothing is coming that could move them
-// (`_rowsLate`, `_rowsComing`, attachInput): a late row, never a mis-tap. Until v1.421.0 the camera also slowed its landing down to
+// (`_rowsLate`, `_rowsComing`, attachInput): a late row, never a mis-tap. Until v1.422.0 the camera also slowed its landing down to
 // wait for them; the board waits by itself now, and the first landing moves no row.
 // THE BOARD'S STYLES live in ONE rule set keyed to the app wrap's state (`_openingBoard`), never on a row
 // (PR #320's review, B1/B2). The deferred reader adopts the Moves, Videos and card rows by MOVING them (and
@@ -10832,7 +10832,7 @@ class Component extends DCLogic {
     // EVERYTHING OPENS (U163 c, v1.270.0). `openAt` is the moment the open rule first ran for this account: stamped once
     // the grandfather has run and AFTER any promotion this call made (that belt's evidence is older than the rule), merged
     // as the EARLIER of two devices (`_mergeProgressFields`), and it rides the next save as the grandfather's mark does.
-    // ONE READING OF THE CLOCK for the stamp and for the clamp below (v1.421.0): two, a millisecond apart, read a belt held "now" as after it.
+    // ONE READING OF THE CLOCK for the stamp and for the clamp below (v1.422.0): two, a millisecond apart, read a belt held "now" as after it.
     const now = Date.now();
     if (this.belts.gf && !(this._openAt > 0)) this._openAt = now;
     // The carry-over, kept as its own fact (`recallCarry`, an added top-level `true`, OR across devices), NEVER written
@@ -25014,7 +25014,7 @@ class Component extends DCLogic {
     if (!op || op.boardDone || op.restart && (op.cancelled || this._reducedMotion())) return;
     const wrap = this.wrapRef?.current; if (!wrap) return;
     const t = this.now, sec = this._readerEl || this._reader?.root;
-    // A FIRST OPENING'S BOARD COMES ONCE, WHOLE, WHERE IT WILL STAND (v1.421.0): out of sight from its first frame, whatever the
+    // A FIRST OPENING'S BOARD COMES ONCE, WHOLE, WHERE IT WILL STAND (v1.422.0): out of sight from its first frame, whatever the
     // reader does with the rows meanwhile, then, whole for three frames in a row (a card that has just become a deck is laid out up to
     // two frames later), in with one fade. Under reduced motion too, and when a hand has taken the camera
     if (!op.restart) { if (op.E == null && (op.still = this._boardWhole(op) ? (op.still || 0) + 1 : 0) > 2) op.E = t; op.rise = ngBezier(NG_CAM_OPEN_EASE, (t - (op.E ?? Infinity)) / NG_CAM_OPEN_RISE); }
@@ -25065,7 +25065,7 @@ class Component extends DCLogic {
    *  two; past it it shows, the article's room empty.
    *  A reader still on its way is waited for: rows it has not placed refuse taps anyway (`_rowsLate`), and it would move them under
    *  the eye. One that failed is not, and one that is in and places nothing for NG_CAM_OPEN_LAND shows the rows as they are.
-   *  NO WAIT IS WITHOUT A LIMIT (v1.421.0), each on its own clock: a submission's choices, or a seat the ruleset refuses, for as long
+   *  NO WAIT IS WITHOUT A LIMIT (v1.422.0), each on its own clock: a submission's choices, or a seat the ruleset refuses, for as long
    *  as rows nobody places (the article is in by then, and is hidden with the hand); a reader that never answers, NG_CAM_OPEN_LOST. */
   _boardWhole(op) {
     const r = this._reader, t = this.now, late = (k) => t - (op[r ? k : "lost"] ??= t) > (r ? NG_CAM_OPEN_LAND : NG_CAM_OPEN_LOST);

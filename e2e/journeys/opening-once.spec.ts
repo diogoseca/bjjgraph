@@ -1,7 +1,7 @@
 import { test, expect, type Page } from "@playwright/test"
 
 /**
- * THE OPENING COMES ONCE, AND TURNS ABOUT ITS PLACE (v1.421.0, the owner's pick of 23 Dec 2026).
+ * THE OPENING COMES ONCE, AND TURNS ABOUT ITS PLACE (v1.422.0, the owner's pick of 23 Dec 2026).
  *
  * The four entrances (the front page and a place's own page, a phone and a computer) in REAL TIME, on the real content: every frame
  * from the first paint is logged in the page (`LOG`), and the log is read afterwards. The claims are about ORDER and PLACE, never
@@ -14,7 +14,7 @@ import { test, expect, type Page } from "@playwright/test"
  *           names of the dealt moves, the place's own among them on a submission's page, may not show during the glide either)
  *   NAMED   ...every one of those frames names it, and the camera only ever comes closer
  *   STEADY  ...and the name stands beside its dot in one layout: it never jumps (it moves only as its orbs grow)
- *   LIMIT   no wait is without an end (v1.421.0): choices that do not come leave the article and the line that says so on the screen
+ *   LIMIT   no wait is without an end (v1.422.0): choices that do not come leave the article and the line that says so on the screen
  *   FOCUS   a section named in the address takes the keyboard's focus with the board, unless the player has pressed something by then
  *   UNSEEN  an answer key does nothing while the board is out of sight: nothing is graded, nothing stored, and the question's clock starts
  *           with the board

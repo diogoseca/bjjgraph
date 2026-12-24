@@ -29115,7 +29115,7 @@ Four parts. Nothing about what is graded, when, or how often moves, and no store
 
 **What it does not see.** The accounts' real server: the address is a fixture's, as in every journey. Only the `@curated` set runs keyed; a journey outside it that expects a keyless build is not told apart.
 
-## v1.421.0 — The opening comes once, and turns about its place (OPENC, 23 Dec 2026)
+## v1.422.0 — The opening comes once, and turns about its place (OPENC, 23 Dec 2026)
 
 **What a player sees.** The front page and a place's own page open the same way now. The whole map is there first; it glides once, as one piece and with nothing lit, for 0.9 s; then the place lights up with its name at its point of the screen, and from that frame to the last only the distance changes, with half of the zoom or more still to come. The hand, the film and the article then fade in together, once, where they stand. Nothing that has shown goes away or moves, and "Loading the complete article…" is on screen in no frame of it (it stays in a screen reader's reach while the board around it is hidden). Under reduced motion nothing flies: the map appears standing at its landing. A restart keeps its breath out, its rise and the name that travels.
 

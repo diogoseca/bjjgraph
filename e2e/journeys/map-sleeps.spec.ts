@@ -579,7 +579,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await boot(page, { opening: true })
     const S: any[] = await page.evaluate(() => (window as any).__openS)
     const directed = S.filter((x, i) => i > 0 && x.poses > S[i - 1].poses)
-    // (over 20 since v1.421.0: it is 2.4 s from its pick, 3.7 s at the latest, where it was always 3.7 s and the bound 30: the same rate)
+    // (over 20 since v1.422.0: it is 2.4 s from its pick, 3.7 s at the latest, where it was always 3.7 s and the bound 30: the same rate)
     expect(directed.length, "premise: the opening was a directed pose (`_openingFrame`), frame by frame").toBeGreaterThan(20)
     // before the pick the pose zooms in on every frame: a frame whose clock moved and whose view did not is the camera held
     const held: any[] = [], cuts: any[] = []

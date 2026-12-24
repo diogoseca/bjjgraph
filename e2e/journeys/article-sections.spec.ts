@@ -912,7 +912,7 @@ test('D-352: at arrival Home and PageUp never move the reader down, and Moves pr
 // retry it. When the hand published after the last of those, the Win chance never started. Publication
 // now starts it. (choice-value.spec.ts refuses a mutated bundle, so the gate lives here.) Mount Top's role page is held past the 800ms ceiling, so the activation meets the held
 // hand; the claim reads the publication frame itself, before any later refresh could rescue it.
-// FROM A PAGE WITHOUT AN OPENING (v1.421.0; it was the front page's first landing): an opening keeps its board out of sight past the
+// FROM A PAGE WITHOUT AN OPENING (v1.422.0; it was the front page's first landing): an opening keeps its board out of sight past the
 // publication and asks for the values itself the frame it shows, which would hide the very fault this holds.
 test('D-354: a hand the reader held starts its Win chance once it publishes', async ({ page }) => {
   const requested: string[] = []

@@ -37,7 +37,7 @@ const cssPath = process.env.NEURAL_MUTANT_CSS, cssOriginal = cssPath ? readFileS
 // v1.255.1 (the dossier retired): the minifier renamed locals in four rows' functions; noahead-exchange-1440/-390, ask-fit-late
 // and film-none-close-back are retargeted (f -> m), and replay against the served bundle as before.
 const controls = [
-  // OPENC (v1.421.0): the opening comes once and turns about its place. (What needs no browser: those in the header of
+  // OPENC (v1.422.0): the opening comes once and turns about its place. (What needs no browser: those in the header of
   // tests/camera_opening.test.mjs. By hand, in reader.js: the first article's line without its opacity 0 → WORDS.)
   ['open-board-not-held', 'opening-once.spec.ts', 'the front page, phone a slow reader',
     [['t.still=this._boardWhole(t)?', 't.still=t.mounted?']], 'ONCE'],

@@ -86,7 +86,7 @@ export function ngBeltNextStep(row, ids) {
  * tests/artifacts/_forecast_measure.mjs: run it when the plan's order, the rating or the schedule changes.
  */
 
-/** HOW FAST THE PACE FOLLOWS HIM: a day moves the average this share of the way to that day's answers. A fifth (v1.421.0; a seventh
+/** HOW FAST THE PACE FOLLOWS HIM: a day moves the average this share of the way to that day's answers. A fifth (v1.422.0; a seventh
  *  until then): half of a change is taken in 3.1 days, the last seven days carry 79% of it, and the days the store no longer keeps
  *  (31 and older) 0.1%. One day of 100 after three weeks of 20 reads 37 a day that evening, and the line drops from 135 days to 67;
  *  after two more weeks of 20 it holds at the goal again (138 days). `_forecast_measure.mjs --big 100` prints these. */
@@ -119,7 +119,7 @@ export const NG_BELT_DAYS_MAX = 3650;
  *   goal   today's goal; `today` his answers so far today (the goal's own count: cards, moves and misses)
  *   mix    answers a stored card stands for (the store counts right cards only; half of a default day's answers are moves)
  * A day with nothing stored enters as 0 and eats up what was above the goal. THE FLOOR IS IN THE MEMORY, not only in the number
- * shown (v1.421.0): the average never sinks under the goal, so a break builds no debt (with the floor on the shown number alone,
+ * shown (v1.422.0): the average never sinks under the goal, so a break builds no debt (with the floor on the shown number alone,
  * two weeks away hid the next four days of 40), and the days before his first need no rule of their own. TODAY ENTERS ONLY ONCE
  * IT PASSES THE AVERAGE, so the pace can rise during a session and never falls. For a player under the goal the days are the days
  * if he meets it, and the line says so ("a day" after the goal).
