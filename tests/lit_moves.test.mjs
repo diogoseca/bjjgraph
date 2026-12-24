@@ -1,5 +1,5 @@
 // WHAT YOU CAN PLAY FROM HERE IS WHAT IS LIT (v1.427.1, `_plays` and `_way`, app.src.jsx). A place's list holds the moves people try
-// from it; the hand deals the ones that start there. The map lit the whole list, each line by its share, so on 82 of 242 halves in gi
+// from it; the hand deals the ones that start there. The map lit the whole list, each line by its share, so on 80 of 242 halves in gi
 // and 64 of 218 in no-gi the brightest line led to a move with no card. Every half of the real wire, in both rulesets, through the real
 // ingest and the real `draw()` on a recording context: how strong each line out of the place is DRAWN, against the hand the app deals there
 // (`optionsFor`, what the cards are made from) and against the shares the WIRE carries (a place's `ew`), never against the app's own

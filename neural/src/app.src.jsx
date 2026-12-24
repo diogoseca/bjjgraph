@@ -26270,7 +26270,7 @@ class Component extends DCLogic {
    * ONE QUESTION, ONE ANSWER: the hand's own (`_dealt`), asked once a place and ruleset (the answer hangs on the ruleset's mask, which is
    * built anew with either). `top`: the likeliest of them, against which each is as bright as its share. A listed move that is not
    * dealt keeps its line, as faint as the place's other connections, and nothing runs along it. No share is changed. The wire has one
-   * table of shares, no-gi's, and a move of the gi alone has none in it (64 of the 1,350 dealt): it is lit as the least likely of its
+   * table of shares, no-gi's, and a move of the gi alone has none in it (91 of the 1,350 dealt): it is lit as the least likely of its
    * hand, and a hand of such moves only (the lapel guards, six halves) alike. So the lines lit are the cards, everywhere. For every place
    * that is lit, with a hand up or without (selected, or under a resting mouse); a move's landings are as they were.
    * Pinned by tests/lit_moves.test.mjs (every half, both rulesets) and e2e/journeys/lit-moves.spec.ts.
