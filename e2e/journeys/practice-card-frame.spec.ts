@@ -30,8 +30,8 @@ import { barTakes, journey } from "../dsl"
  * the sheet's and the bar's boxes (top, left, width, height) within 1 px of the frame's to the end of the read, and no text on
  * screen in them until the first ask is there.
  * FRAME191 (v1.401.3): 2 was red on CI three times on PRs that changed no app code (#529 once, #531 twice). Crossed app x
- * spec, two causes, both on a new player's LATE SWAP (app.src.jsx `_practiceValueLanded`, round 2's M1: the value is priced
- * after the first card is drawn, and the untouched page opens the priced plan's first place, its deck often still on its way):
+ * spec, two causes, both on a new player's LATE SWAP (gone since v1.424.4: the value was priced after the first card was drawn,
+ * and the untouched page opened the priced plan's first place, its deck often still on its way):
  *   - TEST TIMING, "no text before the ask, and no wait lifted before it": the text read took every reading up to the poll's
  *     success, so the swap's "Loading 4 cards…", drawn after the first ask with the frame long lifted, read as an early lift
  *     whenever the poll first looked after the swap. It stops at the first ask now, as the claim says. 2's focus is read in
@@ -151,13 +151,11 @@ const record = (page: Page) => page.evaluate(() => {
   const w = window as W
   w.__frameLog = []
   w.__frameRead = read
-  // every ask on screen with nothing waiting, in order (a replaced card is a second entry), and every row an ask was drawn in
+  // every ask on screen with nothing waiting, in order (a replaced card is a second entry)
   w.__asks = []
-  w.__rows = new Set()
   const asks = () => {
-    const s = a._session, e = a._openMini && a._openMini.el
+    const s = a._session
     if (!s || !read().ask || sheet.hasAttribute("aria-busy")) return
-    if (e && s.czOpen == null) w.__rows.add(e)
     const t = s.czOpen != null ? "moves at " + s.czOpen : "a card of " + s.keys[s.idx] + ", " + ((a._deckState || {})[s.keys[s.idx]]?.idx || 0)
     if (w.__asks[w.__asks.length - 1] !== t) w.__asks.push(t)
   }
@@ -203,7 +201,7 @@ async function landed(page: Page, f: W, what: string) {
   // new player's late swap (app.src.jsx `_practiceValueLanded`, round 2's M1: the value priced after the first card is drawn,
   // the untouched page opens the priced plan's first place, its deck on its way, "Loading 4 cards…" with the frame long gone)
   // was read as a frame lifted early whenever the poll first looked after it: red on CI three times on PRs with no app change
-  // (#529, #531 twice), red 8 of 8 here with the poll held until the swap. The boxes above are still read through the whole log
+  // (#529, #531 twice), red 8 of 8 here with the poll held until the swap (gone since v1.424.4). The boxes above are still read through the whole log
   const first = log.findIndex((r) => r.ask)
   expect(first, "premise: the first ask was read").toBeGreaterThan(0)
   // the bar's wait read too (#535's reader, L2): a bar lifted before its sheet, the card not in, is a wait lifted early

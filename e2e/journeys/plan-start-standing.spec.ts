@@ -16,13 +16,14 @@ import { barTakes, journey, masterListSeam } from "../dsl";
  *     fresh"), standing among the first two: under v1.423.0's price (winning plus half the share of the game) side control from
  *     below comes just before standing in the gi, and standing first in no-gi; until then standing was first in both. Until v1.398.0 this player got the weak spots (`orderStatus` "empty", order "oldest"): VISION1's one gap.
  *     A FAST TAPPER TOO (round 2, PR #523's reader, M1): the planner's chunk is held past the press (the warm-up lives in it, so
- *     the press lands before any price, by construction) and then let through. The plan the session opens with is the traffic
- *     order, said ("by how often they come up in your rolls"); when the value lands, the untouched session takes the priced
- *     plan, and its first place is that plan's. A session with one answer (its first place's moves confirmed; the CPU slowed 20x
+ *     the press lands before any price, by construction) and then let through. The empty frame waits for the one price that settles
+ *     the first place (v1.424.4), and the card it opens stays: one card shown, the priced plan's first place, and the rest of the
+ *     price puts its places behind it. A planner later than the frame's 3 s opens the traffic order's card, and that card stays
+ *     too, the priced places behind it. A session with one answer (its first place's moves confirmed; the CPU slowed 20x
  *     through CDP so the price is still out when the answer lands) keeps its rows and the plan it opened with.
- *     A DAY THAT OPENS ON MOVES (v1.400.0; CI run 49243864412 met the two sides of the price's race disagreeing): the landing
+ *     A DAY THAT OPENS ON MOVES (v1.400.0; CI run 49243864412 met the two sides of the price's race disagreeing): the page
  *     opens the priced plan's first place, as the button does and as a session priced before the press opens. Moves due at the
- *     first place (no card there) stay open, where the landing opened the place of the plan's first deck of cards; and a day of
+ *     first place (no card there) stay open through the landing; and a day of
  *     moves alone (no deck of cards at all) takes the priced plan, where it kept the traffic order and its value pending.
  *  2. "MORE NEW CARDS" says it prepares for the same roll: "More new cards · for rolls that start standing". On a DAY OF REVIEWS
  *     (a player owing more than the goal) the open still prices nothing (v1.340.0's rule, practice-order.spec.ts) and the button
