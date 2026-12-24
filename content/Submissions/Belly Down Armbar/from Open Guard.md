@@ -76,7 +76,7 @@ description: "The Belly Down Armbar from Open Guard catches an arm a passer exte
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Open Guard",
-  "description": "The Belly Down Armbar from Open Guard isolates a passing opponent's extended arm, swings a leg over their head to lock the armbar, then rotates belly-down so gravity and a hip bridge force a high-percentage elbow hyperextension.",
+  "description": "The Belly Down Armbar from Open Guard isolates a passing opponent's extended arm, swings a leg over their head to lock the armbar, then rotates belly-down so gravity and the hips pressing down force a high-percentage elbow hyperextension.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "The Belly Down Armbar from Open Guard catches an arm a passer exte
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Belly Down Armbar from Open Guard isolates a passing opponent's extended arm, swings a leg over their head to lock the armbar, then rotates belly-down so gravity and a hip bridge force a high-percentage elbow hyperextension.**
+**The Belly Down Armbar from Open Guard isolates a passing opponent's extended arm, swings a leg over their head to lock the armbar, then rotates belly-down so gravity and the hips pressing down force a high-percentage elbow hyperextension.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Arm Lock</span>
@@ -205,7 +205,7 @@ This submission demands precise timing during the transition from guard retentio
 
 - **Complete the prone position**: Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight agains...
 
-- **Apply finishing pressure progressively**: With your body prone and hips elevated, bridge upward gradually into the back of the opponent's elbo...
+- **Apply finishing pressure progressively**: With your body prone, press your hips down gradually into the back of the opponent's elbow while mai...
 
 
 ### Common Mistakes

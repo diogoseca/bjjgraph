@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Ushiro Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. Pivot around your chest toward their legs, then settle and attack the far arm."
+description: "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. Pivot around your chest to face their legs, then settle and attack the far arm."
 ---
 
 
@@ -32,8 +32,8 @@ description: "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. 
     },
     {
       "@type": "HowToStep",
-      "name": "Initiate hip rotation toward opponent's legs",
-      "text": "Using your chest as the fixed pivot point pressed into the opponent's sternum, begin swinging your hips from the head-side toward the leg-side of their body. Your posted far leg drives the rotation by stepping in an arc around the opponent. Keep your core tight and your chest heavy throughout the swing. The rotation should feel like your lower body is orbiting around your chest contact point.",
+      "name": "Initiate the turn to face opponent's legs",
+      "text": "Using your chest as the fixed pivot point pressed into the opponent's sternum, begin swinging your hips round to the head-side of their body, so that you turn to face their legs. Your posted far leg drives the rotation by stepping in an arc around the opponent. Keep your core tight and your chest heavy throughout the swing. The rotation should feel like your lower body is orbiting around your chest contact point.",
       "position": 3
     },
     {
@@ -130,7 +130,7 @@ description: "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Ushiro Kesa Gatame Attacker",
-  "description": "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. Pivot around your chest toward their legs, then settle and attack the far arm.",
+  "description": "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. Pivot around your chest to face their legs, then settle and attack the far arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -182,7 +182,7 @@ description: "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. 
 
 <section id="overview" class="content-section">
 
-Executing the Transition to Ushiro Kesa Gatame requires the top player to rotate 180 degrees while maintaining continuous chest pressure on the pinned opponent. The rotation pivots around the chest contact point, with the hips swinging from the head-side to the leg-side of the opponent's body. The critical skill is maintaining heavy downward pressure throughout the pivot so the bottom player cannot exploit the transitional movement to create space or initiate escapes. Properly executed, the opponent feels increased pressure during the transition rather than relief, because the rotation compresses their torso from a new angle before they can establish defensive frames for the new orientation.
+Executing the Transition to Ushiro Kesa Gatame requires the top player to rotate 180 degrees while maintaining continuous chest pressure on the pinned opponent. The rotation pivots around the chest contact point, with the hips swinging round to the head-side of the opponent's body. The critical skill is maintaining heavy downward pressure throughout the pivot so the bottom player cannot exploit the transitional movement to create space or initiate escapes. Properly executed, the opponent feels increased pressure during the transition rather than relief, because the rotation compresses their torso from a new angle before they can establish defensive frames for the new orientation.
 
 The transition creates an immediate tactical advantage by trapping the opponent's far arm, which was their primary defensive tool in standard Kesa Gatame. Once in Ushiro Kesa Gatame, the top player faces the opponent's legs with the far arm isolated under their armpit, opening direct pathways to Kimura, Americana, and arm triangle submissions without additional positional work.
 
@@ -234,7 +234,7 @@ The transition creates an immediate tactical advantage by trapping the opponent'
 
 1. **Assess position and confirm setup**: From established Kesa Gatame, confirm your head control is tight with your arm wrapped securely around the opponent's head. Your near arm traps their near arm under your armpit. Verify that your chest pressure is heavy on their upper torso and that your hips are low. Check that the opponent's far arm is not establishing a deep frame that could block your rotation.
 2. **Release head control and begin arm transition**: Release your head-controlling arm from around the opponent's head while maintaining heavy chest pressure to compensate. Immediately begin threading this arm toward the opponent's far arm. Your chest must increase its downward pressure during this phase to prevent the opponent from capitalizing on the momentary release of head control. This is the most vulnerable moment of the transition.
-3. **Initiate hip rotation toward opponent's legs**: Using your chest as the fixed pivot point pressed into the opponent's sternum, begin swinging your hips from the head-side toward the leg-side of their body. Your posted far leg drives the rotation by stepping in an arc around the opponent. Keep your core tight and your chest heavy throughout the swing. The rotation should feel like your lower body is orbiting around your chest contact point.
+3. **Initiate the turn to face opponent's legs**: Using your chest as the fixed pivot point pressed into the opponent's sternum, begin swinging your hips round to the head-side of their body, so that you turn to face their legs. Your posted far leg drives the rotation by stepping in an arc around the opponent. Keep your core tight and your chest heavy throughout the swing. The rotation should feel like your lower body is orbiting around your chest contact point.
 4. **Secure the far arm during rotation**: As your hips pass the midpoint of the rotation, your freed arm should clamp down on the opponent's far arm, trapping it under your armpit or securing it with an overhook. This arm isolation must happen during the rotation, not after, because the opponent's far arm becomes increasingly accessible as you pivot past perpendicular. Squeeze your elbow tight to your ribs to complete the clamp.
 5. **Complete rotation and establish base**: Finish the hip swing so that you are now facing the opponent's legs with your back toward their head. Immediately post your far leg wide and extend it for maximum base width. Your near leg bends underneath you for lateral stability. Your hips should be low and heavy, pressing into the opponent's near-side ribs. The rotation is complete when your chest faces their hips and your sternum drives into their upper chest from the reverse angle.
 6. **Consolidate Ushiro Kesa Gatame control**: Settle your weight fully into the new position by driving your chest down and sprawling your hips back slightly. Confirm your clamp on the opponent's far arm is secure. Adjust your base by widening your posted leg if the opponent begins to bridge. Your head should be low, near the opponent's far hip. Establish your breathing and begin evaluating submission and transition options from the new orientation.

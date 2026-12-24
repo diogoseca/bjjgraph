@@ -156,7 +156,7 @@
   ],
   "attacker": {
     "name": "from Reverse Scarf Attacker",
-    "description": "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Complete attacker guide covering setup mechanics, arm threading technique, hip transition, and finishing pressure for this high-percentage blood choke.",
+    "description": "The North-South Choke from Ushiro Kesa Gatame is finished by shoulder and chest, not by the arms. Walk in an arc, drop your shoulder and join your palms.",
     "overview": "Attacking the North-South Choke from Ushiro Kesa Gatame Hold requires understanding the precise sequence of arm threading, hip transition, and pressure application that transforms an already dominant pin into a fight-ending blood choke. The attacker leverages the reverse scarf hold's existing chest pressure and arm control to create a choking channel before the defender can establish effective neck defense. The key mechanical insight is that the choke does not come from arm squeezing alone but from the coordinated compression of the bicep against one carotid and the shoulder-chest structure against the opposite carotid. Mastering the hip transition from reverse scarf to north-south alignment while maintaining continuous pressure is the technical crux that separates successful finishes from failed attempts that alert the defender and give them time to escape.",
     "key_principles": [
       "Thread the choking arm deep beneath the opponent's neck before committing to the hip transition - depth of the arm determines choke tightness",
@@ -195,7 +195,7 @@
       {
         "step_number": 4,
         "action": "Begin Hip Transition to North-South",
-        "description": "While maintaining the arm beneath the neck, begin shifting your hips from the reverse scarf hold angle toward a north-south alignment. Walk your feet in an arc so that your body moves from a reverse-lateral position to a perpendicular chest-to-chest orientation. Maintain chest pressure throughout this transition by keeping your weight forward and down.",
+        "description": "While maintaining the arm beneath the neck, begin shifting your hips from the reverse scarf hold angle toward a north-south alignment. Walk your feet in an arc so that your body moves from a reverse-lateral position to an in-line, chest-to-chest orientation. Maintain chest pressure throughout this transition by keeping your weight forward and down.",
         "timing": "3-5 seconds for controlled hip walk"
       },
       {
@@ -483,7 +483,7 @@
   },
   "defender": {
     "name": "from Reverse Scarf Defender",
-    "description": "Defend and escape the North-South Choke from Ushiro Kesa Gatame Hold. Recognition cues, defensive timing, escape paths, and survival strategies for BJJ practitioners facing this blood choke.",
+    "description": "The North-South Choke from Ushiro Kesa Gatame needs an arm beneath your neck. Tuck your chin and shrug early, then bridge and turn in while their hips move.",
     "overview": "Defending the North-South Choke from Ushiro Kesa Gatame Hold requires early recognition and immediate defensive action, as the choke produces unconsciousness rapidly once locked. The defender's primary challenge is that they are already in a disadvantaged position beneath reverse scarf hold before the choke attack begins, meaning their defensive framing options and hip mobility are already compromised. Success depends on identifying the choke setup in its earliest stages and deploying defensive responses before the attacker completes the arm thread and hip transition. The critical defensive window exists between the moment the attacker begins threading their arm under your neck and the moment they lock their grip in north-south alignment. Once the choke is fully locked with bilateral carotid compression, escape becomes extremely difficult and tapping early is essential for training safety.",
     "key_principles": [
       "Recognize the choke setup at the earliest possible stage - the arm threading beneath your neck is the primary alarm signal that demands immediate defensive response",

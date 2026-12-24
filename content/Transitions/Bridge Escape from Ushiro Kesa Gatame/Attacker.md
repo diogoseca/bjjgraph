@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Ushiro Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Bridge Escape from Ushiro Kesa Gatame with proper timing, directional mechanics, and immediate follow-through to recover half guard from this challenging pin."
+description: "For the Bridge Escape from Ushiro Kesa Gatame, tuck your near elbow to your ribs and set your feet flat. Bridge as their weight shifts and turn at the peak."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Bridge Escape from Ushiro Kesa Gatame with proper timi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Ushiro Kesa Gatame Attacker",
-  "description": "Execute the Bridge Escape from Ushiro Kesa Gatame with proper timing, directional mechanics, and immediate follow-through to recover half guard from this challenging pin.",
+  "description": "For the Bridge Escape from Ushiro Kesa Gatame, tuck your near elbow to your ribs and set your feet flat. Bridge as their weight shifts and turn at the peak.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -217,7 +217,7 @@
       {
         "step_number": 6,
         "action": "Final Pressure",
-        "description": "Continue hip extension while maintaining wrist rotation until opponent taps. The finish requires coordination of both pressures - wrist rotation prevents the roll escape while hip drive loads the shoulder joint. Apply pressure progressively, never explosively. Be prepared for immediate tap as shoulder locks can damage quickly.",
+        "description": "Extend the hips slowly while maintaining wrist rotation; as soon as the shoulder resists, hold there and wait for the tap. The finish requires coordination of both pressures - wrist rotation prevents the roll escape while hip drive loads the shoulder joint. Apply pressure progressively, never explosively. Be prepared for immediate tap as shoulder locks can damage quickly.",
         "timing": "2-3 seconds to tap"
       },
       {
@@ -415,7 +415,7 @@
       },
       {
         "question": "Which structures does the tarikoplata attack, and why does that make it high-risk?",
-        "answer": "The tarikoplata attacks multiple structures simultaneously: the rotator cuff muscles (supraspinatus, infraspinatus, subscapularis, teres minor), the glenohumeral ligaments, the shoulder labrum, and the wrist ligaments. This multi-structure attack is what makes it high-risk - the compound pressure from hip extension combined with wrist rotation creates stress on the shoulder joint from two different vectors simultaneously. The rotator cuff is particularly vulnerable because the wrist rotation pre-loads internal rotation stress while the hip drive creates external rotation force, creating a shearing effect on the tendons. This bilateral stress can cause rapid failure of the tissue before pain signals allow for safe tapping.",
+        "answer": "The tarikoplata attacks multiple structures simultaneously: the rotator cuff muscles (supraspinatus, infraspinatus, subscapularis, teres minor), the glenohumeral ligaments, the shoulder labrum, and the wrist ligaments. This multi-structure attack is what makes it high-risk - the compound pressure from hip extension combined with wrist rotation creates stress on the shoulder joint from two different vectors simultaneously. The rotator cuff is particularly vulnerable because the wrist rotation pre-loads internal rotation stress and the hip drive adds to it in the same direction. This combined stress can cause rapid failure of the tissue before pain signals allow for safe tapping.",
         "safety_critical": true,
         "answer_line": "Multi-structure shoulder shear",
         "distractors": {
@@ -475,7 +475,7 @@
       },
       {
         "question": "How should you grip the wrist for maximum rotation and control through the tarikoplata finish?",
-        "answer": "For maximum rotational torque, grip the opponent's wrist with a four-finger grip wrapped around the ulnar side (pinky side) of their wrist, with your thumb pressing into their radial side (thumb side). This grip creates a lever that allows you to rotate their forearm while maintaining control. As you approach the finish, slide your grip slightly toward their hand, gripping the base of their palm, which increases mechanical advantage for rotation. Keep your elbow close to your body to use your entire arm and torso for rotation rather than just hand strength. The rotation direction should turn their palm toward their own head, which creates the maximum external rotation stress on the shoulder combined with your hip extension.",
+        "answer": "For maximum rotational torque, grip the opponent's wrist with a four-finger grip wrapped around the ulnar side (pinky side) of their wrist, with your thumb pressing into their radial side (thumb side). This grip creates a lever that allows you to rotate their forearm while maintaining control. As you approach the finish, slide your grip slightly toward their hand, gripping the base of their palm, which increases mechanical advantage for rotation. Keep your elbow close to your body to use your entire arm and torso for rotation rather than just hand strength. The rotation direction should turn their palm toward their own head, which creates the maximum internal rotation stress on the shoulder combined with your hip extension.",
         "safety_critical": false,
         "answer_line": "4-finger grip, rotate palm to head",
         "distractors": {

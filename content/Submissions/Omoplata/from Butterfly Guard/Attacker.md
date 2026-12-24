@@ -51,7 +51,7 @@ description: "Execute the Omoplata from Butterfly Guard with hook elevation setu
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Finishing Pressure",
-      "text": "Sit up tall and lean forward over the opponent's trapped arm while maintaining hip control. The combination of your body weight, perpendicular hip position, and leg pressure creates rotational torque on the shoulder joint. Apply pressure slowly and progressively over 4-6 seconds until the opponent taps.",
+      "text": "Sit up tall and lean forward over the opponent's trapped arm while maintaining hip control. The combination of your body weight, perpendicular hip position, and leg pressure creates rotational torque on the shoulder joint. Apply pressure slowly and progressively over 4-6 seconds; as soon as the shoulder resists, hold there and wait for the tap.",
       "position": 6
     }
   ],
@@ -103,7 +103,7 @@ description: "Execute the Omoplata from Butterfly Guard with hook elevation setu
       "name": "What cues show the omoplata has reached the shoulder's end range and a tap is imminent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As you walk your hips away and lean forward, the opponent's shoulder reaches its rotational limit when their elbow points upward and the upper arm can no longer internally rotate. Their torso pins flat with the trapped arm wound tight; at this point even small increments of forward lean generate sharp pressure, so apply the final degrees slowly and expect the tap immediately."
+        "text": "As you walk your hips away and lean forward, the opponent's shoulder reaches its rotational limit when their elbow points upward and the upper arm can no longer internally rotate. Their torso pins flat with the trapped arm wound tight; at this point even small increments of forward lean generate sharp pressure, so stop leaning, hold, and wait for the tap."
       }
     },
     {
@@ -309,7 +309,7 @@ Attacking the Omoplata from Butterfly Guard requires mastery of the transition f
 3. **Rotate Hips and Swing Leg Over**: As the opponent is elevated and off-balance, rotate your hips toward the overhook side and swing your far leg up and over the opponent's shoulder and head. Your shin should land across their upper back with your calf controlling the back of their neck. Maintain the overhook throughout this rotation. (Timing: 1-2 seconds, fluid rotation with the elevation)
 4. **Sit Through to Perpendicular Angle**: Complete the hip rotation by sitting through to a position perpendicular to the opponent's body. Your legs should be stacked on their back with the attacking leg controlling their shoulder. Release the overhook grip and immediately transition to controlling their far hip or belt to prevent the forward roll escape. (Timing: 1-2 seconds to establish perpendicular position)
 5. **Secure Hip Control and Flatten Opponent**: Grip the opponent's far hip, belt, or pants to anchor them in place. Use your near arm to post on the mat for base and stability. Walk your hips away from the opponent to flatten their upper body against the mat, progressively increasing the rotational pressure on the trapped shoulder joint. (Timing: 2-3 seconds to establish dominant finishing position)
-6. **Apply Progressive Finishing Pressure**: Sit up tall and lean forward over the opponent's trapped arm while maintaining hip control. The combination of your body weight, perpendicular hip position, and leg pressure creates rotational torque on the shoulder joint. Apply pressure slowly and progressively over 4-6 seconds until the opponent taps. (Timing: 4-6 seconds minimum for safe pressure application)
+6. **Apply Progressive Finishing Pressure**: Sit up tall and lean forward over the opponent's trapped arm while maintaining hip control. The combination of your body weight, perpendicular hip position, and leg pressure creates rotational torque on the shoulder joint. Apply pressure slowly and progressively over 4-6 seconds; as soon as the shoulder resists, hold there and wait for the tap. (Timing: 4-6 seconds minimum for safe pressure application)
 
 
 </section>

@@ -95,7 +95,7 @@ description: "The Short Choke from Harness works around a tucked chin. Slide you
       "name": "What control elements must be established before committing to the Short Choke from Harness?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You need an established seatbelt grip with the over-arm on the choking side positioned near the neck, at least one hook inserted for lower body control, maintained chest-to-back pressure with no space between torsos, and the opponent's primary defensive hand either controlled or momentarily redirected. Attempting the choke without these prerequisites significantly reduces the success rate and risks losing the dominant four-point back position."
+        "text": "You need an established seatbelt grip with the over-arm on the choking side positioned near the neck, at least one hook inserted for lower body control, maintained chest-to-back pressure with no space between torsos, and the opponent's primary defensive hand either controlled or momentarily redirected. Attempting the choke without these prerequisites significantly reduces the success rate and risks losing the dominant back position."
       }
     },
     {

@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock from X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the ankle lock from X-Guard in BJJ. Recognition cues, escape techniques, defensive options, and training progressions for effective submission defense."
+description: "Against the Ankle Lock from X-Guard, act when they drop their upper grips to reach for your ankle. Keep the trapped knee bent and pull the foot out early."
 ---
 
 
@@ -26,7 +26,7 @@ description: "Defend against the ankle lock from X-Guard in BJJ. Recognition cue
     },
     {
       "@type": "HowToStep",
-      "name": "Boot defense with toe pointing combined with knee rotation to neutralize Achilles pressure",
+      "name": "Boot defense with toes pulled up, combined with knee rotation to neutralize Achilles pressure",
       "text": "When the figure-four grip is already partially or fully secured but the attacker has not yet achieved perpendicular alignment or begun hip extension If successful: You stall the submission and force the attacker to release or transition, buying time for a more complete escape or grip strip",
       "position": 2
     },
@@ -67,7 +67,7 @@ description: "Defend against the ankle lock from X-Guard in BJJ. Recognition cue
       "name": "They have a figure-four grip on your ankle — what is your defensive sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Begin boot defense by pointing your toes and flexing your foot to create space between the Achilles tendon and the attacker's wrist blade. Simultaneously rotate your knee inward toward the attacker to reduce ankle extension leverage. With your free leg, post on the attacker's hip or bicep to create a frame preventing them from achieving full hip extension. If these defenses stall the submission, work to strip the figure-four grip by inserting your free hand between their clasped hands and peeling the top hand away. Throughout this sequence remain ready to tap immediately if pressure becomes dangerous to your ankle or Achilles tendon."
+        "text": "Begin boot defense by flexing your foot and pulling your toes toward your shin to create space between the Achilles tendon and the attacker's wrist blade. Simultaneously rotate your knee inward toward the attacker to reduce ankle extension leverage. With your free leg, post on the attacker's hip or bicep to create a frame preventing them from achieving full hip extension. If these defenses stall the submission, work to strip the figure-four grip by inserting your free hand between their clasped hands and peeling the top hand away. Throughout this sequence remain ready to tap immediately if pressure becomes dangerous to your ankle or Achilles tendon."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Defend against the ankle lock from X-Guard in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock from X-Guard Defender",
-  "description": "Defend against the ankle lock from X-Guard in BJJ. Recognition cues, escape techniques, defensive options, and training progressions for effective submission defense.",
+  "description": "Against the Ankle Lock from X-Guard, act when they drop their upper grips to reach for your ankle. Keep the trapped knee bent and pull the foot out early.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -241,7 +241,7 @@ Defending the ankle lock from X-Guard demands early recognition and systematic r
 - Recognize the transition from sweep threat to submission attempt through attacker grip changes and hip repositioning as early as possible
 - Address the ankle lock attempt immediately — waiting allows the attacker to improve grip quality and transition to more dangerous leg entanglements
 - Keep the knee of the trapped leg bent and pulled toward your body to reduce ankle extension leverage and limit the attacker's finishing angle
-- Use boot defense (pointing toes, flexing foot) as a secondary measure while working primary escapes through foot extraction or positional advancement
+- Use boot defense (foot flexed, toes pulled toward your shin) as a secondary measure while working primary escapes through foot extraction or positional advancement
 - Maintain composure and execute systematic defense rather than explosive panicked movements that often worsen positioning and expose the knee to rotational attacks
 - Prioritize complete disengagement from the leg entanglement over winning grip fights — escaping the position entirely is safer than neutralizing one submission while remaining entangled
 
@@ -263,7 +263,7 @@ Defending the ankle lock from X-Guard demands early recognition and systematic r
 - **If successful**: You escape the leg entanglement entirely and can re-establish standing base or begin passing the now-compromised guard
 - **Risk**: If timed too late, pulling the foot back can actually tighten the attacker's grip and accelerate the transition to Ashi Garami
 
-### 2. Boot defense with toe pointing combined with knee rotation to neutralize Achilles pressure
+### 2. Boot defense with toes pulled up, combined with knee rotation to neutralize Achilles pressure
 
 - **When to use**: When the figure-four grip is already partially or fully secured but the attacker has not yet achieved perpendicular alignment or begun hip extension
 - **Targets**: [[Positions/X-Guard]]

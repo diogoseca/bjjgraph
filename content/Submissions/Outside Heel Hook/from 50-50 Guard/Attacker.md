@@ -57,7 +57,7 @@ description: "The Outside Heel Hook from 50-50 Guard depends on showing the heel
     {
       "@type": "HowToStep",
       "name": "Apply finishing rotation with hip extension",
-      "text": "Extend your hips forward while rotating the opponent's heel laterally away from their body through the figure-four grip. Apply pressure slowly and progressively over at least five seconds, increasing rotational force incrementally. The combination of hip extension driving the knee line forward and lateral heel rotation creates the breaking mechanism that forces the tap.",
+      "text": "Extend your hips forward while rotating the opponent's heel laterally away from their body through the figure-four grip. Turn slowly over at least five seconds until the slack is gone, then hold there and wait for the tap. The combination of hip extension driving the knee line forward and lateral heel rotation creates the breaking mechanism that forces the tap.",
       "position": 7
     }
   ],
@@ -278,7 +278,7 @@ Attacking with the outside heel hook from 50-50 guard requires establishing insi
 4. **Lock the figure-four grip on the heel**: Thread your attacking forearm behind the exposed heel with your wrist bone seated firmly against the Achilles tendon. Clasp your hands in a figure-four configuration with the gripping hand cupping your own wrist. Keep your elbow tight to your ribcage to prevent the opponent from stripping the grip by attacking your elbow. (Timing: 1-2 seconds to secure the grip once heel is exposed)
 5. **Secure the knee line**: Pinch your knees together around the opponent's leg just above their knee joint. This knee line control is essential because it prevents the spinning defense where the opponent rotates their entire body toward the direction of heel rotation to relieve pressure. Without knee line control, the heel hook loses all finishing power. (Timing: Simultaneous with or immediately after locking the figure-four)
 6. **Create the finishing angle with hip positioning**: Angle your hips so they face perpendicular to the opponent's trapped leg rather than parallel. This perpendicular alignment maximizes the rotational leverage your hip extension generates through the figure-four grip. Slight adjustments of a few inches in hip position dramatically change the mechanical advantage of the finish. (Timing: 1-2 seconds of positional adjustment)
-7. **Apply finishing rotation with hip extension**: Extend your hips forward while rotating the opponent's heel laterally away from their body through the figure-four grip. Apply pressure slowly and progressively over at least five seconds, increasing rotational force incrementally. The combination of hip extension driving the knee line forward and lateral heel rotation creates the breaking mechanism that forces the tap. (Timing: 5-7 seconds of slow progressive pressure until tap)
+7. **Apply finishing rotation with hip extension**: Extend your hips forward while rotating the opponent's heel laterally away from their body through the figure-four grip. Turn slowly over at least five seconds until the slack is gone, then hold there and wait for the tap. The combination of hip extension driving the knee line forward and lateral heel rotation creates the breaking mechanism that forces the tap. (Timing: 5-7 seconds until the slack is gone, then hold)
 
 
 </section>

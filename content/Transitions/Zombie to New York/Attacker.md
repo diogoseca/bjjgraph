@@ -4,7 +4,7 @@
 
 ---
 title: "Zombie to New York Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The bottom Zombie player completes the contested hand-clearing action, places the hand on the mat, and establishes the knee hug that defines completed New York control."
+description: "In Zombie to New York, keep your first high leg connected while you clear the opposing hand to the mat. Only then hug the knee to complete the position."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The bottom Zombie player completes the contested hand-clearing act
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Zombie to New York Attacker",
-  "description": "The bottom Zombie player completes the contested hand-clearing action, places the hand on the mat, and establishes the knee hug that defines completed New York control.",
+  "description": "In Zombie to New York, keep your first high leg connected while you clear the opposing hand to the mat. Only then hug the knee to complete the position.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

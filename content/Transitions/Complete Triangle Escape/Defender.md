@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Triangle Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent the complete triangle escape as the attacking triangle holder. Guide to maintaining triangle integrity, countering escape attempts, and transitioning to secondary attacks."
+description: "Holding the triangle against the Complete Triangle Escape, keep your hips high and at an angle. Scoot along as they circle, lock again or go for the armbar."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Prevent the complete triangle escape as the attacking triangle hol
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Triangle Escape Defender",
-  "description": "Prevent the complete triangle escape as the attacking triangle holder. Guide to maintaining triangle integrity, countering escape attempts, and transitioning to secondary attacks.",
+  "description": "Holding the triangle against the Complete Triangle Escape, keep your hips high and at an angle. Scoot along as they circle, lock again or go for the armbar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

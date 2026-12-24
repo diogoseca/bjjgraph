@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass from Knee Shield Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Smash Pass from Knee Shield in BJJ. Recognition cues, defensive frames, underhook counters, and sweep opportunities when your opponent attempts to collapse your knee shield."
+description: "Keep the Smash Pass from Knee Shield off by pushing out with your shin. Never let your hips go flat. Frame on the shoulder, or thread an underhook and come up."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Smash Pass from Knee Shield in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass from Knee Shield Defender",
-  "description": "Defend against the Smash Pass from Knee Shield in BJJ. Recognition cues, defensive frames, underhook counters, and sweep opportunities when your opponent attempts to collapse your knee shield.",
+  "description": "Keep the Smash Pass from Knee Shield off by pushing out with your shin. Never let your hips go flat. Frame on the shoulder, or thread an underhook and come up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

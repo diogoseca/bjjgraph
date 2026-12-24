@@ -51,7 +51,7 @@ description: "Execute the Kimura from Butterfly Guard with precise grip mechanic
     {
       "@type": "HowToStep",
       "name": "Finish with controlled rotation",
-      "text": "Drive the opponent's wrist behind their back using hip rotation and core engagement while keeping the elbow pinned to your torso. Apply slow, steady rotational pressure on the shoulder joint, painting the wrist toward the ceiling. Maintain hook pressure throughout to prevent escape.",
+      "text": "Drive the opponent's wrist behind their back using hip rotation and core engagement while keeping the elbow pinned to your torso. Apply slow, steady rotational pressure on the shoulder joint, painting the wrist toward the ceiling. At firm resistance, hold there and wait for the tap. Maintain hook pressure throughout to prevent escape.",
       "position": 6
     }
   ],
@@ -317,7 +317,7 @@ Attacking the Kimura from Butterfly Guard requires coordinating upper body grip 
 3. **Establish the figure-four grip**: Thread your opposite arm over the opponent's trapped arm and grip your own wrist to complete the figure-four lock. Your forearm should press against the back of their forearm just above the wrist, creating the lever for rotation. (Timing: 1-2 seconds)
 4. **Adjust angle and hooks**: Angle your body so your chest faces the opponent's trapped shoulder. Maintain the near-side hook to prevent them from pulling away, and use the far-side hook to elevate slightly, compromising their base and creating rotational clearance. (Timing: 1-3 seconds)
 5. **Break defensive grip**: If the opponent grabs their own shorts, belt, or opposite hand to defend, use a combination of wrist peeling, hip bumps with the hooks, and angle changes to separate their hands. Pull their elbow tight to your body and use short, sharp hip movements to break the connection. (Timing: 2-5 seconds)
-6. **Finish with controlled rotation**: Drive the opponent's wrist behind their back using hip rotation and core engagement while keeping the elbow pinned to your torso. Apply slow, steady rotational pressure on the shoulder joint, painting the wrist toward the ceiling. Maintain hook pressure throughout to prevent escape. (Timing: 2-4 seconds)
+6. **Finish with controlled rotation**: Drive the opponent's wrist behind their back using hip rotation and core engagement while keeping the elbow pinned to your torso. Apply slow, steady rotational pressure on the shoulder joint, painting the wrist toward the ceiling. At firm resistance, hold there and wait for the tap. Maintain hook pressure throughout to prevent escape. (Timing: 2-4 seconds)
 
 
 </section>

@@ -57,7 +57,7 @@ description: "The Toe Hold from Honey Hole starts as a heel attack, so keep thre
     {
       "@type": "HowToStep",
       "name": "Complete the finish",
-      "text": "Continue steady pressure until the opponent taps. If resistance continues, increase pressure gradually while maintaining your leg triangle. Your body weight should assist the finish by settling your hips slightly forward. Be ready to release immediately upon any tap signal.",
+      "text": "Hold steady pressure and wait for the tap. If no tap comes, add nothing: keep your leg triangle and ask them, or let go. Let your body weight hold the pressure for you, with your hips settled slightly forward. Be ready to release immediately upon any tap signal.",
       "position": 7
     }
   ],
@@ -109,7 +109,7 @@ description: "The Toe Hold from Honey Hole starts as a heel attack, so keep thre
       "name": "What is the most common finishing error when applying the toe hold from Honey Hole?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common finishing error is applying rotational pressure too quickly. Practitioners accustomed to heel hooks apply sudden twisting force, but the smaller joints of the foot fail with less force and less warning than knee ligaments. The toe hold requires 5-7 seconds of gradual pressure. Rushing the finish risks serious injury to training partners and also reduces mechanical efficiency since the figure-four works best with steady progressive torque."
+        "text": "The most common finishing error is applying rotational pressure too quickly. Practitioners accustomed to heel hooks apply sudden twisting force, but the smaller joints of the foot fail with little force and almost no warning. The toe hold requires 5-7 seconds of gradual pressure. Rushing the finish risks serious injury to training partners and also reduces mechanical efficiency since the figure-four works best with steady progressive torque."
       }
     },
     {
@@ -278,7 +278,7 @@ Executing the toe hold from Honey Hole requires maintaining your inside leg tria
 4. **Establish figure-four grip**: Secure the figure-four by grabbing your own wrist with your free hand, creating a kimura-style configuration on the foot. Your forearm crosses the sole of the foot with your wrist positioned at the ball. The figure-four multiplies your rotational force through mechanical advantage. (Timing: 1-2 seconds to lock the grip)
 5. **Align rotational angle**: Position your arms so the rotational force will twist the foot medially, toward the center of the opponent's body. Pull the toes toward your chest slightly to take up slack. Your elbows should be close to your ribs to maximize leverage through the figure-four configuration. (Timing: 1 second for alignment)
 6. **Apply controlled rotational pressure**: Begin slow, steady rotational pressure by driving your elbows toward your own ribs while twisting the foot inward. The pressure attacks the ankle ligaments, midfoot joints, and Lisfranc joint simultaneously. Apply pressure over 5-7 seconds minimum. Never jerk or snap. (Timing: 5-7 seconds minimum application)
-7. **Complete the finish**: Continue steady pressure until the opponent taps. If resistance continues, increase pressure gradually while maintaining your leg triangle. Your body weight should assist the finish by settling your hips slightly forward. Be ready to release immediately upon any tap signal. (Timing: 2-5 seconds to finish after pressure begins)
+7. **Complete the finish**: Hold steady pressure and wait for the tap. If no tap comes, add nothing: keep your leg triangle and ask them, or let go. Let your body weight hold the pressure for you, with your hips settled slightly forward. Be ready to release immediately upon any tap signal. (Timing: 2-5 seconds to finish after pressure begins)
 
 
 </section>

@@ -225,7 +225,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled lateral rotation",
-        "description": "While maintaining hip extension, rotate the heel laterally toward the outside of the opponent's knee using your entire upper body, not just your arms. The rotation should be slow, progressive, and controlled over a minimum of 5-7 seconds in training. Feel for the breaking point and stop immediately upon tap. The lateral rotation attacks the LCL and ACL simultaneously.",
+        "description": "While maintaining hip extension, rotate the heel laterally toward the outside of the opponent's knee using your entire upper body, not just your arms. The rotation should be slow, progressive, and controlled over a minimum of 5-7 seconds in training. When the slack is gone, hold there and wait for the tap. The lateral rotation attacks the LCL and ACL simultaneously.",
         "timing": "5-7 seconds minimum progressive rotation"
       }
     ],
@@ -458,7 +458,7 @@
         "distractors": {
           "plausible": [
             "Always release and reset guard",
-            "Stop rotating to be safe"
+            "Turn harder before they get out"
           ],
           "trap": [
             "Let go and chase a takedown"

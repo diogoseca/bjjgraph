@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the bridge-and-roll reversal from scarf hold top in BJJ. Recognize bridge setup indicators, maintain base under explosive bridging, and counter with mount transition."
+description: "Beat the Bridge from Kesa Gatame before the arm trap and leg hook are set. Post your far arm wide, stretch the back leg, and step over to Mount if they lift."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the bridge-and-roll reversal from scarf hold top in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Kesa Gatame Defender",
-  "description": "Defend against the bridge-and-roll reversal from scarf hold top in BJJ. Recognize bridge setup indicators, maintain base under explosive bridging, and counter with mount transition.",
+  "description": "Beat the Bridge from Kesa Gatame before the arm trap and leg hook are set. Post your far arm wide, stretch the back leg, and step over to Mount if they lift.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

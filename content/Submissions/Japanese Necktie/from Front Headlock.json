@@ -217,7 +217,7 @@
       {
         "step_number": 6,
         "action": "Maintain Position Through Tap",
-        "description": "Continue driving your hips forward and shoulder into their neck while keeping their arm trapped. The choke should tighten progressively as you increase hip extension. Monitor your partner closely for tap signals, as this choke can render opponents unconscious rapidly once fully locked. In training, maintain steady pressure rather than explosive force. Release immediately upon any tap signal. The finish position should have your legs fully extended, hips high, back arched, and shoulder driving into their neck.",
+        "description": "Continue driving your hips forward and shoulder into their neck while keeping their arm trapped. The choke should tighten progressively as you increase hip extension. Monitor your partner closely for tap signals, as this choke can render opponents unconscious rapidly once fully locked. In training, maintain steady pressure rather than explosive force. Release immediately upon any tap signal, and at once if they go limp. The finish position should have your legs fully extended, hips high, back arched, and shoulder driving into their neck.",
         "timing": "2-4 seconds until tap in training"
       },
       {
@@ -283,7 +283,7 @@
       {
         "error": "Applying explosive, jerking pressure instead of gradual compression",
         "consequence": "Risk of trachea damage, neck injury, or causing partner to panic and sustain injury while attempting escape",
-        "correction": "In training, apply pressure gradually over 5-7 seconds. Use smooth, controlled hip extension. Save explosive application only for competition scenarios. Your training partner should have time to recognize the choke and tap safely."
+        "correction": "In training, apply pressure gradually over 5-7 seconds. Use smooth, controlled hip extension. In competition too, tighten steadily and never with a jerk. Your training partner should have time to recognize the choke and tap safely."
       },
       {
         "error": "Raising your head higher than opponent's head during setup",
@@ -411,7 +411,7 @@
       },
       {
         "question": "They posture and lift their head during your Japanese Necktie setup: how do you adjust?",
-        "answer": "When an opponent lifts their head during Japanese Necktie setup, immediately tighten your grip around their neck and use the opportunity to sink your choking arm deeper under their chin. Their postured position actually makes the neck more accessible. Drop your weight sharply while pulling their head down with your arm, then immediately begin your rotation to perpendicular angle. If they continue lifting despite pressure, transition to a standing guillotine by releasing the arm trap momentarily but maintaining deep neck control. Their upward momentum can be redirected into a pulling motion that accelerates your submission setup rather than allowing their escape.",
+        "answer": "When an opponent lifts their head during Japanese Necktie setup, immediately tighten your grip around their neck and use the opportunity to sink your choking arm deeper under their chin. Their postured position actually makes the neck more accessible. Drop your weight while steadily pulling their head down with your arm, then immediately begin your rotation to perpendicular angle. If they continue lifting despite pressure, transition to a standing guillotine by releasing the arm trap momentarily but maintaining deep neck control. Their upward momentum can be redirected into a pulling motion that accelerates your submission setup rather than allowing their escape.",
         "safety_critical": false,
         "answer_line": "Drop weight, pull head down",
         "distractors": {

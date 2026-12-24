@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag from DLR Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the leg drag pass from De La Riva Guard. Step-by-step grip sequences, hook clearing mechanics, drag execution, and passing chains for systematic DLR passing."
+description: "The Leg Drag from DLR must not pause once the hook is cleared. Pull their leg across as you step past their hip, press your hip into theirs and add a crossface."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the leg drag pass from De La Riva Guard. Step-by-step grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag from DLR Attacker",
-  "description": "Execute the leg drag pass from De La Riva Guard. Step-by-step grip sequences, hook clearing mechanics, drag execution, and passing chains for systematic DLR passing.",
+  "description": "The Leg Drag from DLR must not pause once the hook is cleared. Pull their leg across as you step past their hip, press your hip into theirs and add a crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

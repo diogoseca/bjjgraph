@@ -21,7 +21,7 @@ description: "With the Turn and Extract from Kneebar, post your free hand and tu
     {
       "@type": "HowToStep",
       "name": "Assess kneebar angle and rotation direction",
-      "text": "Identify the direction of extension pressure being applied to your knee joint and determine the optimal rotation direction. Feel whether the attacker's hips are driving directly into the back of the knee or at an angle, which dictates your turning path toward their body.",
+      "text": "Identify the direction of extension pressure being applied to your knee joint and determine the optimal rotation direction. Feel whether the attacker's hips are driving straight into the front of the knee or at an angle, which dictates your turning path toward their body.",
       "position": 1
     },
     {
@@ -93,7 +93,7 @@ description: "With the Turn and Extract from Kneebar, post your free hand and tu
       "name": "What grip configuration on your leg makes the turn and extract most difficult to execute?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A tight figure-four grip with the attacker's arms positioned around the lower calf, combined with their hips pressed directly against the back of the knee joint. This configuration creates maximum leverage and makes rotation harder because the grip is close to the fulcrum point. When facing this grip, keep the knee bent and loosen their clasped hands with your free hand before you turn."
+        "text": "A tight figure-four grip with the attacker's arms positioned around the lower calf, combined with their hips pressed tight just above the kneecap. This configuration creates maximum leverage and makes rotation harder because the grip is close to the fulcrum point. When facing this grip, keep the knee bent and loosen their clasped hands with your free hand before you turn."
       }
     },
     {
@@ -229,7 +229,7 @@ The turn and extract is the primary escape technique when caught in kneebar cont
 
 <p class="section-subtitle">How do you execute Turn and Extract from Kneebar step by step?</p>
 
-1. **Assess kneebar angle and rotation direction**: Identify the direction of extension pressure being applied to your knee joint and determine the optimal rotation direction. Feel whether the attacker's hips are driving directly into the back of the knee or at an angle, which dictates your turning path toward their body.
+1. **Assess kneebar angle and rotation direction**: Identify the direction of extension pressure being applied to your knee joint and determine the optimal rotation direction. Feel whether the attacker's hips are driving straight into the front of the knee or at an angle, which dictates your turning path toward their body.
 2. **Post free hand and create initial frame**: Use your free hand to post firmly on the mat while creating a frame against the attacker's hip or torso. This frame establishes the space necessary to initiate hip rotation without being pulled deeper into the kneebar control configuration.
 3. **Initiate explosive hip rotation toward attacker**: Turn your hips decisively toward the attacker's body, rotating the captured knee away from the extension line. This is the single most critical movement in the escape because it immediately neutralizes the hyperextension threat by collapsing the lever angle.
 4. **Bend captured knee and pull heel to glute**: As you rotate, actively bend the captured knee and pull the heel toward your glute to reduce the lever arm available to the attacker. The combination of rotation and knee bend creates maximum slack in their grip configuration and prevents re-extension.

@@ -373,7 +373,7 @@
         "distractors": {
           "plausible": [
             "Fast but controlled, one second",
-            "Hold static, wait for the tap"
+            "Slow at first, fast at the end"
           ],
           "trap": [
             "Explosive snap for a fast tap"
@@ -440,7 +440,7 @@
   },
   "defender": {
     "name": "Kimura from Gift Wrap Defender",
-    "description": "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition cues, early prevention, and escape paths to recover guard or prevent the shoulder lock finish.",
+    "description": "Against the Kimura from Gift Wrap, act as they change grips, before the figure four locks. Hold your own belt or shorts with the trapped hand to stall it.",
     "overview": "Defending the Kimura from Gift Wrap requires recognizing the submission threat while managing the already compromised position of having one arm trapped across your body. The critical defensive window occurs during the attacker's grip transition from Gift Wrap threading to the figure-four Kimura configuration, when control momentarily loosens. Early recognition of the Kimura setup allows you to address the submission before the figure-four is locked in, when escape becomes significantly more difficult. Understanding the specific vulnerabilities created by the Gift Wrap arm trap is essential for prioritizing defensive actions and timing escape attempts effectively.",
     "key_principles": [
       "Recognize the Kimura setup early - defense becomes exponentially harder once the figure-four is locked",

@@ -71,7 +71,7 @@ description: "The Armbar from Guard attacks the elbow from your back: pull the a
       "name": "Armbar from Guard: why finish slowly and progressively in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Slow, progressive application allows your training partner adequate time to recognize the danger and tap before injury occurs. Elbow joints can be damaged in fractions of a second with explosive pressure, potentially requiring surgery and months of recovery. The elbow joint has less sensory feedback than other joints, so partners may not feel pain until structural damage is already occurring. Training is about learning and improvement, not injury, so controlled application is essential for long-term training partner relationships and safety culture."
+        "text": "Slow, progressive application allows your training partner adequate time to recognize the danger and tap before injury occurs. Elbow joints can be damaged in fractions of a second with explosive pressure, potentially requiring surgery and months of recovery. Your partner may not feel pain until structural damage is already occurring, so do not wait for a sign of pain. Training is about learning and improvement, not injury, so controlled application is essential for long-term training partner relationships and safety culture."
       }
     },
     {

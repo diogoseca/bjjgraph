@@ -4,7 +4,7 @@
 
 ---
 title: "Zombie Bottom | BJJ Position Guide | BJJ Graph"
-description: "Zombie bottom perspective: Maintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward."
+description: "In Zombie Bottom, keep Mission Control and work your free arm through the gap near their hand. Guide it to the mat, cover the arm and close the knee hug."
 ---
 
 
@@ -97,7 +97,7 @@ description: "Zombie bottom perspective: Maintain posture control while freeing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Zombie Bottom",
-  "description": "Zombie bottom perspective: Maintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward.",
+  "description": "In Zombie Bottom, keep Mission Control and work your free arm through the gap near their hand. Guide it to the mat, cover the arm and close the knee hug.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

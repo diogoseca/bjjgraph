@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Shoulder of Justice Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Kimura from Shoulder of Justice in BJJ. Recognition cues, grip defense techniques, escape timing, and guard recovery strategies against this high-percentage shoulder lock."
+description: "The Kimura from Shoulder of Justice needs your near arm to reach out. Keep it tight despite the jaw pressure, clasp your hands and shrimp your hips away."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend the Kimura from Shoulder of Justice in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Shoulder of Justice Defender",
-  "description": "Defend the Kimura from Shoulder of Justice in BJJ. Recognition cues, grip defense techniques, escape timing, and guard recovery strategies against this high-percentage shoulder lock.",
+  "description": "The Kimura from Shoulder of Justice needs your near arm to reach out. Keep it tight despite the jaw pressure, clasp your hands and shrimp your hips away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Carni Release to Guard | BJJ Technique | BJJ Graph"
-description: "The Carni holder releases wrist and shoulder pressure, opens the leg-assisted arm clamp, and restores a facing guard with inside frames and comfortable knee alignment."
+description: "Carni Release to Guard gives up the shoulder lock in a controlled way. The bottom player opens the leg clamp, keeps a frame inside and returns to Closed Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Carni holder releases wrist and shoulder pressure, opens the l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Carni Release to Guard",
-  "description": "The Carni holder releases wrist and shoulder pressure, opens the leg-assisted arm clamp, and restores a facing guard with inside frames and comfortable knee alignment.",
+  "description": "Carni Release to Guard gives up the shoulder lock in a controlled way. The bottom player opens the leg clamp, keeps a frame inside and returns to Closed Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

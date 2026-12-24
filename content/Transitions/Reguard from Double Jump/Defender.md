@@ -179,7 +179,7 @@ As the defender against the reguard from Double Jump, your objective is to maint
 
 <p class="section-subtitle">What are the key principles for defending Reguard from Double Jump?</p>
 
-- Maintain heavy chest-to-back pressure to eliminate the space needed for hip escape and guard closure
+- Maintain heavy chest-to-chest pressure to eliminate the space needed for hip escape and guard closure
 - Control the opponent's hips with your body positioning to prevent the angular movement required for reguarding
 - Recognize reguard attempts early through tactile cues and respond immediately before the movement develops
 - Use the opponent's reguard attempt as an opportunity to advance position rather than simply preventing the recovery

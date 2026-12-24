@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Guard Pass from Leg Entanglement Attacker",
-    "description": "Execute the Guard Pass from Leg Entanglement as the top player. Step-by-step extraction mechanics, hook clearing sequences, and passing techniques to advance from leg entanglements to side control.",
+    "description": "In the Guard Pass from Leg Entanglement, check for a submission before you pull. Take a collar tie, wrist or underhook and stay low while you clear the hooks.",
     "overview": "As the attacker executing the Guard Pass from Leg Entanglement, your objective is to systematically disengage from your opponent's leg control structures and advance to side control. This requires reading which entanglement configuration you are caught in, identifying which hooks and grips must be stripped first to minimize submission exposure, and executing the extraction in a sequence that maintains your base against sweeps throughout the pass. The attacker must balance urgency—since remaining in the entanglement allows the bottom player to improve their position toward saddle or inside ashi—with technical precision, since rushed extraction attempts create the openings that lead to sweeps, deeper entanglement, or submission finishes on your exposed heel. Success depends on establishing an upper body anchor before addressing the lower body, stripping hooks in the correct danger-priority order, and accelerating through the final pass phase once legs are cleared.",
     "key_principles": [
       "Establish upper body control before attempting leg extraction—a collar tie, wrist grip, or underhook anchors your base and prevents sweeps during the disengagement process",
@@ -379,7 +379,7 @@
   },
   "defender": {
     "name": "Guard Pass from Leg Entanglement Defender",
-    "description": "Defend the Guard Pass from Leg Entanglement in BJJ. Recognition cues, hook re-pummeling, sweep timing, and counter-attacks for the bottom player maintaining leg entanglement control.",
+    "description": "To stop the Guard Pass from Leg Entanglement, circle your foot back in each time a hook is stripped. Follow their hips with yours and attack an exposed foot.",
     "overview": "As the defender against the Guard Pass from Leg Entanglement, you are the bottom player fighting to maintain your leg entanglement control while your opponent attempts to extract and pass to side control. Your primary objectives are threefold: prevent the pass by maintaining your hooks and control structures, threaten submissions that discourage extraction attempts and slow the passing sequence, and capitalize on moments of imbalance during the drive-through phase to sweep to a dominant position. Successful defense requires active hook maintenance with immediate re-pummeling when any hook is stripped, grip fighting on the opponent's foot and ankle to prevent clean extraction, and the tactical awareness to transition between entanglement variants when one configuration is compromised. The bottom player holds a significant advantage in that re-establishing a single hook is easier than completing the full extraction and pass, meaning persistent defensive activity eventually exhausts the passer's extraction efforts.",
     "key_principles": [
       "Re-pummel hooks immediately when stripped—the window for re-entry is brief and every second of delay makes re-establishment exponentially harder as the passer advances",

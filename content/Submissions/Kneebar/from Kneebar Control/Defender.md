@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Kneebar Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the kneebar from kneebar control position. Recognition cues, bent-knee defense, hip rotation escapes, and safe tap protocols for all practitioners."
+description: "Facing the Kneebar from Kneebar Control, keep your knee bent with the hamstrings. Turn your hips toward them and push with the free leg to pull out."
 ---
 
 
@@ -53,7 +53,7 @@ description: "Defend against the kneebar from kneebar control position. Recognit
       "name": "Kneebar Control: what cues show the kneebar is being set up?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key recognition cues include the opponent wrapping both arms around your lower leg near the ankle with elbows squeezed tight, feeling their hips driving into contact with the back of your knee joint, and sensing their legs tightening around your body to restrict hip rotation. The earlier you recognize these cues, the more defensive options remain available. Once the grip is consolidated and hip pressure established, defensive difficulty increases dramatically."
+        "text": "Key recognition cues include the opponent wrapping both arms around your lower leg near the ankle with elbows squeezed tight, feeling their hips driving into contact just above your kneecap, and sensing their legs tightening around your body to restrict hip rotation. The earlier you recognize these cues, the more defensive options remain available. Once the grip is consolidated and hip pressure established, defensive difficulty increases dramatically."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "Defend against the kneebar from kneebar control position. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Kneebar Control Defender",
-  "description": "Defend against the kneebar from kneebar control position. Recognition cues, bent-knee defense, hip rotation escapes, and safe tap protocols for all practitioners.",
+  "description": "Facing the Kneebar from Kneebar Control, keep your knee bent with the hamstrings. Turn your hips toward them and push with the free leg to pull out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -227,7 +227,7 @@ Defending against the kneebar from kneebar control demands immediate recognition
 <p class="section-subtitle">How do you know when someone is attempting Kneebar from Kneebar Control?</p>
 
 - Opponent secures both arms around your lower leg in a tight grip configuration near your ankle with elbows squeezed together
-- You feel increasing hip pressure against the back of your knee joint as attacker drives their hips forward into contact
+- You feel increasing hip pressure on the front of your leg, just above the kneecap, as attacker drives their hips forward into contact
 - Your leg entanglement tightens as the attacker consolidates their legs around your body, restricting your hip rotation
 - Attacker begins pulling your leg toward their chest while extending their body to straighten your captured leg
 

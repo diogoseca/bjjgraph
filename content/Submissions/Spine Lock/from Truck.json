@@ -213,7 +213,7 @@
       {
         "step_number": 6,
         "action": "Maintain compression until tap",
-        "description": "Hold steady, sustained pressure without sudden increases. The discomfort should build gradually until opponent taps. Never increase pressure rapidly or explosively. Be prepared to release immediately upon any tap signal. In training, maintain communication and use minimal pressure to achieve the position rather than force the tap.",
+        "description": "Hold steady, sustained pressure without sudden increases. Do not wait for discomfort: as soon as their back resists, hold there and wait for the tap. If none comes, let go. Never increase pressure rapidly or explosively. Be prepared to release immediately upon any tap signal. In training, maintain communication and use minimal pressure to achieve the position rather than force the tap.",
         "timing": "Hold until tap (2-5 seconds typical)"
       }
     ],
@@ -306,7 +306,7 @@
     "flashcards": [
       {
         "question": "What makes spine locks more dangerous than most joint locks?",
-        "answer": "The spinal column contains the spinal cord and affects multiple vertebrae simultaneously rather than a single joint. Injury to the spine can result in permanent neurological damage, paralysis, or chronic pain conditions that are far more severe than joint injuries. Additionally, spinal injuries often don't provide the same immediate pain feedback as joint locks, meaning opponents may not recognize the danger until damage occurs.",
+        "answer": "The spinal column contains the spinal cord and affects multiple vertebrae simultaneously rather than a single joint. Injury to the spine can result in permanent neurological damage, paralysis, or chronic pain conditions that are far more severe than joint injuries. Additionally, spinal injuries often give no pain signal in time, meaning opponents may not recognize the danger until damage occurs.",
         "safety_critical": true,
         "answer_line": "Spinal cord damage, no pain cue",
         "distractors": {
@@ -336,7 +336,7 @@
       },
       {
         "question": "Why apply spine lock pressure over at least 5-7 seconds, and what happens if you don't?",
-        "answer": "Gradual application over 5-7 seconds allows the training partner to recognize the submission and tap safely before injury occurs. The spine doesn't provide immediate pain signals like joints, so slow application is essential for safety awareness. Rapid application can cause disc herniation, vertebral compression fractures, or nerve damage before the opponent can respond. This minimum timeframe also allows both practitioners to maintain control and communication.",
+        "answer": "Gradual application over 5-7 seconds allows the training partner to recognize the submission and tap safely before injury occurs. The spine gives no reliable pain signal before it is injured, so slow application is essential for safety awareness. Rapid application can cause disc herniation, vertebral compression fractures, or nerve damage before the opponent can respond. This minimum timeframe also allows both practitioners to maintain control and communication.",
         "safety_critical": true,
         "answer_line": "Slow build gives time to tap",
         "distractors": {
@@ -677,7 +677,7 @@
     },
     {
       "variation_name": "Calf Slicer to Spine Lock combination",
-      "description": "Begin with calf slicer pressure on trapped leg from Truck. If opponent is flexible or tough and doesn't tap to leg compression, maintain position and transition to spine lock by shifting hip pressure to their lower back while keeping leg secured.",
+      "description": "Begin with calf slicer pressure on trapped leg from Truck. If the leg compression brings no tap, add nothing to it: take the pressure off the calf, keep the leg secured, and move your hip pressure slowly to their lower back for the spine lock.",
       "when_to_use": "Against flexible opponents who can tolerate calf compression but are vulnerable to spinal pressure"
     },
     {

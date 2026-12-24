@@ -340,7 +340,7 @@
       },
       {
         "question": "What is the minimum application speed for the outside heel hook during training and why?",
-        "answer": "The minimum application time is 5-7 seconds of progressive pressure in training, with absolutely no sudden rotation at any point. This is critical because the knee's lateral ligaments can tear before the defender perceives pain due to the complex's relatively poor proprioception compared to other joints. Rapid application can cause CRITICAL injury (ACL/MCL tear requiring 6-12 months recovery with surgery) before the defender has time to tap. Always apply pressure incrementally and pause at any resistance.",
+        "answer": "The minimum application time is 5-7 seconds of progressive pressure in training, with absolutely no sudden rotation at any point. This is critical because the knee's lateral ligaments can tear before the defender perceives pain. Rapid application can cause CRITICAL injury (ACL/MCL tear requiring 6-12 months recovery with surgery) before the defender has time to tap. Always apply pressure incrementally and pause at any resistance.",
         "safety_critical": true,
         "answer_line": "5-7 sec, no sudden rotation",
         "distractors": {
@@ -370,9 +370,9 @@
       },
       {
         "question": "What are the breaking point indicators that tell you the submission is close to producing a tap?",
-        "answer": "Key indicators include the opponent's body tensing with a sudden increase in grip-fighting desperation, their free leg beginning to push frantically against your hip, verbal sounds of discomfort or sharp breathing, and a sensation of the heel rotating past its normal range of motion with decreasing resistance. When you feel the ligaments beginning to load under tension (a slight 'give' in the structure), you are at the point where injury becomes imminent. In training, this is precisely when you must slow down further and give maximum time for the tap.",
+        "answer": "Key indicators include the opponent's body tensing with a sudden increase in grip-fighting desperation, their free leg beginning to push frantically against your hip, verbal sounds of discomfort or sharp breathing, and a sensation of the heel rotating past its normal range of motion with decreasing resistance. When you feel the ligaments beginning to load under tension (a slight 'give' in the structure), you are at the point where injury becomes imminent. Stop before that point: when the slack is gone, hold and wait for the tap. If the knee gives, let go at once.",
         "safety_critical": true,
-        "answer_line": "Tensing, frantic push, heel gives",
+        "answer_line": "Body tenses, free leg pushes hard",
         "distractors": {
           "plausible": [
             "Their grips get stronger",

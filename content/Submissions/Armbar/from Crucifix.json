@@ -417,13 +417,13 @@
       },
       {
         "question": "Competition: crucifix armbar locked, arm extended, no tap — how do you finish safely?",
-        "answer": "In competition, apply progressive pressure steadily while watching for signs of injury or referee intervention. The finish should still be controlled - approximately 1-2 seconds of progressive pressure rather than the 3-5 seconds used in training. Watch for the referee stepping in to stop the match. If you feel or hear a pop, IMMEDIATELY release even in competition, as continuing risks catastrophic permanent injury. The submission should be tight enough that if properly applied, the tap or referee stoppage should occur quickly. Never spike or jerk even in competition - the goal is to win by submission, not to injure your opponent. Your reputation as a safe training partner extends to competition behavior.",
+        "answer": "In competition, the arm is straight, so add nothing: hold it there under steady pressure while watching for signs of injury or referee intervention. The way there should still be controlled - approximately 1-2 seconds of progressive pressure rather than the 3-5 seconds used in training. Watch for the referee stepping in to stop the match. If you feel or hear a pop, IMMEDIATELY release even in competition, as continuing risks catastrophic permanent injury. The submission should be tight enough that if properly applied, the tap or referee stoppage should occur quickly. Never spike or jerk even in competition - the goal is to win by submission, not to injure your opponent. Your reputation as a safe training partner extends to competition behavior.",
         "safety_critical": true,
-        "answer_line": "Steady pressure, release on pop",
+        "answer_line": "Hold it straight, watch the referee",
         "distractors": {
           "plausible": [
             "Stretch it out over five seconds",
-            "Let go and switch to a choke"
+            "Add a little until the tap comes"
           ],
           "trap": [
             "Snap it fast to force the tap"

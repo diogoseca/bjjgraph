@@ -33,7 +33,7 @@ description: "For the Kneebar Setup, wait for them to stack you from above. Turn
     {
       "@type": "HowToStep",
       "name": "Rotate body perpendicular",
-      "text": "Rotate your body to position yourself perpendicular to their trapped leg, bringing your hips directly under their knee joint while maintaining the figure-4 leg lock around their thigh",
+      "text": "Rotate your body to position yourself perpendicular to their trapped leg, bringing your hips just above their kneecap while maintaining the figure-4 leg lock around their thigh",
       "position": 3
     },
     {
@@ -51,13 +51,13 @@ description: "For the Kneebar Setup, wait for them to stack you from above. Turn
     {
       "@type": "HowToStep",
       "name": "Apply hip pressure",
-      "text": "Drive your hips forward and upward into the back of their knee while pulling down on the ankle, creating hyperextension pressure on the knee joint through opposing forces",
+      "text": "Drive your hips forward and upward into the front of their leg, just above the kneecap, while pulling down on the ankle, creating hyperextension pressure on the knee joint through opposing forces",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Adjust and finish",
-      "text": "If opponent resists, micro-adjust hip position to find the optimal angle where knee cannot rotate, increase hip elevation progressively until tap or transition to alternative attack",
+      "text": "If opponent resists, micro-adjust hip position to find the optimal angle where knee cannot rotate, lift the hips slowly until the leg is straight and hold there for the tap, or transition to alternative attack",
       "position": 7
     }
   ],
@@ -109,7 +109,7 @@ description: "For the Kneebar Setup, wait for them to stack you from above. Turn
       "name": "How does hip elevation generate finishing force rather than arm strength?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your hips drive forward and upward into the back of the opponent's knee, creating the hyperextension force through your body's largest muscle groups. Arms only maintain ankle position—they don't pull to create pressure. This is mechanically superior because hip drive is sustainable and powerful, while arm strength fatigues quickly."
+        "text": "Your hips drive forward and upward into the front of the opponent's leg, just above the kneecap, creating the hyperextension force through your body's largest muscle groups. Arms only maintain ankle position—they don't pull to create pressure. This is mechanically superior because hip drive is sustainable and powerful, while arm strength fatigues quickly."
       }
     },
     {
@@ -237,11 +237,11 @@ This transition is particularly effective because it punishes one of the most co
 
 1. **Recognize trigger**: Identify when opponent drives forward into your outside ashi or straightens their leg to defend heel hook—this leg extension creates the kneebar opportunity
 2. **Release heel grip**: Release your heel hook grip and transition your hands to control the ankle and lower leg, securing the foot against your chest or shoulder with toes pointing toward ceiling
-3. **Rotate body perpendicular**: Rotate your body to position yourself perpendicular to their trapped leg, bringing your hips directly under their knee joint while maintaining the figure-4 leg lock around their thigh
+3. **Rotate body perpendicular**: Rotate your body to position yourself perpendicular to their trapped leg, bringing your hips just above their kneecap while maintaining the figure-4 leg lock around their thigh
 4. **Secure leg position**: Triangle your legs tightly around their upper leg above the knee, squeezing your knees together to prevent any rotation or extraction of their leg from the submission position
 5. **Control ankle alignment**: Pull their foot tight against your chest with both hands controlling the ankle area, ensuring their toes point toward the ceiling to align the knee joint for proper hyperextension
-6. **Apply hip pressure**: Drive your hips forward and upward into the back of their knee while pulling down on the ankle, creating hyperextension pressure on the knee joint through opposing forces
-7. **Adjust and finish**: If opponent resists, micro-adjust hip position to find the optimal angle where knee cannot rotate, increase hip elevation progressively until tap or transition to alternative attack
+6. **Apply hip pressure**: Drive your hips forward and upward into the front of their leg, just above the kneecap, while pulling down on the ankle, creating hyperextension pressure on the knee joint through opposing forces
+7. **Adjust and finish**: If opponent resists, micro-adjust hip position to find the optimal angle where knee cannot rotate, lift the hips slowly until the leg is straight and hold there for the tap, or transition to alternative attack
 
 
 </section>
@@ -302,7 +302,7 @@ This transition is particularly effective because it punishes one of the most co
 ### 5. Positioning body parallel to opponent rather than perpendicular
 
 - **Consequence**: Leverage is drastically reduced, opponent can rotate their leg free, and kneebar becomes ineffective
-- **Correction**: Ensure your centerline crosses their leg at 90 degrees, with your hips directly under their knee joint
+- **Correction**: Ensure your centerline crosses their leg at 90 degrees, with your hips just above their kneecap
 
 ### 6. Attempting kneebar without controlling opponent's hip first
 
@@ -343,7 +343,7 @@ Positional sparring starting from outside ashi. Partner works legitimate escapes
 
 <p class="section-subtitle">What are the safety concerns for Kneebar Setup?</p>
 
-The kneebar attacks the knee joint through hyperextension, which can cause severe ligament damage (ACL, PCL, MCL) if applied too quickly or without proper control. In training, apply pressure gradually and progressively—never explosively. Partners should tap early when they feel the extension begin, not wait for pain. The knee joint provides less warning than shoulder or elbow joints before injury occurs. Avoid this technique if your partner has pre-existing knee injuries. Never attempt to straighten a bent knee by force. When drilling, establish clear communication about pressure levels. In competition, be prepared for opponents who do not tap—release rather than cause permanent injury. This technique should only be trained in environments where leg locks are permitted and partners understand the risks involved.
+The kneebar attacks the knee joint through hyperextension, which can cause severe ligament damage (ACL, PCL, MCL) if applied too quickly or without proper control. In training, apply pressure gradually and progressively—never explosively. Partners should tap early when they feel the extension begin, not wait for pain. The knee joint gives no reliable warning before injury occurs. Avoid this technique if your partner has pre-existing knee injuries. Never attempt to straighten a bent knee by force. When drilling, establish clear communication about pressure levels. In competition, be prepared for opponents who do not tap—release rather than cause permanent injury. This technique should only be trained in environments where leg locks are permitted and partners understand the risks involved.
 
 </section>
 

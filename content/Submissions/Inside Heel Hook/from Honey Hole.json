@@ -217,7 +217,7 @@
       {
         "step_number": 7,
         "action": "Apply controlled finishing pressure",
-        "description": "Continue the rotational arc smoothly until the opponent taps or the referee stops the match. The rotation should feel like a steady, irresistible turning force rather than a sudden explosion. Maintain constant awareness for tap signals—verbal, hand tap, or foot tap. Release immediately and completely upon any signal. Hold leg control briefly after release to prevent position scramble.",
+        "description": "Turn the heel slowly until the slack is gone, then hold there and wait for the tap or the referee. The rotation should feel like a slow, steady turn, never a sudden explosion. Maintain constant awareness for tap signals—verbal, hand tap, or foot tap. Release immediately and completely upon any signal. Hold leg control briefly after release to prevent position scramble.",
         "timing": "1-3 seconds to completion, release instantly on tap"
       }
     ],
@@ -304,13 +304,13 @@
     "flashcards": [
       {
         "question": "What does the inside heel hook attack, and why is it uniquely dangerous?",
-        "answer": "The inside heel hook targets the medial collateral ligament (MCL), anterior cruciate ligament (ACL), and meniscus of the knee joint through rotational force transmitted via the heel. The submission is uniquely dangerous because these knee structures have extremely poor proprioceptive feedback for rotational stress—the defender literally cannot feel the submission tightening progressively the way they can with an armbar or choke. Multiple ligaments can fail simultaneously in under one second once the breaking threshold is reached, often requiring surgical reconstruction and 9-12 months of recovery.",
+        "answer": "The inside heel hook targets the medial collateral ligament (MCL), anterior cruciate ligament (ACL), and meniscus of the knee joint through rotational force transmitted via the heel. The submission is uniquely dangerous because these knee structures have extremely poor proprioceptive feedback for rotational stress—the defender often cannot feel the submission tightening until the damage is done. Multiple ligaments can fail simultaneously in under one second once the breaking threshold is reached, often requiring surgical reconstruction and 9-12 months of recovery.",
         "safety_critical": true,
         "answer_line": "Knee ligaments, no pain warning",
         "distractors": {
           "plausible": [
             "Attacks ankle like straight lock",
-            "Tightens gradually like an armbar"
+            "Tightens slowly, so there is time"
           ],
           "trap": [
             "Safe, defender feels it building"
@@ -392,7 +392,7 @@
       },
       {
         "question": "Why must inside heel hooks be applied slowly, and what injuries follow fast application?",
-        "answer": "The inside heel hook must always be applied slowly because the knee joint has virtually no proprioceptive feedback for rotational stress—the defender cannot feel progressive tightening the way they can with a shoulder lock or choke. Fast application causes complete MCL and ACL tears, meniscus destruction, and potential LCL damage in under one second. These injuries require surgical reconstruction (ACL replacement using hamstring or patellar tendon graft) and 9-12 months of rehabilitation. A single explosive crank in training can end a partner's competitive career permanently. There is zero justification for fast application in any training context.",
+        "answer": "The inside heel hook must always be applied slowly because the knee joint has virtually no proprioceptive feedback for rotational stress—the defender often cannot feel it tighten until the damage is done. Fast application causes complete MCL and ACL tears, meniscus destruction, and potential LCL damage in under one second. These injuries require surgical reconstruction (ACL replacement using hamstring or patellar tendon graft) and 9-12 months of rehabilitation. A single explosive crank in training can end a partner's competitive career permanently. There is zero justification for fast application in any training context.",
         "safety_critical": true,
         "answer_line": "Knee can't sense the rotational load",
         "distractors": {

@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Backside 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete guide covering recognition cues, heel protection, grip stripping, escape paths, and survival strategies."
+description: "The Outside Heel Hook from Backside 50-50 finds you turned away from them. Turn the knee inward to hide the heel, keep your hips moving and face them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Backside 50-50 Defender",
-  "description": "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete guide covering recognition cues, heel protection, grip stripping, escape paths, and survival strategies.",
+  "description": "The Outside Heel Hook from Backside 50-50 finds you turned away from them. Turn the knee inward to hide the heel, keep your hips moving and face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

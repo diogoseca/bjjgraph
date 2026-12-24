@@ -188,7 +188,7 @@
       {
         "step_number": 6,
         "action": "Complete the finish with controlled pressure",
-        "description": "Continue the arc until the opponent taps, maintaining constant hip pressure and controlled rotational force. Watch for all tap signals including verbal taps, hand taps, foot taps, and distress vocalizations. The moment any tap signal is detected, immediately stop all rotation and begin the release protocol. Never rush past the tap or apply additional force after the signal.",
+        "description": "Continue the arc slowly until you feel firm resistance in the joint, then hold there and wait for the tap, with constant hip pressure. Watch for all tap signals including verbal taps, hand taps, foot taps, and distress vocalizations. The moment any tap signal is detected, immediately stop all rotation and begin the release protocol. Never rush past the tap or apply additional force after the signal.",
         "timing": "1-3 seconds to completion or tap recognition"
       }
     ],
@@ -290,13 +290,13 @@
       },
       {
         "question": "They go rigid as you rotate the Americana — what does this indicate and how do you respond?",
-        "answer": "Rigidity and stillness typically indicate the opponent has reached their pain threshold and the joint is approaching its mechanical limit. They may be trying to endure rather than tap. At this point, slow your application speed and hold steady pressure rather than increasing force. Watch for verbal distress or involuntary facial grimacing as additional indicators the tap is imminent. In training, verbally ask if they want to tap rather than pushing further.",
+        "answer": "Rigidity and stillness typically indicate that the joint is approaching its mechanical limit. They may be trying to endure rather than tap. At this point, stop adding pressure and hold what you have. Watch for verbal distress or involuntary facial grimacing as additional indicators the tap is imminent. In training, verbally ask if they want to tap rather than pushing further.",
         "safety_critical": true,
-        "answer_line": "Slow down, hold steady pressure",
+        "answer_line": "Stop adding, hold, ask them",
         "distractors": {
           "plausible": [
             "Keep increasing pressure steadily",
-            "Release grip to check in"
+            "Turn a little further to test it"
           ],
           "trap": [
             "Crank harder for quick tap"

@@ -85,7 +85,7 @@ description: "With your shoulder crushing their jaw in Shoulder of Justice, the 
       "name": "What physical and tactile indicators tell you the Americana is approaching the breaking point?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include increasing resistance in the paint motion as the rotator cuff reaches its end range, visible tensing of the opponent's shoulder and neck muscles, involuntary sounds or changes in breathing pattern, the opponent's body beginning to arch or bridge reflexively, and a distinct feeling of the shoulder joint reaching its mechanical limit where further rotation requires significantly more force. At this point you should be especially attentive to tap signals and apply pressure very slowly."
+        "text": "Key indicators include increasing resistance in the paint motion as the rotator cuff reaches its end range, visible tensing of the opponent's shoulder and neck muscles, involuntary sounds or changes in breathing pattern, the opponent's body beginning to arch or bridge reflexively, and a distinct feeling of the shoulder joint reaching its mechanical limit where further rotation requires significantly more force. At this point stop adding pressure, hold, and wait for the tap."
       }
     },
     {

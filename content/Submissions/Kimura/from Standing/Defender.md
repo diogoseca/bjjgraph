@@ -284,7 +284,7 @@ Defending the Kimura from Standing demands early recognition and immediate actio
 <p class="section-subtitle">How do you escape Kimura from Standing?</p>
 
 - Strip wrist control using two-on-one grip break (both hands peel attacker's grip finger by finger) before figure-four is established, then retract elbow tight to ribs and circle away to reset standing position
-- Counter-rotate toward trapped arm side while lowering base, then explosively straighten the trapped arm downward to break the figure-four structure, following with immediate distance creation and stance reset
+- Counter-rotate toward trapped arm side while lowering base, then, before they begin to rotate, straighten the trapped arm steadily downward to break the figure-four structure, following with immediate distance creation and stance reset
 - Pull guard deliberately to closed guard by sitting and wrapping legs around attacker's waist, removing standing fall risk and transitioning defense to ground-based Kimura escape protocols where mat provides bracing
 
 

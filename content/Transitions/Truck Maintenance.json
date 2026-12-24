@@ -188,7 +188,7 @@
       {
         "counter": "Opponent straightens trapped leg explosively to extract from entanglement",
         "effectiveness": "Medium",
-        "your_response": "Attack the straightening leg immediately with calf slicer pressure using their extension against them, or deepen your hook behind the knee before full extension is achieved",
+        "your_response": "Deepen your hook behind the knee before full extension is achieved, or switch to the twister or the banana split, which a straight leg opens",
         "targets_outcome": "Turtle/Top"
       },
       {
@@ -444,7 +444,7 @@
         "when_to_use": "After boot pressure has been partially cleared or when attacker's leg entanglement loosens during a submission attempt transition",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Recovers lower body mobility and enables guard recovery to half guard or open guard position",
-        "risk": "Extending leg during extraction attempt can be exploited for calf slicer if timing is incorrect"
+        "risk": "A knee left bent during the extraction attempt can be exploited for calf slicer if timing is incorrect"
       },
       {
         "action": "Execute granby roll escape using forward hip momentum to break through entanglement",

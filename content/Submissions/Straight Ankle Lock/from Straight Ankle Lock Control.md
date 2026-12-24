@@ -218,7 +218,7 @@ Strategically, the straight ankle lock from established control serves dual purp
 
 - Address the submission threat immediately—every second of delay allows the attacker to improve grip placement and tighten leg control
 
-- Activate boot defense by pointing toes and turning the foot inward to prevent the forearm from seating cleanly against the Achilles tendon
+- Activate boot defense by pulling your toes toward your shin and turning the foot inward to prevent the forearm from seating cleanly against the Achilles tendon
 
 - Fight the controlling grip with two-on-one grip breaks targeting the thumb line before the attacker can establish the figure-four or Gable grip
 

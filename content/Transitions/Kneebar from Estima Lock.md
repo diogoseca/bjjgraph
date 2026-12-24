@@ -190,9 +190,9 @@ The technical execution requires precise hip placement perpendicular to the oppo
   - Consequence: Opponent immediately extracts their leg through the momentary loss of control and recovers to open guard, wasting the transition opportunity entirely
   - Correction: Execute the grip change as one fluid motion—begin wrapping the thigh before fully releasing the foot, overlapping control points so there is never a moment without leg contact
 
-- **Placing hips too high on the thigh instead of directly across the knee joint**
+- **Placing hips too high on the thigh instead of just above the kneecap**
   - Consequence: No hyperextension leverage on the knee because the fulcrum point is above the joint, allowing the opponent to bend their knee freely and escape or create defensive frames
-  - Correction: Ensure your hip bone lands directly on the crease of the opponent's knee so that your bridge creates direct hyperextension pressure through the joint itself
+  - Correction: Ensure your hip bone lands just above the opponent's kneecap so that your bridge creates direct hyperextension pressure through the joint itself
 
 - **Failing to control the opponent's free leg before committing to the hip switch**
   - Consequence: Opponent's free leg pushes your hips away during the transition, preventing you from completing the repositioning and often resulting in full guard recovery

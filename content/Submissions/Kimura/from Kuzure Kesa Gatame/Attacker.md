@@ -51,7 +51,7 @@ description: "Step-by-step guide to attacking with the Kimura from Kuzure Kesa G
     {
       "@type": "HowToStep",
       "name": "Complete the finish progressively",
-      "text": "Continue smooth rotation until the opponent taps. The critical breaking point occurs when the wrist passes behind the plane of the opponent's back—the shoulder has no structural defense beyond this angle. Apply pressure over 3-5 seconds in training, giving the opponent time to recognize the submission and signal the tap safely.",
+      "text": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. The critical breaking point occurs when the wrist passes behind the plane of the opponent's back—the shoulder has no structural defense beyond this angle. Apply pressure over 3-5 seconds in training, giving the opponent time to recognize the submission and signal the tap safely.",
       "position": 6
     }
   ],
@@ -290,7 +290,7 @@ Attacking with the Kimura from Kuzure Kesa Gatame leverages the position's built
 3. **Set the arm angle to perpendicular**: Using your connected figure-four grip, adjust the opponent's forearm to a perpendicular angle relative to their torso. Their elbow should be bent at approximately 90 degrees with the forearm pointing toward the ceiling. This is the mechanically optimal starting position for the rotation. (Timing: 1 second)
 4. **Elevate the elbow above shoulder line**: Walk your grip position so the opponent's elbow rises above their shoulder line. This eliminates their strongest defensive structure—the chest wall and lat muscles—and places the shoulder in a compromised rotational position where the rotator cuff bears the full load of resistance. (Timing: 1-2 seconds)
 5. **Initiate rotational pressure**: Begin rotating the opponent's wrist toward the mat behind their back. Drive this rotation with your entire upper body turning as a single unit rather than pulling with your arms alone. Keep your hip pressure constant and let the body rotation multiply the force through the figure-four lever. (Timing: 2-3 seconds)
-6. **Complete the finish progressively**: Continue smooth rotation until the opponent taps. The critical breaking point occurs when the wrist passes behind the plane of the opponent's back—the shoulder has no structural defense beyond this angle. Apply pressure over 3-5 seconds in training, giving the opponent time to recognize the submission and signal the tap safely. (Timing: 3-5 seconds in training)
+6. **Complete the finish progressively**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. The critical breaking point occurs when the wrist passes behind the plane of the opponent's back—the shoulder has no structural defense beyond this angle. Apply pressure over 3-5 seconds in training, giving the opponent time to recognize the submission and signal the tap safely. (Timing: 3-5 seconds in training)
 
 
 </section>

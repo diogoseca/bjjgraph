@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Lasso to De La Riva Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Russian Lasso to De La Riva transition. Recognition cues, timing windows, and counter-strategies to prevent guard system changes and create passing opportunities."
+description: "In Russian Lasso to De La Riva their leg must leave your arm first. Backstep your lead leg out of hook range, or strip the collar grip with both hands."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Russian Lasso to De La Riva transition. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Lasso to De La Riva Defender",
-  "description": "Defend against the Russian Lasso to De La Riva transition. Recognition cues, timing windows, and counter-strategies to prevent guard system changes and create passing opportunities.",
+  "description": "In Russian Lasso to De La Riva their leg must leave your arm first. Backstep your lead leg out of hook range, or strip the collar grip with both hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

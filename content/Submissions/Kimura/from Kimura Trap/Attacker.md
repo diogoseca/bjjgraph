@@ -57,7 +57,7 @@ description: "With the Kimura Trap grip underneath, your legs anchor the Kimura.
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Finishing Pressure",
-      "text": "Increase rotational pressure gradually as the opponent's hand moves further behind their back. The shoulder joint approaches its mechanical limit as the wrist passes the hip line. Listen and watch for tap signals throughout this phase. The finish should feel like slowly tightening a vice rather than an explosive crank. Maintain position to hold the submission if the opponent does not tap immediately.",
+      "text": "Increase rotational pressure gradually as the opponent's hand moves further behind their back. The shoulder joint approaches its mechanical limit as the wrist passes the hip line. Listen and watch for tap signals throughout this phase. The finish should feel like slowly tightening a vice rather than an explosive crank. At firm resistance, hold there and add nothing while you wait for the tap.",
       "position": 7
     }
   ],
@@ -278,7 +278,7 @@ Executing the Kimura from Kimura Trap means finishing a shoulder lock from under
 4. **Break Defensive Grips**: If the opponent has clasped their hands together or grabbed their own clothing to prevent arm rotation, use systematic grip-breaking techniques. Insert your knee between their clasped hands, use your free hand to peel their top hand, or apply a stepover with your leg to create separation. Never attempt to power through a strong defensive grip without breaking it first. (Timing: 3-10 seconds depending on grip strength and defensive commitment)
 5. **Initiate Arm Rotation**: Begin driving the opponent's trapped wrist away from their body and toward the mat behind their back in a smooth arc motion. Use your hip rotation and body weight to generate the force rather than pulling with your arms alone. Keep your elbows squeezed tight and let the figure-four structure transfer your body's rotational energy into the shoulder lock. (Timing: Slow and progressive over 3-5 seconds—never explosive or jerking)
 6. **Paint Hand Behind Back**: Continue the arc motion driving the opponent's hand behind their back and below their waistline. The arc should follow a path that takes the hand outward from their body, then backward and downward behind their back. Keep your legs pulling their base and your near elbow posted so they cannot follow the rotation by turning into you or by flattening you back down. (Timing: 3-5 seconds of controlled progressive rotation)
-7. **Apply Progressive Finishing Pressure**: Increase rotational pressure gradually as the opponent's hand moves further behind their back. The shoulder joint approaches its mechanical limit as the wrist passes the hip line. Listen and watch for tap signals throughout this phase. The finish should feel like slowly tightening a vice rather than an explosive crank. Maintain position to hold the submission if the opponent does not tap immediately. (Timing: 2-4 seconds of progressive pressure increase until tap)
+7. **Apply Progressive Finishing Pressure**: Increase rotational pressure gradually as the opponent's hand moves further behind their back. The shoulder joint approaches its mechanical limit as the wrist passes the hip line. Listen and watch for tap signals throughout this phase. The finish should feel like slowly tightening a vice rather than an explosive crank. At firm resistance, hold there and add nothing while you wait for the tap. (Timing: 2-4 seconds of slow pressure, then hold)
 
 
 </section>

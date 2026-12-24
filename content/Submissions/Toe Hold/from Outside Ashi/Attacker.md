@@ -63,7 +63,7 @@ description: "The Toe Hold from Outside Ashi turns a trap on your leg into an at
     {
       "@type": "HowToStep",
       "name": "Complete finish with progressive torque",
-      "text": "Continue increasing rotational pressure smoothly and steadily until the opponent taps. Monitor their verbal and physical responses at all times. Be prepared to release instantly upon any tap signal, distress vocalization, or sudden cessation of defensive movement. Never maintain pressure past a tap—the toe hold's damage potential exceeds its pain signal threshold.",
+      "text": "Rotate slowly until the slack is gone, then hold there and wait for the tap. Monitor their verbal and physical responses at all times. Be prepared to release instantly upon any tap signal, distress vocalization, or sudden cessation of defensive movement. Never maintain pressure past a tap—the toe hold's damage potential exceeds its pain signal threshold.",
       "position": 8
     }
   ],
@@ -304,7 +304,7 @@ Attacking with the toe hold from Outside Ashi-Garami transforms a defensive leg 
 5. **Secure leg control alignment**: Use your legs to maintain the entanglement and actively block the opponent from rotating their hips to relieve pressure. Squeeze your leg configuration to keep their leg trapped and aligned. Your lower body must remain engaged throughout the entire finishing sequence to prevent positional loss. (Timing: Continuous)
 6. **Initiate rotational pressure**: Begin twisting the foot inward toward the opponent's centerline by rotating your figure-four grip and turning your torso in the same direction. The rotation attacks the lateral ankle ligaments and transmits torque through the shin to the knee joint. Start with minimal pressure and increase gradually. (Timing: 2-4 seconds progressive increase)
 7. **Drive hips forward**: Extend your hips forward while maintaining the rotational twist to create compound pressure on both the ankle and knee structures simultaneously. This hip drive adds a hyperextension component to the rotational force, amplifying the submission's effectiveness across multiple planes of stress on the joint complex. (Timing: Simultaneous with step 6)
-8. **Complete finish with progressive torque**: Continue increasing rotational pressure smoothly and steadily until the opponent taps. Monitor their verbal and physical responses at all times. Be prepared to release instantly upon any tap signal, distress vocalization, or sudden cessation of defensive movement. Never maintain pressure past a tap—the toe hold's damage potential exceeds its pain signal threshold. (Timing: 2-5 seconds to completion)
+8. **Complete finish with progressive torque**: Rotate slowly until the slack is gone, then hold there and wait for the tap. Monitor their verbal and physical responses at all times. Be prepared to release instantly upon any tap signal, distress vocalization, or sudden cessation of defensive movement. Never maintain pressure past a tap—the toe hold's damage potential exceeds its pain signal threshold. (Timing: 2-5 seconds to completion)
 
 
 </section>

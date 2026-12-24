@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm to Spider Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Ringworm to Spider Guard transition. Learn to recognize the grip exchange, exploit the transition gap, and prevent Spider Guard establishment from top."
+description: "Ringworm to Spider Guard has a weak moment when the lapel is let go. Pull your arms back from the sleeve grips, control the reaching hand and drive forward."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Ringworm to Spider Guard transition. Learn to r
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm to Spider Guard Defender",
-  "description": "Defend against the Ringworm to Spider Guard transition. Learn to recognize the grip exchange, exploit the transition gap, and prevent Spider Guard establishment from top.",
+  "description": "Ringworm to Spider Guard has a weak moment when the lapel is let go. Pull your arms back from the sleeve grips, control the reaching hand and drive forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

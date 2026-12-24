@@ -188,8 +188,8 @@
       {
         "step_number": 7,
         "action": "Apply breaking pressure and finish",
-        "description": "Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pull toward your chest. Increase pressure gradually and steadily, allowing the opponent time to recognize the submission and tap before joint damage occurs. Keep your heels pulled toward your glutes and knees squeezed to maintain the arm clamp throughout the finish.",
-        "timing": "Slow progressive pressure until tap"
+        "description": "Apply controlled upward hip pressure into the back of the elbow joint while maintaining the wrist pull toward your chest. Increase pressure gradually and steadily, and when the arm is straight, hold there and wait for the tap: with both arms caught it may only be a word. Keep your heels pulled toward your glutes and knees squeezed to maintain the arm clamp throughout the finish.",
+        "timing": "Slow pressure until the arm is straight, then hold"
       }
     ],
     "common_counters": [
@@ -466,7 +466,7 @@
   },
   "defender": {
     "name": "Mounted Crucifix Armbar Defender",
-    "description": "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand clasp defense, bridge timing, escape strategies, and survival tactics from this dangerous position.",
+    "description": "The Mounted Crucifix Armbar attacks an arm that is already trapped. Bend the elbow when they grip your wrist, and bridge toward them as their hips turn.",
     "overview": "Defending the Mounted Crucifix Armbar presents unique challenges because your normal armbar defense—clasping hands, turning into the attacker, and creating frames—is severely compromised by the arm-trapping crucifix control. Your defensive priorities must shift to preventing full arm extension through elbow positioning and whatever hand clasp defense remains available, while simultaneously looking for opportunities to disrupt the attacker's hip pivot and bridge to escape the crucifix during the armbar transition. Early recognition of the armbar setup is critical because the finishing window from mounted crucifix is significantly shorter than from standard mount, and your ability to tap may be compromised by the arm traps. The moment you recognize the wrist grip and hip shift, you must act decisively—waiting until the arm is extended leaves you with no viable defensive options.",
     "key_principles": [
       "Recognize the armbar setup immediately when the attacker grips your wrist and begins shifting hips—early action is your only advantage",

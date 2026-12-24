@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Ushiro Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, escape timing, grip defense protocols, and counter-entanglement strategies for reversed leg locks."
+description: "The Heel Hook from Ushiro Ashi meets you halfway through an inversion. Keep the foot flexed toward the shin, strip the grip and finish the turn to turtle."
 ---
 
 
@@ -110,7 +110,7 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Ushiro Ashi Defender",
-  "description": "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, escape timing, grip defense protocols, and counter-entanglement strategies for reversed leg locks.",
+  "description": "The Heel Hook from Ushiro Ashi meets you halfway through an inversion. Keep the foot flexed toward the shin, strip the grip and finish the turn to turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

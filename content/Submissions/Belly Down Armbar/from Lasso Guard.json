@@ -208,7 +208,7 @@
       {
         "step_number": 8,
         "action": "Apply controlled extension for the finish",
-        "description": "Lift the wrist slowly and progressively by arching your back and raising your hips while keeping the arm pinned at the elbow against your pelvis. Apply extension gradually — the mechanical advantage is extreme. Monitor for tap signals continuously and release immediately upon any indication of submission.",
+        "description": "Lift the wrist slowly and progressively by arching your back gently and pressing your hips down while keeping the arm pinned at the elbow against your pelvis. Apply extension gradually — the mechanical advantage is extreme. When the arm is straight, hold there, watch for the tap, and release immediately at any sign of it.",
         "timing": "2-5 seconds, progressive"
       }
     ],
@@ -234,7 +234,7 @@
       {
         "counter": "Opponent clasps hands together or grabs own wrist to prevent arm extension once in belly down position",
         "effectiveness": "Low",
-        "your_response": "Bridge your hips to change the angle and peel the grip. Alternatively, switch to a two-on-one wrist peel or transition to a triangle by releasing one leg and threading it under the defending arm",
+        "your_response": "Press your hips down slowly to load the grip, and peel it. Alternatively, switch to a two-on-one wrist peel or transition to a triangle by releasing one leg and threading it under the defending arm",
         "targets_outcome": "Closed Guard/Top"
       }
     ],
@@ -415,9 +415,9 @@
       },
       {
         "question": "They grab their own wrist during your belly down armbar finish — what is the correct response?",
-        "answer": "Use a systematic grip-breaking approach. Bridge your hips upward to change the angle and create separation between their clasped hands. Apply a two-on-one peel by isolating the defending hand's fingers and peeling them off one side at a time. Alternatively, transition to a triangle threat by releasing one leg and threading it under the defending arm, which forces them to release the grip to defend the new submission.",
+        "answer": "Use a systematic grip-breaking approach. Press your hips down slowly to load the grip and create separation between their clasped hands. Apply a two-on-one peel by isolating the defending hand's fingers and peeling them off one side at a time. Alternatively, transition to a triangle threat by releasing one leg and threading it under the defending arm, which forces them to release the grip to defend the new submission.",
         "safety_critical": false,
-        "answer_line": "Bridge hips, peel the grip",
+        "answer_line": "Press hips down, peel the grip",
         "distractors": {
           "plausible": [
             "Pull straight back harder",

@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix to Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Matrix to Back Control counter from top position. Step-by-step guide to reading the Matrix entry, following the rotation, and securing dominant back control with hooks and seatbelt grip."
+description: "In Matrix to Back Control you do not fight the roll. Spot their raised hips and posted shoulder, turn along with them and set your hooks and seatbelt."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Matrix to Back Control counter from top position. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix to Back Control Attacker",
-  "description": "Execute the Matrix to Back Control counter from top position. Step-by-step guide to reading the Matrix entry, following the rotation, and securing dominant back control with hooks and seatbelt grip.",
+  "description": "In Matrix to Back Control you do not fight the roll. Spot their raised hips and posted shoulder, turn along with them and set your hooks and seatbelt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

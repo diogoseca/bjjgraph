@@ -269,7 +269,7 @@ The strategic value of this technique lies in its complementary relationship wit
 **Direct Outside Entry**: Skip the inside heel hook feint and immediately establish the outside heel cup when the opponent's foot positioning naturally exposes the lateral angle. This occurs when the opponent attempts to straighten their leg or rotate their foot outward during initial position establishment. (When to use: When the opponent's natural defensive positioning already exposes the outside of the heel, making the transition unnecessary)
 
 
-**Kneebar-to-Outside Heel Hook Chain**: Threaten a kneebar by extending your hips into the back of the opponent's knee. When they bend their knee to defend the kneebar, their heel becomes exposed for the outside heel hook grip. The kneebar defense creates the exact foot positioning needed for the outside heel cup. (When to use: When the opponent effectively defends both inside and outside heel hook grips but is vulnerable to kneebar threats from Honey Hole)
+**Kneebar-to-Outside Heel Hook Chain**: Threaten a kneebar by extending your hips into the front of the opponent's leg, just above the kneecap. When they bend their knee to defend the kneebar, their heel becomes exposed for the outside heel hook grip. The kneebar defense creates the exact foot positioning needed for the outside heel cup. (When to use: When the opponent effectively defends both inside and outside heel hook grips but is vulnerable to kneebar threats from Honey Hole)
 
 
 

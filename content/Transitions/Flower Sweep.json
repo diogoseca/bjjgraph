@@ -99,7 +99,7 @@
     ],
     "setup_requirements": [
       "Closed guard established with ankles crossed behind opponent's back",
-      "Strong grip on opponent's same-side sleeve (typically right hand grips right sleeve)",
+      "Strong grip on opponent's same-side sleeve (typically right hand grips left sleeve)",
       "Control of opponent's posture with opposite hand gripping collar or behind the head",
       "Opponent's posture broken forward or at least neutral (not fully upright)",
       "Hip mobility to create angle and generate sweeping momentum",
@@ -109,7 +109,7 @@
       {
         "step_number": 1,
         "action": "Establish grips",
-        "description": "From closed guard, grip the opponent's same-side sleeve with your same-side hand (right hand to their right sleeve). Your opposite hand controls their collar or wraps behind their head. Pull down to break their posture forward, bringing their chest close to yours."
+        "description": "From closed guard, grip the opponent's same-side sleeve with your same-side hand (right hand to their left sleeve). Your opposite hand controls their collar or wraps behind their head. Pull down to break their posture forward, bringing their chest close to yours."
       },
       {
         "step_number": 2,

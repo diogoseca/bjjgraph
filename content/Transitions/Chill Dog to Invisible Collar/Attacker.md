@@ -4,7 +4,7 @@
 
 ---
 title: "Chill Dog to Invisible Collar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The bottom Chill Dog holder closes the second high leg after neck clearance and arm isolation, establishing Invisible Collar while keeping both raised knees supported."
+description: "For Chill Dog to Invisible Collar, keep their arm isolated and your first leg supported by the hip angle. Close the second leg without pulling either foot."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The bottom Chill Dog holder closes the second high leg after neck 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chill Dog to Invisible Collar Attacker",
-  "description": "The bottom Chill Dog holder closes the second high leg after neck clearance and arm isolation, establishing Invisible Collar while keeping both raised knees supported.",
+  "description": "For Chill Dog to Invisible Collar, keep their arm isolated and your first leg supported by the hip angle. Close the second leg without pulling either foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

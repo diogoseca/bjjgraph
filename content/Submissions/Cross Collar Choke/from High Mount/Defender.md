@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from High Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Cross Collar Choke from High Mount in BJJ. Recognition cues, grip-stripping techniques, escape timing, and survival strategies against this dangerous gi choke."
+description: "Against the Cross Collar Choke from High Mount, fight the first deep grip before the second arrives. Peel it at the wrist with both hands, elbows kept tight."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Cross Collar Choke from High Mount in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from High Mount Defender",
-  "description": "Defend the Cross Collar Choke from High Mount in BJJ. Recognition cues, grip-stripping techniques, escape timing, and survival strategies against this dangerous gi choke.",
+  "description": "Against the Cross Collar Choke from High Mount, fight the first deep grip before the second arrives. Peel it at the wrist with both hands, elbows kept tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

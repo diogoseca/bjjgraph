@@ -4,7 +4,7 @@
 
 ---
 title: "Rotate to Carni Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Rotate to Carni (attacker): Use the guard and shoulder connection to bring the opponent close before moving the high leg. Manage the shoulder and neck line with a forearm frame as the leg clears the head."
+description: "Rotate to Carni from New York by pulling them close. Frame on the neck line as your leg clears their head, turn partly belly down and keep hold of the triceps."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Rotate to Carni (attacker): Use the guard and shoulder connection 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rotate to Carni Attacker",
-  "description": "Rotate to Carni (attacker): Use the guard and shoulder connection to bring the opponent close before moving the high leg. Manage the shoulder and neck line with a forearm frame as the leg clears the head.",
+  "description": "Rotate to Carni from New York by pulling them close. Frame on the neck line as your leg clears their head, turn partly belly down and keep hold of the triceps.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

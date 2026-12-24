@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Russian Cowboy Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defensive guide against the Bow and Arrow Choke from Russian Cowboy. Learn recognition cues, grip prevention, escape techniques, and recovery paths from this back control choke."
+description: "In Russian Cowboy, the Bow and Arrow Choke turns dangerous once the collar grip is deep. Hold the gripping wrist and turn into them as the collar is fed."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Defensive guide against the Bow and Arrow Choke from Russian Cowbo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Russian Cowboy Defender",
-  "description": "Defensive guide against the Bow and Arrow Choke from Russian Cowboy. Learn recognition cues, grip prevention, escape techniques, and recovery paths from this back control choke.",
+  "description": "In Russian Cowboy, the Bow and Arrow Choke turns dangerous once the collar grip is deep. Hold the gripping wrist and turn into them as the collar is fed.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

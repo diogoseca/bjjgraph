@@ -69,7 +69,7 @@ description: "Pinned in Kesa Gatame, expect the Kimura when they drop head contr
       "name": "Kesa Gatame, Kimura figure-four set: what do you do to stop rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the grip change: keep elbows tight to body to prevent arm isolation. During the grip transition: bridge into opponent to exploit the temporary loss of head control. After figure-four is established: immediately clasp hands together or grab your belt to prevent rotation. During early rotation: straighten arm forcefully or turn into opponent to reduce available rotational range. Once you cannot stop the rotation: tap immediately, as defensive options are exhausted and injury risk becomes severe."
+        "text": "Before the grip change: keep elbows tight to body to prevent arm isolation. During the grip transition: bridge into opponent to exploit the temporary loss of head control. After figure-four is established: immediately clasp hands together or grab your belt to prevent rotation. During early rotation: turn into opponent to reduce available rotational range. Once you cannot stop the rotation: tap immediately, as defensive options are exhausted and injury risk becomes severe."
       }
     },
     {

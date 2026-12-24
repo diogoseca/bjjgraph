@@ -155,7 +155,7 @@
       {
         "counter": "Opponent posts far arm to the mat to block the sweep",
         "effectiveness": "Medium",
-        "your_response": "Switch to arm drag on the posting arm, transitioning to back take or alternative sweep direction. Alternatively, trap the posting arm with your leg and continue the elevator sweep.",
+        "your_response": "Switch to arm drag on the posting arm, transitioning to back take or alternative sweep direction. Alternatively, take that hand off the mat by the sleeve or wrist, hug the arm, and continue the elevator sweep.",
         "targets_outcome": "Butterfly Guard/Bottom"
       },
       {
@@ -300,8 +300,8 @@
       },
       {
         "question": "Elevator Sweep starts, they post their far hand: how do you adjust?",
-        "answer": "When opponent posts their far hand, you have two primary responses. First, you can immediately switch to an arm drag on the posting arm, pulling it across their body and transitioning to a back take since the posting arm is now extended and vulnerable. Second, you can trap the posting arm by adjusting your hook on that side to pin their wrist or elbow against the mat, then continue the elevator sweep since their post is now neutralized. The key is recognizing the post early and reacting before they establish a strong base with it.",
-        "answer_line": "Arm drag or trap the post",
+        "answer": "When opponent posts their far hand, you have two primary responses. First, you can immediately switch to an arm drag on the posting arm, pulling it across their body and transitioning to a back take since the posting arm is now extended and vulnerable. Second, you can take that hand off the mat by the sleeve or wrist and hug the arm, then continue the elevator sweep since the post is gone. Never sweep over an arm that is pinned to the mat or stands straight. The key is recognizing the post early and reacting before they establish a strong base with it.",
+        "answer_line": "Arm drag, or lift the hand off",
         "distractors": {
           "plausible": [
             "Push the posting arm down",

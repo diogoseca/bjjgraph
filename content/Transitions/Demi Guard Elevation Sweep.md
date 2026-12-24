@@ -4,7 +4,7 @@
 
 ---
 title: "Demi Guard Elevation Sweep | BJJ Technique | BJJ Graph"
-description: "Demi Guard Elevation Sweep in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange."
+description: "The Demi Guard Elevation Sweep uses a foot on the gi lapel to lift a passer who presses forward. The bottom player follows the reversal and comes on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Demi Guard Elevation Sweep in gi BJJ: learn the starting controls,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Demi Guard Elevation Sweep",
-  "description": "Demi Guard Elevation Sweep in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.",
+  "description": "The Demi Guard Elevation Sweep uses a foot on the gi lapel to lift a passer who presses forward. The bottom player follows the reversal and comes on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

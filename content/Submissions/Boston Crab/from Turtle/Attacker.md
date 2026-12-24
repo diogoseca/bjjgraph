@@ -117,7 +117,7 @@ description: "A compression hold on the lower back, the Boston Crab from Turtle 
       "name": "They pull their knees to their chest during your sit-back—how do you keep finishing pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately increase the forward pull on their ankles while simultaneously sitting back more aggressively to outpace their defensive leg retraction. The key is maintaining the ankle-to-hip distance that creates spinal extension. If they successfully bring their knees under their hips, the submission pressure dissipates entirely. You can also spread their ankles slightly apart which makes it biomechanically harder for them to pull knees to chest. If they continue winning the leg battle, consider transitioning to single leg attacks on the exposed ankle rather than forcing a failed Boston Crab."
+        "text": "Immediately increase the forward pull on their ankles and hold the depth you already have. Do not sit back faster to outpace their legs: the lower spine must not take a jerk. The key is maintaining the ankle-to-hip distance that creates spinal extension. If they successfully bring their knees under their hips, the submission pressure dissipates entirely. You can also spread their ankles slightly apart which makes it biomechanically harder for them to pull knees to chest. If they continue winning the leg battle, consider transitioning to single leg attacks on the exposed ankle rather than forcing a failed Boston Crab."
       }
     }
   ]

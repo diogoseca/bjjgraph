@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the Arm Triangle from Kesa Gatame. Learn grip transitions from scarf hold, finishing angles, and how to use chest compression to complete the choke."
+description: "The Arm Triangle from Kesa Gatame starts with your chest pushing their near arm to the neck. Keep the head held as you switch grips, then drop your hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Kesa Gatame.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Kesa Gatame Attacker",
-  "description": "Step-by-step guide to finishing the Arm Triangle from Kesa Gatame. Learn grip transitions from scarf hold, finishing angles, and how to use chest compression to complete the choke.",
+  "description": "The Arm Triangle from Kesa Gatame starts with your chest pushing their near arm to the neck. Keep the head held as you switch grips, then drop your hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

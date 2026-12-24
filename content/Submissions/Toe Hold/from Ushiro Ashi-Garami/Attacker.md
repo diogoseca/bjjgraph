@@ -101,7 +101,7 @@ description: "The Toe Hold from Ushiro Ashi-Garami adjusts for a reversed leg. P
       "name": "What indicators show your opponent is nearing their breaking point during the toe hold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's leg becoming rigid and resisting further rotation, a noticeable change in their breathing pattern such as holding breath or sharp exhales, their free hand abandoning grip fighting to tap, verbal signals of distress, and the ankle reaching the end range of its natural rotation where the ligaments begin to stretch. When you feel the ankle reaching maximum rotation resistance, slow your application further."
+        "text": "Key indicators include the opponent's leg becoming rigid and resisting further rotation, a noticeable change in their breathing pattern such as holding breath or sharp exhales, their free hand abandoning grip fighting to tap, verbal signals of distress, and the ankle reaching the end range of its natural rotation where the ligaments begin to stretch. When you feel the ankle reaching maximum rotation resistance, stop there, hold, and wait for the tap."
       }
     },
     {

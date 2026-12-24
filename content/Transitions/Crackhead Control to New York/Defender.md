@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control to New York Defender | BJJ Defense Guide | BJJ Graph"
-description: "Crackhead Control to New York (defender): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed."
+description: "The sign of Crackhead Control to New York is a hand working under yours. Keep a forearm between you, move hand and elbow together and get back inside early."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Crackhead Control to New York (defender): Keep a useful forearm be
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control to New York Defender",
-  "description": "Crackhead Control to New York (defender): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed.",
+  "description": "The sign of Crackhead Control to New York is a hand working under yours. Keep a forearm between you, move hand and elbow together and get back inside early.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

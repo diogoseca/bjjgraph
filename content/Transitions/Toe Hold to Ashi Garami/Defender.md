@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold to Ashi Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Toe Hold to Ashi Garami transition. Recognition cues, escape timing, and defensive strategies for preventing leg entanglement advancement in BJJ."
+description: "The moment to escape Toe Hold to Ashi Garami is when their grip opens. Pull your heel out at once, and block their inside leg before it crosses your hip."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Defend against the Toe Hold to Ashi Garami transition. Recognition
       "name": "They complete the transition and you are in inside ashi-garami bottom: what comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately hide your heel by internally rotating your trapped foot and pointing your toes toward your opposite leg. Simultaneously establish wrist control on the attacker's gripping hands to prevent them from securing the C-grip on your heel. Use your free leg to frame on their hips to prevent them from closing distance for submissions. Begin working systematic leg extraction through angular hip escape rather than straight pulling, and look for opportunities to counter-entangle toward 50-50 guard."
+        "text": "Immediately hide your heel by turning your knee inward and pressing the heel against your own hip. Simultaneously establish wrist control on the attacker's gripping hands to prevent them from securing the C-grip on your heel. Use your free leg to frame on their hips to prevent them from closing distance for submissions. Begin working systematic leg extraction through angular hip escape rather than straight pulling, and look for opportunities to counter-entangle toward 50-50 guard."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend against the Toe Hold to Ashi Garami transition. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold to Ashi Garami Defender",
-  "description": "Defend against the Toe Hold to Ashi Garami transition. Recognition cues, escape timing, and defensive strategies for preventing leg entanglement advancement in BJJ.",
+  "description": "The moment to escape Toe Hold to Ashi Garami is when their grip opens. Pull your heel out at once, and block their inside leg before it crosses your hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -189,7 +189,7 @@ The defender in the Toe Hold to Ashi Garami transition occupies a critical windo
 - Recognize the grip change as your primary escape window rather than a neutral positional adjustment by the attacker
 - Act immediately when you feel the figure-four grip loosening, as the window closes within one to two seconds of the attacker initiating the transition
 - Fight the inside leg placement across your hip as the highest defensive priority since this leg establishes the primary control of ashi garami
-- Maintain internal rotation of your trapped foot throughout to limit heel exposure in the resulting ashi garami configuration
+- Keep your knee turned inward and your heel close to your own hip throughout to limit heel exposure in the resulting ashi garami configuration
 - Use your free leg actively to push on the attacker's hips or hook their legs during the transition vulnerability window
 - Prevent perpendicular body alignment by the attacker through hip escape and angular movement that disrupts their optimal positioning
 

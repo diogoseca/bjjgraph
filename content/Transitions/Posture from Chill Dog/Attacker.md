@@ -4,7 +4,7 @@
 
 ---
 title: "Posture from Chill Dog Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Posture from Chill Dog (attacker): Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape."
+description: "Posture from Chill Dog starts with the free hand in place to frame. Keep the caught elbow near your body, loosen the high leg and only then raise your chest."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Posture from Chill Dog (attacker): Keep the free hand available fo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture from Chill Dog Attacker",
-  "description": "Posture from Chill Dog (attacker): Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape.",
+  "description": "Posture from Chill Dog starts with the free hand in place to frame. Keep the caught elbow near your body, loosen the high leg and only then raise your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

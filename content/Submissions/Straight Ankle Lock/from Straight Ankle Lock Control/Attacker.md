@@ -82,7 +82,7 @@ description: "The Straight Ankle Lock from Straight Ankle Lock Control wraps the
     },
     {
       "@type": "Question",
-      "name": "They point their toes and rotate the foot in for boot defense: how do you stop the escape?",
+      "name": "They pull their toes up and rotate the foot in for boot defense: how do you stop the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pull the heel deeper into your armpit pocket while squeezing your elbows tighter against your ribs to eliminate the rotational space the boot defense requires. Use your grip hand to strip the foot back into the correct position. If the boot defense is well-established and the foot has rotated significantly, transition to the belly-down finish variation where gravity assists in maintaining forearm pressure against the rotation and the prone position makes it harder for the defender to continue fighting the grip."
@@ -302,7 +302,7 @@ Finishing the straight ankle lock from established control requires mastering th
 
 <p class="section-subtitle">How might your opponent defend against Straight Ankle Lock from Straight Ankle Lock Control?</p>
 
-- **Boot defense - defender points toes and rotates the foot inward to prevent the forearm from seating against the Achilles tendon** (Effectiveness: High) - Your Response: Re-seat your wrist by pulling the heel deeper into your armpit while using your grip hand to strip the foot back into position. If boot defense is strong, transition to belly-down finish where gravity helps maintain forearm pressure against the rotation. → Leads to [[Positions/Straight Ankle Lock Control]]
+- **Boot defense - defender pulls toes toward the shin and rotates the foot inward to prevent the forearm from seating against the Achilles tendon** (Effectiveness: High) - Your Response: Re-seat your wrist by pulling the heel deeper into your armpit while using your grip hand to strip the foot back into position. If boot defense is strong, transition to belly-down finish where gravity helps maintain forearm pressure against the rotation. → Leads to [[Positions/Straight Ankle Lock Control]]
 - **Two-on-one grip fighting - defender uses both hands to strip your controlling grip off the ankle before you can establish the figure-four** (Effectiveness: High) - Your Response: Tighten your leg wrap to maintain positional control while re-establishing the grip. Use your free hand to control their wrist before they can strip the grip. If they break your hands apart, immediately re-grip and pull the heel back to your armpit. → Leads to [[Positions/Straight Ankle Lock Control]]
 - **Hip rotation away - defender turns their hip away from you to reduce submission leverage and begin extracting their knee from your leg control** (Effectiveness: Medium) - Your Response: Follow their hip rotation by threading your inside leg through to establish inside ashi garami. Their defensive movement opens the pathway to a more dominant leg entanglement where heel hook threats become available. → Leads to [[Positions/Straight Ankle Lock Control]]
 - **Standing escape - defender drives hips forward and stands up through the entanglement, using height and posture to relieve ankle pressure** (Effectiveness: Medium) - Your Response: Use the standing momentum against them by transitioning to a sweep or pulling them back down with your leg hooks. If they achieve full standing posture, transition to single leg X-guard to maintain leg engagement and rebuild your attacking position. → Leads to [[Positions/Closed Guard]]

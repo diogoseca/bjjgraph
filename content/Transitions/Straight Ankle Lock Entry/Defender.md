@@ -250,7 +250,7 @@ Execute an early back step when the outside leg crosses your hip line, or strip 
 
 ### → [[Positions/Open Guard]]
 
-Drive forward with a committed stack pass that collapses the attacker's hip elevation, or drop to your knees to eliminate the standing angle entirely. Both responses force the attacker out of their inverted inverted configuration into a more neutral open guard where your passing tools are effective and their leg attack options are significantly reduced
+Drive forward with a committed stack pass that collapses the attacker's hip elevation, or drop to your knees to eliminate the standing angle entirely. Both responses force the attacker out of their inverted configuration into a more neutral open guard where your passing tools are effective and their leg attack options are significantly reduced
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock from Ashi Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Aoki Lock from Ashi Garami (defender): Treat an outward-turned foot caught by the upper body as a rotational lock rather than an ordinary straight ankle lock. Hand fight and recover foot position before the attacker connects around the foot."
+description: "Defending the Aoki Lock from Ashi Garami means getting your foot back before their hands join around it. Once it is held, tap, and do not turn your body."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Aoki Lock from Ashi Garami (defender): Treat an outward-turned foo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock from Ashi Garami Defender",
-  "description": "Aoki Lock from Ashi Garami (defender): Treat an outward-turned foot caught by the upper body as a rotational lock rather than an ordinary straight ankle lock. Hand fight and recover foot position before the attacker connects around the foot.",
+  "description": "Defending the Aoki Lock from Ashi Garami means getting your foot back before their hands join around it. Once it is held, tap, and do not turn your body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

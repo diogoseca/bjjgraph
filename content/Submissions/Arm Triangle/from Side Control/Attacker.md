@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the Arm Triangle from Side Control. Learn crossface entries, grip transitions, finishing angles, and progressive chest compression mechanics."
+description: "The Arm Triangle from Side Control closes the neck between their own shoulder and your forearm. Pin the arm with your chest before you let the crossface go."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Side Control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Side Control Attacker",
-  "description": "Step-by-step guide to finishing the Arm Triangle from Side Control. Learn crossface entries, grip transitions, finishing angles, and progressive chest compression mechanics.",
+  "description": "The Arm Triangle from Side Control closes the neck between their own shoulder and your forearm. Pin the arm with your chest before you let the crossface go.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

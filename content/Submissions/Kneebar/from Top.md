@@ -76,7 +76,7 @@ description: "The Kneebar from Top starts in Side Control, Mount or a similar pi
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kneebar from Top",
-  "description": "The Kneebar from Top is a leg-lock submission applied from dominant positions such as side control, mount, or knee-on-belly, hyperextending the opponent's knee by trapping their leg and driving the hips into the back of the joint.",
+  "description": "The Kneebar from Top is a leg-lock submission applied from dominant positions such as side control, mount, or knee-on-belly, hyperextending the opponent's knee by trapping their leg and driving the hips into the front of the leg, just above the kneecap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "The Kneebar from Top starts in Side Control, Mount or a similar pi
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Kneebar from Top is a leg-lock submission applied from dominant positions such as side control, mount, or knee-on-belly, hyperextending the opponent's knee by trapping their leg and driving the hips into the back of the joint.**
+**The Kneebar from Top is a leg-lock submission applied from dominant positions such as side control, mount, or knee-on-belly, hyperextending the opponent's knee by trapping their leg and driving the hips into the front of the leg, just above the kneecap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Leg Lock</span>

@@ -4,7 +4,7 @@
 
 ---
 title: "Banana Split from Truck Attacker | BJJ Submission Guide | BJJ Graph"
-description: "The Banana Split from Truck works by opposing forces: the twister hook anchors their near leg as you draw the other away until the groin stretch gets a tap."
+description: "The Banana Split from Truck works by opposing forces. The twister hook anchors the near leg while you draw the other away. When the legs resist, hold there."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The Banana Split from Truck works by opposing forces: the twister 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Banana Split from Truck Attacker",
-  "description": "The Banana Split from Truck works by opposing forces: the twister hook anchors their near leg as you draw the other away until the groin stretch gets a tap.",
+  "description": "The Banana Split from Truck works by opposing forces. The twister hook anchors the near leg while you draw the other away. When the legs resist, hold there.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -353,7 +353,7 @@ The Banana Split from Truck requires establishing opposing forces on the opponen
 ### 1. Applying splitting pressure too quickly or explosively
 
 - **Consequence**: High risk of causing groin muscle tears or severe strains before partner can tap
-- **Correction**: Always apply pressure progressively over minimum 5-7 seconds. The banana split should feel like slowly increasing discomfort, not sudden pain. Communication with training partners is essential.
+- **Correction**: Always apply pressure progressively over minimum 5-7 seconds. Do not use your partner's discomfort as the gauge: as soon as the legs resist, hold there and wait for the tap. Communication with training partners is essential.
 
 ### 2. Failing to stay connected to the opponent's hips before loading the split
 

@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount to Technical Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the 3-4 Mount to Technical Mount transition in BJJ. Recognition cues, prevention timing, half guard recovery, and defensive principles for blocking mount advancement."
+description: "The 3-4 Mount to Technical Mount feeds on an arm you stretch out. Keep your elbows on your ribs, block the sliding knee with a forearm and hip escape."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend against the 3-4 Mount to Technical Mount transition in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount to Technical Mount Defender",
-  "description": "Defend against the 3-4 Mount to Technical Mount transition in BJJ. Recognition cues, prevention timing, half guard recovery, and defensive principles for blocking mount advancement.",
+  "description": "The 3-4 Mount to Technical Mount feeds on an arm you stretch out. Keep your elbows on your ribs, block the sliding knee with a forearm and hip escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

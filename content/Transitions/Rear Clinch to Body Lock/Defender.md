@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Clinch to Body Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defensive strategies against the Rear Clinch to Body Lock transition. Recognition cues, hand fighting techniques, and counter timing to prevent grip conversion or reverse position."
+description: "In Rear Clinch to Body Lock one of their arms slides down to your waist. Fight that arm with two hands at once, keep a low wide base and turn to face them."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defensive strategies against the Rear Clinch to Body Lock transiti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Clinch to Body Lock Defender",
-  "description": "Defensive strategies against the Rear Clinch to Body Lock transition. Recognition cues, hand fighting techniques, and counter timing to prevent grip conversion or reverse position.",
+  "description": "In Rear Clinch to Body Lock one of their arms slides down to your waist. Fight that arm with two hands at once, keep a low wide base and turn to face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

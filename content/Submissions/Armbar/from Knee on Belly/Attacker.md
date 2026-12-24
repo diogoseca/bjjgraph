@@ -95,7 +95,7 @@ description: "The Armbar from Knee on Belly punishes a push on your knee: catch 
       "name": "What is the breaking point indicator that tells you the submission is about to finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The breaking point is indicated by the opponent's elbow clearing your hip line with their arm fully controlled. When their elbow extends past the fulcrum of your hips with their thumb facing the ceiling, progressive hip elevation will create irresistible extension pressure. Tactile indicators include feeling the opponent's arm straighten against your chest pressure, their grip defense weakening, and their body tensing as the joint approaches maximum range. At this point, slow your extension to give adequate tapping time — the joint is seconds from injury."
+        "text": "The breaking point is indicated by the opponent's elbow clearing your hip line with their arm fully controlled. When their elbow extends past the fulcrum of your hips with their thumb facing the ceiling, progressive hip elevation will create irresistible extension pressure. Tactile indicators include feeling the opponent's arm straighten against your chest pressure, their grip defense weakening, and their body tensing as the joint approaches maximum range. At this point, stop the extension, hold, and wait for the tap: the joint is seconds from injury."
       }
     },
     {
@@ -111,7 +111,7 @@ description: "The Armbar from Knee on Belly punishes a push on your knee: catch 
       "name": "How should you apply the finishing extension to minimize injury risk to your training partner?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply the finish by elevating your hips slowly and progressively while keeping the opponent's wrist pinned to your chest. Never jerk, spike, or suddenly extend the arm. Increase pressure gradually over 2-3 seconds, giving your partner adequate time to recognize the submission is locked and tap before reaching the structural limit of the joint. If your partner is not tapping but you feel the arm is near full extension, pause and verbally confirm before continuing. The elbow joint has very limited tolerance for sudden force and can sustain ligament damage in fractions of a second."
+        "text": "Apply the finish by elevating your hips slowly and progressively while keeping the opponent's wrist pinned to your chest. Never jerk, spike, or suddenly extend the arm. Increase pressure gradually over 2-3 seconds, giving your partner adequate time to recognize the submission is locked and tap before reaching the structural limit of the joint. If your partner is not tapping but you feel the arm is near full extension, stop there, hold, and ask them; do not go further. The elbow joint has very limited tolerance for sudden force and can sustain ligament damage in fractions of a second."
       }
     }
   ]

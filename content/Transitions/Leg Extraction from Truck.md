@@ -200,7 +200,7 @@ At advanced levels, the leg extraction functions as both a standalone escape and
 
 - **Squeeze hooks and tighten figure-four entanglement around the trapped leg** - When: At the first sign of ankle rotation or knee drive within the entanglement, before significant loosening has occurred
 
-- **Attack calf slicer on the partially extracted leg to punish the movement** - When: When the bottom player's knee begins driving outward and the leg is partially extending during the extraction spiral
+- **Attack calf slicer on the partially extracted leg to punish the movement** - When: When the bottom player's knee begins driving outward and the knee is still bent during the extraction spiral
 
 - **Increase boot pressure and flatten with chest weight to restrict hip rotation** - When: When the bottom player begins the hip rotation phase of their extraction, indicating they have created some ankle and knee space
 

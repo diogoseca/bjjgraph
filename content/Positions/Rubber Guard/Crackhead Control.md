@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control | BJJ Position Guide | BJJ Graph"
-description: "Crackhead Control is a high rubber-guard clinch that reinforces Mission Control by bringing the second leg high behind the opponent's head, helping retain posture control while the arms remain inside."
+description: "Crackhead Control adds a second high leg to Mission Control. It comes up behind the opponent's head to help keep their posture broken, with both arms inside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Crackhead Control is a high rubber-guard clinch that reinforces Mi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control",
-  "description": "Crackhead Control is a high rubber-guard clinch that reinforces Mission Control by bringing the second leg high behind the opponent\u0027s head, helping retain posture control while the arms remain inside.",
+  "description": "Crackhead Control adds a second high leg to Mission Control. It comes up behind the opponent\u0027s head to help keep their posture broken, with both arms inside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

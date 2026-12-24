@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Leg Weave Defender | BJJ Defense Guide | BJJ Graph"
-description: "Half Guard to Leg Weave (defender): The passer's arm connecting your legs is the relevant control, not a leg threaded across your hip. Maintain a useful knee angle and upper-body frame before the passer folds the legs together."
+description: "Half Guard to Leg Weave ties your legs with the passer's arm, not their leg. Keep your shield framed, and pummel the knee back in while the weave is loose."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Half Guard to Leg Weave (defender): The passer's arm connecting yo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Leg Weave Defender",
-  "description": "Half Guard to Leg Weave (defender): The passer's arm connecting your legs is the relevant control, not a leg threaded across your hip. Maintain a useful knee angle and upper-body frame before the passer folds the legs together.",
+  "description": "Half Guard to Leg Weave ties your legs with the passer's arm, not their leg. Keep your shield framed, and pummel the knee back in while the weave is loose.",
   "alternateName": ["Knee Weave Entry from Half Guard", "Leg Weave Pass Entry"],
   "isPartOf": {
     "@type": "WebSite",

@@ -51,7 +51,7 @@ description: "A Kimura from Guard locks a figure four on one arm from the bottom
     {
       "@type": "HowToStep",
       "name": "Apply controlled rotational pressure",
-      "text": "Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure progressively over 3-5 seconds, constantly monitoring for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back.",
+      "text": "Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure slowly over 3-5 seconds, and at firm resistance hold there and wait for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back.",
       "position": 6
     }
   ],
@@ -274,7 +274,7 @@ The Kimura from Guard is a fundamental shoulder lock that can be applied from mu
 3. **Secure figure-four grip configuration**: Grab your own right wrist with your left hand, creating the characteristic figure-four shape. Ensure the grip is tight with no gaps - your thumb should connect with your thumb or your fingers should overlap significantly. This grip creates the mechanical lock that generates shoulder pressure. (Timing: 4-6 seconds - Grip establishment)
 4. **Hip escape and angle creation**: Open your guard and perform a hip escape (shrimp) to your right side, creating a perpendicular angle to opponent's body. Your shoulders should be approximately 90 degrees to their shoulders. This angle is essential for proper leverage and prevents opponent from simply rolling through the submission. (Timing: 6-8 seconds - Positional adjustment)
 5. **Secure hip connection and arm positioning**: Bring opponent's elbow tight to your chest while placing your right leg over their back or shoulder. Ensure their elbow is pinned to your centerline. Your left leg should hook under their body or maintain connection to prevent them from creating space. The elbow must remain stationary as you prepare to apply rotational pressure. (Timing: 8-10 seconds - Final position stabilization)
-6. **Apply controlled rotational pressure**: Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure progressively over 3-5 seconds, constantly monitoring for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back. (Timing: 10-15 seconds - Submission application)
+6. **Apply controlled rotational pressure**: Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure slowly over 3-5 seconds, and at firm resistance hold there and wait for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back. (Timing: 10-15 seconds - Submission application)
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Truck Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Attack the Bow and Arrow Choke from Truck. Collar grip setup from perpendicular control, leg leverage through entanglement, and finishing details for this devastating gi choke."
+description: "The Bow and Arrow Choke from Truck cannot be finished in the figure four. Lock the collar grip first, release the legs and climb to a seatbelt with hooks."
 ---
 
 
@@ -93,7 +93,7 @@ description: "Attack the Bow and Arrow Choke from Truck. Collar grip setup from 
       "name": "In the Truck, they strip your collar grip with both hands — what does that open up?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the opponent commits both hands to stripping the collar, they cannot simultaneously defend the twister or calf slicer. Immediately redirect to the twister by controlling their now-undefended far arm and initiating spinal rotation, or attack the calf slicer by extending the trapped leg while their hands are occupied high on the collar. This is the core dilemma principle of the truck position."
+        "text": "When the opponent commits both hands to stripping the collar, they cannot simultaneously defend the twister or calf slicer. Immediately redirect to the twister by controlling their now-undefended far arm and initiating spinal rotation, or attack the calf slicer by folding the trapped leg over your shin while their hands are occupied high on the collar. This is the core dilemma principle of the truck position."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Attack the Bow and Arrow Choke from Truck. Collar grip setup from 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Truck Attacker",
-  "description": "Attack the Bow and Arrow Choke from Truck. Collar grip setup from perpendicular control, leg leverage through entanglement, and finishing details for this devastating gi choke.",
+  "description": "The Bow and Arrow Choke from Truck cannot be finished in the figure four. Lock the collar grip first, release the legs and climb to a seatbelt with hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -302,7 +302,7 @@ Attacking with the Bow and Arrow Choke from the Truck requires understanding tha
 
 <p class="section-subtitle">How might your opponent defend against Bow and Arrow Choke from Truck?</p>
 
-- **Opponent strips collar grip with both hands before it is fully established** (Effectiveness: High) - Your Response: With both hands occupied stripping the collar, the opponent cannot defend the twister or calf slicer. Immediately redirect to the twister by controlling their far arm, or attack the calf slicer by extending the trapped leg while their hands are high. → Leads to [[Positions/Twister Control/Truck]]
+- **Opponent strips collar grip with both hands before it is fully established** (Effectiveness: High) - Your Response: With both hands occupied stripping the collar, the opponent cannot defend the twister or calf slicer. Immediately redirect to the twister by controlling their far arm, or attack the calf slicer by folding the trapped leg over your shin while their hands are high. → Leads to [[Positions/Twister Control/Truck]]
 - **Opponent initiates granby roll to escape the truck position during collar setup** (Effectiveness: Medium) - Your Response: Follow the roll and transition to traditional back control by inserting hooks during their rotation. Maintain the collar grip throughout the roll, as it often becomes a standard bow and arrow from back control once the roll completes. → Leads to [[Positions/Twister Control/Truck]]
 - **Opponent tucks chin and blocks collar from sliding past the jawline** (Effectiveness: Medium) - Your Response: Use caterpillar grip to incrementally walk the collar deeper. Alternatively, apply boot pressure to rotate them slightly, which opens space for the collar to slide past the jaw. If chin tuck is persistent, switch to the short choke variation with a shallower grip. → Leads to [[game-over]]
 - **Opponent clears boot pressure and begins untangling legs** (Effectiveness: High) - Your Response: If you have the collar grip established, commit immediately to the finish before leg control is fully lost. If the collar grip is not yet deep enough, abandon the bow and arrow and transition to back control by inserting hooks before they fully escape the entanglement. → Leads to [[Positions/Closed Guard]]

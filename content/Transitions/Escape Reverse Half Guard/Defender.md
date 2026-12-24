@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Reverse Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Escape from Reverse Half Guard in BJJ. Learn to recognize escape attempts, maintain reverse angle control, and capitalize on back take and passing opportunities."
+description: "Against the Escape Reverse Half Guard, stay heavy from behind with chest and hips and add a crossface. If they still turn, put your hooks in or free your leg."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Escape from Reverse Half Guard in BJJ. Learn to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Reverse Half Guard Defender",
-  "description": "Defend against the Escape from Reverse Half Guard in BJJ. Learn to recognize escape attempts, maintain reverse angle control, and capitalize on back take and passing opportunities.",
+  "description": "Against the Escape Reverse Half Guard, stay heavy from behind with chest and hips and add a crossface. If they still turn, put your hooks in or free your leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

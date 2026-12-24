@@ -45,7 +45,7 @@ description: "The Reverse Kimura from Standing Position grips your wrist in fron
     {
       "@type": "HowToStep",
       "name": "Increase rotational pressure progressively",
-      "text": "As you feel the opponent's shoulder tighten, continue the rotation slowly and progressively. In training, stop well before the finish point. In competition, you may continue to completion but always respect the tap. The reverse Kimura can finish very suddenly compared to standard Kimura due to the grip angle, so extreme caution is required. If standing, you may need to change levels or pressure them toward the ground to maintain control and finish safely. Never spike or drop your weight explosively.",
+      "text": "As you feel the opponent's shoulder tighten, continue the rotation slowly and progressively. At firm resistance stop, in training and in competition, and hold there for the tap. The reverse Kimura can finish very suddenly compared to standard Kimura due to the grip angle, so extreme caution is required. If standing, you may need to change levels or pressure them toward the ground to maintain control and finish safely. Never spike or drop your weight explosively.",
       "position": 5
     },
     {
@@ -258,7 +258,7 @@ The Reverse Kimura is a shoulder lock variation that applies the same rotational
 - Hip positioning and body angle are critical for generating safe, progressive rotational force
 - The free hand controls the opponent's body or head preventing escape and maintaining position
 - Standing applications require exceptional balance and base to safely control descent
-- The submission can be applied progressively from control position or explosively in scrambles (training vs competition distinction)
+- Apply the submission progressively from a controlled position; in a scramble keep the grip and settle first, in competition too
 
 
 </section>
@@ -292,7 +292,7 @@ The Reverse Kimura is a shoulder lock variation that applies the same rotational
 2. **Thread arm through for reverse grip**: Thread your controlling arm through the space between your opponent's arm and their body, positioning your hand to grab your own wrist on the opposite side of their arm. This creates the reverse figure-four configuration. The key difference from standard Kimura is that your grabbing hand reaches in front of their arm rather than behind it. This grip reversal changes the leverage angle and often provides tighter control. Ensure the grip is deep and secure before proceeding—a shallow grip will slip under pressure. (Timing: Grip transition, 1-2 seconds)
 3. **Establish body position and angle**: With the reverse Kimura grip secured, adjust your body position to create the optimal angle for shoulder rotation. If standing, maintain a strong base with your weight distributed properly. If from front headlock, ensure your chest pressure controls their head and prevents forward movement. Your hips should be positioned to allow you to rotate their shoulder without forcing your own body into awkward positions. The angle should feel natural—if you have to contort yourself, adjust your position before applying pressure. (Timing: Position optimization, 1-2 seconds)
 4. **Begin controlled shoulder rotation**: Initiate the submission by slowly rotating the opponent's shoulder toward their back. The reverse grip naturally drives internal rotation when you pull your grips toward your own body. Move progressively—you should feel increasing resistance as the shoulder reaches its limit. Use your body weight and positioning rather than pure arm strength. Your free hand should maintain control of their head or body preventing them from turning into the submission to relieve pressure. Maintain constant awareness of their tap signals. (Timing: Initial rotation phase, 2-3 seconds minimum)
-5. **Increase rotational pressure progressively**: As you feel the opponent's shoulder tighten, continue the rotation slowly and progressively. In training, stop well before the finish point. In competition, you may continue to completion but always respect the tap. The reverse Kimura can finish very suddenly compared to standard Kimura due to the grip angle, so extreme caution is required. If standing, you may need to change levels or pressure them toward the ground to maintain control and finish safely. Never spike or drop your weight explosively. (Timing: Finishing phase, 2-3 seconds with progressive increase)
+5. **Increase rotational pressure progressively**: As you feel the opponent's shoulder tighten, continue the rotation slowly and progressively. At firm resistance stop, in training and in competition, and hold there for the tap. The reverse Kimura can finish very suddenly compared to standard Kimura due to the grip angle, so extreme caution is required. If standing, you may need to change levels or pressure them toward the ground to maintain control and finish safely. Never spike or drop your weight explosively. (Timing: Finishing phase, 2-3 seconds with progressive increase)
 6. **Transition or release based on situation**: If the opponent taps, release immediately following safety protocols. If they defend successfully by turning into the lock or gripping their own gi/body, you have several options: transition to back take by following their rotation, switch to standard Kimura if the angle changes, or release and reset to maintain control without injury risk. The reverse Kimura often opens up back exposure as opponents try to relieve shoulder pressure by turning, making it an excellent setup position even if the submission itself doesn't finish. (Timing: Completion or transition, 1-2 seconds)
 
 
@@ -335,7 +335,7 @@ The Reverse Kimura is a shoulder lock variation that applies the same rotational
 ### 1. Applying rotational pressure too quickly or explosively
 
 - **Consequence**: Immediate shoulder injury, torn rotator cuff, or dislocation
-- **Correction**: Always apply pressure slowly and progressively over 4-6 seconds minimum in training. Feel for increasing resistance and stop well before the breaking point. Save explosive applications only for competition if necessary.
+- **Correction**: Always apply pressure slowly and progressively over 4-6 seconds minimum in training. Feel for increasing resistance and stop well before the breaking point. In competition too, turn steadily and never with a jerk.
 
 ### 2. Shallow or incomplete reverse grip allowing slippage
 

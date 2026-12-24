@@ -27,7 +27,7 @@ description: "With the Kneebar already held in Kneebar Control, you first beat t
     {
       "@type": "HowToStep",
       "name": "Establish hip connection",
-      "text": "Drive your hips forward until they make firm contact with the opponent's knee joint, closing any remaining gap between your hip and the back of their knee. Your hip bone should sit directly against their knee, creating the fulcrum point necessary for hyperextension leverage.",
+      "text": "Drive your hips forward until they make firm contact with the opponent's knee joint, closing any remaining gap between your hip and the front of their leg. Your hip bone should sit just above their kneecap, creating the fulcrum point necessary for hyperextension leverage.",
       "position": 2
     },
     {
@@ -45,13 +45,13 @@ description: "With the Kneebar already held in Kneebar Control, you first beat t
     {
       "@type": "HowToStep",
       "name": "Execute hip extension",
-      "text": "With the leg substantially straightened, drive your hips forcefully forward while simultaneously arching your back and pulling the leg tight to your chest. This three-point force application creates maximum hyperextension pressure against the posterior cruciate ligament and joint capsule.",
+      "text": "With the leg substantially straightened, drive your hips slowly forward while simultaneously arching your back and pulling the leg tight to your chest. This three-point force application creates maximum hyperextension pressure against the posterior cruciate ligament and joint capsule.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish with controlled pressure",
-      "text": "Apply progressive, steadily increasing pressure through continued hip drive until the opponent taps. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence.",
+      "text": "Drive the hips slowly until the leg is straight, then hold there and wait for the tap. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "With the Kneebar already held in Kneebar Control, you first beat t
       "name": "Kneebar Control, top: what control do you need before you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before committing to the finish, you must have: tight arm control around the lower leg near the ankle with elbows squeezed together, hips positioned directly against the back of the opponent's knee with no gap, at least one leg entangling the opponent's body to prevent hip rotation, and the opponent's defensive posture at least partially compromised through initial pulling pressure. Attempting the finish without these prerequisites results in low-percentage attacks that waste positional advantage."
+        "text": "Before committing to the finish, you must have: tight arm control around the lower leg near the ankle with elbows squeezed together, hips set just above the opponent's kneecap with no gap, at least one leg entangling the opponent's body to prevent hip rotation, and the opponent's defensive posture at least partially compromised through initial pulling pressure. Attempting the finish without these prerequisites results in low-percentage attacks that waste positional advantage."
       }
     },
     {
@@ -250,7 +250,7 @@ Attacking with the kneebar from kneebar control requires methodical execution th
 <p class="section-subtitle">What do you need before attempting Kneebar from Kneebar Control?</p>
 
 - Kneebar control position established with opponent's leg secured across your torso using figure-four or gable grip
-- Hips positioned directly against the back of opponent's knee joint with minimal gap
+- Hips positioned just above opponent's kneecap, on the front of the leg, with minimal gap
 - At least one leg entangling opponent's body to prevent hip rotation and create control framework
 - Opponent's ability to immediately extract their leg neutralized through grip and entanglement configuration
 - Assessment complete that kneebar is legal under current ruleset and appropriate for training context
@@ -267,11 +267,11 @@ Attacking with the kneebar from kneebar control requires methodical execution th
 <p class="section-subtitle">How do you execute Kneebar from Kneebar Control step by step?</p>
 
 1. **Consolidate grip control**: Secure a tight figure-four or gable grip around the opponent's lower leg, positioning your hands near the ankle and lower calf. Squeeze your elbows together to eliminate slack and prevent the opponent from rotating their foot to relieve pressure on the knee joint. (Timing: 2-3 seconds)
-2. **Establish hip connection**: Drive your hips forward until they make firm contact with the opponent's knee joint, closing any remaining gap between your hip and the back of their knee. Your hip bone should sit directly against their knee, creating the fulcrum point necessary for hyperextension leverage. (Timing: 1-2 seconds)
+2. **Establish hip connection**: Drive your hips forward until they make firm contact with the opponent's knee joint, closing any remaining gap between your hip and the front of their leg. Your hip bone should sit just above their kneecap, creating the fulcrum point necessary for hyperextension leverage. (Timing: 1-2 seconds)
 3. **Break defensive posture**: Address the opponent's bent-knee defense by pulling their leg firmly toward your chest while using short rhythmic hip pulses to fatigue their hamstring resistance. Combine pulling pressure with slight lateral angle adjustments to find the line where their knee defense is weakest. (Timing: 3-8 seconds)
 4. **Straighten the captured leg**: Once defensive posture begins to crack, accelerate the straightening process by extending your body while maintaining tight arm control around the lower leg. Walk your grip slightly toward the ankle if needed to increase the moment arm against their remaining knee bend resistance. (Timing: 2-4 seconds)
-5. **Execute hip extension**: With the leg substantially straightened, drive your hips forcefully forward while simultaneously arching your back and pulling the leg tight to your chest. This three-point force application creates maximum hyperextension pressure against the posterior cruciate ligament and joint capsule. (Timing: 1-3 seconds)
-6. **Complete the finish with controlled pressure**: Apply progressive, steadily increasing pressure through continued hip drive until the opponent taps. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence. (Timing: 1-3 seconds to tap)
+5. **Execute hip extension**: With the leg substantially straightened, drive your hips slowly forward while simultaneously arching your back and pulling the leg tight to your chest. This three-point force application creates maximum hyperextension pressure against the posterior cruciate ligament and joint capsule. (Timing: 1-3 seconds)
+6. **Complete the finish with controlled pressure**: Drive the hips slowly until the leg is straight, then hold there and wait for the tap. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence. (Timing: 1-3 seconds to tap)
 
 
 </section>

@@ -51,7 +51,7 @@ description: "On the Armbar from Armbar Control, your hips rise while your hands
     {
       "@type": "HowToStep",
       "name": "Apply progressive pressure",
-      "text": "Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, allowing the opponent time to recognize the submission threat and tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.",
+      "text": "Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, and when the arm is straight, hold there and wait for the tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.",
       "position": 6
     },
     {
@@ -302,7 +302,7 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 3. **Tighten knee pinch**: Squeeze both knees together with adductor engagement, trapping the opponent's upper arm between your thighs. The top leg presses their face away while the bottom leg blocks chest rotation. This unified leg structure prevents any lateral arm movement during the finish.
 4. **Initiate hip elevation**: Drive your hips toward the ceiling using a powerful glute bridge, pressing your pubic bone upward into the back of the opponent's elbow joint. The force vector is perpendicular to their forearm, creating direct hyperextension pressure across the joint's weakest plane.
 5. **Pull wrist to chest**: Simultaneously pull both hands toward your sternum centerline while maintaining the hip bridge. This opposing force—hips up, hands down—creates a scissoring action across the elbow. Do not pull laterally or toward your shoulder; the vector must be straight to your midline.
-6. **Apply progressive pressure**: Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, allowing the opponent time to recognize the submission threat and tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.
+6. **Apply progressive pressure**: Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, and when the arm is straight, hold there and wait for the tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.
 7. **Complete or transition**: If the opponent taps, release immediately by lowering hips and releasing grip. If they successfully defend by extracting space or bending the arm deeply, maintain control and transition to triangle setup, omoplata, or re-establish tighter armbar control rather than forcing a deteriorating position.
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape from Reverse X-Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Standing Escape from Reverse X-Guard as the top player. Step-by-step guide covering grip breaks, hook removal, base recovery, and safe disengagement from inverted guard."
+description: "Do not yank the leg in the Standing Escape from Reverse X-Guard. Press your hips forward, push the hook off your knee by hand, then the one at the hip."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Standing Escape from Reverse X-Guard as the top player
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape from Reverse X-Guard Attacker",
-  "description": "Execute the Standing Escape from Reverse X-Guard as the top player. Step-by-step guide covering grip breaks, hook removal, base recovery, and safe disengagement from inverted guard.",
+  "description": "Do not yank the leg in the Standing Escape from Reverse X-Guard. Press your hips forward, push the hook off your knee by hand, then the one at the hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Kuzure Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the bridge escape from Kuzure Kesa Gatame bottom. Complete guide covering foot placement, timing windows, directional bridging, and follow-through mechanics for reversing this oppressive pin."
+description: "For the Bridge from Kuzure Kesa Gatame, frame with your free arm and keep the near elbow on your ribs. Bridge in one committed motion and keep turning."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the bridge escape from Kuzure Kesa Gatame bottom. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Kuzure Kesa Gatame Attacker",
-  "description": "Execute the bridge escape from Kuzure Kesa Gatame bottom. Complete guide covering foot placement, timing windows, directional bridging, and follow-through mechanics for reversing this oppressive pin.",
+  "description": "For the Bridge from Kuzure Kesa Gatame, frame with your free arm and keep the near elbow on your ribs. Bridge in one committed motion and keep turning.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

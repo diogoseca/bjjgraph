@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the Guillotine Choke from Clinch in BJJ. Recognition cues, grip-stripping techniques, posture recovery, and counter-attacks to survive this standing choke."
+description: "Caught standing in the Guillotine Choke from Clinch, tuck your chin and peel the choking wrist away. Drive forward into them instead of pulling back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend and escape the Guillotine Choke from Clinch in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Clinch Defender",
-  "description": "Defend and escape the Guillotine Choke from Clinch in BJJ. Recognition cues, grip-stripping techniques, posture recovery, and counter-attacks to survive this standing choke.",
+  "description": "Caught standing in the Guillotine Choke from Clinch, tuck your chin and peel the choking wrist away. Drive forward into them instead of pulling back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

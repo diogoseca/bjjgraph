@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Chill Dog | BJJ Technique | BJJ Graph"
-description: "Defending Chill Dog opens the high-leg enclosure before advancing through guard. Forward pressure must not fold the partner onto the neck or wrench the shoulder."
+description: "Stack from Chill Dog frees the top player from a high guard. The leg enclosure opens first, then head and arm come out, with no weight folded onto the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Defending Chill Dog opens the high-leg enclosure before advancing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Chill Dog",
-  "description": "Defending Chill Dog opens the high-leg enclosure before advancing through guard. Forward pressure must not fold the partner onto the neck or wrench the shoulder.",
+  "description": "Stack from Chill Dog frees the top player from a high guard. The leg enclosure opens first, then head and arm come out, with no weight folded onto the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

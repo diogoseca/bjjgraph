@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Sleeve Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Control opponent with cross-collar and sleeve grips. Learn sweep mechanics, triangle entries, and off-balancing principles from collar sleeve guard bottom position."
+description: "Collar Sleeve Guard Bottom pulls on the collar while the sleeve grip stops them from posting. Frame your legs on the hips or biceps and keep changing angle."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Control opponent with cross-collar and sleeve grips. Learn sweep m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Sleeve Guard Bottom",
-  "description": "Control opponent with cross-collar and sleeve grips. Learn sweep mechanics, triangle entries, and off-balancing principles from collar sleeve guard bottom position.",
+  "description": "Collar Sleeve Guard Bottom pulls on the collar while the sleeve grip stops them from posting. Frame your legs on the hips or biceps and keep changing angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

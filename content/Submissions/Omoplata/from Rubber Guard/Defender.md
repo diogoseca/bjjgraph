@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Rubber Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the omoplata from Rubber Guard with early recognition, escape timing, and recovery protocols. Covers posture recovery, forward roll defense, and arm extraction techniques."
+description: "Against the Omoplata from Rubber Guard, act before their leg clears your shoulder. Posture up and free the arm, or roll forward before they hold your waist."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend the omoplata from Rubber Guard with early recognition, esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Rubber Guard Defender",
-  "description": "Defend the omoplata from Rubber Guard with early recognition, escape timing, and recovery protocols. Covers posture recovery, forward roll defense, and arm extraction techniques.",
+  "description": "Against the Omoplata from Rubber Guard, act before their leg clears your shoulder. Posture up and free the arm, or roll forward before they hold your waist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

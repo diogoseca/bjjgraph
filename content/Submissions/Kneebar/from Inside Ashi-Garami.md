@@ -184,9 +184,9 @@ The primary defensive response is foot extraction before full hip engagement. Tr
 
 - **Align foot for maximum pressure**: Ensure the opponent's toes point toward the ceiling with the sole of their foot pressed flat against...
 
-- **Drive progressive hip extension**: Slowly extend your hips forward and upward, pushing your pelvis into the back of their knee while th...
+- **Drive progressive hip extension**: Slowly extend your hips forward and upward, pushing your pelvis into the front of their knee while t...
 
-- **Maintain control through completion**: Continue controlled hip extension until the opponent taps or verbally submits. Keep legs clamped and...
+- **Maintain control through completion**: When the leg is straight, stop the hip extension, hold, and wait for the tap or verbal submission. K...
 
 
 ### Common Mistakes
@@ -198,7 +198,7 @@ The primary defensive response is foot extraction before full hip engagement. Tr
 
 - **Positioning hips too far above or below the opponent's actual knee line**
   - Consequence: Hyperextension force disperses across the thigh or shin rather than concentrating on the knee joint, resulting in a compression-style pressure that is painful but unlikely to produce a tap against experienced opponents
-  - Correction: Feel for the opponent's kneecap and position your hip crease directly over the joint line. Your belly button should roughly align with the back of their knee. Adjust position before applying finishing pressure.
+  - Correction: Feel for the opponent's kneecap and position your hip crease directly over the joint line. Your belly button should roughly align with the front of their knee. Adjust position before applying finishing pressure.
 
 - **Failing to clamp legs tightly around the thigh before extending hips**
   - Consequence: Opponent pulls their knee free during the hip extension phase, escaping the submission and potentially achieving a scramble to top position

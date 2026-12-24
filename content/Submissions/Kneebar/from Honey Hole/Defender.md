@@ -59,7 +59,7 @@ description: "Defend against the kneebar from Honey Hole in BJJ. Recognition cue
       "name": "What is the first cue that the attacker is switching from a heel hook to a kneebar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary cue is feeling the attacker release your heel or ankle grip and their hands moving up toward your thigh area above the knee. You will also feel their hips shift from alongside your leg to directly behind your knee joint. This grip transition takes 1-2 seconds and is your window to implement knee bend defense before the arm clamp is established."
+        "text": "The primary cue is feeling the attacker release your heel or ankle grip and their hands moving up toward your thigh area above the knee. You will also feel their hips shift from alongside your leg to just above your kneecap. This grip transition takes 1-2 seconds and is your window to implement knee bend defense before the arm clamp is established."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defend against the kneebar from Honey Hole in BJJ. Recognition cue
       "name": "What defensive options remain once the attacker has locked the arm clamp and begun extending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the arm clamp is locked and extension has begun, your realistic options are extremely limited. Maximum effort knee bend may delay the finish temporarily, and explosive rotation with bridge may disrupt alignment if attempted immediately. However, if the extension is progressing and your knee is being straightened, the safest option is to tap. Attempting heroic escapes at this stage carries high injury risk with low success probability. Prevention and early defense are far more effective than late-stage attempts."
+        "text": "Once the arm clamp is locked and extension has begun, your realistic options are extremely limited. Pull your heel in to keep the knee bent, but do not twist: turning a knee under finishing pressure adds torque to it. If your knee is being straightened, tap. Attempting heroic escapes at this stage carries high injury risk with low success probability. Prevention and early defense are far more effective than late-stage attempts."
       }
     },
     {
@@ -233,10 +233,10 @@ Defending the kneebar from Honey Hole requires recognizing the transition from h
 <p class="section-subtitle">How do you know when someone is attempting Kneebar from Honey Hole?</p>
 
 - Attacker releases your heel or ankle and their hands move up toward your thigh or knee area
-- You feel the attacker's hips shifting to align directly behind your knee joint rather than alongside your leg
+- You feel the attacker's hips shifting to line up just above your kneecap rather than alongside your leg
 - Attacker wraps both arms around your thigh just above the knee and begins pulling your leg tight against their chest
 - The pressure dynamic changes from rotational force on your heel to linear extension force on your knee
-- Attacker's body weight settles more heavily against the back of your knee as they prepare hip extension
+- Attacker's body weight settles more heavily against the front of your knee as they prepare hip extension
 
 
 </section>

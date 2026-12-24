@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Cross Body Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the hip escape from cross body ride in BJJ. Step-by-step guide covering frame establishment, explosive shrimping mechanics, and chained escape sequences for turtle recovery."
+description: "The Hip Escape from Cross Body Ride starts in turtle. Lean into them slightly, then burst your hips sideways and turn toward them. Repeat if the gap is small."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the hip escape from cross body ride in BJJ. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Cross Body Ride Attacker",
-  "description": "Execute the hip escape from cross body ride in BJJ. Step-by-step guide covering frame establishment, explosive shrimping mechanics, and chained escape sequences for turtle recovery.",
+  "description": "The Hip Escape from Cross Body Ride starts in turtle. Lean into them slightly, then burst your hips sideways and turn toward them. Repeat if the gap is small.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

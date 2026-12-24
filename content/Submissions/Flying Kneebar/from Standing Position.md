@@ -65,7 +65,7 @@ description: "The Flying Kneebar from Standing Position is timed to a forward st
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Flying Kneebar from Standing Position",
-  "description": "The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip behind the knee to hyperextend the joint and threaten the PCL, MCL, and LCL.",
+  "description": "The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip into the front of the leg just above the kneecap to hyperextend the joint and threaten the PCL, MCL, and LCL.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -75,7 +75,7 @@ description: "The Flying Kneebar from Standing Position is timed to a forward st
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip behind the knee to hyperextend the joint and threaten the PCL, MCL, and LCL.**
+**The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip into the front of the leg just above the kneecap to hyperextend the joint and threaten the PCL, MCL, and LCL.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Leg Lock</span>
@@ -160,7 +160,7 @@ The Flying Kneebar combines athleticism, timing, and technical precision to catc
 
 - Maintain tight connection throughout rotation - gap between your hip and opponent's knee destroys finishing leverage
 
-- Hip positioning determines effectiveness - your hip must be directly behind opponent's knee at the moment of extension
+- Hip positioning determines effectiveness - your hip must be just above opponent's kneecap at the moment of extension
 
 - Rotation must be complete before finishing - attempting to finish mid-rotation causes injury and escape opportunities
 
@@ -176,7 +176,7 @@ The Flying Kneebar combines athleticism, timing, and technical precision to catc
 
 - **Jump and Leg Grip Establishment**: Explosively jump off your back leg while simultaneously securing the opponent's ankle with both hand...
 
-- **Hip Entry and Rotational Mechanics**: As you descend, drive your inside hip directly into the back of the opponent's knee while simultaneo...
+- **Hip Entry and Rotational Mechanics**: As you descend, drive your inside hip into the front of the opponent's leg, just above the kneecap, ...
 
 - **Landing and Position Consolidation**: Complete your rotation and land on your back/shoulders with proper breakfall mechanics - chin tucked...
 
@@ -184,7 +184,7 @@ The Flying Kneebar combines athleticism, timing, and technical precision to catc
 
 - **Ankle Control and Alignment**: Establish proper ankle control to isolate the knee joint. Pull the ankle to your chest/armpit area u...
 
-- **Finishing Extension (Training Speed)**: Apply progressive extension by arching your back and driving your hip upward into the back of the op...
+- **Finishing Extension (Training Speed)**: Apply progressive extension by arching your back and driving your hip upward into the front of the o...
 
 
 ### Common Mistakes

@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Ezekiel Choke from side control bottom. Recognize crossface sleeve grip setups, prevent forearm placement, and counter with escapes exploiting the attacker's compromised control."
+description: "Watch the crossface hand: the Ezekiel Choke from Side Control starts as it slips into their own sleeve. The crossface weakens then, so frame and hip escape."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend the Ezekiel Choke from side control bottom. Recognize cross
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Side Control Defender",
-  "description": "Defend the Ezekiel Choke from side control bottom. Recognize crossface sleeve grip setups, prevent forearm placement, and counter with escapes exploiting the attacker's compromised control.",
+  "description": "Watch the crossface hand: the Ezekiel Choke from Side Control starts as it slips into their own sleeve. The crossface weakens then, so frame and hip escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

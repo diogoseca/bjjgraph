@@ -57,7 +57,7 @@ description: "The Triangle Choke from Spider Guard is a gi choke. After the lock
     {
       "@type": "HowToStep",
       "name": "Maintain and finish",
-      "text": "Continue squeezing knees, lifting hips, and pulling head down until opponent taps. If they attempt to posture up or stack you, bring your knees to your chest and pull their posture back down. Never release pressure until you feel the tap. In training, release immediately upon tap following the safety protocol.",
+      "text": "Hold with your knees squeezed, hips lifted and their head pulled down, and wait for the tap. If they attempt to posture up or stack you, bring your knees to your chest and pull their posture back down. Let go at the tap, and at once if they go limp: they can pass out before they tap. In training, release immediately upon tap following the safety protocol.",
       "position": 7
     }
   ],
@@ -300,7 +300,7 @@ The Triangle from Spider Guard is a high-percentage finishing sequence that capi
 4. **Adjust angle and pull down head**: Grip the back of opponent's head or their trapped arm and pull it down toward your chest. Simultaneously adjust your angle by pivoting your hips further (you should be almost perpendicular to opponent). The more angle you create, the tighter the choke. Your bottom leg should be cutting across the back of their neck at a diagonal. (Timing: Continuous adjustment, 2-3 seconds)
 5. **Lock arm across body**: Grab opponent's trapped arm (the one inside the triangle) and pull it across their body toward your opposite hip. This prevents them from creating a defensive frame and increases pressure on their carotid arteries. You can hug the arm to your chest or grip their wrist and pull it tight. (Timing: 1 second to secure arm control)
 6. **Squeeze and lift hips**: With everything locked in position, squeeze your knees together forcefully while simultaneously lifting your hips off the ground. Pull down on their head and trapped arm while lifting. This creates the compression on the carotid arteries that produces the choke. Apply pressure progressively over 3-5 seconds in training, monitoring for tap. (Timing: Progressive pressure over 3-5 seconds)
-7. **Maintain and finish**: Continue squeezing knees, lifting hips, and pulling head down until opponent taps. If they attempt to posture up or stack you, bring your knees to your chest and pull their posture back down. Never release pressure until you feel the tap. In training, release immediately upon tap following the safety protocol. (Timing: Hold until tap, typically 2-5 seconds of maximum pressure)
+7. **Maintain and finish**: Hold with your knees squeezed, hips lifted and their head pulled down, and wait for the tap. If they attempt to posture up or stack you, bring your knees to your chest and pull their posture back down. Let go at the tap, and at once if they go limp: they can pass out before they tap. In training, release immediately upon tap following the safety protocol. (Timing: Hold until tap, typically 2-5 seconds of maximum pressure)
 
 
 </section>

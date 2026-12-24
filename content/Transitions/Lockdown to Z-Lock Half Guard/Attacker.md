@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown to Z-Lock Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Step-by-step guide to executing the Transition to Z-Lock Half Guard from Lockdown top. Systematic leg reconfiguration technique converting lockdown trap into dominant control."
+description: "Lockdown to Z-Lock Half Guard begins with shoulder pressure and your free leg posted wide. When the lock loosens, circle your knee in and settle your hips."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Step-by-step guide to executing the Transition to Z-Lock Half Guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown to Z-Lock Half Guard Attacker",
-  "description": "Step-by-step guide to executing the Transition to Z-Lock Half Guard from Lockdown top. Systematic leg reconfiguration technique converting lockdown trap into dominant control.",
+  "description": "Lockdown to Z-Lock Half Guard begins with shoulder pressure and your free leg posted wide. When the lock loosens, circle your knee in and settle your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

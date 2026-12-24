@@ -4,7 +4,7 @@
 
 ---
 title: "Invisible Collar Choke Attacker | BJJ Submission Guide | BJJ Graph"
-description: "The bottom Invisible Collar holder applies the vascular choke from the established high-leg enclosure, using gradual pressure and immediate release without neck cranking."
+description: "For the Invisible Collar Choke you are underneath, facing them. Check your high legs and arm hold, let your hip angle carry both knees and squeeze slowly."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invisible Collar Choke Attacker",
-  "description": "The bottom Invisible Collar holder applies the vascular choke from the established high-leg enclosure, using gradual pressure and immediate release without neck cranking.",
+  "description": "For the Invisible Collar Choke you are underneath, facing them. Check your high legs and arm hold, let your hip angle carry both knees and squeeze slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

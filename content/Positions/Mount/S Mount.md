@@ -171,7 +171,7 @@ Historically, S Mount has been a fundamental component of Japanese judo groundwo
 
 - Protect the isolated arm first - never allow full extension as this guarantees submission
 
-- Keep trapped arm bent at 90 degrees or greater - straightened arms are indefensible against armbar
+- Keep trapped arm bent at a right angle or tighter - straightened arms are indefensible against armbar
 
 - Use free hand to control opponent's near leg preventing full step-over to complete armbar
 

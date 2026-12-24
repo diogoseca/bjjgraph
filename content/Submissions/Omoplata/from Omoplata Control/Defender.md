@@ -200,7 +200,7 @@ Defending the omoplata from established omoplata control is one of the more urge
 <p class="section-subtitle">How do you know when someone is attempting Omoplata from Omoplata Control?</p>
 
 - Attacker's shin is tight across your upper back with their knee driving downward, creating a bar of pressure across your shoulder blades
-- Your arm is trapped between their legs with limited ability to pull it free, and you feel increasing external rotation pressure on your shoulder
+- Your arm is trapped between their legs with limited ability to pull it free, and you feel increasing internal rotation pressure on your shoulder
 - Attacker is gripping your belt, hip, or waistline with their near hand, which signals they are preparing to apply finishing pressure
 - Attacker begins sitting up tall and leaning away from you, which is the primary finishing mechanic that generates shoulder rotation
 - You feel your face being driven toward the mat as the attacker drives their hips forward in the final phase of the finish
@@ -215,7 +215,7 @@ Defending the omoplata from established omoplata control is one of the more urge
 <p class="section-subtitle">What are the key principles for defending Omoplata from Omoplata Control?</p>
 
 - Posture immediately and continuously to relieve rotational pressure on the shoulder before the attacker can secure finishing angle
-- Protect the trapped arm by turning the elbow inward and keeping it tight to your body to resist external rotation
+- Protect the trapped arm by turning the elbow inward and keeping it tight to your body to resist the rotation
 - Control the attacker's hips with your free hand to prevent them from achieving perpendicular finishing angle
 - Commit fully to one escape path rather than attempting half-measures that waste energy and surrender position
 - Recognize the transition between control phase and finishing phase to time your escape during the gap between the two

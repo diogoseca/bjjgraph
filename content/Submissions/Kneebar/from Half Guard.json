@@ -1,6 +1,6 @@
 {
   "name": "Kneebar from Half Guard",
-  "summary": "The Kneebar from Half Guard is a leg-lock submission where the bottom player isolates the opponent's trapped leg and arches the hips against the back of the knee to hyperextend the joint until they tap.",
+  "summary": "The Kneebar from Half Guard is a leg-lock submission where the bottom player isolates the opponent's trapped leg and arches the hips against the front of the knee to hyperextend the joint until they tap.",
   "description": "The Kneebar from Half Guard begins underneath with a deep underhook. Shrimp toward the trapped leg until you lie across it, then press your hips into the knee.",
   "tags": [
     "bjj",
@@ -194,7 +194,7 @@
       {
         "step_number": 5,
         "action": "Position the knee joint on your centerline",
-        "description": "Adjust your body so the opponent's knee joint sits directly on your body's centerline—typically this means their knee is positioned between your chest and hip. The back of their knee should be pressed against your torso, creating the fulcrum point for the submission. Your legs should be squeezing their lower leg toward your hips, creating tension on the joint. Ensure their toes are pointed away from you (preventing knee rotation) and their leg is straight or slightly bent. Curl their foot toward their shin using your arm if needed to increase pressure.",
+        "description": "Adjust your body so the opponent's knee joint sits directly on your body's centerline—typically this means their knee is positioned between your chest and hip. The front of their leg, just above the kneecap, should be pressed against your torso, creating the fulcrum point for the submission. Your legs should be squeezing their lower leg toward your hips, creating tension on the joint. Ensure their toes are pointed away from you (preventing knee rotation) and their leg is straight or slightly bent. Curl their foot toward their shin using your arm if needed to increase pressure.",
         "timing": "1-2 seconds"
       },
       {
@@ -250,12 +250,12 @@
       {
         "error": "Allowing the knee joint to slip off your centerline",
         "consequence": "Loss of the fulcrum point, failed submission, and potential for opponent to escape or counter",
-        "correction": "Keep the back of their knee pinned to your torso centerline throughout the finish. Adjust your body position, not just their leg position, to maintain alignment."
+        "correction": "Keep the front of their knee pinned to your torso centerline throughout the finish. Adjust your body position, not just their leg position, to maintain alignment."
       },
       {
         "error": "Jerking or spiking the submission rapidly in training",
         "consequence": "High risk of severe knee injury including PCL tears, meniscus damage, or patellar tendon rupture requiring surgery",
-        "correction": "ALWAYS apply progressive pressure over 3-5 seconds minimum in training. Save explosive finishes for competition only. Your training partner's safety is more important than the tap."
+        "correction": "ALWAYS apply progressive pressure over 3-5 seconds minimum in training. In competition too, stretch the leg slowly, hold when it is straight and wait for the tap. Your training partner's safety is more important than the tap."
       },
       {
         "error": "Failing to secure leg isolation before finishing",
@@ -373,7 +373,7 @@
       },
       {
         "question": "What injuries can a poorly applied kneebar cause, and why is progressive pressure critical?",
-        "answer": "Improperly applied kneebars (particularly when jerked or spiked rapidly) can cause: posterior cruciate ligament (PCL) tears requiring 6-12 months recovery with surgery, medial collateral ligament (MCL) damage requiring 4-8 weeks recovery, patellar tendon strains or ruptures requiring 3-6 months recovery, and meniscus tears that may require surgery. Progressive pressure application (3-5 seconds minimum) is critical because knee ligaments have relatively poor proprioception compared to other joints—the pain response is delayed, meaning injury can occur before the person realizes they need to tap. Slow application gives the nervous system time to register danger and allows the training partner adequate time to recognize the submission and tap safely.",
+        "answer": "Improperly applied kneebars (particularly when jerked or spiked rapidly) can cause: posterior cruciate ligament (PCL) tears requiring 6-12 months recovery with surgery, medial collateral ligament (MCL) damage requiring 4-8 weeks recovery, patellar tendon strains or ruptures requiring 3-6 months recovery, and meniscus tears that may require surgery. Progressive pressure application (3-5 seconds minimum) is critical because the pain response of the knee is delayed, meaning injury can occur before the person realizes they need to tap. Slow application gives your partner time to recognize the submission and tap, and gives you time to stop.",
         "safety_critical": true,
         "answer_line": "Ease in slowly — no early warning",
         "distractors": {
@@ -417,8 +417,8 @@
         }
       },
       {
-        "question": "In competition, when should you accelerate the kneebar finish, and what marks a good window?",
-        "answer": "The optimal moment to accelerate the finish in competition is when: (1) Your hip control is completely secured and the opponent cannot rotate; (2) Your leg isolation is locked tight with both legs and the figure-four configuration is established; (3) Their knee joint is perfectly centered on your torso; (4) The opponent's hands are occupied defending or trapped (not protecting their knee). High-percentage indicators include: opponent's weight committed in a direction that assists your finish, their free leg is unable to post or base, and they're focused on upper body escapes rather than addressing the leg attack. Never rush the finish until all control points are secured.",
+        "question": "In competition, when should you start the kneebar finish, and what marks a good window?",
+        "answer": "The moment to start the finish in competition is when: (1) Your hip control is completely secured and the opponent cannot rotate; (2) Your leg isolation is locked tight with both legs and the figure-four configuration is established; (3) Their knee joint is perfectly centered on your torso; (4) The opponent's hands are occupied defending or trapped (not protecting their knee). High-percentage indicators include: opponent's weight committed in a direction that assists your finish, their free leg is unable to post or base, and they're focused on upper body escapes rather than addressing the leg attack. Never start before all control points are secured, and even then stretch the leg slowly and hold when it is straight for the tap.",
         "safety_critical": false,
         "answer_line": "Extend once hips and legs locked",
         "distractors": {
@@ -429,7 +429,8 @@
           "trap": [
             "Crank hard before isolating leg"
           ]
-        }
+        },
+        "id": "c47392d2"
       },
       {
         "question": "How do your kneebar grips differ in gi versus no-gi, and why does that matter for the finish?",
@@ -448,7 +449,7 @@
       },
       {
         "question": "What marks the point of no escape in the kneebar, and what must happen before reaching it?",
-        "answer": "The point of no escape occurs when: (1) Your hips have begun the extension arch; (2) Their knee joint is centered on your torso with the back of their knee pressed against your body; (3) Your legs are locked in figure-four with their leg completely isolated; and (4) Their hip rotation has been eliminated through your hand control. Before reaching this point in training, the opponent should have ample opportunity to tap—you should be applying pressure gradually over 3-5 seconds minimum. The 'point of no escape' should coincide with the tap, not precede it. In competition, this is when you can accelerate pressure knowing the submission is mechanically complete.",
+        "answer": "The point of no escape occurs when: (1) Your hips have begun the extension arch; (2) Their knee joint is centered on your torso with the front of their knee pressed against your body; (3) Your legs are locked in figure-four with their leg completely isolated; and (4) Their hip rotation has been eliminated through your hand control. Before reaching this point in training, the opponent should have ample opportunity to tap—you should be applying pressure gradually over 3-5 seconds minimum. The 'point of no escape' should coincide with the tap, not precede it. In competition too, do not speed up here: hold the pressure and wait for the tap or the referee.",
         "safety_critical": true,
         "answer_line": "Hips arch, leg fully isolated",
         "distractors": {

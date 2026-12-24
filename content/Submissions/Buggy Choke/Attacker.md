@@ -111,7 +111,7 @@ description: "Attack the Buggy Choke from bottom half guard: trap the arm and he
       "name": "Your opponent goes quiet seconds into the buggy choke — what is happening and what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Quietness or going limp can signal the blood choke is working and unconsciousness is near; if there is no tap, maintain control but be ready to release the instant they tap or go fully limp, and never hold past unconsciousness."
+        "text": "Quietness or going limp can signal the blood choke is working and unconsciousness is near; do not wait for a tap or for them to go limp: let go and check that they respond."
       }
     }
   ]

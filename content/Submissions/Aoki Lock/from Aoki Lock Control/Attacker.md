@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock from Aoki Lock Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Aoki Lock from Aoki Lock Control (attacker): Identify the turned-out foot without forcing it to rotate against resistance. Bring the instep under the upper arm and support the heel/Achilles region with the forearm."
+description: "With Aoki Lock Control already set, the Aoki Lock brings the instep under your upper arm, forearm at the heel. Connect your hands and stop once it is held."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Aoki Lock from Aoki Lock Control (attacker): Identify the turned-o
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock from Aoki Lock Control Attacker",
-  "description": "Aoki Lock from Aoki Lock Control (attacker): Identify the turned-out foot without forcing it to rotate against resistance. Bring the instep under the upper arm and support the heel/Achilles region with the forearm.",
+  "description": "With Aoki Lock Control already set, the Aoki Lock brings the instep under your upper arm, forearm at the heel. Connect your hands and stop once it is held.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

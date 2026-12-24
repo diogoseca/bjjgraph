@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent Escape from Truck attempts as the defender. Recognition cues, counter techniques, and transition strategies for maintaining truck control or advancing to back control in BJJ."
+description: "The Escape from Truck fails while your boot pressure holds. Flatten them with your chest, and if they move to free the leg, put your hooks in for the back."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Prevent Escape from Truck attempts as the defender. Recognition cu
     {
       "@type": "HowToStep",
       "name": "Attack calf slicer on the trapped leg when bottom player begins leg extraction",
-      "text": "When the bottom player begins circling their ankle or extending their trapped leg to create extraction space If successful: Bottom player must abandon leg extraction to defend the submission, resetting the escape sequence and burning their energy",
+      "text": "When the bottom player begins circling their ankle to create extraction space and the knee is still bent If successful: Bottom player must abandon leg extraction to defend the submission, resetting the escape sequence and burning their energy",
       "position": 3
     },
     {
@@ -83,7 +83,7 @@ description: "Prevent Escape from Truck attempts as the defender. Recognition cu
       "name": "Truck top: they begin extracting the trapped leg. What should you prioritize?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Prioritize maintaining the leg entanglement by squeezing your controlling leg tighter and adjusting your hook position to close the space they created. If extraction seems inevitable, immediately transition to a calf slicer attack using their partially extended leg as leverage, or abandon leg control entirely and transition to back control by establishing hooks and seatbelt grip before they achieve full guard recovery."
+        "text": "Prioritize maintaining the leg entanglement by squeezing your controlling leg tighter and adjusting your hook position to close the space they created. If extraction seems inevitable, immediately transition to a calf slicer attack while their knee is still bent, or abandon leg control entirely and transition to back control by establishing hooks and seatbelt grip before they achieve full guard recovery."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Prevent Escape from Truck attempts as the defender. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Truck Defender",
-  "description": "Prevent Escape from Truck attempts as the defender. Recognition cues, counter techniques, and transition strategies for maintaining truck control or advancing to back control in BJJ.",
+  "description": "The Escape from Truck fails while your boot pressure holds. Flatten them with your chest, and if they move to free the leg, put your hooks in for the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -220,7 +220,7 @@ Your defensive strategy centers on maintaining the integrity of your control lay
 
 ### 3. Attack calf slicer on the trapped leg when bottom player begins leg extraction
 
-- **When to use**: When the bottom player begins circling their ankle or extending their trapped leg to create extraction space
+- **When to use**: When the bottom player begins circling their ankle to create extraction space and the knee is still bent
 - **Targets**: [[Positions/Twister Control/Truck]]
 - **If successful**: Bottom player must abandon leg extraction to defend the submission, resetting the escape sequence and burning their energy
 - **Risk**: Committing to the calf slicer shifts your weight and may loosen upper body control, creating an escape window

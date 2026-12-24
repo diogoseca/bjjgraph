@@ -45,13 +45,13 @@ description: "From Modified Mount, your Kimura takes the near arm. Control the w
     {
       "@type": "HowToStep",
       "name": "Pin the wrist to the mat",
-      "text": "Drive the opponent's wrist toward the mat beside their head using a painting motion. The wrist should contact the mat at approximately ear level or slightly above. This pins the arm in a position where the shoulder is maximally vulnerable to internal rotation. Keep your chest heavy on their torso — any space you create between your chest and their body gives them room to turn and relieve pressure.",
+      "text": "Drive the opponent's wrist toward the mat beside their hip using a painting motion. The wrist should contact the mat below the elbow, at approximately waist level. This pins the arm in a position where the shoulder is maximally vulnerable to internal rotation. Keep your chest heavy on their torso — any space you create between your chest and their body gives them room to turn and relieve pressure.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Generate rotational finish",
-      "text": "With the wrist pinned to the mat, rotate the opponent's forearm toward their feet by lifting their elbow while keeping the wrist stationary. The rotation comes from your entire torso turning, not from your arms pulling. Drive your hips forward and turn your body as a unit to generate smooth, progressive internal rotation of the shoulder joint. Apply pressure slowly and steadily until your partner taps.",
+      "text": "From that pin, rotate the opponent's hand toward their lower back while lifting their elbow. The rotation comes from your entire torso turning, not from your arms pulling. Drive your hips forward and turn your body as a unit to generate smooth, progressive internal rotation of the shoulder joint. Apply pressure slowly; at firm resistance in the joint, hold there and wait for the tap.",
       "position": 6
     },
     {
@@ -77,7 +77,7 @@ description: "From Modified Mount, your Kimura takes the near arm. Control the w
       "name": "What does the Kimura from Modified Mount attack, and what force causes the tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura attacks the glenohumeral (shoulder) joint by forcing internal rotation beyond its natural range. The primary structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The tap is caused by progressive torque on the shoulder joint as the forearm is rotated toward the opponent's feet while the elbow is lifted, creating a lever that concentrates rotational stress on the shoulder capsule and rotator cuff tendons."
+        "text": "The Kimura attacks the glenohumeral (shoulder) joint by forcing internal rotation beyond its natural range. The primary structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The tap is caused by progressive torque on the shoulder joint as the hand is rotated toward the opponent's lower back while the elbow is lifted, creating a lever that concentrates rotational stress on the shoulder capsule and rotator cuff tendons."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "From Modified Mount, your Kimura takes the near arm. Control the w
       "name": "At what point in the Kimura sequence does the opponent reach the point of no escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape is when the wrist is pinned to the mat beside the opponent's head and the figure-four grip is fully locked. Once the wrist contacts the mat, the opponent cannot rotate their forearm to relieve pressure, and the mat itself acts as a second anchor point that prevents any arm movement except the direction that worsens the submission. Before this point, the opponent can still pull the arm back toward their body or straighten to defeat the figure-four. After wrist pin, only the tap remains."
+        "text": "The point of no escape is when the wrist is pinned to the mat beside the opponent's hip and the figure-four grip is fully locked. Once the wrist contacts the mat, the opponent cannot rotate their forearm to relieve pressure, and the mat itself acts as a second anchor point that prevents any arm movement except the direction that worsens the submission. Before this point, the opponent can still pull the arm back toward their body or straighten to defeat the figure-four. After wrist pin, only the tap remains."
       }
     },
     {
@@ -262,7 +262,7 @@ Attacking the Kimura from Modified Mount gives you a structural advantage that s
 - Maintain chest-to-chest pressure through the across-body knee to prevent the opponent from turning into you during the Kimura setup
 - Isolate the wrist before threading the figure-four — never reach under the elbow without wrist control first
 - Finish with hip rotation and body mechanics, not arm strength — the rotation comes from turning your torso
-- Pin the opponent's wrist to the mat beside their head before applying rotational pressure for maximum mechanical advantage
+- Pin the opponent's wrist to the mat beside their hip before applying rotational pressure for maximum mechanical advantage
 - Chain the Kimura with the armbar and americana to create a three-way dilemma where each defense opens another attack
 
 
@@ -295,8 +295,8 @@ Attacking the Kimura from Modified Mount gives you a structural advantage that s
 2. **Isolate the near-side wrist**: Use your hand closest to the posted leg to grab the opponent's near-side wrist. If they grip their own belt or shorts, use the paint brush technique — walk the wrist incrementally toward the mat with small hand-over-hand movements. Maintain chest pressure through your across-body knee throughout this process to prevent them from turning. (Timing: 3-8 seconds depending on grip defense)
 3. **Thread the figure-four grip**: Once the wrist is controlled, slide your other hand under the opponent's elbow from the outside and grab your own wrist to complete the figure-four. Your gripping hand should be palm-down on your own wrist with your forearm pressing against the back of their tricep. Keep your elbows tight to your body during the threading to prevent the opponent from straightening their arm to escape. (Timing: 2-3 seconds)
 4. **Detach the arm from the body**: With the figure-four secured, use combined hip pressure and grip strength to peel the opponent's elbow away from their ribcage. Drive their elbow toward the mat on the far side using your body weight rather than arm strength. The across-body knee prevents them from following the arm by turning, creating separation between the arm and the torso that you need for the finishing rotation. (Timing: 2-4 seconds)
-5. **Pin the wrist to the mat**: Drive the opponent's wrist toward the mat beside their head using a painting motion. The wrist should contact the mat at approximately ear level or slightly above. This pins the arm in a position where the shoulder is maximally vulnerable to internal rotation. Keep your chest heavy on their torso — any space you create between your chest and their body gives them room to turn and relieve pressure. (Timing: 1-2 seconds)
-6. **Generate rotational finish**: With the wrist pinned to the mat, rotate the opponent's forearm toward their feet by lifting their elbow while keeping the wrist stationary. The rotation comes from your entire torso turning, not from your arms pulling. Drive your hips forward and turn your body as a unit to generate smooth, progressive internal rotation of the shoulder joint. Apply pressure slowly and steadily until your partner taps. (Timing: 2-4 seconds, slow and controlled)
+5. **Pin the wrist to the mat**: Drive the opponent's wrist toward the mat beside their hip using a painting motion. The wrist should contact the mat below the elbow, at approximately waist level. This pins the arm in a position where the shoulder is maximally vulnerable to internal rotation. Keep your chest heavy on their torso — any space you create between your chest and their body gives them room to turn and relieve pressure. (Timing: 1-2 seconds)
+6. **Generate rotational finish**: From that pin, rotate the opponent's hand toward their lower back while lifting their elbow. The rotation comes from your entire torso turning, not from your arms pulling. Drive your hips forward and turn your body as a unit to generate smooth, progressive internal rotation of the shoulder joint. Apply pressure slowly; at firm resistance in the joint, hold there and wait for the tap. (Timing: 2-4 seconds, slow and controlled)
 7. **Maintain control through the finish**: Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body knee pressing down to prevent any last-second bridging escape. If the opponent tries to roll toward you during the finish, follow the roll while maintaining the figure-four and finish from the resulting position. Never release pressure during the transition — continuous tension prevents escape windows. (Timing: Continuous through tap)
 
 
@@ -358,7 +358,7 @@ Attacking the Kimura from Modified Mount gives you a structural advantage that s
 ### 5. Not pinning the wrist to the mat before applying rotational pressure
 
 - **Consequence**: Without the wrist pinned, the opponent can rotate their forearm to relieve pressure or pull the arm back toward their body, negating the figure-four mechanics
-- **Correction**: Paint the wrist to the mat beside the opponent's head before starting the rotation. The mat acts as a fixed point that the wrist cannot move past, which means all rotational force goes directly into the shoulder joint.
+- **Correction**: Paint the wrist to the mat beside the opponent's hip before starting the rotation. The mat acts as a fixed point that the wrist cannot move past, which means all rotational force goes directly into the shoulder joint.
 
 ### 6. Abandoning the across-body knee control to chase the grip
 

@@ -56,8 +56,8 @@ description: "The Inside Heel Hook from Inside Sankaku comes after hip and knee 
     },
     {
       "@type": "HowToStep",
-      "name": "Hip extension for finishing pressure",
-      "text": "If controlled rotation alone does not produce the tap, add hip extension by arching your hips forward while maintaining the rotational alignment. This combines rotational and extension forces on the knee joint, dramatically increasing submission pressure. This is the final pressure escalation and should only be applied with extreme control in training situations.",
+      "name": "Take up the last slack with your hips, then hold",
+      "text": "If the leg still turns freely, there is slack left: bring your hips forward slowly while maintaining the rotational alignment. This combines rotational and extension forces on the knee joint, so very little is needed. When the slack is gone, add nothing: hold there and wait for the tap, or let go.",
       "position": 7
     }
   ],
@@ -279,7 +279,7 @@ Attacking the heel hook from Inside Sankaku requires methodical control establis
 4. **Reinforce with secondary hand**: Bring your second hand to grab your own wrist or forearm, creating a reinforced two-on-one grip structure. The secondary hand adds structural integrity and prevents the opponent from peeling your primary grip. Keep both elbows pinched tightly against your ribs to create a unified structure. (Timing: 1-2 seconds)
 5. **Secure foot to armpit**: Tuck the opponent's foot tightly into your armpit on the same side as your blade hand. Clamp your elbow down to trap the foot and prevent the opponent from pulling their foot free. This connection point is essential - without it, the opponent can extract their foot during the rotation phase and escape the submission entirely. (Timing: 1-2 seconds)
 6. **Apply controlled rotation**: Turn your entire torso away from the opponent while keeping your elbows pinched and the foot secured in your armpit. The rotation should come from your core and hips, not your arms. Move in millimeters, applying slow progressive pressure along the rotational axis of the opponent's knee. In training, this is catch-and-release only - never apply full rotational force. (Timing: 2-5 seconds)
-7. **Hip extension for finishing pressure**: If controlled rotation alone does not produce the tap, add hip extension by arching your hips forward while maintaining the rotational alignment. This combines rotational and extension forces on the knee joint, dramatically increasing submission pressure. This is the final pressure escalation and should only be applied with extreme control in training situations. (Timing: 1-3 seconds)
+7. **Take up the last slack with your hips, then hold**: If the leg still turns freely, there is slack left: bring your hips forward slowly while maintaining the rotational alignment. This combines rotational and extension forces on the knee joint, so very little is needed. When the slack is gone, add nothing: hold there and wait for the tap, or let go. (Timing: 1-3 seconds)
 
 
 </section>

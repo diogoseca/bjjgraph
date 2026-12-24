@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from High Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the Americana shoulder lock from High Mount. Attacking guide covering wrist isolation, figure-four grip establishment, paint stroke finishing, and countering defensive responses."
+description: "High Mount pins their shoulder blade with your weight for the Americana. Pick the arm within reach, lock the figure four and turn it slowly to the hip."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Execute the Americana shoulder lock from High Mount. Attacking gui
     {
       "@type": "HowToStep",
       "name": "Apply Finishing Pressure",
-      "text": "As the wrist reaches the midpoint of the arc (roughly beside their ear), increase downward pressure through your figure-four while continuing the rotational arc toward the hip. The shoulder should now be at its end range of external rotation. Maintain steady pressure and wait for the tap—do not jerk or spike. If the opponent has not tapped, hold position and apply incremental pressure.",
+      "text": "As the wrist reaches the midpoint of the arc (roughly beside their ear), increase downward pressure through your figure-four while continuing the rotational arc toward the hip. The shoulder should now be at its end range of external rotation. Maintain steady pressure and wait for the tap—do not jerk or spike. If the opponent has not tapped, hold and add nothing: ask them, or let go.",
       "position": 6
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the Americana shoulder lock from High Mount. Attacking gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from High Mount Attacker",
-  "description": "Execute the Americana shoulder lock from High Mount. Attacking guide covering wrist isolation, figure-four grip establishment, paint stroke finishing, and countering defensive responses.",
+  "description": "High Mount pins their shoulder blade with your weight for the Americana. Pick the arm within reach, lock the figure four and turn it slowly to the hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -296,7 +296,7 @@ Attacking the Americana from high mount gives you a structural advantage unmatch
 3. **Establish the Figure-Four Grip**: With the wrist pinned securely, slide your free hand under the opponent's tricep from the outside, threading between their elbow and their body. Grab your own wrist to complete the figure-four configuration. Your grip hand should be palm-down on their wrist while your threading hand grabs your wrist from below with palm facing up. (Timing: 2-4 seconds to thread and lock the grip cleanly)
 4. **Set the Elbow Fulcrum**: Squeeze your elbows together to clamp the opponent's upper arm between your forearms. Their elbow must remain pinned to the mat—this is the fixed point around which the shoulder rotation occurs. If their elbow lifts off the mat, the rotational pressure dissipates and they can resist. Use your chest weight to help pin the elbow down. (Timing: 1-2 seconds to verify the fulcrum is locked)
 5. **Execute the Paint Stroke**: Begin dragging the opponent's wrist in a slow arc away from their head and toward their hip, keeping the elbow pinned to the mat as the pivot point. The motion resembles painting a wall—smooth, continuous, and controlled. Your hands move as a unit along the mat surface. The rotation should create external rotation pressure on the glenohumeral joint. (Timing: 3-5 seconds of slow progressive pressure)
-6. **Apply Finishing Pressure**: As the wrist reaches the midpoint of the arc (roughly beside their ear), increase downward pressure through your figure-four while continuing the rotational arc toward the hip. The shoulder should now be at its end range of external rotation. Maintain steady pressure and wait for the tap—do not jerk or spike. If the opponent has not tapped, hold position and apply incremental pressure. (Timing: 2-3 seconds of sustained finishing pressure before tap)
+6. **Apply Finishing Pressure**: As the wrist reaches the midpoint of the arc (roughly beside their ear), increase downward pressure through your figure-four while continuing the rotational arc toward the hip. The shoulder should now be at its end range of external rotation. Maintain steady pressure and wait for the tap—do not jerk or spike. If the opponent has not tapped, hold and add nothing: ask them, or let go. (Timing: 2-3 seconds of sustained finishing pressure before tap)
 7. **Secure the Tap and Release Safely**: The moment you feel or hear a tap signal, immediately stop all rotational pressure. Release the figure-four grip and carefully lower the arm back to a neutral position beside their body. Do not drop the arm or release suddenly. Maintain mount position while checking verbally that your partner is okay. Release mount control only after confirming they are uninjured. (Timing: Immediate release upon tap recognition)
 
 

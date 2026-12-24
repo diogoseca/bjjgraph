@@ -4,7 +4,7 @@
 
 ---
 title: "Homer Simpson Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Homer Simpson Sweep from deep half guard. Step-by-step come-up sweep guide with grip setups, driving mechanics, counter management, and mount finishing."
+description: "For the Homer Simpson Sweep, block their near side base before you come up. Plant your feet and push through, do not lift, and follow them down to Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Homer Simpson Sweep from deep half guard. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Homer Simpson Sweep Attacker",
-  "description": "Execute the Homer Simpson Sweep from deep half guard. Step-by-step come-up sweep guide with grip setups, driving mechanics, counter management, and mount finishing.",
+  "description": "For the Homer Simpson Sweep, block their near side base before you come up. Plant your feet and push through, do not lift, and follow them down to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

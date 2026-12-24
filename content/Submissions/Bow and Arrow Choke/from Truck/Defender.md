@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Bow and Arrow Choke from Truck. Recognition cues, collar grip prevention, escape sequences, and survival tactics against this perpendicular gi choke attack."
+description: "Defending the Bow and Arrow Choke from Truck is a double task. Fight the hand that feeds the collar, tuck your chin and push the boot off your hip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Bow and Arrow Choke from Truck. Recognition cues, colla
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Truck Defender",
-  "description": "Defend the Bow and Arrow Choke from Truck. Recognition cues, collar grip prevention, escape sequences, and survival tactics against this perpendicular gi choke attack.",
+  "description": "Defending the Bow and Arrow Choke from Truck is a double task. Fight the hand that feeds the collar, tuck your chin and push the boot off your hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Kuzure Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the arm triangle from Kuzure Kesa Gatame. Learn arm repositioning, grip transitions, finishing angles, and how to exploit the modified scarf hold's built-in arm isolation."
+description: "Kuzure Kesa Gatame has one arm caught between your armpit and chest, ready for the Arm Triangle. Keep hip pressure on as you move it, then walk to the side."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the arm triangle from Kuzure Kesa 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Kuzure Kesa Gatame Attacker",
-  "description": "Step-by-step guide to finishing the arm triangle from Kuzure Kesa Gatame. Learn arm repositioning, grip transitions, finishing angles, and how to exploit the modified scarf hold's built-in arm isolation.",
+  "description": "Kuzure Kesa Gatame has one arm caught between your armpit and chest, ready for the Arm Triangle. Keep hip pressure on as you move it, then walk to the side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

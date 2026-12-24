@@ -182,7 +182,7 @@ description: "For the Inverted Guard Elevation Sweep, you turn upside down from 
 
 <section id="overview" class="content-section">
 
-The Inverted Guard Elevation Sweep is a dynamic elevation sweep executed from the inverted Inverted Guard position, designed to off-balance a standing or kneeling opponent and transition directly to Mount. This technique leverages the unique mechanics of inverted guards where the bottom practitioner uses their shoulders as a base while driving their hips upward into the opponent's center of mass.
+The Inverted Guard Elevation Sweep is a dynamic elevation sweep executed from the Inverted Guard position, designed to off-balance a standing or kneeling opponent and transition directly to Mount. This technique leverages the unique mechanics of inverted guards where the bottom practitioner uses their shoulders as a base while driving their hips upward into the opponent's center of mass.
 
 The sweep capitalizes on the opponent's forward commitment or narrow base, using leg hooks behind their knees combined with explosive hip elevation to lift and dump them backward. Unlike traditional sweeps that rely on lateral off-balancing, the Inverted Guard Elevation Sweep works primarily in the vertical plane, making it particularly effective when opponents attempt to pressure forward into the guard.
 
@@ -319,7 +319,7 @@ Strategically, this sweep functions as a high-reward option within the Inverted 
 <p class="section-subtitle">How do you train Inverted Guard Elevation Sweep (Attacker)?</p>
 
 **Week 1-2** - Inversion mechanics
-Practice establishing and holding the inverted inverted position with proper shoulder base and hip elevation. Work on maintaining the position for 20-30 second intervals without partner resistance. Build core endurance specific to the inverted posture.
+Practice establishing and holding the inverted position with proper shoulder base and hip elevation. Work on maintaining the position for 20-30 second intervals without partner resistance. Build core endurance specific to the inverted posture.
 
 **Week 3-4** - Hook and grip establishment
 With compliant partner, practice inserting leg hooks and establishing ankle grips. Focus on hook depth and maintaining connection as partner makes small movements. No sweep attempts yet - isolate the control mechanics.

@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag from Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the arm drag from clinch with early recognition, pummeling techniques, circling footwork, and counter-attacks to maintain standing position in BJJ."
+description: "The Arm Drag from Clinch needs both hands on one of your arms. Keep your elbows in, pummel for the underhook or circle with the drag so you still face them."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the arm drag from clinch with early recognition, pu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag from Clinch Defender",
-  "description": "Defend against the arm drag from clinch with early recognition, pummeling techniques, circling footwork, and counter-attacks to maintain standing position in BJJ.",
+  "description": "The Arm Drag from Clinch needs both hands on one of your arms. Keep your elbows in, pummel for the underhook or circle with the drag so you still face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
