@@ -4,7 +4,7 @@
 // with NO STAMP (0, null or missing: some browsers and some accessibility tools send one). Two of them stood 0 ms apart for good, so a
 // list or a bar drawn by one took no further press of that kind, however long the player waited (v1.424.5).
 // MUTANT: the stamps compared without asking that both are there → "a press with no stamp is held by the clock alone…"
-// The hand's hold after it sorted itself is the same rule, half a second long (`_handTakes`, v1.424.7); what a player sees of it is
+// The hand's hold after it sorted itself is the same rule, half a second long (`_handTakes`, v1.424.8); what a player sees of it is
 // e2e/journeys/press-after-sort.spec.ts. MUTANT: 500 → 0, or left out (400) → "the hand takes no press for half a second…"
 // Run: node --test tests/press_hold.test.mjs
 import { test } from "node:test";

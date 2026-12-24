@@ -2,7 +2,7 @@ import { test, expect, type Page } from "@playwright/test";
 import { journey } from "../dsl";
 
 /**
- * A PRESS THAT BEGINS JUST AFTER THE HAND SORTED ITSELF PLAYS NOTHING (v1.424.7; `_handTakes`, app.src.jsx).
+ * A PRESS THAT BEGINS JUST AFTER THE HAND SORTED ITSELF PLAYS NOTHING (v1.424.8; `_handTakes`, app.src.jsx).
  *
  * An untouched hand sorts itself once, when its win chances land from a worker: the cards change places at once, about when a player has
  * read the hand and reaches for one. The press then played whatever had come to lie under it. Standing, top, a real mouse on Deashi

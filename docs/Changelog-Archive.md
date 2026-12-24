@@ -29419,7 +29419,7 @@ An untouched hand sorts itself once, when its win chances land from a worker, 2.
 
 The same wait went into one test that kept the hand's cards too early. `e2e/journeys/article-sections.spec.ts` ("choices precede section cards") takes the cards when the article is ready and asks at the end for the same elements in the same order, so a hand that sorted itself in between read as a hand built again. It now takes them once the line says "Sorted by win chance", or "Win chance unavailable", after which a hand sorts itself no more; what it asks at the end is as strict as before.
 
-## v1.424.7 — A press just after the hand sorted itself plays nothing (24 Dec 2026)
+## v1.424.8 — A press just after the hand sorted itself plays nothing (24 Dec 2026)
 
 An untouched hand sorts itself once, when its win chances land. The cards change places at once, and that is about when a player has read the hand and reaches for a card: 2.6 s after the deal at 390 px and 3.1 s at 1440 on a GitHub runner. The press played whatever had come to lie under it. Shown on v1.423.0 with a real mouse and a tap: Standing, top, aimed at Deashi Harai, Ankle Pick was played; Closed Guard, bottom, aimed at Arm Drag Sweep, Triangle Choke; Half Guard, top, aimed at Half Guard to Quarter Guard, Leg Weave Pass. Where the places in view keep their cards (Side Control, top, and Standing, top, both at 390 px) nothing went wrong.
 

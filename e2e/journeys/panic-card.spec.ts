@@ -135,7 +135,7 @@ test("grading the drill in time pumps the escape odds and spends the window (v1.
     return { rem: a._decision.remaining, odds: Object.fromEntries(a._optList.map((o: any) => [o.node.t, a.escapeChance(o)])) as Record<string, number> };
   });
   expect(after.rem, "drilled in time — the window is spent, not refunded").toBeNull();
-  // By name: the escapes sort themselves once too, and by index a sort alone read as a climb (v1.424.7). `some` said less than its message.
+  // By name: the escapes sort themselves once too, and by index a sort alone read as a climb (v1.424.8). `some` said less than its message.
   expect(Object.keys(before.odds).length, "premise: escapes are dealt").toBeGreaterThan(0);
   expect(Object.keys(before.odds).filter((t) => !(after.odds[t] > before.odds[t])), "every escape's odds climb").toEqual([]);
   await j.expectBeat("escape_odds_pumped");

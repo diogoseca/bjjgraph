@@ -18279,7 +18279,7 @@ class Component extends DCLogic {
     if (act === "retry") press.setAttribute("aria-label", "Retry win chances"); else press.removeAttribute("aria-label");
   }
   /**
-   * MAY A PRESS PLAY A CARD OF THE HAND (v1.424.7; found by pressing today's app)? Not one that begins within half a second after the
+   * MAY A PRESS PLAY A CARD OF THE HAND (v1.424.8; found by pressing today's app)? Not one that begins within half a second after the
    * hand sorted itself. The cards change places at once, 2.6 to 3.1 s after the deal on a GitHub runner, about when a player has read
    * the hand and reaches for a card, and the press played whatever had come to lie under it: at Standing, top, the pointer on Deashi
    * Harai, Ankle Pick was played. A wrong card costs the roll, a dropped press one more press. The hold is the practice bar's own

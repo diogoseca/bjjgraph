@@ -144,13 +144,13 @@ type NavEvent = { url: string; type: string; userInitiated: boolean; source: str
 export const barTakes = (page: Page) =>
   page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._barTakes || (a._barTakes(a._session) && !(a._held && a._held(a.drillListRef.current))); });
 
-/** A PERSON'S PRESS ON A CARD OF THE HAND (v1.424.7): once the hand takes one. For half a second after it sorted itself no card plays,
+/** A PERSON'S PRESS ON A CARD OF THE HAND (v1.424.8): once the hand takes one. For half a second after it sorted itself no card plays,
  *  pointer or key (`_handTakes`, app.src.jsx). Returns at once with no such sort. What a press INSIDE it does is
  *  press-after-sort.spec.ts's, which presses without this. */
 export const handTakes = (page: Page) =>
   page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._handTakes || a._handTakes(); });
 
-/** THE HAND STANDS (v1.424.7): no sort is still to come. An untouched hand sorts itself once, when its win chances land from a worker in
+/** THE HAND STANDS (v1.424.8): no sort is still to come. An untouched hand sorts itself once, when its win chances land from a worker in
  *  real time, and `land`, `decksSettled` and `readerLayoutSettled` do not wait for that. A test that keeps the hand's cards or their
  *  order and compares them later asks this first, or it is red for the sort alone. Two endings: "Sorted by win chance", or "Win chance
  *  unavailable" with its Retry, on a machine so slow that the solver meets its own limit. Without the Retry nothing has been asked for
