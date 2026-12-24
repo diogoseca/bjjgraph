@@ -1,7 +1,7 @@
 {
   "name": "Reverse Mount Transition",
   "summary": "The Reverse Mount Transition is a North-South-to-reverse-mount slide where the top player moves down, without turning, to sit on the opponent's torso facing their legs, unlocking armbar attacks on both arms and bridge-resistant hip control.",
-  "description": "The Reverse Mount Transition spins you from North-South to sit on their torso facing their legs. Slide your weight to their hips and turn without stepping over.",
+  "description": "The Reverse Mount Transition slides you from North-South to sit on their torso facing their legs. Shift your weight to their hips and sit up without turning.",
   "tags": [
     "bjj",
     "transition",
@@ -93,7 +93,7 @@
   ],
   "attacker": {
     "name": "Reverse Mount Transition Attacker",
-    "description": "Reverse Mount Transition swaps North-South chest pressure for a seat on their torso. Your legs control the hips during the spin, then you secure an arm.",
+    "description": "Reverse Mount Transition swaps North-South chest pressure for a seat on their torso. Your legs control the hips during the slide, then you secure an arm.",
     "overview": "The Reverse Mount Transition is a strategic positional advancement that converts North-South control into reverse mount, positioning you facing your opponent's legs while seated on their torso. This transition creates immediate access to armbar attacks on both arms and offers superior control of the opponent's lower body movements compared to standard mount. The position is particularly valuable when the opponent defends North-South submissions effectively, as it shifts the attack angle entirely.\n\nFrom a tactical standpoint, reverse mount offers a unique combination of control and submission opportunity. Your weight pins the opponent's hips and lower torso while your legs frame against their head and shoulders, preventing the standard bridge-and-roll escapes that threaten regular mount. The position naturally isolates the opponent's arms, which must reach toward you to defend, creating immediate armbar entries on either side.\n\nThe transition requires precise weight management and timing. Moving from North-South chest pressure to a seated position creates a vulnerability window where the opponent can escape if the transition is executed poorly. Success depends on maintaining continuous pressure throughout the movement, securing hip control before releasing chest pressure, and establishing the mounted position before the opponent can create defensive frames or hip escape.",
     "key_principles": [
       "Maintain continuous pressure throughout the transition by sliding weight from chest to hips without ever lifting off the opponent",
