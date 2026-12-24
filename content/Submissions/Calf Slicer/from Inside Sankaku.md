@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the calf slicer from inside sankaku. Complete guide covering setup, execution mechanics, defense strategies, and safety for this advanced compression."
+description: "The Calf Slicer from Inside Sankaku punishes a hidden heel. Put your near shin behind their knee, take the ankle with both hands and drive your hips in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the calf slicer from inside sankaku. Complete guide coverin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Inside Sankaku",
-  "description": "Master the calf slicer from inside sankaku. Complete guide covering setup, execution mechanics, defense strategies, and safety for this advanced compression.",
+  "description": "The Calf Slicer from Inside Sankaku punishes a hidden heel. Put your near shin behind their knee, take the ankle with both hands and drive your hips in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the calf slicer from inside sankaku. Complete guide coverin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Inside-Sankaku" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Inside-Sankaku" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the calf slicer from inside sankaku. Complete guide coverin
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Inside Sankaku",
   "description": "The calf slicer from inside sankaku is a leg compression submission that wedges your shin behind the opponent's knee and drives their ankle toward you, crushing the calf against bone — a secondary attack that punishes heel hook defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -116,7 +116,7 @@ description: "Master the calf slicer from inside sankaku. Complete guide coverin
 
 The calf slicer from inside sankaku exploits the inherent geometry of the honey hole leg entanglement to apply devastating compression against the opponent's calf muscle and posterior knee structures. When the standard inside heel hook is well-defended — the opponent hides their heel, controls grip fighting, or boots their foot free — the calf slicer provides a secondary finishing option that punishes the very defensive postures designed to neutralize the heel hook.
 
-From the inside sankaku configuration, the attacker threads their shin bone behind the opponent's knee crease, using the existing figure-four leg lock as an anchor point. By controlling the opponent's ankle and extending their own hips forward while pulling the foot toward them, the attacker creates a fulcrum effect that compresses the calf muscle against the hard edge of the shin bone. This compression attacks the gastrocnemius and soleus muscles, threatens the posterior cruciate ligament, and can hyperextend the knee if the opponent fails to tap.
+From the inside sankaku configuration, the attacker threads their shin bone behind the opponent's knee crease, using the existing figure-four leg lock as an anchor point. By controlling the opponent's ankle and extending their own hips forward while pulling the foot toward them, the attacker creates a fulcrum effect that compresses the calf muscle against the hard edge of the shin bone. This compression attacks the gastrocnemius and soleus muscles, threatens the posterior cruciate ligament, and can force the knee past the limit of its fold if the opponent fails to tap.
 
 The technique carries particular strategic value in competition because opponents conditioned to defend heel hooks often straighten their trapped leg as a defensive reflex — a movement that directly sets up the calf slicer entry. Understanding this attack-defense dynamic transforms the inside sankaku from a single-threat position into a genuine dilemma where every defensive choice opens a different submission pathway.
 
@@ -254,7 +254,7 @@ The technique carries particular strategic value in competition because opponent
 
 - Recognize the calf slicer transition early — the attacker will shift from heel hook grips to ankle control and begin threading their shin behind your knee
 
-- Prevent shin placement behind the knee by keeping your leg bent tightly or retracting explosively before the fulcrum seats in the popliteal fossa
+- Prevent shin placement behind the knee by straightening or retracting the leg before the fulcrum seats in the popliteal fossa; a folded knee is what the slicer needs
 
 - Hand-fight the attacking shin to prevent it from settling into the knee crease while simultaneously working hip escapes for distance
 

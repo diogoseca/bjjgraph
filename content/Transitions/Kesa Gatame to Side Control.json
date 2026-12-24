@@ -1,7 +1,7 @@
 {
   "name": "Kesa Gatame to Side Control",
   "summary": "Kesa Gatame to Side Control is a top-control transition in which the player rotates from the perpendicular kesa-gatame pinning angle into standard chest-to-chest side control, trading scarf hold's hip pressure for side control's broader submission and advancement options.",
-  "description": "Master the Kesa Gatame to Side Control transition in BJJ. Learn grip changes, hip repositioning, and crossface establishment for secure positional advancement.",
+  "description": "Kesa Gatame to Side Control trades the scarf hold for a chest pin. Slide your far arm into a crossface, let go of the arm you trapped and turn your hips square.",
   "tags": [
     "bjj",
     "transition",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Kesa Gatame to Side Control Attacker",
-    "description": "Master the attacker's approach to transitioning from Kesa Gatame to Side Control. Step-by-step grip changes, hip rotation mechanics, and pressure maintenance for seamless positional advancement.",
+    "description": "Kesa Gatame to Side Control swaps the scarf hold angle for chest to chest contact. Settle the pin, start the crossface and only then free the trapped arm.",
     "overview": "As the attacker executing Kesa Gatame to Side Control, your primary objective is rotating from the perpendicular kesa gatame angle into standard side control while maintaining continuous pressure that denies escape opportunities. The transition demands precise sequencing of grip changes: releasing the head wrap and arm trap in coordination with establishing crossface and hip control. The critical principle is never having both old and new control points disengaged simultaneously. Every release must be immediately replaced by a new control mechanism, creating seamless pressure throughout the rotation. Mastering this transition transforms your top game from a static pinning system into a dynamic control platform that adapts to defensive reactions.",
     "key_principles": [
       "Never release existing control before establishing replacement control - overlap grip changes to maintain continuous pressure",

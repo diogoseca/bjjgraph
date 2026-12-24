@@ -4,7 +4,7 @@
 
 ---
 title: "Posture from Williams Guard | BJJ Technique | BJJ Graph"
-description: "Master posture recovery from Williams Guard in BJJ. Complete guide to neutralizing shoulder lock control, extracting your arm, and returning to closed guard."
+description: "Posture from Williams Guard protects your shoulder first. Base on your free hand, circle the trapped elbow out in small movements and shift your weight back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master posture recovery from Williams Guard in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture from Williams Guard",
-  "description": "Master posture recovery from Williams Guard in BJJ. Complete guide to neutralizing shoulder lock control, extracting your arm, and returning to closed guard.",
+  "description": "Posture from Williams Guard protects your shoulder first. Base on your free hand, circle the trapped elbow out in small movements and shift your weight back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master posture recovery from Williams Guard in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture from Williams Guard", "item": "https://bjjgraph.org/Transitions/Posture-from-Williams-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master posture recovery from Williams Guard in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Posture from Williams Guard",
   "description": "Posture from Williams Guard is a defensive transition where the trapped top player extracts their controlled arm through circular elbow movement and redistributes weight to degrade the shoulder-lock grip, recovering upright posture into closed guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

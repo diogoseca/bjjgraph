@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Master the Triangle from Clamp Guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into a high-percentage triangle choke setup."
+description: "Triangle from Clamp Guard strikes while they circle the trapped arm free. Shoot a leg over their shoulder, angle your hips and pull the arm across their neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Triangle from Clamp Guard in BJJ. Complete guide to con
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Clamp Guard",
-  "description": "Master the Triangle from Clamp Guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into a high-percentage triangle choke setup.",
+  "description": "Triangle from Clamp Guard strikes while they circle the trapped arm free. Shoot a leg over their shoulder, angle your hips and pull the arm across their neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Triangle from Clamp Guard in BJJ. Complete guide to con
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle from Clamp Guard", "item": "https://bjjgraph.org/Transitions/Triangle-from-Clamp-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Triangle from Clamp Guard in BJJ. Complete guide to con
   "@type": "DefinedTerm",
   "name": "Triangle from Clamp Guard",
   "description": "Triangle from Clamp Guard is a high-percentage submission entry that converts the clamp's shin-on-bicep arm isolation into a triangle — as the opponent circles their trapped arm free, the bottom player shoots the choking leg over the shoulder to reach Triangle Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

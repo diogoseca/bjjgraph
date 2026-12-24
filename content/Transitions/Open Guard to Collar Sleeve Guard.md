@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Collar Sleeve Guard | BJJ Technique | BJJ Graph"
-description: "Learn to establish collar sleeve guard from open guard bottom. Master grip sequencing, foot placement, and angle creation to build a powerful attacking platform."
+description: "Open Guard to Collar Sleeve Guard is a grip sequence from bottom: your feet keep distance, you take the cross collar first, then the sleeve on that side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to establish collar sleeve guard from open guard bottom. Mas
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Collar Sleeve Guard",
-  "description": "Learn to establish collar sleeve guard from open guard bottom. Master grip sequencing, foot placement, and angle creation to build a powerful attacking platform.",
+  "description": "Open Guard to Collar Sleeve Guard is a grip sequence from bottom: your feet keep distance, you take the cross collar first, then the sleeve on that side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn to establish collar sleeve guard from open guard bottom. Mas
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard to Collar Sleeve Guard", "item": "https://bjjgraph.org/Transitions/Open-Guard-to-Collar-Sleeve-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn to establish collar sleeve guard from open guard bottom. Mas
   "@type": "DefinedTerm",
   "name": "Open Guard to Collar Sleeve Guard",
   "description": "Open Guard to Collar Sleeve Guard is the bottom-player grip sequence — cross-collar grip first, then same-side sleeve grip — that converts an undefined open guard into the structured, sweep- and triangle-ready collar sleeve guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

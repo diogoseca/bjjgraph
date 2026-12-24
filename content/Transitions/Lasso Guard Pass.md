@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Pass | BJJ Technique | BJJ Graph"
-description: "Master the Lasso Guard Pass in BJJ. Complete breakdown of techniques to defeat lasso hooks and establish top control with systematic grip fighting."
+description: "The Lasso Guard Pass starts by gripping the sleeve on your lassoed arm and standing. Step outside the lasso leg, clear the hook and slide to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lasso Guard Pass in BJJ. Complete breakdown of techniqu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Pass",
-  "description": "Master the Lasso Guard Pass in BJJ. Complete breakdown of techniques to defeat lasso hooks and establish top control with systematic grip fighting.",
+  "description": "The Lasso Guard Pass starts by gripping the sleeve on your lassoed arm and standing. Step outside the lasso leg, clear the hook and slide to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lasso Guard Pass in BJJ. Complete breakdown of techniqu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lasso Guard Pass", "item": "https://bjjgraph.org/Transitions/Lasso-Guard-Pass" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Lasso Guard Pass in BJJ. Complete breakdown of techniqu
   "@type": "DefinedTerm",
   "name": "Lasso Guard Pass",
   "description": "The Lasso Guard Pass is a gi guard-passing sequence where the top player secures the lassoed sleeve, steps outside the lasso leg to kill its leverage, clears the threaded shin, and drives through to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

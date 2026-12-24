@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Backside 50-50 | BJJ Submission | BJJ Graph"
-description: "Master the Outside Heel Hook from Backside 50-50. Complete guide to rotational heel hook mechanics, safety protocols, and competition finishing strategies."
+description: "The Outside Heel Hook from Backside 50-50 cups the exposed heel with your near hand, adds the far hand and keeps the leg clamp so the defender cannot turn."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Outside Heel Hook from Backside 50-50. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Backside 50-50",
-  "description": "Master the Outside Heel Hook from Backside 50-50. Complete guide to rotational heel hook mechanics, safety protocols, and competition finishing strategies.",
+  "description": "The Outside Heel Hook from Backside 50-50 cups the exposed heel with your near hand, adds the far hand and keeps the leg clamp so the defender cannot turn.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Outside Heel Hook from Backside 50-50. Complete guide t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Backside-50-50" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Outside Heel Hook from Backside 50-50. Complete guide t
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook from Backside 50-50",
   "description": "The Outside Heel Hook from Backside 50-50 is a rotational leg submission that controls the exposed heel while the leg clamp contains the knee line and the inside foot restricts the defender's turn.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

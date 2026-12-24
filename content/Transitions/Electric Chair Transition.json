@@ -1,6 +1,6 @@
 {
   "name": "Electric Chair Transition",
-  "description": "Master Electric Chair Transition from Lockdown. Step-by-step elevation to Electric Chair control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Electric Chair Transition starts in Lockdown. Keep it tight all the way, dig a deep underhook, hold the near ankle and lift with your hips.",
   "tags": [
     "bjj",
     "transition",
@@ -88,7 +88,7 @@
   ],
   "attacker": {
     "name": "Electric Chair Transition Attacker",
-    "description": "How to execute Electric Chair Transition in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Electric Chair Transition lengthens your Lockdown into a lift. With a deep underhook across their back and their near ankle held, extend your hips.",
     "overview": "The Electric Chair Transition is the fundamental pathway from lockdown half guard to the devastating Electric Chair attacking position. This transition represents the core mechanics of the 10th Planet half guard system, converting defensive lockdown control into an aggressive sweep and submission platform. The technique requires precise sequencing of grip establishment, hip elevation, and upper body control to create the characteristic splitting pressure that defines the Electric Chair.\n\nThe transition exploits the mechanical advantage created by the lockdown's leg entanglement. By extending your hips while maintaining tight lockdown pressure and securing a deep underhook, you elevate your opponent's trapped leg into an increasingly compromised position. The key insight is that this isn't merely a positional change but a continuous application of pressure that forces defensive reactions at every stage.\n\nStrategically, the Electric Chair Transition creates an immediate dilemma for the top player. Defending the elevation exposes them to the Old School sweep, while allowing the transition subjects them to the Electric Chair submission threat. This dual-threat nature makes the transition exceptionally difficult to stop once initiated with proper timing and control.",
     "key_principles": [
       "Maintain constant lockdown tension throughout the entire transition sequence - any loosening allows opponent to extract their leg",
@@ -406,7 +406,7 @@
   },
   "defender": {
     "name": "Electric Chair Transition Defender",
-    "description": "How to defend against Electric Chair Transition in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "On top in Lockdown, you block the Electric Chair Transition with a crossface and sprawled hips, pulling your ankle free before they can hoist that leg.",
     "overview": "Defending the Electric Chair Transition requires early recognition and decisive action before the bottom player consolidates all three control points. As the top player in lockdown half guard, you must prevent the attacker from sequencing through underhook establishment, ankle control, and hip elevation. The critical defensive window occurs during grip changes, when the bottom player releases upper body control to reach for your ankle. Once the full Electric Chair position is established with all control points locked in, escape becomes significantly more difficult and the submission threat becomes real.\n\nThe primary defensive strategy centers on denying the underhook and maintaining forward pressure that prevents the bottom player from creating the perpendicular angle needed for effective splitting pressure. Your weight distribution must stay forward through your chest and shoulder, driving into the opponent rather than sitting back or allowing them space to extend their hips. Every defensive action should aim to either flatten the bottom player completely, extract your trapped leg from the lockdown, or force a scramble that resets to a neutral position.\n\nUnderstanding the attacker's sequencing is your greatest defensive asset. The transition requires lockdown tension, deep underhook, and ankle control working simultaneously. Disrupting any single element degrades the entire attack chain. Target the weakest link in their sequence - typically the ankle grip, which requires them to release upper body control - and exploit that moment of vulnerability to advance your own position or extract your leg.",
     "key_principles": [
       "Maintain heavy forward chest pressure to deny the bottom player space for hip elevation and prevent the perpendicular angle needed for splitting pressure",

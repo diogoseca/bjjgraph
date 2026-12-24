@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle Flatten to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Turtle Flatten to Side Control skips the hook battle of a back take. Drive your chest and near knee sideways until they go flat, then circle to the side."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking pe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle Flatten to Side Control Attacker",
-  "description": "How to execute Turtle Flatten to Side Control in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Turtle Flatten to Side Control skips the hook battle of a back take. Drive your chest and near knee sideways until they go flat, then circle to the side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking pe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

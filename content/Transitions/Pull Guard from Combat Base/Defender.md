@@ -121,7 +121,7 @@ description: "Defend against guard pull attempts from combat base in BJJ. Postur
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

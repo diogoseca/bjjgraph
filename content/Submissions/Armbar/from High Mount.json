@@ -1,6 +1,6 @@
 {
   "name": "Armbar from High Mount",
-  "description": "Master the Armbar from High Mount in BJJ. Complete guide to setup mechanics, finishing sequences, defensive escapes, and progressive training methods.",
+  "description": "From High Mount, the Armbar starts with both your hands on one arm. Plant a foot, post by their far ear, swing your leg over their head and sit back.",
   "tags": [
     "bjj",
     "submission",
@@ -60,7 +60,7 @@
     "nogi": 50
   },
   "summary": "The Armbar from High Mount is an elbow-hyperextension joint lock executed by isolating one of the opponent's arms and rotating perpendicular from the elevated mount, where their bridge escape is already neutralized before the attack begins.",
-  "overview": "The Armbar from High Mount is one of the highest-percentage submissions in Brazilian Jiu-Jitsu, combining the overwhelming positional dominance of high mount with the mechanical precision of elbow hyperextension. From high mount, the attacker's knees are positioned near the defender's armpits, creating an elevated platform that severely restricts defensive framing and provides direct access to arm isolation. This proximity to the defender's upper body eliminates the extended transition distances that make armbar entries from standard mount more escapable.\n\nThe submission operates by isolating one of the defender's arms and rotating the body perpendicular to apply controlled hyperextension against the elbow joint. The high mount starting point is critical because the defender's bridge leverage is already neutralized by the attacker's elevated knee positioning, meaning the primary defense against the armbar—explosive hip movement—is mechanically compromised before the attack even begins. This creates a compounding advantage where positional dominance feeds directly into submission probability.\n\nStrategically, the Armbar from High Mount functions as the centerpiece of mount attack systems. It creates a binary dilemma: defenders who protect their arms by tucking elbows expose their neck to collar chokes, while those who extend arms to frame against the mounting pressure expose themselves to armbar attacks. Elite practitioners use this dilemma to force predictable defensive reactions, then execute the armbar against the reaction they have trained to exploit. Competition data consistently shows this as one of the most successful submission finishes from mount at all belt levels.",
+  "overview": "The Armbar from High Mount is one of the highest-percentage submissions in Brazilian Jiu-Jitsu, combining the overwhelming positional dominance of high mount with the mechanical precision of elbow hyperextension. From high mount, the attacker's knees are positioned near the defender's armpits, creating an elevated platform that severely restricts defensive framing and provides direct access to arm isolation. This proximity to the defender's upper body eliminates the extended transition distances that make armbar entries from standard mount more escapable.\n\nThe submission operates by isolating one of the defender's arms and rotating the body perpendicular to apply controlled hyperextension against the elbow joint. The high mount starting point is critical because the defender's bridge leverage is already neutralized by the attacker's elevated knee positioning, meaning the primary defense against the armbar—explosive hip movement—is mechanically compromised before the attack even begins. This creates a compounding advantage where positional dominance feeds directly into submission probability.\n\nStrategically, the Armbar from High Mount functions as the centerpiece of mount attack systems. It creates a binary dilemma: defenders who protect their arms by tucking elbows expose their neck to collar chokes, while those who extend arms to frame against the mounting pressure expose themselves to armbar attacks. Elite practitioners use this dilemma to force predictable defensive reactions, then execute the armbar against the reaction they have trained to exploit. This is one of the main submission finishes from mount.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -227,7 +227,7 @@
       {
         "counter": "Defender clasps hands together to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Use the RNC-style grip break by pulling their wrist toward you while driving your hips into the grip connection. Alternatively, attack the americana on the bent arm or switch to a mounted triangle by threading your leg under the chin.",
+        "your_response": "Use the RNC-style grip break by pulling their wrist toward you while driving your hips into the grip connection. Alternatively, attack the americana on the bent arm or switch to a mounted triangle by threading your leg under the neck.",
         "targets_outcome": "High Mount/Top"
       },
       {
@@ -423,7 +423,7 @@
       },
       {
         "question": "In competition, how do you finish the high mount armbar against grip fighting and stalling?",
-        "answer": "Against competitive grip defense, use systematic grip-breaking rather than force. Peel hands apart by attacking the weakest point, usually the pinky-side fingers. If they clasp hands, wedge your wrist between theirs and lever the grip open. You can also switch to attacking the other arm if their grip defense commits both hands, or transition to a mounted triangle by threading your leg under their chin while they focus on defending the arm. Time pressure in competition often forces grip release when escape becomes impossible.",
+        "answer": "Against competitive grip defense, use systematic grip-breaking rather than force. Peel hands apart by attacking the weakest point, usually the pinky-side fingers. If they clasp hands, wedge your wrist between theirs and lever the grip open. You can also switch to attacking the other arm if their grip defense commits both hands, or transition to a mounted triangle by threading your leg under their neck while they focus on defending the arm. Time pressure in competition often forces grip release when escape becomes impossible.",
         "answer_line": "Peel pinky-side grip fingers",
         "distractors": {
           "plausible": [
@@ -588,9 +588,9 @@
       },
       {
         "question": "High Mount Armbar, defending: when do you tap?",
-        "answer": "Tap immediately when your arm is fully extended with the attacker's hips positioned under your elbow and their knees pinched around your upper arm. At this point, any hip elevation produces direct hyperextension force on the elbow joint. Early recognition is critical because the elbow can be damaged in a fraction of a second once full extension is achieved. There is no benefit to resisting a fully locked armbar—the risk of permanent injury far outweighs any competitive advantage.",
+        "answer": "Tap immediately when your arm is pulled straight and you cannot bend it again at once, with the attacker's hips under your elbow and their knees pinched around your upper arm. From there, any hip elevation produces direct hyperextension force on the elbow joint. Early recognition is critical because the elbow can be damaged in a fraction of a second once full extension is achieved. There is no benefit to resisting a fully locked armbar—the risk of permanent injury far outweighs any competitive advantage.",
         "safety_critical": true,
-        "answer_line": "Tap when arm fully extended",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
             "Struggle first, signal if stuck",

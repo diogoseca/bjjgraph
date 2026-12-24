@@ -381,7 +381,7 @@ function ngMdpCreateGameAdapter(graph, profile, knowledge, runtime) {
       const held = options.filter(a => node(a.techniqueId).ty === 'submissions');
       let subs = held.filter(poolAllows), trans = options.filter(a => node(a.techniqueId).ty !== 'submissions');
       if (challenge) { const eligible = trans.filter(poolAllows); if (eligible.length) trans = eligible; }
-      if (!subs.length && !trans.length) subs = held;   // the pool leaves nothing: what they hold (v1.424.13, as `_oppOptions`)
+      if (!subs.length && !trans.length) subs = held;   // the pool leaves nothing: what they hold (v1.425.4, as `_oppOptions`)
       if (!subs.length && !trans.length) {
         add(endpoint(ratOf(1), null, ['terminal'], classify(s, 'reset', 'no-action-reset', request))); return out;
       }

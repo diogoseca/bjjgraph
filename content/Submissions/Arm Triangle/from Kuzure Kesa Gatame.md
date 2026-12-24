@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the arm triangle from Kuzure Kesa Gatame with setup mechanics, finishing angles, and escape strategies for this powerful modified scarf hold choke."
+description: "From Kuzure Kesa Gatame, the Arm Triangle walks their trapped arm up against the neck. Thread your arm behind their head, lock the grip and drop a hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm triangle from Kuzure Kesa Gatame with setup mechani
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Kuzure Kesa Gatame",
-  "description": "Master the arm triangle from Kuzure Kesa Gatame with setup mechanics, finishing angles, and escape strategies for this powerful modified scarf hold choke.",
+  "description": "From Kuzure Kesa Gatame, the Arm Triangle walks their trapped arm up against the neck. Thread your arm behind their head, lock the grip and drop a hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the arm triangle from Kuzure Kesa Gatame with setup mechani
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Kuzure-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Kuzure-Kesa-Gatame" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the arm triangle from Kuzure Kesa Gatame with setup mechani
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Kuzure Kesa Gatame",
   "description": "The Arm Triangle from Kuzure Kesa Gatame is a head-and-arm blood choke that converts the modified scarf hold's pre-trapped arm into bilateral carotid compression, the opponent's own shoulder sealing one artery while your forearm blade crushes the other.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kneebar from Half Guard in BJJ. Complete guide covering setup, execution, defense, and safety protocols for this powerful leg lock submission."
+description: "The Kneebar from Half Guard begins underneath with a deep underhook. Shrimp toward the trapped leg until you lie across it, then press your hips into the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar from Half Guard in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Half Guard",
-  "description": "Master the Kneebar from Half Guard in BJJ. Complete guide covering setup, execution, defense, and safety protocols for this powerful leg lock submission.",
+  "description": "The Kneebar from Half Guard begins underneath with a deep underhook. Shrimp toward the trapped leg until you lie across it, then press your hips into the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kneebar from Half Guard in BJJ. Complete guide covering
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Half Guard", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Half Guard", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Half-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Kneebar from Half Guard in BJJ. Complete guide covering
   "@type": "DefinedTerm",
   "name": "Kneebar from Half Guard",
   "description": "The Kneebar from Half Guard is a leg-lock submission where the bottom player isolates the opponent's trapped leg and arches the hips against the back of the knee to hyperextend the joint until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

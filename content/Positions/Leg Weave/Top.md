@@ -116,13 +116,13 @@ description: "Leg Weave top perspective: Thread the arm through the available le
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Weave Top",
-      "item": "https://bjjgraph.org/Positions/Leg-Weave-Top"
+      "item": "https://bjjgraph.org/Positions/Leg-Weave/Top"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Turn Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Frame and Turn in BJJ. Attacking perspective with setup, execution steps, and counters for escaping Twister Control."
+description: "Frame and Turn begins with your inside arm framing on their neck. Tuck your chin, free the trapped leg and turn your hips into them to reach Turtle."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Frame and Turn in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Turn Attacker",
-  "description": "How to execute Frame and Turn in BJJ. Attacking perspective with setup, execution steps, and counters for escaping Twister Control.",
+  "description": "Frame and Turn begins with your inside arm framing on their neck. Tuck your chin, free the trapped leg and turn your hips into them to reach Turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Frame and Turn in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -79,7 +79,7 @@ description: "Fork attacks maintain two credible threats from one control, allow
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Fork Attacks", "item": "https://bjjgraph.org/Principles/Fork-Attacks"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Fork attacks maintain two credible threats from one control, allow
   "@type": "DefinedTerm",
   "name": "Fork Attacks",
   "description": "A fork attack keeps two credible threats available from the same control, so defending one can create an opening for the other.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

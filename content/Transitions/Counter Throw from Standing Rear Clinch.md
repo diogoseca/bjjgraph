@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Throw from Standing Rear Clinch | BJJ Technique | BJJ Graph"
-description: "Master counter throws from standing rear clinch in BJJ. Learn lateral drops, hip throws, and sacrifice throw counters with 35% success rate for advanced grapplers."
+description: "The Counter Throw from Standing Rear Clinch starts with the arm that holds you. Drop your level, load the hips and commit, and you land in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master counter throws from standing rear clinch in BJJ. Learn late
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Throw from Standing Rear Clinch",
-  "description": "Master counter throws from standing rear clinch in BJJ. Learn lateral drops, hip throws, and sacrifice throw counters with 35% success rate for advanced grapplers.",
+  "description": "The Counter Throw from Standing Rear Clinch starts with the arm that holds you. Drop your level, load the hips and commit, and you land in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master counter throws from standing rear clinch in BJJ. Learn late
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Throw from Standing Rear Clinch", "item": "https://bjjgraph.org/Transitions/Counter-Throw-from-Standing-Rear-Clinch" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master counter throws from standing rear clinch in BJJ. Learn late
   "@type": "DefinedTerm",
   "name": "Counter Throw from Standing Rear Clinch",
   "description": "The Counter Throw from Standing Rear Clinch is a high-risk reversal in which the bottom player redirects the controlling opponent's forward pressure and locked grip into a throwing arc, dumping them onto their back to ideally land in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

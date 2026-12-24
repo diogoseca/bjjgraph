@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Roll Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to counter the Forward Roll escape from turtle in BJJ. Recognition cues, pursuit techniques, and strategies for maintaining back control or advancing to side control."
+description: "On top of Turtle, you meet the Forward Roll by sprawling on their lower back, riding it with a seat belt or letting go and circling into Side Control."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to counter the Forward Roll escape from turtle in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Roll Defender",
-  "description": "How to counter the Forward Roll escape from turtle in BJJ. Recognition cues, pursuit techniques, and strategies for maintaining back control or advancing to side control.",
+  "description": "On top of Turtle, you meet the Forward Roll by sprawling on their lower back, riding it with a seat belt or letting go and circling into Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to counter the Forward Roll escape from turtle in BJJ. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

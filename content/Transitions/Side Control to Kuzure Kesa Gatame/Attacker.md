@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Kuzure Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the transition from side control to Kuzure Kesa Gatame in BJJ. Complete attacker guide with arm isolation, hip shift, and troubleshooting."
+description: "Side Control to Kuzure Kesa Gatame hinges on the arm. Free it, lift it under your armpit, hold the wrist, then post your far leg and lean toward their hip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the transition from side control to Kuzure Kesa Gat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Kuzure Kesa Gatame Attacker",
-  "description": "How to execute the transition from side control to Kuzure Kesa Gatame in BJJ. Complete attacker guide with arm isolation, hip shift, and troubleshooting.",
+  "description": "Side Control to Kuzure Kesa Gatame hinges on the arm. Free it, lift it under your armpit, hold the wrist, then post your far leg and lean toward their hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the transition from side control to Kuzure Kesa Gat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Backside 50-50 Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the calf slicer from backside 50-50 with precise shin placement, pressure control, and systematic finishing mechanics for competition."
+description: "The Calf Slicer from Backside 50-50 starts when they bend the knee to hide the heel. Slide your shin behind it, hold the foot and extend your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the calf slicer from backside 50-50 with precise 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Backside 50-50 Attacker",
-  "description": "Learn to execute the calf slicer from backside 50-50 with precise shin placement, pressure control, and systematic finishing mechanics for competition.",
+  "description": "The Calf Slicer from Backside 50-50 starts when they bend the knee to hide the heel. Slide your shin behind it, hold the foot and extend your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the calf slicer from backside 50-50 with precise 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Backside-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Backside-50-50/Attacker"
     }
   ]
 }

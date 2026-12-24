@@ -27,7 +27,7 @@ description: "Escape from Cross Body Ride in BJJ. Complete guide to clearing hoo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape from Cross Body Ride", "item": "https://bjjgraph.org/Transitions/Escape-from-Cross-Body-Ride" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Escape from Cross Body Ride in BJJ. Complete guide to clearing hoo
   "@type": "DefinedTerm",
   "name": "Escape from Cross Body Ride",
   "description": "The Escape from Cross Body Ride is a turtle-bottom reversal that clears the rider's perpendicular pressure with framing and an explosive hip switch, converting an imminent back-take threat into side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

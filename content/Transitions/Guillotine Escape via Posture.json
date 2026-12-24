@@ -1,7 +1,7 @@
 {
   "name": "Guillotine Escape via Posture",
   "summary": "Guillotine Escape via Posture is a defensive transition where the trapped top player walks the knees past the opponent's hips and extends the spine to strip the choking grip and free the head into a top passing position.",
-  "description": "Learn the Guillotine Escape via Posture in BJJ. Master posture mechanics, grip breaking, and head extraction to escape guillotine chokes from bottom guard.",
+  "description": "The Guillotine Escape via Posture tucks your chin, holds the choking wrist and walks your knees past their hips so you can straighten up and slip out.",
   "tags": [
     "bjj",
     "transition",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Guillotine Escape via Posture Attacker",
-    "description": "Master the attacker perspective for Guillotine Escape via Posture. Step-by-step posture recovery mechanics, grip breaking sequences, and head extraction techniques to escape bottom guillotine chokes.",
+    "description": "Guillotine Escape via Posture: grip the choking wrist with your near hand, post the far one, walk your knees past their hips and straighten your spine.",
     "overview": "As the person caught in a bottom guillotine, your primary objective is systematic posture recovery that breaks the mechanical advantage of the choke. The escape demands immediate recognition of the threat, purposeful hand placement on the choking wrist, and aggressive hip-forward posture that exploits the structural weakness of the bottom guillotine grip. Rather than panicking and pulling backward—which tightens the choke—you must drive forward and up, walking your knees past the opponent's hips to create the spine extension angle needed to strip the grip. Every second of delay allows the opponent to deepen their grip, close their guard, and transition to higher-percentage guillotine variations that resist posture escapes entirely.",
     "key_principles": [
       "Drive hips forward and walk knees past the opponent's hips before attempting to lift your head—base creation precedes posture recovery",
@@ -196,7 +196,7 @@
       },
       {
         "error": "Failing to tuck chin before beginning the escape sequence",
-        "consequence": "Exposes trachea to direct compression, causing gagging reflex that disrupts escape timing and may force a premature tap before the escape can develop",
+        "consequence": "Exposes trachea to direct compression, causing gagging reflex that disrupts escape timing and may end the escape before it can develop",
         "correction": "Chin tuck is always step one—make it reflexive through drilling. Press chin firmly to chest before initiating any other escape movement to protect the airway"
       },
       {
@@ -361,12 +361,12 @@
         }
       }
     ],
-    "safety_considerations": "Guillotine chokes compress the trachea and carotid arteries, posing risk of unconsciousness within seconds. During drilling, tap early and often when caught in tight guillotines rather than risking injury by fighting through deep chokes. Partners should apply controlled pressure during training progressions and release immediately upon tap. Never attempt to muscle through a fully locked guillotine with violent posture extension, as this can cause cervical spine strain or neck injury. If you feel lightheadedness, tingling, or vision changes, tap immediately regardless of escape progress. When practicing the posture escape at full resistance, communicate with your partner about pressure levels.",
+    "safety_considerations": "Guillotine chokes compress the trachea and carotid arteries, posing risk of unconsciousness within seconds. During drilling, tap early and often when caught in tight guillotines rather than risking injury by fighting through deep chokes. Partners should apply controlled pressure during training progressions and release immediately upon tap. Never attempt to muscle through a fully locked guillotine with violent posture extension, as this can cause cervical spine strain or neck injury. Once the choke is sealed and you cannot open it, tap regardless of escape progress; lightheadedness, tingling or vision changes mean you are late. When practicing the posture escape at full resistance, communicate with your partner about pressure levels.",
     "clips": []
   },
   "defender": {
     "name": "Guillotine Escape via Posture Defender",
-    "description": "Master defending against the Guillotine Escape via Posture. Learn to recognize posture attempts early, maintain guillotine control, and counter with sweeps or grip adjustments.",
+    "description": "Defending your choke against a Guillotine Escape via Posture: lock your ankles, pull your knees in, lift the choking elbow or use a Hip Bump Sweep.",
     "overview": "As the guillotine holder defending against a posture escape attempt, your objective is to maintain the choking grip and prevent the opponent from recovering their spine alignment. The posture escape exploits the structural weakness of holding both choke and guard simultaneously—your defense must address this by immediately closing guard to add leg pressure, adjusting to high elbow mechanics that resist posture recovery, or capitalizing on the opponent's upward momentum with a hip bump sweep to mount. Recognizing the early signs of the posture attempt—knee walking, wrist grip on your choking arm, spine stiffening—allows you to respond before the escape gains momentum and your grip mechanics are compromised.",
     "key_principles": [
       "Close guard immediately upon feeling the opponent's posture stiffening to add leg compression to the choke and prevent their knees from walking forward",

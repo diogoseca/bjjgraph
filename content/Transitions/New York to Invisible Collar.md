@@ -27,7 +27,7 @@ description: "New York to Invisible Collar keeps the trapped arm isolated, clear
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "New York to Invisible Collar", "item": "https://bjjgraph.org/Transitions/New-York-to-Invisible-Collar" }
   ]
 }
@@ -88,7 +88,7 @@ description: "New York to Invisible Collar keeps the trapped arm isolated, clear
   "@type": "DefinedTerm",
   "name": "New York to Invisible Collar",
   "description": "The move to Invisible Collar adds a high second-leg closure after arm isolation and neck clearing, reinforcing the bottom player's rubber-guard posture control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

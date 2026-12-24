@@ -155,7 +155,7 @@ description: "Execute the Escape from Rodeo Ride in BJJ. Step-by-step guide to d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

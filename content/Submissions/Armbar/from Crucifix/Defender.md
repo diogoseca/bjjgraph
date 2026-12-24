@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Armbar from Crucifix in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Crucifix takes most of your tools before the armbar starts. Grab your own wrist or belt with the attacked arm and hip out as their leg comes across."
 ---
 
 
@@ -67,7 +67,7 @@ description: "How to defend against Armbar from Crucifix in BJJ. Recognition, es
       "name": "Why is the hitchhiker escape considered a last-resort defense, and what injury risk does it create?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The hitchhiker escape (rotating the thumb downward while turning toward the attacked arm) is last-resort because it transfers stress from the elbow joint to the shoulder joint. While this relieves the immediate hyperextension threat to the elbow, the shoulder joint has less structural tolerance for rotational force. If your opponent continues applying pressure during the hitchhiker rotation, you risk shoulder subluxation, rotator cuff damage, or labral tears. The hitchhiker should only be used when the elbow is in immediate danger of hyperextension and all other defenses have failed. You must be prepared to tap immediately if shoulder pressure becomes dangerous."
+        "text": "The hitchhiker escape (rotating the thumb downward while turning toward the attacked arm) is last-resort because it transfers stress from the elbow joint to the shoulder joint. While this relieves the immediate hyperextension threat to the elbow, the shoulder joint has less structural tolerance for rotational force. If your opponent continues applying pressure during the hitchhiker rotation, you risk shoulder subluxation, rotator cuff damage, or labral tears. Use the hitchhiker only while your elbow is still bent and all other defenses have failed. Once the arm is straight, or the turn puts pressure on your shoulder, tap immediately."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "How to defend against Armbar from Crucifix in BJJ. Recognition, es
       "name": "Your crucifix armbar defensive grip is failing as the arm extends — what is the correct sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the defensive grip fails and the arm begins extending: (1) Immediately initiate the hitchhiker rotation by turning your thumb toward the mat and rotating your body toward the attacked arm to relieve elbow pressure, (2) Simultaneously attempt an explosive bridge toward the side of the trapped arm to disrupt your opponent's hip positioning, (3) If the elbow pressure does not relieve within one second of these combined actions, TAP IMMEDIATELY - do not wait for pain or popping sounds. Your elbow can sustain permanent damage in less than a second once past the extension threshold. Ego has no place in this decision - a tap preserves your training longevity."
+        "text": "When the defensive grip fails and the arm begins extending: (1) Immediately initiate the hitchhiker rotation by turning your thumb toward the mat and rotating your body toward the attacked arm to relieve elbow pressure, (2) Simultaneously attempt an explosive bridge toward the side of the trapped arm to disrupt your opponent's hip positioning, (3) If the arm is straight, or these combined actions do not relieve the elbow pressure at once, TAP IMMEDIATELY - do not wait for pain or popping sounds. Your elbow can sustain permanent damage in less than a second once past the extension threshold. Ego has no place in this decision - a tap preserves your training longevity."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "How to defend against Armbar from Crucifix in BJJ. Recognition, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Crucifix Defender",
-  "description": "How to defend against Armbar from Crucifix in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Crucifix takes most of your tools before the armbar starts. Grab your own wrist or belt with the attacked arm and hip out as their leg comes across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "How to defend against Armbar from Crucifix in BJJ. Recognition, es
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Crucifix/Defender"
     }
   ]
 }
@@ -274,7 +274,7 @@ Defending the armbar from crucifix is one of the most technically demanding defe
 - **When to use**: When the armbar is nearly locked and your arm is being extended past the point where grip defense is viable - this is your last-resort escape before the submission is complete
 - **Targets**: [[Positions/Crucifix]]
 - **If successful**: Converts the elbow attack into a shoulder rotation that relieves hyperextension pressure, potentially creating enough space to retract the arm or force your opponent to readjust their grip
-- **Risk**: The hitchhiker rotation transfers stress to the shoulder joint, which can result in shoulder injury if your opponent continues applying force. Only use when the elbow is in immediate danger
+- **Risk**: The hitchhiker rotation transfers stress to the shoulder joint, which can result in shoulder injury if your opponent continues applying force. Once the arm is straight or your shoulder is under pressure, tap
 
 ### 4. Bridge explosively while turning your body toward the trapped arm side, using the momentum to disrupt your opponent's hip positioning and create space for arm extraction
 

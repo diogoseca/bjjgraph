@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Rear Triangle | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Rear Triangle position. Learn how triangle leg control frees both hands for the choke while eliminating common RNC defenses."
+description: "The Rear Naked Choke from Rear Triangle lets your legs hold one arm and the neck. Catch the free wrist, slide under the chin and then lock your hands."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Rear Triangle position. Learn how
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Rear Triangle",
-  "description": "Master the Rear Naked Choke from Rear Triangle position. Learn how triangle leg control frees both hands for the choke while eliminating common RNC defenses.",
+  "description": "The Rear Naked Choke from Rear Triangle lets your legs hold one arm and the neck. Catch the free wrist, slide under the chin and then lock your hands.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rear Naked Choke from Rear Triangle position. Learn how
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rear-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rear-Triangle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Rear Naked Choke from Rear Triangle position. Learn how
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Rear Triangle",
   "description": "The Rear Naked Choke from Rear Triangle is a back-attack finish where the triangled legs trap one arm and control the neck, freeing both of the attacker's hands to thread the choking forearm across the carotid arteries for a high-percentage blood choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

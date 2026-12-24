@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Standing Guard | BJJ Technique | BJJ Graph"
-description: "Master the standing guard pass in BJJ. Complete guide to breaking grips, controlling legs, and completing passes with systematic technique and timing."
+description: "Guard Pass from Standing Guard strips their grips, takes hold of both legs, picks a side and moves your feet fast to get around and settle on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the standing guard pass in BJJ. Complete guide to breaking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Standing Guard",
-  "description": "Master the standing guard pass in BJJ. Complete guide to breaking grips, controlling legs, and completing passes with systematic technique and timing.",
+  "description": "Guard Pass from Standing Guard strips their grips, takes hold of both legs, picks a side and moves your feet fast to get around and settle on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the standing guard pass in BJJ. Complete guide to breaking 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pass from Standing Guard", "item": "https://bjjgraph.org/Transitions/Guard-Pass-from-Standing-Guard" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the standing guard pass in BJJ. Complete guide to breaking 
   "@type": "DefinedTerm",
   "name": "Guard Pass from Standing Guard",
   "description": "Guard Pass from Standing Guard is the general upright-passing framework in which the top player strips grips, secures bilateral control of the legs or hips, and commits to a directional pass to clear the guard and reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

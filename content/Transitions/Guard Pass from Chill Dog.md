@@ -27,7 +27,7 @@ description: "Passing Chill Dog requires clearing the isolated arm and high-leg 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pass from Chill Dog", "item": "https://bjjgraph.org/Transitions/Guard-Pass-from-Chill-Dog" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Passing Chill Dog requires clearing the isolated arm and high-leg 
   "@type": "DefinedTerm",
   "name": "Guard Pass from Chill Dog",
   "description": "Passing Chill Dog first requires clearing the isolated arm and high-leg posture control, then separately clearing the remaining guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

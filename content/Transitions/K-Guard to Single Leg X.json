@@ -1,7 +1,7 @@
 {
   "name": "K-Guard to Single Leg X",
   "summary": "K-Guard to Single Leg X is a bottom-game guard transition where the player converts K-Guard's inverted inside hook into an SLX ankle wrap while repositioning the butterfly hook to the hip, unlocking stronger sweeps and leg-lock entries.",
-  "description": "Master the K-Guard to Single Leg X transition in BJJ. Step-by-step guide covering hook mechanics, timing, entries, and defensive counters for this guard flow.",
+  "description": "K-Guard to Single Leg X follows them as they rise or pull the leg back. Scoot in, wrap the ankle with your inside leg and move the other foot to the hip.",
   "tags": [
     "bjj",
     "transition",
@@ -121,7 +121,7 @@
   ],
   "attacker": {
     "name": "K-Guard to Single Leg X Attacker",
-    "description": "Master the K-Guard to Single Leg X transition as the attacking guard player. Complete guide covering hook mechanics, timing windows, execution steps, and chain attacks for converting K-Guard into a dominant sweeping and leg attack platform.",
+    "description": "In K-Guard to Single Leg X, you trade the inverted hook for an ankle wrap, get your hips under them and then take upper body grips to start sweeping.",
     "overview": "As the K-Guard bottom player transitioning to Single Leg X, your primary objective is to convert your existing hook connections into the SLX configuration that offers superior sweeping leverage and direct leg lock access. This transition requires reading your opponent's weight distribution and movement patterns to identify the optimal moment for hook reconfiguration. The key insight is that the opponent's defensive responses to K-Guard—posturing up, creating distance, attempting to extract their trapped leg—all create the exact conditions you need for a successful SLX entry. Your job is to follow their movement rather than force the transition, using their defensive energy against them to establish the more dangerous position. Success depends on maintaining constant leg connection throughout the hook transfer, preventing any gap where the opponent could disengage entirely.",
     "key_principles": [
       "Follow opponent's movement rather than forcing the transition—their defensive reactions create your entry windows",

@@ -4,7 +4,7 @@
 
 ---
 title: "Pass K-Guard | BJJ Technique | BJJ Graph"
-description: "Master the K-Guard pass in BJJ. Systematic approach to neutralizing inverted hook systems, breaking guard retention, and advancing to side control."
+description: "Pass K-Guard takes apart both hooks before moving on. Win the grips, drive your trapped knee to the mat, deal with the butterfly hook and flatten their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the K-Guard pass in BJJ. Systematic approach to neutralizin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass K-Guard",
-  "description": "Master the K-Guard pass in BJJ. Systematic approach to neutralizing inverted hook systems, breaking guard retention, and advancing to side control.",
+  "description": "Pass K-Guard takes apart both hooks before moving on. Win the grips, drive your trapped knee to the mat, deal with the butterfly hook and flatten their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the K-Guard pass in BJJ. Systematic approach to neutralizin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass K-Guard", "item": "https://bjjgraph.org/Transitions/Pass-K-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the K-Guard pass in BJJ. Systematic approach to neutralizin
   "@type": "DefinedTerm",
   "name": "Pass K-Guard",
   "description": "Pass K-Guard is a systematic top-game sequence that neutralizes the bottom player's inverted inside hook and butterfly hook through pressure and angle changes, clearing the leg entanglement to advance from K-Guard to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

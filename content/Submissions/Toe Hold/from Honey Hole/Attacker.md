@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Honey Hole Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the toe hold from Honey Hole position. Step-by-step finishing mechanics, grip transitions, counter responses, and progressive training drills."
+description: "The Toe Hold from Honey Hole starts as a heel attack, so keep threatening it. Your crossing leg pins the hip while you take the toes and turn the foot inward."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the toe hold from Honey Hole position. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Honey Hole Attacker",
-  "description": "Learn to execute the toe hold from Honey Hole position. Step-by-step finishing mechanics, grip transitions, counter responses, and progressive training drills.",
+  "description": "The Toe Hold from Honey Hole starts as a heel attack, so keep threatening it. Your crossing leg pins the hip while you take the toes and turn the foot inward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the toe hold from Honey Hole position. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Honey-Hole/Attacker"
     }
   ]
 }

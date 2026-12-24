@@ -1,7 +1,7 @@
 {
   "name": "50-50 Entry from Standing",
   "summary": "The 50-50 Entry from Standing is a leg-entanglement guard pull in which you trap an opponent's lead leg and sit directly into the symmetrical 50-50 Guard, bypassing conventional guard pulls to open immediate heel hook and leg-lock attacks.",
-  "description": "Master the 50-50 Entry from Standing in BJJ. Step-by-step execution guide covering leg entanglement mechanics, timing, and grip sequences from standing.",
+  "description": "The 50-50 Entry from Standing takes the opponent's lead leg and sits straight down into 50-50 Guard, leaving both players in a mirrored leg entanglement.",
   "tags": [
     "bjj",
     "technique",
@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "50-50 Entry from Standing Attacker",
-    "description": "How to execute 50-50 Entry from Standing in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The 50-50 Entry from Standing is a guard pull. Grip their upper body, take the ankle or shin, sit, thread your outside leg and square your hips to them.",
     "overview": "The 50-50 Entry from Standing is a modern leg entanglement technique that allows you to establish the 50-50 Guard position directly from a standing engagement. This entry is particularly effective in no-gi competition where traditional guard pulls may be penalized or less effective. The technique involves controlling your opponent's leg while simultaneously sitting to the mat, creating a symmetrical leg entanglement that offers both offensive and defensive advantages.\n\nThis entry has become increasingly popular in modern competitive BJJ, particularly among leg lock specialists who use the 50-50 as a platform for attacking heel hooks and toe holds. The position's symmetry creates a strategic stalemate that can frustrate opponents unfamiliar with its intricacies, while providing numerous attacking opportunities for those well-versed in the system. The entry requires precise timing and coordination to successfully establish the position without exposing yourself to counters.",
     "key_principles": [
       "Control opponent's leg before committing to the entry",
@@ -415,7 +415,7 @@
   },
   "defender": {
     "name": "50-50 Entry from Standing Defender",
-    "description": "How to defend against 50-50 Entry from Standing in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the 50-50 Entry from Standing, keep your lead leg away. Sprawl and circle, step it back, or knee slice through before the tangle is complete.",
     "overview": "Defending against the 50-50 Entry from Standing requires early recognition and decisive action before the leg entanglement is fully established. The defender's primary advantage is that the attacker must commit to a significant positional change - dropping from standing to seated - which creates a brief window of vulnerability. If you can identify the entry attempt during this transitional phase, your defensive options are significantly stronger than once the entanglement is locked in.\n\nThe key defensive principle is denying the attacker's access to your lead leg. Without control of your ankle or shin, the entire entry falls apart. Your secondary objective is maintaining distance and posture - the attacker needs to close distance to establish the entanglement, so creating space through sprawling, backsteps, or posture control disrupts their mechanics. If the entry progresses past the initial phase, your focus shifts to preventing the full leg configuration by keeping your knee extracted and your hips mobile.\n\nStrategically, understanding when opponents are likely to attempt this entry - typically after grip breaks, during forward pressure exchanges, or when they establish a low collar tie - allows you to preemptively adjust your stance and weight distribution to make the entry significantly harder. Experienced defenders bait the entry attempt to capitalize on the attacker's commitment for counter-offense.",
     "key_principles": [
       "Deny access to your lead leg by maintaining active stance adjustments and keeping your lead foot mobile and retractable",

@@ -1,7 +1,7 @@
 {
   "name": "Pass Half Butterfly",
   "summary": "Pass Half Butterfly is a top-position guard pass that neutralizes the bottom player's remaining butterfly hook through forward weight and low hip pressure, then clears the trapped leg to complete the pass to side control.",
-  "description": "Master the Pass Half Butterfly guard pass in BJJ. Learn to neutralize the butterfly hook and complete the pass to side control with systematic technique.",
+  "description": "Pass Half Butterfly takes the lift out of their one hook. Set the crossface, put your weight forward, hips low, then slide your knee through to Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Pass Half Butterfly Attacker",
-    "description": "Complete guide to executing the Pass Half Butterfly in BJJ. Step-by-step hook neutralization, weight distribution, and passing mechanics to reach side control from half butterfly top.",
+    "description": "Pass Half Butterfly starts with a crossface and chest weight forward. Spread your knees, smother the hook, block their far hip and slide the knee through.",
     "overview": "As the attacker executing the Pass Half Butterfly, your objective is to systematically neutralize the bottom player's butterfly hook while maintaining upper body control, then complete the pass to side control. The critical insight is that the butterfly hook only generates dangerous lifting power when your weight is positioned directly above it. By shifting your center of gravity forward onto the bottom player's chest and driving your hips low and away from the hook's optimal fulcrum point, you reduce the hook to a passive obstacle rather than an active threat. The pass requires patience and sequential progression through control establishment, hook neutralization, and pass completion rather than explosive forcing through the guard.",
     "key_principles": [
       "Drive chest weight forward and hips low to shift the load away from the butterfly hook's optimal leverage point near the thigh",
@@ -410,7 +410,7 @@
   },
   "defender": {
     "name": "Pass Half Butterfly Defender",
-    "description": "Complete guide to defending the Pass Half Butterfly in BJJ. Recognition cues, defensive options, sweep counters, and guard retention strategies from half butterfly bottom.",
+    "description": "Against Pass Half Butterfly, lift with your hook before their weight settles. Fight for the underhook, stay on your side and dive to deep half if open.",
     "overview": "Defending the Pass Half Butterfly requires recognizing the passer's intent to neutralize your butterfly hook and responding with proactive guard retention, sweep attempts, or transitions to alternative guard positions before they establish the weight distribution needed to complete the pass. Your butterfly hook is your primary weapon, and the defender's core strategy is maintaining the conditions that keep this hook active: hip mobility, space for elevation, and an angle that allows the hook to generate lift. The moment you feel the passer driving their weight forward and low to collapse the hook, you must decide whether to fight for hook retention, attempt an immediate sweep before control is established, or transition to an alternative guard position like deep half or dogfight where you maintain offensive capability.",
     "key_principles": [
       "Maintain active butterfly hook engagement with constant upward pressure to prevent the passer from settling their weight into the neutralization position",

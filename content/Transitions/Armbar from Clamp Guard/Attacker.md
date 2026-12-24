@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Clamp Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the armbar from clamp guard with precision. Step-by-step breakdown of setup, execution, timing, and attack chains from shin-on-bicep control."
+description: "The Armbar from Clamp Guard starts with your shin already on their bicep. Hold the trapped wrist, swing the outside leg over and turn their thumb up."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the armbar from clamp guard with precision. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Clamp Guard Attacker",
-  "description": "Learn to execute the armbar from clamp guard with precision. Step-by-step breakdown of setup, execution, timing, and attack chains from shin-on-bicep control.",
+  "description": "The Armbar from Clamp Guard starts with your shin already on their bicep. Hold the trapped wrist, swing the outside leg over and turn their thumb up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the armbar from clamp guard with precision. Step-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -306,7 +306,7 @@ The armbar from clamp guard is a high-percentage submission setup that capitaliz
 
 <p class="section-subtitle">How might your opponent counter Armbar from Clamp Guard?</p>
 
-- **Opponent clasps hands together to prevent arm extension** (Effectiveness: High) - Your Response: Attack the grip by wedging your forearm between their clasped hands and prying apart. Alternatively, transition to a triangle by shooting your outside leg under their chin, as their clasped hands remove one arm from defending the choke. You can also attack the kimura by controlling their wrist and rotating the trapped arm behind their back. → Leads to [[Positions/Clamp Guard]]
+- **Opponent clasps hands together to prevent arm extension** (Effectiveness: High) - Your Response: Attack the grip by wedging your forearm between their clasped hands and prying apart. Alternatively, transition to a triangle by shooting your outside leg across the back of their neck, as their clasped hands remove one arm from defending the choke. You can also attack the kimura by controlling their wrist and rotating the trapped arm behind their back. → Leads to [[Positions/Clamp Guard]]
 - **Opponent stacks forward during or after the leg swing to compress your guard** (Effectiveness: Medium) - Your Response: Frame against their shoulder with your free hand and angle your body away from the stack. If stacking continues, transition to a triangle by swinging your leg over their head — their forward posture actually facilitates this entry. You can also underhook their far leg and sweep them over the top if their weight commits too far forward. → Leads to [[Positions/Clamp Guard]]
 - **Opponent explosively retracts arm during the leg swing transition window** (Effectiveness: High) - Your Response: If the arm is partially extracted, immediately re-establish clamp guard by clamping both legs back down on whatever portion of the arm remains accessible. If the arm is fully extracted, transition your legs to open guard frames on their hips and re-engage grip fighting to re-establish position rather than chasing the lost arm. → Leads to [[Positions/Open Guard]]
 - **Opponent turns their body into the armbar and attempts to sit up through the legs** (Effectiveness: Medium) - Your Response: Drive your leg across their face harder and scoot your hips away to maintain the perpendicular angle. If they continue turning, follow their rotation and consider transitioning to a belly-down armbar position by rolling over their trapped arm, which converts their defensive rotation into your advantage. → Leads to [[Positions/Clamp Guard]]

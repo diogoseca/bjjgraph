@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Top Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kneebar from Top in BJJ. Attacking perspective with setup, execution, and finishing mechanics from dominant positions."
+description: "The Kneebar from Top gives up your pin for a leg. Hug it to your chest, step over their body, rotate your hips to the mat and pry the bent knee straight."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kneebar from Top in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Top Attacker",
-  "description": "How to execute Kneebar from Top in BJJ. Attacking perspective with setup, execution, and finishing mechanics from dominant positions.",
+  "description": "The Kneebar from Top gives up your pin for a leg. Hug it to your chest, step over their body, rotate your hips to the mat and pry the bent knee straight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Kneebar from Top in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Top",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Top"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Top"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Top/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Top/Attacker"
     }
   ]
 }

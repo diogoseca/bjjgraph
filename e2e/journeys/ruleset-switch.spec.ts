@@ -4,7 +4,7 @@ import { resolve } from "node:path"
 import { journey } from "../dsl"
 
 /**
- * THE RULESET SWITCHED IN SETTINGS WITH A HAND ON THE TABLE (v1.424.13), each press as a player makes it: the cog, the General
+ * THE RULESET SWITCHED IN SETTINGS WITH A HAND ON THE TABLE (v1.425.4), each press as a player makes it: the cog, the General
  * group, Gi or No-gi, Escape. The cards are dealt again for the same seat and the same player; the question on the card, the
  * place, the count and the log stay. A place no-gi does not have keeps its cards until Settings is closed, then a new roll begins
  * and says why; a belt test in that roll is left as New roll leaves it, with nothing written; a page being read stays.

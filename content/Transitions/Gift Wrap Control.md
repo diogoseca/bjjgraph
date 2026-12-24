@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Control | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping from Kuzure Kesa Gatame with attacker execution steps and defender escape strategies."
+description: "Gift Wrap Control feeds their far arm across their own throat from Kuzure Kesa Gatame. You thread under that arm and grab your own bicep to lock it there."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Control",
-  "description": "Master Gift Wrap Control in BJJ. Complete guide to arm trapping from Kuzure Kesa Gatame with attacker execution steps and defender escape strategies.",
+  "description": "Gift Wrap Control feeds their far arm across their own throat from Kuzure Kesa Gatame. You thread under that arm and grab your own bicep to lock it there.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap Control", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping fr
   "@type": "DefinedTerm",
   "name": "Gift Wrap Control",
   "description": "Gift Wrap Control threads the opponent's far arm across their own throat from Kuzure Kesa Gatame, converting a dominant pin into an arm-trap that strips framing, kills the bridge, and opens mount, back, and choke attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

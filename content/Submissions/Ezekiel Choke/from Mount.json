@@ -1,7 +1,7 @@
 {
   "name": "Ezekiel Choke from Mount",
   "summary": "The Ezekiel Choke from Mount is a gi blood choke where the top player threads a sleeve grip and drives the blade of the free forearm across the opponent's throat, using mount's gravity to compress both carotid arteries.",
-  "description": "Master the Ezekiel Choke from Mount in BJJ. Learn sleeve grip mechanics, weight-driven finishing sequences, and defenses against this devastating gi blood choke.",
+  "description": "The Ezekiel Choke from Mount threads a grip into your own sleeve, then drives the free forearm across their throat. Drop your head and body weight down.",
   "tags": [
     "bjj",
     "submission",
@@ -147,7 +147,7 @@
   ],
   "attacker": {
     "name": "Ezekiel Choke from Mount Attacker",
-    "description": "Learn to attack with the Ezekiel Choke from mount. Step-by-step sleeve grip setup, weight-driven finishing mechanics, and strategies for maintaining mount while threatening the choke.",
+    "description": "For an Ezekiel Choke from Mount, widen your knees and keep your hips down against bridges. Hide the sleeve grip in your normal mount adjustments.",
     "overview": "Attacking with the Ezekiel Choke from mount combines the dominant position's crushing pressure with a submission that requires minimal telegraphing and exploits the defender's focus on more common mount threats. Unlike the cross collar choke which demands collar grip fighting, or the armbar which requires significant postural changes, the Ezekiel can be initiated from a heavy low mount with both arms close to your body, making it nearly invisible until the blade forearm crosses the throat. Your primary advantage is gravity: the mount position allows you to drive your entire body weight through the choking structure, transforming what would be a forearm squeeze into an irresistible full-body compression mechanism. The mount also provides excellent failure recovery, as an unsuccessful attempt typically leaves you in the same dominant position ready to transition to alternative attacks. Success depends on disguising the sleeve grip entry within normal mount pressure adjustments, maintaining heavy hip control throughout the attack to prevent bridge escapes, and committing decisively once the choking loop is established.",
     "key_principles": [
       "Disguise the sleeve grip by threading fingers during normal mount adjustments and pressure resettling to avoid alerting the defender",
@@ -570,8 +570,8 @@
         "answer_line": "Forearm locked, can't push off",
         "distractors": {
           "plausible": [
-            "Right when the sleeve grip lands",
-            "Once they take mount on you"
+            "When you cannot breathe at all",
+            "After one more bridge attempt"
           ],
           "trap": [
             "Ride it out until you black out"

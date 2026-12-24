@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Elevation Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute X-Guard Elevation Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The X-Guard Elevation Sweep starts from Inverted Guard under a standing opponent. Set the hooks, load your hips beneath them, lift and follow them into Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute X-Guard Elevation Sweep in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Elevation Sweep Attacker",
-  "description": "How to execute X-Guard Elevation Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The X-Guard Elevation Sweep starts from Inverted Guard under a standing opponent. Set the hooks, load your hips beneath them, lift and follow them into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute X-Guard Elevation Sweep in BJJ. Attacking perspecti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

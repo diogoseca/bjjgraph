@@ -4,7 +4,7 @@
 
 ---
 title: "Counter from Estima Lock | BJJ Technique | BJJ Graph"
-description: "Master the Counter from Estima Lock in BJJ. Complete guide to counter-rotation mechanics, systematic grip breaking, and guard recovery from inverted footlock."
+description: "The Counter from Estima Lock turns the trapped ankle against the twist, frames on their hips and breaks the grip before you pull the foot free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Counter from Estima Lock in BJJ. Complete guide to coun
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter from Estima Lock",
-  "description": "Master the Counter from Estima Lock in BJJ. Complete guide to counter-rotation mechanics, systematic grip breaking, and guard recovery from inverted footlock.",
+  "description": "The Counter from Estima Lock turns the trapped ankle against the twist, frames on their hips and breaks the grip before you pull the foot free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Counter from Estima Lock in BJJ. Complete guide to coun
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter from Estima Lock", "item": "https://bjjgraph.org/Transitions/Counter-from-Estima-Lock" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Counter from Estima Lock in BJJ. Complete guide to coun
   "@type": "DefinedTerm",
   "name": "Counter from Estima Lock",
   "description": "The Counter from Estima Lock is a defensive escape from the bottom of an inverted footlock that counter-rotates the trapped ankle, breaks the figure-four grip, and recovers open guard before the ankle and Achilles tendon are compromised.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

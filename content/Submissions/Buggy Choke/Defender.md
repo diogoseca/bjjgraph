@@ -123,7 +123,7 @@ description: "Defend the Buggy Choke while passing half guard: keep your head up
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

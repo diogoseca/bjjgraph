@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Through from Quarter | BJJ Technique | BJJ Graph"
-description: "Master Knee Through from Quarter Guard in BJJ. Complete guide to driving your knee past remaining leg control to achieve full mount from quarter guard top."
+description: "Knee Through from Quarter takes you from Quarter Guard to Mount. Hold the crossface, post your far hand and drive your knee straight past their leg control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Knee Through from Quarter Guard in BJJ. Complete guide to d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Through from Quarter",
-  "description": "Master Knee Through from Quarter Guard in BJJ. Complete guide to driving your knee past remaining leg control to achieve full mount from quarter guard top.",
+  "description": "Knee Through from Quarter takes you from Quarter Guard to Mount. Hold the crossface, post your far hand and drive your knee straight past their leg control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Knee Through from Quarter Guard in BJJ. Complete guide to d
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Through from Quarter", "item": "https://bjjgraph.org/Transitions/Knee-Through-from-Quarter" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Knee Through from Quarter Guard in BJJ. Complete guide to d
   "@type": "DefinedTerm",
   "name": "Knee Through from Quarter",
   "description": "Knee Through from Quarter is the mount-completing pass where the top player drives the passing knee fully across the opponent's remaining leg control to convert quarter guard top into full mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

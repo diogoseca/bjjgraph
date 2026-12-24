@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against De La Riva Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping the De La Riva Sweep, you on top strip the sleeve grip and step the hooked leg back, or post a hand and drive your near knee to the mat."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against De La Riva Sweep in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva Sweep Defender",
-  "description": "How to defend against De La Riva Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping the De La Riva Sweep, you on top strip the sleeve grip and step the hooked leg back, or post a hand and drive your near knee to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend against De La Riva Sweep in BJJ. Recognition cues, d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

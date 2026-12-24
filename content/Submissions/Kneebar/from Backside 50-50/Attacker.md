@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Backside 50-50 Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the kneebar from Backside 50-50 in BJJ. Setup, execution, and finishing mechanics from the dominant top leg entanglement position."
+description: "With the Kneebar from Backside 50-50, your hips swing from facing away to square across the leg. Keep hold of it and use your free leg to control their body."
 ---
 
 
@@ -101,7 +101,7 @@ description: "How to execute the kneebar from Backside 50-50 in BJJ. Setup, exec
       "name": "Why must you build kneebar finishing pressure over 5-7 seconds in training rather than explosively?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs far more rapidly than with most other submissions. Explosive application can cause immediate PCL tears, MCL ruptures, and meniscus damage before the training partner has any opportunity to recognize the danger and tap. Unlike chokes where unconsciousness provides a gradual warning, knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Progressive application over 5-7 seconds allows your partner to feel the increasing danger and tap safely."
+        "text": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs far more rapidly than with most other submissions. Explosive application can cause immediate PCL tears, MCL ruptures, and meniscus damage before the training partner has any opportunity to recognize the danger and tap. Knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Progressive application over 5-7 seconds allows your partner to feel the increasing danger and tap safely."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute the kneebar from Backside 50-50 in BJJ. Setup, exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Backside 50-50 Attacker",
-  "description": "How to execute the kneebar from Backside 50-50 in BJJ. Setup, execution, and finishing mechanics from the dominant top leg entanglement position.",
+  "description": "With the Kneebar from Backside 50-50, your hips swing from facing away to square across the leg. Keep hold of it and use your free leg to control their body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute the kneebar from Backside 50-50 in BJJ. Setup, exec
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Backside-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Backside-50-50/Attacker"
     }
   ]
 }

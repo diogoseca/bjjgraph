@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Single Leg X Sweep in BJJ. Complete guide to executing and defending sweeps from Single Leg X-Guard to top position with expert analysis."
+description: "The Single Leg X Sweep lifts their trapped leg while your top leg extends into the hip, so they fall and you come up after them to a standing finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Single Leg X Sweep in BJJ. Complete guide to executing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Sweep",
-  "description": "Master the Single Leg X Sweep in BJJ. Complete guide to executing and defending sweeps from Single Leg X-Guard to top position with expert analysis.",
+  "description": "The Single Leg X Sweep lifts their trapped leg while your top leg extends into the hip, so they fall and you come up after them to a standing finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Single Leg X Sweep in BJJ. Complete guide to executing 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg X Sweep", "item": "https://bjjgraph.org/Transitions/Single-Leg-X-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Single Leg X Sweep in BJJ. Complete guide to executing 
   "@type": "DefinedTerm",
   "name": "Single Leg X Sweep",
   "description": "The Single Leg X Sweep is a high-percentage off-balancing sweep from Single Leg X-Guard where the bottom player elevates the opponent's trapped leg and extends the top hook into their hip to topple them and come up on top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

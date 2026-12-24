@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against the hip escape from back control in BJJ. Learn to recognize escape attempts early, maintain hooks and seatbelt control, and counter with mount transitions or submission attacks."
+description: "Countering Hip Escape from Back Control, you chase their hips with yours, keep your feet deep in their thighs or swing a leg over and follow into Mount."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending against the hip escape from back control in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Back Control Defender",
-  "description": "Master defending against the hip escape from back control in BJJ. Learn to recognize escape attempts early, maintain hooks and seatbelt control, and counter with mount transitions or submission attacks.",
+  "description": "Countering Hip Escape from Back Control, you chase their hips with yours, keep your feet deep in their thighs or swing a leg over and follow into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Master defending against the hip escape from back control in BJJ. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

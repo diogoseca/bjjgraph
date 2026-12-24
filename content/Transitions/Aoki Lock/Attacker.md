@@ -149,7 +149,7 @@ description: "Aoki Lock (attacker): Identify the turned-out foot without forcing
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

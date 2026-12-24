@@ -149,7 +149,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

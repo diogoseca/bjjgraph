@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock Entry | BJJ Technique | BJJ Graph"
-description: "Learn Straight Ankle Lock Entry from Inverted Guard in BJJ. Step-by-step leg capture to ankle lock control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Straight Ankle Lock Entry starts in Inverted Guard. High hips carry you to the ankle: catch it with both hands and close your legs around it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Straight Ankle Lock Entry from Inverted Guard in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock Entry",
-  "description": "Learn Straight Ankle Lock Entry from Inverted Guard in BJJ. Step-by-step leg capture to ankle lock control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Straight Ankle Lock Entry starts in Inverted Guard. High hips carry you to the ankle: catch it with both hands and close your legs around it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Straight Ankle Lock Entry from Inverted Guard in BJJ. Step-b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Straight Ankle Lock Entry", "item": "https://bjjgraph.org/Transitions/Straight-Ankle-Lock-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Straight Ankle Lock Entry from Inverted Guard in BJJ. Step-b
   "@type": "DefinedTerm",
   "name": "Straight Ankle Lock Entry",
   "description": "The Straight Ankle Lock Entry is a leg-lock transition from Inverted Guard bottom where the inverted player threads their legs around a standing opponent's lead leg, isolates the ankle, and establishes straight ankle lock control for an Achilles-tendon finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

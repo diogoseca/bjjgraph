@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Shin-to-Shin Sweep in BJJ. Learn to convert shin connection into a powerful off-balancing sweep to mount with detailed execution steps."
+description: "The Shin-to-Shin Sweep combines your upper body pull with a rising shin and hip drive, toppling them backward so you can follow straight into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Shin-to-Shin Sweep in BJJ. Learn to convert shin connec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin Sweep",
-  "description": "Master the Shin-to-Shin Sweep in BJJ. Learn to convert shin connection into a powerful off-balancing sweep to mount with detailed execution steps.",
+  "description": "The Shin-to-Shin Sweep combines your upper body pull with a rising shin and hip drive, toppling them backward so you can follow straight into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Shin-to-Shin Sweep in BJJ. Learn to convert shin connec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shin-to-Shin Sweep", "item": "https://bjjgraph.org/Transitions/Shin-to-Shin-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Shin-to-Shin Sweep in BJJ. Learn to convert shin connec
   "@type": "DefinedTerm",
   "name": "Shin-to-Shin Sweep",
   "description": "The Shin-to-Shin Sweep is an off-balancing technique from shin-to-shin guard that converts the perpendicular shin connection into a sweeping lever, toppling a standing or based opponent directly to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

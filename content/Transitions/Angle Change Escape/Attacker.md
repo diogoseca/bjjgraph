@@ -4,7 +4,7 @@
 
 ---
 title: "Angle Change Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Angle Change Escape in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Angle Change Escape frees you from a gogoplata. Turn your chin to breathe, hold their hip, drive sideways toward the attacking leg and pull your head out."
 ---
 
 
@@ -117,7 +117,7 @@ description: "How to execute Angle Change Escape in BJJ. Attacking perspective w
       "name": "What determines whether angle change escape or emergency tuck-and-roll is appropriate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Assess breathing restriction, opponent's hip elevation, and foot depth behind your head. If you can breathe and opponent's control is inconsistent, angle change is viable. If breathing is severely restricted or position is fully locked, emergency explosive escape may be necessary despite its risks."
+        "text": "Assess breathing restriction, opponent's hip elevation, and foot depth behind your head. If you can breathe and opponent's control is inconsistent, angle change is viable. If breathing is severely restricted or the position is fully locked, the emergency roll is the only escape left, and it gets one try: if it does not relieve the pressure at once, tap."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "How to execute Angle Change Escape in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Angle Change Escape Attacker",
-  "description": "How to execute Angle Change Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Angle Change Escape frees you from a gogoplata. Turn your chin to breathe, hold their hip, drive sideways toward the attacking leg and pull your head out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Angle Change Escape in BJJ. Attacking perspective w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -341,7 +341,7 @@ Full resistance positional sparring starting from gogoplata control. Partner att
 
 <p class="section-subtitle">What are the safety concerns for Angle Change Escape?</p>
 
-The Angle Change Escape occurs under active submission threat, requiring careful attention to safety protocols. Never train this technique at full resistance without establishing clear tap signals with your partner. The gogoplata attacks both airway and blood flow simultaneously, so recognize that your assessment time may be shorter than with pure blood chokes. If breathing becomes severely restricted during training, tap immediately rather than attempting to complete the escape - safety takes priority over technique development. Partners establishing the gogoplata should apply gradual progressive pressure, never explosive cranking that prevents safe tap response. During live drilling, establish verbal check-ins where the bottom player asks 'okay?' periodically. Avoid training this escape when fatigued, as compromised judgment under choking pressure increases injury risk. If you experience throat soreness, voice changes, or difficulty swallowing after training, seek medical evaluation before continuing.
+The Angle Change Escape occurs under active submission threat, requiring careful attention to safety protocols. Never train this technique at full resistance without establishing clear tap signals with your partner. The gogoplata attacks both airway and blood flow simultaneously, so you have less time than with pure blood chokes. If the pressure on your throat or neck grows and you cannot relieve it, tap immediately rather than attempting to complete the escape - safety takes priority over technique development. Partners establishing the gogoplata should apply gradual progressive pressure, never explosive cranking that prevents safe tap response. During live drilling, establish verbal check-ins where the bottom player asks 'okay?' periodically. Avoid training this escape when fatigued, as compromised judgment under choking pressure increases injury risk. If you experience throat soreness, voice changes, or difficulty swallowing after training, seek medical evaluation before continuing.
 
 </section>
 

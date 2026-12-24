@@ -1,6 +1,6 @@
 {
   "name": "Darce Choke from Darce Control",
-  "description": "Master the Darce Choke finish from Darce Control position. Learn grip mechanics, hip positioning, shoulder pressure, and finishing details for this high-percentage blood choke.",
+  "description": "From Darce Control, the Darce Choke locks a figure four, walks your hips to the choking side and drops a hip. Extend your legs away while you squeeze.",
   "summary": "The Darce Choke from Darce Control is an arm-in blood choke finished by locking a figure-four grip, dropping the hip to the mat, and extending the body to compress both carotid arteries against the opponent's trapped shoulder.",
   "tags": [
     "bjj",
@@ -157,7 +157,7 @@
   ],
   "attacker": {
     "name": "from Darce Control Attacker",
-    "description": "Learn to finish the Darce Choke from established Darce Control. Step-by-step finishing mechanics, grip details, hip positioning, and counters to common defensive responses.",
+    "description": "The Darce Choke from Darce Control begins with your arm already threaded. Check the forearm sits across the neck, then drive your shoulder into the head.",
     "overview": "Attacking with the Darce Choke from Darce Control means you have already won the positional battle—your arm is threaded, the grip is locked, and your opponent's posture is broken. The finishing phase requires converting that control into a completed strangle by refining three elements: grip depth across the carotid arteries, hip placement to create a structural wedge, and progressive shoulder pressure that closes any remaining space. The key insight is that finishing from established control is about precision and body mechanics rather than strength. Your body positioning does the choking work while your arms maintain the structure. Every adjustment should make the choke tighter without requiring more muscular effort, creating a self-reinforcing compression cycle that the defender cannot outlast.",
     "key_principles": [
       "Depth before pressure: ensure the choking forearm blade sits directly across the carotid arteries before committing to the squeeze",
@@ -442,7 +442,7 @@
   },
   "defender": {
     "name": "from Darce Control Defender",
-    "description": "Learn to defend and escape the Darce Choke from Darce Control. Recognition cues, escape timing windows, arm extraction methods, and recovery paths for survival.",
+    "description": "Escaping the Darce Choke from Darce Control is urgent. Turn into the attacker, never away, pull your trapped arm free, or step over their head and roll.",
     "overview": "Defending the Darce Choke from established Darce Control is one of the most urgent defensive situations in grappling. Your opponent has already secured the grip, broken your posture, and trapped your arm—the finishing sequence can produce unconsciousness in seconds once committed. Successful defense requires immediate recognition that the finish is being initiated (hip walk, grip tightening, angle change) and decisive action during the narrow window before the hip drop locks the choke structurally. The defender must resist the instinct to pull away from the choke, which paradoxically tightens it, and instead move toward the attacker while working to extract the trapped arm or disrupt the finishing angle. Every second of hesitation allows the attacker to refine their position, so defensive responses must be trained to the level of automatic reaction.",
     "key_principles": [
       "Act immediately—every second of delay allows the attacker to deepen the grip and improve their angle, shrinking your escape window exponentially",
@@ -522,7 +522,7 @@
       {
         "error": "Waiting too long to tap when the choke is fully locked",
         "consequence": "Blood chokes can cause unconsciousness in 4-6 seconds once fully applied. Waiting to see if you can still escape after the hip drop and extension risks involuntary loss of consciousness.",
-        "correction": "If the hip drop is complete, body extension has begun, and you have no frame or arm extraction in progress, tap immediately. A submitted round is recoverable; brain hypoxia is not."
+        "correction": "If the hip drop is complete and you cannot relieve the pressure at once, tap immediately. A submitted round is recoverable; brain hypoxia is not."
       }
     ],
     "flashcards": [
@@ -544,12 +544,12 @@
       },
       {
         "question": "When should you tap to the Darce Choke to ensure safety in training?",
-        "answer": "Tap immediately when you feel bilateral carotid compression with no active escape in progress. Specifically, if the attacker has completed the hip drop, locked the figure-four, and begun body extension while your arm remains trapped and you have no frame established, tap without hesitation. Blood chokes can cause unconsciousness in 4-6 seconds from full lock. In training, tap early and tap often—there is no training benefit to losing consciousness, and the positional learning comes from the escape attempts, not from enduring the finish.",
+        "answer": "Tap immediately when you feel pressure on both sides of your neck that you cannot relieve at once, even in the middle of an escape. Specifically, if the attacker has completed the hip drop, locked the figure-four, and begun body extension while your arm remains trapped and you have no frame established, tap without hesitation. Blood chokes can cause unconsciousness in 4-6 seconds from full lock. In training, tap early and tap often—there is no training benefit to losing consciousness, and the positional learning comes from the escape attempts, not from enduring the finish.",
         "safety_critical": true,
         "answer_line": "Tap at full lock with no frame",
         "distractors": {
           "plausible": [
-            "Tap as arms wrap the neck",
+            "Tap once the neck really hurts",
             "Escape first, tap only if stuck"
           ],
           "trap": [

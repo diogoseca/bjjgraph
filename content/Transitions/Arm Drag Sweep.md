@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Arm Drag Sweep from closed guard in BJJ. Step-by-step execution, back take decision points, and defensive counters for this versatile sweep."
+description: "The Arm Drag Sweep from Closed Guard pulls their arm across and moves your hips away from it. Sweep them as they fall, or take the back if they post."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Drag Sweep from closed guard in BJJ. Step-by-step e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag Sweep",
-  "description": "Master the Arm Drag Sweep from closed guard in BJJ. Step-by-step execution, back take decision points, and defensive counters for this versatile sweep.",
+  "description": "The Arm Drag Sweep from Closed Guard pulls their arm across and moves your hips away from it. Sweep them as they fall, or take the back if they post.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Arm Drag Sweep from closed guard in BJJ. Step-by-step e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Drag Sweep", "item": "https://bjjgraph.org/Transitions/Arm-Drag-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Arm Drag Sweep from closed guard in BJJ. Step-by-step e
   "@type": "DefinedTerm",
   "name": "Arm Drag Sweep",
   "description": "The Arm Drag Sweep is a closed-guard technique where the bottom player drags an opponent's arm across their centerline to break their base, sweeping them over or taking the back when they post to defend.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

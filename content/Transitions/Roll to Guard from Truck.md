@@ -4,7 +4,7 @@
 
 ---
 title: "Roll to Guard from Truck | BJJ Technique | BJJ Graph"
-description: "Master the Roll to Guard escape from Truck position in BJJ. Complete guide covering timing, rolling mechanics, leg extraction, and guard recovery."
+description: "Roll to Guard from Truck leaves before the attack is set. Push their boot off your hip, roll forward as they lean in and pull your trapped leg free on the way."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll to Guard escape from Truck position in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll to Guard from Truck",
-  "description": "Master the Roll to Guard escape from Truck position in BJJ. Complete guide covering timing, rolling mechanics, leg extraction, and guard recovery.",
+  "description": "Roll to Guard from Truck leaves before the attack is set. Push their boot off your hip, roll forward as they lean in and pull your trapped leg free on the way.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Roll to Guard escape from Truck position in BJJ. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll to Guard from Truck", "item": "https://bjjgraph.org/Transitions/Roll-to-Guard-from-Truck" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Roll to Guard escape from Truck position in BJJ. Comple
   "@type": "DefinedTerm",
   "name": "Roll to Guard from Truck",
   "description": "Roll to Guard from Truck is a forward rolling escape from truck bottom that converts the opponent's forward attacking pressure into rotational momentum to free the trapped leg and recover half guard or open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

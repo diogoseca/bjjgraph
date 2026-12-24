@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from 50-50 Guard | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from 50-50 Guard in BJJ. Learn setup, grip mechanics, finishing details, and critical safety protocols for this advanced leg lock."
+description: "From 50-50 Guard, the Heel Hook starts with winning the inside leg position. Keep your hips heavy, expose the heel, cup it with two hands and turn."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from 50-50 Guard in BJJ. Learn setup, grip me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from 50-50 Guard",
-  "description": "Master the heel hook from 50-50 Guard in BJJ. Learn setup, grip mechanics, finishing details, and critical safety protocols for this advanced leg lock.",
+  "description": "From 50-50 Guard, the Heel Hook starts with winning the inside leg position. Keep your hips heavy, expose the heel, cup it with two hands and turn.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from 50-50 Guard in BJJ. Learn setup, grip me
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from 50-50 Guard", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-50-50-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from 50-50 Guard", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-50-50-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the heel hook from 50-50 Guard in BJJ. Learn setup, grip me
   "@type": "DefinedTerm",
   "name": "Heel Hook from 50-50 Guard",
   "description": "The heel hook from 50-50 Guard is a rotational leg lock that attacks the knee ligaments by cupping and twisting the opponent's exposed heel, demanding the attacker first win inside position in the symmetrical entanglement before finishing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -96,7 +96,7 @@ The heel hook from 50-50 Guard is one of the most technically demanding leg lock
 
 The key strategic element is the battle for inside position. The practitioner who establishes inside leg control gains priority access to the opponent's heel while simultaneously protecting their own. From top 50-50, the attacker uses downward hip pressure to flatten the defender and prevent them from matching inside control. Once inside position is secured and the heel is exposed, the attacker cups the heel with a two-handed grip and applies controlled rotational force through the ankle that transmits destructive torque into the knee ligaments, primarily targeting the ACL, MCL, and LCL.
 
-This submission carries extreme injury risk because knee ligaments can rupture before the defender feels significant pain. Unlike arm locks or chokes that produce progressive discomfort, the heel hook's damage mechanism bypasses normal pain signals. This characteristic makes strict adherence to safety protocols essential during training and demands that both partners understand proper tap signals and release procedures.
+This submission carries extreme injury risk because knee ligaments can rupture before the defender feels significant pain. The heel hook's damage mechanism bypasses normal pain signals. This characteristic makes strict adherence to safety protocols essential during training and demands that both partners understand proper tap signals and release procedures.
 
 **Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] · **From**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
@@ -224,7 +224,7 @@ This submission carries extreme injury risk because knee ligaments can rupture b
 
 - Assess inside position honestly within 3-5 seconds to determine whether reversal or extraction is the higher-percentage strategy
 
-- Tap early and without hesitation when rotational pressure exceeds your defensive capability, since knee ligament damage occurs without adequate pain warning
+- Tap early and without hesitation at the first rotational pressure on your knee, since knee ligament damage occurs without adequate pain warning
 
 - Maintain constant hip mobility to prevent the attacker from settling weight and establishing dominant finishing position
 

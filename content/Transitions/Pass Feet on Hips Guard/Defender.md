@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Feet on Hips Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide to retaining feet on hips guard against passing attempts in BJJ. Grip fighting, frame recovery, guard transitions, and counter-sweep strategies."
+description: "As the guard player facing Pass Feet on Hips Guard, strip the grips at your knees first. Keep your hips raised and turn with them as they circle."
 ---
 
 
@@ -110,7 +110,7 @@ description: "Complete defensive guide to retaining feet on hips guard against p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Feet on Hips Guard Defender",
-  "description": "Complete defensive guide to retaining feet on hips guard against passing attempts in BJJ. Grip fighting, frame recovery, guard transitions, and counter-sweep strategies.",
+  "description": "As the guard player facing Pass Feet on Hips Guard, strip the grips at your knees first. Keep your hips raised and turn with them as they circle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -135,7 +135,7 @@ description: "Complete defensive guide to retaining feet on hips guard against p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

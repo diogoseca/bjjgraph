@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Crucifix from Turtle in BJJ. Recognition cues, early prevention, escape sequences, and position recovery strategies."
+description: "Stopping the Crucifix from Turtle starts with elbows tight to knees. If an arm is taken, pull it back, sit to guard or roll before the leg goes over."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Crucifix from Turtle in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix from Turtle Defender",
-  "description": "How to defend against Crucifix from Turtle in BJJ. Recognition cues, early prevention, escape sequences, and position recovery strategies.",
+  "description": "Stopping the Crucifix from Turtle starts with elbows tight to knees. If an arm is taken, pull it back, sit to guard or roll before the leg goes over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Crucifix from Turtle in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

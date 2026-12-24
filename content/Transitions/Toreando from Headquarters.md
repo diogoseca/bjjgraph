@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando from Headquarters | BJJ Technique | BJJ Graph"
-description: "Master the Toreando from Headquarters in BJJ. Systematic bullfighter pass using leg redirection, grip control, and explosive lateral movement to secure side control."
+description: "Toreando from Headquarters answers a bottom player who makes distance with the free leg. Grip both legs at or below the knee, push them aside and step past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toreando from Headquarters in BJJ. Systematic bullfight
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando from Headquarters",
-  "description": "Master the Toreando from Headquarters in BJJ. Systematic bullfighter pass using leg redirection, grip control, and explosive lateral movement to secure side control.",
+  "description": "Toreando from Headquarters answers a bottom player who makes distance with the free leg. Grip both legs at or below the knee, push them aside and step past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Toreando from Headquarters in BJJ. Systematic bullfight
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toreando from Headquarters", "item": "https://bjjgraph.org/Transitions/Toreando-from-Headquarters" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Toreando from Headquarters in BJJ. Systematic bullfight
   "@type": "DefinedTerm",
   "name": "Toreando from Headquarters",
   "description": "Toreando from Headquarters is a speed-based bullfighter pass where the passer, already controlling one leg from Headquarters, grips both of the opponent's legs and redirects them laterally while stepping around to the opposite side into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

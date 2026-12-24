@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Whizzer Counter | BJJ Technique | BJJ Graph"
-description: "Master the Half Guard Whizzer Counter in BJJ. Kill the bottom player's underhook with an overhook (whizzer) from half guard top to establish overhook control, flatten, and pass."
+description: "The Half Guard Whizzer Counter answers their underhook from the top. Wrap your arm over theirs, clamp the armpit, flatten them and settle in the overhook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Half Guard Whizzer Counter in BJJ. Kill the bottom play
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Whizzer Counter",
-  "description": "Master the Half Guard Whizzer Counter in BJJ. Kill the bottom player\u0027s underhook with an overhook (whizzer) from half guard top to establish overhook control, flatten, and pass.",
+  "description": "The Half Guard Whizzer Counter answers their underhook from the top. Wrap your arm over theirs, clamp the armpit, flatten them and settle in the overhook.",
   "alternateName": ["Half Guard Overhook Counter", "Whizzer over the Underhook"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Half Guard Whizzer Counter in BJJ. Kill the bottom play
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard Whizzer Counter", "item": "https://bjjgraph.org/Transitions/Half-Guard-Whizzer-Counter" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master the Half Guard Whizzer Counter in BJJ. Kill the bottom play
   "@type": "DefinedTerm",
   "name": "Half Guard Whizzer Counter",
   "description": "The Half Guard Whizzer Counter is a top-game transition where the passer answers the bottom player's underhook by wrapping an overhook (whizzer) over that same arm, killing the underhook and establishing overhook control to flatten and pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

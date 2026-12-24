@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Omoplata from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Omoplata from Guard wraps their arm in a deep overhook, then moves your hips out to the side. Triangle your legs, post a hand, sit up and hold the far arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Omoplata from Guard in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Guard Attacker",
-  "description": "How to execute Omoplata from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Omoplata from Guard wraps their arm in a deep overhook, then moves your hips out to the side. Triangle your legs, post a hand, sit up and hold the far arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Omoplata from Guard in BJJ. Attacking perspective w
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard/Attacker"
     }
   ]
 }

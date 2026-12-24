@@ -121,7 +121,7 @@ description: "Counter the Boot Defense from Toe Hold as the attacking grappler. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

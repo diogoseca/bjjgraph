@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Inverted Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Inverted Guard in BJJ. Learn how inverted hip mechanics create powerful sweeping angles for transitioning directly to back control."
+description: "The Sweep from Inverted Guard grips their pants, threads your leg behind their far leg and spins your hips until you come around behind them to their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Inverted Guard in BJJ. Learn how inverted hi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Inverted Guard",
-  "description": "Master the Sweep from Inverted Guard in BJJ. Learn how inverted hip mechanics create powerful sweeping angles for transitioning directly to back control.",
+  "description": "The Sweep from Inverted Guard grips their pants, threads your leg behind their far leg and spins your hips until you come around behind them to their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Inverted Guard in BJJ. Learn how inverted hi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Inverted Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Inverted-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Sweep from Inverted Guard in BJJ. Learn how inverted hi
   "@type": "DefinedTerm",
   "name": "Sweep from Inverted Guard",
   "description": "The Sweep from Inverted Guard is a dynamic bottom-game transition where the inverted player uses hip rotation and a deep leg hook to off-balance a passing or kneeling opponent and rotate directly into back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

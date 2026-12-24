@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Lasso Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defense against the Inverted Lasso Sweep. Recognition cues, counter-timing, base maintenance, and counter-attack options for preventing the overhead sweep from inverted lasso guard."
+description: "Stopping the Inverted Lasso Sweep means not leaning in. Sit your weight back, break the sleeve grip or catch the free leg that is steering you over."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defense against the Inverted Lasso Sweep. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Lasso Sweep Defender",
-  "description": "Master defense against the Inverted Lasso Sweep. Recognition cues, counter-timing, base maintenance, and counter-attack options for preventing the overhead sweep from inverted lasso guard.",
+  "description": "Stopping the Inverted Lasso Sweep means not leaning in. Sit your weight back, break the sleeve grip or catch the free leg that is steering you over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Master defense against the Inverted Lasso Sweep. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

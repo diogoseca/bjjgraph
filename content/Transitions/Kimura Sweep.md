@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Kimura Sweep in BJJ. Execute from Closed Guard to Mount using figure-four grip mechanics. Complete guide with attacker and defender perspectives."
+description: "The Kimura Sweep holds a figure four from Closed Guard. Pull the elbow across, shift your hips out, plant a foot and roll them over to finish in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura Sweep in BJJ. Execute from Closed Guard to Mount
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Sweep",
-  "description": "Master the Kimura Sweep in BJJ. Execute from Closed Guard to Mount using figure-four grip mechanics. Complete guide with attacker and defender perspectives.",
+  "description": "The Kimura Sweep holds a figure four from Closed Guard. Pull the elbow across, shift your hips out, plant a foot and roll them over to finish in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kimura Sweep in BJJ. Execute from Closed Guard to Mount
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura Sweep", "item": "https://bjjgraph.org/Transitions/Kimura-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Kimura Sweep in BJJ. Execute from Closed Guard to Mount
   "@type": "DefinedTerm",
   "name": "Kimura Sweep",
   "description": "The Kimura Sweep is a Closed Guard reversal that traps the opponent's arm in a figure-four grip and uses it as a lever to roll them over into Mount, forcing a sweep-or-submit dilemma.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

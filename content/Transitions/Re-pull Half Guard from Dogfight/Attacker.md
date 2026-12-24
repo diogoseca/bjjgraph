@@ -155,7 +155,7 @@ description: "Execute the Re-pull Half Guard from Dogfight to safely retreat fro
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Buggy Choke from Buggy Choke", "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Buggy-Choke" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Buggy Choke from Buggy Choke", "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Buggy-Choke" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
   "@type": "DefinedTerm",
   "name": "Buggy Choke from Buggy Choke",
   "description": "The bottom player finishes from the established Buggy arm-and-leg loop beneath side control, using controlled choke pressure and releasing immediately at any signal.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

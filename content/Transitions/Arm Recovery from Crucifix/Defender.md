@@ -129,7 +129,7 @@ description: "Prevent arm recovery escapes from crucifix in BJJ. Maintain domina
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

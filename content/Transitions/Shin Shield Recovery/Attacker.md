@@ -4,7 +4,7 @@
 
 ---
 title: "Shin Shield Recovery Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Shin Shield Recovery in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Shin Shield Recovery is for a half guard being passed. Frame on their shoulder, bring your inside leg up across them and turn to face them with an underhook."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Shin Shield Recovery in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin Shield Recovery Attacker",
-  "description": "How to execute Shin Shield Recovery in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Shin Shield Recovery is for a half guard being passed. Frame on their shoulder, bring your inside leg up across them and turn to face them with an underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Shin Shield Recovery in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

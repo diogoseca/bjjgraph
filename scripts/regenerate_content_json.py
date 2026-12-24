@@ -1456,7 +1456,7 @@ def create_transition_stub(name: str, from_position: str, to_position: str = Non
     failure_pos = from_position if '/' in from_position else f"{from_position}/Top"
     return {
         "name": name,
-        "description": f"TODO: Add description for {name} - must be 140-180 characters for SEO meta description validation requirements here.",
+        "description": f"TODO: Add description for {name} - must be 140-160 characters for SEO meta description validation requirements here.",
         "tags": ["bjj", "technique", "TODO"],
         "from_position": from_position,
         "outcomes": [

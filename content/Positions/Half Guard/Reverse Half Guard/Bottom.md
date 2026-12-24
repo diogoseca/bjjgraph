@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Half Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Reverse Half Guard Bottom in BJJ. Inverted half guard position with unique sweeps and back takes. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "Reverse Half Guard Bottom faces away from the opponent while holding a leg. Keep that leg tight, and sweeps, deep half and the back stay open."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Reverse Half Guard Bottom in BJJ. Inverted half guard posit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Half Guard Bottom",
-  "description": "Master Reverse Half Guard Bottom in BJJ. Inverted half guard position with unique sweeps and back takes. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "Reverse Half Guard Bottom faces away from the opponent while holding a leg. Keep that leg tight, and sweeps, deep half and the back stay open.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Reverse Half Guard Bottom in BJJ. Inverted half guard posit
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Half Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Reverse-Half-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Reverse-Half-Guard/Bottom"
     }
   ]
 }

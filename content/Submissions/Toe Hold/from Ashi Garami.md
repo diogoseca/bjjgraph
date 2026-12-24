@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Ashi Garami | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from Ashi Garami leg entanglement. Complete guide to figure-four grip mechanics, rotational finishing, defense, and safe training protocols."
+description: "The Toe Hold from Ashi Garami is a counter for the top player. When the hooking foot comes within reach, cup the toes, lock your grip and pinch their knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from Ashi Garami leg entanglement. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Ashi Garami",
-  "description": "Master the toe hold from Ashi Garami leg entanglement. Complete guide to figure-four grip mechanics, rotational finishing, defense, and safe training protocols.",
+  "description": "The Toe Hold from Ashi Garami is a counter for the top player. When the hooking foot comes within reach, cup the toes, lock your grip and pinch their knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the toe hold from Ashi Garami leg entanglement. Complete gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Ashi Garami", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Ashi Garami", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Ashi-Garami" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the toe hold from Ashi Garami leg entanglement. Complete gu
   "@type": "DefinedTerm",
   "name": "Toe Hold from Ashi Garami",
   "description": "The toe hold from Ashi Garami is a counter-offensive foot lock where the top player secures a figure-four grip across the opponent's forefoot and applies controlled medial rotation to torque the ankle and Lisfranc joint during leg-entanglement exchanges.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

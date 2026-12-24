@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield to Closed Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn how to execute the Knee Shield to Closed Guard recovery as the bottom player. Step-by-step leg extraction technique with hip escape mechanics and grip strategies for closing guard from half guard."
+description: "Knee Shield to Closed Guard keeps one upper body grip throughout. Hold their near arm, shrimp on a diagonal and only then pull your trapped leg free."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn how to execute the Knee Shield to Closed Guard recovery as t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield to Closed Guard Attacker",
-  "description": "Learn how to execute the Knee Shield to Closed Guard recovery as the bottom player. Step-by-step leg extraction technique with hip escape mechanics and grip strategies for closing guard from half guard.",
+  "description": "Knee Shield to Closed Guard keeps one upper body grip throughout. Hold their near arm, shrimp on a diagonal and only then pull your trapped leg free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn how to execute the Knee Shield to Closed Guard recovery as t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

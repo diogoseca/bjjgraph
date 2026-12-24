@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Cross Body Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against cross body ride escape attempts in BJJ. Counter hip escapes, maintain perpendicular pressure, and transition to back control when your opponent tries to reverse."
+description: "Holding the Cross Body Ride, you shut down the Escape from Cross Body Ride by sprawling your hips, stripping the underhook or inserting both hooks."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Learn to defend against cross body ride escape attempts in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Cross Body Ride Defender",
-  "description": "Learn to defend against cross body ride escape attempts in BJJ. Counter hip escapes, maintain perpendicular pressure, and transition to back control when your opponent tries to reverse.",
+  "description": "Holding the Cross Body Ride, you shut down the Escape from Cross Body Ride by sprawling your hips, stripping the underhook or inserting both hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "Learn to defend against cross body ride escape attempts in BJJ. Co
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

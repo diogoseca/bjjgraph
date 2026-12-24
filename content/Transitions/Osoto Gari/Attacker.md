@@ -4,7 +4,7 @@
 
 ---
 title: "Osoto Gari Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Osoto Gari in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Osoto Gari loads their weight onto a leg with your collar and sleeve grips. Step beside it, swing your leg outside and reap as you drive them backward."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Osoto Gari in BJJ. Attacking perspective with setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Osoto Gari Attacker",
-  "description": "How to execute Osoto Gari in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Osoto Gari loads their weight onto a leg with your collar and sleeve grips. Step beside it, swing your leg outside and reap as you drive them backward.",
   "alternateName": ["Major Outer Reap", "O Soto Gari"],
   "isPartOf": {
     "@type": "WebSite",
@@ -150,7 +150,7 @@ description: "How to execute Osoto Gari in BJJ. Attacking perspective with setup
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

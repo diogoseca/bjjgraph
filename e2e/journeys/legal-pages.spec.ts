@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test"
-import { journey, type Journey } from "../dsl"
+import { handSettled, journey, type Journey } from "../dsl"
 
 /**
  * THE LEGAL BOXES (LEGAL3, v1.264.0). Owner, U140 b (12 Nov 2026): "i really much like the short versions. the /privacy page / terms
@@ -241,7 +241,7 @@ for (const vp of VIEWPORTS) {
 
     test(`from the sidebar's last line during a roll the box opens in place, and the roll is exactly where it was when it closes (${vp.width}x${vp.height})`, async ({ page }) => {
       const j = journey(page)
-      await j.boot("/"); await j.land("Mount Top")
+      await j.boot("/"); await j.land("Mount Top"); await handSettled(page)   // `roll` keeps the hand in order
       const beats0 = (await j.beats()).length
       for (const [sel, kind] of [['[data-last="privacy"]', "privacy"], ['[data-last="terms"]', "terms"], ['[data-last="contact"]', "contact"]]) {
         await j.openFoot()
@@ -282,7 +282,7 @@ for (const vp of [VIEWPORTS[0], VIEWPORTS[2]]) {
     test.use({ viewport: { width: vp.width, height: vp.height }, ...(vp.touch ? { hasTouch: true } : {}) })
     test(`from Settings reached through a hidden section's message, the box changes nothing about the roll (${vp.width}x${vp.height})`, async ({ page }) => {
       const j = journey(page)
-      await j.boot("/"); await j.land("Mount Top")
+      await j.boot("/"); await j.land("Mount Top"); await handSettled(page)   // `roll` keeps the hand in order
       await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible({ timeout: 20_000 })
       const close = "[data-section-toggle=principles]"
       await page.evaluate((sel) => { const root = document.querySelector("[data-reader]") as HTMLElement, el = document.querySelector(sel) as HTMLElement

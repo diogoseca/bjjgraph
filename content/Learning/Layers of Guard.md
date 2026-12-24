@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "guard", "guard-layers", "defense-in-depth", "guard-re
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Keep a barrier between you", "item": "https://bjjgraph.org/Learning/Layers-of-Guard"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "strategy", "guard", "guard-layers", "defense-in-depth", "guard-re
   "@type": "DefinedTerm",
   "name": "Keep a barrier between you",
   "description": "Think of guard layers as the barriers still separating a passer from your torso: feet and shins, knees, and arm frames.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

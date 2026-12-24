@@ -27,7 +27,7 @@ description: "The Waiter Sweep elevates a controlled leg from deep half guard an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Waiter Sweep", "item": "https://bjjgraph.org/Transitions/Waiter-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Waiter Sweep elevates a controlled leg from deep half guard an
   "@type": "DefinedTerm",
   "name": "Waiter Sweep",
   "description": "The Waiter Sweep elevates a controlled leg from deep half guard and manages the opponent's posts so the bottom player can tip the base and come on top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

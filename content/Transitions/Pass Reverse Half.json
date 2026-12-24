@@ -1,7 +1,7 @@
 {
   "name": "Pass Reverse Half",
   "summary": "Pass Reverse Half is the top-game transition that completes a guard pass from Reverse Half Guard, extracting the trapped leg with hip-switch mechanics and chest pressure to consolidate Side Control.",
-  "description": "Master passing Reverse Half Guard in BJJ. Complete guide to leg extraction, pressure passing, and systematic techniques for completing the pass to side control.",
+  "description": "Pass Reverse Half finishes a pass begun by circling behind their guard. Pin the far hip, switch your hips, draw the knee out and turn into Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Pass Reverse Half Attacker",
-    "description": "Learn to pass Reverse Half Guard as the attacker. Step-by-step leg extraction, pressure management, and passing techniques to consolidate side control position.",
+    "description": "Pass Reverse Half puts your chest toward their hips. Reach across for a crossface, block the far hip, switch your hips and pull the trapped knee through.",
     "overview": "As the attacker in Pass Reverse Half, your objective is to convert the angular advantage of reverse half guard top into consolidated side control. You have already disrupted the bottom player's defensive structure by achieving the reverse angle—now you must maintain relentless chest pressure while systematically extracting your trapped leg. The key insight is that this pass is a race against the clock: every second you spend in reverse half guard gives the bottom player another opportunity to recover their frames, initiate sweeps, or transition to deep half guard. Commit to the pass decisively once you read that the bottom player has chosen to flatten defensively rather than turn to face you. Your chest pressure directed toward their hips is the anchor that makes every subsequent step possible—without it, no extraction technique will succeed against a competent bottom player.",
     "key_principles": [
       "Maintain constant chest pressure directed toward the bottom player's hips throughout the entire passing sequence to prevent rotation and space creation",

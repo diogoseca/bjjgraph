@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt Peel Escape | BJJ Technique | BJJ Graph"
-description: "Learn the Seat Belt Peel Escape in BJJ. Systematic two-on-one grip breaking technique from back control bottom to recover half guard with 30% success rate."
+description: "The Seat Belt Peel Escape takes the arm over your shoulder with both hands and pulls it toward the far hip. Hip out the same way, back to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Seat Belt Peel Escape in BJJ. Systematic two-on-one grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt Peel Escape",
-  "description": "Learn the Seat Belt Peel Escape in BJJ. Systematic two-on-one grip breaking technique from back control bottom to recover half guard with 30% success rate.",
+  "description": "The Seat Belt Peel Escape takes the arm over your shoulder with both hands and pulls it toward the far hip. Hip out the same way, back to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Seat Belt Peel Escape in BJJ. Systematic two-on-one grip
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Seat Belt Peel Escape", "item": "https://bjjgraph.org/Transitions/Seat-Belt-Peel-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the Seat Belt Peel Escape in BJJ. Systematic two-on-one grip
   "@type": "DefinedTerm",
   "name": "Seat Belt Peel Escape",
   "description": "The Seat Belt Peel Escape is a back-control escape in which the bottom player uses two-on-one grip-breaking mechanics to strip the opponent's clasped seat belt hands apart, destroying the diagonal control structure and recovering half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

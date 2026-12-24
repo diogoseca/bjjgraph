@@ -121,7 +121,7 @@ description: "Defend the Kimura setup from Shoulder of Justice bottom. Learn rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -161,19 +161,19 @@ description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Comple
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Ushiro Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Ushiro-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Ushiro-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Ushiro-Kesa-Gatame/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Mission Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Stack Pass from Mission Control. Learn stacking mechanics, hip control, and pressure distribution to collapse rubber guard and advance position."
+description: "Stack Pass from Mission Control has you grip their hips, tuck your chin and drive. As the high guard gives way, pull your arm out and clear the legs."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Stack Pass from Mission Control. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Mission Control Attacker",
-  "description": "Complete guide to executing the Stack Pass from Mission Control. Learn stacking mechanics, hip control, and pressure distribution to collapse rubber guard and advance position.",
+  "description": "Stack Pass from Mission Control has you grip their hips, tuck your chin and drive. As the high guard gives way, pull your arm out and clear the legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Stack Pass from Mission Control. L
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -281,7 +281,7 @@ jobs:
 
             Fix all validation errors. Common issues:
             - Broken links (use content catalog to fix)
-            - Success rates: ensure beginner ≤ intermediate ≤ advanced
+            - Success rates: `success_rate` is one `{gi, nogi}` map. Never write a rate by belt or level
             - Missing required fields (check template)
             - Flashcards: never change an existing `question`; every question you add is 70 characters or fewer, the
               position or move named first (ci-validate's question-length ratchet fails a new playable question over 70)
@@ -316,8 +316,8 @@ jobs:
 
             **4. Direct Answer Boxes**
             - First paragraph = concise 2-3 sentence answer to title question
-            - Front-load key facts: success rates, difficulty level, prerequisites
-            - Example: "Mount is an offensive position where you sit on opponent's torso. Success rate: Beginner 50%, Advanced 75%. Requires: base, hip control, weight distribution."
+            - Front-load key facts: what it is, where it starts, what holds it or where it ends. No percentages
+            - Example: "Mount is a top position: you sit on the opponent's torso with your knees on the mat. Low hips and a wide base hold it, and chokes, armbars and the back follow."
 
             ## Content Restructuring Guidelines
 
@@ -335,7 +335,7 @@ jobs:
             - Fix validation errors
             - For technique entries, add source-supported execution steps; Systems have no step quota
             - Ensure all transitions reference real positions from content catalog
-            - Success rates: realistic, properly ordered
+            - Success rates: estimates, one `{gi, nogi}` map per technique, never repeated in a sentence
             - Add [[Wikilinks]] throughout (verified targets; no quota for Systems)
             - Systems: follow docs/Content.md and templates/Systems.json; no reader homework/start_here, filler quotas, invented drills, metrics, timelines, credentials or verification dates. Write one substantive overview; alternatives use exact existing System names, not guessed URLs. Preserve graph membership, canonical products and source evidence dates. Use only actually inspected primary evidence; otherwise flag for review.
 
@@ -643,7 +643,7 @@ jobs:
           - [ ] [[Wikilinks]] resolve correctly
           - [ ] JSON validates successfully
           - [ ] No dev artifacts (TODO, FIXME, etc.)
-          - [ ] Success rates properly ordered
+          - [ ] No success rate by belt or level, and none written into a sentence
 
           ---
           **Workflow**: Content Improvement Bot (AI SEO Optimized)

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Harness Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Rear Naked Choke from Harness. Step-by-step guide covering grip transitions, finishing mechanics, and responses to common defensive counters."
+description: "The Rear Naked Choke from Harness must beat two hands on your wrist and a tucked chin. Keep your chest on their back and use the underhook to stop a turn."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Rear Naked Choke from Harness. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Harness Attacker",
-  "description": "Learn to execute the Rear Naked Choke from Harness. Step-by-step guide covering grip transitions, finishing mechanics, and responses to common defensive counters.",
+  "description": "The Rear Naked Choke from Harness must beat two hands on your wrist and a tucked chin. Keep your chest on their back and use the underhook to stop a turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the Rear Naked Choke from Harness. Step-by-step g
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Harness",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Harness"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Harness"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Harness/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Harness/Attacker"
     }
   ]
 }

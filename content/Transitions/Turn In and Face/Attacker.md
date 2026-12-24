@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In and Face Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Turn In and Face in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Turn In and Face escapes the Buggy Choke from the bottom. Grip their threading wrist, post your far hand, swing your near knee under and rebuild your guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Turn In and Face in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In and Face Attacker",
-  "description": "How to execute Turn In and Face in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Turn In and Face escapes the Buggy Choke from the bottom. Grip their threading wrist, post your far hand, swing your near knee under and rebuild your guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Turn In and Face in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -337,7 +337,7 @@ Full positional sparring starting from buggy choke bottom. Bottom player chooses
 
 <p class="section-subtitle">What are the safety concerns for Turn In and Face?</p>
 
-Turn In and Face involves rapid rotational movement of the neck and spine under load while a choking grip may still be partially engaged. Practice the rotation slowly at first to avoid neck strain from twisting against an active choke. Partners should release choking pressure progressively as the defender initiates the turn during drilling. There is a brief moment during mid-rotation where the choke may momentarily tighten before the angle collapses — practitioners with neck injuries or cervical spine issues should communicate this to training partners and use reduced resistance. Tap immediately if the choke tightens beyond safe tolerance during the turn rather than forcing through the rotation.
+Turn In and Face involves rapid rotational movement of the neck and spine under load while a choking grip may still be partially engaged. Practice the rotation slowly at first to avoid neck strain from twisting against an active choke. Partners should release choking pressure progressively as the defender initiates the turn during drilling. There is a brief moment during mid-rotation where the choke may momentarily tighten before the angle collapses — practitioners with neck injuries or cervical spine issues should communicate this to training partners and use reduced resistance. Tap immediately if the choke tightens during the turn rather than forcing through the rotation.
 
 </section>
 

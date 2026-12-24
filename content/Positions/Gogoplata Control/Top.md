@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master defending and escaping gogoplata control from top position including posture maintenance, shin removal, head extraction, and counter-attack strategies against flexible opponents."
+description: "Gogoplata Control Top means a shin is across your throat. Stay calm, make room to breathe and change angle to remove the leg instead of pulling straight back."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defending and escaping gogoplata control from top position 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata Control Top",
-  "description": "Master defending and escaping gogoplata control from top position including posture maintenance, shin removal, head extraction, and counter-attack strategies against flexible opponents.",
+  "description": "Gogoplata Control Top means a shin is across your throat. Stay calm, make room to breathe and change angle to remove the leg instead of pulling straight back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master defending and escaping gogoplata control from top position 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Gogoplata Control Top",
-      "item": "https://bjjgraph.org/Positions/Gogoplata-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Gogoplata-Control/Top"
     }
   ]
 }

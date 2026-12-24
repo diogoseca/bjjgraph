@@ -129,19 +129,19 @@ description: "Defend the Darce Choke from Overhook Control with recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Overhook Control",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Overhook-Control"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Overhook-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Overhook-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Overhook-Control/Defender"
     }
   ]
 }

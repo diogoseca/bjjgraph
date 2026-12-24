@@ -27,8 +27,8 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Dead Orchard Control", "item": "https://bjjgraph.org/Submissions/Armbar-from-Dead-Orchard-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Dead Orchard Control", "item": "https://bjjgraph.org/Submissions/Armbar/from-Dead-Orchard-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
   "@type": "DefinedTerm",
   "name": "Armbar from Dead Orchard Control",
   "description": "The short armbar from Dead Orchard uses the high triangle around both opposing arms to isolate a wrist and extend one elbow with controlled, immediately releasable pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -1,7 +1,7 @@
 {
   "name": "Escape from Truck",
   "summary": "The Escape from Truck is a defensive sequence from truck bottom that systematically clears boot pressure, extracts the trapped leg, and uses a granby roll to recover guard or reverse to side control.",
-  "description": "Master the Escape from Truck position in BJJ. Complete guide covering boot clearing, leg extraction, granby roll mechanics, and scramble recovery techniques.",
+  "description": "The Escape from Truck protects your neck, pushes their boot foot off your hip, then pulls your trapped leg free so you can roll out with a Granby.",
   "tags": [
     "bjj",
     "transition",
@@ -61,7 +61,7 @@
     {
       "variant_name": "Forward Roll to Top",
       "description": "Rolling forward over your own head using the opponent's leg entanglement as a pivot point, ending up in a top position. This escape uses the opponent's leg control against them by rolling through rather than fighting out of the entanglement directly.",
-      "when_to_use": "When the opponent attacks the calf slicer and extends your trapped leg, creating the leverage needed for a forward roll escape that ends in deep half guard or top position"
+      "when_to_use": "When the opponent goes for the calf slicer and you have straightened the trapped leg, which gives the leverage for a forward roll that ends in deep half guard or top position. Never roll while your knee is folded over their shin"
     },
     {
       "variant_name": "Hip Escape to Half Guard",
@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Escape from Truck Attacker",
-    "description": "Learn to execute the Escape from Truck as the attacker. Step-by-step boot clearing, leg extraction, and granby roll mechanics for escaping truck bottom position in BJJ.",
+    "description": "The Escape from Truck opens with your chin tucked and a near hand on their grips. Peel their boot off your hip, draw the leg out and granby to recover.",
     "overview": "As the attacker executing the Escape from Truck, you are the bottom player trapped in the truck position working to systematically dismantle the top player's control and achieve a better position. Your primary challenge is addressing three simultaneous control layers while defending against imminent submission threats including the twister, calf slicer, and banana split. The escape requires calm, methodical execution rather than explosive panic movements.\n\nYour escape sequence follows a strict priority hierarchy: protect the neck first to prevent spinal submissions, then clear the boot pressure that generates torque, then extract the trapped leg from the entanglement, and finally execute the escape roll or scramble to achieve guard recovery or a top position. Rushing any step or skipping the hierarchy consistently results in submission or worsened position. The granby roll is your highest-percentage escape tool once the foundational control points have been addressed.",
     "key_principles": [
       "Neck protection takes absolute priority over all other escape actions to prevent twister and spinal injury",
@@ -184,7 +184,7 @@
       {
         "counter": "Opponent attacks calf slicer on your trapped leg when you begin extraction",
         "effectiveness": "Medium",
-        "your_response": "Sharply bend your knee to reduce compression on the joint while using the opponent's leg extension commitment to initiate a forward roll escape. Their weight shift for the calf slicer creates a window for rolling through.",
+        "your_response": "Straighten the trapped leg at once, chin tucked and far arm tight. Once the leg is straight, their weight shift for the calf slicer creates a window for the forward roll. If you cannot straighten it, do not roll: tap.",
         "targets_outcome": "Truck/Bottom"
       },
       {
@@ -302,12 +302,12 @@
       },
       {
         "question": "Truck bottom: they switch from twister to calf slicer mid-escape. How do you adjust?",
-        "answer": "When the opponent switches from twister to calf slicer, your trapped leg is being extended and compressed at the knee. Immediately bend your knee sharply to reduce joint pressure and buy time. Then use the opponent's changed weight distribution and commitment to the leg attack to initiate your forward roll escape. The transition between attacks creates a brief window where their positional control is less stable than during either settled attack.",
-        "answer_line": "Bend knee sharp, then roll free",
+        "answer": "When the opponent switches from twister to calf slicer, your trapped leg is being folded over their shin. Straighten it at once, steadily and not with a jerk. Keep your chin tucked and your far arm tight against the twister; if you cannot straighten it, tap. Once the leg is straight, use the opponent's changed weight distribution and commitment to the leg attack to initiate your forward roll escape. The transition between attacks creates a brief window where their positional control is less stable than during either settled attack.",
+        "answer_line": "Straighten the leg, guard your neck",
         "distractors": {
           "plausible": [
-            "Straighten leg to resist slicer",
-            "Tuck chin, defend the twister"
+            "Fold the knee tighter and wait",
+            "Tuck the chin, leave the leg bent"
           ],
           "trap": [
             "Kick leg free explosively"

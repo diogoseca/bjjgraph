@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Butterfly Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, hook leverage, finishing mechanics, and counters for this high-percentage bottom submission."
+description: "The Kimura from Butterfly Guard uses your hooks to unbalance them while you sit up. Catch the exposed wrist, lock the figure four and turn it behind their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Butterfly Guard",
-  "description": "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, hook leverage, finishing mechanics, and counters for this high-percentage bottom submission.",
+  "description": "The Kimura from Butterfly Guard uses your hooks to unbalance them while you sit up. Catch the exposed wrist, lock the figure four and turn it behind their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Butterfly Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Butterfly-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Butterfly Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Butterfly-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, h
   "@type": "DefinedTerm",
   "name": "Kimura from Butterfly Guard",
   "description": "The Kimura from Butterfly Guard is a bottom-position shoulder lock that uses butterfly hooks to off-balance the opponent while a figure-four grip rotates their trapped arm behind their back, forcing internal rotation past the shoulder's safe range.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

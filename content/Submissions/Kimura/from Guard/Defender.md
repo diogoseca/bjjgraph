@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura from Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Caught in a Kimura from Guard, posture up and pull your arm free early. If the grip is on, clasp your hands and stack, or roll over that shoulder."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kimura from Guard in BJJ. Recognition, escap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Guard Defender",
-  "description": "How to defend against Kimura from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Caught in a Kimura from Guard, posture up and pull your arm free early. If the grip is on, clasp your hands and stack, or roll over that shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Kimura from Guard in BJJ. Recognition, escap
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Guard/Defender"
     }
   ]
 }

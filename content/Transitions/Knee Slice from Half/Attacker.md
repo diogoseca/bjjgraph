@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Knee Slice from Half in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Knee Slice from Half goes through to Side Control. Crossface, underhook their far arm to flatten them, then cut the inside knee across with heavy hips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Knee Slice from Half in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Half Attacker",
-  "description": "How to execute Knee Slice from Half in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Knee Slice from Half goes through to Side Control. Crossface, underhook their far arm to flatten them, then cut the inside knee across with heavy hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Knee Slice from Half in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

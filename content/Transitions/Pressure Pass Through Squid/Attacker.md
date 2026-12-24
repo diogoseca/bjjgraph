@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure Pass Through Squid Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Pressure Pass Through Squid in BJJ. Attacking perspective with setup, execution steps, and counters for defeating squid guard configurations."
+description: "The Pressure Pass Through Squid lets the lapel stay on your arm for now. Drive your chest into theirs, keep your hips low and walk around to Side Control."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Pressure Pass Through Squid in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure Pass Through Squid Attacker",
-  "description": "How to execute Pressure Pass Through Squid in BJJ. Attacking perspective with setup, execution steps, and counters for defeating squid guard configurations.",
+  "description": "The Pressure Pass Through Squid lets the lapel stay on your arm for now. Drive your chest into theirs, keep your hips low and walk around to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Pressure Pass Through Squid in BJJ. Attacking persp
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

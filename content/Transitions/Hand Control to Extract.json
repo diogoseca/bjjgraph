@@ -1,7 +1,7 @@
 {
   "name": "Hand Control to Extract",
   "summary": "Hand Control to Extract is a gogoplata escape where the trapped top player first strips the opponent's grips on their own foot to break the closed-loop structure, then extracts the head laterally to recover guard.",
-  "description": "Master hand control extraction from gogoplata in BJJ. Systematic grip fighting and head extraction technique for escaping shin-across-throat control.",
+  "description": "Hand Control to Extract escapes the gogoplata from the top. Strip the hands holding their own foot behind your head, then shift your hips and pull free.",
   "tags": [
     "bjj",
     "transition",
@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Hand Control to Extract Attacker",
-    "description": "How to execute Hand Control to Extract in BJJ. Attacking perspective with setup, execution steps, and counters for escaping gogoplata.",
+    "description": "With Hand Control to Extract, you turn your chin toward the choking shin, peel their fingers off their own foot and take your head out toward the side.",
     "overview": "Hand Control to Extract is a systematic defensive technique employed when caught in gogoplata control. The bottom player's primary weapon in maintaining the gogoplata is their hands pulling their own foot behind your head, which locks the shin-across-throat configuration. By controlling and neutralizing these hands first, you remove the structural foundation that makes the gogoplata dangerous, allowing for systematic head extraction without tightening the choke.\n\nThe technique operates on the principle that the gogoplata is a self-contained submission system where the attacker uses their own hands to maintain foot position. Unlike defending a triangle or armbar where you fight the opponent's limbs directly, gogoplata defense requires you to address how the opponent controls their own body. Their hands pulling their foot deeper is more threatening than the shin itself, making hand control the primary defensive objective.\n\nStrategically, this escape works best when the gogoplata is not fully locked. The window for this technique opens when the opponent is still working to secure their foot behind your head or when their grip on their own foot is loose. Practitioners must develop sensitivity to recognize when hand fighting is viable versus when emergency escapes are necessary. The technique demands precise timing and methodical execution rather than explosive movement, making it particularly effective for technically proficient defenders who remain calm under submission pressure.",
     "key_principles": [
       "Address the opponent's hands controlling their foot before attempting head extraction",
@@ -405,7 +405,7 @@
   },
   "defender": {
     "name": "Hand Control to Extract Defender",
-    "description": "How to defend against Hand Control to Extract in BJJ. Maintain gogoplata control against grip fighting escape attempts with recognition cues and retention strategies.",
+    "description": "Hand Control to Extract attacks your gogoplata grip. Set your foot deeper behind their head, keep your hips high or switch to a triangle if they break it.",
     "overview": "As the gogoplata attacker (bottom player), defending against Hand Control to Extract means maintaining your submission control while your opponent systematically attacks your grip on your own foot. Your primary challenge is preventing the top player from breaking the closed-loop configuration that makes your gogoplata effective. The defender in this context is the person holding the gogoplata who must retain their finishing position against a technically sound escape attempt.\n\nThe key to defending this escape lies in understanding that your opponent's entire strategy revolves around stripping your hands from your foot. Every defensive response must prioritize maintaining that grip connection while simultaneously tightening the submission. When you feel the top player's hands engaging your wrists or forearms in a two-on-one configuration, this is your signal to either deepen the submission before they can strip your grip, transition to an alternative attack that punishes their hand commitment, or adjust your grip architecture to make stripping more difficult.\n\nSuccessful defense requires proactive grip management rather than reactive grip retention. Anticipating the hand fight and adjusting your foot depth, hip elevation, and grip positioning before the opponent establishes their two-on-one gives you the best chance of maintaining the gogoplata. If the grip is partially stripped, immediate transitions to triangle or omoplata capitalize on the opponent's compromised posture and hand positioning rather than fighting a losing battle to re-establish the original configuration.",
     "key_principles": [
       "Maintain constant hip elevation to keep shin pressure on the throat regardless of opponent's hand fighting activity",

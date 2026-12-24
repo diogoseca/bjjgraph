@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Pass from Quarter | BJJ Technique | BJJ Graph"
-description: "Master the Complete Pass from Quarter Guard in BJJ. Expert guide to leg extraction, crossface pressure, and finishing the pass to dominant side control."
+description: "A Complete Pass from Quarter keeps the crossface on while you free the trapped leg in a circle, drive that knee over their hips and settle chest down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Complete Pass from Quarter Guard in BJJ. Expert guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Pass from Quarter",
-  "description": "Master the Complete Pass from Quarter Guard in BJJ. Expert guide to leg extraction, crossface pressure, and finishing the pass to dominant side control.",
+  "description": "A Complete Pass from Quarter keeps the crossface on while you free the trapped leg in a circle, drive that knee over their hips and settle chest down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Complete Pass from Quarter Guard in BJJ. Expert guide t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Complete Pass from Quarter", "item": "https://bjjgraph.org/Transitions/Complete-Pass-from-Quarter" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Complete Pass from Quarter Guard in BJJ. Expert guide t
   "@type": "DefinedTerm",
   "name": "Complete Pass from Quarter",
   "description": "The Complete Pass from Quarter Guard is the final guard-passing action in which the top player extracts their trapped leg from a deteriorated quarter guard while maintaining continuous crossface pressure to establish dominant side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

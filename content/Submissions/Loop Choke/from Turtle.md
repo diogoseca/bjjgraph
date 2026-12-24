@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Turtle | BJJ Submission | BJJ Graph"
-description: "Master the loop choke from turtle in BJJ. Learn cross-collar grip mechanics, rolling finishes, and defensive counters for this high-percentage gi submission."
+description: "The Loop Choke from Turtle feeds a deep cross collar grip into their far lapel. Control their head, then roll forward to tighten the loop around the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the loop choke from turtle in BJJ. Learn cross-collar grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Turtle",
-  "description": "Master the loop choke from turtle in BJJ. Learn cross-collar grip mechanics, rolling finishes, and defensive counters for this high-percentage gi submission.",
+  "description": "The Loop Choke from Turtle feeds a deep cross collar grip into their far lapel. Control their head, then roll forward to tighten the loop around the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the loop choke from turtle in BJJ. Learn cross-collar grip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Turtle", "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Turtle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Turtle", "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Turtle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the loop choke from turtle in BJJ. Learn cross-collar grip 
   "@type": "DefinedTerm",
   "name": "Loop Choke from Turtle",
   "description": "The loop choke from turtle is a high-percentage gi blood choke where the attacker feeds a deep cross-collar grip into a turtled opponent's far lapel and rolls forward, cinching a self-tightening collar loop around both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

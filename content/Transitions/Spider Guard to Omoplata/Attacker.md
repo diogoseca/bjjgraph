@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard to Omoplata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Spider Guard to Omoplata in BJJ. Attacking perspective with grip mechanics, leg swing timing, and counter-to-counter sequences."
+description: "Spider Guard to Omoplata starts with both sleeves. Stretch one arm with foot pressure, swing that leg over the shoulder, sit up and pinch the arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Spider Guard to Omoplata in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard to Omoplata Attacker",
-  "description": "How to execute Spider Guard to Omoplata in BJJ. Attacking perspective with grip mechanics, leg swing timing, and counter-to-counter sequences.",
+  "description": "Spider Guard to Omoplata starts with both sleeves. Stretch one arm with foot pressure, swing that leg over the shoulder, sit up and pinch the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Spider Guard to Omoplata in BJJ. Attacking perspect
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

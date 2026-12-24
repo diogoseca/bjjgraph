@@ -4,7 +4,7 @@
 
 ---
 title: "Boot Scoot Escape from Saddle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Boot Scoot Escape from Saddle. Step-by-step heel protection, hip retreat mechanics, and leg extraction for escaping dangerous leg entanglements."
+description: "For the Boot Scoot Escape from Saddle, cup your heel and turn the knee in. Bridge, push off their hip with your free foot and scoot back again and again."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Boot Scoot Escape from Saddle. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boot Scoot Escape from Saddle Attacker",
-  "description": "Complete guide to executing the Boot Scoot Escape from Saddle. Step-by-step heel protection, hip retreat mechanics, and leg extraction for escaping dangerous leg entanglements.",
+  "description": "For the Boot Scoot Escape from Saddle, cup your heel and turn the knee in. Bridge, push off their hip with your free foot and scoot back again and again.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete guide to executing the Boot Scoot Escape from Saddle. Ste
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

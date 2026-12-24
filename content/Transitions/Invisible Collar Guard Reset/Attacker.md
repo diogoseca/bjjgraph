@@ -149,7 +149,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

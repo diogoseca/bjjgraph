@@ -1,7 +1,7 @@
 {
   "name": "Boot Defense from Toe Hold",
   "summary": "Boot Defense from Toe Hold is a leg-lock escape where the trapped player plantarflexes and internally rotates the foot into a rigid, boot-like structure that resists the toe hold's rotational torque, buying time to grip-fight and extract the leg.",
-  "description": "Master the Boot Defense from Toe Hold in BJJ. Complete guide covering ankle rigidity mechanics, grip escape sequences, and guard recovery from leg entanglement.",
+  "description": "Boot Defense from Toe Hold points your toes and turns the foot inward, making it rigid. That buys time to strip their grips and recover Open Guard.",
   "tags": [
     "bjj",
     "transition",
@@ -112,12 +112,12 @@
   ],
   "attacker": {
     "name": "Boot Defense from Toe Hold Attacker",
-    "description": "Learn the Boot Defense from Toe Hold attacker execution. Step-by-step ankle rigidity technique, grip breaking mechanics, and recovery sequences for BJJ leg lock defense.",
+    "description": "Boot Defense from Toe Hold buys only a short window. Stiffen your foot at once, take their wrist with both hands, split the figure four and pull your leg free.",
     "overview": "The Boot Defense from Toe Hold requires the defending practitioner to combine mechanical foot rigidity with systematic grip elimination to create an escape window from toe hold control. As the attacker executing this defense, your primary objective is establishing the rigid boot structure immediately upon recognizing toe hold grip establishment, then transitioning from passive defense to active grip fighting and controlled leg extraction. Success depends on the sequence of defense—boot first, grip break second, extraction third—rather than attempting any single element in isolation. The technique demands calm execution under direct submission threat, where panic responses like explosive pulling actively worsen the situation and increase injury risk to your own ankle.",
     "key_principles": [
       "Deploy the boot immediately upon recognizing toe hold grip establishment—every second of delay reduces defensive effectiveness as rotational pressure increases",
       "Internal foot rotation and plantarflexion work together to create maximum ankle rigidity against the rotational pressure vector",
-      "The boot is a temporary shield lasting three to five seconds, not a permanent defense—you must progress to grip fighting immediately",
+      "The boot is a short, temporary shield, not a permanent defense—you must progress to grip fighting immediately",
       "Two-on-one wrist control on the opponent's top grip hand is the highest-priority target for breaking the figure-four chain",
       "Extract the leg through circular motion rather than linear pulling, which creates additional stress on compromised ankle structures",
       "Maintain upper body posture throughout the defense to preserve leverage for grip fighting and hip movement capability",
@@ -339,12 +339,12 @@
       },
       {
         "question": "Your boot is holding but they keep the toe hold: how long before you tap?",
-        "answer": "The boot provides a limited defensive window of approximately three to five seconds of effective protection. If grip fighting is not progressing toward breaking the figure-four within this window and the opponent is maintaining or increasing pressure, tapping is the safe choice. Career longevity is more valuable than any single training round—ankle injuries from sustained toe hold pressure can be career-ending and require months of rehabilitation.",
-        "answer_line": "Tap by 3-5 seconds if stuck",
+        "answer": "The boot provides only a short defensive window. Use it to fight the grip. As soon as the rotational pressure builds and you cannot relieve it at once, tap. Career longevity is more valuable than any single training round—ankle injuries from sustained toe hold pressure can be career-ending and require months of rehabilitation.",
+        "answer_line": "As soon as the pressure builds",
         "distractors": {
           "plausible": [
             "Hold 10+ seconds before tapping",
-            "Tap immediately, no window at all"
+            "Once the ankle starts to hurt"
           ],
           "trap": [
             "Fight through any pain to escape"
@@ -394,7 +394,7 @@
         }
       }
     ],
-    "safety_considerations": "The boot defense has a limited effective window of three to five seconds. If the opponent breaks through the rigidity or the ankle experiences significant rotational stress despite the defense, tap immediately without hesitation. Ankle ligament injuries from toe holds can be severe and slow to heal, potentially requiring surgical intervention and months of rehabilitation. Never extend defense past the point where escape options are exhausted. In training, communicate openly with partners about pressure levels and maintain a tap-early culture for all rotational ankle submissions. Practice the boot initially at low resistance to develop proper mechanics before applying against realistic intensity. If you feel any sharp pain, popping, or sudden instability in the ankle, stop immediately regardless of the competitive situation.",
+    "safety_considerations": "The boot defense works only for a moment. If the opponent breaks through the rigidity or the rotational pressure builds despite the defense, tap immediately without hesitation. Ankle ligament injuries from toe holds can be severe and slow to heal, potentially requiring surgical intervention and months of rehabilitation. Never extend defense past the point where escape options are exhausted. In training, communicate openly with partners about pressure levels and maintain a tap-early culture for all rotational ankle submissions. Practice the boot initially at low resistance to develop proper mechanics before applying against realistic intensity. If you feel any sharp pain, popping, or sudden instability in the ankle, stop immediately regardless of the competitive situation.",
     "clips": []
   },
   "defender": {

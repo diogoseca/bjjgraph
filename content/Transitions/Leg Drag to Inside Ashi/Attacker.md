@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Inside Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag to Inside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Leg Drag to Inside Ashi turns a stalled pass into a leg attack. Sit back with their leg held, slide your inside leg between theirs and hug the trapped one."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag to Inside Ashi in BJJ. Attacking perspecti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Inside Ashi Attacker",
-  "description": "How to execute Leg Drag to Inside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Leg Drag to Inside Ashi turns a stalled pass into a leg attack. Sit back with their leg held, slide your inside leg between theirs and hug the trapped one.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Leg Drag to Inside Ashi in BJJ. Attacking perspecti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

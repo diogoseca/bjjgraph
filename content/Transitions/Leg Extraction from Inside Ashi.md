@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Inside Ashi | BJJ Technique | BJJ Graph"
-description: "Learn the leg extraction escape from Inside Ashi-Garami in BJJ. Step-by-step guide to freeing your trapped leg and recovering safe guard position."
+description: "Leg Extraction from Inside Ashi gets you out in order: turn your knee in to hide the heel, strip their grip, push off the inside leg, then the outside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the leg extraction escape from Inside Ashi-Garami in BJJ. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Inside Ashi",
-  "description": "Learn the leg extraction escape from Inside Ashi-Garami in BJJ. Step-by-step guide to freeing your trapped leg and recovering safe guard position.",
+  "description": "Leg Extraction from Inside Ashi gets you out in order: turn your knee in to hide the heel, strip their grip, push off the inside leg, then the outside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the leg extraction escape from Inside Ashi-Garami in BJJ. St
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction from Inside Ashi", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Inside-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the leg extraction escape from Inside Ashi-Garami in BJJ. St
   "@type": "DefinedTerm",
   "name": "Leg Extraction from Inside Ashi",
   "description": "Leg Extraction from Inside Ashi is the fundamental defensive escape that frees a trapped leg from Inside Ashi-Garami by first stripping the opponent's heel control, then clearing their inside and outside leg hooks to recover a safe Open Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

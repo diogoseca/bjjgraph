@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Ashi-Garami to Deep Half | BJJ Technique | BJJ Graph"
-description: "Learn Ushiro Ashi-Garami to Deep Half Guard transition in BJJ. Escape reversed leg entanglement to sweeping position. Success: Beginner 25%, Intermediate 45%, Advanced 65%."
+description: "From Ushiro Ashi-Garami to Deep Half Guard: send the turn down toward the opponent's hips, thread underneath, free the leg and set the hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Ushiro Ashi-Garami to Deep Half Guard transition in BJJ. Esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Ashi-Garami to Deep Half",
-  "description": "Learn Ushiro Ashi-Garami to Deep Half Guard transition in BJJ. Escape reversed leg entanglement to sweeping position. Success: Beginner 25%, Intermediate 45%, Advanced 65%.",
+  "description": "From Ushiro Ashi-Garami to Deep Half Guard: send the turn down toward the opponent\u0027s hips, thread underneath, free the leg and set the hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Ushiro Ashi-Garami to Deep Half Guard transition in BJJ. Esc
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ushiro Ashi-Garami to Deep Half", "item": "https://bjjgraph.org/Transitions/Ushiro-Ashi-Garami-to-Deep-Half" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Ushiro Ashi-Garami to Deep Half Guard transition in BJJ. Esc
   "@type": "DefinedTerm",
   "name": "Ushiro Ashi-Garami to Deep Half",
   "description": "Ushiro Ashi-Garami to Deep Half is a bottom escape that redirects the inversion of a reversed leg entanglement downward, threading beneath the opponent's hips to clear the trapped leg and consolidate a sweeping deep half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

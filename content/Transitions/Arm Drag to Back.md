@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag to Back | BJJ Technique | BJJ Graph"
-description: "Master the Arm Drag to Back technique in BJJ. Complete guide covering setup, execution, and back take from butterfly guard with expert-level detail."
+description: "From Butterfly Guard, the Arm Drag to Back holds their wrist and tricep. The pull takes away their post and lets you rotate round behind them for the hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Drag to Back technique in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag to Back",
-  "description": "Master the Arm Drag to Back technique in BJJ. Complete guide covering setup, execution, and back take from butterfly guard with expert-level detail.",
+  "description": "From Butterfly Guard, the Arm Drag to Back holds their wrist and tricep. The pull takes away their post and lets you rotate round behind them for the hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Arm Drag to Back technique in BJJ. Complete guide cover
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Drag to Back", "item": "https://bjjgraph.org/Transitions/Arm-Drag-to-Back" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Arm Drag to Back technique in BJJ. Complete guide cover
   "@type": "DefinedTerm",
   "name": "Arm Drag to Back",
   "description": "Arm Drag to Back is a butterfly guard back-take where the bottom player traps the opponent's arm, drags it across their centerline to kill the post, and circles behind to secure seat-belt back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

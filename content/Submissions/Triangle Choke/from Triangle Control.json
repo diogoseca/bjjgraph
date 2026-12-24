@@ -1,7 +1,7 @@
 {
   "name": "Triangle Choke from Triangle Control",
   "summary": "The triangle choke from triangle control is a blood choke finished by squeezing the legs around the opponent's neck and one trapped arm at a 30-45 degree angle, compressing both carotid arteries to force the tap.",
-  "description": "Master the triangle choke finish from triangle control. Learn precise angle adjustments, hip elevation, and squeeze mechanics to tap opponents consistently.",
+  "description": "The Triangle Choke from Triangle Control finishes a lock that is already closed. Tighten it, walk your shoulders to angle off and pull their arm across.",
   "tags": [
     "bjj",
     "submission",
@@ -145,7 +145,7 @@
   ],
   "attacker": {
     "name": "from Triangle Control Attacker",
-    "description": "Complete guide to finishing the triangle choke from triangle control. Step-by-step angle adjustments, hip mechanics, and squeeze optimization for consistent taps.",
+    "description": "The Triangle Choke from Triangle Control is finished from the bottom. Set your ankle behind your knee, hold their head with both hands and bridge your hips up.",
     "overview": "Finishing the triangle choke from triangle control requires mastering three simultaneous mechanical actions: angle optimization to maximize carotid compression, sustained hip elevation to create a downward pressure vector, and constant head control to prevent posture recovery. The position begins with the triangle already locked, so the technical challenge shifts from establishing the lock to optimizing the finishing geometry. The attacker must read the opponent's defensive reactions in real time—each escape attempt opens a different transition opportunity, making the triangle finish the hub of a complete submission chain. Success depends on patience and progressive tightening rather than explosive force, using the mechanical advantage of the legs against the neck to create an inescapable compression.",
     "key_principles": [
       "Cut the angle to 30-45 degrees off opponent's centerline before attempting to finish—the triangle cannot compress both carotid arteries from a parallel position",
@@ -156,7 +156,7 @@
       "Keep the choking leg's knee pointed toward the trapped shoulder to ensure the thigh and calf compress both carotid arteries symmetrically"
     ],
     "setup_requirements": [
-      "Triangle lock secured with ankles crossed behind opponent's neck and knees squeezing together around head and one shoulder",
+      "Triangle lock secured: one shin across the back of opponent's neck, its ankle behind your other knee, and knees squeezing together around head and one shoulder",
       "Opponent's posture broken with head pulled forward and down toward your chest, eliminating their ability to create vertical space",
       "One of opponent's arms trapped inside the triangle configuration alongside their neck while the other arm remains outside",
       "Body angled at least partially off centerline with ability to pivot further—starting from parallel position requires angle adjustment before finishing",
@@ -166,7 +166,7 @@
       {
         "step_number": 1,
         "action": "Verify and tighten the lock",
-        "description": "Confirm that your ankles are crossed high behind the opponent's neck with your choking leg's hamstring pressing firmly against one side of their neck. Squeeze your knees together to eliminate any slack in the triangle configuration. If the lock is loose, re-hook your ankle deeper behind the knee before proceeding.",
+        "description": "Confirm that your shin lies high across the back of the opponent's neck and its ankle is tucked behind your other knee, with your choking leg's hamstring pressing firmly against one side of their neck. Squeeze your knees together to eliminate any slack in the triangle configuration. If the lock is loose, re-hook your ankle deeper behind the knee before proceeding.",
         "timing": "1-2 seconds"
       },
       {
@@ -259,9 +259,9 @@
         "correction": "Grip the trapped wrist or sleeve and actively pull it diagonally across the opponent's neck toward your opposite hip before applying the final squeeze"
       },
       {
-        "error": "Crossing ankles too low on the opponent's back rather than high behind the neck",
+        "error": "Locking the legs too low on the opponent's back rather than high behind the neck",
         "consequence": "Creates a body squeeze rather than a neck choke, which is uncomfortable but not submission-threatening and allows the opponent to work their escape at leisure",
-        "correction": "Lock the triangle as high as possible with ankles crossing directly behind the base of the opponent's skull, pulling their head down to seat the lock in the correct position"
+        "correction": "Lock the triangle as high as possible with the shin directly behind the base of the opponent's skull, pulling their head down to seat the lock in the correct position"
       }
     ],
     "training_progressions": [
@@ -478,7 +478,7 @@
       "Maintain controlled breathing and composure—panic accelerates oxygen consumption and leads to poor technical decisions under pressure"
     ],
     "recognition_cues": [
-      "Feeling both of the opponent's legs wrap around your head and one shoulder with ankles crossing behind your neck, creating triangular compression",
+      "Feeling both of the opponent's legs wrap around your head and one shoulder with one shin across the back of your neck, creating triangular compression",
       "One arm trapped inside the leg configuration alongside your neck while your other arm remains free outside the triangle",
       "Opponent's hips beginning to angle off to one side with their knees squeezing together, indicating they are cutting the finishing angle",
       "Head being pulled downward and forward by grips on the back of your head or neck, compressing your neck into the choking zone",
@@ -563,13 +563,13 @@
       },
       {
         "question": "Triangle Choke: when should you tap instead of continuing to defend?",
-        "answer": "Tap immediately whenever you feel bilateral neck pressure that you cannot relieve through posture or positioning, when your vision begins to darken or narrow, when you feel lightheaded or disoriented, or when you recognize that the attacker has achieved full angle, arm control, and hip elevation with your posture completely broken. In training, tapping early preserves your safety and allows you to reset and practice the escape from an earlier defensive window. There is no tactical value in losing consciousness.",
+        "answer": "Tap immediately whenever you feel bilateral neck pressure that you cannot relieve through posture or positioning, or when you recognize that the attacker has achieved full angle, arm control, and hip elevation with your posture completely broken. Do not wait until your vision darkens or you feel lightheaded: then you are already late. In training, tapping early preserves your safety and allows you to reset and practice the escape from an earlier defensive window. There is no tactical value in losing consciousness.",
         "safety_critical": true,
         "answer_line": "As soon as pressure won't clear",
         "distractors": {
           "plausible": [
             "Only after three failed escapes",
-            "Once you feel any leg pressure"
+            "When you cannot breathe at all"
           ],
           "trap": [
             "Push through the greying vision"

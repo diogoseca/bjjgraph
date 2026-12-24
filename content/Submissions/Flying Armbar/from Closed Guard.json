@@ -1,6 +1,6 @@
 {
   "name": "Flying Armbar from Closed Guard",
-  "description": "Master the Flying Armbar technique in BJJ. High-risk aerial submission targeting elbow joint with dynamic entry. Complete guide with safety protocols and defense.",
+  "description": "The Flying Armbar from Closed Guard attacks a standing opponent. Control sleeve and wrist, swing your hips up and thread a leg over as you turn in the air.",
   "tags": [
     "bjj",
     "submission",
@@ -160,7 +160,7 @@
   ],
   "attacker": {
     "name": "Flying Armbar Attacker",
-    "description": "How to execute Flying Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "A Flying Armbar from Closed Guard is timed to their base. Secure the arm before you jump, land on your shoulders and lift your hips to finish it.",
     "overview": "The Flying Armbar is an explosive aerial submission that combines dynamic movement with precise timing to attack the elbow joint. This high-risk, high-reward technique involves jumping into armbar position from standing, typically when the opponent is standing in or attempting to pass your guard. The technique requires exceptional coordination, timing, and spatial awareness to execute safely and effectively.\n\nHistorically popularized in mixed martial arts and sport jiu-jitsu competition, the Flying Armbar represents a commitment to offensive action that can catch opponents off-guard. The submission works by using your entire body weight and momentum to break down the opponent's posture while simultaneously securing their arm in an extended position. The aerial entry creates tremendous leverage that makes it difficult for opponents to defend once the technique is properly initiated.\n\nWhile spectacular when successful, the Flying Armbar carries significant risks in both training and competition. Mistiming the entry can result in failed attempts that leave you vulnerable to passes or counterattacks. More critically, the dynamic nature of the technique presents injury risks to both practitioners when executed without proper control. This submission should only be attempted by advanced practitioners who have mastered fundamental armbar mechanics and developed the athletic ability required for safe execution.",
     "key_principles": [
       "Timing and opponent reaction: Success depends on reading opponent's base and timing your jump when they're extended or off-balance",
@@ -681,7 +681,7 @@
   },
   "defender": {
     "name": "Flying Armbar Defender",
-    "description": "How to defend against Flying Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "To stop a Flying Armbar from Closed Guard, pull your arm back when both their hands take it. If they jump, sprawl your hips or stack them mid turn.",
     "overview": "Defending the Flying Armbar requires a combination of pre-emptive awareness and reactive technical skill. Because the technique relies on explosive commitment from the attacker, the defender's best opportunities occur before the jump is initiated or during the brief transitional window as the attacker becomes airborne. Once the flying armbar is fully locked in with proper leg configuration on the ground, defensive options narrow significantly and the position becomes nearly identical to defending a standard armbar.\n\nThe critical defensive principle is denying the preconditions for the attack. The Flying Armbar requires an extended arm, compromised base, and sufficient space for the attacker's rotation. By maintaining retracted elbows, strong posture, and awareness of your opponent's grip patterns, you can eliminate most flying armbar opportunities before they develop. When facing guard players known for aerial attacks, your stance and arm positioning must account for the possibility of dynamic entries at all times.\n\nIf the attacker does initiate the jump, your response depends on timing. During the aerial phase, posture and base adjustments can prevent the attacker from establishing proper position. After landing, the defense shifts to standard armbar escapes with the added urgency created by the momentum and body weight the attacker has generated. Understanding both the pre-jump prevention and post-landing escape sequences is essential for complete defensive competency against this high-risk submission.",
     "key_principles": [
       "Prevention over reaction: Deny the conditions for the flying armbar by keeping elbows retracted and maintaining strong upright posture at all times when standing in opponent's guard",
@@ -731,7 +731,7 @@
     ],
     "escape_paths": [
       "Stack and drive forward: Once the attacker has landed, drive your weight forward onto their chest and shoulders while keeping your trapped arm bent. Walk your feet toward their head to increase stacking pressure. As they compress, extract your elbow by pulling it toward your own hip while maintaining forward pressure.",
-      "Hitchhiker escape: If the attacker has secured a strong armbar position, rotate your body by turning your thumb toward the ceiling and rolling over your trapped shoulder toward the attacker's legs. This rotation relieves the hyperextension pressure and allows you to extract your arm as you come to a kneeling position on the far side.",
+      "Hitchhiker escape: If the attacker has secured a strong armbar position, rotate your body by turning your thumb toward your own head and rolling over your trapped shoulder toward the attacker's legs. This rotation relieves the hyperextension pressure and allows you to extract your arm as you come to a kneeling position on the far side.",
       "Turn and stack to guard: Rotate your body 90 degrees toward the attacker while clasping your hands together. Drive your weight forward to stack them, then use the stacking pressure to free your elbow and drive it to the mat beside their hip. Once your arm clears their hip line, immediately pass to side control or re-establish guard top position."
     ],
     "favorable_outcomes": [

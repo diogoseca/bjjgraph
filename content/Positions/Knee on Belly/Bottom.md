@@ -4,7 +4,7 @@
 
 ---
 title: "Knee on Belly Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master escaping Knee on Belly Bottom in BJJ. Defensive position requiring immediate frame creation and hip escape mechanics. Complete guide covering pressure management and re-guard strategies."
+description: "Knee on Belly Bottom has you flat on your back under their knee. Frame with forearms and elbows, turn to your side, tuck your chin and hip away to re-guard."
 ---
 
 
@@ -78,7 +78,7 @@ description: "Master escaping Knee on Belly Bottom in BJJ. Defensive position re
       "name": "What happens if you lying completely flat without turning to side or creating frames?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maximum surface area exposed to pressure makes breathing extremely difficult and prevents any hip movement necessary for escape The correct approach is: Immediately turn slightly to side facing away from knee pressure while establishing forearm frames to reduce pressure and enable hip escape mechanics"
+        "text": "Maximum surface area exposed to pressure makes breathing extremely difficult and prevents any hip movement necessary for escape The correct approach is: Immediately turn slightly to your side, facing the opponent, while establishing forearm frames to reduce pressure and enable hip escape mechanics"
       }
     },
     {
@@ -115,7 +115,7 @@ description: "Master escaping Knee on Belly Bottom in BJJ. Defensive position re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee on Belly Bottom",
-  "description": "Master escaping Knee on Belly Bottom in BJJ. Defensive position requiring immediate frame creation and hip escape mechanics. Complete guide covering pressure management and re-guard strategies.",
+  "description": "Knee on Belly Bottom has you flat on your back under their knee. Frame with forearms and elbows, turn to your side, tuck your chin and hip away to re-guard.",
   "alternateName": ["Knee Mount", "Knee on Stomach", "Knee on Chest", "KOB", "Uki Gatame", "Joelho na Barriga"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master escaping Knee on Belly Bottom in BJJ. Defensive position re
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Knee on Belly Bottom",
-      "item": "https://bjjgraph.org/Positions/Knee-on-Belly-Bottom"
+      "item": "https://bjjgraph.org/Positions/Knee-on-Belly/Bottom"
     }
   ]
 }
@@ -346,7 +346,7 @@ Knee on Belly Bottom is a highly disadvantageous defensive position where the pr
 ### 2. Lying completely flat without turning to side or creating frames
 
 - ❌ **Consequence**: Maximum surface area exposed to pressure makes breathing extremely difficult and prevents any hip movement necessary for escape
-- ✅ **Correction**: Immediately turn slightly to side facing away from knee pressure while establishing forearm frames to reduce pressure and enable hip escape mechanics
+- ✅ **Correction**: Immediately turn slightly to your side, facing the opponent, while establishing forearm frames to reduce pressure and enable hip escape mechanics
 
 ### 3. Reaching up to grab opponent's gi or arms during escape attempts
 

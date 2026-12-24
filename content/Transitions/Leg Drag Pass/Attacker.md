@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Leg Drag Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Leg Drag Pass takes one leg over their centerline and pins it with your chest. Step in with your knee, then circle toward their back and add a crossface."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Leg Drag Pass in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Pass Attacker",
-  "description": "How to execute Leg Drag Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Leg Drag Pass takes one leg over their centerline and pins it with your chest. Step in with your knee, then circle toward their back and add a crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Leg Drag Pass in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

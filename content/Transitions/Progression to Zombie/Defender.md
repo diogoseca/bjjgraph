@@ -129,7 +129,7 @@ description: "Progression to Zombie (defender): Keep a useful forearm between th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

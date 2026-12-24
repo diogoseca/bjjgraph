@@ -1,6 +1,6 @@
 {
   "name": "Knee Cut from Feet on Hips",
-  "description": "Master the knee cut pass from feet on hips guard in BJJ. Setup, execution steps, defensive counters, and training progressions for intermediate to advanced.",
+  "description": "Knee Cut from Feet on Hips controls both knees, pushes the near foot off your hip, pins that leg and slides your knee across to Half Guard or Side Control.",
   "summary": "Knee Cut from Feet on Hips is an open-guard pass where the top player clears one foot off the hip, pins that leg, and slices the knee diagonally across the thigh to advance into half guard or side control.",
   "tags": [
     "guard-passing",
@@ -130,7 +130,7 @@
   ],
   "attacker": {
     "name": "Knee Cut from Feet on Hips Attacker",
-    "description": "Complete guide to executing the knee cut pass from feet on hips guard. Frame breaking sequences, cutting mechanics, weight transfer, and passing chain integration for guard passers.",
+    "description": "The Knee Cut from Feet on Hips starts with grips at both knees. Push the near foot off your hip, pin that leg and slice your knee across their thigh.",
     "overview": "As the attacker executing the knee cut from feet on hips, your objective is to systematically dismantle the bottom player's leg frames and drive your knee across their thigh line to achieve half guard or side control. This pass requires a disciplined three-phase approach: first establish dominant grips at the knees, then clear one foot off your hip while maintaining forward pressure, and finally commit to the knee cut with crossface control and hip drive. The technique punishes guard players who rely on static distance management by converting their pushing frames into passing lanes once one frame is broken. Success depends on reading the moment when the bottom player adjusts their frames and exploiting that window before defensive structure is re-established.",
     "key_principles": [
       "Control the knees through pants grips before attempting to clear any foot from your hip to prevent uncontrolled frame re-establishment",
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Knee Cut from Feet on Hips Defender",
-    "description": "Complete defensive guide against the knee cut pass from feet on hips guard. Recognition cues, timing windows, guard recovery options, and counter-attacks for the bottom player.",
+    "description": "Stopping the Knee Cut from Feet on Hips starts at your knees. Fight the grips, put a foot back on the hip or hook De La Riva as their leg comes in.",
     "overview": "As the defender against the knee cut from feet on hips, your primary objective is to recognize the pass attempt early and either re-establish your feet-on-hips frames or transition to a more controlling guard before the passer's knee crosses your thigh line. The knee cut from this position follows a predictable sequence—grip establishment at the knees, frame clearance on one side, and knee insertion through the gap—giving you multiple windows to intervene. Your defensive success depends on maintaining active hip mobility, fighting grips aggressively to prevent bilateral knee control, and having rehearsed guard transitions ready for the moment your primary frame is broken. The worst outcome is allowing the passer to establish both the cutting knee and crossface control simultaneously, which collapses your defensive structure and leads to half guard or side control bottom.",
     "key_principles": [
       "Fight grips immediately when the top player reaches for your knees—preventing bilateral pants grips eliminates the foundation for the entire knee cut sequence",

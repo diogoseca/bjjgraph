@@ -178,19 +178,36 @@ test("1. the dates test: a schedule row answered before 15 Oct 2026, or a grade 
   for (const bad of [null, 7, { srs: 3 }, { srs: { X: [1] } }, { srs: { X: { q: "x" } } }]) assert.equal(ngCarryDecks(bad).size, 0);
 });
 
+// THE PAIRS THAT LAND NOWHERE, each by its deck, its old key and the key it aims at; every other pair must land.
+// v1.425.0: Straighten Leg Kneebar Defense taught the caught player to straighten the leg, and that finishes the kneebar. Three of its
+// questions asked how, so they left with the lesson, and the cards in their places ask something else: a good record on the old ones says
+// nothing about the new. The emitter drops such a pair by itself ("target not live"). The list is exact both ways: a fourth loss is red,
+// and so is one of these that lands again. Mutants of the emitted files, each red in test 2: one more pair taken out of a file ("a pair
+// lost that is not named"), and one of these three put back into its file ("a named pair that lands").
+// Do not run scripts/build_card_carry.py to be rid of them: by its second hop (the same place in a deck of the same size) the third
+// one's old record would go to the card that stands there now.
+const LEFT = [
+  "Straighten Leg Kneebar Defense|Attacker d4ee0c2f 6919f560",   // the leg-straightening stalls: what keeps you alive?
+  "Straighten Leg Kneebar Defense|Attacker fe7be489 218d5329",   // which way to drive the extension?
+  "Straighten Leg Kneebar Defense|Defender 37314b45 6abd802a",   // the leg is partly straightened and coming out: what now?
+];
+
 test("2. a carry file is read only if it is the one asked for; the real files hold every pair the source keeps", () => {
   assert.ok(CC && /^[0-9a-f]{8}$/.test(CC.id) && CC.n >= 2, "premise: curriculum.json carries the carry's id and file count");
-  let pairs = 0;
+  let pairs = 0; const landed = new Set();
   for (let i = 0; i < CC.n; i++) {
     const body = JSON.parse(readFileSync(FILE(i), "utf8"));
     const m = ngCarryRead(body, { id: CC.id, n: CC.n, i });
     assert.ok(m, `file ${i} reads`);
-    for (const v of m.values()) pairs += v.length;
+    for (const [d, v] of m) { pairs += v.length; for (const [o, k] of v) landed.add(d + o + k); }
     assert.equal(ngCarryRead(body, { id: "00000000", n: CC.n, i }), null, "another build's id");
     assert.equal(ngCarryRead(body, { id: CC.id, n: CC.n, i: (i + 1) % CC.n }), null, "another file");
     assert.equal(ngCarryRead({ ...body, n: CC.n + 1 }, { id: CC.id, n: CC.n, i }), null, "another count");
   }
-  assert.equal(pairs, SOURCE.counts.pairs, "every pair of neural/card-carry.json lands on this tree's decks");
+  const lost = Object.keys(SOURCE.decks).flatMap((d) => pairsOf(d).filter(([o, k]) => !landed.has(H(d) + o + k)).map((p) => [d, ...p].join(" ")));
+  assert.deepEqual(lost.filter((p) => !LEFT.includes(p)), [], "a pair lost that is not named: every other pair of neural/card-carry.json lands on this tree's decks");
+  assert.deepEqual(LEFT.filter((p) => !lost.includes(p)), [], "a named pair that lands: take it off the list");
+  assert.equal(pairs, SOURCE.counts.pairs - LEFT.length);
   const one = { v: 1, id: CC.id, n: 2, i: 0, d: { "00000000": "0000000a0000000b" } };
   assert.ok(ngCarryRead(one, { id: CC.id, n: 2, i: 0 }));
   assert.equal(ngCarryRead({ ...one, d: { "00000001": "0000000a0000000b" } }, { id: CC.id, n: 2, i: 0 }), null, "a deck in the wrong file");

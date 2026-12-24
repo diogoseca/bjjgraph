@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Control Maintenance Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against Darce Control maintenance in BJJ. Systematic escape strategies, recognition cues, and defensive principles to survive and escape the arm-in choke position."
+description: "As Darce Control Maintenance settles on you, work your trapped arm out first. Turn toward the choke, not away from it, while they try to hold the position."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend against Darce Control maintenance in BJJ. Systemat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Control Maintenance Defender",
-  "description": "Learn to defend against Darce Control maintenance in BJJ. Systematic escape strategies, recognition cues, and defensive principles to survive and escape the arm-in choke position.",
+  "description": "As Darce Control Maintenance settles on you, work your trapped arm out first. Turn toward the choke, not away from it, while they try to hold the position.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to defend against Darce Control maintenance in BJJ. Systemat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

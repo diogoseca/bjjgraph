@@ -149,19 +149,19 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Buggy Choke from Buggy Choke",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Buggy-Choke"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Buggy-Choke"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Buggy-Choke/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Buggy-Choke/Attacker"
     }
   ]
 }

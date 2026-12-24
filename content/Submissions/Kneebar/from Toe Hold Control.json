@@ -1,6 +1,6 @@
 {
   "name": "Kneebar from Toe Hold Control",
-  "description": "Master the kneebar from toe hold control in BJJ. Complete guide to reading defensive reactions, transitioning attacks, and finishing the knee hyperextension.",
+  "description": "The Kneebar from Toe Hold Control follows their defense of the toe hold. Clamp the thigh, let go of the foot, set your hips tight to the knee and bridge.",
   "summary": "The kneebar from toe hold control is a chain submission that exploits an opponent's toe hold defense — straightening or rotating the trapped leg — by repositioning the hips against the back of the knee to force a hyperextension finish.",
   "tags": [
     "bjj",
@@ -131,7 +131,7 @@
   ],
   "attacker": {
     "name": "from Toe Hold Control Attacker",
-    "description": "Learn to attack the kneebar from toe hold control. Step-by-step guide covering grip transitions, hip placement, and progressive finishing mechanics for knee hyperextension.",
+    "description": "The Kneebar from Toe Hold Control opens when they straighten or turn the trapped leg to defend. Hold their thigh with your knees before you drop the foot.",
     "overview": "Executing the kneebar from toe hold control requires reading your opponent's defensive reactions and smoothly transitioning from ankle rotation to knee hyperextension. The key tactical advantage is that your opponent is already managing the toe hold threat, meaning their defensive bandwidth is consumed. When they straighten their leg, rotate their knee, or push away to relieve ankle pressure, you exploit these movements by repositioning your hips against the back of their knee and converting to the kneebar finish. The grip transition from toe hold configuration to kneebar control represents the critical moment — maintaining continuous pressure throughout this switch prevents escape and allows progressive finishing pressure.",
     "key_principles": [
       "Read opponent's toe hold defense to identify the optimal moment for transitioning to kneebar — straightened legs and inward knee rotation are primary triggers",
@@ -451,7 +451,7 @@
   },
   "defender": {
     "name": "from Toe Hold Control Defender",
-    "description": "Learn to defend the kneebar from toe hold control. Recognition cues, defensive timing, knee curl mechanics, and escape pathways to recover guard position safely.",
+    "description": "Defending the Kneebar from Toe Hold Control starts as they release the foot. Bend your knee hard, pull your heel in and strip their hands from your shin.",
     "overview": "Defending the kneebar from toe hold control demands recognition of the transition moment when your opponent shifts from ankle attack to knee hyperextension. The critical defensive window occurs during the grip change — when the attacker releases their toe hold figure-four to reposition for the kneebar. Your primary defensive tools are immediate knee curling to prevent full hyperextension, aggressive grip fighting on your opponent's hands during the transition, and using your free leg to create frames that disrupt their hip placement. Understanding that this attack chains from the toe hold defense means you must balance ankle protection with knee protection simultaneously, avoiding overcommitting to either defense in a way that exposes the other target.",
     "key_principles": [
       "Recognize the grip transition moment as your primary escape window — the instant the attacker releases the toe hold figure-four is when their control is weakest",

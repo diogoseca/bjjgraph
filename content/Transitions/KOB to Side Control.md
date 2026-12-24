@@ -4,7 +4,7 @@
 
 ---
 title: "KOB to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the KOB to Side Control transition in BJJ. Learn to consolidate from knee on belly into stable side control while denying guard recovery attempts."
+description: "KOB to Side Control gives up the mobile knee pin for a steadier hold. Block the far hip, slide your knee to the mat and lower your chest with a crossface."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the KOB to Side Control transition in BJJ. Learn to consoli
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "KOB to Side Control",
-  "description": "Master the KOB to Side Control transition in BJJ. Learn to consolidate from knee on belly into stable side control while denying guard recovery attempts.",
+  "description": "KOB to Side Control gives up the mobile knee pin for a steadier hold. Block the far hip, slide your knee to the mat and lower your chest with a crossface.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the KOB to Side Control transition in BJJ. Learn to consoli
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "KOB to Side Control", "item": "https://bjjgraph.org/Transitions/KOB-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the KOB to Side Control transition in BJJ. Learn to consoli
   "@type": "DefinedTerm",
   "name": "KOB to Side Control",
   "description": "KOB to Side Control is a top-game consolidation transition where the player deliberately drops from the mobile knee-on-belly pin into stable chest-to-chest side control, trading dynamic pressure for a sustainable platform while denying guard recovery during the knee drop.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Cross Ashi-Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the heel hook from Cross Ashi-Garami. Step-by-step execution, grip mechanics, counter responses, and training progressions for leg locks."
+description: "With the Heel Hook from Cross Ashi-Garami, first check your inside hook behind their hip. Keep their toes pinned as you turn your hips away to finish."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the heel hook from Cross Ashi-Garami. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Cross Ashi-Garami Attacker",
-  "description": "Learn to attack with the heel hook from Cross Ashi-Garami. Step-by-step execution, grip mechanics, counter responses, and training progressions for leg locks.",
+  "description": "With the Heel Hook from Cross Ashi-Garami, first check your inside hook behind their hip. Keep their toes pinned as you turn your hips away to finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the heel hook from Cross Ashi-Garami. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Cross Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Cross-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Cross-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Cross-Ashi-Garami/Attacker"
     }
   ]
 }

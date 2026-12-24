@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Russian Cowboy Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the calf slicer from Russian Cowboy. Step-by-step execution guide covering setup, grip mechanics, and finishing details for BJJ."
+description: "For the Calf Slicer from Russian Cowboy, your hook leg is already partly placed. Stay chest to back, make the shin a wedge and pull the foot to you."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to attack with the calf slicer from Russian Cowboy. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Russian Cowboy Attacker",
-  "description": "Learn to attack with the calf slicer from Russian Cowboy. Step-by-step execution guide covering setup, grip mechanics, and finishing details for BJJ.",
+  "description": "For the Calf Slicer from Russian Cowboy, your hook leg is already partly placed. Stay chest to back, make the shin a wedge and pull the foot to you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to attack with the calf slicer from Russian Cowboy. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Russian-Cowboy/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Russian-Cowboy/Attacker"
     }
   ]
 }

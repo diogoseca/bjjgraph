@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide from Leg Drag Control to full Mount with execution details and defense strategies."
+description: "Leg Drag to Mount is for when they stay flat. You secure the upper body, drive your hips in, let go of the crossed leg and swing your far leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Mount",
-  "description": "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide from Leg Drag Control to full Mount with execution details and defense strategies.",
+  "description": "Leg Drag to Mount is for when they stay flat. You secure the upper body, drive your hips in, let go of the crossed leg and swing your far leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to Mount", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Leg Drag to Mount transition in BJJ. Step-by-step guide
   "@type": "DefinedTerm",
   "name": "Leg Drag to Mount",
   "description": "Leg Drag to Mount is a guard-passing transition where the top player, having established leg drag control, releases the trapped leg and steps over a flattened opponent to secure the dominant mount position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

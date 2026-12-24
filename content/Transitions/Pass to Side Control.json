@@ -1,7 +1,7 @@
 {
   "name": "Pass to Side Control",
   "summary": "Pass to Side Control is a transition from the top of 50-50 Guard in which you strip ankle control, sequentially extract both legs from the symmetrical entanglement, and settle into a perpendicular side-control pin worth 3 points.",
-  "description": "Master Pass to Side Control from 50-50 Guard in BJJ. Extract legs and establish dominant side pin. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Pass to Side Control starts in 50-50 Guard. Strip the grip on your ankle, drive the chest forward and pin their hips while your legs come free.",
   "tags": [
     "bjj",
     "transition",
@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Pass to Side Control Attacker",
-    "description": "How to execute Pass to Side Control in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "To Pass to Side Control from 50-50 Guard, you strip their hold on your ankle, pull the inside leg out, plant that knee and then circle the other leg free.",
     "overview": "Passing to Side Control from 50-50 Guard represents a strategic decision to abandon leg lock exchanges in favor of establishing a dominant pinning position. This transition is particularly valuable when your opponent has effectively hidden their heel, when you lack the control needed for leg attacks, or when competing under rulesets that restrict heel hooks. The pass requires systematic leg extraction while maintaining pressure to prevent your opponent from following or re-establishing the entanglement.\n\nThe fundamental challenge of this pass is extracting your legs from the symmetrical entanglement without creating space that allows your opponent to recover guard or sweep. Success depends on controlling the hip line throughout the transition and using your weight to pin their lower body while your legs disengage. The pass typically flows through a brief knee-on-belly or headquarters position before settling into side control.\n\nThis transition exemplifies the principle that positional dominance sometimes outweighs submission hunting. Against defensive opponents who excel at heel protection, repeatedly attacking leg locks may waste energy with diminishing returns. Recognizing when to abandon the entanglement and advance position separates intermediate practitioners from advanced ones. The 3 points earned for the pass often proves more valuable than continued position-neutral leg lock exchanges.",
     "key_principles": [
       "Control opponent's hip line throughout the extraction to prevent guard recovery or sweep attempts during transition",
@@ -385,7 +385,7 @@
   },
   "defender": {
     "name": "Pass to Side Control Defender",
-    "description": "How to defend against Pass to Side Control in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against the Pass to Side Control from 50-50 Guard, hold their ankle with both hands. Hook the leg again as it slips out, and attack the heel if it shows.",
     "overview": "Defending against the Pass to Side Control from 50-50 Guard requires vigilance during the critical moments when your opponent transitions from leg entanglement to positional passing. As the bottom player in 50-50, your defensive strategy centers on maintaining leg connectivity and preventing your opponent from extracting their legs cleanly. The pass attempt creates a window where your opponent temporarily abandons submission threats to pursue positional advancement, and this shift in their focus can be exploited for counter-attacks or position reversal.\n\nYour defensive priorities are layered: first, maintain grip control on their ankle to prevent extraction; second, use active hooking with your legs to re-capture any leg that begins to clear; third, create angles through hip movement that prevent them from settling their weight; and finally, threaten counter leg attacks whenever they expose their heel during the passing sequence. The key defensive insight is that their commitment to the pass creates vulnerabilities in their own leg lock defense.\n\nThe most dangerous moment is when their inside leg clears and they plant their knee on your hip. If you allow both legs to extract and crossface to establish, recovery becomes extremely difficult. Your defensive window is narrow - act during the grip fighting phase and initial extraction, not after they have already cleared. Timing your defensive responses to the early stages of their pass attempt dramatically increases your retention rate.",
     "key_principles": [
       "Maintain persistent grip control on opponent's ankle or foot throughout the exchange to prevent clean leg extraction and force them to fight for every inch",

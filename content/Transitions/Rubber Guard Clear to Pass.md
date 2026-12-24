@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard Clear to Pass | BJJ Technique | BJJ Graph"
-description: "Master clearing Rubber Guard from top position and passing to Side Control. Step-by-step posture recovery and arm extraction. Success: Beginner 30%, Advanced 65%."
+description: "Rubber Guard Clear to Pass deals with the leg before the arm, so no submission opens. Then posture up, open the guard and pass to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master clearing Rubber Guard from top position and passing to Side
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard Clear to Pass",
-  "description": "Master clearing Rubber Guard from top position and passing to Side Control. Step-by-step posture recovery and arm extraction. Success: Beginner 30%, Advanced 65%.",
+  "description": "Rubber Guard Clear to Pass deals with the leg before the arm, so no submission opens. Then posture up, open the guard and pass to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master clearing Rubber Guard from top position and passing to Side
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rubber Guard Clear to Pass", "item": "https://bjjgraph.org/Transitions/Rubber-Guard-Clear-to-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master clearing Rubber Guard from top position and passing to Side
   "@type": "DefinedTerm",
   "name": "Rubber Guard Clear to Pass",
   "description": "Rubber Guard Clear to Pass is the top player's systematic escape from an opponent's Rubber Guard that clears leg control first to safely extract the trapped arm, recover posture, and pass to Side Control without feeding triangles or omoplatas.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

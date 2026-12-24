@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the Inside Heel Hook from Honey Hole in BJJ. Complete guide covering grip mechanics, rotational finishing, defense protocols, and training safety."
+description: "The Inside Heel Hook from Honey Hole presses your outside leg down across their hip to hold the knee line, then cups the heel and rotates it to twist the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Heel Hook from Honey Hole in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Honey Hole",
-  "description": "Master the Inside Heel Hook from Honey Hole in BJJ. Complete guide covering grip mechanics, rotational finishing, defense protocols, and training safety.",
+  "description": "The Inside Heel Hook from Honey Hole presses your outside leg down across their hip to hold the knee line, then cups the heel and rotates it to twist the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Inside Heel Hook from Honey Hole in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Inside Heel Hook from Honey Hole", "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Inside Heel Hook from Honey Hole", "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Honey-Hole" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Inside Heel Hook from Honey Hole in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Inside Heel Hook from Honey Hole",
   "description": "The Inside Heel Hook from Honey Hole is a rotational knee submission applied from the inside sankaku leg entanglement, twisting the trapped heel to load the ACL, MCL, and meniscus — the highest-percentage finish in modern no-gi leg locking.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

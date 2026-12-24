@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Cut from Headquarters Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Knee Cut from Headquarters in BJJ. Recognition cues, defensive frames, counter-sweeps, and guard recovery techniques."
+description: "Stop the Knee Cut from Headquarters before the knee crosses your thigh. Lay a shin across their hips, sit up with an underhook or shrimp away."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending the Knee Cut from Headquarters in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Cut from Headquarters Defender",
-  "description": "Complete guide to defending the Knee Cut from Headquarters in BJJ. Recognition cues, defensive frames, counter-sweeps, and guard recovery techniques.",
+  "description": "Stop the Knee Cut from Headquarters before the knee crosses your thigh. Lay a shin across their hips, sit up with an underhook or shrimp away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete guide to defending the Knee Cut from Headquarters in BJJ.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

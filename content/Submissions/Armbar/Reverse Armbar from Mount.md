@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Armbar from Mount | BJJ Submission | BJJ Graph"
-description: "Master the Reverse Armbar in BJJ. Complete guide with safety protocols, setup, execution, and variations. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Reverse Armbar from Mount starts as a standard armbar. Pin the arm to your chest, turn your hips to face the feet, take leg control again and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse Armbar in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Armbar from Mount",
-  "description": "Master the Reverse Armbar in BJJ. Complete guide with safety protocols, setup, execution, and variations. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Reverse Armbar from Mount starts as a standard armbar. Pin the arm to your chest, turn your hips to face the feet, take leg control again and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Reverse Armbar in BJJ. Complete guide with safety proto
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Reverse Armbar from Mount", "item": "https://bjjgraph.org/Submissions/Reverse-Armbar-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Reverse Armbar from Mount", "item": "https://bjjgraph.org/Submissions/Armbar/Reverse-Armbar-from-Mount" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Reverse Armbar in BJJ. Complete guide with safety proto
   "@type": "DefinedTerm",
   "name": "Reverse Armbar from Mount",
   "description": "The Reverse Armbar from Mount is an elbow lock attacked by rotating 180 degrees to face your opponent's feet, hyperextending their isolated arm in the opposite plane to defeat defenses trained against the conventional mount armbar.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

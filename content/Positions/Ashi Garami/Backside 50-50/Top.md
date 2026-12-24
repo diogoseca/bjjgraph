@@ -4,7 +4,7 @@
 
 ---
 title: "Backside 50-50 Top | BJJ Position Guide | BJJ Graph"
-description: "Master Backside 50-50 Top in BJJ. Complete guide covering dominant leg entanglement control, back attacks, and leg locks with superior positional leverage."
+description: "Backside 50-50 Top puts you on a hip behind their trapped leg as they turn away. Guide that knee forward and toward the mat, then catch the exposed heel."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Backside 50-50 Top in BJJ. Complete guide covering dominant
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backside 50-50 Top",
-  "description": "Master Backside 50-50 Top in BJJ. Complete guide covering dominant leg entanglement control, back attacks, and leg locks with superior positional leverage.",
+  "description": "Backside 50-50 Top puts you on a hip behind their trapped leg as they turn away. Guide that knee forward and toward the mat, then catch the exposed heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Backside 50-50 Top in BJJ. Complete guide covering dominant
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Backside 50-50 Top",
-      "item": "https://bjjgraph.org/Positions/Backside-50-50-Top"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Backside-50-50/Top"
     }
   ]
 }

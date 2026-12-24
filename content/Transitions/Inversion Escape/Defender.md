@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Inversion Escape from Honey Hole in BJJ. Recognition cues, counter-strategies, and submission opportunities when opponent attempts to invert out of your leg entanglement."
+description: "Against the Inversion Escape, you take the heel hook grip early, drive your hips forward to deny them space and follow the roll or switch to a kneebar."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Inversion Escape from Honey Hole in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape Defender",
-  "description": "How to defend against the Inversion Escape from Honey Hole in BJJ. Recognition cues, counter-strategies, and submission opportunities when opponent attempts to invert out of your leg entanglement.",
+  "description": "Against the Inversion Escape, you take the heel hook grip early, drive your hips forward to deny them space and follow the roll or switch to a kneebar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Inversion Escape from Honey Hole in BJJ.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,6 +1,6 @@
 {
   "name": "Half Guard to Quarter Guard",
-  "description": "Master the Transition to Quarter Guard from Half Guard Top. Learn systematic leg extraction, pressure application, and passing progression to advance position.",
+  "description": "Half Guard to Quarter Guard inches your trapped leg past their hips. Crossface, push down the knee shield and use the trapped knee as a wedge against them.",
   "summary": "Half Guard to Quarter Guard is a top-side passing transition where the half guard passer incrementally extracts their trapped leg past the bottom player's hip line, reducing the leg entanglement to roughly a quarter and setting up pass completion.",
   "tags": [
     "bjj",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Half Guard to Quarter Guard Attacker",
-    "description": "Complete guide to executing the Transition to Quarter Guard from Half Guard Top. Learn systematic leg extraction, crossface pressure, and weight distribution for advancing past half guard.",
+    "description": "Half Guard to Quarter Guard is your slow pass from on top. Shut down their underhook, advance your hips a little at a time and take your knee past their hips.",
     "overview": "As the attacker executing the Transition to Quarter Guard, your objective is to methodically advance your trapped leg past the bottom player's hip line while maintaining dominant upper body control. This is not an explosive technique but a systematic degradation of your opponent's guard retention through precise pressure application, frame elimination, and incremental hip advancement. The transition begins with establishing upper body dominance through crossface and underhook control, proceeds through isolating and weakening the bottom player's leg entanglement, and concludes with driving your knee past their hip centerline to establish quarter guard. Success requires patience, pressure sensitivity, and the ability to read when defensive structures have been sufficiently compromised to advance.",
     "key_principles": [
       "Establish crossface control before attempting any leg extraction to prevent bottom player from turning into you or recovering frames",
@@ -383,7 +383,7 @@
   },
   "defender": {
     "name": "Half Guard to Quarter Guard Defender",
-    "description": "Complete defensive guide against the Transition to Quarter Guard. Learn recognition cues, guard retention techniques, sweep counters, and recovery options from compromised half guard.",
+    "description": "Stopping Half Guard to Quarter Guard from the bottom: fight for the underhook, stay on your side and hip escape as soon as their hips start to advance.",
     "overview": "Defending against the Transition to Quarter Guard requires recognizing the early warning signs of positional deterioration and responding with immediate, decisive action before the top player advances past the point of no return. As the bottom player in half guard, you must identify when the top player begins systematically extracting their trapped leg and respond by either reinforcing your guard retention, initiating offensive actions that force them to abandon the passing attempt, or transitioning to alternative guard positions that offer better defensive or offensive prospects. The critical window for effective defense is narrow—once the top player's knee passes your hip centerline, your guard retention capacity drops dramatically and recovery becomes exponentially more difficult. Proactive defense that disrupts the transition before it begins is vastly superior to reactive defense that tries to recover after the position is compromised.",
     "key_principles": [
       "Fight to maintain the underhook as your primary defensive and offensive anchor—without it, you have no leverage to prevent the transition or initiate sweeps",

@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Quarter Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Transition to Quarter Guard. Learn recognition cues, guard retention techniques, sweep counters, and recovery options from compromised half guard."
+description: "Stopping Half Guard to Quarter Guard from the bottom: fight for the underhook, stay on your side and hip escape as soon as their hips start to advance."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the Transition to Quarter Guard. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Quarter Guard Defender",
-  "description": "Complete defensive guide against the Transition to Quarter Guard. Learn recognition cues, guard retention techniques, sweep counters, and recovery options from compromised half guard.",
+  "description": "Stopping Half Guard to Quarter Guard from the bottom: fight for the underhook, stay on your side and hip escape as soon as their hips start to advance.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defensive guide against the Transition to Quarter Guard. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

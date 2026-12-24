@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Single Leg X | BJJ Technique | BJJ Graph"
-description: "Master the Backstep from Single Leg X-Guard pass in BJJ. Step-by-step guide covering rotational hip mechanics, timing, and systematic guard clearing techniques."
+description: "The Backstep from Single Leg X strips their grips and hip hook, then turns you away from their sweep. The leg spirals free and you drop into a crossface."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Backstep from Single Leg X-Guard pass in BJJ. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Single Leg X",
-  "description": "Master the Backstep from Single Leg X-Guard pass in BJJ. Step-by-step guide covering rotational hip mechanics, timing, and systematic guard clearing techniques.",
+  "description": "The Backstep from Single Leg X strips their grips and hip hook, then turns you away from their sweep. The leg spirals free and you drop into a crossface.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Backstep from Single Leg X-Guard pass in BJJ. Step-by-s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from Single Leg X", "item": "https://bjjgraph.org/Transitions/Backstep-from-Single-Leg-X" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Backstep from Single Leg X-Guard pass in BJJ. Step-by-s
   "@type": "DefinedTerm",
   "name": "Backstep from Single Leg X",
   "description": "The Backstep from Single Leg X-Guard is a rotational guard pass where the top player pivots their hips away from the bottom player's sweeping axis, spiraling the trapped leg free of the SLX hooks to land in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

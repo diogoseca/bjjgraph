@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Kneebar Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the toe hold from kneebar control. Step-by-step grip transitions, execution sequence, and finishing mechanics for BJJ leg lock practitioners."
+description: "The Toe Hold from Kneebar Control only works if the kneebar is a real threat. Keep your hips connected, let go of that grip and catch the foot quickly."
 ---
 
 
@@ -117,7 +117,7 @@ description: "Learn to attack with the toe hold from kneebar control. Step-by-st
       "name": "Why must rotational pressure be applied gradually rather than quickly when finishing the toe hold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Toe holds attack small ligaments and joints that can fail suddenly and catastrophically with minimal warning. Unlike chokes where the opponent gradually loses consciousness, ankle ligaments can tear instantly under sudden rotational load. The 5-7 second minimum application window gives the defender adequate time to recognize the submission threat and tap before structural damage occurs. Snapping the toe hold risks severe, potentially career-ending ankle injury."
+        "text": "Toe holds attack small ligaments and joints that can fail suddenly and catastrophically with minimal warning. Ankle ligaments can tear instantly under sudden rotational load. The 5-7 second minimum application window gives the defender adequate time to recognize the submission threat and tap before structural damage occurs. Snapping the toe hold risks severe, potentially career-ending ankle injury."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to attack with the toe hold from kneebar control. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Kneebar Control Attacker",
-  "description": "Learn to attack with the toe hold from kneebar control. Step-by-step grip transitions, execution sequence, and finishing mechanics for BJJ leg lock practitioners.",
+  "description": "The Toe Hold from Kneebar Control only works if the kneebar is a real threat. Keep your hips connected, let go of that grip and catch the foot quickly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the toe hold from kneebar control. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Kneebar Control",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Kneebar-Control"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Kneebar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Kneebar-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Kneebar-Control/Attacker"
     }
   ]
 }

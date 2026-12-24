@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Half Guard Bottom with comprehensive sweeps, submissions, and back takes. Advanced practitioners achieve 65% sweep rate through systematic offense."
+description: "Half Guard Bottom keeps one of the opponent's legs and a frame at the chest. Stay on your side, and from there you sweep, take the back or go to the lockdown."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Half Guard Bottom with comprehensive sweeps, submissions, a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Bottom",
-  "description": "Master Half Guard Bottom with comprehensive sweeps, submissions, and back takes. Advanced practitioners achieve 65% sweep rate through systematic offense.",
+  "description": "Half Guard Bottom keeps one of the opponent's legs and a frame at the chest. Stay on your side, and from there you sweep, take the back or go to the lockdown.",
   "disambiguatingDescription": "Often confused with Demi Guard \u2014 Half Guard traps one leg between both legs; Demi Guard is a distinct gi lapel configuration with a foot on the lapel tail..",
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master Half Guard Bottom with comprehensive sweeps, submissions, a
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Half Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Half-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Bottom"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "Toe Hold from Ashi Garami",
   "summary": "The toe hold from Ashi Garami is a counter-offensive foot lock where the top player secures a figure-four grip across the opponent's forefoot and applies controlled medial rotation to torque the ankle and Lisfranc joint during leg-entanglement exchanges.",
-  "description": "Master the toe hold from Ashi Garami leg entanglement. Complete guide to figure-four grip mechanics, rotational finishing, defense, and safe training protocols.",
+  "description": "The Toe Hold from Ashi Garami is a counter for the top player. When the hooking foot comes within reach, cup the toes, lock your grip and pinch their knee.",
   "tags": [
     "bjj",
     "submission",
@@ -140,7 +140,7 @@
   ],
   "attacker": {
     "name": "from Ashi Garami Attacker",
-    "description": "Learn to execute the toe hold from Ashi Garami top position. Step-by-step figure-four grip setup, rotational mechanics, and competition finishing strategies.",
+    "description": "The Toe Hold from Ashi Garami uses brief chances when the bottom player's foot comes near. Cup toes and ball together and control the knee before you twist.",
     "overview": "Executing the toe hold from Ashi Garami top position requires recognizing the narrow windows when the bottom player's foot becomes accessible during leg entanglement exchanges. The figure-four grip must be secured decisively, cupping across the toes and ball of foot while your legs maintain knee line control. Success depends on transitioning smoothly from defensive Ashi Garami positioning into offensive toe hold mechanics without abandoning base or exposing your own heel to counter-attacks. The top player's advantage lies in gravitational pressure and the element of surprise, as most bottom players expect defensive extraction rather than offensive submissions from the top Ashi position.",
     "key_principles": [
       "Secure the figure-four grip across the ball of foot and multiple toes simultaneously, never gripping individual toes",
@@ -497,7 +497,7 @@
       },
       {
         "action": "Roll toward the attacker to neutralize the rotational angle and relieve pressure on the ankle ligaments",
-        "when_to_use": "As a last resort when the finish is in progress and the figure-four is fully locked with rotation beginning",
+        "when_to_use": "At the first rotation, before the figure-four is fully locked; if the roll does not relieve the pressure at once, tap",
         "targets_outcome": "Ashi Garami/Top",
         "if_successful": "Rolling toward the attacker removes the medial rotational force from the ankle and may create enough slack to begin grip stripping",
         "risk": "The roll can expose your heel to a heel hook transition if the attacker reads the movement and releases the toe hold grip"
@@ -574,7 +574,7 @@
       },
       {
         "question": "What defensive options are available against the toe hold at different stages of the attack?",
-        "answer": "Before grip contact: retract foot and curl toes. After cup grip but before figure-four: strip the single hand grip. After figure-four establishment: use both hands to pry the wrist connection apart. After knee line is clamped: straighten your leg with a hip escape to deny bent-knee mechanics. During rotation: roll toward the attacker to neutralize the angle, or tap if pressure reaches the ankle.",
+        "answer": "Before grip contact: retract foot and curl toes. After cup grip but before figure-four: strip the single hand grip. After figure-four establishment: use both hands to pry the wrist connection apart. After knee line is clamped: straighten your leg with a hip escape to deny bent-knee mechanics. At the first rotation: roll toward the attacker to neutralize the angle; if that does not relieve the pressure at once, tap.",
         "safety_critical": false,
         "answer_line": "Stage-matched defense, then tap",
         "distractors": {

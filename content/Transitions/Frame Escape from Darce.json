@@ -1,7 +1,7 @@
 {
   "name": "Frame Escape from Darce",
   "summary": "The Frame Escape from Darce is a defensive escape from bottom Darce Control in which the trapped player wedges structural forearm frames against the attacker's hip or shoulder, then hip-escapes and extracts the trapped arm to recover half guard.",
-  "description": "Master the Frame Escape from Darce in BJJ. Complete guide to framing techniques, space creation, and guard recovery when caught in Darce choke control.",
+  "description": "The Frame Escape from Darce works before the choke is tight: frame on their far hip, shrimp, turn toward them and draw your trapped arm out to Half Guard.",
   "tags": [
     "bjj",
     "transition",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Frame Escape from Darce Attacker",
-    "description": "Learn to execute the Frame Escape from Darce Control in BJJ. Step-by-step framing techniques, timing, and recovery sequences for escaping the Darce choke.",
+    "description": "The Frame Escape from Darce places your forearm against their hip or shoulder. Shrimp away, work the trapped arm out and bring your knee in for Half Guard.",
     "overview": "The Frame Escape from Darce represents the primary systematic response when caught in Darce Control on the bottom. As the attacker executing this escape, your objective is to use structural frames—forearm and hand placements against your opponent's body—to create separation between the choking arm and your neck. This technique demands precise timing, calm composure under submission pressure, and a methodical approach to space creation that progresses from initial frame establishment through arm extraction to guard recovery. The escape leverages fundamental defensive principles: address the immediate threat first by protecting the neck, then systematically improve position through coordinated framing and hip movement. Success depends on understanding that the Darce choke requires your trapped shoulder pressed against your neck, and frames disrupt this compression mechanism.",
     "key_principles": [
       "Establish frames immediately before the choke tightens—proactive framing is exponentially more effective than reactive framing once compression is locked",
@@ -376,12 +376,12 @@
         }
       }
     ],
-    "safety_considerations": "The Frame Escape from Darce involves defending against an active blood choke that can cause unconsciousness within seconds if fully locked. Always tap immediately if you feel lightheaded, experience vision changes, or cannot maintain defensive composure. During training, communicate clearly with your partner about pressure levels and establish tap signals before drilling. Never attempt to power through a fully locked Darce choke to practice the escape—start from partially established positions and progressively increase resistance across training sessions. Partners applying the Darce must release immediately upon tap and monitor for signs of distress including facial color changes and loss of muscular tension.",
+    "safety_considerations": "The Frame Escape from Darce involves defending against an active blood choke that can cause unconsciousness within seconds if fully locked. Always tap as soon as the choke is locked and your frames do not relieve it. Lightheadedness or vision changes mean you are already late. During training, communicate clearly with your partner about pressure levels and establish tap signals before drilling. Never attempt to power through a fully locked Darce choke to practice the escape—start from partially established positions and progressively increase resistance across training sessions. Partners applying the Darce must release immediately upon tap and monitor for signs of distress including facial color changes and loss of muscular tension.",
     "clips": []
   },
   "defender": {
     "name": "Frame Escape from Darce Defender",
-    "description": "Learn to counter the Frame Escape from Darce in BJJ. Techniques for maintaining Darce control, defeating frames, and transitioning when escape is attempted.",
+    "description": "Defending the Frame Escape from Darce means breaking their frames early. Press with your shoulder, keep your elbows pinched and drive your hips into them.",
     "overview": "As the defender against the Frame Escape from Darce, you are the practitioner holding Darce Control and working to prevent your opponent from escaping through framing techniques. Your primary objective is to maintain the choking configuration by defeating frames before they become structural, keeping your weight properly distributed to prevent hip escapes, and tightening the grip before the bottom player can create sufficient space for arm extraction. Understanding the mechanics of the frame escape allows you to anticipate each phase of the escape attempt and apply specific counter-measures that either maintain the Darce position or transition smoothly to advantageous alternatives like side control when the grip becomes compromised.",
     "key_principles": [
       "Maintain constant forward pressure through shoulder and chest to prevent frames from generating meaningful space between bodies",

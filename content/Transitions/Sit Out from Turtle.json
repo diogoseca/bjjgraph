@@ -1,6 +1,6 @@
 {
   "name": "Sit Out from Turtle",
-  "description": "Master the sit out escape from turtle in BJJ. Learn hip rotation mechanics, posting technique, guard recovery timing, and complete attacker-defender strategies.",
+  "description": "A Sit Out from Turtle posts your near hand, kicks your far leg through underneath and turns your hips so you face them and pull your guard back in.",
   "summary": "The Sit Out from Turtle is a wrestling-derived escape where the bottom player posts a hand and rotates the hips 180 degrees to thread a leg through and face the opponent, recovering guard from turtle bottom.",
   "tags": [
     "bjj",
@@ -128,7 +128,7 @@
   ],
   "attacker": {
     "name": "Sit Out from Turtle Attacker",
-    "description": "Learn to execute the sit out from turtle position in BJJ. Step-by-step guide covering posting mechanics, hip rotation timing, guard recovery, and chain attacks from turtle bottom.",
+    "description": "A Sit Out from Turtle depends on where their weight is. As it shifts forward, load your posting hand, thread the far leg under and set guard frames.",
     "overview": "Executing the sit out from turtle requires explosive hip rotation through a stable posting hand pivot point. As the turtle bottom player, you must read your opponent's weight distribution to identify the optimal timing window, then commit fully to threading your far leg underneath your body and completing the 180-degree rotation to face the opponent. The sit out is most effective when your opponent's weight is committed forward on your shoulders, creating space at the hips for the rotation. Unlike rolling escapes that rely on momentum, the sit out uses a controlled posting-and-rotation mechanic that allows you to end up in a guard position facing your opponent. The technique demands full commitment once initiated, as half-hearted attempts leave your hips exposed in the worst possible orientation. Successful execution combines precise hand posting, explosive leg threading, complete hip rotation, and immediate guard establishment into one continuous movement chain.",
     "key_principles": [
       "Post the near-side hand as a firm pivot point with fingers spread and positioned at shoulder width to anchor the entire rotation under full bodyweight",
@@ -424,7 +424,7 @@
   },
   "defender": {
     "name": "Sit Out from Turtle Defender",
-    "description": "How to defend and counter the sit out from turtle in BJJ. Recognition cues, defensive responses, weight distribution control, and strategies to maintain turtle top or advance to side control.",
+    "description": "On top against a Sit Out from Turtle, keep your chest on their back and a hand on their hips. Flatten them, circle with them or snap the head down.",
     "overview": "Defending the sit out from turtle top requires early recognition and immediate intervention. The sit out is one of the most explosive and direct turtle escapes available to the bottom player, using a posted hand as a pivot point to rotate the hips 180 degrees and face the opponent. As the top player, your primary defense begins with preventing the conditions that enable the sit out: maintaining heavy chest pressure to limit posting ability, controlling the near-side hip to block rotation, and establishing hooks or harness control to mechanically prevent the movement. The critical window for intervention is the setup phase when the bottom player shifts weight onto a posting hand and prepares to thread their far leg. Once the rotation initiates at full speed, stopping it becomes exponentially harder, making proactive prevention far more effective than reactive recovery. Understanding when to follow the rotation versus when to drive forward to flatten is the key tactical decision that separates effective defense from ineffective scrambling.",
     "key_principles": [
       "Maintain constant chest-to-back pressure to limit opponent's ability to create space for posting and hip rotation",

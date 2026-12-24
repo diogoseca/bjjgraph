@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Through to Reversal | BJJ Technique | BJJ Graph"
-description: "Learn Roll Through to Reversal from Front Headlock in BJJ. Escape technique that reverses position using opponent's forward momentum for complete control."
+description: "The Roll Through to Reversal escapes a Front Headlock as they lean in. Hold the choking arm, post your inside hand, tuck your chin and roll to end up on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Roll Through to Reversal from Front Headlock in BJJ. Escape 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Through to Reversal",
-  "description": "Learn Roll Through to Reversal from Front Headlock in BJJ. Escape technique that reverses position using opponent\u0027s forward momentum for complete control.",
+  "description": "The Roll Through to Reversal escapes a Front Headlock as they lean in. Hold the choking arm, post your inside hand, tuck your chin and roll to end up on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Roll Through to Reversal from Front Headlock in BJJ. Escape 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll Through to Reversal", "item": "https://bjjgraph.org/Transitions/Roll-Through-to-Reversal" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Roll Through to Reversal from Front Headlock in BJJ. Escape 
   "@type": "DefinedTerm",
   "name": "Roll Through to Reversal",
   "description": "The Roll Through to Reversal is a momentum-based front headlock escape in which the bottom player redirects an over-committed opponent's forward pressure into a forward shoulder roll, inverting the position to land on top in front headlock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

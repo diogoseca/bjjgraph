@@ -1,6 +1,6 @@
 {
   "name": "Armbar from Knee on Belly",
-  "description": "Master the armbar from knee on belly in BJJ. Complete guide to setup, execution, defense, and finishing mechanics from this dynamic dominant position.",
+  "description": "A push against your knee gives the Armbar from Knee on Belly its arm. Hold the wrist in two hands, bring a leg across their head and lower your hips.",
   "tags": [
     "bjj",
     "submission",
@@ -129,7 +129,7 @@
   ],
   "attacker": {
     "name": "from Knee on Belly Attacker",
-    "description": "Master attacking the armbar from knee on belly. Step-by-step execution guide covering grip control, leg positioning, hip mechanics, and finishing details for this high-percentage submission.",
+    "description": "The Armbar from Knee on Belly punishes a push on your knee: catch that wrist with both hands, swing your far leg over the head, sit back and lift your hips.",
     "overview": "Attacking the armbar from knee on belly requires converting the opponent's natural push reaction into an immediate submission opportunity. The sequence begins with provoking or capitalizing on the bottom player's arm extension against your knee, then rapidly transitioning through wrist capture, leg swing, and hip elevation to finish the armbar. The attacker must maintain constant wrist control throughout the entire transition — losing grip during the leg swing is the most common reason this submission fails. Timing and commitment are essential: hesitation during the transition allows the defender to retract the arm or turn into you. The finish relies on precise hip positioning tight against the shoulder and controlled extension through hip elevation rather than pulling with the arms.",
     "key_principles": [
       "Provoke the push reaction through heavy knee pressure on the solar plexus before attacking the arm",
@@ -448,7 +448,7 @@
   },
   "defender": {
     "name": "from Knee on Belly Defender",
-    "description": "Master defending the armbar from knee on belly. Recognition cues, prevention strategies, escape sequences, and guard recovery techniques for this common submission threat.",
+    "description": "Under Knee on Belly, the arm you use to push the knee is the armbar's target. Frame on their hips instead, and pull a caught arm back to your middle.",
     "overview": "Defending the armbar from knee on belly requires understanding the attack's trigger mechanism: your own push against the opponent's knee. The most effective defense starts before the submission is initiated by managing how you address the knee pressure without exposing your arms. Once the armbar transition begins, defensive options narrow rapidly, making early recognition and immediate response essential. The defender must recognize the moment between the wrist capture and the leg swing as the critical window where defense is still viable — once the attacker's leg clears your head and they sit back with tight hips, escape becomes extremely difficult. Defensive strategy prioritizes arm retraction and posture recovery in the early phases, transitioning to grip defense and positional escape if the attacker reaches the finishing position. Understanding when to tap is equally important, as the elbow joint provides minimal warning before structural failure.",
     "key_principles": [
       "Avoid extending your arm to push the knee — use hip escape and framing on the opponent's hips instead to address KOB pressure",
@@ -544,7 +544,7 @@
       },
       {
         "question": "Locked armbar from Knee on Belly: what risk makes you tap early?",
-        "answer": "The elbow joint provides very little tactile warning before structural failure. Unlike chokes where you may feel gradually increasing pressure, the elbow can transition from uncomfortable but manageable to ligament tear in a fraction of a second, especially when the attacker has tight hips and good knee squeeze. The rapid entry speed of this particular armbar means the attacker may have maximum leverage before you realize escape is impossible. Tapping early preserves your training longevity — elbow ligament injuries take 4-12 weeks minimum to heal and may require surgery.",
+        "answer": "The elbow joint provides very little tactile warning before structural failure. The elbow can transition from uncomfortable but manageable to ligament tear in a fraction of a second, especially when the attacker has tight hips and good knee squeeze. The rapid entry speed of this particular armbar means the attacker may have maximum leverage before you realize escape is impossible. Tapping early preserves your training longevity — elbow ligament injuries take 4-12 weeks minimum to heal and may require surgery.",
         "safety_critical": true,
         "answer_line": "Elbow fails with no warning",
         "distractors": {

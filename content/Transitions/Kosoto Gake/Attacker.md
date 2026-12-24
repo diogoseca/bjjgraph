@@ -4,7 +4,7 @@
 
 ---
 title: "Kosoto Gake Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kosoto Gake in BJJ. Attacking perspective with setup, execution steps, and counters for this minor outer reaping throw."
+description: "Kosoto Gake starts with a collar grip and closing the distance. Step your leg behind their loaded back leg, reap it forward and follow them down."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kosoto Gake in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kosoto Gake Attacker",
-  "description": "How to execute Kosoto Gake in BJJ. Attacking perspective with setup, execution steps, and counters for this minor outer reaping throw.",
+  "description": "Kosoto Gake starts with a collar grip and closing the distance. Step your leg behind their loaded back leg, reap it forward and follow them down.",
   "alternateName": ["Minor Outer Hook", "Ko Soto Gake"],
   "isPartOf": {
     "@type": "WebSite",
@@ -150,7 +150,7 @@ description: "How to execute Kosoto Gake in BJJ. Attacking perspective with setu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

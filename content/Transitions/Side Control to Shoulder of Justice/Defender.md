@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Shoulder of Justice Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent and defend the Transition to Shoulder of Justice from side control bottom. Recognition cues, frame timing, and escape strategies."
+description: "As Side Control to Shoulder of Justice comes, frame your forearm on their shoulder before it reaches your jaw, or shrimp while their hips are light."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Shoulder of Justice Defender",
-  "description": "How to prevent and defend the Transition to Shoulder of Justice from side control bottom. Recognition cues, frame timing, and escape strategies.",
+  "description": "As Side Control to Shoulder of Justice comes, frame your forearm on their shoulder before it reaches your jaw, or shrimp while their hips are light.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

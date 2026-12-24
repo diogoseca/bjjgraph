@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Spider | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass from Spider Guard in BJJ. Learn timing, stacking mechanics, defensive counters, and execution details for effective guard passing."
+description: "The Stack Pass from Spider Guard strikes when they lift their hips to attack. You strip the grips, drive under, fold them onto their neck and go around."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass from Spider Guard in BJJ. Learn timing, stac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Spider",
-  "description": "Master the Stack Pass from Spider Guard in BJJ. Learn timing, stacking mechanics, defensive counters, and execution details for effective guard passing.",
+  "description": "The Stack Pass from Spider Guard strikes when they lift their hips to attack. You strip the grips, drive under, fold them onto their neck and go around.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Stack Pass from Spider Guard in BJJ. Learn timing, stac
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass from Spider", "item": "https://bjjgraph.org/Transitions/Stack-Pass-from-Spider" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Stack Pass from Spider Guard in BJJ. Learn timing, stac
   "@type": "DefinedTerm",
   "name": "Stack Pass from Spider",
   "description": "The Stack Pass from Spider Guard is a reactive top pass that punishes a spider-guard player's submission entry by driving their elevated hips up over their shoulders, compressing them onto their neck to nullify frames and pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

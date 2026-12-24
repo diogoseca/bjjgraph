@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair | BJJ Position Guide | BJJ Graph"
-description: "Master Electric Chair position in BJJ. 10th Planet's lockdown sweep combining submission threat with positional control. Complete top and bottom guide with decision trees."
+description: "Electric Chair is a lockdown attack from half guard that threatens a splitting submission and a sweep together, so the top player has to pick a defense."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Electric Chair position in BJJ. 10th Planet's lockdown swee
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair",
-  "description": "Master Electric Chair position in BJJ. 10th Planet\u0027s lockdown sweep combining submission threat with positional control. Complete top and bottom guide with decision trees.",
+  "description": "Electric Chair is a lockdown attack from half guard that threatens a splitting submission and a sweep together, so the top player has to pick a defense.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Electric Chair position in BJJ. 10th Planet's lockdown swee
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Electric Chair", "item": "https://bjjgraph.org/Positions/Electric-Chair" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Electric Chair", "item": "https://bjjgraph.org/Positions/Half-Guard/Electric-Chair" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Electric Chair position in BJJ. 10th Planet's lockdown swee
   "@type": "DefinedTerm",
   "name": "Electric Chair",
   "description": "Electric Chair is a lockdown half-guard attack from 10th Planet Jiu-Jitsu that simultaneously threatens a crotch-splitting submission and a high-percentage sweep, forcing the top player into a no-win dilemma between defending the finish and conceding position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

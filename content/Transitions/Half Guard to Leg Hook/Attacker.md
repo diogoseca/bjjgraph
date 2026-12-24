@@ -155,7 +155,7 @@ description: "Step-by-step guide to executing the Transition to Leg Hook from Ha
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the Inside Sankaku heel hook finish with detailed grip mechanics, rotational pressure application, defensive counters, and essential safety protocols."
+description: "The Inside Heel Hook from Inside Sankaku puts the blade of your wrist on the heel and their foot in your armpit. Your torso turns away to twist the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Sankaku heel hook finish with detailed grip mech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Inside Sankaku",
-  "description": "Master the Inside Sankaku heel hook finish with detailed grip mechanics, rotational pressure application, defensive counters, and essential safety protocols.",
+  "description": "The Inside Heel Hook from Inside Sankaku puts the blade of your wrist on the heel and their foot in your armpit. Your torso turns away to twist the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Inside Sankaku heel hook finish with detailed grip mech
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Inside Heel Hook from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Inside-Sankaku" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Inside Heel Hook from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Inside-Sankaku" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Inside Sankaku heel hook finish with detailed grip mech
   "@type": "DefinedTerm",
   "name": "Inside Heel Hook from Inside Sankaku",
   "description": "The inside heel hook from Inside Sankaku is a rotational knee submission that twists the trapped inside heel to load the MCL, ACL, and meniscus, secured once hip connection, knee-line control, and the two-on-one heel grip are established.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

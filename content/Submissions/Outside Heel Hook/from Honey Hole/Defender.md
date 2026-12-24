@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Honey Hole Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the outside heel hook from Honey Hole. Recognition cues, escape techniques, grip fighting strategies, and critical safety protocols."
+description: "Defending the Outside Heel Hook from Honey Hole hinges on their change from the inside grip. Strip the cupping hand with both of yours or spin your hips free."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the outside heel hook from Honey Hole. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Honey Hole Defender",
-  "description": "Learn to defend the outside heel hook from Honey Hole. Recognition cues, escape techniques, grip fighting strategies, and critical safety protocols.",
+  "description": "Defending the Outside Heel Hook from Honey Hole hinges on their change from the inside grip. Strip the cupping hand with both of yours or spin your hips free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Learn to defend the outside heel hook from Honey Hole. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Honey-Hole/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Honey-Hole/Defender"
     }
   ]
 }

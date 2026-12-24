@@ -129,7 +129,7 @@ description: "Defend the Sweep from Honey Hole in BJJ. Maintain dominant leg ent
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

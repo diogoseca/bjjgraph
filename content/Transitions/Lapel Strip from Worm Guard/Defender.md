@@ -121,7 +121,7 @@ description: "Defend against the Lapel Strip from Worm Guard. Guide to maintaini
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -161,7 +161,7 @@ description: "Execute the Escape from Shoulder of Justice as the bottom player. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

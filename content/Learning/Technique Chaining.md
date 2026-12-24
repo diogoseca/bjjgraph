@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "technique-chaining", "combinations", "attack-sequence
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Connect your attacks", "item": "https://bjjgraph.org/Learning/Technique-Chaining"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "strategy", "technique-chaining", "combinations", "attack-sequence
   "@type": "DefinedTerm",
   "name": "Connect your attacks",
   "description": "A useful technique chain connects an attack to a follow-up through a specific defensive cue and controls you can carry into the next action.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

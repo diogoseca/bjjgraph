@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 import { stopQuestionScroll, watchQuestionScroll } from "../fixtures/question-geometry"
 
 /**
@@ -149,7 +149,7 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
     expect(at.map, "premise: the press reaches the map behind the hidden card").toBe(true)
     await h.down(at); await h.up()
     await goesOn(page, j, s, letGo, "a press while held")
-    await j.readerLayoutSettled()
+    await j.readerLayoutSettled(); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const card = await firstCard(page)
     expect(card.card, "premise: the card is under the press now").toBe(true)
     const beats = await page.evaluate(() => (window as W).__neural.beats.length)
@@ -196,6 +196,7 @@ for (const size of SIZES) test.describe(`G0, ${size.name}`, () => {
     }
     await goesOn(page, j, s, letGo, "a drag while held")
     // the click refused after a held press is a pointer's: a key's plays the card
+    await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const beats = await page.evaluate(() => { const a = (window as W).__neural; a.optionsRef.current.querySelector("button.ng-choice-execute").focus({ preventScroll: true }); return document.activeElement?.matches("button.ng-choice-execute") ? a.beats.length as number : -1 })
     expect(beats, "premise: a card has the keyboard").toBeGreaterThan(-1)
     await page.keyboard.press("Enter"); await j.advance(300)
@@ -261,6 +262,7 @@ test.describe("G2, 1440x900, mouse", () => {
   async function asking(page: Page) {
     const j = journey(page)
     await j.boot("/"); await j.land("Mount Top"); await until(page, j, false, "premise: the hand is shown"); await j.readerLayoutSettled()
+    await handTakes(page)   // here, while the clock runs: the half second after a sort would never end on one that stands
     const go = await page.evaluate(() => { const b = document.querySelector("[data-land-ask-go]") as HTMLElement, r = b.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return { x, y, hit: b.contains(document.elementFromPoint(x, y)) } })
     expect(go.hit, "premise: Answer for Points is under the press").toBe(true)
     await page.evaluate(() => { const t = performance.now(); let d = 0; performance.now = () => t + d; (window as W).__to = (ms: number) => { d = ms } })

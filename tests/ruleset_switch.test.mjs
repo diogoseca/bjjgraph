@@ -1,4 +1,4 @@
-// THE RULESET SWITCHED WITH A HAND ON THE TABLE (v1.424.13). Settings, gi to no-gi, changed everything the ruleset decides but the
+// THE RULESET SWITCHED WITH A HAND ON THE TABLE (v1.425.4). Settings, gi to no-gi, changed everything the ruleset decides but the
 // cards already dealt: a gi card stayed on the table, and some of them lead to a place no-gi does not have, where the player holds
 // nothing and the roll begins again. `setGiMode` deals the hand again now (`_dealAgain`): the same seat, the same player, every card
 // the new ruleset has there. Nothing else of the roll moves: the question on the card and its clock, the count, the log, the seat.

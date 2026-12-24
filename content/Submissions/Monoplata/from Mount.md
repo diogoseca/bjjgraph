@@ -4,7 +4,7 @@
 
 ---
 title: "Monoplata from Mount | BJJ Submission | BJJ Graph"
-description: "Master Monoplata from Mount in BJJ. Complete safety guide covering setup, execution, and injury prevention. Success rates: Beginner 25%, Intermediate 40%, Advanced 55%."
+description: "The Monoplata from Mount starts in a high mount with an isolated arm. Swing a leg over the head, thread it through and add pressure bit by bit."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Monoplata from Mount in BJJ. Complete safety guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Monoplata from Mount",
-  "description": "Master Monoplata from Mount in BJJ. Complete safety guide covering setup, execution, and injury prevention. Success rates: Beginner 25%, Intermediate 40%, Advanced 55%.",
+  "description": "The Monoplata from Mount starts in a high mount with an isolated arm. Swing a leg over the head, thread it through and add pressure bit by bit.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Monoplata from Mount in BJJ. Complete safety guide covering
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Monoplata from Mount", "item": "https://bjjgraph.org/Submissions/Monoplata-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Monoplata from Mount", "item": "https://bjjgraph.org/Submissions/Monoplata/from-Mount" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master Monoplata from Mount in BJJ. Complete safety guide covering
   "@type": "DefinedTerm",
   "name": "Monoplata from Mount",
   "description": "The Monoplata from Mount is an advanced shoulder lock that isolates one arm and uses a leg-based figure-four from the dominant mount to torque the shoulder joint, forcing a tap while closing off common omoplata escape routes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

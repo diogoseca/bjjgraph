@@ -39,7 +39,7 @@ description: "Step-by-step guide to finishing the North-South Choke from Kuzure 
     {
       "@type": "HowToStep",
       "name": "Establish shoulder compression in carotid pocket",
-      "text": "As you reach north-south alignment, drop your choking-side shoulder deep into the pocket between the opponent's neck and their far shoulder. Your armpit should be positioned directly over their throat line with your shoulder blade pressing firmly into the near-side carotid artery. Adjust your shoulder angle so the bone drives into the soft tissue of the neck rather than sliding off the jaw or clavicle.",
+      "text": "As you reach north-south alignment, drop your choking-side shoulder deep into the pocket between the opponent's neck and their near shoulder. Your armpit should be positioned directly over their throat line with your shoulder blade pressing firmly into the near-side carotid artery. Adjust your shoulder angle so the bone drives into the soft tissue of the neck rather than sliding off the jaw or clavicle.",
       "position": 4
     },
     {
@@ -149,19 +149,19 @@ description: "Step-by-step guide to finishing the North-South Choke from Kuzure 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Kuzure Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Kuzure-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Kuzure-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Kuzure-Kesa-Gatame/Attacker"
     }
   ]
 }
@@ -236,7 +236,7 @@ Attacking with the North-South Choke from Kuzure Kesa Gatame requires understand
 - Maintain constant chest-to-chest contact throughout the transition to prevent any defensive windows from opening
 - Thread the choking arm deep under the neck before committing to the north-south slide - shallow placement lands on the chin
 - Use smooth rotational movement rather than lifting and repositioning to preserve pressure continuity
-- The shoulder is the primary choking mechanism, not arm squeeze - drive it deep into the carotid pocket between neck and far shoulder
+- The shoulder is the primary choking mechanism, not arm squeeze - drive it deep into the carotid pocket between neck and near shoulder
 - Hip sprawl creates the finishing compression - squeeze by driving hips away from the opponent, not by arm strength alone
 - Control the far arm before applying finishing pressure to eliminate the primary roll escape pathway
 
@@ -269,7 +269,7 @@ Attacking with the North-South Choke from Kuzure Kesa Gatame requires understand
 1. **Consolidate Kuzure Kesa Gatame control**: Ensure your chest pressure is heavy on the opponent's chest with their near arm trapped under your armpit or pinned against their body. Your head should be pressing down on their face or upper chest, and your hips should be active on your toes ready for the transition. Settle your weight for 2-3 seconds to confirm full control before initiating. (Timing: 0-3 seconds)
 2. **Thread the choking arm under the neck**: Begin feeding your near-side arm (the arm closest to their head) under the far side of their neck. Use the existing scarf hold arm position as a starting point, sliding your hand palm-down under their neck toward the mat on the far side. Keep your elbow tight to their jaw line and your forearm flush against the side of their neck. Maintain chest pressure throughout this motion to prevent any defensive reaction. (Timing: 3-6 seconds)
 3. **Initiate rotational slide toward north-south**: Begin rotating your body toward the opponent's head while keeping your chest connected to their upper chest and shoulder area. Walk your knees in a semi-circular arc toward their head, maintaining the choking arm thread as you move. The key is gradual rotation with continuous pressure rather than lifting and jumping to the new position. Your choking arm deepens naturally as you rotate. (Timing: 6-9 seconds)
-4. **Establish shoulder compression in carotid pocket**: As you reach north-south alignment, drop your choking-side shoulder deep into the pocket between the opponent's neck and their far shoulder. Your armpit should be positioned directly over their throat line with your shoulder blade pressing firmly into the near-side carotid artery. Adjust your shoulder angle so the bone drives into the soft tissue of the neck rather than sliding off the jaw or clavicle. (Timing: 9-12 seconds)
+4. **Establish shoulder compression in carotid pocket**: As you reach north-south alignment, drop your choking-side shoulder deep into the pocket between the opponent's neck and their near shoulder. Your armpit should be positioned directly over their throat line with your shoulder blade pressing firmly into the near-side carotid artery. Adjust your shoulder angle so the bone drives into the soft tissue of the neck rather than sliding off the jaw or clavicle. (Timing: 9-12 seconds)
 5. **Control the far arm and secure position**: Use your free hand to control the opponent's far-side arm by gripping their wrist or bicep and pinning it toward the mat, or by threading your arm under their far armpit. This eliminates their primary defensive tool for the roll escape. If the far arm is already trapped, use your free hand to post on the mat for additional base stability during the finishing squeeze. (Timing: 12-14 seconds)
 6. **Finish with hip sprawl and shoulder drive**: Sprawl your hips decisively away from the opponent's body while simultaneously squeezing your choking arm tight against your own chest. The sprawling motion creates a fulcrum effect that drives your shoulder deeper into the neck and tightens the arm wrap on the far-side carotid. Maintain steady progressive pressure and allow the bilateral blood restriction to take effect over 3-5 seconds. Do not crank or jerk - the choke works through sustained compression, not explosive force. (Timing: 14-20 seconds)
 

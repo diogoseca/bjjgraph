@@ -4,7 +4,7 @@
 
 ---
 title: "Float Passing | BJJ Technique | BJJ Graph"
-description: "Master Float Passing in BJJ. Dynamic guard passing using movement, timing, and minimal pressure to bypass defensive frames and leg configurations."
+description: "Float Passing keeps you light on your feet, circling and steering their legs by your grips until a gap opens and you dive in to settle on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Float Passing in BJJ. Dynamic guard passing using movement,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Float Passing",
-  "description": "Master Float Passing in BJJ. Dynamic guard passing using movement, timing, and minimal pressure to bypass defensive frames and leg configurations.",
+  "description": "Float Passing keeps you light on your feet, circling and steering their legs by your grips until a gap opens and you dive in to settle on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Float Passing in BJJ. Dynamic guard passing using movement,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Float Passing", "item": "https://bjjgraph.org/Transitions/Float-Passing" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Float Passing in BJJ. Dynamic guard passing using movement,
   "@type": "DefinedTerm",
   "name": "Float Passing",
   "description": "Float Passing is a movement-based guard pass where the top player stays light on their feet and circles with leg-control grips, breaking down the opponent's guard structure through constant angle changes before explosively committing to side control or knee-on-belly.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

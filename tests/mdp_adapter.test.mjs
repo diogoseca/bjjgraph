@@ -196,7 +196,7 @@ test('actual source replay agrees with calibrated success/miss routing and the b
 
 // The planner's copy of `_oppOptions` (app.src.jsx; the seats: tests/opp_finish_chance.test.mjs): a pool that leaves nothing gives
 // way to what the opponent holds, and no other pool does.
-test('a belt pool that leaves the opponent nothing gives way to what they hold (v1.424.13)',()=>{
+test('a belt pool that leaves the opponent nothing gives way to what they hold (v1.425.4)',()=>{
   const turn=(names,subsOnly=true)=>{const x=setup({subsOnly,snapshot:{phase:'opponent'},state:names&&{challenge:{pointsWin:.7,names}}});return x.adapter.enumerate(x.snapshot,x.request).actions[0].branches;};
   const free=turn(null).map(b=>[b.next.nodeId,p(b),b.events]);
   assert.equal(free.length,1);assert.ok(free[0][2].includes('opponent-submission'),'premise: their one move is a finish');

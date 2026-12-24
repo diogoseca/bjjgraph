@@ -141,7 +141,7 @@ description: "Recognize a worm-wrestling get-up, close distance with balance, an
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

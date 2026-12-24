@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Top Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar from Top in BJJ. Recognition, escape paths, and defensive strategies for surviving top-position leg attacks."
+description: "Defending the Kneebar from Top is easiest during their step over. Sit up into them, pull your heel to your buttock and work the trapped leg out to guard."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Kneebar from Top in BJJ. Recognition, escape
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Top Defender",
-  "description": "How to defend against Kneebar from Top in BJJ. Recognition, escape paths, and defensive strategies for surviving top-position leg attacks.",
+  "description": "Defending the Kneebar from Top is easiest during their step over. Sit up into them, pull your heel to your buttock and work the trapped leg out to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend against Kneebar from Top in BJJ. Recognition, escape
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Top",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Top"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Top"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Top/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Top/Defender"
     }
   ]
 }

@@ -79,7 +79,7 @@ description: "Use small changes in grip, angle, and weight to establish a workin
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Microing", "item": "https://bjjgraph.org/Principles/Microing"}
   ]
 }
@@ -133,7 +133,7 @@ description: "Use small changes in grip, angle, and weight to establish a workin
   "@type": "DefinedTerm",
   "name": "Microing",
   "description": "Microing is finding and maintaining the small adjustment that makes a grip, angle, or pressure work within an otherwise established technique.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

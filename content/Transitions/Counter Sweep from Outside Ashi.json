@@ -1,6 +1,6 @@
 {
   "name": "Counter Sweep from Outside Ashi",
-  "description": "Master the Counter Sweep from Outside Ashi-Garami in BJJ. Complete guide covering sweep mechanics, timing, setups, and transitions to dominant side control.",
+  "description": "A Counter Sweep from Outside Ashi punishes the top player for leaving. As they stand or drive to free a leg, your entangled legs tip them over.",
   "summary": "The Counter Sweep from Outside Ashi is a bottom-player reversal from outside ashi-garami that converts the figure-four leg entanglement into a sweeping fulcrum, timed to the opponent's leg-extraction escape, toppling them to establish side control top.",
   "tags": [
     "bjj",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Counter Sweep from Outside Ashi Attacker",
-    "description": "Learn to execute the Counter Sweep from Outside Ashi-Garami. Step-by-step guide to sweeping from leg entanglements, timing the reversal, and establishing side control top position.",
+    "description": "The Counter Sweep from Outside Ashi strikes as they try to pull their leg out. Grip their upper body, drive your hips and follow up into Side Control.",
     "overview": "As the attacker executing the counter sweep from outside ashi-garami, your objective is to exploit the opponent's compromised base during their escape attempt and convert your leg entanglement into a sweeping fulcrum. The key insight is that effective escapes from outside ashi require the top player to commit their weight in specific directions—standing requires upward commitment, stacking requires forward drive, hip rotation requires lateral movement—and each of these weight commitments creates a corresponding vulnerability that can be swept through. Your success depends on reading the opponent's weight distribution, timing the sweep to coincide with their maximum displacement from balanced base, and maintaining enough structural integrity through your figure-4 and upper body grips to generate the off-balancing force needed to topple them. The sweep is most available during the opponent's active escape attempt rather than from a static position.",
     "key_principles": [
       "Read the opponent's weight distribution before committing—the opponent must be actively displacing their base through escape movement before you initiate the sweep",
@@ -475,7 +475,7 @@
       },
       {
         "question": "How should you adjust your base when you feel the sweep being initiated from outside ashi-garami?",
-        "answer": "Immediately widen your base by posting your free hand on the mat on the side opposite to the sweep direction. Simultaneously sprawl your hips backward to lower your center of gravity and increase the distance the opponent must drive to complete the reversal. Keep your weight distributed over a wide base of support rather than stacked vertically. If the sweep direction is ambiguous, default to a wide post on the side away from the opponent's upper body grip, as that is the most likely sweep trajectory.",
+        "answer": "Immediately widen your base by posting your free hand on the mat on the side you are being swept toward. Simultaneously sprawl your hips backward to lower your center of gravity and increase the distance the opponent must drive to complete the reversal. Keep your weight distributed over a wide base of support rather than stacked vertically. If the sweep direction is ambiguous, default to a wide post on the side away from the opponent's upper body grip, as that is the most likely sweep trajectory.",
         "answer_line": "Post wide, sprawl hips low",
         "distractors": {
           "plausible": [

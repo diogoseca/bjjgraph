@@ -4,7 +4,7 @@
 
 ---
 title: "High Mount to S Mount | BJJ Technique | BJJ Graph"
-description: "Master the High Mount to S Mount transition in BJJ. Learn leg positioning, weight transfer, and arm isolation to set up high-percentage armbar attacks."
+description: "High Mount to S Mount isolates one arm, loads your weight forward and swings your leg over their head until you sit perpendicular, hip into the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Mount to S Mount transition in BJJ. Learn leg posi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Mount to S Mount",
-  "description": "Master the High Mount to S Mount transition in BJJ. Learn leg positioning, weight transfer, and arm isolation to set up high-percentage armbar attacks.",
+  "description": "High Mount to S Mount isolates one arm, loads your weight forward and swings your leg over their head until you sit perpendicular, hip into the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the High Mount to S Mount transition in BJJ. Learn leg posi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "High Mount to S Mount", "item": "https://bjjgraph.org/Transitions/High-Mount-to-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the High Mount to S Mount transition in BJJ. Learn leg posi
   "@type": "DefinedTerm",
   "name": "High Mount to S Mount",
   "description": "High Mount to S Mount is a top-side positional advance where the mounted player swings one leg over the opponent's head while isolating the near arm, converting broad high-mount control into a perpendicular S Mount armbar platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

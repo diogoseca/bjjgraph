@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Feet on Hips Guard | BJJ Technique | BJJ Graph"
-description: "Master the transition to feet on hips guard in BJJ. Learn setup mechanics, grip sequences, and hip positioning to establish distance control from open guard."
+description: "Open Guard to Feet on Hips Guard lifts your hips and plants the balls of both feet on their hip bones. You push with your legs while fighting for grips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to feet on hips guard in BJJ. Learn setup me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Feet on Hips Guard",
-  "description": "Master the transition to feet on hips guard in BJJ. Learn setup mechanics, grip sequences, and hip positioning to establish distance control from open guard.",
+  "description": "Open Guard to Feet on Hips Guard lifts your hips and plants the balls of both feet on their hip bones. You push with your legs while fighting for grips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the transition to feet on hips guard in BJJ. Learn setup me
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard to Feet on Hips Guard", "item": "https://bjjgraph.org/Transitions/Open-Guard-to-Feet-on-Hips-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the transition to feet on hips guard in BJJ. Learn setup me
   "@type": "DefinedTerm",
   "name": "Open Guard to Feet on Hips Guard",
   "description": "Open Guard to Feet on Hips Guard is the bottom player's transition from an unstructured open guard into a distance-management position by planting both feet on the opponent's hip bones to create pushing frames that deny passing and load sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

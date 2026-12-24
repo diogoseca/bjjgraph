@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Modified Mount | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from Modified Mount. Learn grip mechanics, finishing details, and defensive counters for this high-percentage submission."
+description: "Modified Mount lets you attack the Americana on the arm by your across-body knee. Pin the wrist, thread the figure four and drag the wrist toward their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from Modified Mount. Learn grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Modified Mount",
-  "description": "Master the Americana shoulder lock from Modified Mount. Learn grip mechanics, finishing details, and defensive counters for this high-percentage submission.",
+  "description": "Modified Mount lets you attack the Americana on the arm by your across-body knee. Pin the wrist, thread the figure four and drag the wrist toward their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Americana shoulder lock from Modified Mount. Learn grip
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Modified Mount", "item": "https://bjjgraph.org/Submissions/Americana-from-Modified-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Modified Mount", "item": "https://bjjgraph.org/Submissions/Americana/from-Modified-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Americana shoulder lock from Modified Mount. Learn grip
   "@type": "DefinedTerm",
   "name": "Americana from Modified Mount",
   "description": "The Americana from Modified Mount is a figure-four shoulder lock applied from the asymmetric top mount, using the posted leg's stability to pin the near-side wrist to the mat and externally rotate the trapped shoulder until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -107,7 +107,7 @@ The Americana from Modified Mount exploits the unique weight distribution and st
 
 From a strategic perspective, the Americana from Modified Mount functions as a natural complement to the armbar threat that the position creates. When opponents defend the armbar by keeping their arms tight and elbows close, the close-quarters positioning of Modified Mount makes wrist isolation for the Americana highly accessible. The posted leg serves dual purpose during the finish: maintaining base stability while providing a leverage anchor that enhances rotational pressure on the trapped shoulder. This variant punishes the exact defensive posture that successfully defends against armbars, creating a powerful dilemma where defending one submission opens vulnerability to the other.
 
-Competition data consistently shows the Americana from Modified Mount as a high-percentage finishing option at intermediate and advanced levels, with the position's inherent stability allowing methodical application of progressive rotational pressure. The key distinction from other Americana variants is the enhanced base security that the posted leg provides. The attacker can apply slow, deliberate pressure without rushing, knowing the posted leg prevents the explosive bridge-and-roll reversals that plague Americana attempts from standard mount.
+The Americana from Modified Mount is a strong finishing option, with the position's inherent stability allowing methodical application of progressive rotational pressure. The key distinction from other Americana variants is the enhanced base security that the posted leg provides. The attacker can apply slow, deliberate pressure without rushing, knowing the posted leg prevents the explosive bridge-and-roll reversals that plague Americana attempts from standard mount.
 
 **Starting Position**: [[Positions/Mount/Modified Mount]] · **From**: [[Positions/Mount/Modified Mount]] (Top)
 

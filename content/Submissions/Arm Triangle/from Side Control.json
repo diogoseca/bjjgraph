@@ -1,7 +1,7 @@
 {
   "name": "Arm Triangle from Side Control",
   "summary": "The arm triangle from side control is a head-and-arm blood choke that pins the defender's own shoulder against one carotid while the attacker's forearm compresses the other, finished by walking to a perpendicular angle and dropping chest weight.",
-  "description": "Master the Arm Triangle from Side Control in BJJ. Complete finishing mechanics, defensive counters, and progressive training drills for this high-percentage blood choke.",
+  "description": "From Side Control, the Arm Triangle uses your crossface to get their near arm across the neck. Thread behind the head and walk your hips to a right angle.",
   "tags": [
     "bjj",
     "submission",
@@ -511,7 +511,7 @@
         "action": "Lock hands together and straighten the trapped arm to prevent shoulder compression",
         "when_to_use": "As a last resort when the arm triangle is locked and the attacker is walking to the angle but has not fully sealed the position",
         "targets_outcome": "Side Control/Top",
-        "if_successful": "Prevents your own shoulder from compressing your carotid artery, buying time to work the angle defense or wait for the attacker to fatigue",
+        "if_successful": "Prevents your own shoulder from compressing your carotid artery, buying time to work the angle defense",
         "risk": "This is a stalling defense only—the attacker can break the grip with knee pressure or body repositioning, and it does not create an escape path"
       }
     ],

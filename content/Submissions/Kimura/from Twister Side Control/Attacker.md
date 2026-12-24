@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Twister Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Kimura from Twister Side Control with expert finishing mechanics. Step-by-step guide for figure-four grip, rotation, and submission chains."
+description: "Your Twister Side Control Kimura strikes when they frame or post. Take the near wrist, lock the figure four and ease it toward their lower back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the Kimura from Twister Side Control with expert f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Twister Side Control Attacker",
-  "description": "Learn to attack the Kimura from Twister Side Control with expert finishing mechanics. Step-by-step guide for figure-four grip, rotation, and submission chains.",
+  "description": "Your Twister Side Control Kimura strikes when they frame or post. Take the near wrist, lock the figure four and ease it toward their lower back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the Kimura from Twister Side Control with expert f
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Twister Side Control",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Twister-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Twister-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Twister-Side-Control/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Omoplata from Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Omoplata from Guard depends on how far it has gone. Posture up before the leg crosses, roll over the shoulder, or stack them before they sit up."
 ---
 
 
@@ -99,7 +99,7 @@ description: "How to defend against Omoplata from Guard in BJJ. Recognition, esc
       "name": "Which signals mean you should tap to a locked omoplata instead of continuing to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when: you feel sharp pain at the shoulder joint line rather than just muscle stretch; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Never push through shoulder pain hoping it will resolve - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached."
+        "text": "Tap immediately when: you feel pressure on the shoulder joint that you cannot relieve through any movement; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Do not wait for sharp pain - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached."
       }
     }
   ]
@@ -112,7 +112,7 @@ description: "How to defend against Omoplata from Guard in BJJ. Recognition, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Guard Defender",
-  "description": "How to defend against Omoplata from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Omoplata from Guard depends on how far it has gone. Posture up before the leg crosses, roll over the shoulder, or stack them before they sit up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "How to defend against Omoplata from Guard in BJJ. Recognition, esc
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard/Defender"
     }
   ]
 }

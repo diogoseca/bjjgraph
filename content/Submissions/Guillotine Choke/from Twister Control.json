@@ -1,7 +1,7 @@
 {
   "name": "Guillotine Choke from Twister Control",
   "summary": "The Guillotine Choke from Twister Control is a 10th Planet blood choke that catches the opponent's neck as they turn into you to escape the spinal twist, threading a forearm under the chin to compress the carotids while leg entanglement denies their posture defense.",
-  "description": "Master the guillotine choke from Twister Control. Learn setup mechanics, finishing sequences, and defensive strategies for this 10th Planet submission chain.",
+  "description": "The Guillotine Choke from Twister Control waits for them to turn into you to escape the twist. Keep your legs tangled and thread a forearm under the chin.",
   "tags": [
     "bjj",
     "submission",
@@ -149,7 +149,7 @@
   ],
   "attacker": {
     "name": "Guillotine Choke from Twister Control Attacker",
-    "description": "Learn to attack with the guillotine choke from Twister Control. Step-by-step execution, grip mechanics, and counter-responses for finishing this blood choke.",
+    "description": "A Guillotine Choke from Twister Control is timed to the turn. Drop the upper Twister grip, clasp with a high elbow and curl your torso forward.",
     "overview": "Attacking with the guillotine from Twister Control requires reading the opponent's escape reaction and capitalizing on neck exposure during their transition out of spinal rotation. The key is maintaining leg control throughout the grip change, using the existing entanglement to prevent the defensive posturing that normally defeats guillotine attempts. The high-elbow grip provides maximum arterial compression from this angle, and the finish combines body mechanics with positional pressure rather than relying on arm strength alone. Understanding when to commit to the guillotine versus returning to Twister Control separates successful application from losing the entire position.",
     "key_principles": [
       "Maintain leg entanglement throughout the transition to prevent the opponent from posturing or creating distance",
@@ -519,7 +519,7 @@
       {
         "error": "Waiting too long to tap when the high-elbow grip is fully locked and hips are angled",
         "consequence": "The combination of rotational and choking pressure can cause unconsciousness within seconds once properly locked, risking cervical injury and blood flow compromise",
-        "correction": "Recognize when the grip is locked with correct angle and the elbows are tight. If you cannot break the grip or create posture within two to three seconds, tap immediately to protect your safety."
+        "correction": "Recognize when the grip is locked with correct angle and the elbows are tight. If you cannot break the grip or create posture at once, tap immediately to protect your safety."
       }
     ],
     "flashcards": [

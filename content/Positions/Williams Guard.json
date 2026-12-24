@@ -1,7 +1,7 @@
 {
   "name": "Williams Guard",
   "slug": "williams-guard",
-  "description": "Master Williams Guard in BJJ. Innovative shoulder lock guard with unique control mechanics creating powerful sweeps, submissions, and transitions from both bottom and top perspectives.",
+  "description": "Williams Guard holds one arm in a shoulder lock from an open bottom guard. The threat breaks posture and denies posts, setting up sweeps and omoplatas.",
   "variant_uniqueness": "Shoulder lock trades grip retention for submission",
   "summary": "Williams Guard is a bottom open guard that traps one of the opponent's arms in a shoulder-lock grip, weaponizing the joint threat to break posture, deny posts, and force reactions that open sweeps, omoplatas, and back-takes.",
   "overview": "Named after its creator, Williams Guard emerged from the modern no-gi era as a method of weaponizing a shoulder lock for positional control rather than relying on collar-and-sleeve grips. It combines traditional guard retention with unique shoulder manipulation that creates both offensive and defensive opportunities. The practitioner on bottom secures the opponent's arm in a shoulder lock grip while using their legs to maintain distance and create angles for sweeps and submissions. This guard is particularly effective against opponents who attempt aggressive passing strategies, as it neutralizes their posting ability and creates immediate submission threats.\n\nThe position exemplifies the evolution of modern BJJ guard systems by integrating joint manipulation with positional control, forcing opponents into defensive reactions that open sweep opportunities. Williams Guard functions as a control hub from which multiple attacking sequences emerge—the shoulder lock itself serves primarily as a control mechanism rather than a finishing hold, though the submission remains a legitimate threat. Opponents face a mechanical dilemma: defending the shoulder lock opens sweeping opportunities, while attempting to pass guard intensifies submission danger.\n\nFrom the top perspective, Williams Guard presents significant challenges requiring systematic defensive approach and technical understanding of shoulder lock mechanics. The top practitioner must simultaneously defend submission threats while working to extract their trapped arm and establish guard passing control. Success demands patience, proper joint protection, and recognition of the bottom player's transition triggers. Understanding both perspectives of this position is essential for modern guard players and passers, as Williams Guard has become increasingly common in contemporary competition grappling, particularly in no-gi contexts where traditional grip-based guards are unavailable.",
@@ -384,7 +384,7 @@
       }
     ],
     "name": "Williams Guard Top",
-    "description": "Master Williams Guard Top defense and passing strategies. Learn to defend shoulder lock threats, extract trapped arm, and complete guard passes from this unique position.",
+    "description": "Williams Guard Top means passing with your shoulder under threat. Keep the arm from being fully turned, base on your free hand and legs and ease it out.",
     "tags": [
       "bjj",
       "position",
@@ -810,7 +810,7 @@
       }
     ],
     "name": "Williams Guard Bottom",
-    "description": "Master Williams Guard Bottom in BJJ. Innovative shoulder lock guard with unique control mechanics. Learn sweeps, submissions, and transitions from this creative position.",
+    "description": "Williams Guard Bottom keeps pressure on the shoulder lock and angles your hips away from their free arm. When they defend, sweep or switch to another lock.",
     "tags": [
       "bjj",
       "position",

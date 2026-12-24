@@ -61,7 +61,7 @@ description: "Defend the Rear Naked Choke from Russian Cowboy. Recognition cues,
       "name": "When should you tap to an RNC from Russian Cowboy and what tap signals are available to you?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel blood flow restriction to your brain—symptoms include tunnel vision, lightheadedness, or a rushing sensation in your ears. Do not wait to see if you can escape once these symptoms appear. Available tap signals include hand tapping the attacker's body or the mat, foot tapping the mat, saying tap verbally, or making any vocal sound. In training, tap early and tap often. An ego-driven late tap risks unconsciousness and the secondary injuries that come with it."
+        "text": "Tap immediately once the choke is locked and the squeeze begins. Do not wait for tunnel vision, lightheadedness, or a rushing sensation in your ears: these mean you are already late. Available tap signals include hand tapping the attacker's body or the mat, foot tapping the mat, saying tap verbally, or making any vocal sound. In training, tap early and tap often. An ego-driven late tap risks unconsciousness and the secondary injuries that come with it."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defend the Rear Naked Choke from Russian Cowboy. Recognition cues,
       "name": "Defending RNC from Russian Cowboy: they have the figure-four but no squeeze yet, what is best?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With the figure-four already locked, grip stripping becomes very difficult. Your best option is to immediately tuck your chin hard into the crook of their elbow while pulling their choking wrist down with both hands to create any space between their forearm and your neck. Simultaneously begin an explosive hip escape toward their free leg side—this is your last positional escape window before the squeeze tightens. If you cannot create space or escape within a few seconds, tap immediately rather than fighting a locked figure-four to exhaustion and risking unconsciousness."
+        "text": "With the figure-four already locked, grip stripping becomes very difficult. Your best option is to immediately tuck your chin hard into the crook of their elbow while pulling their choking wrist down with both hands to create any space between their forearm and your neck. Simultaneously begin an explosive hip escape toward their free leg side—this is your last positional escape window before the squeeze tightens. Once the squeeze starts and you cannot loosen it at once, tap immediately rather than fighting a locked figure-four and risking unconsciousness."
       }
     },
     {
@@ -123,19 +123,19 @@ description: "Defend the Rear Naked Choke from Russian Cowboy. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Russian-Cowboy/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Russian-Cowboy/Defender"
     }
   ]
 }

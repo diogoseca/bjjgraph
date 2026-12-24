@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap | BJJ Technique | BJJ Graph"
-description: "Master the Gift Wrap setup from Mount in BJJ. Complete guide to arm isolation technique trapping opponent's arm across their body for back takes and submissions."
+description: "The Gift Wrap traps one of their arms from Mount. Take the wrist, pull the arm high across their chest and hold it there for back takes and armbars."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gift Wrap setup from Mount in BJJ. Complete guide to ar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap",
-  "description": "Master the Gift Wrap setup from Mount in BJJ. Complete guide to arm isolation technique trapping opponent\u0027s arm across their body for back takes and submissions.",
+  "description": "The Gift Wrap traps one of their arms from Mount. Take the wrist, pull the arm high across their chest and hold it there for back takes and armbars.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Gift Wrap setup from Mount in BJJ. Complete guide to ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap", "item": "https://bjjgraph.org/Transitions/Gift-Wrap" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Gift Wrap setup from Mount in BJJ. Complete guide to ar
   "@type": "DefinedTerm",
   "name": "Gift Wrap",
   "description": "The Gift Wrap from Mount is an arm-trapping transition where the top player threads an arm under the opponent's armpit and pins it high across their chest, stripping half their defense and opening back takes, chokes, and armbars.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Gogoplata in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Finishing the Gogoplata is about angle. With your foot threaded over their shoulder, link your hands behind the head, hip out away from that leg and pull."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Gogoplata in BJJ. Attacking perspective with setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata Attacker",
-  "description": "How to execute Gogoplata in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Finishing the Gogoplata is about angle. With your foot threaded over their shoulder, link your hands behind the head, hip out away from that leg and pull.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Gogoplata in BJJ. Attacking perspective with setup,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -215,7 +215,7 @@ The technique operates on a simple but devastating mechanical principle: by plac
 
 From Mission Control, the Gogoplata setup requires bringing your attacking foot across the opponent's shoulder line and behind their head, then using your hands to pull their head down into your shin. The position demands that you maintain hip elevation and core engagement throughout, as any relaxation allows the opponent to posture and potentially escape or stack. The technique integrates seamlessly with the broader Rubber Guard attack system, chaining naturally with omoplata, triangle, and armbar attempts when the primary Gogoplata entry is defended.
 
-Competition footage shows the Gogoplata succeeding primarily when opponents are unfamiliar with the position's danger or when they're already compromised in their posture from preceding Rubber Guard attacks. The submission's unconventional appearance often causes defenders to misjudge the threat level, creating windows for finish that more traditional attacks might not generate. However, the flexibility requirements mean this technique suits certain body types better than others, and practitioners should honestly assess their physical attributes before investing heavily in Gogoplata development.
+The Gogoplata succeeds primarily when opponents are unfamiliar with the position's danger or when they're already compromised in their posture from preceding Rubber Guard attacks. The submission's unconventional appearance often causes defenders to misjudge the threat level, creating windows for finish that more traditional attacks might not generate. However, the flexibility requirements mean this technique suits certain body types better than others, and practitioners should honestly assess their physical attributes before investing heavily in Gogoplata development.
 
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Defend Vaporizer Sweep | BJJ Technique | BJJ Graph"
-description: "Master Vaporizer sweep defense in BJJ. Learn to counter lockdown whip-up sweeps, maintain top position, and escape to half guard with proven defensive techniques."
+description: "Defend Vaporizer Sweep is the top player's answer to that lockdown attack: widen your base, press your shoulder into their chest and work your leg free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Vaporizer sweep defense in BJJ. Learn to counter lockdown w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defend Vaporizer Sweep",
-  "description": "Master Vaporizer sweep defense in BJJ. Learn to counter lockdown whip-up sweeps, maintain top position, and escape to half guard with proven defensive techniques.",
+  "description": "Defend Vaporizer Sweep is the top player\u0027s answer to that lockdown attack: widen your base, press your shoulder into their chest and work your leg free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Vaporizer sweep defense in BJJ. Learn to counter lockdown w
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Defend Vaporizer Sweep", "item": "https://bjjgraph.org/Transitions/Defend-Vaporizer-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Vaporizer sweep defense in BJJ. Learn to counter lockdown w
   "@type": "DefinedTerm",
   "name": "Defend Vaporizer Sweep",
   "description": "Defend Vaporizer Sweep is the top player's defensive sequence against the 10th Planet Vaporizer, using base widening, shoulder pressure, and systematic lockdown clearing to neutralize whip-up sweeps and escape to half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -168,7 +168,7 @@ Successful execution requires reading the bottom player's specific sweep attempt
 
 - **Recognize sweep direction and type**: Identify whether the bottom player is attempting an Old School sweep using a lateral roll with poste...
 
-- **Widen base and lower center of gravity**: Immediately sprawl your free leg out to the side opposite the sweep direction, posting your foot wid...
+- **Widen base and lower center of gravity**: Immediately sprawl your free leg out to the side you are being swept toward, posting your foot wide ...
 
 - **Drive shoulder pressure into opponent's chest**: Commit heavy shoulder pressure into the bottom player's upper chest and shoulder area, pinning them ...
 

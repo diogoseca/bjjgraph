@@ -4,7 +4,7 @@
 
 ---
 title: "Elevator Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Elevator Sweep from butterfly guard. Complete guide to hook elevation, overhook control, and sweep execution for BJJ practitioners at all levels."
+description: "The Elevator Sweep sets both butterfly hooks inside their thighs and an overhook on one arm. You lift and pull at once, tipping them over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Elevator Sweep from butterfly guard. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elevator Sweep",
-  "description": "Master the Elevator Sweep from butterfly guard. Complete guide to hook elevation, overhook control, and sweep execution for BJJ practitioners at all levels.",
+  "description": "The Elevator Sweep sets both butterfly hooks inside their thighs and an overhook on one arm. You lift and pull at once, tipping them over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Elevator Sweep from butterfly guard. Complete guide to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Elevator Sweep", "item": "https://bjjgraph.org/Transitions/Elevator-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Elevator Sweep from butterfly guard. Complete guide to 
   "@type": "DefinedTerm",
   "name": "Elevator Sweep",
   "description": "The Elevator Sweep is a butterfly guard reversal where the seated bottom player uses both hooks to elevate the opponent's hips while pulling with an overhook, tipping them over to land in top mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

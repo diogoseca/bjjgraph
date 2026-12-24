@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the New York Control Escape from top position. Step-by-step overhook extraction, posture recovery, and guard passing mechanics against rubber guard."
+description: "The New York Control Escape starts with a wide, low base. Move your hips toward the trapped arm, rotate that shoulder forward and draw your elbow out."
 ---
 
 
@@ -117,7 +117,7 @@ description: "Complete guide to executing the New York Control Escape from top p
       "name": "How do you prevent being swept during the lateral weight shift phase of the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maintain a wide base with knees spread beyond shoulder width and hips heavy on the mat throughout the lateral shift. Your free hand should be prepared to post on the mat opposite to the shift direction if you feel sweep pressure. Move your weight laterally in small increments rather than committing large positional changes that compromise balance. If sweep momentum develops despite your base, immediately abandon the escape attempt and prioritize base recovery before the sweep completes, potentially accepting half guard rather than a full sweep to mount."
+        "text": "Maintain a wide base with knees spread beyond shoulder width and hips heavy on the mat throughout the lateral shift. Your free hand should be prepared to post on the mat on the side you are being swept toward if you feel sweep pressure. Move your weight laterally in small increments rather than committing large positional changes that compromise balance. If sweep momentum develops despite your base, immediately abandon the escape attempt and prioritize base recovery before the sweep completes, potentially accepting half guard rather than a full sweep to mount."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Complete guide to executing the New York Control Escape from top p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control Escape Attacker",
-  "description": "Complete guide to executing the New York Control Escape from top position. Step-by-step overhook extraction, posture recovery, and guard passing mechanics against rubber guard.",
+  "description": "The New York Control Escape starts with a wide, low base. Move your hips toward the trapped arm, rotate that shoulder forward and draw your elbow out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the New York Control Escape from top p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -262,7 +262,7 @@ Executing the New York Control Escape requires the top player to override natura
 
 - **Bottom player deepens overhook and re-engages arm control during extraction attempt** (Effectiveness: High) - Your Response: Reset to defensive base position and wait for the next grip adjustment window. Attempting to force the extraction against a freshly deepened overhook wastes energy and increases submission exposure. Look for the bottom player to transition between attacks as this creates momentary looseness. → Leads to [[Positions/Rubber Guard/New York Control]]
 - **Bottom player initiates triangle setup by shooting leg around neck during arm extraction** (Effectiveness: High) - Your Response: Immediately retract your arm and tuck chin to chest while pinching elbows tight to ribs. If the leg has crossed your neck, drive your head into their hip and work to posture through the partially locked triangle before it tightens. Prevent the ankle from locking behind their knee. → Leads to [[Positions/Rubber Guard/New York Control]]
-- **Bottom player uses hip bump or overhook leverage to sweep during lateral angle creation** (Effectiveness: Medium) - Your Response: Post your free hand wide to the mat on the opposite side of the sweep direction while driving your hip weight downward. If the sweep begins to succeed, immediately abandon the escape attempt and focus on base recovery. Consider a controlled transition to half guard rather than being fully swept to mount. → Leads to [[Positions/Half Guard]]
+- **Bottom player uses hip bump or overhook leverage to sweep during lateral angle creation** (Effectiveness: Medium) - Your Response: Post your free hand wide to the mat on the side you are being swept toward while driving your hip weight downward. If the sweep begins to succeed, immediately abandon the escape attempt and focus on base recovery. Consider a controlled transition to half guard rather than being fully swept to mount. → Leads to [[Positions/Half Guard]]
 - **Bottom player transitions to gogoplata by shooting shin across throat as space is created** (Effectiveness: Medium) - Your Response: Tuck chin aggressively to chest and drive your head toward the mat on the side away from the incoming shin. If possible, stack their hips by driving forward to compress the shin angle. Standing up explosively can also create enough distance to clear the shin before it settles across the throat. → Leads to [[Positions/Rubber Guard/New York Control]]
 
 

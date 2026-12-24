@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Flattened Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from flattened half guard top. Expert guide covering grip capture, pressure finishing mechanics, and counter management."
+description: "The Kimura from Flattened Half Guard keeps your chest on the bottom player while you catch their far wrist, slide your far arm under the elbow and turn it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from flattened half guard top. Exp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Flattened Half Guard",
-  "description": "Master the Kimura shoulder lock from flattened half guard top. Expert guide covering grip capture, pressure finishing mechanics, and counter management.",
+  "description": "The Kimura from Flattened Half Guard keeps your chest on the bottom player while you catch their far wrist, slide your far arm under the elbow and turn it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura shoulder lock from flattened half guard top. Exp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Flattened Half Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Flattened-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Flattened Half Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Flattened-Half-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Kimura shoulder lock from flattened half guard top. Exp
   "@type": "DefinedTerm",
   "name": "Kimura from Flattened Half Guard",
   "description": "The Kimura from Flattened Half Guard is a top-position shoulder lock that captures the bottom player's far arm in a figure-four grip while sustained chest pressure pins them flat, stripping away the hip mobility they need to defend the rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

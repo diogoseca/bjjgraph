@@ -4,7 +4,7 @@
 
 ---
 title: "Combat Base Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Combat Base bottom in BJJ. Guard player's guide to retaining guard, sweeping the passer along the diagonal weakness, and recovering position from the bottom."
+description: "Combat Base Bottom faces a passer kneeling inside your legs. Fight their grips early, keep your hips mobile and sweep from their knee toward the planted foot."
 ---
 
 
@@ -97,7 +97,7 @@ description: "Master Combat Base bottom in BJJ. Guard player's guide to retainin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Combat Base Bottom",
-  "description": "Master Combat Base bottom in BJJ. Guard player's guide to retaining guard, sweeping the passer along the diagonal weakness, and recovering position from the bottom.",
+  "description": "Combat Base Bottom faces a passer kneeling inside your legs. Fight their grips early, keep your hips mobile and sweep from their knee toward the planted foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -122,13 +122,13 @@ description: "Master Combat Base bottom in BJJ. Guard player's guide to retainin
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Combat Base Bottom",
-      "item": "https://bjjgraph.org/Positions/Combat-Base-Bottom"
+      "item": "https://bjjgraph.org/Positions/Combat-Base/Bottom"
     }
   ]
 }

@@ -116,13 +116,13 @@ description: "Aoki Lock Control bottom perspective: Recognize the foot orientati
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Aoki Lock Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Aoki-Lock-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Aoki-Lock-Control/Bottom"
     }
   ]
 }

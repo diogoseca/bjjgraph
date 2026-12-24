@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Twister Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the calf slicer from twister control. Step-by-step finishing mechanics, setup requirements, and counter responses for BJJ practitioners."
+description: "Twister Control already twists their spine and holds a leg, which limits escapes from the Calf Slicer. Keep that structure while your shin goes in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the calf slicer from twister control. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Twister Control Attacker",
-  "description": "Learn to attack with the calf slicer from twister control. Step-by-step finishing mechanics, setup requirements, and counter responses for BJJ practitioners.",
+  "description": "Twister Control already twists their spine and holds a leg, which limits escapes from the Calf Slicer. Keep that structure while your shin goes in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the calf slicer from twister control. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Twister Control",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Twister-Control"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Twister-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Twister-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Twister-Control/Attacker"
     }
   ]
 }

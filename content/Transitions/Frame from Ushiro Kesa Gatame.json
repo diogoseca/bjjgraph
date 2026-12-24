@@ -1,6 +1,6 @@
 {
   "name": "Frame from Ushiro Kesa Gatame",
-  "description": "Master the frame escape from Ushiro Kesa Gatame in BJJ. Complete guide to defensive framing mechanics, hip escape timing, and guard recovery from reverse pin.",
+  "description": "Frame from Ushiro Kesa Gatame sets your far forearm on their near hip. A controlled bridge and repeated hip escapes add up until a knee fits between you.",
   "summary": "Frame from Ushiro Kesa Gatame is an energy-efficient escape where the bottom player wedges forearm frames against the top player's hip and shoulder, then chains incremental hip escapes to accumulate space and recover half guard.",
   "tags": [
     "bjj",
@@ -371,7 +371,7 @@
   },
   "defender": {
     "name": "Frame from Ushiro Kesa Gatame Defender",
-    "description": "Learn to prevent and counter the frame escape from Ushiro Kesa Gatame. Master pressure maintenance, frame neutralization, and transition timing to maintain top control.",
+    "description": "Stopping the Frame from Ushiro Kesa Gatame: drive your hips through their frames, move toward North-South, or attack the near arm while the far one frames.",
     "overview": "Defending against the frame escape from Ushiro Kesa Gatame means maintaining your dominant top control while denying the bottom player the structural frames and incremental space they need for hip escapes and knee insertion. Your primary tool is consistent hip pressure combined with a low chest position that prevents effective frame establishment. When the bottom player initiates frames, your response must address the structural barrier without abandoning the crushing pressure that makes the position dominant. The key defensive insight is that frame escapes require incremental space accumulation protected by active frames, and collapsing any single increment before the next hip escape prevents the entire escape chain from progressing. Skilled defenders convert frame escape attempts into submission opportunities or positional advancement to north-south or mount.",
     "key_principles": [
       "Maintain constant heavy hip pressure on the opponent's chest to deny the base space needed for effective frame establishment",

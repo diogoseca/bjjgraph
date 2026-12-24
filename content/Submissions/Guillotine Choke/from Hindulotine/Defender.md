@@ -121,19 +121,19 @@ description: "Guillotine Choke from Hindulotine (defender): Manage posture and i
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Hindulotine",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Hindulotine"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Hindulotine/Defender"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Hindulotine/Defender"
     }
   ]
 }

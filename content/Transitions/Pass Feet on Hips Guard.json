@@ -1,6 +1,6 @@
 {
   "name": "Pass Feet on Hips Guard",
-  "description": "Master passing the feet on hips guard in BJJ. Complete guide to breaking leg frames, establishing grip control, and executing systematic passes from top.",
+  "description": "Pass Feet on Hips Guard starts with both pant legs gripped at the knees. You push one foot off your hip, pin that leg to the mat and then deal with the other.",
   "tags": [
     "guard-passing",
     "feet-on-hips",
@@ -124,7 +124,7 @@
   ],
   "attacker": {
     "name": "Pass Feet on Hips Guard Attacker",
-    "description": "Complete attacking guide to passing feet on hips guard in BJJ. Grip control sequences, frame-breaking methodology, and systematic passing chains from top position.",
+    "description": "Pass Feet on Hips Guard grips both pants legs at the knees and drives forward. Redirect one foot, pin that leg, move the other and pass to the side.",
     "overview": "The attacker in this transition is the top player working to dismantle the guard player's feet-on-hips frames and advance to a dominant passing position. Your primary objective is establishing knee-level pants grips that neutralize the pushing power of the opponent's legs, then systematically breaking one frame at a time to create asymmetry in their defensive structure. The pass demands patience, methodical grip fighting, and precise timing rather than explosive athleticism. Rushing into the pass without controlling the knees is the most common tactical error, as the guard player retains full extension capability to push you away or set up sweeps. Success requires reading the guard player's adjustments and attacking during their transitional moments when frame integrity is momentarily compromised.",
     "key_principles": [
       "Control the knees before anything else—bilateral pants grips at or below the knees neutralize the guard player's primary pushing frames and create the foundation for all passing chains",
@@ -398,7 +398,7 @@
   },
   "defender": {
     "name": "Pass Feet on Hips Guard Defender",
-    "description": "Complete defensive guide to retaining feet on hips guard against passing attempts in BJJ. Grip fighting, frame recovery, guard transitions, and counter-sweep strategies.",
+    "description": "As the guard player facing Pass Feet on Hips Guard, strip the grips at your knees first. Keep your hips raised and turn with them as they circle.",
     "overview": "The defender in this transition is the guard player working to maintain feet-on-hips guard structure against a systematic passing attempt. Your primary objective is preventing the top player from establishing dominant pants grips at your knees, which are the foundation of their passing sequence. When grips are established, your focus shifts to fighting those grips, maintaining hip elevation and frame integrity, and transitioning to alternative guard configurations before your frames are broken. The defensive framework follows a clear priority hierarchy: first maintain feet-on-hips frames, second transition to a more controlling guard like De La Riva or spider guard, third insert a half guard hook as a last defensive layer, and finally recover closed guard if all open guard retention fails. Active grip fighting and constant hip mobility are essential—static defense against a methodical passer will eventually fail regardless of frame strength.",
     "key_principles": [
       "Fight grips relentlessly—preventing the passer from establishing pants control at your knees is your first and most important defensive priority",

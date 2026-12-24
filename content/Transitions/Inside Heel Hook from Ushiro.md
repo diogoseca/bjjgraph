@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Ushiro | BJJ Technique | BJJ Graph"
-description: "Master the Inside Heel Hook from Ushiro Ashi-Garami. Step-by-step finishing mechanics with adjusted grips for reversed leg entanglement. Success rates: 30-65%."
+description: "The Inside Heel Hook from Ushiro Ashi-Garami keeps the grip close to your own hip. Trap the heel on your chest and turn the whole upper body slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Heel Hook from Ushiro Ashi-Garami. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Ushiro",
-  "description": "Master the Inside Heel Hook from Ushiro Ashi-Garami. Step-by-step finishing mechanics with adjusted grips for reversed leg entanglement. Success rates: 30-65%.",
+  "description": "The Inside Heel Hook from Ushiro Ashi-Garami keeps the grip close to your own hip. Trap the heel on your chest and turn the whole upper body slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Inside Heel Hook from Ushiro Ashi-Garami. Step-by-step 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Heel Hook from Ushiro", "item": "https://bjjgraph.org/Transitions/Inside-Heel-Hook-from-Ushiro" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Inside Heel Hook from Ushiro Ashi-Garami. Step-by-step 
   "@type": "DefinedTerm",
   "name": "Inside Heel Hook from Ushiro",
   "description": "The Inside Heel Hook from Ushiro is a leg-lock finish executed from the reversed Ushiro Ashi-Garami entanglement, attacking the knee's rotational integrity with grips kept tight to your own hip line rather than reaching across the opponent's inverted body.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

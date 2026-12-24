@@ -4,7 +4,7 @@
 
 ---
 title: "Tarikoplata from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Tarikoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Tarikoplata from Closed Guard adds a second lever to the Omoplata. Your hips drive the shoulder while your grip on the wrist stops them rolling free."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Tarikoplata in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tarikoplata from Closed Guard Attacker",
-  "description": "How to execute Tarikoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Tarikoplata from Closed Guard adds a second lever to the Omoplata. Your hips drive the shoulder while your grip on the wrist stops them rolling free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Tarikoplata in BJJ. Attacking perspective with setu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Tarikoplata from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Tarikoplata-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Tarikoplata/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Tarikoplata-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Tarikoplata/from-Closed-Guard/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Squid to Ringworm Guard | BJJ Technique | BJJ Graph"
-description: "Master the Squid to Ringworm Guard transition in BJJ. Learn lapel reconfiguration, timing, and grip management for advanced open guard cycling."
+description: "Squid to Ringworm Guard reroutes the gi lapel from one wrap into the other around the opponent's leg. It opens new angles for sweeps and back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Squid to Ringworm Guard transition in BJJ. Learn lapel 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid to Ringworm Guard",
-  "description": "Master the Squid to Ringworm Guard transition in BJJ. Learn lapel reconfiguration, timing, and grip management for advanced open guard cycling.",
+  "description": "Squid to Ringworm Guard reroutes the gi lapel from one wrap into the other around the opponent\u0027s leg. It opens new angles for sweeps and back takes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Squid to Ringworm Guard transition in BJJ. Learn lapel 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Squid to Ringworm Guard", "item": "https://bjjgraph.org/Transitions/Squid-to-Ringworm-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Squid to Ringworm Guard transition in BJJ. Learn lapel 
   "@type": "DefinedTerm",
   "name": "Squid to Ringworm Guard",
   "description": "Squid to Ringworm Guard is a bottom-player lapel reconfiguration that reroutes the gi lapel from the Squid wrap into the Ringworm wrap around the opponent's leg, opening new sweep and back-take angles while the opponent re-adapts.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

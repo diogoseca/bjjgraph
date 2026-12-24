@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine Variation Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the arm-in guillotine variation from top guillotine control. Setup recognition, grip mechanics, finishing details, and counter management."
+description: "The Arm in Guillotine Variation changes your wrist angle once their arm is inside. Thread deeper, clasp, sprawl and lift your elbow toward the ceiling."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the arm-in guillotine variation from top guillotine
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine Variation Attacker",
-  "description": "How to execute the arm-in guillotine variation from top guillotine control. Setup recognition, grip mechanics, finishing details, and counter management.",
+  "description": "The Arm in Guillotine Variation changes your wrist angle once their arm is inside. Thread deeper, clasp, sprawl and lift your elbow toward the ceiling.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the arm-in guillotine variation from top guillotine
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

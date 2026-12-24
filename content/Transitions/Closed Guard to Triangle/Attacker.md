@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard to Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Closed Guard to Triangle, from your back: take collar and sleeve grips, pull one arm across, open your ankles and throw a leg over their shoulder to lock up."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard to Triangle Attacker",
-  "description": "How to execute Closed Guard to Triangle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Closed Guard to Triangle, from your back: take collar and sleeve grips, pull one arm across, open your ankles and throw a leg over their shoulder to lock up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspect
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Monoplata from Mount",
   "summary": "The Monoplata from Mount is an advanced shoulder lock that isolates one arm and uses a leg-based figure-four from the dominant mount to torque the shoulder joint, forcing a tap while closing off common omoplata escape routes.",
-  "description": "Master Monoplata from Mount in BJJ. Complete safety guide covering setup, execution, and injury prevention. Success rates: Beginner 25%, Intermediate 40%, Advanced 55%.",
+  "description": "The Monoplata from Mount starts in a high mount with an isolated arm. Swing a leg over the head, thread it through and add pressure bit by bit.",
   "tags": [
     "bjj",
     "submission",
@@ -159,7 +159,7 @@
   ],
   "attacker": {
     "name": "Monoplata from Mount Attacker",
-    "description": "How to execute Monoplata from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Monoplata from Mount climbs high toward their head. Hold one arm, swing the leg on that side over their head, thread it through and lock a figure four.",
     "overview": "The Monoplata from Mount is an advanced shoulder lock submission that combines elements of the traditional omoplata with mounted control. This technique targets the opponent's shoulder joint and rotator cuff by isolating one arm and applying rotational pressure through a leg-based figure-four configuration. From the mount position, the attacker transitions to isolate the opponent's arm, threads their leg through to create the lock, and applies controlled pressure to force the tap. The monoplata is particularly effective against opponents who defend by framing with their arms or attempting to create distance from mount. Unlike the traditional omoplata which is executed from guard positions, the monoplata from mount provides superior control and eliminates many common escape routes. The technique requires excellent hip mobility, precise timing, and thorough understanding of shoulder mechanics to execute safely. When performed correctly, the monoplata creates an inescapable position where the opponent must tap or risk serious shoulder injury. This submission has gained popularity in modern no-gi grappling due to its effectiveness against athletic opponents who maintain strong defensive frames from bottom mount.",
     "key_principles": [
       "Isolate one arm completely before attempting the lock configuration",
@@ -518,7 +518,7 @@
   },
   "defender": {
     "name": "Monoplata from Mount Defender",
-    "description": "How to defend against Monoplata from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Monoplata from Mount centers on the leg swinging over your head. Grab it with your free hand, or bridge toward the trapped arm as it threads.",
     "overview": "Defending the Monoplata from Mount requires early recognition and immediate preventive action, as once the figure-four leg configuration is fully locked, escape options diminish rapidly and the shoulder joint faces catastrophic risk. The defender's primary challenge is that the monoplata attack originates from mount—already the most dominant position in grappling—meaning any defensive failure carries double consequences: continued submission threat and persistent positional disadvantage.\n\nThe defensive framework centers on three time-dependent phases. In the early phase, before the attacker threads their leg, the defender must prevent arm isolation by keeping elbows tight, denying the high mount position, and disrupting the attacker's base through timed bridging. During the mid-phase, as the attacker swings their leg over, the defender's priority shifts to grabbing the threading leg and preventing the figure-four from closing. In the late phase, with the lock partially or fully established, the defender must protect the shoulder by turning toward the trapped arm, clasping hands to prevent extension, and seeking emergency escapes before pressure is applied.\n\nSuccessful defense requires understanding that the monoplata becomes exponentially harder to escape at each stage of completion. Prevention is worth ten times more than late-stage escape. Defenders who recognize the setup indicators early—arm isolation attempts, high mount advancement, and the distinctive leg swing—can interrupt the attack before it reaches the danger zone. Training should emphasize recognition speed and early-stage prevention over desperate late-stage escapes, while maintaining the composure needed to execute technical defense under the pressure of bottom mount.",
     "key_principles": [
       "Prevent arm isolation as the absolute first priority—keep elbows tight to your ribs and never allow one arm to be pinned away from your body",

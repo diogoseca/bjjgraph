@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Triangle Control | BJJ Submission | BJJ Graph"
-description: "Master the triangle choke finish from triangle control. Learn precise angle adjustments, hip elevation, and squeeze mechanics to tap opponents consistently."
+description: "The Triangle Choke from Triangle Control finishes a lock that is already closed. Tighten it, walk your shoulders to angle off and pull their arm across."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the triangle choke finish from triangle control. Learn prec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Triangle Control",
-  "description": "Master the triangle choke finish from triangle control. Learn precise angle adjustments, hip elevation, and squeeze mechanics to tap opponents consistently.",
+  "description": "The Triangle Choke from Triangle Control finishes a lock that is already closed. Tighten it, walk your shoulders to angle off and pull their arm across.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the triangle choke finish from triangle control. Learn prec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Triangle Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Triangle-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Triangle Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Triangle-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the triangle choke finish from triangle control. Learn prec
   "@type": "DefinedTerm",
   "name": "Triangle Choke from Triangle Control",
   "description": "The triangle choke from triangle control is a blood choke finished by squeezing the legs around the opponent's neck and one trapped arm at a 30-45 degree angle, compressing both carotid arteries to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -174,7 +174,7 @@ The finish timeline is surprisingly short once mechanics are correct. A properly
 ### Execution Steps
 
 
-- **Verify and tighten the lock**: Confirm that your ankles are crossed high behind the opponent's neck with your choking leg's hamstri...
+- **Verify and tighten the lock**: Confirm that your shin lies high across the back of the opponent's neck and its ankle is tucked behi...
 
 - **Cut the angle**: Walk on your shoulder blades to pivot your body 30-45 degrees off the opponent's centerline. Your ch...
 
@@ -232,7 +232,7 @@ The finish timeline is surprisingly short once mechanics are correct. A properly
 ### Recognition Cues
 
 
-- Feeling both of the opponent's legs wrap around your head and one shoulder with ankles crossing behind your neck, creating triangular compression
+- Feeling both of the opponent's legs wrap around your head and one shoulder with one shin across the back of your neck, creating triangular compression
 
 - One arm trapped inside the leg configuration alongside your neck while your other arm remains free outside the triangle
 

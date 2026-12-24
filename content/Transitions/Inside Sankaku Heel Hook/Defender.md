@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku Heel Hook Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defender guide for surviving the Inside Sankaku Heel Hook. Recognition cues, grip defense sequences, escape mechanics, and critical safety awareness for defending against inside heel hooks."
+description: "Defending the Inside Sankaku Heel Hook begins with hiding your heel against your own hip, toes turned in. Then strip their grip off with both hands."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Complete defender guide for surviving the Inside Sankaku Heel Hook
       "name": "How do you know when it is too late to escape and you must tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when all three conditions are present: (1) the opponent has a secure two-on-one grip with wrist blade against your Achilles tendon, (2) your foot is tucked into their armpit with elbows tight, and (3) you feel any rotational pressure beginning on your heel. The inside heel hook damages ligaments before pain fully registers, meaning that if you wait until it hurts to tap, the damage has already occurred. When in doubt, tap. No training session or competition result is worth a destroyed knee joint."
+        "text": "Tap immediately when the opponent has a secure two-on-one grip with wrist blade against your Achilles tendon and your foot is tucked into their armpit with elbows tight; at the very latest, tap the instant the heel rotates. The inside heel hook damages ligaments before pain fully registers, meaning that if you wait until it hurts to tap, the damage has already occurred. When in doubt, tap. No training session or competition result is worth a destroyed knee joint."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Complete defender guide for surviving the Inside Sankaku Heel Hook
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku Heel Hook Defender",
-  "description": "Complete defender guide for surviving the Inside Sankaku Heel Hook. Recognition cues, grip defense sequences, escape mechanics, and critical safety awareness for defending against inside heel hooks.",
+  "description": "Defending the Inside Sankaku Heel Hook begins with hiding your heel against your own hip, toes turned in. Then strip their grip off with both hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defender guide for surviving the Inside Sankaku Heel Hook
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -230,7 +230,7 @@ Defending the Inside Sankaku Heel Hook is one of the most urgent and high-stakes
 - Protect the heel first and always—hide it against your own hip with toes turned inward before addressing any other aspect of the position
 - Never turn into the opponent attempting to pass the knee line as this leads directly to Saddle or exposes the heel more completely
 - Address the submission threat before the positional escape—a heel hook can finish in milliseconds while positional escapes take seconds
-- Tap immediately when the opponent has secured a full two-on-one grip with wrist blade positioned and begins applying rotational force
+- Tap immediately when the opponent has secured a full two-on-one grip with wrist blade positioned and you cannot free the heel; do not wait for the rotation
 - Create escape distance by moving hips away from the opponent rather than trying to push through their control
 - Use both hands to fight grips when the heel is threatened—positional frames are secondary to grip defense in this position
 

@@ -1,7 +1,7 @@
 {
   "name": "Posture Up from Triangle",
   "summary": "Posture Up from Triangle is a top-position triangle escape where the trapped player connects their hands behind the opponent's hips and drives spinal extension through the posterior chain to relieve carotid pressure and recover to open guard top.",
-  "description": "Master the Posture Up from Triangle escape in BJJ. Break triangle control with systematic posture recovery to reach open guard safely and effectively.",
+  "description": "Posture Up from Triangle starts with your hands connected behind their hips. Tuck your chin, drive your hips forward and up, and pull your head free.",
   "tags": [
     "bjj",
     "transition",
@@ -352,8 +352,8 @@
       },
       {
         "question": "What is the most critical safety consideration when attempting to posture up from a tight triangle?",
-        "answer": "The most critical safety consideration is recognizing when the choke is tight enough to cause unconsciousness and tapping before losing consciousness. A properly locked triangle with optimal angle and hip extension compresses the carotid arteries, and unconsciousness can occur in 4-8 seconds without warning signs. If you feel significant bilateral neck pressure, tunnel vision, lightheadedness, or visual changes, tap immediately. Never fight a fully locked triangle past the point of safety—the posture-up is an early-to-mid-stage escape, not a survival technique against a fully sunk choke.",
-        "answer_line": "Tap before losing consciousness",
+        "answer": "The most critical safety consideration is to tap as soon as the choke is sealed and posture does not relieve it. A properly locked triangle with optimal angle and hip extension compresses the carotid arteries, and unconsciousness can occur in 4-8 seconds without warning signs. Once it presses on both sides of your neck and you cannot relieve it, tap immediately; tunnel vision or lightheadedness come too late. Never fight a fully locked triangle past the point of safety—the posture-up is an early-to-mid-stage escape, not a survival technique against a fully sunk choke.",
+        "answer_line": "Tap as soon as the choke is sealed",
         "distractors": {
           "plausible": [
             "Rely on warning signs first",
@@ -365,7 +365,7 @@
         }
       }
     ],
-    "safety_considerations": "The triangle choke compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Always tap early if you feel significant bilateral neck pressure, tunnel vision, or lightheadedness. When drilling, communicate with your partner about pressure levels and establish clear tap signals. Never attempt to fight through a fully locked triangle with maximum pressure—recognize when the choke has progressed past the escape window and accept the tap. Training safety requires honest assessment of position severity and willingness to reset rather than risk injury or loss of consciousness.",
+    "safety_considerations": "The triangle choke compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Tap as soon as the triangle presses on both sides of your neck and posture does not relieve it; tunnel vision or lightheadedness mean you are late. When drilling, communicate with your partner about pressure levels and establish clear tap signals. Never attempt to fight through a fully locked triangle with maximum pressure—recognize when the choke has progressed past the escape window and accept the tap. Training safety requires honest assessment of position severity and willingness to reset rather than risk injury or loss of consciousness.",
     "clips": [
       {
         "id": "HLWwfq8FNMI",

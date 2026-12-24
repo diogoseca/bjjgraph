@@ -62,7 +62,7 @@ for (const frame of ["gi", "nogi"]) {
   });
 }
 
-// THE BELT'S POOL NEVER LEAVES THE OPPONENT WITHOUT A MOVE (v1.424.13). In a belt test the opponent goes only for finishes of the
+// THE BELT'S POOL NEVER LEAVES THE OPPONENT WITHOUT A MOVE (v1.425.4). In a belt test the opponent goes only for finishes of the
 // belt's pool, and prefers positional moves of it. Where they hold finishes alone and none is in the pool, nothing was left: the
 // test ended on the spot, on points. There, and only there, they play what they hold. Counted here per belt and ruleset over
 // every seat; at every other seat the options are the pool's own, compared against the rule as it stood before, written out below.

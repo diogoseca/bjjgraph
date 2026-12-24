@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Truck | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Truck position in BJJ. Complete guide covering boot clearing, leg extraction, granby roll mechanics, and scramble recovery techniques."
+description: "The Escape from Truck protects your neck, pushes their boot foot off your hip, then pulls your trapped leg free so you can roll out with a Granby."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Truck position in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Truck",
-  "description": "Master the Escape from Truck position in BJJ. Complete guide covering boot clearing, leg extraction, granby roll mechanics, and scramble recovery techniques.",
+  "description": "The Escape from Truck protects your neck, pushes their boot foot off your hip, then pulls your trapped leg free so you can roll out with a Granby.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Escape from Truck position in BJJ. Complete guide cover
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape from Truck", "item": "https://bjjgraph.org/Transitions/Escape-from-Truck" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Escape from Truck position in BJJ. Complete guide cover
   "@type": "DefinedTerm",
   "name": "Escape from Truck",
   "description": "The Escape from Truck is a defensive sequence from truck bottom that systematically clears boot pressure, extracts the trapped leg, and uses a granby roll to recover guard or reverse to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -254,7 +254,7 @@ Timing is essential when executing this escape. Attempting to escape when the tr
 **Granby Roll Escape**: The primary escape method where you clear the boot, tuck your head, post on your shoulder, and roll your hips over in a backward somersault motion to break free from the leg entanglement and achieve guard recovery or a scramble to top position. (When to use: When boot pressure has been cleared or reduced and the opponent's weight is committed forward or to one side, creating space for the roll)
 
 
-**Forward Roll to Top**: Rolling forward over your own head using the opponent's leg entanglement as a pivot point, ending up in a top position. This escape uses the opponent's leg control against them by rolling through rather than fighting out of the entanglement directly. (When to use: When the opponent attacks the calf slicer and extends your trapped leg, creating the leverage needed for a forward roll escape that ends in deep half guard or top position)
+**Forward Roll to Top**: Rolling forward over your own head using the opponent's leg entanglement as a pivot point, ending up in a top position. This escape uses the opponent's leg control against them by rolling through rather than fighting out of the entanglement directly. (When to use: When the opponent goes for the calf slicer and you have straightened the trapped leg, which gives the leverage for a forward roll that ends in deep half guard or top position. Never roll while your knee is folded over their shin)
 
 
 **Hip Escape to Half Guard**: A more conservative escape using repeated shrimping movements to create angular separation between your trapped leg and the opponent's entangling legs, eventually extracting the leg and recovering half guard or knee shield position. (When to use: When the opponent has loose upper body control but strong boot and leg entanglement, making rolling escapes risky but shrimping effective for incremental space creation)

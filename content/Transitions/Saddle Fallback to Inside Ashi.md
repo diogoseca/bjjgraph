@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Fallback to Inside Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Saddle Fallback to Inside Ashi in BJJ. Learn when and how to retreat from a compromised saddle to preserve leg entanglement control."
+description: "The Saddle Fallback to Inside Ashi is a retreat when your Saddle is breaking. You hold the ankle or heel while your legs shift to Inside Ashi-Garami."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Saddle Fallback to Inside Ashi in BJJ. Learn when and h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Fallback to Inside Ashi",
-  "description": "Master the Saddle Fallback to Inside Ashi in BJJ. Learn when and how to retreat from a compromised saddle to preserve leg entanglement control.",
+  "description": "The Saddle Fallback to Inside Ashi is a retreat when your Saddle is breaking. You hold the ankle or heel while your legs shift to Inside Ashi-Garami.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Saddle Fallback to Inside Ashi in BJJ. Learn when and h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Saddle Fallback to Inside Ashi", "item": "https://bjjgraph.org/Transitions/Saddle-Fallback-to-Inside-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Saddle Fallback to Inside Ashi in BJJ. Learn when and h
   "@type": "DefinedTerm",
   "name": "Saddle Fallback to Inside Ashi",
   "description": "The Saddle Fallback to Inside Ashi is a deliberate positional retreat from a compromised Saddle to the foundational Inside Ashi-Garami, trading the saddle's dominance to preserve leg-entanglement control and sustain the leg-lock attack.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

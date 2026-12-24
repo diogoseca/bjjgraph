@@ -27,8 +27,8 @@ description: "Crackhead Control is a high rubber-guard clinch that reinforces Mi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Crackhead Control", "item": "https://bjjgraph.org/Positions/Crackhead-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Crackhead Control", "item": "https://bjjgraph.org/Positions/Rubber-Guard/Crackhead-Control" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Crackhead Control is a high rubber-guard clinch that reinforces Mi
   "@type": "DefinedTerm",
   "name": "Crackhead Control",
   "description": "Crackhead Control is a high rubber-guard clinch that reinforces Mission Control by bringing the second leg high behind the opponent's head, helping retain posture control while the arms remain inside.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

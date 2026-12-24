@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based blood choke mechanics, bilateral pressure, safety protocols, and finishing from mount and side control."
+description: "The Ezekiel Choke uses your own gi sleeve as a fulcrum to squeeze the neck. It works from Mount, Side Control and other top pins, even with their hands free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based bl
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Ezekiel Choke",
-  "description": "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based blood choke mechanics, bilateral pressure, safety protocols, and finishing from mount and side control.",
+  "description": "The Ezekiel Choke uses your own gi sleeve as a fulcrum to squeeze the neck. It works from Mount, Side Control and other top pins, even with their hands free.",
   "alternateName": ["Sode Guruma Jime", "Ezequiel Choke"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based bl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke" }
   ]
 }
@@ -100,7 +100,7 @@ description: "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based bl
   "@type": "DefinedTerm",
   "name": "Ezekiel Choke",
   "description": "The Ezekiel Choke is a gi blood choke that uses your own sleeve as a fulcrum to compress both carotid arteries, finishable from mount, side control, and other dominant top positions even when the opponent's hands are free.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

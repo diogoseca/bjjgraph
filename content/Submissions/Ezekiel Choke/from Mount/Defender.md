@@ -123,19 +123,19 @@ description: "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ezekiel Choke from Mount",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Mount/Defender"
     }
   ]
 }

@@ -129,7 +129,7 @@ description: "Defend against the Technical Mount to S Mount transition in BJJ. L
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

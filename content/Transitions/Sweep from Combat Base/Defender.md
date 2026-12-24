@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Combat Base Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending sweeps from Combat Base in BJJ. Learn to recognize sweep setups, maintain base stability, and counter guard player attacks from combat base."
+description: "Holding Combat Base against a sweep, fight their grips and watch the posted knee. Post your far hand, backstep off the hook or smash through to pass."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Master defending sweeps from Combat Base in BJJ. Learn to recogniz
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Combat Base Defender",
-  "description": "Master defending sweeps from Combat Base in BJJ. Learn to recognize sweep setups, maintain base stability, and counter guard player attacks from combat base.",
+  "description": "Holding Combat Base against a sweep, fight their grips and watch the posted knee. Post your far hand, backstep off the hook or smash through to pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Master defending sweeps from Combat Base in BJJ. Learn to recogniz
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

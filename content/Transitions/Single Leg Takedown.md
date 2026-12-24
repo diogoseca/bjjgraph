@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg Takedown | BJJ Technique | BJJ Graph"
-description: "Master the Single Leg Takedown in BJJ. Complete guide covering entries, finishing mechanics, and defensive counters for standing grappling exchanges."
+description: "The Single Leg Takedown captures one leg from the Clinch and controls their upper body. You drive, trip or dump them while they hop on the other foot."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Single Leg Takedown in BJJ. Complete guide covering ent
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg Takedown",
-  "description": "Master the Single Leg Takedown in BJJ. Complete guide covering entries, finishing mechanics, and defensive counters for standing grappling exchanges.",
+  "description": "The Single Leg Takedown captures one leg from the Clinch and controls their upper body. You drive, trip or dump them while they hop on the other foot.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Single Leg Takedown in BJJ. Complete guide covering ent
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg Takedown", "item": "https://bjjgraph.org/Transitions/Single-Leg-Takedown" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Single Leg Takedown in BJJ. Complete guide covering ent
   "@type": "DefinedTerm",
   "name": "Single Leg Takedown",
   "description": "The Single Leg Takedown is a wrestling-based takedown where you capture one of the opponent's legs while controlling their upper body, off-balancing them onto one foot to drive, trip, or dump them to the mat and establish top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

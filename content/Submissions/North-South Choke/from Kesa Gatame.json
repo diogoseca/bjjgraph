@@ -1,7 +1,7 @@
 {
   "name": "North-South Choke from Kesa Gatame",
   "summary": "The North-South Choke from Kesa Gatame is a blood choke where the top player uses scarf-hold head control to thread the choking arm deep, then rotates toward the opponent's head to compress both carotid arteries with sprawling shoulder pressure.",
-  "description": "Complete guide to the North-South Choke from Kesa Gatame in BJJ. Detailed execution steps, defensive counters, safety protocols, and training progressions.",
+  "description": "The North-South Choke from Kesa Gatame walks your headlock arm deep under the neck, pins the near arm and pivots toward their head before you sprawl.",
   "tags": [
     "bjj",
     "submission",
@@ -151,7 +151,7 @@
   ],
   "attacker": {
     "name": "from Kesa Gatame Attacker",
-    "description": "How to execute the North-South Choke from Kesa Gatame. Step-by-step finishing mechanics, grip details, rotation timing, and counter responses.",
+    "description": "The North-South Choke from Kesa Gatame turns your headlock arm into the choking arm, so there is no new grip to fight for. Rotate with your chest on them.",
     "overview": "Attacking the North-South Choke from Kesa Gatame requires mastering a smooth rotational transition that maintains choking arm depth throughout the movement. The key advantage is that your head-controlling arm from Kesa Gatame becomes the primary choking mechanism, eliminating the separate grip-fighting phase that standard North-South Choke entries demand. Success depends on threading the arm deep before initiating rotation, controlling the near arm to prevent defensive frames, and finishing with heavy sprawl pressure rather than muscular arm squeezing. The transition is most effective when chained after failed Americana or Kimura attempts, as the opponent's tight-elbow defensive posture creates the ideal opening for deeper arm threading and smooth rotation toward the head.",
     "key_principles": [
       "Thread the choking arm to maximum depth under the opponent's neck before initiating any rotation toward North-South",
@@ -458,7 +458,7 @@
   },
   "defender": {
     "name": "from Kesa Gatame Defender",
-    "description": "How to defend and escape the North-South Choke from Kesa Gatame. Recognition cues, early-stage prevention, escape timing, and guard recovery techniques.",
+    "description": "Defending the North-South Choke from Kesa Gatame is timed for their rotation. Frame on the shoulder, tuck your chin and get your knees in to regain guard.",
     "overview": "Defending the North-South Choke from Kesa Gatame requires early recognition of the rotational transition and immediate frame creation to prevent the attacker from settling into the choking position. The critical defensive window occurs during the rotation itself, when the attacker is transitioning between positions and is most vulnerable to guard recovery or re-establishing frames. Once the choke is fully locked with sprawl pressure applied, escape becomes extremely difficult, making prevention and early intervention the primary defensive strategy rather than late-stage escape attempts.\n\nThe defender must prioritize keeping their chin tucked to limit arm threading depth, maintaining frame contact with the attacker's shoulder to block rotation, and being ready to turn into the attacker to recover guard before the rotation completes. Understanding the attacker's sequencing allows the defender to identify which phase the attack is in and apply the appropriate counter at each stage.",
     "key_principles": [
       "Recognize the arm threading phase early - deeper arm depth means less chance of successful defense once rotation begins",

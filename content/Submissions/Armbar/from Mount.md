@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Mount | BJJ Submission | BJJ Graph"
-description: "Master Armbar from Mount in BJJ. Complete safety protocols, setup, execution steps. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "The Armbar from Mount holds the pin while you isolate an arm. Take the wrist with both hands, shift your angle and swing a leg over the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Armbar from Mount in BJJ. Complete safety protocols, setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Mount",
-  "description": "Master Armbar from Mount in BJJ. Complete safety protocols, setup, execution steps. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "The Armbar from Mount holds the pin while you isolate an arm. Take the wrist with both hands, shift your angle and swing a leg over the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Armbar from Mount in BJJ. Complete safety protocols, setup,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Mount", "item": "https://bjjgraph.org/Submissions/Armbar-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Mount", "item": "https://bjjgraph.org/Submissions/Armbar/from-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master Armbar from Mount in BJJ. Complete safety protocols, setup,
   "@type": "DefinedTerm",
   "name": "Armbar from Mount",
   "description": "The Armbar from Mount is an elbow-hyperextension joint lock attacked from the dominant mount, isolating one of the opponent's arms and swinging a leg over their head to extend the trapped elbow against your hips until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

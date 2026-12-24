@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Mount | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from mount with safety protocols, setup, and execution. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "The Americana from Mount turns the shoulder through a bent arm. Control the wrist first, pin the shoulder, walk the arm into place and lock the grip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from mount with safety protocol
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Mount",
-  "description": "Master the Americana shoulder lock from mount with safety protocols, setup, and execution. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "The Americana from Mount turns the shoulder through a bent arm. Control the wrist first, pin the shoulder, walk the arm into place and lock the grip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Americana shoulder lock from mount with safety protocol
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Mount", "item": "https://bjjgraph.org/Submissions/Americana-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Mount", "item": "https://bjjgraph.org/Submissions/Americana/from-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Americana shoulder lock from mount with safety protocol
   "@type": "DefinedTerm",
   "name": "Americana from Mount",
   "description": "Americana from Mount is a high-percentage shoulder lock executed from top mount, pinning the opponent's wrist and shoulder blade to the mat while a figure-four grip forces the arm into external rotation until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
