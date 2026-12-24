@@ -214,10 +214,18 @@ const bootTo = async (page: Page, title: string, book: "on" | "off" = "on", fres
 };
 /** Frames until `s` seconds after the pick, whenever the place was drawn (v1.422.0: at the first frame that holds the curriculum) */
 const recordToPick = (page: Page, s: number) => recordUntil(page, (f) => f.pick != null && f.t >= f.pick + s, 400);
+/** THE FIRST OPENING FLOWN TO ITS END (5 s of the game's clock, it takes 3.7) and read there, once: the restart cases only look at what it
+ *  leaves. Half a second to a call (v1.425.1), where each of the 300 frames was a call of its own that read the whole board for nothing.
+ *  Between two calls the page has its turn, and its CSS transitions, which run on the WALL clock, are waited for: 300 calls had outlasted them. */
+const settle = async (page: Page, j: ReturnType<typeof journey>) => {
+  for (let i = 0; i < 10; i++) await j.advance(500);
+  await j.readerLayoutSettled();
+  return frame(page);
+};
 /** A RESTART onto `title`, from a first opening come to rest on Side Control */
 const restartOn = async (page: Page, title: string, fresh = false) => {
   const j = await bootTo(page, "Side Control Top", "on", fresh);
-  const settled = (await record(page, 300)).at(-1)!;
+  const settled = await settle(page, j);
   expect(settled.pick, "premise: the first opening is over").toBeNull();
   await rigStart(page, title);
   return { j, settled };
@@ -337,8 +345,7 @@ test.describe(`the directed arrival, Book ${book}`, () => {
   });
 
   test(`a restart (Book ${book}) breathes out, holds the old article while it fades, and lands inside the bounds`, async ({ page }) => {
-    await bootTo(page, "Side Control Top", book, true);
-    const settled = (await record(page, 300)).at(-1)!;   // the first opening, settled (3.7 s): where the article sits
+    const settled = await settle(page, await bootTo(page, "Side Control Top", book, true));   // where the article sits
     await rigStart(page, "Mount Top");
     await page.evaluate(() => (window as any).__neural.resetRoll());
     const S = await record(page, 300);
