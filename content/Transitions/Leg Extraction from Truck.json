@@ -429,10 +429,10 @@
       },
       {
         "action": "Attack calf slicer on the partially extracted leg to punish the movement",
-        "when_to_use": "When the bottom player's knee begins driving outward and the leg is partially extending during the extraction spiral",
+        "when_to_use": "When the bottom player's knee begins driving outward and the knee is still bent during the extraction spiral",
         "targets_outcome": "Truck/Bottom",
         "if_successful": "Bottom player must abandon extraction to defend the calf slicer, resetting to full defensive mode and burning energy on submission defense",
-        "risk": "Committing to the calf slicer requires extending the leg further, which may actually accelerate the extraction if the submission is not secured"
+        "risk": "Committing to the calf slicer makes them straighten the leg, which may actually accelerate the extraction if the submission is not secured"
       },
       {
         "action": "Increase boot pressure and flatten with chest weight to restrict hip rotation",
@@ -477,7 +477,7 @@
       },
       {
         "error": "Over-committing to the calf slicer and losing positional control",
-        "consequence": "The calf slicer attempt extends the bottom player's leg further, and if the submission fails, the changed leg position may actually complete the extraction",
+        "consequence": "The calf slicer attempt makes the bottom player straighten the leg, and if the submission fails, the changed leg position may actually complete the extraction",
         "correction": "Use the calf slicer as a threat to disrupt the escape sequence rather than fully committing to the finish. If the bottom player defends the slicer, return to full truck control. Only commit fully when the calf slicer is clearly locked."
       }
     ],
@@ -512,7 +512,7 @@
       },
       {
         "question": "Holding the truck, how do you use the calf slicer threat to stop extraction without losing control?",
-        "answer": "Apply calf slicer pressure as a disruptive threat rather than a full commitment. When you feel the knee driving outward during extraction, apply compression on the calf to force the bottom player to bend their knee sharply and abandon the outward drive. This resets their extraction progress without requiring you to shift your weight significantly or release upper body control. Only escalate to a full calf slicer commitment when the submission is clearly available.",
+        "answer": "Apply calf slicer pressure as a disruptive threat rather than a full commitment. When you feel the knee driving outward during extraction, apply compression on the calf to force the bottom player to abandon the outward drive. This resets their extraction progress without requiring you to shift your weight significantly or release upper body control. Only escalate to a full calf slicer commitment when the submission is clearly available.",
         "answer_line": "Apply threat, don't fully commit",
         "distractors": {
           "plausible": [

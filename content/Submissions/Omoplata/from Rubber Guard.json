@@ -305,9 +305,9 @@
     "flashcards": [
       {
         "question": "What is the primary anatomical target of the omoplata from Rubber Guard?",
-        "answer": "The omoplata targets the shoulder joint, specifically creating rotational force on the rotator cuff, shoulder capsule, and AC joint through external rotation of the humerus while the scapula is fixed by body weight and leg pressure across the upper back.",
+        "answer": "The omoplata targets the shoulder joint, specifically creating rotational force on the rotator cuff, shoulder capsule, and AC joint through internal rotation of the humerus while the scapula is fixed by body weight and leg pressure across the upper back.",
         "safety_critical": false,
-        "answer_line": "Shoulder joint external rotation",
+        "answer_line": "Shoulder joint internal rotation",
         "distractors": {
           "plausible": [
             "Elbow joint hyperextension",

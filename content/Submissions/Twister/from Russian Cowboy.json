@@ -228,7 +228,7 @@
       {
         "counter": "Opponent straightens their body explosively to create distance and relieve the rotational pressure on their spine",
         "effectiveness": "Medium",
-        "your_response": "Tighten the figure-four by driving your top leg down and pulling your bottom leg up while collapsing your chest into their back to eliminate space. If they achieve significant extension, consider transitioning to a calf slicer attack on the now-straightened leg or resetting the position before reattempting the finish.",
+        "your_response": "Tighten the figure-four by driving your top leg down and pulling your bottom leg up while collapsing your chest into their back to eliminate space. If they achieve significant extension, consider resetting the position before reattempting the finish.",
         "targets_outcome": "Russian Cowboy/Top"
       },
       {
@@ -520,7 +520,7 @@
         "when_to_use": "After the figure-four has been established but before the attacker secures head and shoulder control for the rotational finish",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "The figure-four loosens or breaks entirely, allowing you to extract your trapped leg and recover to half guard or scramble to turtle position",
-        "risk": "If extension fails to break the figure-four, you have straightened your leg into a position vulnerable to calf slicer attack and expended significant energy without improving position"
+        "risk": "If extension fails to break the figure-four, you have expended significant energy without improving position"
       },
       {
         "action": "Tuck both arms tight to your body and deny the attacker's top arm access to your far wrist or shoulder, preventing the cross-body pull needed for spinal rotation",

@@ -216,7 +216,7 @@
       {
         "counter": "Opponent strips collar grip with both hands before it is fully established",
         "effectiveness": "High",
-        "your_response": "With both hands occupied stripping the collar, the opponent cannot defend the twister or calf slicer. Immediately redirect to the twister by controlling their far arm, or attack the calf slicer by extending the trapped leg while their hands are high.",
+        "your_response": "With both hands occupied stripping the collar, the opponent cannot defend the twister or calf slicer. Immediately redirect to the twister by controlling their far arm, or attack the calf slicer by folding the trapped leg over your shin while their hands are high.",
         "targets_outcome": "Truck/Top"
       },
       {
@@ -325,7 +325,7 @@
       },
       {
         "question": "In the Truck, they strip your collar grip with both hands — what does that open up?",
-        "answer": "When the opponent commits both hands to stripping the collar, they cannot simultaneously defend the twister or calf slicer. Immediately redirect to the twister by controlling their now-undefended far arm and initiating spinal rotation, or attack the calf slicer by extending the trapped leg while their hands are occupied high on the collar. This is the core dilemma principle of the truck position.",
+        "answer": "When the opponent commits both hands to stripping the collar, they cannot simultaneously defend the twister or calf slicer. Immediately redirect to the twister by controlling their now-undefended far arm and initiating spinal rotation, or attack the calf slicer by folding the trapped leg over your shin while their hands are occupied high on the collar. This is the core dilemma principle of the truck position.",
         "safety_critical": false,
         "answer_line": "Attack twister or calf slicer",
         "distractors": {

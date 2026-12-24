@@ -147,7 +147,7 @@
       "Use hip pressure past the shoulder line to create the rotation axis rather than muscling the turn",
       "Pinch knees tightly around the upper arm to prevent the defender from bending the elbow during transition",
       "Keep the wrist secured at your chest with both hands as you rotate to prevent grip breaks",
-      "Apply extension by lifting your hips rather than pulling the arm—hip drive generates far more force with less effort",
+      "Apply extension by pressing your hips down rather than pulling the arm—hip drive generates far more force with less effort",
       "Control the opponent's shoulder rotation by pressing your belly weight onto the back of their trapped arm"
     ],
     "setup_requirements": [
@@ -191,13 +191,13 @@
       {
         "step_number": 6,
         "action": "Apply progressive extension",
-        "description": "Lift your hips slowly upward while keeping the wrist pinned to your body. The rising hip motion drives the elbow past its natural extension range against your pelvic fulcrum. Apply pressure gradually and progressively—the mechanical advantage is enormous in this position. Listen and feel for the tap, maintaining control throughout the extension.",
+        "description": "Press your hips slowly down into the back of the elbow while keeping the wrist pinned to your body. This hip pressure drives the elbow past its natural extension range against your pelvic fulcrum. Apply pressure gradually and progressively—the mechanical advantage is enormous in this position. Listen and feel for the tap, maintaining control throughout the extension.",
         "timing": "2-4 seconds, slow and controlled"
       },
       {
         "step_number": 7,
         "action": "Finish or transition",
-        "description": "If the opponent taps, release immediately by lowering your hips and releasing the wrist. If they begin to escape by rolling toward you, follow their rotation and transition to a standard supine armbar or re-establish mount. Never chase the belly down finish if control is compromised—return to the dominant position and re-attack.",
+        "description": "If the opponent taps, release immediately by lowering the wrist and taking your hips off the arm. If they begin to escape by rolling toward you, follow their rotation and transition to a standard supine armbar or re-establish mount. Never chase the belly down finish if control is compromised—return to the dominant position and re-attack.",
         "timing": "Immediate on tap"
       }
     ],
@@ -223,7 +223,7 @@
       {
         "counter": "Grip fighting the wrist to prevent extension",
         "effectiveness": "Low",
-        "your_response": "From belly down with full hip pressure, their grip strength cannot overcome your hip extension force. Peel their grip by pulling toward their pinky finger side, or simply lift hips through the grip—the mechanical advantage overwhelms wrist grips.",
+        "your_response": "From belly down with full hip pressure, their grip strength cannot overcome your hip extension force. Peel their grip by pulling toward their pinky finger side, or simply press your hips through the grip—the mechanical advantage overwhelms wrist grips.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -244,9 +244,9 @@
         "correction": "Adjust hip position so the sharp edge of your pelvic bone or lower abdomen sits directly against the elbow joint as the fulcrum"
       },
       {
-        "error": "Pulling the arm to extend rather than lifting the hips",
+        "error": "Pulling the arm to extend rather than pressing the hips down",
         "consequence": "Arm pulling uses smaller muscle groups and telegraphs the finish, giving the opponent time to defend. Also risks losing wrist grip under load",
-        "correction": "Keep the wrist pinned to your body and drive extension by lifting your hips upward. Hip drive generates vastly more force than arm pulling"
+        "correction": "Keep the wrist pinned to your body and drive extension by pressing your hips down. Hip drive generates vastly more force than arm pulling"
       },
       {
         "error": "Keeping legs narrow after establishing belly down position",
@@ -273,7 +273,7 @@
       {
         "phase": "Phase 3: Finishing Mechanics",
         "focus": "Progressive extension with hip drive",
-        "description": "With the belly down position established, practice the hip-lift extension at controlled speed. Partner taps at the first sign of pressure. Focus on slow, progressive hip elevation and immediate release on tap. Build the habit of controlled application before adding any resistance."
+        "description": "With the belly down position established, practice the hip-press extension at controlled speed. Partner taps at the first sign of pressure. Focus on slow, progressive hip pressure and immediate release on tap. Build the habit of controlled application before adding any resistance."
       },
       {
         "phase": "Phase 4: Light Resistance Rounds",
@@ -304,7 +304,7 @@
       },
       {
         "question": "Why does the belly down position generate more finishing pressure than a standard supine armbar?",
-        "answer": "The belly down position recruits the entire posterior chain—glutes, hamstrings, and spinal erectors—through hip extension, which are among the strongest muscle groups in the body. In a supine armbar, you lift the hips against gravity with less mechanical advantage. Belly down, gravity assists the position and the hip bridge motion directly translates to elbow hyperextension. The opponent's arm is also pinned against the mat, eliminating their ability to rotate or create escape angles that are available in the supine position.",
+        "answer": "The belly down position recruits the entire posterior chain—glutes, hamstrings, and spinal erectors—through hip extension, which are among the strongest muscle groups in the body. In a supine armbar, you lift the hips against gravity with less mechanical advantage. Belly down, gravity assists the position and pressing the hips down directly translates to elbow hyperextension. The opponent's arm is also pinned against the mat, eliminating their ability to rotate or create escape angles that are available in the supine position.",
         "safety_critical": false,
         "answer_line": "Posterior chain drives hip extension",
         "distractors": {
@@ -319,7 +319,7 @@
       },
       {
         "question": "What are the critical safety considerations when applying extension in the belly down position?",
-        "answer": "The belly down position generates force far exceeding what is needed to damage the elbow, so extension must be applied slowly and progressively using gradual hip elevation. Never jerk or spike the arm. The prone position muffles verbal taps, so be alert for foot taps on the mat and any unusual vocalization. Release immediately on any tap signal—even a suspected one—because re-establishing the position is easy but joint damage is irreversible. In training, apply at roughly 25% of the speed you could use.",
+        "answer": "The belly down position generates force far exceeding what is needed to damage the elbow, so extension must be applied slowly and progressively using gradual hip pressure. Never jerk or spike the arm. The prone position muffles verbal taps, so be alert for foot taps on the mat and any unusual vocalization. Release immediately on any tap signal—even a suspected one—because re-establishing the position is easy but joint damage is irreversible. In training, apply at roughly 25% of the speed you could use.",
         "safety_critical": true,
         "answer_line": "Extend slowly, watch for any tap",
         "distractors": {
@@ -334,12 +334,12 @@
       },
       {
         "question": "How should you release the belly down armbar after your partner taps?",
-        "answer": "First lower your hips immediately to remove the extension pressure from the elbow joint. Then release the wrist grip, allowing the arm to return to its natural position. Finally, release knee squeeze and disengage from the position entirely. Check your partner's arm mobility and ask about pain before resuming training. The release sequence prioritizes removing pressure from the most dangerous vector first—the hip extension—before releasing the grip and position.",
+        "answer": "First lower the wrist immediately and take your hips off the arm to remove the extension pressure from the elbow joint. Then release the wrist grip, allowing the arm to return to its natural position. Finally, release knee squeeze and disengage from the position entirely. Check your partner's arm mobility and ask about pain before resuming training. The release sequence prioritizes removing pressure from the most dangerous vector first—the hip extension—before releasing the grip and position.",
         "safety_critical": true,
-        "answer_line": "Lower hips, then release wrist",
+        "answer_line": "Lower the wrist, then let go",
         "distractors": {
           "plausible": [
-            "Release grip first, then hips",
+            "Press hips flat, then release wrist",
             "Release knees first, then hips"
           ],
           "trap": [
@@ -364,9 +364,9 @@
       },
       {
         "question": "What grip break beats clasped hands in the belly down armbar from mounted crucifix?",
-        "answer": "From belly down, grip break by peeling toward the pinky-finger side of their clasped hands while simultaneously driving your hips upward. The hip extension force applied through your pelvic fulcrum far exceeds their grip strength, especially when directed against the weakest axis of their clasp. Alternatively, maintain position and apply slow, progressive pressure—their grip will fatigue before your hip drive does. Avoid jerking or explosive breaks, which risk sudden uncontrolled hyperextension once the grip fails.",
+        "answer": "From belly down, grip break by peeling toward the pinky-finger side of their clasped hands while simultaneously driving your hips down. The hip extension force applied through your pelvic fulcrum far exceeds their grip strength, especially when directed against the weakest axis of their clasp. Alternatively, maintain position and apply slow, progressive pressure—their grip will fatigue before your hip drive does. Avoid jerking or explosive breaks, which risk sudden uncontrolled hyperextension once the grip fails.",
         "safety_critical": false,
-        "answer_line": "Peel pinky-side, drive hips up",
+        "answer_line": "Peel pinky-side, drive hips down",
         "distractors": {
           "plausible": [
             "Pry from the thumb-side grip",

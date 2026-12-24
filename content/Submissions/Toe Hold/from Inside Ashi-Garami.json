@@ -151,8 +151,8 @@
     },
     {
       "variation_name": "Toe Hold to Calf Slicer Combination",
-      "description": "Begin the toe hold setup but when the opponent straightens their leg to defend, immediately transition to a calf slicer by threading your shin behind their knee and folding their leg over it. The toe hold threat forces the leg extension that opens the calf slicer, creating a two-attack combination from a single grip exchange.",
-      "when_to_use": "When the opponent consistently defends the toe hold by extending their leg and pushing your body away, creating the space needed for the calf slicer entry."
+      "description": "Begin the toe hold setup but when the opponent keeps the knee bent and pulls the foot in to defend, immediately transition to a calf slicer by threading your shin behind their knee and folding their leg over it. The toe hold threat keeps the knee bent, which opens the calf slicer, creating a two-attack combination from a single grip exchange.",
+      "when_to_use": "When the opponent consistently defends the toe hold by keeping the knee bent and pulling the foot in, which leaves the space behind the knee for the calf slicer entry."
     }
   ],
   "attacker": {
@@ -234,7 +234,7 @@
       {
         "counter": "Kicking through with the free leg to straighten the trapped leg and strip the grip",
         "effectiveness": "Medium",
-        "your_response": "Use your outside leg hook behind their knee to prevent full leg extension. If they begin straightening, immediately transition to a kneebar or calf slicer, which become available when the leg extends. Their escape attempt opens different attacks.",
+        "your_response": "Use your outside leg hook behind their knee to prevent full leg extension. If they begin straightening, immediately transition to a kneebar, which becomes available when the leg extends. Their escape attempt opens different attacks.",
         "targets_outcome": "Inside Ashi-Garami/Top"
       },
       {

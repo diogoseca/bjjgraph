@@ -451,7 +451,7 @@
       },
       {
         "action": "Attack calf slicer on trapped leg during extraction attempt",
-        "when_to_use": "When bottom player begins circular leg extraction motion. Their movement creates angles that can be exploited for calf slicer by extending their trapped leg while they are focused on escape mechanics.",
+        "when_to_use": "When bottom player begins circular leg extraction motion. Their movement creates angles that can be exploited for calf slicer by folding their trapped leg while they are focused on escape mechanics.",
         "targets_outcome": "Truck/Bottom",
         "if_successful": "Bottom player must abandon escape and defend the calf slicer, resetting you to full truck control with submission pressure",
         "risk": "Committing to the calf slicer attack may loosen your overall control if the submission fails and the bottom player continues extraction"

@@ -447,7 +447,7 @@
       },
       {
         "action": "Attack calf slicer on the trapped leg when bottom player begins leg extraction",
-        "when_to_use": "When the bottom player begins circling their ankle or extending their trapped leg to create extraction space",
+        "when_to_use": "When the bottom player begins circling their ankle to create extraction space and the knee is still bent",
         "targets_outcome": "Truck/Bottom",
         "if_successful": "Bottom player must abandon leg extraction to defend the submission, resetting the escape sequence and burning their energy",
         "risk": "Committing to the calf slicer shifts your weight and may loosen upper body control, creating an escape window"
@@ -537,7 +537,7 @@
       },
       {
         "question": "Truck top: they begin extracting the trapped leg. What should you prioritize?",
-        "answer": "Prioritize maintaining the leg entanglement by squeezing your controlling leg tighter and adjusting your hook position to close the space they created. If extraction seems inevitable, immediately transition to a calf slicer attack using their partially extended leg as leverage, or abandon leg control entirely and transition to back control by establishing hooks and seatbelt grip before they achieve full guard recovery.",
+        "answer": "Prioritize maintaining the leg entanglement by squeezing your controlling leg tighter and adjusting your hook position to close the space they created. If extraction seems inevitable, immediately transition to a calf slicer attack while their knee is still bent, or abandon leg control entirely and transition to back control by establishing hooks and seatbelt grip before they achieve full guard recovery.",
         "answer_line": "Squeeze tighter or take the back",
         "distractors": {
           "plausible": [

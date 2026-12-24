@@ -1,6 +1,6 @@
 {
   "name": "Omoplata from Double Sleeve Guard",
-  "summary": "The omoplata from double sleeve guard is a gi shoulder lock that exploits bilateral sleeve control to isolate one arm, swing a leg over the trapped shoulder, and apply external rotation for a finish or sweep.",
+  "summary": "The omoplata from double sleeve guard is a gi shoulder lock that exploits bilateral sleeve control to isolate one arm, swing a leg over the trapped shoulder, and apply internal rotation for a finish or sweep.",
   "description": "The Omoplata from Double Sleeve Guard lets you choose which arm to attack. Hip out, drag that sleeve across your body, free your foot and swing the leg over.",
   "tags": [
     "bjj",
@@ -211,7 +211,7 @@
       {
         "step_number": 7,
         "action": "Apply finishing pressure",
-        "description": "With the opponent flat and their arm isolated, lean your torso forward over their back while driving your hips toward their head. The finishing pressure comes from the combination of hip advancement and forward lean creating external rotation on their shoulder. Apply slowly and progressively — the shoulder joint has limited range before injury occurs. Maintain belt control throughout to prevent any late escape.",
+        "description": "With the opponent flat and their arm isolated, lean your torso forward over their back while driving your hips toward their head. The finishing pressure comes from the combination of hip advancement and forward lean creating internal rotation on their shoulder. Apply slowly and progressively — the shoulder joint has limited range before injury occurs. Maintain belt control throughout to prevent any late escape.",
         "timing": "3-5 seconds, progressive"
       }
     ],
@@ -303,9 +303,9 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the omoplata from double sleeve guard primarily attack?",
-        "answer": "The omoplata attacks the shoulder joint through external rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the AC (acromioclavicular) joint. The rotational pressure forces the humerus into external rotation beyond its normal range, creating pressure on the anterior shoulder capsule and the subscapularis tendon. Secondary stress affects the labrum and can aggravate existing labral tears.",
+        "answer": "The omoplata attacks the shoulder joint through internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the AC (acromioclavicular) joint. The rotational pressure forces the humerus into internal rotation beyond its normal range, creating pressure on the shoulder capsule and the rotator cuff tendons. Secondary stress affects the labrum and can aggravate existing labral tears.",
         "safety_critical": true,
-        "answer_line": "Shoulder joint external rotation",
+        "answer_line": "Shoulder joint internal rotation",
         "distractors": {
           "plausible": [
             "Elbow joint hyperextension",
@@ -363,7 +363,7 @@
       },
       {
         "question": "What is the most common finishing error that causes the omoplata to fail at the final stage?",
-        "answer": "The most common finishing error is leaning backward away from the opponent rather than driving the hips forward toward their head. Practitioners instinctively pull back thinking it creates rotation, but this actually reduces pressure on the shoulder and allows the opponent to sit up or roll. The correct finishing mechanic is to advance your hips toward the opponent's head while leaning your torso forward over their back, creating a shearing force that externally rotates the shoulder against the fulcrum of your leg.",
+        "answer": "The most common finishing error is leaning backward away from the opponent rather than driving the hips forward toward their head. Practitioners instinctively pull back thinking it creates rotation, but this actually reduces pressure on the shoulder and allows the opponent to sit up or roll. The correct finishing mechanic is to advance your hips toward the opponent's head while leaning your torso forward over their back, creating a shearing force that internally rotates the shoulder against the fulcrum of your leg.",
         "safety_critical": false,
         "answer_line": "Leaning back, not driving hips",
         "distractors": {
@@ -569,7 +569,7 @@
       },
       {
         "question": "What is the safest way to tap to the omoplata to prevent shoulder injury?",
-        "answer": "Tap early and clearly using verbal and physical signals simultaneously. The moment you feel increasing external rotation pressure on your shoulder that you cannot relieve through escape, tap immediately with your free hand on the opponent's body or the mat while verbally saying 'tap.' Do not wait until pain becomes severe — the shoulder joint transitions from discomfort to structural damage very quickly with rotational force. If your free hand is trapped, tap with your feet or use a loud verbal signal.",
+        "answer": "Tap early and clearly using verbal and physical signals simultaneously. The moment you feel increasing internal rotation pressure on your shoulder that you cannot relieve through escape, tap immediately with your free hand on the opponent's body or the mat while verbally saying 'tap.' Do not wait until pain becomes severe — the shoulder joint transitions from discomfort to structural damage very quickly with rotational force. If your free hand is trapped, tap with your feet or use a loud verbal signal.",
         "safety_critical": true,
         "answer_line": "Tap early, verbal and physical",
         "distractors": {
