@@ -10324,7 +10324,7 @@ class Component extends DCLogic {
       const step = A.ngBeltNextStep(ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null), NG_BELT_IDS);
       if (step) {
         const p = A.ngBeltPaceOf(r, this._days, t.goal, (x) => this._dayKey(x), t.done);
-        const d = A.ngBeltForecast({ to: step.to, points: r.points, items: r.counts.weighted, pace: p.pace, ...this._goalHeld(A, r) });
+        const d = A.ngBeltForecast({ to: step.to, points: r.points, items: r.counts.weighted, pace: p.pace, ...this._goalHeld(A, r, t.done < p.pace ? t.done : Infinity) });
         // the points behind the days, and whose pace they hold at, on the line itself (the button's own tooltip says what a press does)
         tip = step.to + " points to " + step.label;
         if (d) {
@@ -10345,11 +10345,14 @@ class Component extends DCLogic {
   /**
    * WHAT THE DAYS READ OF HIS RECORD, once per reading (v1.413.0), as the points on the line are the reading's: `kept`, his number
    * with everything he holds read as just answered (the rating at day 0, before every row's last), and `due`, the reviews he
-   * owes by day (belt-art.src.js `ngBeltDue`). Only today's count, and the pace with it, moves between two readings. Made when
-   * first asked (the unit harness has no class fields).
+   * owes by day (belt-art.src.js `ngBeltDue`), and `done`, today's answers those two already hold (v1.423.0; Infinity: his pace was met
+   * by then, so today is over). Held with them, never the count beside it, which moves with every answer: the days would go up in the
+   * middle of a session, each answer taken off its day while its review still stood as owed, and once more when the first answer
+   * past a pace just met lifted it. Only the shown count, and the pace with it, moves between two readings. Made when first asked
+   * (the unit harness has no class fields).
    */
-  _goalHeld(A, r) {
-    if (this._goalHeldOf?.r !== r) this._goalHeldOf = { r, due: A.ngBeltDue(this.srs, this.moves, r.day),
+  _goalHeld(A, r, done) {
+    if (this._goalHeldOf?.r !== r) this._goalHeldOf = { r, done, due: A.ngBeltDue(this.srs, this.moves, r.day),
       kept: ngRatingShare(this._ratingGame(r.frame), { srs: this.srs, stage: this.stage, moves: this.moves, gone: this.stageGone }, 0, this._ratingLiveNow()).points };
     return this._goalHeldOf;
   }

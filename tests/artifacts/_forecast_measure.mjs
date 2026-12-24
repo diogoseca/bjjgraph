@@ -101,12 +101,17 @@ function practise(a, n, right) {
 
 const MEDIAN = (xs) => { const s = [...xs].sort((x, y) => x - y), n = s.length; return n ? (s[(n - 1) >> 1] + s[n >> 1]) / 2 : NaN; };
 
-/** the slab's line now, as `_paintGoal` writes it: the step, the days, and the pace they hold at */
-function lineNow(a) {
+/** what the slab reads now, as `_paintGoal` does: the step, his answers today, the pace, and the days */
+function slabNow(a) {
   const r = a.rating(), step = ngBeltNextStep(ngRatingRow(0, r), NG_BELT_IDS), done = a.practiceToday().done;
   const p = ngBeltPaceOf(r, a._days, GOAL, (x) => a._dayKey(x), done, dateOf(a.today));
   const kept = ngRatingShare(a._ratingGame(r.frame), { srs: a.srs, stage: a.stage, moves: a.moves, gone: a.stageGone }, 0, a._ratingLiveNow()).points;
-  const d = step && ngBeltForecast({ to: step.to, points: r.points, items: r.counts.weighted, pace: p.pace, kept, due: ngBeltDue(a.srs, a.moves, r.day) });
+  const held = step && { to: step.to, points: r.points, items: r.counts.weighted, kept, due: ngBeltDue(a.srs, a.moves, r.day) };
+  return { step, done, p, held, d: step && ngBeltForecast({ ...held, pace: p.pace, done }) };
+}
+/** the slab's line now, as `_paintGoal` writes it */
+function lineNow(a) {
+  const { step, done, p, d } = slabNow(a);
   return `${done} of ${GOAL} a day · ${d} days to ${step && step.label}   (hover: ${step && step.to} points to ${step && step.label} · ${d} days at ${p.source === "own" ? "your week's pace" : "today's goal"}, ${Math.round(p.pace)} a day)`;
 }
 function bigDay(n) {
@@ -121,7 +126,7 @@ function bigDay(n) {
 
 /** one pace, one road: the mornings, and the day the first stripe came */
 function road(N) {
-  const a = newPlayer(), roll = seeded(11), right = () => RIGHT >= 1 || roll() < RIGHT, mornings = [];
+  const a = newPlayer(), roll = seeded(11), right = () => RIGHT >= 1 || roll() < RIGHT, mornings = [], evenings = [];
   let level = 0, day = 0, learned = 0;
   while (level < 1 && day < MAX_DAYS) {
     day++; a.cardDone = new Set();   // a new page life each day, as a reload is
@@ -136,11 +141,12 @@ function road(N) {
     }
     learned += practise(a, N, right);
     level = Math.max(level, a.rating().level || 0);
+    if (level < 1) evenings.push({ day, line: slabNow(a).d });   // what the line says once the day's answers are in
     a.today++;
   }
   const T = level >= 1 ? day : null;
   for (const m of mornings) if (T) { m.left = T - m.day + 1; m.cost = (learned - m.learned) / m.average; }
-  return { N, right: RIGHT, frame: FRAME, days: T, learned, mornings };
+  return { N, right: RIGHT, frame: FRAME, days: T, learned, mornings, evenings };
 }
 
 const print = (o) => {
@@ -149,6 +155,9 @@ const print = (o) => {
   console.log(`\n${o.N} a day, ${o.right >= 1 ? "all right" : Math.round(100 * o.right) + " in 100 right"}, ${o.frame}: the first stripe on day ${o.days}, ${o.learned} things learned; ${named.length} mornings named days`);
   if (!named.length) return console.log("   NOTHING WAS COMPARED");
   console.log(`   forecast ÷ truth  ${f(MEDIAN(ratios))} (${f(Math.min(...ratios))} to ${f(Math.max(...ratios))})   ·   new cost  ${f(MEDIAN(named.map((m) => m.cost)))} (NG_BELT_NEW_COST in belt-art.src.js)`);
+  // AN EVENING PROMISES NOTHING THE NEXT MORNING TAKES BACK: the days the line names once the day's answers are in, against the next morning's
+  const nights = o.evenings.flatMap((e) => { const m = o.mornings.find((x) => x.day === e.day + 1); return e.line && m?.line ? [m.line - e.line] : []; });
+  console.log(`   evening to next morning: ${nights.length} nights, the line rises by ${Math.max(...nights)} days at the most and falls by ${-Math.min(...nights)}; by more than one, up ${nights.filter((x) => x > 1).length} times`);
   console.log("   morning   truly left   forecast at his pace   the line (at)");
   const pick = new Set([0, 0.05, 0.1, 0.2, 0.35, 0.5, 0.65, 0.8, 0.9, 1].map((q) => Math.round(q * (named.length - 1))));
   for (const i of pick) { const m = named[i]; console.log("   " + [String(m.day).padStart(7), String(m.left).padStart(12), String(m.real).padStart(22), (String(m.line) + " (" + m.at.toFixed(0) + " a day)").padStart(20)].join("")); }

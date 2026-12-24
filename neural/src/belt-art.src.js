@@ -89,8 +89,8 @@ export function ngBeltNextStep(row, ids) {
 /** HOW FAST THE PACE FOLLOWS HIM: a day moves the average this share of the way to that day's answers. A fifth (v1.419.0; a seventh
  *  until then): half of a change is taken in 3.1 days, the last seven days carry 79% of it, and the days the store no longer keeps
  *  (31 and older) 0.1%. One day of 100 after three weeks of 20 reads 36 a day that evening, and after two more weeks of 20 the pace
- *  is the goal's again. On v1.423.0's order the line reads 28 days that morning, 1 that evening and 8 the next morning, when what he
- *  practised at one go has begun to fade; the 1 is too good. `_forecast_measure.mjs --big 100` prints these. */
+ *  is the goal's again. On v1.423.0's order the line reads 28 days that morning, 8 that evening and 8 the next morning (no-gi 33, 14
+ *  and 13; the evening's own rule is `ngBeltForecast`'s). `_forecast_measure.mjs --big 100` prints these. */
 export const NG_BELT_PACE_SHARE = 0.2;
 /** THE COMPLETED DAYS IT IS READ OVER: as many as the progress blob's `days` keeps. */
 export const NG_BELT_PACE_WINDOW = 30;
@@ -101,9 +101,9 @@ export const NG_BELT_MIN_THINGS = 20;
  *  MEASURED, not chosen, and again for v1.423.0's order (the plan goes deeper, so a new thing is worth more; 3 until then), on
  *  sixteen simulated roads to the first stripe (eight at 20 answers a day, four at 50, four at 100). ONE NUMBER CANNOT FIT EVERY
  *  PLAYER: the line does not know how often he is wrong (a miss is not stored). At 20 a day, the days the line shows over the days
- *  truly left, at the middle morning: 1.17 (gi) and 1.26 (no-gi) with every answer right, 0.75 to 0.95 (six roads) with nine in ten
+ *  truly left, at the middle morning: 1.18 (gi) and 1.27 (no-gi) with every answer right, 0.75 to 0.95 (six roads) with nine in ten
  *  right. 1.6 would fit the first and 2.3 the second; 2 leaves nobody at 20 a day more than about a quarter off. At 50 and 100 a day
- *  the whole road is 5 to 17 days and the PACE, which starts at the goal, is what makes the line too long (1.4 to 3.8 times). The
+ *  the whole road is 5 to 17 days and the PACE, which starts at the goal, is what makes the line too long (1.4 to 4 times). The
  *  probe above prints these. */
 export const NG_BELT_NEW_COST = 2;
 /** WHAT A HELD THING READS ON AVERAGE while its reviews are done on time: its recall falls from 1 to 0.9 between two reviews,
@@ -180,17 +180,25 @@ export function ngBeltDue(srs, moves, day) {
  *   to      points to the next step (`ngBeltNextStep`); points  the reading's number
  *   kept    his number with everything he holds read as just answered (the rating at day 0)
  *   items   the things he holds (`counts.weighted`); pace  answers a day; due  `ngBeltDue`
+ *   done    his answers today that `points` and `due` already hold, so today has only the rest of its pace left; Infinity once his
+ *           pace was met (`_goalHeld`, app.src.jsx)
  * He holds `pc` points once what he holds is reviewed on time, so the step needs `points + to - pc` more, at NG_BELT_NEW_COST new
  * things for each held thing's worth. Learned evenly over D days, a new thing brings its own reviews: one for each rung whose day
  * falls inside what is left of the D, `rho` on average. The answer is the first D with pace × D ≥ new things × (1 + rho) + owed.
+ * AN EVENING PROMISES WHAT THE NEXT MORNING KEEPS (v1.423.0): until then three weeks of 20 answers a day and one day of 100 read 28
+ * days that morning, 1 that evening and 8 the next, for two reasons. `pace × D` gave the evening a full free day after its answers
+ * were in: today's come off its day now, and once the pace is met today is over, so the D days start tomorrow, with tomorrow's
+ * reviews in them and what is still due today on top. And `points` was taken at face value where it stood over `pc`: what he
+ * practised today reads its best tonight and fades by the morning, so `pc` alone counts, morning and evening.
  */
-export function ngBeltForecast({ to, points, kept, items, pace, due }) {
-  if (!(items >= NG_BELT_MIN_THINGS && pace > 0 && to > 0 && points > 1000 && Number.isFinite(kept))) return null;
-  const pc = Math.max(points, 1000 + NG_BELT_KEPT * (kept - 1000));
+export function ngBeltForecast({ to, points, kept, items, pace, due, done = 0 }) {
+  if (!(items >= NG_BELT_MIN_THINGS && pace > 0 && to > 0 && points > 1000 && kept > 1000)) return null;
+  const pc = 1000 + NG_BELT_KEPT * (kept - 1000);
   const fresh = NG_BELT_NEW_COST * Math.max(0, points + to - pc) * items / (pc - 1000);
-  let owed = 0;
+  const over = done >= pace ? 1 : 0;
+  let owed = over ? due[0] || 0 : done;
   for (let D = 1; D <= NG_BELT_DAYS_MAX; D++) {
-    owed += due[D - 1] || 0;
+    owed += due[D - 1 + over] || 0;
     let rho = 0, at = 0;
     for (const rung of NG_BELT_LADDER) { at += rung; rho += Math.max(0, D - at) / D; }
     if (pace * D >= fresh * (1 + rho) + owed) return D;

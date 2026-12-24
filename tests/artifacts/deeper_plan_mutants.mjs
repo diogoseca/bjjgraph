@@ -1,16 +1,17 @@
-// THE DEEPER PLAN'S MUTANTS (v1.423.0): each claim of tests/plan_deeper.test.mjs (the badge's: tests/choice_certified.test.mjs) mutated at its source, IN A COPY of the tree (never
+// THE DEEPER PLAN'S MUTANTS (v1.423.0): each claim of tests/plan_deeper.test.mjs (the badge's: tests/choice_certified.test.mjs; the days line's evening, E1 to E8: tests/belt_avatar.test.mjs) mutated at its source, IN A COPY of the tree (never
 // this one, so nothing is ever restored), the NAMED test run alone and required red on an assertion. A clean copy runs first: every
 // named test green. A target must be found exactly once, or the mutant is refused (a mutant that edits nothing is a check that
 // never ran). Three copies side by side, about a minute; run it under the units lock:
-//   node tests/artifacts/deeper_plan_mutants.mjs            (ONLY=D4,D6 runs some)
+//   node tests/artifacts/deeper_plan_mutants.mjs            (ONLY=D4,D6 runs some; JOBS=1 one at a time)
 import { cpSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync, mkdirSync } from "node:fs";
 import { spawn } from "node:child_process";
 import { tmpdir } from "node:os";
 import { resolve } from "node:path";
-const ROOT = resolve(import.meta.dirname, "../.."), PQ = "neural/src/practice-queue.src.js", GP = "neural/src/gameplan.src.js", APP = "neural/src/app.src.jsx", CV = "neural/src/choice-value.src.js";
+const ROOT = resolve(import.meta.dirname, "../.."), PQ = "neural/src/practice-queue.src.js", GP = "neural/src/gameplan.src.js", APP = "neural/src/app.src.jsx", CV = "neural/src/choice-value.src.js", BA = "neural/src/belt-art.src.js";
 const PRICE = "a new thing's price", HAND = "the app's order is the rule", NEAR = "a tenth, no wider", SEATS = "met first, at a position", DUE = "what is due reads neither",
   WHAT = "what counts as met", REACH = "a technique played in a roll", SINCE = "a place met since the last plan", MORE = "More new cards and the study comparison", DAY = "in the middle of his day",
-  TIE = "an exact tie: the badge";
+  TIE = "an exact tie: the badge", OFF = "U9 today's answers come off its day", FACE = "U10 a number fresh from today's answers", BIG = "the evening of a day of 70", PLAIN = "the evening of a day of 20", HELD = "the slab reads his record once a reading";
+const PC = "const pc = 1000 + NG_BELT_KEPT * (kept - 1000);", PC0 = "const pc = Math.max(points, 1000 + NG_BELT_KEPT * (kept - 1000));", OVER = "const over = done >= pace ? 1 : 0;";
 const MUTANTS = [
   ["D1", PQ, "export const NG_PQ_SHARE = 0.5;", "export const NG_PQ_SHARE = 0;", PRICE],
   ["D2", PQ, "export const NG_PQ_SHARE = 0.5;", "export const NG_PQ_SHARE = 1;", PRICE],
@@ -33,6 +34,14 @@ const MUTANTS = [
   ["D18", CV, "r.outcomes.win === top.outcomes.win && figures(r) === figures(top)", "ngChoiceValuePercent(r.outcomes.win) === ngChoiceValuePercent(top.outcomes.win)", TIE],
   ["D19", CV, "other && !played(id)", "other", TIE],
   ["D20", CV, " && played(r.actionId));", ");", TIE],
+  ["E1", BA, OVER, "const over = 0;", OFF],
+  ["E2", BA, "let owed = over ? due[0] || 0 : done;", "let owed = over ? due[0] || 0 : 0;", OFF],
+  ["E3", BA, "let owed = over ? due[0] || 0 : done;", "let owed = over ? 0 : done;", OFF],
+  ["E4", BA, PC, PC0, FACE],
+  ["E5", BA, PC, PC0, BIG],
+  ["E6", BA, OVER, "done = 0; const over = 0;", BIG],
+  ["E7", BA, OVER, "done = 0; const over = 0;", PLAIN],
+  ["E8", APP, "    return this._goalHeldOf;\n", "    this._goalHeldOf.done = done; return this._goalHeldOf;\n", HELD],
 ];
 const base = mkdtempSync(resolve(process.env.TMPDIR || tmpdir(), "deeper-mutants-"));
 function copy(name) {
@@ -42,7 +51,7 @@ function copy(name) {
   return d;
 }
 const run = (d, names) => new Promise((done) => {
-  const p = spawn(process.execPath, ["--test", "--test-reporter=tap", ...names.map((n) => "--test-name-pattern=" + n), ...new Set(names.map((n) => (n === TIE ? "tests/choice_certified.test.mjs" : "tests/plan_deeper.test.mjs")))], { cwd: d }); let out = "";
+  const p = spawn(process.execPath, ["--test", "--test-reporter=tap", ...names.map((n) => "--test-name-pattern=" + n), ...new Set(names.map((n) => (n === TIE ? "tests/choice_certified.test.mjs" : [OFF, FACE, BIG, PLAIN, HELD].includes(n) ? "tests/belt_avatar.test.mjs" : "tests/plan_deeper.test.mjs")))], { cwd: d }); let out = "";
   p.stdout.on("data", (x) => (out += x)); p.stderr.on("data", (x) => (out += x));
   p.on("close", () => { const n = (k) => Number((out.match(new RegExp("^# " + k + " (\\d+)", "m")) || [])[1] || 0); done({ pass: n("pass"), fail: n("fail"), assertion: /ERR_ASSERTION/.test(out), out }); });
 });
@@ -63,7 +72,7 @@ try {
       rmSync(d, { recursive: true });
     }
   };
-  await Promise.all([one(), one(), one()]);
+  await Promise.all(Array.from({ length: Number(process.env.JOBS || 3) }, one));
   console.log(`${list.length} mutants, ${bad ? bad + " NOT killed" : "all killed"}`);
 } finally { rmSync(base, { recursive: true, force: true }); }
 process.exit(bad ? 1 : 0);

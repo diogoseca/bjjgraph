@@ -49,6 +49,8 @@
 // at its claim (F9 now a quarter for a fifth, F10 → P1). F8's floor is the memory's: G1 takes its place. F11 is gone: from the
 // goal a day with nothing stored leaves the goal, so the days before his first have no line of their own any more.
 //   G1  the floor on the shown number only                               → P8      G2  a poor day entering as the goal         → P7
+// v1.423.0, THE EVENING: E1 to E8 of tests/artifacts/deeper_plan_mutants.mjs, each red at its claim (U9, U10, the two real evenings, the one
+// reading). That the count is held on the page too: belt-avatar.spec.ts, "THE DAYS NEVER GO UP".
 // NOT COVERED HERE: that the slab hands these functions the page's own state (belt-avatar.spec.ts, its J mutants), and how near
 // the days come to the plan they forecast (tests/artifacts/_forecast_measure.mjs, a probe, not a gate).
 //
@@ -285,8 +287,9 @@ test("a row nothing can read is owed nothing, and never stops the walk", () => {
 });
 
 // ── THE DAYS (v1.413.0): the answers the step still needs, at that pace ─────────────────────────────────────────────────────
-// U1: 100 things hold 100 points, so a held one is worth 1; 20 points to go is 20 held things' worth, which is 40 new ones
-const U1 = { to: 20, points: 1100, kept: 1100, items: 100, pace: 20, due: [] };
+// U1: 100 things hold 100 points with their reviews on time (more when all are just answered), so a held one is worth 1; 20 points to
+// go is 20 held things' worth, which is 40 new ones
+const U1 = { to: 20, points: 1100, kept: 1000 + 100 / NG_BELT_KEPT, items: 100, pace: 20, due: [] };
 const forecast = (input) => ngBeltForecast({ ...U1, ...input });
 /** U4's and U7's record: 100 things that held 100 points when just answered, faded to 50 after a break. */
 const LAPSED = { points: 1050, kept: 1100 };
@@ -334,20 +337,54 @@ test("U8 no days past ten years: 3,650 are named, 3,651 are not (the line then r
   assert.equal(forecast({ ...LAPSED, to: 40, pace: 1, due: [3651] }), null, "one answer more is not");
 });
 
-test("the slab reads his record once a reading: what he holds at its recalled worth, and the reviews he owes; the next reading reads it again", () => {
+// ── AN EVENING PROMISES WHAT THE NEXT MORNING KEEPS (v1.423.0) ──────────────────────────────────────────────────────────────
+test("U9 today's answers come off its day; once the pace is met the days start tomorrow, and nothing due is dropped", () => {
+  assert.deepEqual([0, 9, 10, 11, 19].map((done) => forecast({ done })), [4, 4, 4, 5, 5], "70 answers to give: 10 of 80 spare on the fourth day, spent by the eleventh today");
+  assert.equal(forecast({ done: 20 }), 4, "the pace met: four days from tomorrow");
+  for (const done of [90, Infinity]) assert.equal(forecast({ done }), 4, "answers past the pace are in the number already, they buy no day");
+  for (const [today, rest] of [[0, [60]], [0, [0, 0, 45, 30]], [15, [5, 40]]])
+    assert.equal(forecast({ done: 20, due: [today, ...rest] }), forecast({ due: [today + rest[0], ...rest.slice(1)] }), `${today} left over and ${rest} from tomorrow: what the next morning reads`);
+  assert.equal(forecast({ done: 100, pace: 36, to: 6, due: [0, 100] }), 4, "six points to go after a big day: tomorrow's hundred reviews come first (one day, until v1.423.0)");
+});
+
+test("U10 a number fresh from today's answers is not taken at face value: the step is as far as the next morning finds it", () => {
+  const kept = 1000 + 100 / NG_BELT_KEPT, evening = forecast({ kept, points: kept, to: 1120 - kept, done: 20 });
+  assert.equal(evening, forecast({ kept, points: 1100, to: 20 }), "all of it just answered, and half faded by the morning: one distance");
+  assert.equal(evening, 4);
+});
+
+for (const today of [70, 20]) test(`on a real record, the evening of a day of ${today} names the next morning's days, or one more or less`, () => {
+  const DIR = resolve(dirname(fileURLToPath(import.meta.url)), "../source/quartz/static/neural"), { day, blob } = forecastFixture(DIR, { today }), a = ratingApp(DIR, "gi");
+  Object.assign(a, { srs: blob.srs, stage: blob.stage, moves: blob.moves });
+  const at = (morning, done) => {
+    a._epochDay = () => day + morning; a._scoreCache = null; a._goalHeldOf = null;
+    const r = a.rating(), pace = ngBeltPace({ days: morning ? { y: today } : {}, past: morning ? ["y"] : [], goal: GOAL, today: done, mix: 1 }).pace;
+    const held = { points: r.points, items: r.counts.weighted, pace, ...a._goalHeld({ ngBeltDue }, r, done) };
+    return { points: r.points, days: (step) => ngBeltForecast({ ...held, to: step - r.points }) };
+  };
+  const evening = at(0, today), next = at(1, 0);
+  assert.ok(evening.points > next.points, "premise: the number fades overnight: " + [evening.points, next.points]);
+  // from a step at hand to one a month off, counted from the evening's number. Until v1.423.0: 1, 1, 19 and 23 days after the day of 70,
+  // then 13, 15, 21 and 28 the next morning; 1 after the day of 20 for the nearest, then 8
+  const days = [2, 6, 20, 30].map((far) => [evening.days(evening.points + far), next.days(evening.points + far)]);
+  assert.ok(days.every(([e, n]) => e > 1 && Math.abs(e - n) <= 1), `days named that evening and the next morning: ${days.join(" · ")}`);
+});
+
+test("the slab reads his record once a reading: what he holds at its recalled worth, the reviews he owes and today's answers in both; the next reading reads it again", () => {
   const DIR = resolve(dirname(fileURLToPath(import.meta.url)), "../source/quartz/static/neural");
   const { blob } = forecastFixture(DIR, { away: 10 }), a = ratingApp(DIR, "gi");
   Object.assign(a, { srs: blob.srs, stage: blob.stage, moves: blob.moves });
   let asked = 0;
-  const A = { ngBeltDue: (...x) => { asked++; return ngBeltDue(...x); } }, r = a.rating(), was = a._goalHeld(A, r);
+  const A = { ngBeltDue: (...x) => { asked++; return ngBeltDue(...x); } }, r = a.rating(), was = a._goalHeld(A, r, 7);
   a._epochDay = () => 0;
   assert.equal(was.kept, a.rating().points, "his number on a day before every answer: nothing has faded");
   assert.ok(was.kept > r.points + 10, "premise: ten days away fade the number");
   assert.deepEqual(was.due, ngBeltDue(a.srs, a.moves, r.day));
   assert.ok(was.due[0] > 0, "premise: reviews are owed");
-  assert.equal(a._goalHeld(A, r), was, "the same reading, asked at every paint");
+  assert.equal(was.done, 7, "today's answers, as the number and the reviews hold them");
+  assert.deepEqual([a._goalHeld(A, r, 12), was.done], [was, 7], "the same reading, asked at every paint: five answers later it still holds seven");
   assert.equal(asked, 1);
   a.srs = {}; a.moves = {};
-  const next = a._goalHeld(A, { ...r });
-  assert.deepEqual([next.kept, next.due.some(Boolean), asked], [1000, false, 2], "another reading, of an empty record");
+  const next = a._goalHeld(A, { ...r }, 12);
+  assert.deepEqual([next.kept, next.due.some(Boolean), next.done, asked], [1000, false, 12, 2], "another reading, of an empty record");
 });

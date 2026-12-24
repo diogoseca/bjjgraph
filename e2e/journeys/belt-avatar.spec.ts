@@ -384,12 +384,12 @@ const forecast = (page: Page, to: number) => page.evaluate((to) => {
   a._epochDay = () => 0
   let kept; try { kept = a.rating().points } finally { delete a._epochDay }
   const due = A.ngBeltDue(a.srs, a.moves, a._epochDay()), pace = A.ngBeltPaceOf(r, a._days, today.goal, (d: Date) => a._dayKey(d), today.done)
-  const days = (x: object) => A.ngBeltForecast({ to, points: r.points, items: r.counts.weighted, kept, due, pace: pace.pace, ...x })
+  const days = (x: object) => A.ngBeltForecast({ to, points: r.points, items: r.counts.weighted, kept, due, pace: pace.pace, done: today.done, ...x })
   // the line until v1.413.0: the points over (cards a day over the last 14 completed days × what a held thing is worth)
   const now = new Date(), past = [...Array(14)].map((_, i) => a._days[a._dayKey(new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1 - i))] || 0)
   const before = Math.ceil(to / ((past.reduce((s, n) => s + n, 0) / 14) * (r.points - 1000) / r.counts.weighted))
   return { line: line.textContent, tip: line.title, done: today.done, goal: today.goal, items: r.counts.weighted, points: r.points, kept, pace, days: days({}), before,
-    without: { reviews: days({ due: [] }), recalled: days({ kept: r.points }), today: days({ pace: A.ngBeltPaceOf(r, a._days, today.goal, (d: Date) => a._dayKey(d), 0).pace }) } }
+    without: { reviews: days({ due: [] }), recalled: days({ kept: r.points }), today: days({ pace: A.ngBeltPaceOf(r, a._days, today.goal, (d: Date) => a._dayKey(d), 0).pace }), over: days({ done: 0 }), mid: days({ done: Math.min(today.goal - 1, today.done + 19) }) } }
 }, to)
 
 // TWO RECORDS AUTHORED BY RULE (tests/_rating_fixture.mjs `forecastFixture`: 110 things held and more, by the payload's own weights) on
@@ -415,11 +415,27 @@ for (const v of [
   expect(got.days, "premise: the record tells the new days from the old line's").toBeGreaterThan(1.5 * got.before)
   expect(got.without.reviews, "premise: the reviews owed tell").toBeLessThan(got.days)
   if (v.own) expect(got.without.today, "premise: today's answers tell").toBeGreaterThan(got.days)
+  if (v.own) expect(got.without.over, "premise: that today is over tells (v1.423.0)").not.toBe(got.days)
   else expect(got.without.recalled, "premise: reading the faded points as recalled tells").toBeGreaterThan(got.days)
+  if (!v.own) expect(got.without.mid, "premise: nineteen answers taken off a reading that does not hold them tell").toBeGreaterThan(got.days)
   // THE LINE: the count, the goal as a pace, and the days to the step the belt row beside it names
   expect(got.line).toBe(`${v.today} of 20 a day · ${got.days} days to ${step}`)
   expect(got.tip, "the points behind the days, the belt row's (#42), and whose pace they hold at")
     .toBe(`${to} points to ${step} · ${got.days} days at ${v.own ? "your week's pace, " + Math.round(got.pace.pace) : "today's goal, 20"} a day`)
+  // THE DAYS NEVER GO UP IN THE MIDDLE OF A SESSION (v1.423.0): the count moves with every answer and the reading does not, so the days
+  // hold today's answers as of the reading. Painted at one and at nineteen answers more, on the same reading
+  for (const more of [1, 19]) {
+    const line = await page.evaluate((done) => {
+      const a = (window as W).__neural, was = a.practiceToday(); a.practiceToday = () => ({ ...was, done })
+      try { a._paintGoal() } finally { delete a.practiceToday }
+      return document.querySelector("[data-goal-line]")!.textContent!
+    }, v.today + more)
+    const m = /^(\d+) of 20 a day · (\d+) days? to /.exec(line)
+    expect(m, line).not.toBeNull()
+    expect(Number(m![1]), "premise: the count moved").toBe(v.today + more)
+    if (v.own) expect(Number(m![2]), "a higher pace, never more days: " + line).toBeLessThanOrEqual(got.days)
+    else expect(Number(m![2]), "the days stand: " + line).toBe(got.days)
+  }
 })
 
 test("with a number but under 20 things held: the count alone, the points on its tooltip, against Master the game's own belt row", async ({ page }) => {
