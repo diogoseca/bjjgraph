@@ -1,6 +1,6 @@
 // v1.230.0 feedback_owner_rules_reverse_shipped_contracts: v1.218.1 Inspect and v1.220.0 sheet entry retired; execution checks retained.
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 
 // D-331 B1 diagnostics: a failing journey here keeps its trace for the CI artifact.
 test.use({ trace: "retain-on-failure" })
@@ -161,6 +161,7 @@ test("shifted digits are inert, plain digits commit, and hidden hands ignore bot
   expect(await page.evaluate(() => !!(window as any).__neural._detailCtx)).toBe(false)
   await page.evaluate(() => (window as any).__neural.setLayer("hand", true, "test"))
   await j.rig("resolve", [0]); await j.rig("outcome", Array(32).fill(0))
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await page.keyboard.press("1")
   expect(await commits(page)).toBe(before + 1)
   await expect(page.locator("[data-executing-tech]")).toHaveCount(1)

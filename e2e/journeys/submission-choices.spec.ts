@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test'
-import { journey } from '../dsl'
+import { handTakes, journey } from '../dsl'
 
 // Mutation coverage: shared fixed-red threat palette and hidden threat odds fail the first journey.
 // An initial-render-only red override survives because the live refresh restores the score color.
@@ -95,6 +95,7 @@ test('triangle defender sees escape actions and can preview the opponent finish 
   expect(await inspecting(),'Shift+Digit inspects nothing').toBe(false)
   await expect(page.locator('[data-choice-preview], [data-executing-tech]'),'...and plays nothing').toHaveCount(0)
   await j.rig('escape',[0])
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await page.keyboard.press(key)
   expect(await inspecting(),'the plain digit plays the escape: nothing inspects').toBe(false)
   await expect(page.locator('[data-executing-tech="Posture up"]'),'...and the chosen escape stays on the table').toHaveCount(1)
