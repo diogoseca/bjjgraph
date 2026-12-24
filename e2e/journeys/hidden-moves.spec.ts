@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 import { bootVideoCards, CARD } from "../fixtures/video-cards"
 
 /** HIDDEN MOVES (v1.255.0, owner U115 b + U116, 10 Nov 2026).
@@ -336,6 +336,7 @@ test("@curated Yes files the move as mastered: gold in every row, kept across a 
 
 test("keys play blind, and the stand-in shows the move it played", async ({ page }) => {
   await seatMount(page)
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await page.keyboard.press("3")
   const s = await appState(page)
   expect(s.executing, "3 plays the third card without looking").toBe(true)

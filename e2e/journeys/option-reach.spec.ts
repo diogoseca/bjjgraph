@@ -1,5 +1,5 @@
 import { test, expect, Page } from "@playwright/test"
-import { journey, canonical, recordDiff } from "../dsl"
+import { handTakes, journey, canonical, recordDiff } from "../dsl"
 
 /**
  * AN OPTION IS PLAYED ONLY WHEN THE PLAYER CAN SEE WHAT THEY ARE PLAYING (FOLLOW2, v1.293.3)
@@ -127,7 +127,8 @@ const clear = (page: Page, n: number) => page.evaluate((n) => {
 const drawerRight = (page: Page) => page.evaluate(() => ((window as W).__neural.drillRef.current as HTMLElement).getBoundingClientRect().right)
 /** the hand's row moved sideways by so much (what a wheel or a drag over it does; the fixture, not the claim) */
 const slideHand = (page: Page, by: number) => page.evaluate((by) => { const a = (window as W).__neural; a._trayStop && a._trayStop(); (a.optionsRef.current as HTMLElement).scrollLeft += by }, by)
-const noFocus = (page: Page) => page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
+// nothing focused, and the hand takes a key: not in the half second after it sorted itself (press-after-sort.spec.ts)
+const noFocus = async (page: Page) => { await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur()); await handTakes(page) }
 const rigged = async (j: any) => { await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01]) }
 
 // ORDER1 (v1.294.0): THE COMPARISON ITSELF, both ways. Equal but for the order their keys were written in is no

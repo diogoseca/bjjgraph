@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
-import { journey } from '../dsl'
+import { handTakes, journey } from '../dsl'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 
@@ -304,6 +304,7 @@ test('a re-solve after an answer keeps each card\'s last Win chance, dimmed, and
   expect([(await slot(page)).press, (await slot(page)).act], 'a re-solve that changes the best offers the sort, it never applies it').toEqual(['Sort by win chance', 'sort'])
   expect(await names(page)).toEqual(sorted)
   // a new deal has no previous numbers: it starts from "—"
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await page.keyboard.press('1')
   await j.nextHand()
   await expect.poll(() => page.evaluate(() => (window as any).__neural._choiceFixture.pending.length)).toBeGreaterThan(2)
