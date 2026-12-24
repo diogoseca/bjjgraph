@@ -434,6 +434,7 @@ for (const size of SIZES) for (const path of ["/", PLACE]) for (const fps of [10
       const f = await page.evaluate((ms) => { const w = window as W, a = w.__neural; w.__outlined.length = 0; const c = w.__step(ms); return { alpha: c.alpha, landed: a.focusIdx >= 0 && (!a._camOpen || !!a._camOpen.landed), drew: w.__outlined[0] } }, i ? 1000 / fps : 0)
       alpha = f.alpha; if (f.landed) landed++
       if (f.drew) { seen.push({ t: i / fps, ...f.drew }); if (f.landed) late.push(seen.at(-1)!) }
+      await page.waitForTimeout(1000 / fps)   // each frame lasts as long on the wall too: a landing waits for files, and 12 s of frames can be stepped through in one
     }
     expect(landed, "premise: the camera has landed").toBeGreaterThan(2)
     expect.soft(late, "BY THE CLOCK: nothing of it is left when the camera has landed").toEqual([])
