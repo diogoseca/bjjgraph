@@ -51,6 +51,8 @@ export function tell(T) {
     b.onclick = () => { const f = a._optPick; if (f) { a._handTouched = true; a.setPaused(false); f(o); } };
     pin(b, n, dx, dy, { tag: true }); read();
   };
+  const ink = document.createElement("canvas").getContext("2d"); ink.font = (phone ? "600 15px " : "600 16px ") + getComputedStyle(root).fontFamily;
+  const broad = (o) => Math.ceil(ink.measureText(label(o) + "99%").width) + 44;   // a tag's width: its name, its number and the room round them
   const label = (o) => a.choiceLabel(o).replace(/^Attack /, ""), join = ["Keep playing", "Create account"];
   /** The nearest ends whose names can all be read: none on another, none on the words, none off the screen; the view widens until there is a choice. */
   const choose = (c, at) => {
@@ -59,7 +61,7 @@ export function tell(T) {
     for (let f = 1; f < 12 && best.length < want; f *= 1.2) {
       const s = a.W / (near * f), P = [], B = [{ l: 0, r: phone ? W : 470, t: 0, b: phone ? 212 : 420 }, { l: at[0] - 30, r: at[0] + (phone ? 150 : 190), t: at[1] - 30, b: at[1] + 34 }];
       for (const q of all) {
-        const x = at[0] + (q.n.x - c.x) * s, y = at[1] + (ly(q.n) - ly(c)) * s, w0 = label(q.o).length * 8 + 64; if (P.length >= want || y > H - 20 || y < (phone ? 190 : 20) || x < 8 || x > W - 8) continue;
+        const x = at[0] + (q.n.x - c.x) * s, y = at[1] + (ly(q.n) - ly(c)) * s, w0 = broad(q.o); if (P.length >= want || y > H - 20 || y < (phone ? 190 : 20) || x < 8 || x > W - 8) continue;
         for (const [kx, ky] of [[0, 0], [0, 52], [0, -52], [0.6, 30], [-0.6, 30], [0.6, -30], [-0.6, -30], [0, 104], [0, -104]]) {
           const l = Math.max(10, Math.min(W - w0 - 10, x - w0 / 2 + kx * w0)), t = y - 22 + ky, b = { l, r: l + w0, t, b: t + 44 }; if (b.b > H - 14 || b.t < 14 || on(b, B)) continue;
           B.push(b); P.push([q.o, q.n, l - x, t - y, w0]); break;

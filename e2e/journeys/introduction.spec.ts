@@ -89,6 +89,7 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
     await press(page, `[data-land-mc-opt="${right ? m.correct : (m.correct + 1) % m.n}"]`)
   }
   await title(page, T[3]); await onScreen(page, "4")
+  if (g === "map") expect(await page.evaluate(() => [...document.querySelectorAll<HTMLElement>(".ngm-tag span")].map((s) => { const r = document.createRange(); r.selectNodeContents(s); return [s.textContent, Math.round(s.getBoundingClientRect().width - r.getBoundingClientRect().width)] }).filter((q) => +q[1] < 16)), "every name tag has room for its name and number").toEqual([])
   await expect.poll(() => page.evaluate(() => { const e = [...document.querySelectorAll(".ng-landcard,.ng-landstack,[data-land-nav]")].filter((x) => x.getClientRects().length); return [e.length > 0, e.filter((x) => getComputedStyle(x).clipPath === "none").map((x) => x.className)] }), { message: "nothing of the answered card is left under the words" }).toEqual([true, []])
   await press(page, g === "map" ? ".ngm-tag span" : ".ng-opttray [data-tech], [data-tech]")
   await expect(page.locator(TITLE).last()).toHaveText(new RegExp(T[4].source + "|[Ff]inish it"), { timeout: 60_000 })
@@ -96,12 +97,14 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
   await onScreen(page, "5"); await press(page, GO[g][5])
   await title(page, roll < 0.5 ? /It worked|You won/ : /Not this time|They have you/); await onScreen(page, "after"); await press(page, GO[g].after)
   await title(page, T[5]); await onScreen(page, "6")
+  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-evtoast")!).clipPath), "the news of the move is away").not.toBe("none")
+  if (g === "map") await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], s = a.W / a.cam.vw, x = (n.x - a.cam.cx) * s + a.W / 2, y = (a._LY(n) - a.cam.cy) * s + a.H / 2, w = document.querySelector("#ng-intro [data-words]:not(.ngi-out) h2")!.getBoundingClientRect(); return x > 0 && x < a.W && y > 0 && y < a.H && !(y > w.top && x > w.left && x < w.right) }), { message: "the player's own place is on the last map" }).toBe(true)
 }
 /** Nothing of the story is left over the app, its clock runs, and its hand can be seen. */
 async function givenBack(page: Page) {
   await expect(page.locator("#ng-intro")).toHaveCount(0)
   await expect.poll(() => page.evaluate(() => {
-    const a = (window as W).__neural, own = ["fx", "tensionSweep", "_nameBlocks", "_planNames", "draw"].filter((k) => Object.hasOwn(a, k))
+    const a = (window as W).__neural, own = ["fx", "tensionSweep", "_tickDecision", "_nameBlocks", "_planNames", "draw"].filter((k) => Object.hasOwn(a, k))
     const cut = [...document.querySelectorAll("#reader-hand-body,.ng-landcard,.ng-reader-article,.ng-logo,.ng-search")].filter((e) => getComputedStyle(e).clipPath !== "none").length
     return { own, cut, paused: !!a.paused, held: a._camHoldTarget ? 1 : 0 }
   })).toEqual({ own: [], cut: 0, paused: false, held: 0 })
@@ -133,14 +136,10 @@ test.describe("on a phone", () => {
 
   test("a wrong answer and a missed needle: the story says so and goes on", async ({ page }) => {
     await arrive(page, "/", "film", { roll: 0.995 }); await play(page, "film", { right: false, roll: 0.995 })
+    await page.evaluate(() => (window as W).__neural.advance(30_000))
+    expect(await page.evaluate(() => { const d = (window as W).__neural._decision; return { armed: d?.total > 0, left: d?.remaining === d?.total } }), "the next place's question, unseen under the last words, keeps all its time").toEqual({ armed: true, left: true })
     await expect(page.locator("#ng-intro dl")).toContainText("learned"); await expect(page.locator("#ng-intro dl")).toContainText("past the green")
     await press(page, GO.film[6]); await givenBack(page); expect(await sent(page)).toEqual(ALL)
-  })
-
-  test("a question the app has closed by itself does not hold the story", async ({ page }) => {
-    await arrive(page, "/", "film"); for (const n of [1, 2, 3]) { await title(page, TITLES.film[n - 1]); await press(page, GO.film[n]) }
-    await expect.poll(() => page.evaluate(() => (window as W).__neural._mc?.surface)).toBe("land"); await page.evaluate(() => (window as W).__neural._expireLandQ())
-    await title(page, TITLES.film[3]); await press(page, ".ngi-skip"); await givenBack(page)
   })
 
   test("left in the middle: a reload goes on after the last step passed, and a skip is for good", async ({ page }) => {

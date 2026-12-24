@@ -24,8 +24,9 @@ const PARTS = {
   film: ".ng-landfilm,.ng-reader-media-home",
   reader: ".ng-reader-article,.ng-reader-head,.ng-reader-closed-part",
   chrome: ".ng-logo,.ng-search,[data-map-you],.ng-seat-star",
+  news: ".ng-evtoast",   // the app's own line of what happens: from the first move to where it led
 };
-const CSS = `#ng-intro{position:fixed;inset:0;z-index:97;pointer-events:none;color:#f2f3f7;font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+const CSS = `#ng-intro{position:fixed;inset:0;z-index:97;pointer-events:none;color:#f2f3f7;font-family:var(--bodyFont);-webkit-tap-highlight-color:transparent}
 #ng-intro *{box-sizing:border-box}#ng-intro button{font-family:inherit;cursor:pointer;pointer-events:auto}
 #ng-intro h2{margin:0;color:#f6f7fb;font-weight:700;letter-spacing:-.012em;text-wrap:balance}#ng-intro p{margin:0;color:#ced2de;text-wrap:pretty}
 #ng-intro :focus-visible{outline:2px solid #e2c877;outline-offset:4px;border-radius:6px}
@@ -80,7 +81,7 @@ async function offer(app, dev) {
   if (!got || got.g === "today" || !here()) return;
   const line = el("p", ""), b = el("button", "", "Show me how it works"), leave = r.leaveReading, off = () => { line.remove(); other.disconnect(); r.leaveReading = leave; }, other = new MutationObserver(off);
   line.dataset.introOffer = ""; line.style.cssText = "position:absolute;top:8px;right:8px;z-index:8;margin:0"; b.type = "button";
-  b.style.cssText = "height:44px;padding:0 14px;border:0;background:radial-gradient(closest-side,rgba(12,13,22,.86) 45%,rgba(12,13,22,0));color:#adc9ff;font:600 15px 'Plus Jakarta Sans',system-ui,sans-serif;cursor:pointer;pointer-events:auto";
+  b.style.cssText = "height:44px;padding:0 14px;border:0;background:radial-gradient(closest-side,rgba(12,13,22,.86) 45%,rgba(12,13,22,0));color:#adc9ff;font:600 15px var(--bodyFont);cursor:pointer;pointer-events:auto";
   b.onclick = () => { off(); if (dev.begin()) new Intro(app, dev).play(got.g, 0); };
   r.leaveReading = function () { off(); return leave.call(this); }; other.observe(r.root, { attributeFilter: ["data-reader-path"] });
   line.append(b); r.root.prepend(line); app._reducedMotion() || line.animate?.([{ opacity: 0 }, {}], 500);
@@ -124,14 +125,12 @@ export class Intro {
     // the question first: it is about the place just named, and the numbers it raises are the ones the player then chooses by
     if (first <= 3 && await this.question()) {
       this.n = 3; await this.rest(); await t.say(3);
-      this.queue.length = 0; const answered = this.beat("land_q_answered", "land_q_expired"); this.show("land"); this.free = PARTS.land; if (a._landAsk) a._landReveal();
-      a._disarmLandClock();   // no clock over somebody's first question: it runs through a pause, and one run out has no answer to wait for
-      this.nap(350).then(() => this.fit());
+      this.queue.length = 0; const answered = this.beat("land_q_answered"); this.show("land"); this.free = PARTS.land; if (a._landAsk) a._landReveal(); this.nap(350).then(() => this.fit());
       this.right = !!(await answered).correct; this.free = ""; dev.pass(3); await this.nap(1100, true);
     }
     this.hush("land"); await this.unfit();
     if (first <= 5) await this.move();
-    this.n = 6; this.skip.remove(); Object.assign(this.facts, a.practiceToday()); await t.say(6);
+    this.n = 6; this.hush("news"); this.skip.remove(); Object.assign(this.facts, a.practiceToday()); await t.say(6);
     dev.pass(6); dev.done(); this.stop(); this.then?.();
   }
   /** Steps 4 and 5: one card pressed, the needle, and where it led. */
@@ -141,7 +140,7 @@ export class Intro {
     const cards = (a._optionCards || []).map((c) => [c.opt.idx, a.choiceLabel(c.opt)]), picked = this.beat("commit"); this.hold = true;
     await this.rest(); this.free = PARTS.hand; await t.say(4); await picked;
     this.taken = (cards.find((c) => c[0] === a._execution?.idx)?.[1] || "").replace(/^Attack /, "");
-    this.free = ""; this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand");
+    this.free = ""; this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.show("news");
     let b = await this.beat("intro_needle", "land", "roll_end");
     // an attack is entered before it is finished: its own hand is dealt there, and the needle comes with that press
     if (b.beat === "land" && a.nodes[a.currentPos]?.ty === "submissions") {
@@ -175,6 +174,9 @@ export class Intro {
     // the app's beats, from a queue: a win and the next roll can fall into one frame, and none may be missed
     this.over("fx", (was) => (beat, props) => { const r = was.call(a, beat, props); this.heard(beat, props); return r; });
     // the needle stands at twelve, its green arc drawn, until the player lets it go (a roll without one, `_studyRoll`, has nothing to hold)
+    // NO QUESTION'S CLOCK RUNS IN A STORY, and that clock runs through a pause: not over somebody's first question (one run out would be
+    // no answer, and the story waits for one), nor over the next place's, which lies unseen under the last words.
+    this.over("_tickDecision", () => () => {});
     this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
     // THE MAP'S NAMES AND LIGHTS KEEP CLEAR OF WHAT LIES ON IT, and count every child of the app's frame as such (`_nameBlocks`): a layer the
     // size of the screen, or a part held back, would put out all of them. Both are left out, and the words' own boxes put in.
@@ -207,7 +209,7 @@ export class Intro {
   /** From the landing to the story: what stands fades, a roll is dealt at the place, and the camera draws back from where it is, uncut. */
   async open(first) {
     const a = this.app;
-    if (!this.calm) { const f = this.parts("hand", "land", "film", "reader", "chrome").map((e) => e.animate([{}, { opacity: 0.01 }], { duration: 300, fill: "forwards" })); await this.nap(300); this.hush(...Object.keys(PARTS)); f.forEach((x) => x.cancel()); }
+    if (!this.calm) { const f = this.parts(...Object.keys(PARTS)).map((e) => e.animate([{}, { opacity: 0.01 }], { duration: 300, fill: "forwards" })); await this.nap(300); this.hush(...Object.keys(PARTS)); f.forEach((x) => x.cancel()); }
     else this.hush(...Object.keys(PARTS));
     if (a.deckShown) a.setDeckOpen(false);   // Settings stands at the drawer's foot: open, it holds the game and lies over the story
     a._reader?.beginPlay();   // from an article: the app starts no clock while somebody reads (`setPaused`)
@@ -319,7 +321,9 @@ export class Intro {
   wide() {
     const a = this.app, k = this.teller.frame, of = (d) => { const q = a.nodes.map((n) => n[d]).sort((x, y) => x - y); return [q[q.length * 0.01 | 0], q[q.length * 0.99 | 0]]; }, [x0, x1] = of("x"), [y0, y1] = of("y");
     const vw = Math.max((x1 - x0) * a.W / (k.r - k.l), (y1 - y0) * a.H / (k.b - k.t) * a.W / a.H) * 1.1 * (this.phone ? 0.58 : 0.8), z = vw / a.W;
-    this.fly({ cx: (x0 + x1) / 2 - ((k.l + k.r) / 2 - a.W / 2) * z, cy: (y0 + y1) / 2 - ((k.t + k.b) / 2 - a.H / 2) * z, vw });
+    // ...moved only as far as the place stood on needs to be seen, its name beside it
+    const n = this.here(), keep = (c, at, lo, hi, mid) => { const s = (at - c) / z + mid; return c + (s - Math.min(hi, Math.max(lo, s))) * z; };
+    this.fly({ cx: keep((x0 + x1) / 2 - ((k.l + k.r) / 2 - a.W / 2) * z, n.x, k.l + 30, k.r - 160, a.W / 2), cy: keep((y0 + y1) / 2 - ((k.t + k.b) / 2 - a.H / 2) * z, a._LY ? a._LY(n) : n.y, k.t + 70, k.b - 50, a.H / 2), vw });
   }
   /** Words that point at something wait until the camera is at rest. */
   async rest() {
