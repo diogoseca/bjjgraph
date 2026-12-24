@@ -24763,7 +24763,7 @@ class Component extends DCLogic {
   _nodeHalfW(n, scale, nodeK, kLOD, bare) {
     const rr = (n.z && n.rep) ? n.rSite + (n.r - n.rSite) * kLOD : n.r;
     const f = n.ty === "submissions" ? 1.242 : n.ty === "positions" ? 1 : 1.18;
-    if (bare) return rr * nodeK * f * scale;
+    if (bare || this._pins?.has(n.idx)) return rr * nodeK * f * scale;
     // ...and it must clear whatever the node is WEARING, not just its own silhouette. The
     // focus mark and the three ring passes are all concentric circles centred on it, and the
     // widest wins: measured on screen, an option's name started INSIDE its own 2.4x ring.
@@ -25906,6 +25906,8 @@ class Component extends DCLogic {
     // none. That pick rides on the box's hover as `p`, and the pair is lit only where it is the pair: a node is lit only where a
     // press would select it)
     if (star && (star.orb || !onOrb || !this._pressSelects(best))) { star.p = best; if (best >= 0 && this._lastRollPulse === best) star.pt = was(best); this._hover = star; return; }
+    const num = this._pins?.get(best);
+    if (num?.of[1]) { this._hover = null; return num; }   // EDGE1: a number is no node: nothing lights, and a press there shows more map (`end`)
     // (`m`, `x`, `y`: a MOUSE's rest, and where on the map it rests; `s`: a press there selected it when it came to rest. All
     // read by the hover's light, `_hoverLit`)
     this._hover = best >= 0 ? { idx: best, t: this.now, m: e.pointerType == "mouse", x: e.clientX - rect.left, y: e.clientY - rect.top, s: this._pressSelects(best), orb: 1, pt: was(best) } : null;
@@ -25930,7 +25932,7 @@ class Component extends DCLogic {
       // an orb the ruleset removed is not drawn, so it must not be pickable either — otherwise it
       // is an invisible 28px hit target that opens a dossier for a state you cannot reach.
       if (!rsOk[n.idx]) continue;
-      const dx = n.x - wx, dy = ly(n) - wy, d2 = dx * dx + dy * dy;
+      const m = this._pins?.get(n.idx), dx = (m ? m.wx : n.x) - wx, dy = (m ? m.wy : ly(n)) - wy, d2 = dx * dx + dy * dy;
       if (d2 < bd) { bd = d2; best = n.idx; }
     }
     return [best, bd];
@@ -25964,7 +25966,7 @@ class Component extends DCLogic {
     // hover's own guard says (XTAP's CI red, esc-leaves-roll's "before the map exists" at 390x631: `_pickAt` read `cam.vw`)
     if (e.pointerType !== "touch" || !this.cam || !this.nodes || this._lookAutoPaused || this._czLookOn() || this.deckShown && !this.sbOffset() || document.elementFromPoint(e.clientX, e.clientY) !== this.canvas) return -1;
     const i = this._pickAt(e.clientX, e.clientY)[0];
-    return i >= 0 && this._pressSelects(i) ? i : -1;
+    return i >= 0 && (this._pressSelects(i) || this._pins?.get(i)?.of[1]) ? i : -1;
   }
   // MAY A PRESS ON THE MAP ACT YET? (v1.416.3.) The one answer, asked at BOTH ENDS of a press (`attachInput`): one that begins or
   // ends while the map waits does nothing, on the bare map or on a place; a drag, a pinch, a wheel and Esc never ask.
@@ -26245,7 +26247,7 @@ class Component extends DCLogic {
           // place pressed then did nothing at all until the session ended, where dev staged it (content-capstone.spec.ts, "Esc during
           // the capstone, then Master the game, then a place"; practice-map-press.spec.ts, a session's deck shut by Esc).
           const pane = () => !spent && this.deckShown && !this._keepDrawer(), bare = pane();
-          this._updateHover(e);
+          const num = this._updateHover(e);
           // A TOUCH THE MAP TOOK (`mtap`) PRESSES THE PLACE IT WAS TAKEN FOR (XTAP-R1, the reader of PR #542, M1; the
           // orchestrator's ruling, 16 Dec 2026). The pick at the lift reads the camera of that moment, and while the camera eases
           // (an arrival's, a stage's flight) the place moves from under a still finger (measured at 390x631: 66 px in 200 ms of
@@ -26253,7 +26255,8 @@ class Component extends DCLogic {
           // where the browser would only have hidden the card. The gesture keeps its pointerdown's decision, and never takes that
           // step (below: `mtap < 0`): a place no longer pressable at the lift leaves the tap to the control the browser gave it,
           // whose click still comes while nothing has replaced it (measured: such a touch over a roll hid the card, as on dev)
-          if (mtap >= 0) { const r = this.canvas.getBoundingClientRect(); this._hover = { idx: mtap, t: this.now, m: false, x: e.clientX - r.left, y: e.clientY - r.top, s: this._pressSelects(mtap), orb: 1, pt: this.now }; }
+          if (num) this._edgeShow(num);
+          else if (mtap >= 0) { const r = this.canvas.getBoundingClientRect(); this._hover = { idx: mtap, t: this.now, m: false, x: e.clientX - r.left, y: e.clientY - r.top, s: this._pressSelects(mtap), orb: 1, pt: this.now }; }
           if (this._hover?.idx >= 0 && !(this.deckShown && this._keepDrawer())) {
             // ── TAPPING A NODE IS COMING BACK (v1.129.5) ─────────────────────────────────────
             // Owner: "sometimes when i click techniques like Float Passing … nothing happens, no
@@ -26318,7 +26321,7 @@ class Component extends DCLogic {
               if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx, 0, 0, 1);
               else this.stageRollAt(this._hover.idx);
             }
-          } else if (!spent && !bare && mtap < 0) { this._tapBackground(); }
+          } else if (!num && !spent && !bare && mtap < 0) { this._tapBackground(); }
           if (pane()) this.setDeckOpen(false, 1);   // a close from a press on the map keeps what lit it (H1, `applyDeckVisibility`)
         }
         dragging = false; closing = false; spent = false; aside = false; mtap = -1; el.style.cursor = "grab";
@@ -26445,6 +26448,105 @@ class Component extends DCLogic {
     const x = side > 0 ? c.sx + g : side < 0 ? c.sx - g - R : c.sx - (R - L) / 2;
     const y = side ? (v ? v > 1 ? c.sy + 7 + f + a : c.sy + (a - d) / 2 : c.sy - 7 - f) : v ? c.sy + c.hw + 4 + f + a : c.sy - c.hw - 4 - f - d;
     return { x, y, k, l: x - L, r: x + R, t: y - a, b: y + d };
+  }
+  // ── ONE LINE OF MARKS ALONG EVERY EDGE (EDGE1, v1.424.0) ──────────────────────────────────────────────────────────────────
+  // The owner, 23 Dec 2026, on a dot linked to the place you stand on that is out of sight: it stands on the edge of the map its own
+  // line leaves by, and dots that would touch are one number; "one single line", never a second row. Called by every frame before
+  // it draws; gives back `_pins`, the mark of every held dot by its index:
+  //   of    the dots it stands for (`{ k, w, out }`); two or more: a number
+  //   k     the one its line, light and press speak for, the strongest
+  //   out   moves you can make from here (a number never mixes them with the rest)
+  //   x, y  its middle in px, `wx`, `wy` on the map; l, r, t, b its box; `e`, `u` its edge and its place along it
+  // 1. The map you see has straight edges: the screen's, the drawer's, and the top and sides of the cards, taken as ONE box down to
+  //    the foot (11 px above them, so that a number there is whole). A gap under 60 px beside the cards is no edge. A small control
+  //    is no edge either; a mark keeps off it.
+  // 2. A dot whose middle is on that map is left alone.
+  // 3. Free stretches: an edge less 21 px at each corner and whatever stands within 35 px of it: a control, the place's own name
+  //    (where the last frame wrote it, carried along with the place), the place and its other half, a linked dot on the screen.
+  //    One too short for a mark of each kind, a number or the biggest dot, is none.
+  // 4. On one stretch dots of a kind (your likeliest move there, your other moves, all the rest) nearer than a REACH are one mark. The
+  //    reach grows by a quarter until the line fits: all inside, none pushed far from where its line leaves. The likeliest gives
+  //    up its own dot only when the line has no room at all.
+  // 5. Under a hand a mark slides along its line (14 a second) and is packed again on the way, so none crosses or touches another in
+  //    any frame. Reduced motion: it is there at once.
+  // `quiet`: false while something else moves the eye (`draw`): then no dot is held, and each is drawn where it is.
+  _giveBack() { for (const [n, x, y] of this._lent || []) { n.x = x; n.y = y; } this._lent = []; }
+  _edgeLine(LY, sc, nb, quiet) {
+    this._giveBack();
+    const { W, H, cam, focusIdx: f, _edgeP: p0, _lastPosCand: U, _pins: was } = this, me = this.nodes[f], pins = this._pins = new Map();
+    this._edgeP = 0;
+    if (!quiet || !this.adj) return pins;
+    const at = (n) => [(n.x - cam.cx) * sc + W / 2, (LY(n) - cam.cy) * sc + H / 2], P = at(me), [px, py] = P, kp = this._nodeK * sc, l = nb.l, K = [], rows = [];
+    this._edgeP = [px, py, f];
+    // the place's own name is known once it is written: a place just come to holds its dots from its second frame
+    if (p0?.[2] !== f) { this._live("edge"); return pins; }
+    // what a mark keeps off, as [left, top, right, bottom]
+    const box = (q, x = 0, y = 0) => K.push([q.l + x, q.t + y, q.r + x, q.b + y]), ball = ([x, y], d) => K.push([x - d, y - d, x + d, y + d]);
+    // (the name on either side of the place: it may change sides in any frame, and never onto a mark)
+    if (U) for (const q of [U.usual, U.mirror]) box(q, px - p0[0], py - p0[1]);
+    if (nb.you) box(nb.you);
+    let x0 = W, x1 = l, t = H, big = 0;
+    for (const b of nb.blocks) if (b.r > l + 1) {   // (not the drawer itself: its edge is `l`)
+      const h = b.b - b.t;
+      if (h > 60 && h * (b.r - b.l) > 12e3 && b.b > H * 0.6) { x0 = Math.min(x0, b.l); x1 = Math.max(x1, b.r); t = Math.min(t, b.t - 11); } else if (h > 12) box(b);
+    }
+    if (t >= H || x0 - l < 60) x0 = l;
+    if (t >= H || W - x1 < 60) x1 = W;
+    t = Math.min(t, H);
+    if (t < 60) { t = 0; K.push([x0, -9, x1, 9]); }   // the page scrolled up over the map: no edge there
+    const out = ([x, y]) => x < l || x > W || y < 0 || y > (x > x0 && x < x1 ? t : H), w = (a, b) => this._edgeW?.get(a * this.nodes.length + b) || 0;
+    ball(P, me.r * kp + 8); if (me.pi >= 0) ball(at(this.nodes[me.pi]), me.r * kp);
+    for (const k of this.adj[f]) {
+      const n = this.nodes[k]; if (!n || !this._rulesetMask()[k] || k === me.pi) continue;
+      const z = at(n), go = w(f, k), back = w(k, f), d = Math.max(3.4, n.r * kp) * 1.24;
+      if (out(z)) { big = Math.max(big, d); rows.push({ k, z, d, w: go || back, out: go > 0 && (me.ty === "positions" || !back) }); } else ball(z, d);
+    }
+    // the edges: 0 upright, 1 lying; where; from, to; which way the map lies. Then the free stretches of each
+    const A = x0 > l ? H : t, B = x1 < W ? H : t, F = [[0, l, 0, A, 1], [0, W, 0, B, -1], [1, 0, l, W, 1], [1, t, x0, x1, -1], [1, H, l, x0, -1], [0, x0, t, A, -1], [1, H, x1, W, -1], [0, x1, t, B, 1]].flatMap(([i, c, lo, hi, n], id) => {
+      const room = ([a, b]) => b - a > Math.max(i ? 80 : 55, 4 * big + 10); let S = [[lo + 21, hi - 21]].filter(room);
+      for (const q of K) if (q[i] < c + 17 * n + 18 && q[i + 2] > c + 17 * n - 18) S = S.flatMap(([a, b]) => [[a, Math.min(b, q[1 - i] - 4)], [Math.max(a, q[3 - i] + 4), b]].filter(room));
+      return S.map(([lo, hi]) => ({ i, c, n, id, lo, hi, it: [] }));
+    });
+    if (!F.length) return pins;
+    // where each line leaves the map, by halving (from a place out of sight: the dot's own side); then the nearest free place on an edge
+    for (const r of rows) {
+      const way = (u) => [px + (r.z[0] - px) * u, py + (r.z[1] - py) * u]; let u = 1, best = 1e9, to;
+      if (!out(P)) for (let g = 0.5; g > 1e-4; g /= 2) u += out(way(u)) ? -g : g;
+      const z = way(u);
+      for (const e of F) { const a = z[1 - e.i], s = Math.max(e.lo, Math.min(e.hi, a)), d = Math.hypot(s - a, e.c - z[e.i]); if (d < best) { best = d; to = e; r.s = s; } }
+      to.it.push(r);
+    }
+    // side by side in their order, each near the place it asks for: 2 all inside and none pushed far, 1 all inside, 0 no room
+    const pack = (M, e) => {
+      let q = e.lo, fits = 2; M.sort((a, b) => a.s - b.s);
+      for (const m of M) { m.u = Math.max(m.s, q + m.z); q = m.u + m.z; }
+      q = e.hi; for (const m of [...M].reverse()) { m.u = Math.min(m.u, q - m.z); q = m.u - m.z; if (Math.abs(m.u - m.s) > (m.out ? 110 : 46)) fits = 1; }
+      return q < e.lo - 0.1 ? 0 : fits;
+    }, first = (L) => [...L].sort((a, b) => b.w - a.w)[0];
+    for (const e of F) {
+      const I = e.it.sort((a, b) => a.s - b.s), top = first(I.filter((r) => r.out)); let M, tired = 0;
+      for (let g = 60 + W / 12; ; g *= 1.25) {
+        const last = []; M = []; if (g / 6 > e.hi - e.lo) tired++;   // at the end of its reach a line may push further than it likes; only then the likeliest move gives up its dot
+        for (const r of I) { const i = !r.out ? 0 : r === top && tired < 2 ? 2 : 1, m = last[i]; if (m && r.s - m.of[0].s < (i ? Math.max(22, g / 6) : g)) m.of.push(r); else M.push(last[i] = { of: [r], out: r.out }); }
+        for (const m of M) { const { of } = m, n = of.length; m.a = n > 1 ? Math.max(12, 3.5 * String(n).length + 7) : of[0].d; m.b = n > 1 ? 10 : m.a; m.z = Math.max(11, (e.i ? m.a : m.b) + 2.5); m.s = of.reduce((a, r) => a + r.s, 0) / n; }
+        if (pack(M, e) + tired > 1) break;
+      }
+      for (const m of M) { const o = was.get(m.of[0].k), u = o?.e.id === e.id ? o.u : m.u; m.s = u + (m.u - u) * (this._reducedMotion() ? 1 : 1 - Math.exp(-14 * (this._mdt ?? 1))); if (Math.abs(m.s - m.u) > 0.4) this._live("edge"); else m.s = m.u; }
+      pack(M, e);
+      for (const m of M) {
+        const { a, b, of } = m, c = e.c + (of[1] ? e.i ? e.c === t && t < H ? 0 : 10 * e.n : a * e.n : 0), [x, y] = e.i ? [m.u, c] : [c, m.u];
+        Object.assign(m, { e, x, y, l: x - a, r: x + a, t: y - b, b: y + b, w: "mark", k: first(of).k, wx: (x - W / 2) / sc + cam.cx, wy: (y - H / 2) / sc + cam.cy });
+        for (const r of of) pins.set(r.k, m);
+      }
+    }
+    return pins;
+  }
+  // A NUMBER PRESSED: twice as much map, never more, and the place moved to the far side of what shows, so that the room is where the
+  // dots it stands for are. The camera is the player's then, as after a drag.
+  _edgeShow(m) {
+    const R = this._viewRect(), me = this.nodes[this.focusIdx], n = this.nodes[m.k], y = this._LY(me), vw = 2 * this.cam.vw, dx = n.x - me.x, dy = this._LY(n) - y, k = 0.36 / (Math.hypot(dx, dy) || 1);
+    this.camTarget = { vw, cx: me.x + dx * k * R.width * vw / this.W, cy: y + (dy * k * R.height + (this.H - R.top - R.bottom) / 2) * vw / this.W };   // (the drawer's share is the camera's own: `_paneCameraTarget`)
+    this._stagedCamFree = false; this.holdCamera(6);
   }
   // THE CONTROLS OVER THE MAP, as canvas-px boxes a name must not run under (v1.275.0), with the map's free left edge (an open
   // drawer on a desktop). DERIVED, not listed by name: every visible child of the app's wrap and of its root plane (the top
@@ -26665,12 +26767,16 @@ class Component extends DCLogic {
     const lift = nodeK * kLOD;
     const LY = (n) => (n.z ? n.y + n.z * n.h * (1 - lift) : n.y);
     this._LY = LY;   // ONE definition — `pairMid` reads the same lift the frame just drew with
-    const hv = this._lastHoverLit = this._hoverLit(drawFocus, LY, scale);   // the node a resting mouse lights (HOVER2), published
     // ONE ruleset mask for the whole frame, hoisted out of six enumerations below. Reading it per
     // pass rather than per node is the difference between a filter and a stutter at ~1500 nodes.
     const rsOk = this._rulesetMask();
     const cfg = this.cfg();
     const A = this.alpha;
+    // EDGE1 (`_edgeLine`): the linked dots out of sight and their places on the edges, for this frame; `nb`, the controls over the
+    // map, measured once a frame, for the marks, the names and the lights alike. Held while nothing else moves the eye: not while a
+    // move or the opening flies, over a film or the opponent's turn. (A phone's open drawer covers the whole map)
+    const covered = cfg.showLabels && this.deckShown && this.isMobile(), nb = cfg.showLabels && !covered && this._nameBlocks();
+    const pins = this._edgeLine(LY, scale, nb, nb && drawFocus >= 0 && drawFocus === this.focusIdx && !(this.pulse && !this.pulse.done) && !(dop && !dop.cancelled) && !this._replay && !this._chain), marks = [...new Set(pins.values())];
     // THE NAME'S ONE FADE IN (OPEN1; it was the v1.168.0 hand-off ramp, the canvas label fading in as the centre's copy
     // faded out): 0 before the state is named, easing to 1 over NG_ARRIVE_FADE, with the kicker's own fade. `_arriveLabelT`
     // is a stamp on the game clock; null (or any past arrival) reads as 1, so every non-arrival frame draws exactly what it
@@ -26786,8 +26892,14 @@ class Component extends DCLogic {
     // base links
     ctx.lineWidth = 0.6 / scale; ctx.strokeStyle = "rgba(170,182,215," + (0.12 * A * dim) + ")";
     ctx.beginPath();
-    for (const [a, b] of this.links) { if (!rsOk[a] || !rsOk[b]) continue; const na = this.nodes[a], nb = this.nodes[b]; ctx.moveTo(na.x, LY(na)); ctx.lineTo(nb.x, LY(nb)); }
+    for (const [a, b] of this.links) { if (!rsOk[a] || !rsOk[b] || a === drawFocus && pins.has(b) || b === drawFocus && pins.has(a)) continue; const na = this.nodes[a], nb = this.nodes[b]; ctx.moveTo(na.x, LY(na)); ctx.lineTo(nb.x, LY(nb)); }
     ctx.stroke();
+
+    // A held dot IS on its edge for the rest of the frame (the place's lines, its orb, its name, the light on it): its x and y are
+    // LENT and given back at the frame's end, or at the next one's start after a frame that threw (`_edgeLine`): nothing in the
+    // graph moves, and nobody outside a frame reads a lent place.
+    for (const [k, m] of pins) { const n = this.nodes[k]; this._lent.push([n, n.x, n.y]); n.x = m.wx; n.y += m.wy - LY(n); }
+    const hv = this._lastHoverLit = this._hoverLit(drawFocus, LY, scale);   // the node a resting mouse lights (HOVER2), published
 
     ctx.globalCompositeOperation = "lighter";
     // tension sweep: a needle arcs the committed node toward its landing angle vs a band
@@ -26823,7 +26935,7 @@ class Component extends DCLogic {
         const cn = this.nodes[li]; if (!cn || !this.adj[li]) continue;
         const mw = (this._maxW && this._maxW[li]) || 0, cy = LY(cn);   // both ends at the frame's lift, as the orbs are (§6.2, its sixth instance)
         for (const k2 of this.adj[li]) {
-          const o = this.nodes[k2]; if (!o || !rsOk[k2]) continue;
+          const o = this.nodes[k2]; if (!o || !rsOk[k2] || li === this.focusIdx && (pins.get(k2)?.k ?? k2) !== k2) continue;   // (a number has one line, its strongest)
           const w = (this._edgeW && this._edgeW.get(li * NN + k2)) || 0;
           const rel = mw > 0 ? w / mw : 0, oy = LY(o);
           // THE WAYS OUT AND THE WAYS IN (MAPL1, v1.417.0): read off the edges' own direction in the graph's data for the member
@@ -26835,7 +26947,7 @@ class Component extends DCLogic {
           // strength); a way in by how often the move that leads here does lead here, a ninth of it, because a place can have over
           // two hundred of them (Side Control Top: 24 out, 211 in)
           const q = (this._edgeW && this._edgeW.get(k2 * NN + li)) || 0, out = w > 0 && (cn.ty === "positions" || !q);
-          if (li === this.focusIdx && !this.activeMove && w + q > 0) ways.push({ n: o, k: out ? 1 : -1, r: out ? Math.sqrt(rel) : q / 9 });
+          if (li === this.focusIdx && !this.activeMove && w + q > 0) ways.push({ n: o, x: o.x, y: oy, k: out ? 1 : -1, r: out ? Math.sqrt(rel) : q / 9 });
           ctx.lineWidth = (0.8 + 1.4 * rel) / scale;
           const g2 = ctx.createLinearGradient(cn.x, cy, o.x, oy);
           g2.addColorStop(0, this.rgba(this._mapColor(o), (0.04 + 0.06 * rel) * A * dim));
@@ -26957,7 +27069,7 @@ class Component extends DCLogic {
       // (L2b S2, the ruling (c) point 2: the lit place wears no pulsing ring while the light is on: it would pulse in its hole)
       const pulse = 0.5 + 0.5 * Math.sin(this._amb() * 2.6), litN = this._lightOf();
       for (const k of ringSet) {
-        const n = this.nodes[k]; if (!n || (litN && (k === litN.idx || k === litN.pi))) continue;
+        const n = this.nodes[k]; if (!n || pins.has(k) || (litN && (k === litN.idx || k === litN.pi))) continue;
         this._lastSessionRings.drawn.push(k);
         ctx.strokeStyle = this.rgba(this._mapColor(n), (0.45 + 0.4 * pulse) * A);
         ctx.lineWidth = 2 / scale;
@@ -26972,7 +27084,7 @@ class Component extends DCLogic {
     if (this._focusIdxSet && this._focusIdxSet.size) {
       const pulse = 0.5 + 0.5 * Math.sin(this._amb() * 2.2);
       for (const k of this._focusIdxSet) {
-        const n = this.nodes[k]; if (!n) continue;
+        const n = this.nodes[k]; if (!n || pins.has(k)) continue;
         // At overview zoom both roles share one visible site; avoid drawing the same ring twice.
         if (n.pairId && !n.rep && kLOD < 0.02) continue;
         ctx.strokeStyle = this.rgba(this._mapColor(n), (0.4 + 0.35 * pulse) * A);
@@ -26985,7 +27097,7 @@ class Component extends DCLogic {
     if (this.optionIdxs.length) {
       const pulse = 0.5 + 0.5 * Math.sin(this._amb() * 3);
       for (const k of this.optionIdxs) {
-        const n = this.nodes[k];
+        const n = this.nodes[k]; if (pins.has(k)) continue;
         ctx.strokeStyle = this.rgba(this._mapColor(n), (0.3 + 0.35 * pulse) * A);
         ctx.lineWidth = 1.4 / scale;
         ctx.beginPath(); ctx.arc(n.x, LY(n), n.r * nodeK * 2.4, 0, 6.2832); ctx.stroke();
@@ -27038,7 +27150,8 @@ class Component extends DCLogic {
     for (const n of this.nodes) {
       // RULESET CULL, first and hardest: a state this ruleset cannot produce is not dimmed, it is
       // absent. Every other cull below is a rendering decision; this one is the graph's content.
-      if (!rsOk[n.idx]) continue;
+      // (and a dot a number stands for is not drawn: the number is, with the names)
+      if (!rsOk[n.idx] || pins.get(n.idx)?.of[1]) continue;
       // viewport cull — the pass had none, and it issues a fill for every node at every zoom
       if (n.x < cxv - halfVW - cullPad || n.x > cxv + halfVW + cullPad) continue;
       const ny = LY(n);
@@ -27046,7 +27159,7 @@ class Component extends DCLogic {
       let rr = n.r, aK = 1;
       if (n.z) {
         if (n.rep) rr = n.rSite + (n.r - n.rSite) * kLOD;
-        else { aK = kLOD; if (aK < 0.02) continue; }
+        else { aK = pins.has(n.idx) ? 1 : kLOD; if (aK < 0.02) continue; }
       }
       const bk = br ? 1 + br * Math.sin(ab * 1.4 + n.idx * 0.83) : 1;
       const fogK = fogSet && !fogSet.has(n.idx) ? fogLow : 1;
@@ -27267,11 +27380,18 @@ class Component extends DCLogic {
     const seatStars = [];
     // labels — none while a phone's drawer is open: it takes the screen (`applyDeckVisibility`), and a name under it cannot be
     // read, the position's own included (v1.275.0; measured: 343 of 390 px, the rest too narrow for any name)
-    const covered = cfg.showLabels && this.deckShown && this.isMobile();
-    let nb;
     if (covered) this._lastPairLabel = this._lastRichLabel = this._lastHoverLabel = this._lastOptLabels = this._lastOptBoxes = null, this._lastNameBoxes = [];
-    if (cfg.showLabels && !covered) {
+    if (nb) {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      // EDGE1: the numbers, flush with their edge (the end beyond it is off the screen, or under the card): filled in your side's
+      // colour for moves you can make, an outline for the rest.
+      ctx.save(); ctx.lineCap = "round"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "700 11px 'Plus Jakarta Sans', sans-serif"; ctx.globalAlpha = A * fogLow;
+      for (const m of marks) if (m.of[1]) {
+        const h = (m.r - m.l) / 2 - 10, { i, c, n } = m.e;
+        for (const [w, col] of m.out ? [[20, this.rgba(this._mapColor(this.nodes[drawFocus]), 1)]] : [[20, "#4f587c"], [18, "#1c1e34"]]) { ctx.lineWidth = w; ctx.strokeStyle = col; ctx.beginPath(); ctx.moveTo(i ? m.x - h : c, m.y); ctx.lineTo(i ? m.x + h : m.x + n * h, m.y); ctx.stroke(); }
+        ctx.fillStyle = m.out ? "#12162a" : "#dbe2f0"; ctx.fillText(m.of.length, m.x, m.y + 1);
+      }
+      ctx.restore();
       // HOW FAR RIGHT A NODE'S SILHOUETTE ACTUALLY REACHES, in screen px (v1.114.0). Every label
       // here anchored on `n.r * scale`, which stopped being the drawn radius twice over: `nodeK`
       // takes an orb to 0.4x at roll zoom, the mitosis LOD interpolates a representative between
@@ -27291,7 +27411,7 @@ class Component extends DCLogic {
       };
       const star = (s) => { seatStars.push(s); claims.push({ l: s.x - starPx / 2, r: s.x + starPx / 2, t: s.y - starPx / 2, b: s.y + starPx / 2, g: gid, w: "star", i: s.idx }); };
       // the pointer's label: written from x0 (right of its orb) unless that box is not clear and the mirror ending at x1 is
-      const NB = this._nameBlocks(), wid = (f, s) => s ? (ctx.font = f, ctx.measureText(s).width) : 0;
+      const NB = nb, wid = (f, s) => s ? (ctx.font = f, ctx.measureText(s).width) : 0;
       // UXLAB #87: the current place's role line (11px in the single label, 12px in the pair's group, before): its font, and its
       // spacing switched on for exactly the lines that are measured or written at that font (`ctx.letterSpacing` is state)
       const roleFam = this._displayFam || "'Space Grotesk'", focusRoleF = (i) => "800 " + NG_ROLE_PX[i] + "px " + roleFam + ", sans-serif";
@@ -27655,6 +27775,7 @@ class Component extends DCLogic {
         }
       }
       if (trav) drawTravel();   // the name in flight, after its resting place has been laid out and claimed
+      claims.push(...marks);   // EDGE1: every name after the place's own keeps clear of the marks (they kept clear of the place's own)
       // ...and the SAME group for whatever pair the cursor is over, when it is not the focus's.
       let _hovPairDrawn = false;
       if (_hovNode) { gid++; what = "hover"; whom = _hovNode.idx; }   // the pointer's name claims second (v1.275.0)
@@ -27750,6 +27871,7 @@ class Component extends DCLogic {
       // v1.278.1: a box alone, see-through, hides nothing, `_hides`)
       // (the part of it ON the canvas: an orb hanging off the edge is hidden when what shows of it is under paint)
       const on = (c) => {
+        if (pins.get(c.i)?.of[1]) return false;   // a dot a number stands for has no name of its own
         const o = { l: Math.max(0, c.sx - c.r), r: Math.min(W, c.sx + c.r), t: Math.max(0, c.sy - c.r), b: Math.min(H, c.sy + c.r) };
         return c.sx + c.r > NB.l && o.l < o.r && o.t < o.b && !NB.blocks.some((q) => o.l >= q.l && o.r <= q.r && o.t >= q.t && o.b <= q.b && this._hides(q, o, c.i));
       };
@@ -27861,7 +27983,7 @@ class Component extends DCLogic {
         this._lastOptBoxes = this._lastOptLabels.map((idx) => { const b = plan.get(idx); return { idx, l: b.l, r: b.r, t: b.t, b: b.b }; });
       }
       if (trail.length && !czLit) write("lit", chK > 0 ? trail.filter((c) => !czNamed.has(c.i)) : trail, litCol);
-      this._lastNameBoxes = claims; nb = NB;
+      this._lastNameBoxes = claims.filter((q) => q.w !== "mark");
     }
     this._syncSeatStars(seatStars);
     // ── THE LIGHTS THAT SHOW DIRECTION (MAPL1, v1.417.0) ──────────────────────────────────────────────────────────────────────
@@ -27880,17 +28002,18 @@ class Component extends DCLogic {
     // (e2e/journeys/map-lights.spec.ts measures it in pixels).
     // NOTHING UNDER A NAME OR A CONTROL (`taken`): a light passing one goes out and comes back behind it; a resting arrowhead
     // looks for the free spot nearest its own, which differs from line to line, or two hundred of them stand in a ring.
+    this._giveBack();   // (the held dots' places: the frame is drawn)
     const g = this._wayG, c = this.nodes[this.focusIdx];
     let last = 0, still = true;
     const paint = (t) => {
       if (t - last > 31) {
         last = t; g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);   // (the scale each time, as the map's: a canvas the GPU lost comes back without one)
         if (nb && ways.length) {
-          const x = c.x * scale + ox, y = LY(c) * scale + oy, a = c.r * nodeK * scale, taken = [...nb.blocks, ...this._lastNameBoxes]; let foot = H;
+          const x = c.x * scale + ox, y = LY(c) * scale + oy, a = c.r * nodeK * scale, taken = [...nb.blocks, ...this._lastNameBoxes, ...marks]; let foot = H;
           still = this._reducedMotion() || this._winBlur || this.now - (this._touchT || 0) > 45;
           for (const b of nb.blocks) if (b.l < x && b.r > x && b.b > y) if (b.t > y) foot = Math.min(foot, b.t); else still = true;   // (over the place itself: the page is scrolled over the map)
-          for (const { n, k, r } of ways) {
-            const dx = n.x * scale + ox - x, dy = LY(n) * scale + oy - y, L = Math.hypot(dx, dy), own = Math.sin(n.idx),
+          for (const { n, x: wx, y: wy, k, r } of ways) {   // (`x`, `y`: where this frame drew it: the lights run on between frames, when a held dot's place is given back)
+            const dx = wx * scale + ox - x, dy = wy * scale + oy - y, L = Math.hypot(dx, dy), own = Math.sin(n.idx),
               len = L * Math.min(1, ((dx < 0 ? nb.l : W) - x) / dx, ((dy < 0 ? 0 : foot) - y) / dy) - a, put = (u) => {   // one arrowhead `u` px along the stretch, in the line's own axes; it grows from nothing at the stretch's ends
                 const h = k * Math.min(still ? 2 : 1.2, u / 5, (len - u) / 5), v = u + a, px = x + dx / L * v, py = y + dy / L * v;
                 return h * k > still && !taken.some((b) => px > b.l && px < b.r && py > b.t && py < b.b) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
