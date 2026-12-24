@@ -101,3 +101,17 @@ test('a study waits for nothing, a hand that is ready neither, and a pumped cloc
   f.app._studyRoll = true; assert.equal(f.app._waitForOdds(1, () => {}), false); f.app._studyRoll = false;
   f.app.isTest = () => true; assert.equal(f.app._waitForOdds(1, () => {}), false); assert.deepEqual(f.calls.at(-1), ['finish', 1]);
 });
+test('the opening\'s board waits for a hand that waits for its numbers, by its rule and by its last resort', () => {
+  const f = fixture(), wrap = { dataset: {} }, op = { url: true, seat: 0 };
+  Object.assign(f.app, { now: 10, wrapRef: { current: wrap }, _reader: { root: { dataset: {} } }, _openStamp() {}, _boardShown: () => f.calls.push(['shown']), _camOpen: op, _waitingSubmission: {}, _oddsLanding() {} });
+  assert.equal(f.app._boardWhole(op), false, 'however long the seat has waited');
+  f.app._openingBoard(op); assert.equal(wrap.dataset.ngOpen, 'faint');
+  for (let i = 0; i < 3; i++) { assert.equal(f.tasks.size, 1); f.runTasks(500); assert.equal(wrap.dataset.ngOpen, 'faint', 'no frame, and the hand still on its way'); }
+  f.app._oddsLanding = null; f.runTasks(500); assert.deepEqual([wrap.dataset.ngOpen, f.count('shown')], ['board', 1], 'the last resort is only put off');
+  assert.equal(f.app._boardWhole(op), true, 'and so is the limit of a seat that does not come');
+});
+test('the numbers are worked out while a submission\'s choices load', () => {
+  const f = fixture(); f.app._odds = f.odds; f.row.style = {}; f.row.querySelector = () => null; f.app.loadSubmissionChoices = () => new Promise(() => {});
+  assert.equal(f.app.waitForSubmissionChoices({ idx: 0, cal: {} }, () => {}), true);
+  assert.deepEqual(f.calls.filter(c => c[0] === 'want'), [['want', 0]]);
+});

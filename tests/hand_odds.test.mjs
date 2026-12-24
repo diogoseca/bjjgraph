@@ -49,7 +49,8 @@ test("the ways out of every finish are the ones the game deals", () => {
 });
 
 // The moments: seed 0 is a first hand of somebody who knows nothing. The others are chosen for what they hold (see the floors).
-const MOMENTS = [0, 3, 9];
+// Player 3 has practised nothing in no-gi, 11 has; in gi both have.
+const MOMENTS = { nogi: [0, 3, 11], gi: [0, 3, 9] };
 // Hands by name, asked in the sample too: each holds a chance of exactly 0 (RANGES). The gi player of seed 1 is asked for these two alone.
 const NAMED = { nogi: { 3: ["Positions/Kimura-Trap/Bottom bottom"] }, gi: { 1: ["Positions/Collar-Sleeve-Guard/Bottom bottom", "Positions/Mount/Mounted-Triangle top"] } };
 const RANGES = ALL ? { nogi: { win: 0, loss: 22, threat: 0, hands: 0 }, gi: { win: 2, loss: 2, threat: 0, hands: 2 } }
@@ -58,10 +59,10 @@ const RANGES = ALL ? { nogi: { win: 0, loss: 22, threat: 0, hands: 0 }, gi: { wi
 for (const frame of FRAMES) test(`every number and every order is the solver's, ${frame}`, () => {
   const a = apps[frame], t = tally(), places = [seatsOf(a), finishSeats(a, true), finishSeats(a, false)];
   const seats = places.flat(), called = seats.map(x => a.nodes[x.idx].id + " " + x.role);
-  for (const seed of new Set([...MOMENTS, ...Object.keys(NAMED[frame]).map(Number)])) {
+  for (const seed of new Set([...MOMENTS[frame], ...Object.keys(NAMED[frame]).map(Number)])) {
     const rnd = draws(seed * 7919 + (frame === "gi" ? 1 : 0)), some = (list, n) => ALL ? list : Array.from({ length: n }, () => list[rnd() * list.length | 0]);
     standAt(a, rnd, seed > 0, places[0][0], belts);
-    const hands = !MOMENTS.includes(seed) ? [] : [...some(places[0], 14), ...(seed ? [...some(places[1], 5), ...some(places[2], 3)] : [])], at = (seat, i) => ({ stand: () => sit(a, seat, draws(seed * 100003 + i)) });
+    const hands = !MOMENTS[frame].includes(seed) ? [] : [...some(places[0], 14), ...(seed ? [...some(places[1], 5), ...some(places[2], 3)] : [])], at = (seat, i) => ({ stand: () => sit(a, seat, draws(seed * 100003 + i)) });
     const named = (ALL && hands.length ? [] : NAMED[frame][seed] || []).map(name => called.indexOf(name)); assert.ok(!named.includes(-1), `the hands by name are there, seed ${seed}`);
     judgeAll(a, solver(frame), boards[frame], [...hands.map(at), ...named.map(i => at(seats[i], i))], t, `seed ${seed}`);
   }
@@ -89,6 +90,7 @@ test("where cards tie, the card called Suggested is the solver's own choice, and
       sit(a, seats[rnd() * seats.length | 0], draws(300003 + tries)); const { own, threats } = dealt(a); if (own.length < 2) continue;
       const of = read(own, threats).own, win = Math.max(...of.map(x => x.win)), top = of.filter(x => near(x.win, win)), loss = Math.min(...top.map(x => x.loss)); if (top.length < 2) continue;
       n++; asked[top.filter(x => near(x.loss, loss)).length > 1 ? "equal" : "loss"]++;
+      odds.finish(0); // a place the sum does not reach gets its own, as in the app
       const theirs = solved(a, solver(frame), own, threats), h = odds.hand(own, threats), mine = own.findIndex(o => h.cards.get(o).suggested), it = theirs.suggested, where = `${frame} ${a.nodes[a.currentPos].id}`;
       const same = own[mine].node === own[it].node && own[mine].res === own[it].res; if (same && mine !== it) sameWay++;
       if (!same) other.push(`${where}: Suggested is ${own[mine].node.id}, the solver's ${own[it].node.id}`);

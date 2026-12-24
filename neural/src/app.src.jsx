@@ -17766,6 +17766,7 @@ class Component extends DCLogic {
     this.clearOptions();
     this._stagedTech = staged;
     const token = {}; this._waitingSubmission = token;
+    this._odds?.want(0);   // the numbers do not need the choices: worked out meanwhile, so that the two waits do not add up
     const pos = this.currentPos, role = this.playerRole, journey = this._journeyId;
     const current = () => this._journeyId === journey && this._waitingSubmission === token && this.currentPos === pos && this.playerRole === role && !this.__ngDestroyed;
     const el = this.optionsRef.current;
@@ -24858,9 +24859,12 @@ class Component extends DCLogic {
     if (t >= E && o >= 1) { op.boardDone = true; this._openBoardEnd(false); return; }
     if (op.stallAt !== t) {   // the last resort (NG_CAM_OPEN_STALL_MS), re-armed by every frame that moves the clock
       op.stallAt = t; clearTimeout(this._openStall);
-      if (wrap.dataset.ngOpen === "faint") this._openStall = setTimeout(() => {
-        if (this._camOpen === op && op.stallAt === t && wrap.dataset.ngOpen === "faint") { wrap.dataset.ngOpen = "board"; this._boardShown(op); }
-      }, NG_CAM_OPEN_STALL_MS);
+      const show = () => {
+        if (this._camOpen !== op || op.stallAt !== t || wrap.dataset.ngOpen !== "faint") return;
+        if (this._oddsLanding) { this._openStall = setTimeout(show, NG_CAM_OPEN_STALL_MS); return; }   // not without the hand that is on its way (`_boardWhole`)
+        wrap.dataset.ngOpen = "board"; this._boardShown(op);
+      };
+      if (wrap.dataset.ngOpen === "faint") this._openStall = setTimeout(show, NG_CAM_OPEN_STALL_MS);
     }
   }
   /** The board has just come into sight, and is the player's: what was refused while it was hidden is asked again. The win chances
@@ -24882,6 +24886,7 @@ class Component extends DCLogic {
    *  as rows nobody places (the article is in by then, and is hidden with the hand); a reader that never answers, NG_CAM_OPEN_LOST. */
   _boardWhole(op) {
     const r = this._reader, t = this.now, late = (k) => t - (op[r ? k : "lost"] ??= t) > (r ? NG_CAM_OPEN_LAND : NG_CAM_OPEN_LOST);
+    if (this._oddsLanding) return false;   // a hand that waits for its numbers is on its way, and that wait has its own limit (NG_ODDS_WAIT_MS)
     if (this._waitingSubmission || !op.mounted && !(op.url && this._readerFailed)) return (r || op.url) && late("seat");
     if (!this._rowsPlaced()) return late("ask") && (this._rowsLate = true);
     op.placed ??= t;
