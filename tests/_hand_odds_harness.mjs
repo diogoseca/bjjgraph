@@ -198,7 +198,7 @@ export function step(a, rnd) {
 
 export const tally = () => ({ hands: 0, cards: 0, threats: 0, entries: 0, belts: 0, caught: 0, finishing: 0, practised: 0, recent: 0, lastMove: 0, exact: 0, badges: 0, tiedRanks: 0,
   played: 0, worst: { honest: 0, win: 0, lands: 0, misses: 0, works: 0, threat: 0, lossAbove: 0, lossBelow: 0, lossBelowBelt: 0, threatLossAbove: 0, root: 0 },
-  differ: { printed: 0, order: 0, threatOrder: 0, dealt: 0, lossPrinted: 0, badge: 0 }, badgeGap: 0, examples: [] });
+  differ: { printed: 0, order: 0, threatOrder: 0, dealt: 0, lossPrinted: 0, badge: 0 }, badgeGap: 0, examples: [], margins: [] });
 
 /** the hand the app stands at, asked one by one, into the tally `t` */
 export function judge(a, graph, board, t, say = "") {
@@ -224,6 +224,7 @@ const circle = (board, t) => { const c = honest(board); t.played += c.played; t.
 function compare(a, own, threats, caught, s, r, t, say) {
   const far = (x, y) => Math.abs((x ?? 0) - (y ?? 0));
   const example = (what, ...more) => { if (t.examples.length < 12) t.examples.push([what, a._giMode, a.nodes[a.currentPos].id, a.playerRole, say, ...more]); };
+  const here = [a._giMode, a.nodes[a.currentPos].id, a.playerRole, say];
   t.hands++; t.cards += own.length; t.threats += threats.length; t.caught += caught; t.finishing += !caught && a.nodes[a.currentPos].ty === "submissions"; t.belts += !!a._beltTest;
   t.practised += Object.keys(a.prep).length > 0; t.lastMove += a.moveCount >= a.maxMoves - 1;
   // The same cards in the same dealt order: the solver ranks the hand itself, from the same record. Two cards whose rank is equal
@@ -240,12 +241,12 @@ function compare(a, own, threats, caught, s, r, t, say) {
     if (x.followUp || y.works != null) { t.entries++; w.works = Math.max(w.works, x.followUp && y.works != null ? far(x.followUp.chance, y.works) : 1); }
     const loss = y.loss - x.outcomes.loss;
     w.lossAbove = Math.max(w.lossAbove, loss); w.lossBelow = Math.max(w.lossBelow, -loss); if (a._beltTest) w.lossBelowBelt = Math.max(w.lossBelowBelt, -loss);
-    if (percent(x.outcomes.loss, x.outcomeBounds?.loss) !== percent(y.loss)) { t.differ.lossPrinted++; example("loss", ...say, x.outcomes.loss, y.loss, x.outcomeBounds?.loss); }
+    if (percent(x.outcomes.loss, x.outcomeBounds?.loss) !== percent(y.loss)) { t.differ.lossPrinted++; t.margins.push(["loss", ...here, ...say, x.outcomes.loss, y.loss, x.outcomeBounds?.loss ?? null]); }
     const print = (win, bounds, p, landed, missed, works) => [percent(win, bounds), percent(p), landed == null ? "" : landed === 1 ? "you win" : landed === 0 ? "nothing" : percent(landed),
       missed == null ? "" : missed === 0 ? "nothing" : percent(missed), works == null ? "" : percent(works)].join(" ");
     const theirs = print(x.outcomes.win, x.outcomeBounds?.win ?? x.winBounds, x.split.lands, x.split.winIfLands, x.split.winIfMisses, x.followUp?.chance);
     const mine = print(y.win, undefined, y.lands, y.winIfLands, y.winIfMisses, y.works);
-    if (theirs !== mine) { t.differ.printed++; example("printed", ...say, theirs, mine); }
+    if (theirs !== mine) { t.differ.printed++; example("printed", ...say, theirs, mine); t.margins.push(["win", ...here, ...say, x.outcomes.win, y.win, x.outcomeBounds?.win ?? x.winBounds ?? null]); }
   });
   threats.forEach((o, i) => {
     const x = r.threats[i], y = s.threats[i];
