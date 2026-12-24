@@ -176,7 +176,7 @@ Defending the kneebar from Backside 50-50 presents unique challenges because the
 
 The defender's primary advantage is that the attacker must transition from standard Backside 50-50 control to the perpendicular kneebar finishing angle, creating a brief window where knee-line and hip control is released and control is loosened. Early recognition of this transition is the single most important defensive skill. When the attacker begins securing your heel and pivoting their hips, you must immediately address the threat before the perpendicular angle, figure-four leg triangle, and heel control are all established. Once all three control elements lock in, the window for safe defense closes rapidly.
 
-Safety awareness is paramount when defending kneebars. The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage can occur in under one second. If the attacker achieves full kneebar control with locked leg triangle and tight heel grip and begins hip extension, you must tap immediately rather than risk a late explosive escape that could result in multi-ligament surgery and months of rehabilitation.
+Safety awareness is paramount when defending kneebars. The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage can occur in under one second. If the attacker achieves full kneebar control with locked leg triangle and tight heel grip and pulls your leg straight, you must tap immediately rather than risk a late explosive escape that could result in multi-ligament surgery and months of rehabilitation.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
