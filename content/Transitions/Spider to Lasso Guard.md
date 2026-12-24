@@ -4,7 +4,7 @@
 
 ---
 title: "Spider to Lasso Guard | BJJ Technique | BJJ Graph"
-description: "Master the Spider to Lasso Guard transition in BJJ. Learn grip mechanics, shin threading technique, and timing windows to upgrade your open guard game."
+description: "Spider to Lasso Guard keeps the sleeve grip, takes your foot off that bicep and circles it under their arm until your shin lies across the tricep."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spider to Lasso Guard transition in BJJ. Learn grip mec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider to Lasso Guard",
-  "description": "Master the Spider to Lasso Guard transition in BJJ. Learn grip mechanics, shin threading technique, and timing windows to upgrade your open guard game.",
+  "description": "Spider to Lasso Guard keeps the sleeve grip, takes your foot off that bicep and circles it under their arm until your shin lies across the tricep.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Spider to Lasso Guard transition in BJJ. Learn grip mec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Spider to Lasso Guard", "item": "https://bjjgraph.org/Transitions/Spider-to-Lasso-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Spider to Lasso Guard transition in BJJ. Learn grip mec
   "@type": "DefinedTerm",
   "name": "Spider to Lasso Guard",
   "description": "Spider to Lasso Guard is a gi open-guard transition where the bottom player threads one shin under and across the opponent's sleeve-controlled arm, upgrading foot-on-bicep spider pressure into a deep lasso lever that traps the limb.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -121,7 +121,7 @@ description: "Defend against the hip escape from cross body ride in BJJ. Learn t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

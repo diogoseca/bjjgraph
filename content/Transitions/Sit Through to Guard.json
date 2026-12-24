@@ -1,7 +1,7 @@
 {
   "name": "Sit Through to Guard",
   "summary": "The Sit Through to Guard is a turtle-bottom escape where the bottom player posts an arm, frames against the opponent's forward pressure, and threads the near leg through to rotate from a four-point base into half guard or closed guard.",
-  "description": "Master the Sit Through to Guard escape from turtle. Complete guide with setup, execution steps, timing cues, and defensive counters for all levels.",
+  "description": "The Sit Through to Guard posts your near hand, frames with the far arm and threads your near leg through, so you turn to face them and close a guard.",
   "tags": [
     "bjj",
     "transition",
@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Sit Through to Guard Attacker",
-    "description": "How to execute Sit Through to Guard in BJJ. Attacking perspective with setup, execution steps, and counters for escaping turtle to guard.",
+    "description": "With Sit Through to Guard you wait for their weight to come forward, then post an arm, frame with the other and thread your near knee through to guard.",
     "overview": "The Sit Through to Guard is a fundamental turtle escape that converts a vulnerable bottom position into an offensive guard. Unlike rolling escapes that rely on momentum, the sit through uses lateral hip movement and precise timing to thread one leg through while creating a frame against the opponent's advancing pressure. This technique excels when the opponent commits weight forward for front headlock attacks or back takes, as their forward pressure can be redirected into your guard recovery. The sit through creates a dilemma for the attacker: commit to following the movement and risk ending up in your closed guard, or disengage and allow a clean escape. For practitioners who prefer systematic, controlled escapes over explosive scrambles, the sit through offers a methodical path from turtle to a dominant guard position where you can begin attacking.",
     "key_principles": [
       "Time the sit through when opponent commits weight forward for attacks",
@@ -393,7 +393,7 @@
   },
   "defender": {
     "name": "Sit Through to Guard Defender",
-    "description": "How to defend against Sit Through to Guard in BJJ. Recognition cues, prevention strategies, and counters to maintain turtle top control.",
+    "description": "Stopping a Sit Through to Guard from turtle top means sprawling to flatten their posting arm, digging a far underhook or circling with the turn.",
     "overview": "Defending the Sit Through to Guard requires the turtle top player to recognize early movement cues and prevent the bottom player from completing their hip rotation into guard recovery. The sit through is one of the most common turtle escapes, and allowing it to succeed means surrendering your attacking position and ending up inside your opponent's guard where they hold offensive advantage. Effective defense begins with proper weight distribution that denies the forward commitment the bottom player needs to initiate, combined with grip control that prevents the framing arm from creating separation. The defender must balance maintaining offensive pressure on the turtle with staying mobile enough to follow lateral movement, avoiding the common trap of overcommitting weight that actually enables the escape. Understanding the mechanical requirements of the sit through allows the top player to systematically deny each component: removing posting space, controlling the far arm, and maintaining hip-to-hip connection that prevents the rotation from completing.",
     "key_principles": [
       "Maintain balanced weight distribution rather than committing heavily forward, denying the trigger the bottom player needs",

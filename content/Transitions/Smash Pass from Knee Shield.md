@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pass from Knee Shield | BJJ Technique | BJJ Graph"
-description: "Master the Smash Pass from Knee Shield in BJJ. Step-by-step guide covering pressure mechanics, hip switching, and shield collapse to reach side control."
+description: "A Smash Pass from Knee Shield angles your torso, drives their shin across their own body and pins it with a hip switch before your legs walk past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Smash Pass from Knee Shield in BJJ. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pass from Knee Shield",
-  "description": "Master the Smash Pass from Knee Shield in BJJ. Step-by-step guide covering pressure mechanics, hip switching, and shield collapse to reach side control.",
+  "description": "A Smash Pass from Knee Shield angles your torso, drives their shin across their own body and pins it with a hip switch before your legs walk past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Smash Pass from Knee Shield in BJJ. Step-by-step guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash Pass from Knee Shield", "item": "https://bjjgraph.org/Transitions/Smash-Pass-from-Knee-Shield" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Smash Pass from Knee Shield in BJJ. Step-by-step guide 
   "@type": "DefinedTerm",
   "name": "Smash Pass from Knee Shield",
   "description": "The Smash Pass from Knee Shield is a pressure-based half guard pass where the top player drives the bottom player's shin shield laterally across their body, pins it with a hip switch, and clears the legs to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

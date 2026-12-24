@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Kneebar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Rolling Kneebar in BJJ. Attacking perspective with setup, execution steps, and counters from Inverted Guard."
+description: "The Rolling Kneebar uses your raised hips. Turn them toward the trapped leg, push off hands and shoulder, then pull their foot to your chest and squeeze."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Rolling Kneebar in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Kneebar Attacker",
-  "description": "How to execute Rolling Kneebar in BJJ. Attacking perspective with setup, execution steps, and counters from Inverted Guard.",
+  "description": "The Rolling Kneebar uses your raised hips. Turn them toward the trapped leg, push off hands and shoulder, then pull their foot to your chest and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Rolling Kneebar in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

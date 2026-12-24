@@ -4,7 +4,7 @@
 
 ---
 title: "100% Sweep | BJJ Technique | BJJ Graph"
-description: "Master the 100% Sweep from closed guard. Complete guide covering arm trap mechanics, hip angle creation, and sweep execution for competition."
+description: "The 100% Sweep starts in Closed Guard: trap one arm across your body, shift your hips to that side and roll the opponent over that shoulder to reach Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the 100% Sweep from closed guard. Complete guide covering a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "100% Sweep",
-  "description": "Master the 100% Sweep from closed guard. Complete guide covering arm trap mechanics, hip angle creation, and sweep execution for competition.",
+  "description": "The 100% Sweep starts in Closed Guard: trap one arm across your body, shift your hips to that side and roll the opponent over that shoulder to reach Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the 100% Sweep from closed guard. Complete guide covering a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
-    { "@type": "ListItem", "position": 3, "name": "100% Sweep", "item": "https://bjjgraph.org/Transitions/100%-Sweep" }
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
+    { "@type": "ListItem", "position": 3, "name": "100% Sweep", "item": "https://bjjgraph.org/Transitions/100-percent-Sweep" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the 100% Sweep from closed guard. Complete guide covering a
   "@type": "DefinedTerm",
   "name": "100% Sweep",
   "description": "The 100% Sweep is an advanced closed guard reversal that traps one of the opponent's arms across your body and uses a hip-driven roll over their trapped shoulder to sweep them from bottom to mounted top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -250,7 +250,7 @@ This sweep is essential for advanced practitioners developing a sophisticated cl
 
 - **Base widening and hip drop - immediately widen your knees to shoulder width or beyond while driving your hips low and forward to flatten the opponent against the mat** - When: When the arm is already partially trapped and extraction is difficult, but before the opponent has generated the hip drive with their planted foot
 
-- **Post the free hand wide on the mat to the opposite side of the sweep direction and drive your weight over that posting arm** - When: When the sweep is already in motion and you feel yourself being rolled, use the free hand to create a structural post that arrests the rolling momentum
+- **Post the free hand wide on the mat on the side you are being swept toward and brace on that arm** - When: When the sweep is already in motion and you feel yourself being rolled, use the free hand to create a structural post that arrests the rolling momentum
 
 
 </section>

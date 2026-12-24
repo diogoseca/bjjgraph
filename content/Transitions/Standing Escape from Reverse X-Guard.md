@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape from Reverse X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the Standing Escape from Reverse X-Guard in BJJ. Complete guide to extracting your legs, regaining base, and returning to neutral standing safely."
+description: "The Standing Escape from Reverse X-Guard controls their arms, widens your free leg and strips each hook before your caught leg steps out and away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing Escape from Reverse X-Guard in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape from Reverse X-Guard",
-  "description": "Master the Standing Escape from Reverse X-Guard in BJJ. Complete guide to extracting your legs, regaining base, and returning to neutral standing safely.",
+  "description": "The Standing Escape from Reverse X-Guard controls their arms, widens your free leg and strips each hook before your caught leg steps out and away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Standing Escape from Reverse X-Guard in BJJ. Complete g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Escape from Reverse X-Guard", "item": "https://bjjgraph.org/Transitions/Standing-Escape-from-Reverse-X-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Standing Escape from Reverse X-Guard in BJJ. Complete g
   "@type": "DefinedTerm",
   "name": "Standing Escape from Reverse X-Guard",
   "description": "The Standing Escape from Reverse X-Guard is a top-player disengagement that breaks the bottom player's grips, strips both hooks in sequence, and extracts the trapped leg to return safely to neutral standing rather than risk a sweep or leg-lock entry.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

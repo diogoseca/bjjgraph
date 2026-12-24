@@ -4,7 +4,7 @@
 
 ---
 title: "Berimbolo Entry | BJJ Technique | BJJ Graph"
-description: "Master the Berimbolo Entry in BJJ. Dynamic inversion technique from De La Riva Guard to Back Control with systematic execution steps and defense strategies."
+description: "The Berimbolo Entry inverts from De La Riva Guard. You spin underneath them, driven by the De La Riva hook and a far hip grip, and come out on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Berimbolo Entry in BJJ. Dynamic inversion technique fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Berimbolo Entry",
-  "description": "Master the Berimbolo Entry in BJJ. Dynamic inversion technique from De La Riva Guard to Back Control with systematic execution steps and defense strategies.",
+  "description": "The Berimbolo Entry inverts from De La Riva Guard. You spin underneath them, driven by the De La Riva hook and a far hip grip, and come out on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Berimbolo Entry in BJJ. Dynamic inversion technique fro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Berimbolo Entry", "item": "https://bjjgraph.org/Transitions/Berimbolo-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Berimbolo Entry in BJJ. Dynamic inversion technique fro
   "@type": "DefinedTerm",
   "name": "Berimbolo Entry",
   "description": "The Berimbolo Entry is a De La Riva guard inversion in which the bottom player spins underneath the opponent—driven by the De La Riva hook and a far-hip grip—to emerge behind them and take the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

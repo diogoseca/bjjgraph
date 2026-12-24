@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp to Guard | BJJ Technique | BJJ Graph"
-description: "Master Frame and Shrimp to Guard escape from Leg Drag Control in BJJ. Step-by-step guard recovery using framing and explosive hip escape mechanics."
+description: "Frame and Shrimp to Guard escapes Leg Drag Control from the bottom. Frame their shoulder and hip, shrimp away and pull your trapped leg back into Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Frame and Shrimp to Guard escape from Leg Drag Control in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp to Guard",
-  "description": "Master Frame and Shrimp to Guard escape from Leg Drag Control in BJJ. Step-by-step guard recovery using framing and explosive hip escape mechanics.",
+  "description": "Frame and Shrimp to Guard escapes Leg Drag Control from the bottom. Frame their shoulder and hip, shrimp away and pull your trapped leg back into Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Frame and Shrimp to Guard escape from Leg Drag Control in B
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Shrimp to Guard", "item": "https://bjjgraph.org/Transitions/Frame-and-Shrimp-to-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Frame and Shrimp to Guard escape from Leg Drag Control in B
   "@type": "DefinedTerm",
   "name": "Frame and Shrimp to Guard",
   "description": "Frame and Shrimp to Guard is a defensive escape from leg drag control where the bottom player frames against the passer's shoulder and hip, then explosively hip-escapes to extract the trapped leg and recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

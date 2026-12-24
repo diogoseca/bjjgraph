@@ -1,6 +1,6 @@
 {
   "name": "Double Leg Setup",
-  "description": "Learn Double Leg Setup in BJJ. Step-by-step execution from Standing Position to dominant clinch position. Success rates and defensive strategies included.",
+  "description": "The Double Leg Setup is your standing entry: take a collar tie, step outside their lead foot, feint, change levels and drive in to grab both of their legs.",
   "tags": [
     "bjj",
     "transition",
@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Double Leg Setup Attacker",
-    "description": "How to execute Double Leg Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "A Double Leg Setup works on their reaction. From a collar tie, you step outside their lead foot, push or pull, lower your hips and let go to shoot in.",
     "overview": "The Double Leg Setup is a fundamental wrestling entry adapted for Brazilian Jiu-Jitsu that creates the optimal conditions for executing a double leg takedown. This preparatory sequence focuses on controlling distance, manipulating opponent reactions, and establishing proper positioning before committing to the explosive penetration step. The setup phase is arguably more important than the finish itself, as it determines whether you'll achieve a clean takedown or expose yourself to sprawl defense and guillotine attacks. Effective setup work involves a combination of grip fighting, level changes, angle creation, and timing that forces your opponent into defensive postures while creating offensive opportunities. The modern approach to double leg setups emphasizes tactical entries over purely athletic explosiveness, making it accessible to practitioners of all physical abilities. Understanding the setup mechanics allows you to chain together multiple takedown attempts, use feints to create openings, and seamlessly transition between standing and ground techniques when opportunities arise.",
     "key_principles": [
       "Control distance through grip fighting and footwork before committing to the entry",
@@ -440,7 +440,7 @@
   },
   "defender": {
     "name": "Double Leg Setup Defender",
-    "description": "How to defend against Double Leg Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Facing a Double Leg Setup, you stand tall at range and win the grips. A stiff arm on their shoulder lets you circle away before the shot ever comes.",
     "overview": "Defending the double leg setup requires recognizing pre-attack indicators and responding with structured defensive actions before the opponent completes their penetration step. The defender's primary objective is to deny the attacker the conditions they need for a successful entry: proximity, angle, and compromised posture. Early recognition transforms double leg defense from a reactive scramble into a proactive positional battle where the defender can dictate the exchange. The defensive framework operates on a timeline: the earliest interventions (grip denial, distance management, posture maintenance) are the highest percentage and lowest energy cost, while later-stage defenses (sprawling, guillotine counters, whizzer defense) become progressively more difficult and energy-intensive. Understanding this timeline allows the defender to invest their energy at the optimal point in the sequence. At the highest levels, effective double leg defense creates offensive opportunities - a well-timed sprawl leads to front headlock attacks, and a properly executed defensive frame can redirect the exchange into advantageous scrambles where the defender emerges on top.",
     "key_principles": [
       "Maintain distance and upright posture to deny the attacker the close range needed for effective level changes and penetration steps",

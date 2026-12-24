@@ -1,7 +1,7 @@
 {
   "name": "Flower Sweep",
   "summary": "The Flower Sweep is a high-percentage closed guard sweep where the bottom player uses a same-side sleeve grip, hip angle, and a lifting hook to off-balance the opponent diagonally and reverse them straight into mount.",
-  "description": "Learn the Flower Sweep in BJJ. Master this fundamental closed guard sweep with step-by-step execution from guard to mount. Complete attacker and defender guide.",
+  "description": "The Flower Sweep grips a sleeve in Closed Guard, angles your hips and lifts with a hooking leg, swinging them over diagonally as you roll up into Mount.",
   "tags": [
     "bjj",
     "technique",
@@ -86,7 +86,7 @@
   ],
   "attacker": {
     "name": "Flower Sweep Attacker",
-    "description": "How to execute Flower Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Flower Sweep asks you to open your ankles, turn your hips off line, slide one leg underneath and lift as you pull, then swing over to sit in Mount.",
     "overview": "The Flower Sweep is a fundamental closed guard sweep that exploits the opponent's reaction to your initial attack. Named for the circular, flowing motion that resembles a flower opening, this technique is one of the highest-percentage sweeps available from closed guard. The sweep works by creating a pendulum-like momentum that uses the opponent's forward pressure against them. What makes the Flower Sweep particularly effective is its ability to chain seamlessly with other attacks - if the opponent defends the sweep, you're already positioned for triangles, armbars, or omoplatas. The technique requires excellent hip mobility and precise timing, but once mastered, it becomes an instinctive response to the opponent's posture. The Flower Sweep is often one of the first sweeps taught to beginners due to its mechanical simplicity and high success rate, yet it remains effective at the highest levels of competition when executed with proper timing and setup.",
     "key_principles": [
       "Control the opponent's sleeve and collar/back of the head to break their base",
@@ -405,7 +405,7 @@
   },
   "defender": {
     "name": "Flower Sweep Defender",
-    "description": "How to defend against Flower Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "To stop the Flower Sweep, post a free hand on the falling side, drive forward and strip the sleeve grip or stand up to break your way out of the guard.",
     "overview": "Defending the Flower Sweep requires understanding the mechanical chain your opponent must complete: grip establishment, angle creation, hook insertion, and rotational follow-through. Each link in this chain represents an intervention point where proper defensive action can neutralize the sweep before it generates unstoppable momentum. The defender (top player in closed guard) must balance maintaining posture and base stability against the bottom player's attempts to break structure and create the diagonal off-balancing that powers the sweep.\n\nThe most critical defensive window occurs during the angle creation and hook insertion phase. Once the bottom player has established strong grips, broken your posture, and inserted their butterfly hook with good hip angle, the sweep becomes extremely difficult to stop through strength alone. Effective defense therefore prioritizes early recognition and proactive grip fighting over reactive resistance. Your posture, hand placement on their hips, and base width form an integrated defensive system - compromising any one element cascades into vulnerability across all three.\n\nAdvanced defenders recognize that the Flower Sweep rarely comes in isolation. It is typically part of a chain involving Hip Bump Sweeps, triangles, and armbars. Defending the sweep while exposing yourself to submissions is worse than being swept. The optimal defensive approach neutralizes the sweep mechanics while keeping your arms safe and your posture recoverable, forcing the bottom player to reset rather than chain into higher-percentage attacks.",
     "key_principles": [
       "Maintain strong upright posture with head over hips to resist the pulling forces that power the sweep",

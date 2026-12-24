@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Half Butterfly | BJJ Technique | BJJ Graph"
-description: "Master the Pass Half Butterfly guard pass in BJJ. Learn to neutralize the butterfly hook and complete the pass to side control with systematic technique."
+description: "Pass Half Butterfly takes the lift out of their one hook. Set the crossface, put your weight forward, hips low, then slide your knee through to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Pass Half Butterfly guard pass in BJJ. Learn to neutral
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Half Butterfly",
-  "description": "Master the Pass Half Butterfly guard pass in BJJ. Learn to neutralize the butterfly hook and complete the pass to side control with systematic technique.",
+  "description": "Pass Half Butterfly takes the lift out of their one hook. Set the crossface, put your weight forward, hips low, then slide your knee through to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Pass Half Butterfly guard pass in BJJ. Learn to neutral
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Half Butterfly", "item": "https://bjjgraph.org/Transitions/Pass-Half-Butterfly" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Pass Half Butterfly guard pass in BJJ. Learn to neutral
   "@type": "DefinedTerm",
   "name": "Pass Half Butterfly",
   "description": "Pass Half Butterfly is a top-position guard pass that neutralizes the bottom player's remaining butterfly hook through forward weight and low hip pressure, then clears the trapped leg to complete the pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

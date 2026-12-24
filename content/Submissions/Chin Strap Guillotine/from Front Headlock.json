@@ -1,7 +1,7 @@
 {
   "name": "Chin Strap Guillotine from Front Headlock",
   "summary": "A front-headlock blood choke in which the attacker threads a forearm beneath the opponent's chin, locks a figure-four grip, then pulls the chin toward the chest while driving the shoulder into the neck to compress both carotid arteries.",
-  "description": "Master the Chin Strap Guillotine in BJJ. High-control choke targeting the neck from front headlock positions with figure-four grip and shoulder drive mechanics.",
+  "description": "The Chin Strap Guillotine from Front Headlock slips a forearm under their chin to your other biceps. Pull the chin in and drive your shoulder forward.",
   "tags": [
     "bjj",
     "submission",
@@ -161,7 +161,7 @@
   ],
   "attacker": {
     "name": "Chin Strap Guillotine Attacker",
-    "description": "How to execute Chin Strap Guillotine in BJJ. Attacking perspective with setup, execution, and finishing mechanics from front headlock control.",
+    "description": "The Chin Strap Guillotine puts their head to one side of you and your choking hand on your other biceps. Hold their hips and expand your chest to finish.",
     "overview": "The Chin Strap Guillotine is a sophisticated variation of the traditional guillotine choke that involves wrapping the arm around the opponent's head from a front headlock position, with the choking arm passing under the chin and connecting to the bicep of the opposite arm. Unlike the standard guillotine where you secure a guillotine grip, the chin strap variation creates a unique angle of attack by cupping the opponent's chin and pulling it toward your chest while simultaneously driving your shoulder into their neck. This technique is particularly effective when the opponent has good posture defense against traditional guillotines or when they're attempting to pass your guard with their head positioned to one side. The chin strap creates tremendous pressure on both the carotid arteries and the windpipe, making it a high-percentage finishing option from various front headlock scenarios. The submission works exceptionally well in no-gi situations where collar grips are unavailable, and it can be applied from standing positions, turtle attacks, or guard pull situations where you've secured front headlock control.",
     "key_principles": [
       "Secure front headlock control with opponent's head positioned to one side of your body before attempting the chin strap thread",
@@ -654,7 +654,7 @@
   },
   "defender": {
     "name": "Chin Strap Guillotine Defender",
-    "description": "How to defend against Chin Strap Guillotine in BJJ. Recognition, escape paths, and defensive strategies from front headlock bottom position.",
+    "description": "Stop the Chin Strap Guillotine by tucking your chin and fighting the wrist before the figure four locks. Frame on hip or shoulder to make room at your neck.",
     "overview": "Defending the Chin Strap Guillotine requires immediate recognition and decisive action, as the figure-four grip configuration provides the attacker with superior control compared to traditional guillotine clasps. The defender's primary concern is preventing the choking arm from threading fully under the chin and reaching the bicep grip. Once the full chin strap configuration is locked, escape becomes exponentially more difficult because the attacker can independently control the chin pull and head push simultaneously.\n\nThe defensive hierarchy follows three priorities: first, protect the neck by tucking the chin and fighting the threading arm before the grip is secured; second, address the hip and leg control that prevents positional escape; third, create space and extract the head through posture, turning, or rolling. Many defenders fail because they attempt to escape the position before addressing the choking mechanics, which accelerates the finish rather than preventing it. Understanding the attacker's two-part mechanism - chin pull and shoulder drive - allows you to target the weakest link in the chain rather than fighting the entire system simultaneously.",
     "key_principles": [
       "Protect the chin immediately by tucking it tightly to your chest to prevent the attacker from threading their forearm underneath - this is the single most important defensive action",
@@ -662,7 +662,7 @@
       "Create space between your neck and the attacker's shoulder by framing against their hip or chest to neutralize the shoulder drive component of the compression",
       "Address hip control by fighting to free your legs or turning your body to create angles that reduce the attacker's ability to maintain both choke and positional control",
       "Never pull straight back against the choking arm as this tightens the choke - instead move perpendicular to the force by circling, turning, or rolling",
-      "Recognize the difference between early-stage defense (preventing the grip) and late-stage defense (surviving the locked choke) and adjust your response accordingly",
+      "Recognize the difference between early-stage defense (preventing the grip) and late-stage defense (loosening a grip that is closing) and adjust your response accordingly; once the choke is sealed, tap",
       "Stay calm under pressure and work systematically rather than panicking, as explosive uncontrolled movements often accelerate the choke and waste energy"
     ],
     "recognition_cues": [
@@ -696,7 +696,7 @@
       },
       {
         "action": "Roll through toward the choking arm side to invert the position and relieve choking pressure",
-        "when_to_use": "As a last resort when the chin strap is fully locked and other defenses have failed - the roll changes the angle and can create momentary space to extract",
+        "when_to_use": "As a last resort while the chin strap is closing and other defenses have failed - the roll changes the angle and can create momentary space to extract; once the choke is sealed, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You end up in a scramble or guard position where the chin strap angle is disrupted and the attacker must re-establish control",
         "risk": "The attacker may follow the roll and maintain the grip, finishing from a mounted or side position - this is a desperation defense"
@@ -808,9 +808,9 @@
       },
       {
         "question": "With the chin strap fully locked including leg control, what is your last-resort escape?",
-        "answer": "When the chin strap is fully locked with figure-four grip and leg control established, your last-resort option is to roll through toward the choking arm side. This roll disrupts the choking angle by inverting the spatial relationship between your neck and the attacker's arms. As you roll, the shoulder drive loses its compression angle, creating a brief window where the choke loosens. Use this moment to fight the grip with both hands and extract your chin. This is high-risk because the attacker may follow the roll and finish from mount, but it is preferable to remaining in a fully locked choke where the finish is inevitable. You must also tap immediately if the choke tightens during the roll attempt rather than continuing to fight a lost position.",
+        "answer": "When the chin strap is fully locked with figure-four grip and leg control established, your last-resort option is to roll through toward the choking arm side. This roll disrupts the choking angle by inverting the spatial relationship between your neck and the attacker's arms. As you roll, the shoulder drive loses its compression angle, creating a brief window where the choke loosens. Use this moment to fight the grip with both hands and extract your chin. This is high-risk: the attacker may follow the roll and finish from mount. Try it only while the grip still gives; if the choke is sealed, or does not loosen at once as you roll, tap immediately.",
         "safety_critical": true,
-        "answer_line": "Roll toward the choking arm side",
+        "answer_line": "Roll to the choking arm side, or tap",
         "distractors": {
           "plausible": [
             "Roll away from the choking arm",

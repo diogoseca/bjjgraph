@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Squid Guard | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from Squid Guard in BJJ. Complete guide covering lapel release timing, leg repositioning, and closed guard reestablishment techniques."
+description: "Guard Recovery from Squid Guard lets go of a failing lapel, pulls the threaded leg out and closes both legs around them, then breaks their posture."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from Squid Guard in BJJ. Complete guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Squid Guard",
-  "description": "Master guard recovery from Squid Guard in BJJ. Complete guide covering lapel release timing, leg repositioning, and closed guard reestablishment techniques.",
+  "description": "Guard Recovery from Squid Guard lets go of a failing lapel, pulls the threaded leg out and closes both legs around them, then breaks their posture.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master guard recovery from Squid Guard in BJJ. Complete guide cove
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Squid Guard", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Squid-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master guard recovery from Squid Guard in BJJ. Complete guide cove
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Squid Guard",
   "description": "Guard Recovery from Squid Guard is a defensive transition where the bottom player abandons the compromised asymmetrical lapel guard and reestablishes closed guard by releasing the lapel, withdrawing the threading leg, and closing distance before the passer can advance.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

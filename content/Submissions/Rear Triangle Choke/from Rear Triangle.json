@@ -1,7 +1,7 @@
 {
   "name": "Rear Triangle Choke from Rear Triangle",
   "summary": "The Rear Triangle Choke from Rear Triangle is a bilateral blood choke from back control: the attacker's figure-four legs compress both carotids—shin blade on one side, the opponent's own trapped shoulder on the other—forcing a rapid tap.",
-  "description": "Master the rear triangle choke finish from rear triangle position. Learn squeeze mechanics, hip angle adjustments, and systematic finishing sequences for competition BJJ.",
+  "description": "The Rear Triangle Choke from Rear Triangle squeezes the neck between your shin and their own trapped shoulder. Hold the free arm and turn to the trapped one.",
   "tags": [
     "bjj",
     "submission",
@@ -122,7 +122,7 @@
   ],
   "attacker": {
     "name": "from Rear Triangle Attacker",
-    "description": "Complete guide to finishing the rear triangle choke from rear triangle position. Master squeeze mechanics, hip angles, and systematic tightening for BJJ competition.",
+    "description": "The Rear Triangle Choke from Rear Triangle starts by checking the figure four. Squeeze your knees, curl their head forward and only then extend your hips.",
     "overview": "Attacking with the rear triangle choke from the rear triangle position centers on converting an already dominant control position into a fight-ending blood choke. The attacker's legs perform the primary choking work through a figure-four configuration around the opponent's neck and one trapped arm, while both hands remain free for grip fighting, arm control, and positional adjustments. The finish demands precise biomechanical alignment—specifically, angling the hips toward the trapped arm side, squeezing the knees together to eliminate space, and using controlled hip extension to drive the shin blade into the carotid artery. Patience is the defining attribute of high-level rear triangle finishing: systematic tightening through small adjustments yields far higher completion rates than explosive squeezing.",
     "key_principles": [
       "Angle hips toward the trapped arm side to create optimal cutting angle across the carotid arteries",
@@ -582,13 +582,13 @@
       },
       {
         "question": "What are your defensive options at each stage of a rear triangle attack from the back?",
-        "answer": "Before the lock: clamp the elbow to prevent arm entrapment and fight the threading leg. During the lock: grip the locking ankle and attempt to peel it from the knee crook while keeping the chin tucked. After the lock but before the squeeze: prioritize arm extraction by pulling the elbow to the ribs and threading the forearm across the centerline. During the squeeze: wedge the free hand between the knees to create space and attempt an emergency roll to disrupt the angle. At every stage, chin protection and controlled breathing extend the survival window.",
+        "answer": "Before the lock: clamp the elbow to prevent arm entrapment and fight the threading leg. During the lock: grip the locking ankle and attempt to peel it from the knee crook while keeping the chin tucked. After the lock but before the squeeze: prioritize arm extraction by pulling the elbow to the ribs and threading the forearm across the centerline. During the squeeze: wedge the free hand between the knees to create space and attempt an emergency roll to disrupt the angle. At every stage keep your chin tucked. If the squeeze is on and you cannot relieve it at once, tap.",
         "safety_critical": false,
         "answer_line": "Clamp elbow, peel ankle, extract",
         "distractors": {
           "plausible": [
             "Only defend once fully locked",
-            "Tap out at first leg contact"
+            "Reach back for their head"
           ],
           "trap": [
             "Relax and go limp to survive"
@@ -597,7 +597,7 @@
       },
       {
         "question": "How do you manage breathing and oxygen conservation when caught in a tightening rear triangle choke?",
-        "answer": "Breathe exclusively through the nose using controlled diaphragmatic patterns rather than gasping through the mouth. Avoid holding your breath, which accelerates panic and oxygen depletion. Minimize unnecessary muscular exertion by using technical escape movements rather than explosive strength. Accept that your airway is partially compromised and focus on efficient, deliberate defensive actions. Mental calm directly reduces oxygen demand. If you feel lightheadedness or visual changes, tap immediately.",
+        "answer": "Breathe exclusively through the nose using controlled diaphragmatic patterns rather than gasping through the mouth. Avoid holding your breath, which accelerates panic and oxygen depletion. Minimize unnecessary muscular exertion by using technical escape movements rather than explosive strength. Accept that your airway is partially compromised and focus on efficient, deliberate defensive actions. Mental calm directly reduces oxygen demand. If the choke tightens and you cannot relieve it at once, tap immediately; do not wait for lightheadedness or visual changes.",
         "safety_critical": true,
         "answer_line": "Nose breathe, stay calm, no panic",
         "distractors": {
@@ -612,7 +612,7 @@
       },
       {
         "question": "On recognizing the rear triangle locking, what body adjustments extend your survival window?",
-        "answer": "Immediately tuck your chin tightly to your chest and turn your face toward the non-choking leg side to protect the carotid arteries from full compression. Simultaneously clamp your soon-to-be-trapped elbow tight against your ribs to prevent the arm from being fully isolated inside the triangle. Drop your weight and sink your hips low to resist the attacker's posture-breaking efforts. These three adjustments performed within the first two seconds of recognition can extend your defensive window from mere seconds to thirty seconds or more, providing critical time for systematic escape execution.",
+        "answer": "Immediately tuck your chin tightly to your chest and turn your face toward the non-choking leg side to protect the carotid arteries from full compression. Simultaneously clamp your soon-to-be-trapped elbow tight against your ribs to prevent the arm from being fully isolated inside the triangle. Drop your weight and sink your hips low to resist the attacker's posture-breaking efforts. Made at once, before the triangle is locked, these three adjustments give you the time for a systematic escape. Once it is locked and you cannot relieve it, tap.",
         "safety_critical": false,
         "answer_line": "Chin tuck, clamp elbow, sink hips",
         "distractors": {
@@ -627,7 +627,7 @@
       },
       {
         "question": "Your arm extraction fails and the attacker retightens the rear triangle: what is your next escape?",
-        "answer": "Shift focus to breaking the figure-four structure itself by using your free hand to grip the attacker's locking ankle and peel it away from the knee crook. If the ankle grip is too tight, wedge your free hand between the attacker's knees to create space and relieve compression while buying time for a second extraction attempt. As a last resort, commit fully to a roll toward the non-choking leg side during the attacker's next hip extension, using the momentary space between their chest and your back as the escape window. If none of these options succeed and you feel lightheadedness or visual changes, tap immediately without hesitation.",
+        "answer": "Shift focus to breaking the figure-four structure itself by using your free hand to grip the attacker's locking ankle and peel it away from the knee crook. If the ankle grip is too tight, wedge your free hand between the attacker's knees to create space and relieve compression while buying time for a second extraction attempt. As a last resort, commit fully to a roll toward the non-choking leg side during the attacker's next hip extension, using the momentary space between their chest and your back as the escape window. If the choke is on and the first of these does not relieve it at once, tap immediately: do not work through the list, and do not wait for lightheadedness or visual changes.",
         "safety_critical": true,
         "answer_line": "Peel the ankle, wedge, then roll",
         "distractors": {

@@ -121,7 +121,7 @@ description: "Defend the knee slice pass from seated guard in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

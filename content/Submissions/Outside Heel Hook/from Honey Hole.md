@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from Honey Hole position. Learn grip transitions, rotational finishing mechanics, safety protocols, and defense strategies."
+description: "The Outside Heel Hook from Honey Hole is the answer to a defended Inside Heel Hook. Show the inside grip, read the knee turn and switch to the outer side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from Honey Hole position. Learn grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Honey Hole",
-  "description": "Master the outside heel hook from Honey Hole position. Learn grip transitions, rotational finishing mechanics, safety protocols, and defense strategies.",
+  "description": "The Outside Heel Hook from Honey Hole is the answer to a defended Inside Heel Hook. Show the inside grip, read the knee turn and switch to the outer side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the outside heel hook from Honey Hole position. Learn grip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Honey Hole", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Honey Hole", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Honey-Hole" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the outside heel hook from Honey Hole position. Learn grip 
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook from Honey Hole",
   "description": "The outside heel hook from Honey Hole is a rotational knee submission that cups the opponent's heel from the lateral side and twists it laterally away from their centerline, attacking the LCL and posterolateral corner while the inside leg triangle pins the knee.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

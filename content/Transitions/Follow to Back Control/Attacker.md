@@ -4,7 +4,7 @@
 
 ---
 title: "Follow to Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Follow to Back Control in BJJ. Attacking perspective with setup, execution steps, and counters from Ushiro Ashi-Garami."
+description: "Follow to Back Control begins once they commit to turning away. Uncross your legs, chase with your hips, take the seat belt, then add one hook at a time."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Follow to Back Control in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Follow to Back Control Attacker",
-  "description": "How to execute Follow to Back Control in BJJ. Attacking perspective with setup, execution steps, and counters from Ushiro Ashi-Garami.",
+  "description": "Follow to Back Control begins once they commit to turning away. Uncross your legs, chase with your hips, take the seat belt, then add one hook at a time.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Follow to Back Control in BJJ. Attacking perspectiv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

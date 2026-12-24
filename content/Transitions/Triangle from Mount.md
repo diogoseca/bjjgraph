@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Mount | BJJ Technique | BJJ Graph"
-description: "Learn Triangle from Mount in BJJ. Step-by-step setup from 3-4 Mount to Mounted Triangle control. Success rates: Beginner 25%, Intermediate 45%, Advanced 65%."
+description: "The Triangle from Mount starts in 3-4 Mount. Isolate an arm first, shift your weight forward, swing the posted leg over the shoulder and lock."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Triangle from Mount in BJJ. Step-by-step setup from 3-4 Moun
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Mount",
-  "description": "Learn Triangle from Mount in BJJ. Step-by-step setup from 3-4 Mount to Mounted Triangle control. Success rates: Beginner 25%, Intermediate 45%, Advanced 65%.",
+  "description": "The Triangle from Mount starts in 3-4 Mount. Isolate an arm first, shift your weight forward, swing the posted leg over the shoulder and lock.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Triangle from Mount in BJJ. Step-by-step setup from 3-4 Moun
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle from Mount", "item": "https://bjjgraph.org/Transitions/Triangle-from-Mount" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Triangle from Mount in BJJ. Step-by-step setup from 3-4 Moun
   "@type": "DefinedTerm",
   "name": "Triangle from Mount",
   "description": "Triangle from Mount is a submission setup that swings the top player's posted leg over the opponent's shoulder from 3-4 Mount, threading a triangle around their head and trapped arm to reach Mounted Triangle control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

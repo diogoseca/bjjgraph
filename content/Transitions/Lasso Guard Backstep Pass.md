@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Backstep Pass | BJJ Technique | BJJ Graph"
-description: "Master the Lasso Guard Backstep Pass in BJJ. Learn rotational passing mechanics, grip management, and timing to defeat lasso guard control effectively."
+description: "The Lasso Guard Backstep Pass loosens their sleeve grip, then steps your free leg behind you. Turning away from the lasso slides your trapped arm out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lasso Guard Backstep Pass in BJJ. Learn rotational pass
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Backstep Pass",
-  "description": "Master the Lasso Guard Backstep Pass in BJJ. Learn rotational passing mechanics, grip management, and timing to defeat lasso guard control effectively.",
+  "description": "The Lasso Guard Backstep Pass loosens their sleeve grip, then steps your free leg behind you. Turning away from the lasso slides your trapped arm out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lasso Guard Backstep Pass in BJJ. Learn rotational pass
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lasso Guard Backstep Pass", "item": "https://bjjgraph.org/Transitions/Lasso-Guard-Backstep-Pass" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Lasso Guard Backstep Pass in BJJ. Learn rotational pass
   "@type": "DefinedTerm",
   "name": "Lasso Guard Backstep Pass",
   "description": "The Lasso Guard Backstep Pass is a rotational gi guard pass in which the top player steps the free leg behind and turns away from the lasso, erasing the perpendicular shin angle that traps the arm and clearing toward side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

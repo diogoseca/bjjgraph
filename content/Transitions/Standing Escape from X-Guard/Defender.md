@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape from X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against the Standing Escape from X-Guard as the bottom player. Maintain hooks, counter extraction, and convert escape attempts into sweeps."
+description: "From the bottom, a Standing Escape from X-Guard can be swept. Lift before they free anything, shift to Single Leg X or re-hook what they strip."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Complete guide to defending against the Standing Escape from X-Gua
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape from X-Guard Defender",
-  "description": "Complete guide to defending against the Standing Escape from X-Guard as the bottom player. Maintain hooks, counter extraction, and convert escape attempts into sweeps.",
+  "description": "From the bottom, a Standing Escape from X-Guard can be swept. Lift before they free anything, shift to Single Leg X or re-hook what they strip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "Complete guide to defending against the Standing Escape from X-Gua
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against North-South Escape in BJJ. Recognition cues, defensive options, and counter-strategies for maintaining top control."
+description: "As the top player facing the North-South Escape, hold an arm so it cannot frame. Lower your hips and widen your base before they bridge and turn."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against North-South Escape in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Escape Defender",
-  "description": "How to defend against North-South Escape in BJJ. Recognition cues, defensive options, and counter-strategies for maintaining top control.",
+  "description": "As the top player facing the North-South Escape, hold an arm so it cannot frame. Lower your hips and widen your base before they bridge and turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against North-South Escape in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Single Leg X-Guard | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Single Leg X-Guard. Expert guide to this BJJ leg lock counter-attack with entry mechanics, finishing details, and safety protocols."
+description: "The Kneebar from Single Leg X-Guard is the top player's counter. Hold the hooking foot, backstep, sit down square to their leg and clamp the heel to your chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Single Leg X-Guard. Expert guide to this B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Single Leg X-Guard",
-  "description": "Master the kneebar from Single Leg X-Guard. Expert guide to this BJJ leg lock counter-attack with entry mechanics, finishing details, and safety protocols.",
+  "description": "The Kneebar from Single Leg X-Guard is the top player\u0027s counter. Hold the hooking foot, backstep, sit down square to their leg and clamp the heel to your chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from Single Leg X-Guard. Expert guide to this B
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Single Leg X-Guard", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Single-Leg-X-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Single Leg X-Guard", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Single-Leg-X-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the kneebar from Single Leg X-Guard. Expert guide to this B
   "@type": "DefinedTerm",
   "name": "Kneebar from Single Leg X-Guard",
   "description": "The kneebar from Single Leg X-Guard is a top-side leg-lock counter that isolates the SLX guard player's controlling leg, backsteps to a perpendicular angle, clamps the heel to the chest, and hyperextends the knee through progressive hip extension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

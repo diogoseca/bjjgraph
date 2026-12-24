@@ -1,6 +1,6 @@
 {
   "name": "Sweep from Standing Guard",
-  "description": "Master the Sweep from Standing Guard in BJJ. Complete guide to off-balancing a standing opponent from guard position and achieving dominant top control.",
+  "description": "The Sweep from Standing Guard sets both feet on their hips and grips their far ankle. One foot drops behind the ankle while the other pushes them over.",
   "tags": [
     "bjj",
     "transition",
@@ -59,8 +59,8 @@
     },
     {
       "variant_name": "Sickle Sweep",
-      "description": "From feet-on-hips position, drop both feet behind the opponent's ankles in a sickle motion while pulling their upper body forward with collar and sleeve grips. The coordinated leg sweep and upper body pull creates an irrecoverable forward fall.",
-      "when_to_use": "When opponent leans their weight forward over their toes during a passing attempt, making them vulnerable to having their feet swept backward while their upper body is pulled forward."
+      "description": "From feet-on-hips position, keep one foot on the hip and swing the other leg behind the opponent's far ankle in a sickle motion while pulling their upper body forward with collar and sleeve grips. The push on the hip, the sweep and the pull together topple them sideways.",
+      "when_to_use": "When opponent leans their weight forward over their toes during a passing attempt, making them vulnerable to having the far foot swept away while their upper body is pulled forward."
     },
     {
       "variant_name": "Technical Standup to Ankle Pick",
@@ -118,7 +118,7 @@
   ],
   "attacker": {
     "name": "Sweep from Standing Guard Attacker",
-    "description": "Complete attacker guide for executing sweeps from Standing Guard in BJJ. Step-by-step tripod and sickle sweep mechanics, timing windows, and follow-through techniques for achieving top position against standing opponents.",
+    "description": "From Standing Guard, your feet push the standing passer's hips while your hands pull the ankles or upper body. They topple, and you come up on top.",
     "overview": "Executing sweeps from Standing Guard requires understanding the biomechanical vulnerabilities of a standing opponent and the coordinated push-pull mechanics needed to exploit them. The attacker operates from a supine position with feet placed on the opponent's hips, using this connection as both a distance management tool and the primary lever for generating sweeping force. The fundamental principle is asymmetric force application: the feet push the opponent's hips in one direction while the hands pull their upper body or ankles in the opposing direction, creating a rotational force that overcomes their base. Mastery requires developing sensitivity to weight shifts through foot contact, precise timing of the sweep launch, and immediate follow-through to top position before the opponent can recover. The attacker must also maintain contingency plans for failed attempts, flowing seamlessly into alternative guard positions rather than remaining in a compromised posture.",
     "key_principles": [
       "Control distance with feet on hips before initiating any sweep attempt to prevent the opponent from closing range and establishing passing grips",
@@ -154,7 +154,7 @@
       {
         "step_number": 4,
         "action": "Drop the sweeping foot behind the ankle",
-        "description": "Remove one foot from the hip and hook it behind the opponent's near-side ankle or behind both ankles depending on the sweep variant. For the tripod sweep, place the instep behind the ankle on the same side as your ankle grip. For the sickle sweep, sweep both feet behind both ankles simultaneously. The hooking foot must contact below the ankle bone to prevent the opponent from stepping over."
+        "description": "Remove one foot from the hip and hook that leg behind the opponent's near or far ankle, depending on the sweep. For the tripod sweep, place the instep behind the near ankle, the one you do not hold. For the sickle sweep, keep one foot on the hip and sweep the other leg behind the far ankle. The hooking foot must contact below the ankle bone to prevent the opponent from stepping over."
       },
       {
         "step_number": 5,
@@ -387,7 +387,7 @@
   },
   "defender": {
     "name": "Sweep from Standing Guard Defender",
-    "description": "Complete defensive guide against sweeps from Standing Guard in BJJ. Recognition cues, base recovery techniques, counter-passing strategies, and balance maintenance for standing guard passers facing sweep threats.",
+    "description": "Facing a Sweep from Standing Guard, bend your knees, keep your chest upright and strip ankle grips early. Watch for changes in how their feet push your hips.",
     "overview": "Defending against sweeps from Standing Guard is essential for any practitioner who employs standing guard passing. The standing position offers significant passing advantages but creates inherent vulnerability to sweep attacks that exploit the elevated center of gravity and relatively narrow base. Effective defense requires anticipating sweep attempts before they develop, maintaining base width and weight distribution that resist off-balancing forces, and having immediate counter-responses prepared for each sweep variant. The defender must balance their passing objectives with constant awareness of sweep threats, developing the ability to address sweep mechanics early in their development rather than fighting fully committed sweep attempts. Understanding the attacker's grip requirements and force vectors allows the defender to disrupt sweep setups before they reach the point of execution, making early recognition and proactive grip fighting the most energy-efficient defensive strategy.",
     "key_principles": [
       "Maintain a wide base with weight distributed through the balls of both feet, keeping the center of gravity low enough to resist off-balancing while high enough to maintain passing mobility",
@@ -496,9 +496,10 @@
         }
       },
       {
-        "question": "They hooked both your ankles and started the sickle sweep—what is your emergency response?",
-        "answer": "If the sweep is already in motion and your ankles are trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your feet free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity.",
-        "answer_line": "Post hand, free one ankle",
+        "id": "ffa70047",
+        "question": "Your far ankle is hooked, the sickle sweep starts: what do you do?",
+        "answer": "If the sweep is already in motion and your ankle is trapped, immediately post your hand on the mat on the side you are falling toward to prevent completing the fall. Use the posted hand to stabilize while extracting one foot from the hook with a circular stepping motion. If the post is successful, use the momentary stability to either pull your foot free and re-establish base or transition into a forward drive to stack the opponent and initiate a pass from the compromised position. The post buys critical time but is not a permanent solution, so you must act quickly to either recover standing base or convert to a passing opportunity.",
+        "answer_line": "Post hand, free the ankle",
         "distractors": {
           "plausible": [
             "Pull both ankles at once",

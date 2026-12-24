@@ -27,7 +27,7 @@ description: "The bottom Chill Dog holder uses the cleared-neck angle to establi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Chill Dog to Gogoplata Control", "item": "https://bjjgraph.org/Transitions/Chill-Dog-to-Gogoplata-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The bottom Chill Dog holder uses the cleared-neck angle to establi
   "@type": "DefinedTerm",
   "name": "Chill Dog to Gogoplata Control",
   "description": "The bottom Chill Dog holder uses the cleared-neck angle to establish a shin-under-chin Gogoplata enclosure, stopping at controlled setup before any separate finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

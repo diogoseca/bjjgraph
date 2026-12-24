@@ -4,7 +4,7 @@
 
 ---
 title: "Fight to Inside Ashi from Saddle | BJJ Technique | BJJ Graph"
-description: "Master the fight from Saddle bottom to Inside Ashi-Garami. Systematic leg pummeling, hip clearing, and entanglement degradation for safer positioning in BJJ."
+description: "Fight to Inside Ashi from Saddle hides your heel, frames with your free leg and strips their grips before you work your knee out of the figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the fight from Saddle bottom to Inside Ashi-Garami. Systema
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fight to Inside Ashi from Saddle",
-  "description": "Master the fight from Saddle bottom to Inside Ashi-Garami. Systematic leg pummeling, hip clearing, and entanglement degradation for safer positioning in BJJ.",
+  "description": "Fight to Inside Ashi from Saddle hides your heel, frames with your free leg and strips their grips before you work your knee out of the figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the fight from Saddle bottom to Inside Ashi-Garami. Systema
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Fight to Inside Ashi from Saddle", "item": "https://bjjgraph.org/Transitions/Fight-to-Inside-Ashi-from-Saddle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the fight from Saddle bottom to Inside Ashi-Garami. Systema
   "@type": "DefinedTerm",
   "name": "Fight to Inside Ashi from Saddle",
   "description": "Fight to Inside Ashi from Saddle is a defensive leg-entanglement transition where the trapped bottom player systematically degrades the opponent's dominant Saddle control into the far less threatening Inside Ashi-Garami through heel protection, grip stripping, and inside leg pummeling.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Reverse X-Guard Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Gravity helps you against the Reverse X-Guard Entry. Stack their shoulders and hips early, backstep your far leg or strip the grip on your pants."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Reverse X-Guard Entry in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard Entry Defender",
-  "description": "How to defend against Reverse X-Guard Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Gravity helps you against the Reverse X-Guard Entry. Stack their shoulders and hips early, backstep your far leg or strip the grip on your pants.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Reverse X-Guard Entry in BJJ. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

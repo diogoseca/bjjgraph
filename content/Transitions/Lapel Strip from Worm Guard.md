@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Strip from Worm Guard | BJJ Technique | BJJ Graph"
-description: "Master the Lapel Strip from Worm Guard in BJJ. Systematic guide to breaking lapel control, neutralizing worm guard, and transitioning to open guard passing."
+description: "The Lapel Strip from Worm Guard starts with a wide base. Trace the lapel, break their helping grips, then the main one, and pull the cloth from under your leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel Strip from Worm Guard in BJJ. Systematic guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Strip from Worm Guard",
-  "description": "Master the Lapel Strip from Worm Guard in BJJ. Systematic guide to breaking lapel control, neutralizing worm guard, and transitioning to open guard passing.",
+  "description": "The Lapel Strip from Worm Guard starts with a wide base. Trace the lapel, break their helping grips, then the main one, and pull the cloth from under your leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lapel Strip from Worm Guard in BJJ. Systematic guide to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Strip from Worm Guard", "item": "https://bjjgraph.org/Transitions/Lapel-Strip-from-Worm-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Lapel Strip from Worm Guard in BJJ. Systematic guide to
   "@type": "DefinedTerm",
   "name": "Lapel Strip from Worm Guard",
   "description": "The Lapel Strip from Worm Guard is a top-position grip-fighting sequence that systematically peels the bottom player's lapel grip and extracts the trapped leg, collapsing worm guard's lapel control into a passable open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Russian Leg Lasso | BJJ Technique | BJJ Graph"
-description: "Master the Russian Leg Lasso guard pass in BJJ. Systematic approach to dismantling grips, neutralizing the lasso, and completing the pass to side control."
+description: "Pass Russian Leg Lasso works through the grips in order. You hold their free leg, break the collar grip, then the sleeve, step wide and push off the lasso."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Russian Leg Lasso guard pass in BJJ. Systematic approac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Russian Leg Lasso",
-  "description": "Master the Russian Leg Lasso guard pass in BJJ. Systematic approach to dismantling grips, neutralizing the lasso, and completing the pass to side control.",
+  "description": "Pass Russian Leg Lasso works through the grips in order. You hold their free leg, break the collar grip, then the sleeve, step wide and push off the lasso.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Russian Leg Lasso guard pass in BJJ. Systematic approac
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Russian Leg Lasso", "item": "https://bjjgraph.org/Transitions/Pass-Russian-Leg-Lasso" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Russian Leg Lasso guard pass in BJJ. Systematic approac
   "@type": "DefinedTerm",
   "name": "Pass Russian Leg Lasso",
   "description": "Pass Russian Leg Lasso is a systematic gi guard pass that dismantles the Russian leg lasso's collar and sleeve grips in sequence before clearing the trapped-arm lasso and driving forward to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

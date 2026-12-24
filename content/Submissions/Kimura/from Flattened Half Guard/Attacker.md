@@ -155,19 +155,19 @@ description: "Attack with the Kimura from flattened half guard top. Step-by-step
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Flattened Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Flattened-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Flattened-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Flattened-Half-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Flattened-Half-Guard/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar | BJJ Submission Family | BJJ Graph"
-description: "Master the Kneebar in BJJ. Complete guide covering safety protocols, setup from ashi garami, finishing mechanics, and defensive escapes for all skill levels."
+description: "The Kneebar traps their leg against your body and drives your hips forward to straighten the knee too far. It grows out of Ashi Garami and similar leg holds."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar in BJJ. Complete guide covering safety protocol
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Kneebar",
-  "description": "Master the Kneebar in BJJ. Complete guide covering safety protocols, setup from ashi garami, finishing mechanics, and defensive escapes for all skill levels.",
+  "description": "The Kneebar traps their leg against your body and drives your hips forward to straighten the knee too far. It grows out of Ashi Garami and similar leg holds.",
   "alternateName": ["Knee Bar", "Hiza Juji Gatame", "Leg Bar"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Kneebar in BJJ. Complete guide covering safety protocol
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar", "item": "https://bjjgraph.org/Submissions/Kneebar" }
   ]
 }
@@ -100,7 +100,7 @@ description: "Master the Kneebar in BJJ. Complete guide covering safety protocol
   "@type": "DefinedTerm",
   "name": "Kneebar",
   "description": "The Kneebar is a leg-lock submission that hyperextends the opponent's knee by trapping their leg against your torso and driving your hips forward, attacked from ashi garami and other leg entanglements as the linear-force complement to the heel hook.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

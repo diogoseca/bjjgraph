@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Crucifix | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from crucifix in BJJ. Complete guide to shrimping mechanics, arm extraction timing, and turtle recovery from bottom position."
+description: "The Hip Escape from Crucifix shrimps in small steps away from the arm their legs trap. Guard your neck, work the arm out of the slack and turn onto your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from crucifix in BJJ. Complete guide to shri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Crucifix",
-  "description": "Master the hip escape from crucifix in BJJ. Complete guide to shrimping mechanics, arm extraction timing, and turtle recovery from bottom position.",
+  "description": "The Hip Escape from Crucifix shrimps in small steps away from the arm their legs trap. Guard your neck, work the arm out of the slack and turn onto your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the hip escape from crucifix in BJJ. Complete guide to shri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape from Crucifix", "item": "https://bjjgraph.org/Transitions/Hip-Escape-from-Crucifix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the hip escape from crucifix in BJJ. Complete guide to shri
   "@type": "DefinedTerm",
   "name": "Hip Escape from Crucifix",
   "description": "The Hip Escape from Crucifix is a methodical bottom escape that uses lateral shrimping to change the leg-trap angle, generate slack around the trapped arm, and extract it to recover turtle from one of grappling's most dominant pins.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

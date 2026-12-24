@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "strategy", "prevention-over-cure"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Notice trouble earlier", "item": "https://bjjgraph.org/Learning/Prevention-Over-Cure"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "strategy", "prevention-over-cure"]
   "@type": "DefinedTerm",
   "name": "Notice trouble earlier",
   "description": "Early defense addresses the grip, angle, or connection that enables a threat before the opponent completes it.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

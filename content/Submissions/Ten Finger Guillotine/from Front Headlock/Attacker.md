@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine from Front Headlock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to finish the Ten Finger Guillotine from Front Headlock. Grip progression from head control to ten finger interlace, finishing mechanics, and counter-responses."
+description: "The Ten Finger Guillotine from Front Headlock chokes a bent over opponent with all your fingers interlaced. Thread deep, break their posture and shrug."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to finish the Ten Finger Guillotine from Front Headlock. Grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine from Front Headlock Attacker",
-  "description": "How to finish the Ten Finger Guillotine from Front Headlock. Grip progression from head control to ten finger interlace, finishing mechanics, and counter-responses.",
+  "description": "The Ten Finger Guillotine from Front Headlock chokes a bent over opponent with all your fingers interlaced. Thread deep, break their posture and shrug.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to finish the Ten Finger Guillotine from Front Headlock. Grip 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ten Finger Guillotine from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine-from-Front-Headlock/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine/from-Front-Headlock/Attacker"
     }
   ]
 }

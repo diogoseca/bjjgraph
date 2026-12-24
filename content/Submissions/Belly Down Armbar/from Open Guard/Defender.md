@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Open Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the belly down armbar finish from open guard. Recognition cues, early grip defense, escape timing, and safe tap protocols for this dangerous arm lock."
+description: "Passing Open Guard with straight arms invites the Belly Down Armbar. Strip the two hand grip early, stack them, or turn with the roll and get to your knees."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Learn to defend and escape the belly down armbar finish from open 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Open Guard Defender",
-  "description": "Learn to defend and escape the belly down armbar finish from open guard. Recognition cues, early grip defense, escape timing, and safe tap protocols for this dangerous arm lock.",
+  "description": "Passing Open Guard with straight arms invites the Belly Down Armbar. Strip the two hand grip early, stack them, or turn with the roll and get to your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,19 +115,19 @@ description: "Learn to defend and escape the belly down armbar finish from open 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Open Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard/Defender"
     }
   ]
 }

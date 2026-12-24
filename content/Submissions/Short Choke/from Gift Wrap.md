@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Gift Wrap | BJJ Submission | BJJ Graph"
-description: "Master the Short Choke from Gift Wrap in BJJ. Complete guide to finishing this forearm choke using arm trap control, with safety protocols and defense strategies."
+description: "The Short Choke from Gift Wrap waits until their one free hand is busy. Slip your forearm under the chin and press your shoulder into the back of the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Short Choke from Gift Wrap in BJJ. Complete guide to fi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Gift Wrap",
-  "description": "Master the Short Choke from Gift Wrap in BJJ. Complete guide to finishing this forearm choke using arm trap control, with safety protocols and defense strategies.",
+  "description": "The Short Choke from Gift Wrap waits until their one free hand is busy. Slip your forearm under the chin and press your shoulder into the back of the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Short Choke from Gift Wrap in BJJ. Complete guide to fi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Gift-Wrap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Gift-Wrap" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Short Choke from Gift Wrap in BJJ. Complete guide to fi
   "@type": "DefinedTerm",
   "name": "Short Choke from Gift Wrap",
   "description": "The Short Choke from Gift Wrap is a high-percentage blood choke that exploits the Gift Wrap arm trap, threading the choking forearm beneath the chin to compress both carotid arteries while the defender has only one free hand left to resist.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

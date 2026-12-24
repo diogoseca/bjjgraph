@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke from Bottom Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to set the Buggy Choke from under side control. Attacking perspective with framing, leg-over-shoulder mechanics, locking the figure, and finishing the self-arm strangle."
+description: "With the Buggy Choke from Bottom Side Control, pull their head down as your near forearm crosses the neck, swing a leg over and join both legs to strangle."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to set the Buggy Choke from under side control. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke from Bottom Side Control Attacker",
-  "description": "How to set the Buggy Choke from under side control. Attacking perspective with framing, leg-over-shoulder mechanics, locking the figure, and finishing the self-arm strangle.",
+  "description": "With the Buggy Choke from Bottom Side Control, pull their head down as your near forearm crosses the neck, swing a leg over and join both legs to strangle.",
   "alternateName": ["Buggy Choke Entry from Side Control Bottom", "Bottom Side Control Buggy Choke"],
   "isPartOf": {
     "@type": "WebSite",
@@ -150,7 +150,7 @@ description: "How to set the Buggy Choke from under side control. Attacking pers
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

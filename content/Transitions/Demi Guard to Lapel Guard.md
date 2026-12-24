@@ -27,7 +27,7 @@ description: "Demi Guard to Lapel Guard in gi BJJ: learn the starting controls, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Demi Guard to Lapel Guard", "item": "https://bjjgraph.org/Transitions/Demi-Guard-to-Lapel-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Demi Guard to Lapel Guard in gi BJJ: learn the starting controls, 
   "@type": "DefinedTerm",
   "name": "Demi Guard to Lapel Guard",
   "description": "Demi Guard to Lapel Guard releases the foot-on-lapel configuration while preserving useful gi grips and leg frames, returning the bottom player to broader lapel-guard options.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

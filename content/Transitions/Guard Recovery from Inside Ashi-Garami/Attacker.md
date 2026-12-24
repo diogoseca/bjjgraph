@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Inside Ashi-Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover guard from Inside Ashi-Garami as the bottom player in BJJ. Complete guide covering leg disengagement timing, frame establishment, and open guard recomposition from a failing leg entanglement."
+description: "Guard Recovery from Inside Ashi-Garami grips their leg first, unhooks your inside leg, turns your hips to their torso, then frees the outside leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to recover guard from Inside Ashi-Garami as the bottom playe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Inside Ashi-Garami Attacker",
-  "description": "Learn to recover guard from Inside Ashi-Garami as the bottom player in BJJ. Complete guide covering leg disengagement timing, frame establishment, and open guard recomposition from a failing leg entanglement.",
+  "description": "Guard Recovery from Inside Ashi-Garami grips their leg first, unhooks your inside leg, turns your hips to their torso, then frees the outside leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to recover guard from Inside Ashi-Garami as the bottom playe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

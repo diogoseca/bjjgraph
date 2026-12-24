@@ -79,7 +79,7 @@ description: "Dominant angles put your body off the opponent’s strongest line,
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Dominant Angles", "item": "https://bjjgraph.org/Principles/Dominant-Angles"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Dominant angles put your body off the opponent’s strongest line,
   "@type": "DefinedTerm",
   "name": "Dominant Angles",
   "description": "A dominant angle puts your body outside the opponent’s strongest line of defense, giving you a clearer route to control or attack.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Far Side Armbar from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Far Side Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "For a Far Side Armbar from Side Control, clamp the stretched arm to your chest, turn your hips square to their shoulder and take a leg over their head."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Far Side Armbar from Side Control Attacker",
-  "description": "How to execute Far Side Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "For a Far Side Armbar from Side Control, clamp the stretched arm to your chest, turn your hips square to their shoulder and take a leg over their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Far Side Armbar in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Far Side Armbar from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar/from-Side-Control/Attacker"
     }
   ]
 }

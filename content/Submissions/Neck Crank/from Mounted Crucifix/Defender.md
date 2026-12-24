@@ -61,7 +61,7 @@ description: "Defend and escape the Neck Crank from Mounted Crucifix in BJJ. Rec
       "name": "When should you tap to a neck crank, and why is early tapping essential for this submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel any real compressive or rotational pressure on your cervical spine—do not attempt to endure or escape once the crank engages. Unlike joint locks that provide a pain gradient before damage occurs, the cervical spine can transition from moderate discomfort to disc herniation or vertebral injury with almost no warning. The proprioceptive feedback from neck structures is poor compared to limbs, meaning by the time you feel real pain, structural damage may already be occurring. Early tapping is the only safe choice."
+        "text": "Tap immediately when you feel any real compressive or rotational pressure on your cervical spine—do not attempt to endure or escape once the crank engages. The cervical spine can transition from moderate discomfort to disc herniation or vertebral injury with almost no warning. The proprioceptive feedback from neck structures is poor compared to limbs, meaning by the time you feel real pain, structural damage may already be occurring. Early tapping is the only safe choice."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defend and escape the Neck Crank from Mounted Crucifix in BJJ. Rec
       "name": "Your attacker has locked a gable grip behind your head—what is your best remaining defensive option?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With the grip established, your priority shifts to disrupting the finish rather than preventing the setup. Execute an explosive bridge timed to the moment the attacker begins applying cranking pressure, as their weight commitment to the finish compromises their base. Simultaneously drive your hips toward the side opposite the crank direction to create a twisting angle that reduces cervical compression. If you feel genuine spinal pressure at any point, tap immediately—once the grip is locked, the margin between defense and injury narrows rapidly."
+        "text": "With the grip established, your priority shifts to disrupting the finish rather than preventing the setup. Bridge explosively at once, while the attacker is still settling the grip and before any cranking pressure is on your neck. Simultaneously drive your hips toward the side opposite the crank direction to create a twisting angle that reduces cervical compression. Once you feel any pressure on your spine, do not bridge: tap immediately. The margin between defense and injury is too narrow."
       }
     }
   ]
@@ -115,19 +115,19 @@ description: "Defend and escape the Neck Crank from Mounted Crucifix in BJJ. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Neck Crank from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Mounted-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Mounted-Crucifix/Defender"
     }
   ]
 }

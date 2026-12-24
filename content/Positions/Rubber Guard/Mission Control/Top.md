@@ -4,7 +4,7 @@
 
 ---
 title: "Mission Control Top | BJJ Position Guide | BJJ Graph"
-description: "Learn defensive strategies and escape mechanics from the top of Mission Control: posture recovery, arm extraction, and counter-attacks against rubber guard controls."
+description: "Mission Control Top calls for patience: protect your neck before you free the arm, recover posture gradually and work to bring their raised hips down."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Learn defensive strategies and escape mechanics from the top of Mi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mission Control Top",
-  "description": "Learn defensive strategies and escape mechanics from the top of Mission Control: posture recovery, arm extraction, and counter-attacks against rubber guard controls.",
+  "description": "Mission Control Top calls for patience: protect your neck before you free the arm, recover posture gradually and work to bring their raised hips down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -134,13 +134,13 @@ description: "Learn defensive strategies and escape mechanics from the top of Mi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mission Control Top",
-      "item": "https://bjjgraph.org/Positions/Mission-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Mission-Control/Top"
     }
   ]
 }

@@ -149,7 +149,7 @@ description: "Sweep from Chill Dog (attacker): Keep the opposing hand on the mat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

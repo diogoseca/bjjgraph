@@ -1,7 +1,7 @@
 {
   "name": "Choke from Crucifix",
   "summary": "The Choke from Crucifix is a high-percentage blood choke applied from the crucifix position, where both of the opponent's arms are trapped—one by the legs, the other pinned—leaving the neck defenseless for bilateral carotid compression via rear naked choke, short-choke, or arm-in grips.",
-  "description": "Master the Choke from Crucifix in BJJ. Complete guide covering blood choke mechanics, arm-trap finishing, safety protocols, and defensive escapes from crucifix.",
+  "description": "The Choke from Crucifix attacks the neck while both their arms are trapped and unable to help. Flatten them, snake in your choking arm and tighten it.",
   "tags": [
     "bjj",
     "submission",
@@ -146,7 +146,7 @@
   ],
   "attacker": {
     "name": "Choke from Crucifix Attacker",
-    "description": "How to execute Choke from Crucifix in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "Position comes before the Choke from Crucifix: trap both arms, keep your weight on them so they cannot roll, then feed the arm and squeeze gradually.",
     "overview": "The Choke from Crucifix is a devastating finishing technique that capitalizes on one of the most dominant control positions in Brazilian Jiu-Jitsu. The crucifix position provides exceptional arm control, with both of the opponent's arms trapped and neutralized, leaving their neck completely exposed and defenseless. This submission represents the culmination of superior positional control, where the attacker has achieved near-total dominance over their opponent's ability to defend. The choke can be executed with multiple grips including rear naked choke mechanics, short chokes, or even gi-based attacks when wearing the kimono. What makes this submission particularly effective is the opponent's complete inability to defend their neck with their hands, as both arms are controlled by the attacker's legs and body positioning. The psychological pressure of the crucifix position often causes opponents to panic, making the finish easier to secure. This technique is commonly seen in high-level competition and represents excellent understanding of positional hierarchy in grappling.",
     "key_principles": [
       "Secure crucifix control first - submission is secondary to position dominance",
@@ -496,7 +496,7 @@
   },
   "defender": {
     "name": "Choke from Crucifix Defender",
-    "description": "How to defend against Choke from Crucifix in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Without your arms, the Choke from Crucifix is fought with chin and shoulders. Tuck hard, then hip out or roll to win one arm back from their legs.",
     "overview": "Defending the Choke from Crucifix is one of the most challenging defensive scenarios in Brazilian Jiu-Jitsu because both of your primary defensive tools - your arms - are trapped by the attacker's legs. This means traditional choke defenses that rely on hand fighting and grip stripping are largely unavailable. Survival requires a fundamentally different defensive approach centered on neck positioning, body movement, and systematic arm extraction rather than direct grip combat.\n\nThe critical window for successful defense occurs before the choking arm is fully seated under the chin. Once the attacker establishes a deep grip with proper bilateral carotid compression and both arms remain trapped, escape probability drops dramatically. Therefore, the defender must prioritize early recognition of the choke attempt and immediate preventive action - particularly chin tucking and shoulder elevation - while simultaneously working to extract at least one arm from the leg traps. Understanding that arm freedom is the prerequisite for effective neck defense creates the proper hierarchy of defensive priorities: prevent the choke from being seated, work to free an arm, and only then attempt positional escapes.\n\nEnergy management is paramount because the crucifix is inherently exhausting for the bottom player. Explosive movements that fail to produce escape often tighten the attacker's control and accelerate fatigue. Measured, technical responses that exploit the attacker's weight shifts during choke attempts create the highest probability of survival and escape. Accepting that escape may require multiple sequential efforts rather than a single explosive movement is the mindset that produces consistent defensive success from this position.",
     "key_principles": [
       "Protect the neck immediately through aggressive chin tuck and shoulder elevation before addressing positional escape",

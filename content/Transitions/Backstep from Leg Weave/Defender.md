@@ -113,7 +113,7 @@ description: "Recognize Backstep from Leg Weave and interrupt its required conne
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

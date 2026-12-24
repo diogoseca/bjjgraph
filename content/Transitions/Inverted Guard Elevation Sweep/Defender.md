@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Guard Elevation Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Inverted Guard Elevation Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top position."
+description: "Against the Inverted Guard Elevation Sweep, you keep your weight back and base wide, strip the ankle grips and back step or sprawl before they lift."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Inverted Guard Elevation Sweep in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Guard Elevation Sweep Defender",
-  "description": "How to defend against Inverted Guard Elevation Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top position.",
+  "description": "Against the Inverted Guard Elevation Sweep, you keep your weight back and base wide, strip the ankle grips and back step or sprawl before they lift.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Inverted Guard Elevation Sweep in BJJ. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

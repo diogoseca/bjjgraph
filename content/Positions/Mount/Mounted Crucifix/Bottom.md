@@ -140,13 +140,13 @@ description: "Escape the mounted crucifix position in BJJ. Comprehensive guide c
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mounted Crucifix Bottom",
-      "item": "https://bjjgraph.org/Positions/Mounted-Crucifix-Bottom"
+      "item": "https://bjjgraph.org/Positions/Mount/Mounted-Crucifix/Bottom"
     }
   ]
 }

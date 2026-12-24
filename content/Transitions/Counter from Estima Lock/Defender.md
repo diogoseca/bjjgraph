@@ -129,7 +129,7 @@ description: "Defend against Counter from Estima Lock attempts in BJJ. Strategie
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

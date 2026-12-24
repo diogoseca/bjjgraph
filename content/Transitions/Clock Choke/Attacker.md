@@ -4,7 +4,7 @@
 
 ---
 title: "Clock Choke Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Clock Choke in BJJ. Attacking perspective with grip setup, rotational mechanics, sprawl finish, and counter-responses."
+description: "The Clock Choke starts on top of Turtle with your thumb inside their collar. Walk around to a right angle with their spine, then sprawl your hips to the mat."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Clock Choke in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clock Choke Attacker",
-  "description": "How to execute the Clock Choke in BJJ. Attacking perspective with grip setup, rotational mechanics, sprawl finish, and counter-responses.",
+  "description": "The Clock Choke starts on top of Turtle with your thumb inside their collar. Walk around to a right angle with their spine, then sprawl your hips to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute the Clock Choke in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

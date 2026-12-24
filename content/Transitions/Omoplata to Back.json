@@ -1,7 +1,7 @@
 {
   "name": "Omoplata to Back",
   "summary": "Omoplata to Back is a guard transition that converts an opponent's forward-roll escape from the omoplata shoulder lock into dominant back control by riding the trapped shoulder through the roll and securing hooks plus a seatbelt grip.",
-  "description": "Master the Omoplata to Back transition in BJJ. Convert your opponent's forward roll escape into dominant back control with hooks and seatbelt grip.",
+  "description": "Omoplata to Back follows their forward roll out of the shoulder lock. You ride the trapped shoulder through, then add a hook, the seatbelt and a second hook.",
   "tags": [
     "bjj",
     "transition",
@@ -84,7 +84,7 @@
   ],
   "attacker": {
     "name": "Omoplata to Back Attacker",
-    "description": "How to execute the Omoplata to Back transition in BJJ. Step-by-step attacking guide covering shoulder connection, hook timing, and seatbelt control.",
+    "description": "Omoplata to Back asks you to stay joined to their rolling shoulder. Once their hips pass, hook them, take the seatbelt and drive your chest to their back.",
     "overview": "The Omoplata to Back transition converts your opponent's forward roll escape into dominant back control. When you have the omoplata locked and your opponent commits to rolling over their trapped shoulder, you follow their momentum while maintaining your leg across their shoulder girdle, then immediately establish hooks and seatbelt as they complete the rotation. The technique requires reading the roll initiation early, maintaining unbroken hip-to-shoulder connection throughout the entire rotation, and threading your first hook the moment their hips become accessible. Speed of seatbelt establishment after the roll determines whether you consolidate back control or lose the position as they turn to face you. This is one of the highest-percentage back takes available from guard because the opponent's own escape momentum carries them directly into your control.",
     "key_principles": [
       "Maintain unbroken hip-to-shoulder connection throughout the entire rolling motion by riding the shoulder with your outside leg",
@@ -393,7 +393,7 @@
   },
   "defender": {
     "name": "Omoplata to Back Defender",
-    "description": "How to defend the Omoplata to Back transition in BJJ. Recognition cues, defensive timing, and escape strategies to prevent back exposure.",
+    "description": "Defending Omoplata to Back means knowing your forward roll can expose you. Roll at an angle, break the shoulder connection and turn to face them at once.",
     "overview": "Defending the Omoplata to Back transition requires understanding that your own forward roll escape from the omoplata is what creates the back take opportunity. As the person caught in the omoplata, you face a dilemma: staying in place allows the shoulder lock to finish, but rolling forward exposes your back. Effective defense starts before the roll by recognizing when the attacker is prepared to follow, and continues through the roll with specific actions to prevent hook insertion and seatbelt establishment. The defender's primary goals are to complete the roll while creating separation from the attacker's shoulder connection, immediately turn to face the attacker after the roll, and prevent the seatbelt grip from being established. Understanding the attacker's sequence of shoulder ride, first hook, seatbelt, second hook allows you to disrupt the chain at its most vulnerable link. Advanced defenders learn to time their roll to break the shoulder connection, use their free arm to block hook insertion, and turn explosively into the attacker before back control is consolidated.",
     "key_principles": [
       "Create maximum separation from the attacker's shoulder connection during the forward roll by rolling explosively and at an angle",

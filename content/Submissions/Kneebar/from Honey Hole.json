@@ -1,7 +1,7 @@
 {
   "name": "Kneebar from Honey Hole",
   "summary": "The kneebar from Honey Hole is a high-percentage secondary leg attack that hyperextends the opponent's knee through progressive hip extension, exploiting the inside leg triangle's hip control when the heel hook is defended.",
-  "description": "Master the kneebar from Honey Hole in BJJ. Complete guide to hip extension finishing mechanics, defensive counters, and critical safety protocols for knee locks.",
+  "description": "The Kneebar from Honey Hole is for when they hide the heel. Let go of it, hug the leg tight to your chest, set your hips at the knee and drive them forward.",
   "tags": [
     "bjj",
     "submission",
@@ -151,7 +151,7 @@
   ],
   "attacker": {
     "name": "from Honey Hole Attacker",
-    "description": "Learn to attack the kneebar from Honey Hole position. Step-by-step execution, hip extension mechanics, counter-responses, and progressive training drills.",
+    "description": "The Honey Hole Kneebar keeps the inside leg triangle, which already holds their hip. Do not force a denied heel grip: trap the leg and extend in a steady push.",
     "overview": "Attacking the kneebar from Honey Hole leverages the inside leg triangle control already established to hyperextend the opponent's knee. The key transition occurs when the opponent defends the heel hook by hiding their heel or stripping your grip. Rather than fighting for the heel, you redirect to the exposed knee joint. Your hips become the primary weapon, driving forward against the back of the opponent's knee while their leg is trapped tight against your chest and hip. The entanglement eliminates the normal escape routes that make open-position kneebars lower percentage, giving you time to properly secure the leg and apply progressive pressure.",
     "key_principles": [
       "Hip extension is the primary finishing mechanism - drive hips forward progressively to hyperextend the knee",
@@ -375,7 +375,7 @@
       },
       {
         "question": "Why is it critical to apply kneebar pressure progressively rather than explosively in training?",
-        "answer": "The posterior cruciate ligament and knee joint capsule can sustain structural damage before the partner perceives sufficient pain to trigger a tap response. Unlike chokes where consciousness loss provides a natural stopping point, knee hyperextension can cause ligament tears in under one second of explosive force. Training partners may not tap fast enough to prevent injury from a spiked kneebar, resulting in 6-12 months of recovery from PCL reconstruction. Progressive pressure over 3-5 seconds gives adequate time for the tap signal.",
+        "answer": "The posterior cruciate ligament and knee joint capsule can sustain structural damage before the partner perceives sufficient pain to trigger a tap response. Knee hyperextension can cause ligament tears in under one second of explosive force. Training partners may not tap fast enough to prevent injury from a spiked kneebar, resulting in 6-12 months of recovery from PCL reconstruction. Progressive pressure over 3-5 seconds gives adequate time for the tap signal.",
         "safety_critical": true,
         "answer_line": "Injury can occur before pain",
         "distractors": {

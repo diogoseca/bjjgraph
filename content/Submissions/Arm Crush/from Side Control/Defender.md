@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Crush from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Arm Crush in BJJ. Recognition, escape paths, and defensive strategies from side control bottom."
+description: "Under an Arm Crush, the warning is an arm wedging beneath your elbow. Pull that elbow to your hip and shrimp, or turn into them, before the grip locks."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Arm Crush in BJJ. Recognition, escape paths,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Crush from Side Control Defender",
-  "description": "How to defend against Arm Crush in BJJ. Recognition, escape paths, and defensive strategies from side control bottom.",
+  "description": "Under an Arm Crush, the warning is an arm wedging beneath your elbow. Pull that elbow to your hip and shrimp, or turn into them, before the grip locks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend against Arm Crush in BJJ. Recognition, escape paths,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Crush from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Arm-Crush-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Arm-Crush/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Crush-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Crush/from-Side-Control/Defender"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Z-Lock Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending against the Escape Z-Lock Half Guard. Learn to recognize escape attempts, maintain Z-Lock pressure, and capitalize on transition vulnerabilities as the top player."
+description: "On top against Escape Z-Lock Half Guard, feel for the butterfly hook going slack, then crossface, slice through or block their inside knee from closing."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending against the Escape Z-Lock Half Guard. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Z-Lock Half Guard Defender",
-  "description": "Complete guide to defending against the Escape Z-Lock Half Guard. Learn to recognize escape attempts, maintain Z-Lock pressure, and capitalize on transition vulnerabilities as the top player.",
+  "description": "On top against Escape Z-Lock Half Guard, feel for the butterfly hook going slack, then crossface, slice through or block their inside knee from closing.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to defending against the Escape Z-Lock Half Guard. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

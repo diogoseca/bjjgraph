@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Saddle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the toe hold from saddle with precise grip mechanics, rotational pressure application, and counters to common defensive responses."
+description: "The Toe Hold from Saddle is a second threat behind the Heel Hook. Wrap a figure four over the toes and ball, then twist with your whole upper body."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Learn to finish the toe hold from saddle with precise grip mechani
       "name": "What is the most common toe hold finishing error from saddle, and why is it dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common finishing error is applying rotational pressure too quickly or explosively. Unlike chokes where the opponent gradually loses consciousness and can tap throughout, the toe hold attacks small ligaments and bones that can fail suddenly without significant warning pain. Explosive application can cause ankle ligament tears, toe fractures, or Lisfranc joint injuries before the opponent registers the danger and taps. All rotational pressure must build gradually over at least 5-7 seconds."
+        "text": "The most common finishing error is applying rotational pressure too quickly or explosively. The toe hold attacks small ligaments and bones that can fail suddenly without significant warning pain. Explosive application can cause ankle ligament tears, toe fractures, or Lisfranc joint injuries before the opponent registers the danger and taps. All rotational pressure must build gradually over at least 5-7 seconds."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to finish the toe hold from saddle with precise grip mechani
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Saddle Attacker",
-  "description": "Learn to finish the toe hold from saddle with precise grip mechanics, rotational pressure application, and counters to common defensive responses.",
+  "description": "The Toe Hold from Saddle is a second threat behind the Heel Hook. Wrap a figure four over the toes and ball, then twist with your whole upper body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the toe hold from saddle with precise grip mechani
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Saddle/Attacker"
     }
   ]
 }

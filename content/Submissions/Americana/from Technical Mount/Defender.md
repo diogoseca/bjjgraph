@@ -75,7 +75,7 @@ description: "Defend against the Americana from Technical Mount in BJJ. Recognit
       "name": "At what point should you tap to the Americana from Technical Mount to avoid injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap the moment you feel progressive rotational pressure on the shoulder that you cannot stop through defensive movement. Do not wait until you feel sharp pain—the shoulder joint transitions from discomfort to structural damage rapidly under rotational load. If the figure-four is locked and the attacker has begun the paint-brush rotation, assess honestly whether you can escape. If the rotation has passed the halfway point toward your ear and your bridge attempts have failed, tap immediately. Shoulder injuries from late taps can require surgical repair and months of rehabilitation."
+        "text": "Tap the moment you feel progressive rotational pressure on the shoulder that you cannot stop through defensive movement. Do not wait until you feel sharp pain—the shoulder joint transitions from discomfort to structural damage rapidly under rotational load. If the figure-four is locked and the attacker has begun the paint-brush rotation, tap if you cannot stop it at once. Do not wait until the rotation has passed the halfway point toward your ear. Shoulder injuries from late taps can require surgical repair and months of rehabilitation."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend against the Americana from Technical Mount in BJJ. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Technical Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Technical-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Technical-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Technical-Mount/Defender"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Guard Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Ringworm Guard Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Ringworm Guard Entry builds on your worm guard wrap. Grip their posting arm, carry the lapel from behind their knee around that arm and tighten both."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Ringworm Guard Entry in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Guard Entry Attacker",
-  "description": "How to execute Ringworm Guard Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Ringworm Guard Entry builds on your worm guard wrap. Grip their posting arm, carry the lapel from behind their knee around that arm and tighten both.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Ringworm Guard Entry in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

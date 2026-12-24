@@ -1,7 +1,7 @@
 {
   "name": "Saddle Entry from Top",
   "summary": "Saddle Entry from Top is a leg-entanglement transition where the top player captures the opponent's near leg from a passing position and threads through to lock the Saddle (Inside Sankaku), establishing perpendicular inside-heel-hook control.",
-  "description": "Master the Saddle Entry from Top in BJJ. Step-by-step leg entanglement technique for entering the Saddle from passing positions with expert execution details.",
+  "description": "Saddle Entry from Top captures their near leg from a passing position, steps over it and threads your leg under, locking the Saddle as you fall to a hip.",
   "tags": [
     "bjj",
     "technique",
@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Saddle Entry from Top Attacker",
-    "description": "How to execute Saddle Entry from Top in BJJ. Attacking perspective with setup, execution steps, and counters for entering the Saddle from passing positions.",
+    "description": "The Saddle Entry from Top begins with control of the near leg in Headquarters or a knee slice. Step in by their hip, pass a leg over and under, lock your feet.",
     "overview": "The Saddle Entry from Top is a fundamental leg entanglement technique that allows the top player to transition from various passing positions into the Saddle (also known as Honey Hole or Inside Sankaku). This entry is critical for modern leg lock systems and represents one of the most direct paths to dominant leg attack positions. The technique exploits moments when the bottom player's legs are extended or when they attempt defensive movements that expose their leg positioning.\n\nThis entry serves as a cornerstone of modern leg lock methodology and has revolutionized competitive no-gi grappling. The saddle position provides maximum control over the opponent's hip and leg while creating immediate submission threats through inside heel hooks, toe holds, and kneebars. Understanding proper entry mechanics is essential for any practitioner looking to develop a comprehensive leg lock game.\n\nThe technique requires precise timing, spatial awareness, and the ability to recognize leg entanglement opportunities during passing sequences. Success depends on controlling the opponent's near leg while stepping over to secure the saddle configuration. When executed correctly, this entry creates a dominant position with minimal escape options for the opponent.",
     "key_principles": [
       "Control the opponent's near leg before attempting entry",
@@ -424,7 +424,7 @@
   },
   "defender": {
     "name": "Saddle Entry from Top Defender",
-    "description": "How to defend against Saddle Entry from Top in BJJ. Recognition cues, defensive options, and escape strategies to prevent leg entanglement.",
+    "description": "Stopping the Saddle Entry from Top, pull your knee to your chest and turn your hip away. You can also frame on their hip or sit up and take an underhook.",
     "overview": "Defending the Saddle Entry from Top requires early recognition and decisive action before the entanglement is completed. Once the top player secures full saddle configuration, escape becomes exponentially more difficult and submission danger escalates immediately. The defender's primary objective is to prevent the entry from completing rather than escaping after the fact. This demands awareness of the attacker's setup cues, understanding of the mechanical requirements for entry, and knowledge of which defensive actions deny those requirements.\n\nThe defense operates on a timeline of diminishing returns. At the earliest stage, when the attacker first grips your leg, simple retraction or hip movement can nullify the attempt entirely. As the attacker progresses through the step-over and threading phases, defensive options narrow and require more technical precision. If the saddle is fully locked, the defender faces a fundamentally different challenge that involves surviving submission threats rather than preventing the position. Understanding this timeline and reacting at the earliest possible moment is the defining skill of effective saddle entry defense.\n\nModern defensive methodology emphasizes proactive leg management from bottom positions. Rather than waiting to react to entry attempts, skilled defenders maintain awareness of their leg positioning relative to the top player throughout guard interactions. Keeping knees close to the body, avoiding extended legs when possible, and maintaining frames that prevent the step-over are all preventive measures that reduce the frequency of successful entries before they begin.",
     "key_principles": [
       "React early - defense effectiveness decreases dramatically at each stage of entry progression",

@@ -4,7 +4,7 @@
 
 ---
 title: "Von Flue Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Von Flue Choke counter in BJJ. Complete safety guide with setup and execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Von Flue Choke from Side Control answers a guillotine that is held too long. Drive your shoulder into the neck and walk your hips to the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Von Flue Choke counter in BJJ. Complete safety guide wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Von Flue Choke from Side Control",
-  "description": "Master the Von Flue Choke counter in BJJ. Complete safety guide with setup and execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Von Flue Choke from Side Control answers a guillotine that is held too long. Drive your shoulder into the neck and walk your hips to the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Von Flue Choke counter in BJJ. Complete safety guide wi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Von Flue Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Von Flue Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke/from-Side-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Von Flue Choke counter in BJJ. Complete safety guide wi
   "@type": "DefinedTerm",
   "name": "Von Flue Choke from Side Control",
   "description": "The Von Flue Choke is a no-gi counter-submission applied from side control against an opponent clinging to a guillotine grip, driving your shoulder into one carotid artery while their own trapped forearm compresses the other to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

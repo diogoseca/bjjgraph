@@ -4,7 +4,7 @@
 
 ---
 title: "Banana Split from Truck Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Banana Split from the truck in BJJ. Attacking perspective with the twister-hook setup, execution mechanics, and finishing details."
+description: "The Banana Split from Truck works by opposing forces: the twister hook anchors their near leg as you draw the other away until the groin stretch gets a tap."
 ---
 
 
@@ -71,7 +71,7 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
       "name": "What is the minimum time to take applying banana split pressure in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A minimum of 5-7 seconds with slow, progressive pressure application. The banana split targets muscle groups that can tear rapidly if pressure is applied too quickly. Unlike joint locks where you feel structural limits, compression submissions like the banana split create intense muscular pain that requires gradual application to allow safe tapping. Never spike or jerk the pressure."
+        "text": "A minimum of 5-7 seconds with slow, progressive pressure application. The banana split targets muscle groups that can tear rapidly if pressure is applied too quickly. Compression submissions like the banana split create intense muscular pain that requires gradual application to allow safe tapping. Never spike or jerk the pressure."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Banana Split from Truck Attacker",
-  "description": "How to execute the Banana Split from the truck in BJJ. Attacking perspective with the twister-hook setup, execution mechanics, and finishing details.",
+  "description": "The Banana Split from Truck works by opposing forces: the twister hook anchors their near leg as you draw the other away until the groin stretch gets a tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute the Banana Split from the truck in BJJ. Attacking p
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Banana Split from Truck",
-      "item": "https://bjjgraph.org/Submissions/Banana-Split-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Banana-Split/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Banana-Split-from-Truck/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Banana-Split/from-Truck/Attacker"
     }
   ]
 }

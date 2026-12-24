@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Gift Wrap Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Kimura from Gift Wrap. Step-by-step guide covering grip transitions, finishing mechanics, and counter responses for BJJ practitioners."
+description: "With the Kimura from Gift Wrap, you skip much of the grip fight. Slide your threading arm out of their armpit, lock a figure four and rotate the trapped arm."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to attack with the Kimura from Gift Wrap. Step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Gift Wrap Attacker",
-  "description": "Learn to attack with the Kimura from Gift Wrap. Step-by-step guide covering grip transitions, finishing mechanics, and counter responses for BJJ practitioners.",
+  "description": "With the Kimura from Gift Wrap, you skip much of the grip fight. Slide your threading arm out of their armpit, lock a figure four and rotate the trapped arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to attack with the Kimura from Gift Wrap. Step-by-step guide
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap/Attacker"
     }
   ]
 }

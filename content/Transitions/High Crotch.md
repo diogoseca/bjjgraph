@@ -4,7 +4,7 @@
 
 ---
 title: "High Crotch | BJJ Technique | BJJ Graph"
-description: "Master the High Crotch takedown in BJJ. Complete guide to penetration step mechanics, finishing variations, and defensive counters from standing."
+description: "High Crotch attacks one leg. Step in deep, drive your shoulder into the hip crease, wrap the leg with both arms and push them backward to finish on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the High Crotch takedown in BJJ. Complete guide to penetrat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Crotch",
-  "description": "Master the High Crotch takedown in BJJ. Complete guide to penetration step mechanics, finishing variations, and defensive counters from standing.",
+  "description": "High Crotch attacks one leg. Step in deep, drive your shoulder into the hip crease, wrap the leg with both arms and push them backward to finish on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the High Crotch takedown in BJJ. Complete guide to penetrat
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "High Crotch", "item": "https://bjjgraph.org/Transitions/High-Crotch" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the High Crotch takedown in BJJ. Complete guide to penetrat
   "@type": "DefinedTerm",
   "name": "High Crotch",
   "description": "The High Crotch is a wrestling-based single-leg takedown where the attacker drives a shoulder high into the opponent's hip crease while capturing the near leg, breaking their base backward to finish in a dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

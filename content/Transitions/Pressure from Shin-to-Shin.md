@@ -4,7 +4,7 @@
 
 ---
 title: "Pressure from Shin-to-Shin | BJJ Technique | BJJ Graph"
-description: "Master the pressure pass from Shin-to-Shin Guard. Step-by-step guide covering weight application, shin clearing, and advancing to Half Guard for BJJ top players."
+description: "Pressure from Shin-to-Shin loads weight onto their shin until its angle gives way. Grip first, drop your hips, then slide your knee across their thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the pressure pass from Shin-to-Shin Guard. Step-by-step gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pressure from Shin-to-Shin",
-  "description": "Master the pressure pass from Shin-to-Shin Guard. Step-by-step guide covering weight application, shin clearing, and advancing to Half Guard for BJJ top players.",
+  "description": "Pressure from Shin-to-Shin loads weight onto their shin until its angle gives way. Grip first, drop your hips, then slide your knee across their thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the pressure pass from Shin-to-Shin Guard. Step-by-step gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pressure from Shin-to-Shin", "item": "https://bjjgraph.org/Transitions/Pressure-from-Shin-to-Shin" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the pressure pass from Shin-to-Shin Guard. Step-by-step gui
   "@type": "DefinedTerm",
   "name": "Pressure from Shin-to-Shin",
   "description": "Pressure from Shin-to-Shin is a top guard-passing transition where the passer drives controlled downward weight through the trapped shin connection to collapse its perpendicular angle, clearing the leg to advance into Half Guard or Headquarters Position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

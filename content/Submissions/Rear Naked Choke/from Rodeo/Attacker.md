@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Rodeo Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Rear Naked Choke from Rodeo Ride. Step-by-step guide covering grip mechanics, control maintenance, and high-percentage finishing sequences from turtle top position."
+description: "The Rear Naked Choke from Rodeo keeps your lopsided ride while you finish. Press your hips in, slide the choking arm under the chin and lock behind the head."
 ---
 
 
@@ -93,7 +93,7 @@ description: "Learn to finish the Rear Naked Choke from Rodeo Ride. Step-by-step
       "name": "Why must near-arm control be established before initiating the choke entry from Rodeo Ride?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The near arm is the opponent's most effective defensive tool from turtle bottom. A free near arm allows the opponent to post on the mat creating frames that generate space, reach back to fight your choking hand with two-on-one grips, and create the structural foundation for standing escapes or rolls. Removing near-arm control before attacking the neck eliminates these defensive options simultaneously, leaving the opponent with far fewer tools to prevent the choke from being established. Statistically, choke completion rates from Rodeo Ride more than double when near-arm control is secured first."
+        "text": "The near arm is the opponent's most effective defensive tool from turtle bottom. A free near arm allows the opponent to post on the mat creating frames that generate space, reach back to fight your choking hand with two-on-one grips, and create the structural foundation for standing escapes or rolls. Taking control of the near arm before attacking the neck removes these defensive options at once, leaving the opponent with far fewer tools to prevent the choke from being established."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to finish the Rear Naked Choke from Rodeo Ride. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Rodeo Attacker",
-  "description": "Learn to finish the Rear Naked Choke from Rodeo Ride. Step-by-step guide covering grip mechanics, control maintenance, and high-percentage finishing sequences from turtle top position.",
+  "description": "The Rear Naked Choke from Rodeo keeps your lopsided ride while you finish. Press your hips in, slide the choking arm under the chin and lock behind the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the Rear Naked Choke from Rodeo Ride. Step-by-step
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Rodeo",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rodeo"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rodeo"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rodeo/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rodeo/Attacker"
     }
   ]
 }

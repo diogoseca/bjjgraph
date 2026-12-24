@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Ushiro Ashi-Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the toe hold from ushiro ashi-garami with proper grip mechanics, finishing sequences, and counter strategies for competition success."
+description: "The Toe Hold from Ushiro Ashi-Garami adjusts for a reversed leg. Pass your arm under the Achilles, pull your elbows in, twist the foot and extend your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the toe hold from ushiro ashi-garami with proper g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Ushiro Ashi-Garami Attacker",
-  "description": "Learn to attack the toe hold from ushiro ashi-garami with proper grip mechanics, finishing sequences, and counter strategies for competition success.",
+  "description": "The Toe Hold from Ushiro Ashi-Garami adjusts for a reversed leg. Pass your arm under the Achilles, pull your elbows in, twist the foot and extend your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the toe hold from ushiro ashi-garami with proper g
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Ushiro Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Ushiro-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Ushiro-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Ushiro-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Ushiro-Ashi-Garami/Attacker"
     }
   ]
 }

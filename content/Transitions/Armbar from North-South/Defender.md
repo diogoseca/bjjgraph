@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from North-South Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Armbar from North-South in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Armbar from North-South, clasp your hands before they spin. If caught, bend the arm, or bridge into them and slip your near knee between."
 ---
 
 
@@ -32,7 +32,7 @@ description: "How to defend against Armbar from North-South in BJJ. Recognition 
     },
     {
       "@type": "HowToStep",
-      "name": "Bend the attacked arm forcefully, rotate thumb toward the ceiling, and use your free hand to grip the attacker's leg across your face and push it away",
+      "name": "Bend the attacked arm forcefully and use your free hand to grip the attacker's leg across your face and push it away",
       "text": "When the attacker has completed their rotation and you are in the armbar position but the arm is not yet fully extended—this is your last-resort defense If successful: Creating space between the attacker's legs and controlling their leg allows you to turn into the attacker and recover to a scramble or return to North-South bottom",
       "position": 3
     },
@@ -75,7 +75,7 @@ description: "How to defend against Armbar from North-South in BJJ. Recognition 
       "name": "Your arm is isolated from north-south and they are mid-rotation — immediate defensive priority?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately bend the attacked arm as hard as possible and rotate your thumb toward the ceiling to strengthen the elbow joint structure. Simultaneously bridge your hips toward the attacker to disrupt their rotation and try to insert your near-side knee between your bodies. The bent arm buys time and the knee insertion can convert the situation to half guard."
+        "text": "Immediately bend the attacked arm as hard as possible. Simultaneously bridge your hips toward the attacker to disrupt their rotation and try to insert your near-side knee between your bodies. The bent arm buys time and the knee insertion can convert the situation to half guard."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "How to defend against Armbar from North-South in BJJ. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from North-South Defender",
-  "description": "How to defend against Armbar from North-South in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Armbar from North-South, clasp your hands before they spin. If caught, bend the arm, or bridge into them and slip your near knee between.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against Armbar from North-South in BJJ. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -268,7 +268,7 @@ The most dangerous moment for the defender is during the attacker's hip rotation
 - **If successful**: Your knee insertion establishes half guard, converting the submission threat into a guard retention scenario where you have established offensive options
 - **Risk**: Mistiming the bridge allows the attacker to complete the rotation with your knee trapped awkwardly, potentially worsening your position
 
-### 3. Bend the attacked arm forcefully, rotate thumb toward the ceiling, and use your free hand to grip the attacker's leg across your face and push it away
+### 3. Bend the attacked arm forcefully and use your free hand to grip the attacker's leg across your face and push it away
 
 - **When to use**: When the attacker has completed their rotation and you are in the armbar position but the arm is not yet fully extended—this is your last-resort defense
 - **Targets**: [[Positions/North-South]]
@@ -328,7 +328,7 @@ Insert your knee between your bodies during the attacker's rotation phase by tim
 ### 4. Panicking and using explosive muscular effort to rip the arm free without technical setup
 
 - **Consequence**: Rapid energy depletion without meaningful progress, and the explosive pull often straightens the arm into the exact finishing angle the attacker wants
-- **Correction**: Stay calm, bend the arm first, establish thumb-up position, control the leg, then execute a technical escape sequence rather than raw power extraction
+- **Correction**: Stay calm, bend the arm first, control the leg, then execute a technical escape sequence rather than raw power extraction
 
 ### 5. Waiting too long to react to the initial arm isolation before the rotation begins
 
@@ -349,7 +349,7 @@ Insert your knee between your bodies during the attacker's rotation phase by tim
 Partner slowly demonstrates the arm isolation and rotation from North-South while you practice recognizing the grip changes and weight shifts. Focus on keeping elbows tight, clasping hands defensively, and identifying the moment the attacker commits to the armbar. No resistance from the attacker during grip fighting.
 
 **Week 3-4** - Escape mechanics
-Partner establishes the armbar position at varying depths of control. Practice each escape individually: arm bending with thumb-up rotation, leg control and push-off, hitchhiker escape, and bridge-to-knee-insertion. Partner provides 50% resistance and resets when escape succeeds.
+Partner establishes the armbar position at varying depths of control. Practice each escape individually: arm bending, leg control and push-off, hitchhiker escape, and bridge-to-knee-insertion. Partner provides 50% resistance and resets when escape succeeds.
 
 **Week 5-6** - Timing and live defense
 Partner attacks the armbar from North-South at full speed with moderate resistance. Defender must choose the appropriate defense based on the depth of the attack: prevention if early, knee insertion if mid-rotation, arm defense and escape if locked in. Build decision-making under pressure.

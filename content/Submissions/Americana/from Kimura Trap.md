@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Kimura Trap | BJJ Submission | BJJ Graph"
-description: "Master the Americana from Kimura Trap in BJJ. Convert your Kimura grip into a high-percentage shoulder lock when opponents pull their arm down to defend."
+description: "The Americana from Kimura Trap answers an elbow pulled tight against a Kimura. Keep the same figure four, turn the wrist down and pin the elbow to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana from Kimura Trap in BJJ. Convert your Kimura 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Kimura Trap",
-  "description": "Master the Americana from Kimura Trap in BJJ. Convert your Kimura grip into a high-percentage shoulder lock when opponents pull their arm down to defend.",
+  "description": "The Americana from Kimura Trap answers an elbow pulled tight against a Kimura. Keep the same figure four, turn the wrist down and pin the elbow to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Americana from Kimura Trap in BJJ. Convert your Kimura 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Kimura Trap", "item": "https://bjjgraph.org/Submissions/Americana-from-Kimura-Trap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Kimura Trap", "item": "https://bjjgraph.org/Submissions/Americana/from-Kimura-Trap" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Americana from Kimura Trap in BJJ. Convert your Kimura 
   "@type": "DefinedTerm",
   "name": "Americana from Kimura Trap",
   "description": "The Americana from Kimura Trap is a shoulder lock that redirects an already-established figure-four grip into external rotation when the opponent defends the Kimura by pulling their elbow down, finishing the same shoulder from the opposite angle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

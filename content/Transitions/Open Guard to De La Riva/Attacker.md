@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to De La Riva Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn the Open Guard to De La Riva transition as the bottom player. Hook threading mechanics, grip sequencing, and timing for establishing DLR control from open guard."
+description: "Open Guard to De La Riva begins with a grip on the lead ankle or pants. Hip escape, wrap your outside leg around that leg and pull your knee to chest."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn the Open Guard to De La Riva transition as the bottom player
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to De La Riva Attacker",
-  "description": "Learn the Open Guard to De La Riva transition as the bottom player. Hook threading mechanics, grip sequencing, and timing for establishing DLR control from open guard.",
+  "description": "Open Guard to De La Riva begins with a grip on the lead ankle or pants. Hip escape, wrap your outside leg around that leg and pull your knee to chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn the Open Guard to De La Riva transition as the bottom player
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

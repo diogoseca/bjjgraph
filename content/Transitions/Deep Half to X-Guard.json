@@ -1,7 +1,7 @@
 {
   "name": "Deep Half to X-Guard",
   "summary": "Deep Half to X-Guard is a bottom-game guard transition where the player threads X-Guard hooks as the top opponent extracts their leg from deep half, converting a stalling sweep exchange into a high-percentage elevation-sweep platform.",
-  "description": "Master the Deep Half to X-Guard transition in BJJ. Complete guide covering entry mechanics, hook placement, and timing from attacker and defender perspectives.",
+  "description": "Deep Half to X-Guard begins when the top player starts pulling their leg out. You rotate, slide hooks around it and across their hip, and lift.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Deep Half to X-Guard Attacker",
-    "description": "Learn to execute the Deep Half to X-Guard transition with precise timing, hook mechanics, and grip transitions. Complete attacker guide with step-by-step execution and training drills.",
+    "description": "Deep Half to X-Guard answers a top player pulling their leg out. Rotate your hips, hook deep behind the near leg and set your outside leg across the far hip.",
     "overview": "Executing the Deep Half to X-Guard transition requires precise timing and hip coordination to reconfigure your leg hooks as the opponent's leg becomes available. The key is reading the top player's weight shifts — when they begin pulling their trapped leg backward or adjusting their base to defeat deep half sweeps, this creates the window for X-Guard entry. Your inside leg must thread deep behind their knee before they can fully extract, while your outside leg crosses their hip to complete the X-configuration. Success depends on maintaining continuous control throughout the transition, never allowing a moment where the opponent is free to disengage entirely. The transition should feel like a smooth rotation from underneath positioning to perpendicular X-Guard rather than a scramble for new grips.",
     "key_principles": [
       "Time the transition to the opponent's weight shift — initiate when they pull backward or adjust base, never when they drive forward",

@@ -4,7 +4,7 @@
 
 ---
 title: "Modified Mount | BJJ Position Guide | BJJ Graph"
-description: "Master Modified Mount in BJJ. Strategic position trading some control for enhanced stability and submission setups with one leg posted for base."
+description: "Modified Mount posts one leg out wide and keeps the other knee across the torso. The wider base resists bridges, and the armbar swing is already close."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Modified Mount in BJJ. Strategic position trading some cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Modified Mount",
-  "description": "Master Modified Mount in BJJ. Strategic position trading some control for enhanced stability and submission setups with one leg posted for base.",
+  "description": "Modified Mount posts one leg out wide and keeps the other knee across the torso. The wider base resists bridges, and the armbar swing is already close.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Modified Mount in BJJ. Strategic position trading some cont
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Modified Mount", "item": "https://bjjgraph.org/Positions/Modified-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Modified Mount", "item": "https://bjjgraph.org/Positions/Mount/Modified-Mount" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Modified Mount in BJJ. Strategic position trading some cont
   "@type": "DefinedTerm",
   "name": "Modified Mount",
   "description": "Modified Mount is an asymmetric top-mount variation in which one leg posts wide for base while the opposite knee stays across the torso, trading some pinning control for bridge-resistant stability and direct armbar and triangle entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

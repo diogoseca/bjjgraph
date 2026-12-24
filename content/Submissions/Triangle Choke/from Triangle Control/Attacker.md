@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Triangle Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete guide to finishing the triangle choke from triangle control. Step-by-step angle adjustments, hip mechanics, and squeeze optimization for consistent taps."
+description: "The Triangle Choke from Triangle Control is finished from the bottom. Set your ankle behind your knee, hold their head with both hands and bridge your hips up."
 ---
 
 
@@ -21,7 +21,7 @@ description: "Complete guide to finishing the triangle choke from triangle contr
     {
       "@type": "HowToStep",
       "name": "Verify and tighten the lock",
-      "text": "Confirm that your ankles are crossed high behind the opponent's neck with your choking leg's hamstring pressing firmly against one side of their neck. Squeeze your knees together to eliminate any slack in the triangle configuration. If the lock is loose, re-hook your ankle deeper behind the knee before proceeding.",
+      "text": "Confirm that your shin lies high across the back of the opponent's neck and its ankle is tucked behind your other knee, with your choking leg's hamstring pressing firmly against one side of their neck. Squeeze your knees together to eliminate any slack in the triangle configuration. If the lock is loose, re-hook your ankle deeper behind the knee before proceeding.",
       "position": 1
     },
     {
@@ -130,7 +130,7 @@ description: "Complete guide to finishing the triangle choke from triangle contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Triangle Control Attacker",
-  "description": "Complete guide to finishing the triangle choke from triangle control. Step-by-step angle adjustments, hip mechanics, and squeeze optimization for consistent taps.",
+  "description": "The Triangle Choke from Triangle Control is finished from the bottom. Set your ankle behind your knee, hold their head with both hands and bridge your hips up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Complete guide to finishing the triangle choke from triangle contr
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Triangle-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Triangle-Control/Attacker"
     }
   ]
 }
@@ -255,7 +255,7 @@ Finishing the triangle choke from triangle control requires mastering three simu
 
 <p class="section-subtitle">What do you need before attempting Triangle Choke from Triangle Control?</p>
 
-- Triangle lock secured with ankles crossed behind opponent's neck and knees squeezing together around head and one shoulder
+- Triangle lock secured: one shin across the back of opponent's neck, its ankle behind your other knee, and knees squeezing together around head and one shoulder
 - Opponent's posture broken with head pulled forward and down toward your chest, eliminating their ability to create vertical space
 - One of opponent's arms trapped inside the triangle configuration alongside their neck while the other arm remains outside
 - Body angled at least partially off centerline with ability to pivot further—starting from parallel position requires angle adjustment before finishing
@@ -272,7 +272,7 @@ Finishing the triangle choke from triangle control requires mastering three simu
 
 <p class="section-subtitle">How do you execute Triangle Choke from Triangle Control step by step?</p>
 
-1. **Verify and tighten the lock**: Confirm that your ankles are crossed high behind the opponent's neck with your choking leg's hamstring pressing firmly against one side of their neck. Squeeze your knees together to eliminate any slack in the triangle configuration. If the lock is loose, re-hook your ankle deeper behind the knee before proceeding. (Timing: 1-2 seconds)
+1. **Verify and tighten the lock**: Confirm that your shin lies high across the back of the opponent's neck and its ankle is tucked behind your other knee, with your choking leg's hamstring pressing firmly against one side of their neck. Squeeze your knees together to eliminate any slack in the triangle configuration. If the lock is loose, re-hook your ankle deeper behind the knee before proceeding. (Timing: 1-2 seconds)
 2. **Cut the angle**: Walk on your shoulder blades to pivot your body 30-45 degrees off the opponent's centerline. Your choking leg's knee should point directly toward the trapped shoulder. This angular adjustment is the single most important finishing detail—without it, the choke compresses the trachea rather than the carotid arteries. (Timing: 2-3 seconds)
 3. **Pull the trapped arm across**: Grip the opponent's trapped wrist or sleeve and pull their arm diagonally across their own neck toward your opposite hip. Their forearm now acts as a wedge that amplifies carotid compression from the inside. If they resist, use a two-on-one grip to overpower their wrist control. (Timing: 1-2 seconds)
 4. **Secure head control**: Place both hands behind the opponent's head, cupping the crown or gripping the back of the neck. Pull their head down and forward into your chest. This eliminates the space they need to posture and forces their neck deeper into the compression zone between your thigh and shin. (Timing: 1-2 seconds)
@@ -341,10 +341,10 @@ Finishing the triangle choke from triangle control requires mastering three simu
 - **Consequence**: Loses the wedge effect where the opponent's forearm amplifies carotid compression from the inside, requiring significantly more leg force to achieve the same choking pressure
 - **Correction**: Grip the trapped wrist or sleeve and actively pull it diagonally across the opponent's neck toward your opposite hip before applying the final squeeze
 
-### 6. Crossing ankles too low on the opponent's back rather than high behind the neck
+### 6. Locking the legs too low on the opponent's back rather than high behind the neck
 
 - **Consequence**: Creates a body squeeze rather than a neck choke, which is uncomfortable but not submission-threatening and allows the opponent to work their escape at leisure
-- **Correction**: Lock the triangle as high as possible with ankles crossing directly behind the base of the opponent's skull, pulling their head down to seat the lock in the correct position
+- **Correction**: Lock the triangle as high as possible with the shin directly behind the base of the opponent's skull, pulling their head down to seat the lock in the correct position
 
 
 

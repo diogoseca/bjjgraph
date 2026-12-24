@@ -4,7 +4,7 @@
 
 ---
 title: "Double Leg Finish | BJJ Technique | BJJ Graph"
-description: "Master the Double Leg Finish in BJJ. Complete guide from penetration step to dominant top position with finish variations and defensive counters."
+description: "The Double Leg Finish completes the takedown once you hold both legs: drive through your hips, angle them over, control the fall and land on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Leg Finish in BJJ. Complete guide from penetrati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Leg Finish",
-  "description": "Master the Double Leg Finish in BJJ. Complete guide from penetration step to dominant top position with finish variations and defensive counters.",
+  "description": "The Double Leg Finish completes the takedown once you hold both legs: drive through your hips, angle them over, control the fall and land on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Double Leg Finish in BJJ. Complete guide from penetrati
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Leg Finish", "item": "https://bjjgraph.org/Transitions/Double-Leg-Finish" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Double Leg Finish in BJJ. Complete guide from penetrati
   "@type": "DefinedTerm",
   "name": "Double Leg Finish",
   "description": "The Double Leg Finish is the completion phase of the double-leg takedown: after the penetration step secures both legs, you lift, drive, and steer the opponent to the mat to land in side control or another dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

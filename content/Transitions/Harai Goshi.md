@@ -4,7 +4,7 @@
 
 ---
 title: "Harai Goshi | BJJ Technique | BJJ Graph"
-description: "Learn Harai Goshi in BJJ. Step-by-step judo throw execution from standing position to dominant ground control. Success rates and defensive strategies."
+description: "Harai Goshi loads your partner onto your hip and sweeps away their weight bearing leg. Break their balance first, then follow them down to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Harai Goshi in BJJ. Step-by-step judo throw execution from s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harai Goshi",
-  "description": "Learn Harai Goshi in BJJ. Step-by-step judo throw execution from standing position to dominant ground control. Success rates and defensive strategies.",
+  "description": "Harai Goshi loads your partner onto your hip and sweeps away their weight bearing leg. Break their balance first, then follow them down to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Harai Goshi in BJJ. Step-by-step judo throw execution from s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Harai Goshi", "item": "https://bjjgraph.org/Transitions/Harai-Goshi" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Harai Goshi in BJJ. Step-by-step judo throw execution from s
   "@type": "DefinedTerm",
   "name": "Harai Goshi",
   "description": "Harai Goshi, the sweeping hip throw, is a standing judo throw where you load the opponent onto your hip and reap their weight-bearing leg with a sweeping action, rotating them over your hip to follow into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

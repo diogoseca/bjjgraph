@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke from Rear Triangle | BJJ Submission | BJJ Graph"
-description: "Master the rear triangle choke finish from rear triangle position. Learn squeeze mechanics, hip angle adjustments, and systematic finishing sequences for competition BJJ."
+description: "The Rear Triangle Choke from Rear Triangle squeezes the neck between your shin and their own trapped shoulder. Hold the free arm and turn to the trapped one."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the rear triangle choke finish from rear triangle position.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke from Rear Triangle",
-  "description": "Master the rear triangle choke finish from rear triangle position. Learn squeeze mechanics, hip angle adjustments, and systematic finishing sequences for competition BJJ.",
+  "description": "The Rear Triangle Choke from Rear Triangle squeezes the neck between your shin and their own trapped shoulder. Hold the free arm and turn to the trapped one.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the rear triangle choke finish from rear triangle position.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Rear-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Rear-Triangle" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the rear triangle choke finish from rear triangle position.
   "@type": "DefinedTerm",
   "name": "Rear Triangle Choke from Rear Triangle",
   "description": "The Rear Triangle Choke from Rear Triangle is a bilateral blood choke from back control: the attacker's figure-four legs compress both carotids—shin blade on one side, the opponent's own trapped shoulder on the other—forcing a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the side control to Kesa Gatame transition in BJJ. Step-by-step guide covering hip rotation, head control, arm trapping, and scarf hold establishment."
+description: "Side Control to Kesa Gatame wraps their head and traps the near arm, then turns your hips toward their head until you sit in the judo scarf hold."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the side control to Kesa Gatame transition in BJJ. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Kesa Gatame",
-  "description": "Master the side control to Kesa Gatame transition in BJJ. Step-by-step guide covering hip rotation, head control, arm trapping, and scarf hold establishment.",
+  "description": "Side Control to Kesa Gatame wraps their head and traps the near arm, then turns your hips toward their head until you sit in the judo scarf hold.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the side control to Kesa Gatame transition in BJJ. Step-by-
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Side-Control-to-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the side control to Kesa Gatame transition in BJJ. Step-by-
   "@type": "DefinedTerm",
   "name": "Side Control to Kesa Gatame",
   "description": "Side Control to Kesa Gatame is a top-game positional transition where the player rotates roughly 90 degrees from chest-to-chest side control into the judo scarf hold, wrapping the head and trapping the near arm for crushing upper-body control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

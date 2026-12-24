@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Single Leg X Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Backstep from Single Leg X-Guard. Master recognition cues, hook retention, counter-attacks, and guard recovery techniques."
+description: "Facing the Backstep from Single Leg X, keep your foot on their hip as they turn. Rehook the far side, enter ashi garami or frame when they come down."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending the Backstep from Single Leg X-Guard. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Single Leg X Defender",
-  "description": "Complete guide to defending the Backstep from Single Leg X-Guard. Master recognition cues, hook retention, counter-attacks, and guard recovery techniques.",
+  "description": "Facing the Backstep from Single Leg X, keep your foot on their hip as they turn. Rehook the far side, enter ashi garami or frame when they come down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to defending the Backstep from Single Leg X-Guard. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,7 +155,7 @@ description: "Execute the Roll from Rodeo Ride escape in BJJ. Step-by-step rolli
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

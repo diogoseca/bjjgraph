@@ -122,13 +122,13 @@ description: "Carni bottom perspective: Use the guard and shoulder connection to
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Carni Bottom",
-      "item": "https://bjjgraph.org/Positions/Carni-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Carni/Bottom"
     }
   ]
 }

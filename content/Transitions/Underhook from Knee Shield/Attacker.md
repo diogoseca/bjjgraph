@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook from Knee Shield Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of the Underhook from Knee Shield. Learn precise timing, grip sequences, and the fluid knee shield removal to underhook motion that unlocks the Dogfight position."
+description: "Underhook from Knee Shield times your swim to their weight coming in. Reach for the far shoulder blade, rise to your knees and post your outside leg."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacking mechanics of the Underhook from Knee Shield. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook from Knee Shield Attacker",
-  "description": "Master the attacking mechanics of the Underhook from Knee Shield. Learn precise timing, grip sequences, and the fluid knee shield removal to underhook motion that unlocks the Dogfight position.",
+  "description": "Underhook from Knee Shield times your swim to their weight coming in. Reach for the far shoulder blade, rise to your knees and post your outside leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacking mechanics of the Underhook from Knee Shield. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

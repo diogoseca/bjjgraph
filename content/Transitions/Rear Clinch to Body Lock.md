@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Clinch to Body Lock | BJJ Technique | BJJ Graph"
-description: "Master the Rear Clinch to Body Lock transition in BJJ. Convert seatbelt control to locked body grip for dominant standing control and takedown setups."
+description: "Rear Clinch to Body Lock swaps a seatbelt or collar tie for both arms around the waist. You change one arm at a time and keep your chest on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Clinch to Body Lock transition in BJJ. Convert sea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Clinch to Body Lock",
-  "description": "Master the Rear Clinch to Body Lock transition in BJJ. Convert seatbelt control to locked body grip for dominant standing control and takedown setups.",
+  "description": "Rear Clinch to Body Lock swaps a seatbelt or collar tie for both arms around the waist. You change one arm at a time and keep your chest on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Rear Clinch to Body Lock transition in BJJ. Convert sea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rear Clinch to Body Lock", "item": "https://bjjgraph.org/Transitions/Rear-Clinch-to-Body-Lock" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Rear Clinch to Body Lock transition in BJJ. Convert sea
   "@type": "DefinedTerm",
   "name": "Rear Clinch to Body Lock",
   "description": "Rear Clinch to Body Lock is a standing grip conversion in which the controlling grappler trades seatbelt or collar-tie control behind a standing opponent for both arms clasped around the waist, unlocking mat returns, lifts, and takedown finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

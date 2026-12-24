@@ -123,7 +123,7 @@ description: "Guard Recovery from Zombie (defender): Keep a useful forearm betwe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

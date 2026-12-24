@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Meathook | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Meathook in BJJ. Convert Rubber Guard arm isolation into a high-percentage reversal to mount using systematic hip mechanics."
+description: "The Sweep from Meathook drives them over the arm your shin has hooked. Shrimp toward that side, lift your hips, extend your legs and finish in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Meathook in BJJ. Convert Rubber Guard arm is
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Meathook",
-  "description": "Master the Sweep from Meathook in BJJ. Convert Rubber Guard arm isolation into a high-percentage reversal to mount using systematic hip mechanics.",
+  "description": "The Sweep from Meathook drives them over the arm your shin has hooked. Shrimp toward that side, lift your hips, extend your legs and finish in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Meathook in BJJ. Convert Rubber Guard arm is
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Meathook", "item": "https://bjjgraph.org/Transitions/Sweep-from-Meathook" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Sweep from Meathook in BJJ. Convert Rubber Guard arm is
   "@type": "DefinedTerm",
   "name": "Sweep from Meathook",
   "description": "The Sweep from Meathook is a 10th Planet Rubber Guard reversal where the bottom player drives the opponent over their shin-hooked, unposting arm to topple them and finish in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

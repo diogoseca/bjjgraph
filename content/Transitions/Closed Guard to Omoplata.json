@@ -1,7 +1,7 @@
 {
   "name": "Closed Guard to Omoplata",
   "summary": "Closed Guard to Omoplata is a shoulder-lock entry from bottom closed guard where you isolate the opponent's arm, angle your hips, and thread a leg over their shoulder to reach omoplata control—threatening submission, sweep, and back take at once.",
-  "description": "Learn Closed Guard to Omoplata in BJJ. Step-by-step shoulder lock entry from closed guard with sweep and back take options. 52% success rate.",
+  "description": "Closed Guard to Omoplata isolates an arm, moves the hips out to an angle and puts a leg over the shoulder. Sit up and you hold Omoplata Control.",
   "tags": [
     "bjj",
     "transition",
@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Closed Guard to Omoplata Attacker",
-    "description": "How to execute Closed Guard to Omoplata in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Closed Guard to Omoplata starts on your back: control their arm, hip escape to an angle, swing a leg over that shoulder and turn toward their head.",
     "overview": "The transition to omoplata is a fundamental shoulder lock entry that exploits the opponent's defensive posture and arm positioning from guard. This technique combines elements of sweeping mechanics with submission attacks, creating a powerful dual threat that forces opponents into defensive dilemmas. The omoplata transition is particularly effective when opponents defend against triangle or armbar attempts, as their arm positioning naturally sets up the shoulder lock entry. The beauty of this transition lies in its versatility - it can be executed from closed guard, spider guard, rubber guard, and various open guard configurations, making it an essential component of any guard player's arsenal. The technique relies on controlling the opponent's arm at the shoulder and using leg positioning to create rotational pressure on the shoulder joint while simultaneously off-balancing them for potential sweeps.",
     "key_principles": [
       "Control opponent's arm at the shoulder before initiating rotation",
@@ -448,7 +448,7 @@
   },
   "defender": {
     "name": "Closed Guard to Omoplata Defender",
-    "description": "How to defend against Closed Guard to Omoplata in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against Closed Guard to Omoplata, pull the targeted elbow back to your hip and posture. Deeper in, you can stack them or roll over the trapped shoulder.",
     "overview": "Defending the omoplata transition from closed guard requires early recognition and decisive action before the attacker secures leg position over your shoulder. The omoplata is a progressive attack - the deeper the attacker gets into the sequence, the fewer defensive options remain available. Your primary defensive strategy centers on posture maintenance and arm withdrawal during the initial setup phase, transitioning to stack-based defenses and forward rolling escapes once the leg has been threaded. Understanding the attacker's sequential requirements (arm isolation, angle creation, leg threading, base breaking) reveals specific windows where intervention is most effective. At purple belt and above, defending the omoplata becomes less about preventing the initial entry and more about managing the position once established, denying the finish while working to extract your arm or recover to a neutral guard position. The defender who recognizes the setup early and addresses it at the arm control phase will almost always succeed, while the defender who allows the full leg threading must rely on more energy-intensive escape methods with lower success rates.",
     "key_principles": [
       "Maintain strong posture with elbows tight to deny the angle and arm isolation needed for omoplata entry",

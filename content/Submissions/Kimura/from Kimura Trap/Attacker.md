@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kimura Trap Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Kimura from Kimura Trap as the attacker. Step-by-step guide to grip mechanics, finishing angles, and progressive shoulder lock application in BJJ."
+description: "With the Kimura Trap grip underneath, your legs anchor the Kimura. Set the grip near the elbow, break their clasp and turn your torso as you come up."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the Kimura from Kimura Trap as the attacker. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kimura Trap Attacker",
-  "description": "Learn to finish the Kimura from Kimura Trap as the attacker. Step-by-step guide to grip mechanics, finishing angles, and progressive shoulder lock application in BJJ.",
+  "description": "With the Kimura Trap grip underneath, your legs anchor the Kimura. Set the grip near the elbow, break their clasp and turn your torso as you come up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the Kimura from Kimura Trap as the attacker. Step-
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Kimura Trap",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kimura-Trap"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kimura-Trap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kimura-Trap/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kimura-Trap/Attacker"
     }
   ]
 }

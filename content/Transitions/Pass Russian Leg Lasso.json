@@ -1,6 +1,6 @@
 {
   "name": "Pass Russian Leg Lasso",
-  "description": "Master the Russian Leg Lasso guard pass in BJJ. Systematic approach to dismantling grips, neutralizing the lasso, and completing the pass to side control.",
+  "description": "Pass Russian Leg Lasso works through the grips in order. You hold their free leg, break the collar grip, then the sleeve, step wide and push off the lasso.",
   "summary": "Pass Russian Leg Lasso is a systematic gi guard pass that dismantles the Russian leg lasso's collar and sleeve grips in sequence before clearing the trapped-arm lasso and driving forward to side control.",
   "tags": [
     "guard passing",
@@ -119,7 +119,7 @@
   ],
   "attacker": {
     "name": "Pass Russian Leg Lasso Attacker",
-    "description": "Complete guide to passing the Russian Leg Lasso guard in BJJ. Systematic grip-breaking sequence, angle creation, and pass completion techniques for achieving side control.",
+    "description": "Pass Russian Leg Lasso starts from a wide stance, holding their free leg. Break the collar grip, turn your wrist out of the sleeve grip and push the lasso off.",
     "overview": "Passing the Russian Leg Lasso from the attacker's perspective requires a disciplined, sequential approach to dismantling one of the most complex guard configurations in modern gi jiu-jitsu. The passer must resist the temptation to force through the guard or yank the trapped arm free, instead committing to a methodical grip-breaking progression that removes the guard's supporting structures before addressing the lasso itself. The attacker's primary strategic advantage is that they can choose when and how to engage each control point, dictating the pace of the exchange. Success depends on maintaining upright posture and a wide base throughout the grip-fighting phase, then transitioning immediately to forward pressure once the lasso is neutralized, leaving no gap for the guard player to re-establish controls.",
     "key_principles": [
       "Maintain upright posture with hips back throughout the grip-breaking phase to minimize the lasso's rotational force generation",
@@ -393,7 +393,7 @@
   },
   "defender": {
     "name": "Pass Russian Leg Lasso Defender",
-    "description": "Complete guide to defending against the Russian Leg Lasso guard pass in BJJ. Guard retention techniques, sweep timing, grip management, and transition strategies to maintain bottom control.",
+    "description": "Defending Pass Russian Leg Lasso, take the collar grip back whenever they break it. Sweep while both their hands are busy, or insert a knee for Half Guard.",
     "overview": "Defending against the Russian Leg Lasso guard pass requires the bottom player to maintain the integrity of their guard controls while actively threatening sweeps and submissions that punish the passer's attempts to dismantle the position. The defender's primary advantage is that the Russian Leg Lasso creates multiple interdependent control points, meaning the passer must break several grips in correct sequence before the pass becomes viable. The defender exploits this by immediately re-establishing broken grips, initiating sweeps during the passer's grip-fighting sequences when their base is most compromised, and transitioning to alternative guard positions when the Russian Leg Lasso becomes untenable. Success depends on recognizing the passer's dismantling progression and timing offensive responses to exploit the moments when the passer's hands are occupied with grip breaks rather than maintaining their base.",
     "key_principles": [
       "Maintain the collar grip as the highest priority control point, re-establishing it immediately if broken before the passer can progress",

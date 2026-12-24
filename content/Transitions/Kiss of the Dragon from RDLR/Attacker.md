@@ -4,7 +4,7 @@
 
 ---
 title: "Kiss of the Dragon from RDLR Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute Kiss of the Dragon from Reverse De La Riva Guard. Step-by-step inversion mechanics, grip sequences, and back take completion for this advanced guard technique."
+description: "Kiss of the Dragon from RDLR angles your hips under them before you invert. Commit fully and end with hooks inside their thighs and a seatbelt grip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute Kiss of the Dragon from Reverse De La Riva Guard.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kiss of the Dragon from RDLR Attacker",
-  "description": "Learn to execute Kiss of the Dragon from Reverse De La Riva Guard. Step-by-step inversion mechanics, grip sequences, and back take completion for this advanced guard technique.",
+  "description": "Kiss of the Dragon from RDLR angles your hips under them before you invert. Commit fully and end with hooks inside their thighs and a seatbelt grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute Kiss of the Dragon from Reverse De La Riva Guard.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

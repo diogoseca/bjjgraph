@@ -1,7 +1,7 @@
 {
   "name": "Distance Creation to Reset",
   "summary": "Distance Creation to Reset is a gi guard-passing transition where the top player clears a complex lapel wrap and steps back to neutral standing, resetting the exchange rather than expending energy fighting through entangled lapel control.",
-  "description": "Master Distance Creation to Reset from Lapel Guard. Clear complex lapel configurations and reset to standing. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Distance Creation to Reset is for a Lapel Guard too tangled to solve. Free the main wrap, step back hard and start again standing over an Open Guard.",
   "tags": [
     "bjj",
     "transition",
@@ -87,7 +87,7 @@
   ],
   "attacker": {
     "name": "Distance Creation to Reset Attacker",
-    "description": "How to execute Distance Creation to Reset in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Distance Creation to Reset gets you out of a tangled Lapel Guard. Control their gripping hand, unwind the main wrap, then step back to standing and start over.",
     "overview": "Distance Creation to Reset represents a tactical retreat strategy when facing complex lapel guard configurations that resist direct passing solutions. Rather than expending significant energy fighting through entangled lapel wraps, this technique prioritizes disengaging cleanly to reset the exchange from a neutral standing position.\n\nThe strategic value of this transition lies in recognizing when continued engagement yields diminishing returns. Against sophisticated lapel players who have established ringworm configurations or multiple lapel wraps, the energy cost of direct clearing often exceeds the benefit. Creating distance allows you to reset without conceding points while preserving grip endurance for subsequent passing attempts.\n\nThis approach requires precise timing and grip sequencing. Premature disengagement exposes you to sweeps and back takes, while delayed attempts face increasingly complex lapel entanglements. The key is identifying the optimal window—when you've neutralized immediate threats but before the bottom player deepens their configuration. Executed properly, distance creation transforms a losing positional battle into a neutral restart where your passing skills can be applied fresh.",
     "key_principles": [
       "Recognize when lapel configuration complexity exceeds efficient clearing solutions",
@@ -358,7 +358,7 @@
   },
   "defender": {
     "name": "Distance Creation to Reset Defender",
-    "description": "How to defend against Distance Creation to Reset in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "As the Lapel Guard player facing Distance Creation to Reset, pull the wrap tighter, hold on with your gripping hand and chase the back as they step away.",
     "overview": "As the lapel guard bottom player, your opponent's distance creation attempt represents a critical moment where your established control structure is being dismantled. The top player has recognized that your lapel configuration is too complex to pass directly and is choosing to disengage rather than fight through your system. Your goal as the defender is to prevent the clean reset by either maintaining your lapel configuration, transitioning to an alternative guard that capitalizes on their backward movement, or exploiting the windows of vulnerability that occur during their clearing and backstep sequence.\n\nThe defender holds significant tactical advantage during distance creation attempts because the top player must execute a multi-step sequence—grip control, lapel clearing, backstep, and re-engagement—each step creating a brief window where their base is compromised or their attention is divided. By recognizing the early indicators of a reset attempt, you can preemptively tighten your configuration, initiate sweeps timed to their weight shifts, or aggressively pursue back takes when they begin moving backward. The key principle is that their backward movement creates forward opportunities for you.",
     "key_principles": [
       "Recognize reset attempts early through grip changes and posture shifts to respond before clearing begins",

@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Entry | BJJ Technique | BJJ Graph"
-description: "Master Mounted Crucifix Entry from S Mount in BJJ. Step-by-step arm isolation to trap opponent's limbs and establish dominant crucifix control position."
+description: "The Mounted Crucifix Entry starts in S Mount. When their far arm crosses over, you shift forward, thread your leg over it and clamp your knees on both arms."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mounted Crucifix Entry from S Mount in BJJ. Step-by-step ar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Entry",
-  "description": "Master Mounted Crucifix Entry from S Mount in BJJ. Step-by-step arm isolation to trap opponent\u0027s limbs and establish dominant crucifix control position.",
+  "description": "The Mounted Crucifix Entry starts in S Mount. When their far arm crosses over, you shift forward, thread your leg over it and clamp your knees on both arms.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Mounted Crucifix Entry from S Mount in BJJ. Step-by-step ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mounted Crucifix Entry", "item": "https://bjjgraph.org/Transitions/Mounted-Crucifix-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Mounted Crucifix Entry from S Mount in BJJ. Step-by-step ar
   "@type": "DefinedTerm",
   "name": "Mounted Crucifix Entry",
   "description": "The Mounted Crucifix Entry is a transition from S Mount where the top player threads a leg over the opponent's exposed far arm to trap both arms, advancing to the dominant Mounted Crucifix control position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

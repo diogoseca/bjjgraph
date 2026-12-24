@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition cues, grip defense, and escape strategies for the top player caught in closed guard."
+description: "Defending the Loop Choke from Closed Guard means keeping upright in their guard. Protect your collar, strip the cross grip early and stop them turning under."
 ---
 
 
@@ -67,7 +67,7 @@ description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition
       "name": "Loop Choke, defending: at what point must you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel bilateral compression on both carotid arteries with the collar loop fully closed and the opponent's turning motion complete. Once the loop is locked with proper depth and the rotation has wrapped the collar circumferentially around your neck, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the loop choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early."
+        "text": "You should tap immediately when the collar closes on both carotid arteries and you cannot relieve it. Do not wait until the opponent's turning motion is complete. Once the loop is locked with proper depth and the rotation has wrapped the collar circumferentially around your neck, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the loop choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Closed Guard Defender",
-  "description": "How to defend the Loop Choke from Closed Guard in BJJ. Recognition cues, grip defense, and escape strategies for the top player caught in closed guard.",
+  "description": "Defending the Loop Choke from Closed Guard means keeping upright in their guard. Protect your collar, strip the cross grip early and stop them turning under.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend the Loop Choke from Closed Guard in BJJ. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Closed-Guard/Defender"
     }
   ]
 }

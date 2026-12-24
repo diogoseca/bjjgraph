@@ -4,7 +4,7 @@
 
 ---
 title: "Mount Control | BJJ Technique | BJJ Graph"
-description: "Master mount control in BJJ. Maintain dominant position against escapes using base adjustments, pressure distribution, and frame elimination techniques."
+description: "Mount Control is the work of holding Mount as they try to escape. Post a hand against bridges, block shrimps with your knee, swim past frames and recenter."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master mount control in BJJ. Maintain dominant position against es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount Control",
-  "description": "Master mount control in BJJ. Maintain dominant position against escapes using base adjustments, pressure distribution, and frame elimination techniques.",
+  "description": "Mount Control is the work of holding Mount as they try to escape. Post a hand against bridges, block shrimps with your knee, swim past frames and recenter.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master mount control in BJJ. Maintain dominant position against es
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount Control", "item": "https://bjjgraph.org/Transitions/Mount-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master mount control in BJJ. Maintain dominant position against es
   "@type": "DefinedTerm",
   "name": "Mount Control",
   "description": "Mount Control is the continuous top-mount retention battle in which the top player reads and shuts down every bridge, hip escape, and frame with real-time base adjustments and gravity-driven pressure, keeping the mount inescapable while draining the bottom player's energy.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

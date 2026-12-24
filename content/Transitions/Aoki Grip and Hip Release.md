@@ -27,7 +27,7 @@ description: "The caught player releases the Aoki foot grip early, frees the hip
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Aoki Grip and Hip Release", "item": "https://bjjgraph.org/Transitions/Aoki-Grip-and-Hip-Release" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The caught player releases the Aoki foot grip early, frees the hip
   "@type": "DefinedTerm",
   "name": "Aoki Grip and Hip Release",
   "description": "The caught player releases the Aoki foot grip early, frees the hip connection, and confirms top Ashi Garami or facing open guard before attempting another action.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

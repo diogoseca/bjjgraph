@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Transition | BJJ Technique | BJJ Graph"
-description: "Learn the Crucifix Transition from standing back control. Capture opponent's arm while maintaining back exposure for high-percentage submissions."
+description: "The Crucifix Transition catches the arm they extend to fight your grip from Standing Back Control, traps it with your leg and takes them to the mat."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Crucifix Transition from standing back control. Capture 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Transition",
-  "description": "Learn the Crucifix Transition from standing back control. Capture opponent\u0027s arm while maintaining back exposure for high-percentage submissions.",
+  "description": "The Crucifix Transition catches the arm they extend to fight your grip from Standing Back Control, traps it with your leg and takes them to the mat.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Crucifix Transition from standing back control. Capture 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crucifix Transition", "item": "https://bjjgraph.org/Transitions/Crucifix-Transition" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn the Crucifix Transition from standing back control. Capture 
   "@type": "DefinedTerm",
   "name": "Crucifix Transition",
   "description": "The Crucifix Transition advances from standing back control to the dominant crucifix position by capturing an opponent's arm when their defensive grip fighting extends it, isolating both arms for high-percentage choke and armbar finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

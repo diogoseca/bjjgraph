@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Rubber Guard Sweep with precise hip mechanics and timing. Step-by-step guide covering setup from Mission Control, sweep execution, and chain attacks when blocked."
+description: "The Rubber Guard Sweep goes from Mission Control as they posture. Bridge at an angle, pull them over your leg lever and keep your chest on them to Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Rubber Guard Sweep with precise hip mechanics
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard Sweep Attacker",
-  "description": "Learn to execute the Rubber Guard Sweep with precise hip mechanics and timing. Step-by-step guide covering setup from Mission Control, sweep execution, and chain attacks when blocked.",
+  "description": "The Rubber Guard Sweep goes from Mission Control as they posture. Bridge at an angle, pull them over your leg lever and keep your chest on them to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Rubber Guard Sweep with precise hip mechanics
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

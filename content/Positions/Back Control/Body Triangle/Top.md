@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Top | BJJ Position Guide | BJJ Graph"
-description: "Master body triangle from bottom perspective. Powerful leg control creating breathing restriction and submission setups with high retention and finishing rates."
+description: "Body Triangle Top locks your legs around the torso from behind. Stay on your side next to them, squeeze in pulses and keep your hands free to attack."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master body triangle from bottom perspective. Powerful leg control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Top",
-  "description": "Master body triangle from bottom perspective. Powerful leg control creating breathing restriction and submission setups with high retention and finishing rates.",
+  "description": "Body Triangle Top locks your legs around the torso from behind. Stay on your side next to them, squeeze in pulses and keep your hands free to attack.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master body triangle from bottom perspective. Powerful leg control
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Body Triangle Top",
-      "item": "https://bjjgraph.org/Positions/Body-Triangle-Top"
+      "item": "https://bjjgraph.org/Positions/Back-Control/Body-Triangle/Top"
     }
   ]
 }

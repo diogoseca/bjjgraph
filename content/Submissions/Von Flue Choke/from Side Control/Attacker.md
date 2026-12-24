@@ -4,7 +4,7 @@
 
 ---
 title: "Von Flue Choke from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Von Flue Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Von Flue Choke from Side Control uses their own trapped arm on one side of the neck. Add a crossface, hold the far hip and load your shoulder on the other."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Von Flue Choke in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Von Flue Choke from Side Control Attacker",
-  "description": "How to execute Von Flue Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Von Flue Choke from Side Control uses their own trapped arm on one side of the neck. Add a crossface, hold the far hip and load your shoulder on the other.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Von Flue Choke in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Von Flue Choke from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke/from-Side-Control/Attacker"
     }
   ]
 }

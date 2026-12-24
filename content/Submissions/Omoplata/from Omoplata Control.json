@@ -1,7 +1,7 @@
 {
   "name": "Omoplata from Omoplata Control",
   "summary": "Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to drive the isolated shoulder into external rotation until the opponent taps.",
-  "description": "Master the omoplata finish from omoplata control position. Complete guide covering shoulder lock mechanics, finishing sequences, and defensive counters.",
+  "description": "The Omoplata from Omoplata Control is the finish once their shoulder is caught. Hold the far hip, angle out, sit up, lean away and drive your hips forward.",
   "tags": [
     "bjj",
     "submission",
@@ -132,7 +132,7 @@
   ],
   "attacker": {
     "name": "from Omoplata Control Attacker",
-    "description": "Complete guide to finishing the omoplata from established control. Step-by-step shoulder lock mechanics, counter responses, and competition finishing strategies.",
+    "description": "The Omoplata from Omoplata Control finishes with your leg across their back. Grip the belt or far hip, angle out, press your shin down and sit up tall.",
     "overview": "Attacking the omoplata from established omoplata control is fundamentally different from chasing the finish during an entry. The control phase has already neutralized the opponent's most dangerous escape options, leaving a narrower set of defensive reactions to manage. Your leg is already across their upper back, their arm is isolated, and their posture is broken. The finish demands precise hip angle management, progressive shoulder rotation, and vigilant control of the opponent's hip line to prevent the forward roll. The attacker who understands that the omoplata finish is about incremental pressure rather than explosive force will find this position yields taps consistently in both training and competition.",
     "key_principles": [
       "Maintain hip proximity to the trapped shoulder to prevent arm extraction and maximize rotational leverage",
@@ -524,7 +524,7 @@
       {
         "error": "Neglecting to tap when the shoulder reaches maximum rotation, attempting to tough through the submission",
         "consequence": "Serious shoulder injury including rotator cuff tears, labrum damage, or AC joint separation that can require surgery and months of recovery",
-        "correction": "Tap immediately when you feel the shoulder reaching its rotational limit. The omoplata generates enormous mechanical advantage and the difference between a tap and an injury is measured in fractions of a second. No training roll is worth a shoulder reconstruction."
+        "correction": "Tap immediately when you can no longer resist the rotation, before the shoulder reaches its limit. The omoplata generates enormous mechanical advantage and the difference between a tap and an injury is measured in fractions of a second. No training roll is worth a shoulder reconstruction."
       }
     ],
     "flashcards": [
@@ -546,12 +546,12 @@
       },
       {
         "question": "Omoplata, defending: what signals tell you to tap before injury?",
-        "answer": "Tap when you feel sharp pain in the shoulder joint, when you sense the shoulder reaching the end of its natural range of external rotation, or when the pressure transitions from uncomfortable to painful. Warning signals include a stretching sensation deep in the shoulder capsule, inability to resist the rotation with muscular effort, and the feeling that the shoulder is about to pop or shift. Tap early and tap clearly. Shoulder injuries from omoplatas are among the most serious in BJJ and often require surgical intervention.",
+        "answer": "Tap when you feel pressure on the shoulder joint that you cannot relieve, or when you sense the shoulder nearing the end of its natural range of rotation. Do not wait until the pressure becomes painful. Warning signals include a stretching sensation deep in the shoulder capsule and inability to resist the rotation with muscular effort. Tap early and tap clearly. Shoulder injuries from omoplatas are among the most serious in BJJ and often require surgical intervention.",
         "safety_critical": true,
-        "answer_line": "Sharp pain or end-range rotation",
+        "answer_line": "Rotation you can no longer resist",
         "distractors": {
           "plausible": [
-            "Once you can no longer bridge",
+            "Only when the pain turns sharp",
             "Only after two failed escapes"
           ],
           "trap": [

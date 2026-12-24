@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Piranha Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to passing Piranha Guard as the top player. Grip-breaking hierarchy, posture management, and systematic passing methodology against lapel-based guards in gi BJJ."
+description: "Pass Piranha Guard begins by reading the lapel and gripping their pants. Stay wide and low, strip the worst grip, pull the lapel out and step around."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to passing Piranha Guard as the top player. Grip-br
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Piranha Guard Attacker",
-  "description": "Complete guide to passing Piranha Guard as the top player. Grip-breaking hierarchy, posture management, and systematic passing methodology against lapel-based guards in gi BJJ.",
+  "description": "Pass Piranha Guard begins by reading the lapel and gripping their pants. Stay wide and low, strip the worst grip, pull the lapel out and step around.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete guide to passing Piranha Guard as the top player. Grip-br
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

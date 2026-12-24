@@ -129,7 +129,7 @@ description: "Defend against the Piranha to Worm Guard transition in BJJ. Learn 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

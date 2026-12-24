@@ -1,7 +1,7 @@
 {
   "name": "Americana from S Mount",
   "summary": "The Americana from S Mount is a figure-four shoulder lock that uses the perpendicular S Mount angle to pin the opponent's bent near arm and paint the wrist toward the mat, torquing the shoulder joint until they tap.",
-  "description": "Master the Americana shoulder lock from S Mount. Step-by-step guide covering setup, execution, defense, and safety for this high-percentage finishing technique.",
+  "description": "In S Mount, the Americana starts by sliding your near hand under their elbow. Pin that elbow, paint the wrist toward the mat and drive your hips forward.",
   "tags": [
     "bjj",
     "submission",
@@ -136,7 +136,7 @@
   ],
   "attacker": {
     "name": "Americana from S Mount Attacker",
-    "description": "Learn to execute the Americana shoulder lock from S Mount. Detailed guide covering grip mechanics, finishing sequence, counters, and competition strategies.",
+    "description": "The Americana from S Mount relies on your hip against their shoulder and a locked figure four before any turning starts. Your hips do the work, not arms.",
     "overview": "Executing the Americana from S Mount requires precise figure-four grip mechanics combined with the natural hip pressure of the perpendicular S Mount position. The attacker leverages their bodyweight through the hip-to-shoulder connection to pin the opponent's arm while applying rotational force through the keylock grip. Unlike standard mount Americana, the S Mount variant allows you to attack a bent arm that is already partially isolated by the leg configuration, making this a natural follow-up when the armbar is defended. The perpendicular angle means your finishing mechanics operate on a shorter rotational arc, reducing the time and effort required to complete the submission while maintaining dominant positional control throughout.",
     "key_principles": [
       "Hip-to-shoulder pressure is the anchor - your bodyweight through the hip pins the shoulder in place and amplifies rotational force without muscular effort",
@@ -557,7 +557,7 @@
             "Gripping your own collar"
           ],
           "trap": [
-            "Tapping early to the keylock"
+            "Keeping one hand on their leg"
           ]
         }
       },

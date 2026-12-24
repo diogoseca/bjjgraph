@@ -129,19 +129,19 @@ description: "Defend against the Americana shoulder lock from North-South. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from North-South",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-North-South"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-North-South"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-North-South/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-North-South/Defender"
     }
   ]
 }

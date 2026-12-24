@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep Around Worm Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Backstep Around Worm Guard in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "For Backstep Around Worm Guard, grab their collar and far sleeve, drop your hips and pin with your shoulder before stepping the wrapped leg behind you."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Backstep Around Worm Guard in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep Around Worm Guard Attacker",
-  "description": "How to execute Backstep Around Worm Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "For Backstep Around Worm Guard, grab their collar and far sleeve, drop your hips and pin with your shoulder before stepping the wrapped leg behind you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Backstep Around Worm Guard in BJJ. Attacking perspe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

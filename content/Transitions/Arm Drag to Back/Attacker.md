@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag to Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Arm Drag to Back starts in Butterfly Guard. Drag their arm across their centerline, hip escape the other way and circle behind to a seat belt grip."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag to Back Attacker",
-  "description": "How to execute Arm Drag to Back in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Arm Drag to Back starts in Butterfly Guard. Drag their arm across their centerline, hip escape the other way and circle behind to a seat belt grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from Shoulder of Justice | BJJ Technique | BJJ Graph"
-description: "Master the Frame Escape from Shoulder of Justice in BJJ. Learn systematic framing, timing, and hip escape mechanics to recover guard under intense pressure."
+description: "The Frame Escape from Shoulder of Justice puts one forearm on their hip and one on their chest, then shrimps out the moment their weight moves."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Frame Escape from Shoulder of Justice in BJJ. Learn sys
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from Shoulder of Justice",
-  "description": "Master the Frame Escape from Shoulder of Justice in BJJ. Learn systematic framing, timing, and hip escape mechanics to recover guard under intense pressure.",
+  "description": "The Frame Escape from Shoulder of Justice puts one forearm on their hip and one on their chest, then shrimps out the moment their weight moves.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Frame Escape from Shoulder of Justice in BJJ. Learn sys
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame Escape from Shoulder of Justice", "item": "https://bjjgraph.org/Transitions/Frame-Escape-from-Shoulder-of-Justice" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Frame Escape from Shoulder of Justice in BJJ. Learn sys
   "@type": "DefinedTerm",
   "name": "Frame Escape from Shoulder of Justice",
   "description": "The Frame Escape from Shoulder of Justice is a systematic escape in which the bottom player uses skeletal forearm and knee-shield frames, timed to the top player's weight shifts, to create space and recover half guard from under crushing shoulder-to-jaw pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

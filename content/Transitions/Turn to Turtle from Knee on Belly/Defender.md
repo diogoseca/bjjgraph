@@ -115,7 +115,7 @@ description: "Defend against the Turn to Turtle escape from Knee on Belly. Learn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

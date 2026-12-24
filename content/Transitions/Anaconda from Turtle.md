@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda from Turtle | BJJ Technique | BJJ Graph"
-description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Turtle Top to Anaconda Control with rolling mechanics, grip details, and defensive strategies."
+description: "The Anaconda from Turtle starts on top with your arm under their neck and their near arm trapped. Grab your own bicep and roll to your side or back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Tur
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda from Turtle",
-  "description": "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Turtle Top to Anaconda Control with rolling mechanics, grip details, and defensive strategies.",
+  "description": "The Anaconda from Turtle starts on top with your arm under their neck and their near arm trapped. Grab your own bicep and roll to your side or back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Tur
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda from Turtle", "item": "https://bjjgraph.org/Transitions/Anaconda-from-Turtle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Tur
   "@type": "DefinedTerm",
   "name": "Anaconda from Turtle",
   "description": "Anaconda from Turtle is a front-headlock attack from turtle top where you thread an arm under the opponent's neck, trap their near arm, lock a figure-four grip, and roll to secure anaconda control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

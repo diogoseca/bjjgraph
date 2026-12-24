@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Open Guard in BJJ. Strategic guide covering distance management, sweep systems, and submission attacks from both bottom and top perspectives."
+description: "Open Guard is a bottom guard with the legs unlocked. Feet, shins and knees act as frames to manage distance, stop the pass and set up sweeps or submissions."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Open Guard in BJJ. Strategic guide covering distance manage
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard",
-  "description": "Master Open Guard in BJJ. Strategic guide covering distance management, sweep systems, and submission attacks from both bottom and top perspectives.",
+  "description": "Open Guard is a bottom guard with the legs unlocked. Feet, shins and knees act as frames to manage distance, stop the pass and set up sweeps or submissions.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Open Guard in BJJ. Strategic guide covering distance manage
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard", "item": "https://bjjgraph.org/Positions/Open-Guard" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master Open Guard in BJJ. Strategic guide covering distance manage
   "@type": "DefinedTerm",
   "name": "Open Guard",
   "description": "Open Guard is any bottom guard where the legs stay unlocked and active, using feet, shins, and knees as frames to manage distance, create angles, and launch sweeps or submissions while denying the pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

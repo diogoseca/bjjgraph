@@ -1,7 +1,7 @@
 {
   "name": "Heel Strip from Ashi Garami",
   "summary": "The heel strip from Ashi Garami is a leg-lock defense where the trapped player two-on-ones the attacker's wrist and peels the controlling grip below the ankle line, killing heel-hook rotation before extracting the leg to recover open guard.",
-  "description": "Master the heel strip escape from Ashi Garami in BJJ. Step-by-step guide to stripping heel hooks, freeing your leg, and recovering to open guard safely.",
+  "description": "Heel Strip from Ashi Garami takes on the hand holding your heel. Get two hands on that wrist, peel it below the ankle line and straighten your leg out.",
   "tags": [
     "bjj",
     "transition",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Heel Strip from Ashi Garami Attacker",
-    "description": "Learn to execute the heel strip escape from Ashi Garami. Two-on-one grip breaking, heel protection mechanics, and guard recovery sequences for effective leg lock defense.",
+    "description": "In Heel Strip from Ashi Garami, you find the hand that holds your heel, point your toes to hide it and peel that hand off before you pull your leg out.",
     "overview": "As the person executing the heel strip, your primary objective is to systematically remove the opponent's controlling grip from your heel, neutralizing the immediate submission threat before extracting your leg and recovering to open guard. This requires precise hand fighting—identifying which of the attacker's hands controls your heel, establishing a two-on-one grip on their wrist, and peeling it past your ankle line. The technique demands controlled urgency: fast enough to prevent the opponent from finishing the heel hook, but measured enough to avoid the jerky movements that paradoxically expose your heel further. Success depends on understanding that the heel strip is not a standalone action but the first phase of a complete escape sequence that ends only when you have established a functional open guard with defensive frames.",
     "key_principles": [
       "Identify the controlling hand before acting—the heel hook grip, not the framing hand, is your primary target for the strip",
@@ -369,7 +369,7 @@
         }
       }
     ],
-    "safety_considerations": "The heel strip must NEVER be attempted once heel hook rotation has begun—tap immediately if you feel rotational pressure on your knee. Knee ligament injuries from heel hooks can be career-ending, with damage to the LCL, MCL, and meniscus occurring within fractions of a second once rotation is applied. In training, always communicate clearly with your partner about resistance levels and establish clear tap signals before drilling. If you cannot strip the grip within two controlled attempts, strongly consider tapping rather than fighting through increasing danger. Progressive training from zero resistance to full resistance is essential—never jump to live resistance before mastering the mechanical sequence. Partners applying heel hooks in drill scenarios must maintain controlled grip pressure and immediately release upon any tap signal.",
+    "safety_considerations": "The heel strip must NEVER be attempted once heel hook rotation has begun—tap immediately if you feel rotational pressure on your knee. Knee ligament injuries from heel hooks can be career-ending, with damage to the LCL, MCL, and meniscus occurring within fractions of a second once rotation is applied. In training, always communicate clearly with your partner about resistance levels and establish clear tap signals before drilling. If the first controlled attempt does not strip the grip, tap rather than fighting through increasing danger. Progressive training from zero resistance to full resistance is essential—never jump to live resistance before mastering the mechanical sequence. Partners applying heel hooks in drill scenarios must maintain controlled grip pressure and immediately release upon any tap signal.",
     "clips": []
   },
   "defender": {

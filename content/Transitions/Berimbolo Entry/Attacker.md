@@ -4,7 +4,7 @@
 
 ---
 title: "Berimbolo Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Berimbolo Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "To run the Berimbolo Entry, set a deep hook, pull their far hip as you push, then post a hand and spin through. Arrive behind them and add both hooks."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Berimbolo Entry in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Berimbolo Entry Attacker",
-  "description": "How to execute Berimbolo Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "To run the Berimbolo Entry, set a deep hook, pull their far hip as you push, then post a hand and spin through. Arrive behind them and add both hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Berimbolo Entry in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

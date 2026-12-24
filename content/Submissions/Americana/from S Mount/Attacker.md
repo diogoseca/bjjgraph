@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from S Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Americana shoulder lock from S Mount. Detailed guide covering grip mechanics, finishing sequence, counters, and competition strategies."
+description: "The Americana from S Mount relies on your hip against their shoulder and a locked figure four before any turning starts. Your hips do the work, not arms."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to execute the Americana shoulder lock from S Mount. Detaile
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from S Mount Attacker",
-  "description": "Learn to execute the Americana shoulder lock from S Mount. Detailed guide covering grip mechanics, finishing sequence, counters, and competition strategies.",
+  "description": "The Americana from S Mount relies on your hip against their shoulder and a locked figure four before any turning starts. Your hips do the work, not arms.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to execute the Americana shoulder lock from S Mount. Detaile
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from S Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-S-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-S-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-S-Mount/Attacker"
     }
   ]
 }

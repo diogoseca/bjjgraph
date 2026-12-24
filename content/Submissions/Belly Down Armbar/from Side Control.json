@@ -1,6 +1,6 @@
 {
   "name": "Belly Down Armbar from Side Control",
-  "description": "Master the belly down armbar finish from side control in BJJ. Learn prone armbar mechanics, grip control, rotation technique, and safe application from top position.",
+  "description": "From Side Control, the Belly Down Armbar scoops their near arm up before you step over the head. Pivot on your knees to face the mat and shut out the stack.",
   "tags": [
     "bjj",
     "submission",
@@ -145,7 +145,7 @@
   ],
   "attacker": {
     "name": "from Side Control Attacker",
-    "description": "Learn to attack the belly down armbar from side control. Step-by-step guide covering arm isolation, rotation mechanics, and prone finishing technique from top.",
+    "description": "Your crossface and underhook set up the Belly Down Armbar from Side Control. Commit only once the arm is isolated, and pin their face as you step over.",
     "overview": "Attacking the belly down armbar from side control requires methodical arm isolation before committing to the rotation. The side control position provides a stable platform where you can work systematically to separate one arm from the opponent's defensive structure using crossface pressure, underhook manipulation, or kimura grip conversions. The critical moment is the transition from side control to the prone armbar position, where you must step over the head while maintaining constant wrist control. Once belly down with the arm trapped between your thighs and the elbow positioned against your hips, the finish is nearly inevitable because the opponent cannot stack, bridge, or rotate to relieve pressure. Your body weight dropping directly onto the hyperextension line makes this one of the most mechanically efficient armbar finishes in the entire art.",
     "key_principles": [
       "Isolate the arm completely before initiating the rotation - premature commitment to the belly down position without secure wrist control results in the opponent pulling free",
@@ -514,7 +514,7 @@
   },
   "defender": {
     "name": "from Side Control Defender",
-    "description": "Learn to defend the belly down armbar from side control. Recognition cues, early prevention, grip defense, and escape techniques to survive this high-finish submission.",
+    "description": "Pinned in Side Control, clasp your hands to stop the Belly Down Armbar. During the step over, turn into them and slide a knee in to recover guard.",
     "overview": "Defending the belly down armbar from side control requires recognizing the attack in its earliest stages, ideally during the arm isolation phase before the attacker commits to the step-over rotation. Once the attacker achieves the belly down position with full wrist control and knee squeeze, defensive options become extremely limited and the tap is often the safest choice. The defensive priority hierarchy is: first, prevent arm isolation by maintaining strong grip connections and keeping elbows tight to the body; second, if the arm is isolated, prevent the step-over by turning into the attacker and recovering guard; third, if the attacker achieves belly down, recognize when the submission is locked and tap before injury occurs. Understanding this hierarchy is essential because attempting late-stage escapes against an established belly down armbar carries significant risk of elbow hyperextension injury.",
     "key_principles": [
       "Keep elbows tight to your body and hands clasped together to prevent arm isolation from side control",
@@ -615,7 +615,7 @@
         "distractors": {
           "plausible": [
             "After your escapes have failed",
-            "When his knees clamp your head"
+            "When your arm goes numb"
           ],
           "trap": [
             "Only once you feel real pain"

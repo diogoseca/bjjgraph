@@ -1,6 +1,6 @@
 {
   "name": "Escape Double Jump",
-  "description": "Master Escape Double Jump in BJJ. Safely retreat from a failed double jump entry to half guard with systematic leg extraction and frame recovery techniques.",
+  "description": "Escape Double Jump backs out of a stalled entry. You frame first, pull your inside leg out, set a knee shield and settle back into a half guard.",
   "summary": "Escape Double Jump is a bottom-player bailout that retreats from a failed double jump entry back to half guard, using sequential leg extraction and defensive frames to avoid being flattened or passed to side control.",
   "tags": [
     "escape",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Escape Double Jump Attacker",
-    "description": "Learn to execute the Escape Double Jump as the bottom player. Systematic retreat from failed double jump entry with frame recovery, sequential leg extraction, and half guard re-establishment.",
+    "description": "To Escape Double Jump, frame on them as soon as the entry stalls, draw your inside knee back first and put it in as a shield, then bring out the outer leg.",
     "overview": "The attacker in Escape Double Jump is the bottom player who has committed to a double jump guard entry that has been defended. From this compromised transitional position, the practitioner must systematically extract both legs from underneath the opponent's base, re-establish defensive frames, and settle into a stable half guard. The critical challenge lies in managing the extraction window where legs are partially committed and vulnerability to being flattened or passed is at its peak. Success requires early recognition that the entry has stalled and decisive, methodical execution of the retreat sequence before the opponent can capitalize on the failed attack. The escape converts a potentially catastrophic position loss into a controlled return to an offensive guard.",
     "key_principles": [
       "Recognize early when the double jump entry has stalled—waiting too long to retreat increases the risk of being flattened or passed",
@@ -374,7 +374,7 @@
   },
   "defender": {
     "name": "Escape Double Jump Defender",
-    "description": "Learn to defend against the Escape Double Jump as the top player. Counter the bottom player's retreat to maintain pressure and capitalize with passes to side control.",
+    "description": "As the top player, you meet Escape Double Jump while their legs are on the way out: crossface them flat, backstep past or cut your knee through.",
     "overview": "The defender in Escape Double Jump is the top player who has successfully stopped the opponent's double jump guard entry and now seeks to prevent their safe retreat to half guard. Having already neutralized the bottom player's primary attack, the defender should capitalize on the transitional vulnerability created by the failed entry. The extraction phase creates brief windows of reduced leg control that present excellent passing opportunities. By driving crossface pressure, timing pass attempts during leg extraction, and chaining techniques against the retreating guard player, the top player can convert a defensive success into dominant positional advancement to side control or a flattened half guard.",
     "key_principles": [
       "Capitalize on the failed entry immediately—the bottom player is most vulnerable in the first 2-3 seconds after recognizing their attack has stalled",

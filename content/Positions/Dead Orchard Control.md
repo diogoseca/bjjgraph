@@ -27,7 +27,7 @@ description: "Dead Orchard Control is Nathan Orchard's high rubber-guard trap in
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Dead Orchard Control", "item": "https://bjjgraph.org/Positions/Dead-Orchard-Control" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Dead Orchard Control is Nathan Orchard's high rubber-guard trap in
   "@type": "DefinedTerm",
   "name": "Dead Orchard Control",
   "description": "Dead Orchard Control is Nathan Orchard's high rubber-guard trap in which the bottom player triangles the legs around the opponent's shoulders with both arms inside, creating short arm-lock opportunities.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

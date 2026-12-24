@@ -1,7 +1,7 @@
 {
   "name": "Knee Extraction",
   "summary": "Knee Extraction is a leg-lock escape from straight ankle lock control where the trapped player bends the knee toward the chest, breaks the heel grip, and clears the leg before the attacker consolidates the entanglement, recovering to standing or open guard.",
-  "description": "Learn Knee Extraction defense from straight ankle lock control. Step-by-step escape to standing or guard recovery with grip breaking details.",
+  "description": "Knee Extraction escapes Straight Ankle Lock Control. Pull your knee to your chest, break the heel grip with both hands and push their leg with your foot.",
   "tags": [
     "bjj",
     "leg lock defense",
@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Knee Extraction Attacker",
-    "description": "How to execute Knee Extraction in BJJ. Attacking perspective with setup, execution steps, and counters for escaping ankle lock control.",
+    "description": "Knee Extraction is your way out of an ankle lock. Bend the knee early, strip the heel grip, turn your hip away from their legs and get distance.",
     "overview": "The Knee Extraction from the attacker's (escaping person's) perspective is a systematic defensive response to straight ankle lock control that prioritizes immediate action over waiting for opportunities. The technique addresses the biomechanical reality that ankle lock finishing leverage depends on full leg extension and consolidated leg control around the thigh. By aggressively bending the knee and pulling it toward the chest, you structurally deny the attacker their primary submission mechanic while simultaneously creating the space needed to clear their leg control.\n\nThe execution requires coordinating three simultaneous objectives: two-on-one grip breaking on the heel grip, free leg management to prevent leg triangle completion, and hip rotation to create extraction angles. The temporal urgency cannot be overstated - this escape must begin within seconds of ankle control being established, as every moment of delay allows the opponent to improve their leg positioning and tighten their grip configuration. Advanced practitioners treat this as a reflex response rather than a deliberate decision, drilling the recognition-to-action sequence until it becomes automatic.",
     "key_principles": [
       "Bent knee creates structural integrity - never allow full leg extension which maximizes submission leverage",
@@ -382,7 +382,7 @@
   },
   "defender": {
     "name": "Knee Extraction Defender",
-    "description": "How to prevent Knee Extraction in BJJ. Maintain ankle lock control by consolidating leg position, grip retention, and transitioning to deeper entanglements.",
+    "description": "Holding Straight Ankle Lock Control against Knee Extraction, cross your ankles round their thigh, keep the heel cupped and follow their hip.",
     "overview": "From the defender's perspective (the person maintaining ankle lock control), the knee extraction represents the most common and immediate threat to your straight ankle lock position. Your opponent will attempt to bend their trapped knee, break your heel grip, and clear their leg past your controlling legs. Your objective is to prevent the extraction by consolidating your leg triangle before they can pull their knee free, maintaining heel grip integrity under two-on-one attack pressure, and recognizing when to transition to more dominant entanglements rather than fighting a losing battle for ankle control. The key strategic insight is that the extraction attempt itself creates opportunities - their hip rotation and knee pulling movements open pathways to inside ashi-garami, outside ashi-garami, and other advanced leg positions that offer superior control and submission options.",
     "key_principles": [
       "Complete leg triangle early - securing your legs around their thigh before they can extract the knee is your highest priority",

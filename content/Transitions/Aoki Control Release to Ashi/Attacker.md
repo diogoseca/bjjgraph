@@ -149,7 +149,7 @@ description: "The Aoki holder removes finishing pressure and opens the foot grip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

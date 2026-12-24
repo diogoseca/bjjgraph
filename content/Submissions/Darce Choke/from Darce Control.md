@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Darce Control | BJJ Submission | BJJ Graph"
-description: "Master the Darce Choke finish from Darce Control position. Learn grip mechanics, hip positioning, shoulder pressure, and finishing details for this high-percentage blood choke."
+description: "From Darce Control, the Darce Choke locks a figure four, walks your hips to the choking side and drops a hip. Extend your legs away while you squeeze."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Darce Choke finish from Darce Control position. Learn g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Darce Control",
-  "description": "Master the Darce Choke finish from Darce Control position. Learn grip mechanics, hip positioning, shoulder pressure, and finishing details for this high-percentage blood choke.",
+  "description": "From Darce Control, the Darce Choke locks a figure four, walks your hips to the choking side and drops a hip. Extend your legs away while you squeeze.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Darce Choke finish from Darce Control position. Learn g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Darce Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Darce-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Darce Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Darce-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Darce Choke finish from Darce Control position. Learn g
   "@type": "DefinedTerm",
   "name": "Darce Choke from Darce Control",
   "description": "The Darce Choke from Darce Control is an arm-in blood choke finished by locking a figure-four grip, dropping the hip to the mat, and extending the body to compress both carotid arteries against the opponent's trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

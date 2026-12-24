@@ -1,6 +1,6 @@
 {
   "name": "Reguard from Pocket Half Guard",
-  "description": "Master the Reguard from Pocket Half Guard in BJJ. Recover standard half guard through frame creation, hip escapes, and knee shield insertion timing.",
+  "description": "Reguard from Pocket Half Guard gives up the deep underhook for a forearm frame. You add a second frame, move your hips back and slide your knee shield in.",
   "tags": [
     "bjj",
     "guard-recovery",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Reguard from Pocket Half Guard Attacker",
-    "description": "Learn to execute the Reguard from Pocket Half Guard as the bottom player. Step-by-step guide to recovering standard half guard through frame creation, hip escapes, and knee shield insertion.",
+    "description": "Reguard from Pocket Half Guard is a planned step back. Swap the underhook for frames without a gap, shrimp, and thread your top knee across their middle.",
     "overview": "Executing the reguard from pocket half guard requires the bottom player to make a critical tactical decision: abandon the deep underhook that defines pocket half guard in exchange for frame-based distance management and knee shield structure. This is not a retreat born of panic but a calculated positional reset that preserves guard integrity when the pocket configuration is being systematically dismantled. The bottom player must coordinate underhook release, frame establishment, hip escape, and knee shield insertion as one continuous sequence. Any gap between releasing the underhook and establishing the replacement frame creates a window where the top player can drive crossface and flatten the position. Success depends on recognizing the right moment to transition—early enough that hip mobility remains available for the shrimp, but not so prematurely that a viable offensive pocket half guard position is abandoned.",
     "key_principles": [
       "Recognize early when pocket half guard is compromised rather than fighting to maintain a deteriorating underhook that the opponent is systematically stripping",

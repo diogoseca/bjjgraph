@@ -4,7 +4,7 @@
 
 ---
 title: "Clock Choke Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defense, escape timing, and recovery strategies from turtle bottom."
+description: "Defending the Clock Choke in Turtle, tuck your chin and elbows, pull the choking hand off with both of yours and move the same way they circle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clock Choke Defender",
-  "description": "How to defend the Clock Choke in BJJ. Recognition cues, grip defense, escape timing, and recovery strategies from turtle bottom.",
+  "description": "Defending the Clock Choke in Turtle, tuck your chin and elbows, pull the choking hand off with both of yours and move the same way they circle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend the Clock Choke in BJJ. Recognition cues, grip defen
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Body Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defense guide against the short choke from body triangle. Recognition cues, grip prevention, escape sequences, and survival strategies under dual pressure."
+description: "Defending the Short Choke from Body Triangle, guard the neck before anything and breathe in short, calm breaths. Strip the lapel before it crosses your neck."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Complete defense guide against the short choke from body triangle.
       "name": "When should you tap to the short choke from body triangle to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately once you feel the lapel seated across both sides of your neck with the cross-grip secured and finishing pressure beginning. Blood chokes from body triangle can produce unconsciousness within 8-12 seconds, and the body triangle prevents any last-second escape attempt. If you cannot strip the grip within two to three seconds of the finish starting, tap without hesitation. The compounding effect of breathing restriction from the triangle means you have even less time than with a standalone choke."
+        "text": "Tap immediately once you feel the lapel seated across both sides of your neck with the cross-grip secured and finishing pressure beginning. Blood chokes from body triangle can produce unconsciousness within 8-12 seconds, and the body triangle prevents any last-second escape attempt. If you cannot strip the grip once the finish starts, tap without hesitation. The compounding effect of breathing restriction from the triangle means you have even less time than with a standalone choke."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Complete defense guide against the short choke from body triangle.
       "name": "What defensive options remain once the attacker has fully secured the cross-lapel grip?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your options narrow significantly once the cross-grip is locked. Attempt a two-handed grip strip targeting the weaker grip point, accepting the temporary neck exposure. If you cannot break the grip within a few seconds, your best option is to turn aggressively into the attacker to reduce the choking angle, though the body triangle limits this movement. Realistically, once a skilled attacker has the cross-grip fully seated, tapping is the safest choice to prevent unconsciousness."
+        "text": "Your options narrow significantly once the cross-grip is locked. Attempt a two-handed grip strip targeting the weaker grip point, accepting the temporary neck exposure. Turning aggressively into the attacker reduces the choking angle, though the body triangle limits this movement. If the squeeze is on and neither relieves it at once, tap: once a skilled attacker has the cross-grip fully seated, tapping is the safest choice to prevent unconsciousness."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Complete defense guide against the short choke from body triangle.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Body Triangle Defender",
-  "description": "Complete defense guide against the short choke from body triangle. Recognition cues, grip prevention, escape sequences, and survival strategies under dual pressure.",
+  "description": "Defending the Short Choke from Body Triangle, guard the neck before anything and breathe in short, calm breaths. Strip the lapel before it crosses your neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Complete defense guide against the short choke from body triangle.
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Body Triangle",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Body-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Body-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Body-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Body-Triangle/Defender"
     }
   ]
 }
@@ -346,7 +346,7 @@ Turn fully into the attacker by using frames and hip escapes when their body tri
 ### 4. Waiting too long to tap when the choke is fully locked in
 
 - **Consequence**: Blood chokes from this position can produce unconsciousness within 8-12 seconds once the lapel is properly seated across both carotid arteries. The body triangle prevents any last-second escape, so delayed tapping risks losing consciousness
-- **Correction**: Recognize when the cross-grip is locked and the lapel is seated—if you cannot strip it within two to three seconds of the finish starting, tap immediately. There is no benefit to riding out a properly locked short choke from body triangle
+- **Correction**: Recognize when the cross-grip is locked and the lapel is seated—if you cannot strip it once the finish starts, tap immediately. There is no benefit to riding out a properly locked short choke from body triangle
 
 
 

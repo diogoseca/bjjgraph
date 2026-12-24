@@ -4,7 +4,7 @@
 
 ---
 title: "Honey Hole to Saddle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Honey Hole to Saddle transition. Learn hip repositioning, leg triangle tightening, and perpendicular alignment optimization for dominant leg entanglement control."
+description: "With Honey Hole to Saddle, you keep one control on at all times, push your hips in first and then adjust each leg in turn to finish square to their leg."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to executing the Honey Hole to Saddle transition. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Honey Hole to Saddle Attacker",
-  "description": "Complete guide to executing the Honey Hole to Saddle transition. Learn hip repositioning, leg triangle tightening, and perpendicular alignment optimization for dominant leg entanglement control.",
+  "description": "With Honey Hole to Saddle, you keep one control on at all times, push your hips in first and then adjust each leg in turn to finish square to their leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete guide to executing the Honey Hole to Saddle transition. L
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

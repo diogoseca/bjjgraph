@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Kuzure Kesa Gatame with expert grip mechanics, finishing sequences, and counters for attacker and defender."
+description: "The Kimura from Kuzure Kesa Gatame turns an arm caught across your body into a figure four. Set it square, raise the elbow and rotate the wrist behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Kuzure Kesa Gatame with exper
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kuzure Kesa Gatame",
-  "description": "Master the Kimura shoulder lock from Kuzure Kesa Gatame with expert grip mechanics, finishing sequences, and counters for attacker and defender.",
+  "description": "The Kimura from Kuzure Kesa Gatame turns an arm caught across your body into a figure four. Set it square, raise the elbow and rotate the wrist behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura shoulder lock from Kuzure Kesa Gatame with exper
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura-from-Kuzure-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura/from-Kuzure-Kesa-Gatame" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Kimura shoulder lock from Kuzure Kesa Gatame with exper
   "@type": "DefinedTerm",
   "name": "Kimura from Kuzure Kesa Gatame",
   "description": "The Kimura from Kuzure Kesa Gatame is a figure-four shoulder lock that exploits the position's already-trapped near arm, rotating the opponent's wrist behind their back to attack the shoulder's internal-rotation limit while hip pressure denies escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

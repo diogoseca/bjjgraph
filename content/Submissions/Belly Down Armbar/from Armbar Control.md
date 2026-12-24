@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Armbar Control | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from armbar control in BJJ. Learn prone finishing mechanics, grip transitions, and high-percentage completion."
+description: "From Armbar Control, the Belly Down Armbar turns you face down when they clasp hands or stack. Plant your far foot, roll over the arm and pinch knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from armbar control in BJJ. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Armbar Control",
-  "description": "Master the belly down armbar finish from armbar control in BJJ. Learn prone finishing mechanics, grip transitions, and high-percentage completion.",
+  "description": "From Armbar Control, the Belly Down Armbar turns you face down when they clasp hands or stack. Plant your far foot, roll over the arm and pinch knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the belly down armbar finish from armbar control in BJJ. Le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Armbar Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Armbar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Armbar Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Armbar-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the belly down armbar finish from armbar control in BJJ. Le
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Armbar Control",
   "description": "The belly down armbar from armbar control is a prone armbar finish where the attacker rotates face-down over the isolated arm, driving bodyweight and gravity through the elbow to defeat the clasped-hand and stacking defenses that stop the standard supine finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

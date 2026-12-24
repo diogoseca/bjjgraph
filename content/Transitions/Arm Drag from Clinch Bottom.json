@@ -1,7 +1,7 @@
 {
   "name": "Arm Drag from Clinch Bottom",
   "summary": "The arm drag from clinch bottom is a wrestling-based back-take entry where you trap an opponent's extended arm two-on-one, drag it across your centerline, and step offline to expose their back from a disadvantaged standing clinch.",
-  "description": "Master the arm drag from clinch bottom in BJJ. Complete guide to grip mechanics, back take entries, and wrestling-based transitions for gi and no-gi.",
+  "description": "With worse grips in the Clinch, the Arm Drag from Clinch Bottom drags their wrist to your near hip as you step off line. Lock the body and take them down.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Arm Drag from Clinch Bottom Attacker",
-    "description": "Complete guide to executing the arm drag from clinch bottom. Step-by-step mechanics for grip establishment, angular footwork, and back take completion.",
+    "description": "The Arm Drag from Clinch Bottom is a back take for when their grips are better. One hand holds the wrist, the other the tricep, and you pull and step at once.",
     "overview": "As the attacker executing the arm drag from clinch bottom, your objective is to convert a disadvantageous standing clinch into dominant back control through precise grip manipulation and lateral movement. You are working from an inferior clinch position where your opponent has better grips, head position, or forward pressure, and you need to redirect their offensive energy into an exposed back. The arm drag is your highest-percentage option because it requires no superior strength or wrestling pedigree, only proper timing, grip placement, and footwork. Your success depends on identifying the moment your opponent commits an arm forward, establishing a secure two-on-one grip, and executing the pull-and-step simultaneously before they can retract or square their hips. The entire technique must happen as one fluid motion rather than a series of disconnected steps.",
     "key_principles": [
       "Two-on-one grip control: your drag hand grips their wrist while your guide hand controls at the tricep, creating a lever system that redirects their entire upper body",
@@ -381,7 +381,7 @@
   },
   "defender": {
     "name": "Arm Drag from Clinch Bottom Defender",
-    "description": "Complete guide to defending the arm drag from clinch. Recognition cues, arm retraction timing, hip re-squaring techniques, and counter-attack options.",
+    "description": "Defending the Arm Drag from Clinch Bottom, pull your arm back and keep your hips facing them. If they step past, you can shoot into their exposed hip.",
     "overview": "As the defender against the arm drag from clinch bottom, your primary objective is to prevent the attacker from accessing your back by maintaining arm discipline, hip alignment, and reactive footwork. The arm drag is dangerous because it converts a single moment of arm extension into a complete positional reversal, taking you from a dominant or neutral clinch position to giving up back control. Your defense operates on multiple layers: first, preventing the grip establishment by maintaining disciplined arm positioning; second, breaking the two-on-one grip immediately if established; third, re-squaring your hips through footwork if the attacker clears your centerline; and fourth, executing counter-attacks if the defender overcommits to the drag. Understanding when and how the arm drag is initiated allows you to shut it down at the earliest possible stage, where defense requires the least effort and carries the lowest risk.",
     "key_principles": [
       "Arm discipline: never extend your arms past your opponent's centerline without purpose, and immediately retract any arm that gets controlled by two of their hands",

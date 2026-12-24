@@ -4,7 +4,7 @@
 
 ---
 title: "Rodeo Ride to Turtle | BJJ Technique | BJJ Graph"
-description: "Master the Rodeo Ride to Turtle transition in BJJ. Learn to convert dynamic ride control into stable turtle top for systematic back attacks and submissions."
+description: "Rodeo Ride to Turtle gives up sharp attack angles for a steadier base. Anchor one grip, walk your hips in behind them and switch to a seatbelt or harness."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rodeo Ride to Turtle transition in BJJ. Learn to conver
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rodeo Ride to Turtle",
-  "description": "Master the Rodeo Ride to Turtle transition in BJJ. Learn to convert dynamic ride control into stable turtle top for systematic back attacks and submissions.",
+  "description": "Rodeo Ride to Turtle gives up sharp attack angles for a steadier base. Anchor one grip, walk your hips in behind them and switch to a seatbelt or harness.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Rodeo Ride to Turtle transition in BJJ. Learn to conver
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rodeo Ride to Turtle", "item": "https://bjjgraph.org/Transitions/Rodeo-Ride-to-Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Rodeo Ride to Turtle transition in BJJ. Learn to conver
   "@type": "DefinedTerm",
   "name": "Rodeo Ride to Turtle",
   "description": "Rodeo Ride to Turtle is a top-position transition where the attacker abandons dynamic asymmetric ride control to settle into standard turtle top, trading explosive attack angles for a stable seatbelt-to-hooks back-attack platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

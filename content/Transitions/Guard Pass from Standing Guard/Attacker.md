@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Standing Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker guide to the standing guard pass in BJJ. Master grip control, leg management, angle creation, and pass completion techniques for systematic passing."
+description: "A Guard Pass from Standing Guard needs grips stripped first. Hold both legs, read their defence, drive to one side and drop your chest across them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacker guide to the standing guard pass in BJJ. Master 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Standing Guard Attacker",
-  "description": "Complete attacker guide to the standing guard pass in BJJ. Master grip control, leg management, angle creation, and pass completion techniques for systematic passing.",
+  "description": "A Guard Pass from Standing Guard needs grips stripped first. Hold both legs, read their defence, drive to one side and drop your chest across them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacker guide to the standing guard pass in BJJ. Master 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from New York Control | BJJ Technique | BJJ Graph"
-description: "Master the guard pass from New York Control. Step-by-step system for escaping rubber guard overhook, extracting posture, and completing the pass to side control."
+description: "Guard Pass from New York Control rotates your shoulder to pull the trapped arm free, then pushes their leg off your shoulder and closes chest to chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the guard pass from New York Control. Step-by-step system f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from New York Control",
-  "description": "Master the guard pass from New York Control. Step-by-step system for escaping rubber guard overhook, extracting posture, and completing the pass to side control.",
+  "description": "Guard Pass from New York Control rotates your shoulder to pull the trapped arm free, then pushes their leg off your shoulder and closes chest to chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the guard pass from New York Control. Step-by-step system f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pass from New York Control", "item": "https://bjjgraph.org/Transitions/Guard-Pass-from-New-York-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the guard pass from New York Control. Step-by-step system f
   "@type": "DefinedTerm",
   "name": "Guard Pass from New York Control",
   "description": "The guard pass from New York Control is a top-player sequence that extracts the trapped arm from the rubber guard overhook, clears the leg off the shoulder, and drives through to side control while neutralizing triangle, omoplata, and gogoplata threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

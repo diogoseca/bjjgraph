@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Kimura from Standing Position | BJJ Submission | BJJ Graph"
-description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Reverse Kimura from Standing Position changes the grip, and with it the angle on the shoulder. Isolate the arm, thread yours through and turn."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Kimura from Standing Position",
-  "description": "Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Reverse Kimura from Standing Position changes the grip, and with it the angle on the shoulder. Isolate the arm, thread yours through and turn.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Reverse Kimura from Standing Position", "item": "https://bjjgraph.org/Submissions/Reverse-Kimura-from-Standing-Position" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Reverse Kimura from Standing Position", "item": "https://bjjgraph.org/Submissions/Reverse-Kimura/from-Standing-Position" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols
   "@type": "DefinedTerm",
   "name": "Reverse Kimura from Standing Position",
   "description": "The Reverse Kimura from Standing Position is a shoulder lock that traps the opponent's arm in a reversed figure-four grip—forearm in front rather than behind—to drive internal rotation, entered from standing clinches, front headlocks, and turtle scrambles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

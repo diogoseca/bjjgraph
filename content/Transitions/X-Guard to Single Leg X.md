@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard to Single Leg X | BJJ Technique | BJJ Graph"
-description: "Master the X-Guard to Single Leg X transition in BJJ. Learn leg reconfiguration mechanics, timing windows, and pathways to sweeps and leg entanglements."
+description: "X-Guard to Single Leg X swaps a double hook for a wrap round one ankle and a hip hook. The bottom player gains paths to sweeps and leg entanglements."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the X-Guard to Single Leg X transition in BJJ. Learn leg re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard to Single Leg X",
-  "description": "Master the X-Guard to Single Leg X transition in BJJ. Learn leg reconfiguration mechanics, timing windows, and pathways to sweeps and leg entanglements.",
+  "description": "X-Guard to Single Leg X swaps a double hook for a wrap round one ankle and a hip hook. The bottom player gains paths to sweeps and leg entanglements.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the X-Guard to Single Leg X transition in BJJ. Learn leg re
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "X-Guard to Single Leg X", "item": "https://bjjgraph.org/Transitions/X-Guard-to-Single-Leg-X" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the X-Guard to Single Leg X transition in BJJ. Learn leg re
   "@type": "DefinedTerm",
   "name": "X-Guard to Single Leg X",
   "description": "X-Guard to Single Leg X is a bottom-position reconfiguration that trades the X-Guard's bilateral leg hooks for a single-leg ankle wrap plus an active hip hook, opening direct pathways to sweeps and modern leg-lock entanglements.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

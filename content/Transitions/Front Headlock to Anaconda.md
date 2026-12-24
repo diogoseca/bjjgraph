@@ -4,7 +4,7 @@
 
 ---
 title: "Front Headlock to Anaconda | BJJ Technique | BJJ Graph"
-description: "Learn Front Headlock to Anaconda in BJJ. Step-by-step execution from Front Headlock to Anaconda Control. Success: Beginner 30%, Intermediate 50%, Advanced 68%."
+description: "From Front Headlock to Anaconda Control: drive the head down with your shoulder, thread the choking arm across the neck, trap the near arm and roll."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Front Headlock to Anaconda in BJJ. Step-by-step execution fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Front Headlock to Anaconda",
-  "description": "Learn Front Headlock to Anaconda in BJJ. Step-by-step execution from Front Headlock to Anaconda Control. Success: Beginner 30%, Intermediate 50%, Advanced 68%.",
+  "description": "From Front Headlock to Anaconda Control: drive the head down with your shoulder, thread the choking arm across the neck, trap the near arm and roll.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Front Headlock to Anaconda in BJJ. Step-by-step execution fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Front Headlock to Anaconda", "item": "https://bjjgraph.org/Transitions/Front-Headlock-to-Anaconda" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Front Headlock to Anaconda in BJJ. Step-by-step execution fr
   "@type": "DefinedTerm",
   "name": "Front Headlock to Anaconda",
   "description": "Front Headlock to Anaconda is a finishing sequence where you thread your choking arm across a bent-over opponent's neck, trap their near arm inside the loop, and roll to lock the constricting anaconda choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

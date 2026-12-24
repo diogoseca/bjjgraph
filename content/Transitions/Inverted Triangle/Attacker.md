@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Inverted Triangle in BJJ. Attacking perspective with setup requirements, step-by-step execution, counter management, and finishing mechanics."
+description: "The Inverted Triangle answers a turned shoulder in your triangle. Squeeze your knees, reach for their far hip and rotate to choke from behind the neck."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute the Inverted Triangle in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Triangle Attacker",
-  "description": "How to execute the Inverted Triangle in BJJ. Attacking perspective with setup requirements, step-by-step execution, counter management, and finishing mechanics.",
+  "description": "The Inverted Triangle answers a turned shoulder in your triangle. Squeeze your knees, reach for their far hip and rotate to choke from behind the neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "How to execute the Inverted Triangle in BJJ. Attacking perspective
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

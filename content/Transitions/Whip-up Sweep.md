@@ -4,7 +4,7 @@
 
 ---
 title: "Whip-up Sweep | BJJ Technique | BJJ Graph"
-description: "Learn Whip-up Sweep from Lockdown in BJJ. Momentum-based reversal using leg entanglement to reach top. Success: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Whip-up Sweep starts in Lockdown with an underhook. Stretch the legs and drive the upper body up in the same moment to reach Dogfight Position."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Whip-up Sweep from Lockdown in BJJ. Momentum-based reversal 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Whip-up Sweep",
-  "description": "Learn Whip-up Sweep from Lockdown in BJJ. Momentum-based reversal using leg entanglement to reach top. Success: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Whip-up Sweep starts in Lockdown with an underhook. Stretch the legs and drive the upper body up in the same moment to reach Dogfight Position.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Whip-up Sweep from Lockdown in BJJ. Momentum-based reversal 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Whip-up Sweep", "item": "https://bjjgraph.org/Transitions/Whip-up-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Whip-up Sweep from Lockdown in BJJ. Momentum-based reversal 
   "@type": "DefinedTerm",
   "name": "Whip-up Sweep",
   "description": "The Whip-up Sweep is 10th Planet's primary lockdown reversal, where the bottom player coordinates a figure-four leg extension with an underhook-driven upward whip to off-balance a forward-pressuring opponent and rise into the dogfight position or top control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook Adjustment Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Outside Heel Hook Adjustment in BJJ. Recognition cues, defensive options, and escape strategies from Ushiro Ashi-Garami."
+description: "Defending the Outside Heel Hook Adjustment starts with flexing your foot. While their hands move to the heel, strip the grip or keep rolling to turtle."
 ---
 
 
@@ -83,7 +83,7 @@ description: "How to defend against Outside Heel Hook Adjustment in BJJ. Recogni
       "name": "They have the figure-four on your heel but haven't rotated yet: what are your options?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Attack the figure-four grip directly by wedging both hands between their wrists to break the lock. Simultaneously rotate your knee outward to reduce finishing angle. If you cannot break the grip within 2-3 seconds, strongly consider tapping—heel hooks damage knee ligaments before pain signals arrive, and the finishing rotation from an established figure-four is extremely difficult to survive."
+        "text": "Attack the figure-four grip directly by wedging both hands between their wrists to break the lock. Simultaneously rotate your knee outward to reduce finishing angle. If you cannot break the grip at once, tap—heel hooks damage knee ligaments before pain signals arrive, and the finishing rotation from an established figure-four is extremely difficult to survive."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Outside Heel Hook Adjustment in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook Adjustment Defender",
-  "description": "How to defend against Outside Heel Hook Adjustment in BJJ. Recognition cues, defensive options, and escape strategies from Ushiro Ashi-Garami.",
+  "description": "Defending the Outside Heel Hook Adjustment starts with flexing your foot. While their hands move to the heel, strip the grip or keep rolling to turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Outside Heel Hook Adjustment in BJJ. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

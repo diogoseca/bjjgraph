@@ -1,7 +1,7 @@
 {
   "name": "Lockdown Break and Pass",
   "summary": "The Lockdown Break and Pass is a top-player escape-to-pass from the Electric Chair where you limp the trapped leg, break the opponent's foot triangle, and drive straight into a guard pass rather than settling back in half guard.",
-  "description": "Master Lockdown Break and Pass in BJJ. Systematic leg extraction from Electric Chair to Side Control with limp leg concept and immediate passing.",
+  "description": "The Lockdown Break and Pass gets you out of the Electric Chair. Drive your chest forward, relax the trapped leg, open their foot triangle and pass.",
   "tags": [
     "bjj",
     "transition",
@@ -98,7 +98,7 @@
   ],
   "attacker": {
     "name": "Lockdown Break and Pass Attacker",
-    "description": "How to execute Lockdown Break and Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Lockdown Break and Pass goes straight past the guard instead of settling in Half Guard. Split their feet by hand or knee, then cut your knee across.",
     "overview": "The Lockdown Break and Pass is the essential counter-technique when trapped in an opponent's lockdown from the Electric Chair position. This systematic escape addresses one of the most frustrating predicaments in modern BJJ—being caught in the 10th Planet lockdown system where your leg is figure-four trapped and your opponent is generating powerful sweeping and submission pressure through hip extension and the Electric Chair mechanics.\n\nThe technique centers on methodically breaking the lockdown's foot triangle configuration while maintaining forward pressure and upper body control. Success requires understanding that the lockdown's power comes from the figure-four leg entanglement, and that breaking this structure requires addressing the foot position first rather than simply trying to yank the trapped leg free. The limp leg concept—relaxing your trapped leg to reduce the grip effectiveness—combined with systematic knee pressure to open the triangle creates the mechanical advantage needed to extract your leg.\n\nStrategically, the Lockdown Break and Pass transforms a defensive scramble into offensive advancement. Rather than merely escaping back to a neutral half guard position, the technique channels the escape momentum directly into a passing sequence, typically finishing in side control. This prevents the opponent from immediately re-engaging the lockdown and capitalizes on the positional disruption caused by breaking their primary control structure.",
     "key_principles": [
       "Apply consistent forward chest pressure throughout the escape to limit opponent's ability to extend hips and maximize Electric Chair pressure",
@@ -410,7 +410,7 @@
   },
   "defender": {
     "name": "Lockdown Break and Pass Defender",
-    "description": "How to defend against Lockdown Break and Pass in BJJ. Recognition cues, defensive options, and strategies to maintain lockdown control.",
+    "description": "Stopping the Lockdown Break and Pass from the bottom, you guard the foot triangle, threaten the Old School sweep or move under into Deep Half Guard.",
     "overview": "As the defender in the Lockdown Break and Pass scenario, you are the bottom player maintaining the lockdown from half guard while your opponent works to extract their trapped leg and pass your guard. Your goal is to preserve the lockdown configuration, prevent the foot triangle from being broken, and either maintain your attacking position in the Electric Chair or transition to an alternative guard that keeps you offensive. The defender holds a significant structural advantage through the figure-four leg entanglement, but must actively manage the position against a methodical escape attempt.\n\nThe primary defensive strategy revolves around maintaining tension on the lockdown throughout the opponent's escape attempts. When they relax their trapped leg using the limp leg concept, you must compensate by increasing hip extension and pulling your heel deeper to maintain control. When they attempt to break the foot triangle with their hands, you redirect their attention by threatening sweeps or submissions that force them to abandon the break attempt. The lockdown's power comes from the figure-four structure—as long as that structure remains intact, you maintain significant control regardless of the opponent's upper body positioning.\n\nStrategically, if the lockdown is compromised despite your best defensive efforts, transitioning to Deep Half Guard represents your best recovery option. By diving underneath toward the opponent's far hip as the lockdown loosens, you convert one controlling position into another rather than conceding the pass. This transition must be executed before the opponent fully extracts their leg, making early recognition of a failing lockdown essential for maintaining offensive pressure from bottom.",
     "key_principles": [
       "Maintain constant tension on the lockdown by actively pulling your heel down and extending your hips to prevent the limp leg concept from creating extraction space",

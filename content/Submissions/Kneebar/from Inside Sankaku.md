@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Inside Sankaku in BJJ. Complete finishing guide covering setup mechanics, hip extension technique, defensive counters, and safety protocols."
+description: "The Kneebar from Inside Sankaku is there when they hide their heel. Grip the ankle under your armpit, squeeze the thigh and extend your hips into the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Inside Sankaku in BJJ. Complete finishing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Inside Sankaku",
-  "description": "Master the kneebar from Inside Sankaku in BJJ. Complete finishing guide covering setup mechanics, hip extension technique, defensive counters, and safety protocols.",
+  "description": "The Kneebar from Inside Sankaku is there when they hide their heel. Grip the ankle under your armpit, squeeze the thigh and extend your hips into the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from Inside Sankaku in BJJ. Complete finishing 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Sankaku" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Sankaku" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the kneebar from Inside Sankaku in BJJ. Complete finishing 
   "@type": "DefinedTerm",
   "name": "Kneebar from Inside Sankaku",
   "description": "The kneebar from Inside Sankaku is a secondary leg attack that exploits the entanglement's leg isolation to hyperextend the opponent's knee via hip extension, capitalizing on the heel-hiding defense to the inside heel hook.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

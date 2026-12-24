@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Ushiro Kesa Gatame Bottom escape techniques. Complete defensive guide covering frames, hip escapes, and transitions with systematic approach to guard recovery."
+description: "Ushiro Kesa Gatame Bottom calls for early frames with your free arm. Tuck your chin, shrimp away from their weight and bridge to disrupt their base."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Ushiro Kesa Gatame Bottom escape techniques. Complete defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame Bottom",
-  "description": "Master Ushiro Kesa Gatame Bottom escape techniques. Complete defensive guide covering frames, hip escapes, and transitions with systematic approach to guard recovery.",
+  "description": "Ushiro Kesa Gatame Bottom calls for early frames with your free arm. Tuck your chin, shrimp away from their weight and bridge to disrupt their base.",
   "alternateName": ["Reverse Scarf Hold", "Reverse Kesa Gatame"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master Ushiro Kesa Gatame Bottom escape techniques. Complete defen
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ushiro Kesa Gatame Bottom",
-      "item": "https://bjjgraph.org/Positions/Ushiro-Kesa-Gatame-Bottom"
+      "item": "https://bjjgraph.org/Positions/Side-Control/Ushiro-Kesa-Gatame/Bottom"
     }
   ]
 }

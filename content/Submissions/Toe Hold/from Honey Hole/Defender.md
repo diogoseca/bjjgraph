@@ -129,19 +129,19 @@ description: "Defend the toe hold from Honey Hole in BJJ. Recognition cues, esca
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Honey-Hole/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Honey-Hole/Defender"
     }
   ]
 }

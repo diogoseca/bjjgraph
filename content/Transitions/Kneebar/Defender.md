@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. Recognition cues, defensive options, and escape strategies for leg lock defense."
+description: "Defending the Kneebar from Backside 50-50, bend your knee at once and turn your hip toward them. Push them off with your free leg or roll into them."
 ---
 
 
@@ -67,7 +67,7 @@ description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. R
       "name": "How do you tell positional kneebar pressure from dangerous finishing pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Safe positional pressure feels like tightness and compression around your leg without genuine extension against the knee joint. Dangerous finishing pressure is characterized by a distinct stretching sensation at the knee as the attacker drives their hips forward while your ankle is anchored. If your knee remains bent, the pressure is positional. If you feel your knee being forcefully straightened with increasing extension, that is finishing pressure requiring immediate tap if you cannot re-bend."
+        "text": "Safe positional pressure feels like tightness and compression around your leg without genuine extension against the knee joint. Dangerous finishing pressure begins when your leg is pulled straight while your ankle is anchored. Do not wait for a stretch at the knee. If your knee remains bent, the pressure is positional. If you feel your knee being forcefully straightened with increasing extension, that is finishing pressure requiring immediate tap if you cannot re-bend."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. R
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Defender",
-  "description": "How to defend and escape the Kneebar from Backside 50-50 in BJJ. Recognition cues, defensive options, and escape strategies for leg lock defense.",
+  "description": "Defending the Kneebar from Backside 50-50, bend your knee at once and turn your hip toward them. Push them off with your free leg or roll into them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. R
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -320,10 +320,10 @@ When the attacker has deep control and knee bend alone is insufficient, roll you
 - **Consequence**: A skilled attacker will follow and counter any single defensive response. Relying solely on knee bend, push, or roll allows the attacker to predict and neutralize your defense
 - **Correction**: Chain defensive options: bend the knee first, then strip grips, then boot and push. If all fail, roll toward the attacker as a last resort. Each defense flows naturally into the next when the previous one is partially successful
 
-### 5. Panicking and tapping prematurely before the attacker has established real hyperextension pressure
+### 5. Waiting for hard pressure on a leg that is already straight
 
-- **Consequence**: Conceding a submission that you could have escaped, losing the match or training exchange unnecessarily. Some practitioners feel positional control and mistake it for finishing pressure
-- **Correction**: Learn to distinguish between positional control pressure and actual hyperextension on the joint. If your knee is bent, you are safe regardless of how tight their grip feels. Only tap when you feel genuine extension pressure against a straightened knee that you cannot re-bend
+- **Consequence**: The ligaments can tear before you feel pain. A tight grip on a bent knee is only control, but a straight leg that will not bend again is the finish
+- **Correction**: While your knee is bent, keep working. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift, and do not wait for pain
 
 
 

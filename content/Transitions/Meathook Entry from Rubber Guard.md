@@ -4,7 +4,7 @@
 
 ---
 title: "Meathook Entry from Rubber Guard | BJJ Technique | BJJ Graph"
-description: "Master the Meathook Entry from Rubber Guard. Complete 10th Planet guide to climbing the shin over the trapped arm into Meathook overhook control with setup and counters."
+description: "Meathook Entry from Rubber Guard walks your shin up their back until it clears the shoulder, then hooks over the trapped arm to break their posture."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Meathook Entry from Rubber Guard. Complete 10th Planet 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Meathook Entry from Rubber Guard",
-  "description": "Master the Meathook Entry from Rubber Guard. Complete 10th Planet guide to climbing the shin over the trapped arm into Meathook overhook control with setup and counters.",
+  "description": "Meathook Entry from Rubber Guard walks your shin up their back until it clears the shoulder, then hooks over the trapped arm to break their posture.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Meathook Entry from Rubber Guard. Complete 10th Planet 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Meathook Entry from Rubber Guard", "item": "https://bjjgraph.org/Transitions/Meathook-Entry-from-Rubber-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Meathook Entry from Rubber Guard. Complete 10th Planet 
   "@type": "DefinedTerm",
   "name": "Meathook Entry from Rubber Guard",
   "description": "Meathook Entry from Rubber Guard is a 10th Planet progression where the bottom player climbs the controlling leg high over the opponent's trapped arm and shoulder, hooking the shin across the tricep to isolate the limb and break posture into Meathook control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

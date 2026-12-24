@@ -1,7 +1,7 @@
 {
   "name": "Estima Lock from Saddle",
   "summary": "The Estima Lock from Saddle is a foot lock that seals the opponent's foot in your armpit and forces dorsiflexion through back extension, attacking the Lisfranc joint and ankle ligaments as the highest-percentage counter to heel hook defense.",
-  "description": "Learn the Estima Lock from Saddle position with expert finishing mechanics, grip details, safety protocols, and defensive strategies for BJJ practitioners.",
+  "description": "From Saddle, the Estima Lock catches a foot flexed to escape your heel hook threat. Seal it in your armpit, elbow to ribs, and extend your back.",
   "tags": [
     "bjj",
     "submission",
@@ -156,7 +156,7 @@
   ],
   "attacker": {
     "name": "Estima Lock from Saddle Attacker",
-    "description": "Master the Estima Lock attack from Saddle with step-by-step execution, grip mechanics, common counters, and progressive training drills for competition.",
+    "description": "A Saddle Estima Lock begins with a real heel hook threat. When they turn the knee in and flex the ankle, reach over the foot and trap it under your arm.",
     "overview": "Attacking with the Estima Lock from Saddle requires precise transition from heel hook positioning to foot capture without sacrificing the leg entanglement that makes the position dominant. The key insight is that the Estima Lock becomes available precisely when heel hook defense is strongest—the opponent's act of hiding their heel rotates their foot into the ideal orientation for the Estima Lock grip. Mastering this transition creates a submission system where the opponent's best defense to one attack feeds directly into the setup for the next, eliminating safe resting positions from bottom Saddle and forcing a genuine submission dilemma that compounds with each defensive cycle.",
     "key_principles": [
       "Maintain Saddle leg entanglement throughout the entire transition—never sacrifice lower body control to chase the foot",
@@ -547,7 +547,7 @@
       },
       {
         "question": "When should you tap to the Estima Lock from Saddle to prevent serious injury?",
-        "answer": "Tap immediately when you feel the foot fully trapped in the attacker's armpit with the elbow closed and any back extension pressure beginning. Do not wait for pain—the Lisfranc joint area can sustain ligament tears and fractures with minimal warning sensation before structural failure. If you feel any popping, sharp pain in the midfoot or ankle, or your foot being bent beyond its normal range, tap instantly. In training, err heavily toward early tapping. A missed training session is always preferable to a foot injury requiring weeks or months of rehabilitation.",
+        "answer": "Tap immediately when you feel the foot fully trapped in the attacker's armpit with the elbow closed and any back extension pressure beginning. Do not wait for pain—the Lisfranc joint area can sustain ligament tears and fractures with minimal warning sensation before structural failure. If you feel any popping or sharp pain in the midfoot or ankle, or your foot is bent beyond its normal range, you are late: tap instantly. In training, err heavily toward early tapping. A missed training session is always preferable to a foot injury requiring weeks or months of rehabilitation.",
         "safety_critical": true,
         "answer_line": "Tap as extension pressure begins",
         "distractors": {

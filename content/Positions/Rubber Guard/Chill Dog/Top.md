@@ -122,13 +122,13 @@ description: "Chill Dog top perspective: Keep the free hand available for framin
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Chill Dog Top",
-      "item": "https://bjjgraph.org/Positions/Chill-Dog-Top"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Chill-Dog/Top"
     }
   ]
 }

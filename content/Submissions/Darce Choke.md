@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Darce Choke in BJJ. Complete guide covering setup requirements, finishing mechanics, safety protocols, and defensive strategies from multiple positions."
+description: "The Darce Choke threads one arm under their near armpit and across the neck. A figure four closes it, using their trapped shoulder against their neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Darce Choke in BJJ. Complete guide covering setup requi
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Darce Choke",
-  "description": "Master the Darce Choke in BJJ. Complete guide covering setup requirements, finishing mechanics, safety protocols, and defensive strategies from multiple positions.",
+  "description": "The Darce Choke threads one arm under their near armpit and across the neck. A figure four closes it, using their trapped shoulder against their neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Darce Choke in BJJ. Complete guide covering setup requi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Darce Choke", "item": "https://bjjgraph.org/Submissions/Darce-Choke" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master the Darce Choke in BJJ. Complete guide covering setup requi
   "@type": "DefinedTerm",
   "name": "Darce Choke",
   "description": "The Darce is a no-gi arm-triangle blood choke that threads one arm under the opponent's near armpit and across their neck, then closes a figure-four to compress both carotids using their own trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

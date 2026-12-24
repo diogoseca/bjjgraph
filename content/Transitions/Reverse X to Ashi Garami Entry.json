@@ -1,7 +1,7 @@
 {
   "name": "Reverse X to Ashi Garami Entry",
   "summary": "Reverse X to Ashi Garami Entry is a bottom-game transition that reconfigures the hooks of Reverse X-Guard into an Ashi Garami leg entanglement, converting a defended sweep into a heel-hook-threatening leg attack.",
-  "description": "Master Reverse X to Ashi Garami Entry in BJJ. Transition from Reverse X-Guard to leg entanglement. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Reverse X to Ashi Garami Entry keeps the main hook behind the knee the whole way. Lift, move the second leg across and clamp the knee line.",
   "tags": [
     "bjj",
     "transition",
@@ -97,7 +97,7 @@
   ],
   "attacker": {
     "name": "Reverse X to Ashi Garami Entry Attacker",
-    "description": "How to execute Reverse X to Ashi Garami Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Reverse X to Ashi Garami Entry turns a stuffed sweep into a leg attack. Raise your hips, bring the second leg across their waist and pinch your knees tight.",
     "overview": "The Reverse X to Ashi Garami Entry converts the sweeping platform of Reverse X-Guard into a leg entanglement that threatens heel hooks and other leg submissions. The attacker maintains the primary hook behind the opponent's knee throughout the transition while reconfiguring their secondary leg to complete the Ashi Garami structure. This technique capitalizes on the opponent's defensive reactions to sweep attempts, punishing base widening and weight shifting with immediate leg entanglement entries.\n\nThe entry demands precise coordination between hip elevation, grip transfer, and leg reconfiguration. The attacker must time the transition when the opponent's weight distribution creates vulnerability, then execute a fluid secondary leg transfer that establishes the cross-body clamp defining Ashi Garami. Once the structure is complete, immediate knee line control determines whether the position produces submission threats or allows escape.",
     "key_principles": [
       "Maintain the primary hook behind the opponent's knee throughout the entire transition to preserve control",
@@ -414,7 +414,7 @@
   },
   "defender": {
     "name": "Reverse X to Ashi Garami Entry Defender",
-    "description": "How to defend against Reverse X to Ashi Garami Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Atop Reverse X, stop the Reverse X to Ashi Garami Entry while their second leg is moving. Backstep your leg free, smash forward or post and pull out.",
     "overview": "Defending against the Reverse X to Ashi Garami Entry requires the top player to recognize the transition early and disrupt the secondary leg transfer before the Ashi Garami structure completes. The defender's primary advantage is that this transition requires the attacker to release their secondary hook momentarily, creating a window where the entanglement is at its weakest. By understanding the mechanical sequence, the top player can time defensive actions to exploit this vulnerability rather than reacting after the position is fully established.\n\nThe defensive strategy follows a hierarchy: first, prevent the entry entirely by maintaining forward pressure and denying the attacker space for hip elevation; second, if the transition begins, backstep or drive forward to disrupt the secondary leg transfer; third, if Ashi Garami is partially established, immediately address knee line by straightening the trapped leg and fighting the cross-body clamp before the attacker consolidates control. Early intervention is exponentially more effective than late-stage defense.",
     "key_principles": [
       "Recognize the transition early by monitoring the attacker's secondary leg movement and hip elevation",

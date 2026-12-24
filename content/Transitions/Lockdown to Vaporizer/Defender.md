@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown to Vaporizer Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Transition to Vaporizer in BJJ. Learn to recognize the whip-up setup, maintain base, neutralize the underhook, and escape back to stable half guard top."
+description: "Against Lockdown to Vaporizer from the top, you deny the underhook with a whizzer and crossface, flatten them or sprawl wide so the whip-up cannot roll you."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending the Transition to Vaporizer in BJJ. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown to Vaporizer Defender",
-  "description": "Complete guide to defending the Transition to Vaporizer in BJJ. Learn to recognize the whip-up setup, maintain base, neutralize the underhook, and escape back to stable half guard top.",
+  "description": "Against Lockdown to Vaporizer from the top, you deny the underhook with a whizzer and crossface, flatten them or sprawl wide so the whip-up cannot roll you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to defending the Transition to Vaporizer in BJJ. Le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

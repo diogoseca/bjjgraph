@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Position Recovery | BJJ Technique | BJJ Graph"
-description: "Master Inside Position Recovery from Leg Drag Control bottom. Step-by-step escape to Butterfly Guard covering frame mechanics, hip escape timing, and butterfly hook insertion."
+description: "Caught in Leg Drag Control, use Inside Position Recovery: push off your posted foot, draw the trapped knee back to you and put butterfly hooks inside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inside Position Recovery from Leg Drag Control bottom. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Position Recovery",
-  "description": "Master Inside Position Recovery from Leg Drag Control bottom. Step-by-step escape to Butterfly Guard covering frame mechanics, hip escape timing, and butterfly hook insertion.",
+  "description": "Caught in Leg Drag Control, use Inside Position Recovery: push off your posted foot, draw the trapped knee back to you and put butterfly hooks inside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Inside Position Recovery from Leg Drag Control bottom. Step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Position Recovery", "item": "https://bjjgraph.org/Transitions/Inside-Position-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Inside Position Recovery from Leg Drag Control bottom. Step
   "@type": "DefinedTerm",
   "name": "Inside Position Recovery",
   "description": "Inside Position Recovery is a bottom-player escape from leg drag control that uses framing and a precisely timed hip escape to extract the trapped leg and insert a butterfly hook, converting a passing-defense crisis into an offensive butterfly guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

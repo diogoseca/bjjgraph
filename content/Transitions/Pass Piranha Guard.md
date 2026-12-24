@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Piranha Guard | BJJ Technique | BJJ Graph"
-description: "Learn how to pass Piranha Guard in BJJ. Systematic grip-breaking, posture management, and passing sequences against this advanced lapel-based guard."
+description: "Pass Piranha Guard strips the lapel threaded between their legs. Anchor on the pants, widen your base, clear the most dangerous grip first and pass to the side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn how to pass Piranha Guard in BJJ. Systematic grip-breaking, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Piranha Guard",
-  "description": "Learn how to pass Piranha Guard in BJJ. Systematic grip-breaking, posture management, and passing sequences against this advanced lapel-based guard.",
+  "description": "Pass Piranha Guard strips the lapel threaded between their legs. Anchor on the pants, widen your base, clear the most dangerous grip first and pass to the side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn how to pass Piranha Guard in BJJ. Systematic grip-breaking, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Piranha Guard", "item": "https://bjjgraph.org/Transitions/Pass-Piranha-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn how to pass Piranha Guard in BJJ. Systematic grip-breaking, 
   "@type": "DefinedTerm",
   "name": "Pass Piranha Guard",
   "description": "Pass Piranha Guard is a systematic gi guard-passing method that defeats the lapel-fed-through-the-legs Piranha Guard by stripping grips in threat-priority order, clearing the threaded collar, then committing to a lateral pass into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

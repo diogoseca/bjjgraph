@@ -4,7 +4,7 @@
 
 ---
 title: "Clock Choke from Rodeo Ride Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Clock Choke from Rodeo Ride. Step-by-step lapel feed, walking arc mechanics, and finishing pressure from dynamic turtle control."
+description: "The Clock Choke from Rodeo Ride works in stages: a back take threat, the deep collar, a second grip, then a walk past the head with hips pressing down."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to attack with the Clock Choke from Rodeo Ride. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clock Choke from Rodeo Ride Attacker",
-  "description": "Learn to attack with the Clock Choke from Rodeo Ride. Step-by-step lapel feed, walking arc mechanics, and finishing pressure from dynamic turtle control.",
+  "description": "The Clock Choke from Rodeo Ride works in stages: a back take threat, the deep collar, a second grip, then a walk past the head with hips pressing down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to attack with the Clock Choke from Rodeo Ride. Step-by-step
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Clock Choke from Rodeo Ride",
-      "item": "https://bjjgraph.org/Submissions/Clock-Choke-from-Rodeo-Ride"
+      "item": "https://bjjgraph.org/Submissions/Clock-Choke/from-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Clock-Choke-from-Rodeo-Ride/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Clock-Choke/from-Rodeo-Ride/Attacker"
     }
   ]
 }

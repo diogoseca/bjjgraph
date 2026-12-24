@@ -1,7 +1,7 @@
 {
   "name": "Pass Shin-to-Shin Guard",
   "summary": "Pass Shin-to-Shin Guard is the top-game sequence for defeating a perpendicular shin connection: win the upper-body grip battle, clear the shin through lateral angle changes rather than forward pressure, then advance immediately into side control.",
-  "description": "Master passing Shin-to-Shin Guard in BJJ. Learn shin clearing mechanics, pressure passing sequences, and countering guard transitions to secure side control.",
+  "description": "Pass Shin-to-Shin Guard starts with the grip fight. Then circle away from their shin to clear it instead of pushing forward, and drive your lead knee across.",
   "tags": [
     "guard passing",
     "shin-to-shin",
@@ -118,7 +118,7 @@
   ],
   "attacker": {
     "name": "Pass Shin-to-Shin Guard Attacker",
-    "description": "Complete attacking guide to passing Shin-to-Shin Guard. Step-by-step shin clearing sequences, grip strategies, and passing progressions to achieve side control against modern open guard systems.",
+    "description": "Pass Shin-to-Shin Guard wins the sleeves and upper body first. Circle away from the connected shin, clear it with your hips and cut your knee across.",
     "overview": "Passing Shin-to-Shin Guard from the attacker's perspective demands patience and systematic execution rather than explosive forward drives. The passer must sequence their attack correctly: establish upper body grip dominance, neutralize the shin connection through angle changes and controlled clearing mechanics, then immediately convert to a passing sequence before the guard player can recompose. The critical timing window opens when the shin connection weakens—hesitation at this point allows guard reestablishment, while premature advancement before clearing exposes you to sweeps and transitions. The entire sequence rewards the passer who reads the guard player's reactions and adapts their clearing approach accordingly.",
     "key_principles": [
       "Establish upper body grip dominance before addressing the shin connection to disable the guard player's distance management system",
@@ -390,7 +390,7 @@
   },
   "defender": {
     "name": "Pass Shin-to-Shin Guard Defender",
-    "description": "Complete defensive guide against Shin-to-Shin Guard passing attempts. Recognition cues, guard retention strategies, and transition timing to counter passes and maintain guard integrity.",
+    "description": "Against Pass Shin-to-Shin Guard, keep your shin pushing and change its angle. As they clear it, shoot under for Single Leg X or catch Half Guard.",
     "overview": "Defending against shin-to-shin guard passes requires understanding the passer's sequential attack pattern and disrupting it at the earliest possible stage. The guard player's primary advantage is that the shin connection creates constant off-balancing pressure that the passer must address before safely advancing. Effective defense means recognizing when the passer begins their clearing sequence and either reinforcing the connection, transitioning to a more favorable guard position, or exploiting the passer's compromised base during clearing to initiate sweeps and entries. The defender who waits passively for the pass to develop has already lost—proactive recognition and early response are essential for guard retention against skilled passers.",
     "key_principles": [
       "Maintain active shin pressure with constant angle adjustment to resist systematic clearing attempts rather than holding statically",

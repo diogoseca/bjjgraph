@@ -4,7 +4,7 @@
 
 ---
 title: "Back Step | BJJ Technique | BJJ Graph"
-description: "Master the Back Step pass in BJJ. Essential leg entanglement counter and pressure passing technique from outside ashi-garami to side control."
+description: "The Back Step breaks Outside Ashi-Garami from on top. Your chest drives forward as the trapped leg circles back over their body, and you land in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Step pass in BJJ. Essential leg entanglement count
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Step",
-  "description": "Master the Back Step pass in BJJ. Essential leg entanglement counter and pressure passing technique from outside ashi-garami to side control.",
+  "description": "The Back Step breaks Outside Ashi-Garami from on top. Your chest drives forward as the trapped leg circles back over their body, and you land in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Back Step pass in BJJ. Essential leg entanglement count
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Step", "item": "https://bjjgraph.org/Transitions/Back-Step" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Back Step pass in BJJ. Essential leg entanglement count
   "@type": "DefinedTerm",
   "name": "Back Step",
   "description": "The Back Step is a guard pass and leg-entanglement escape in which the top player circles their trapped leg backward over the opponent's body while driving chest pressure forward, breaking outside ashi-garami and arriving in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

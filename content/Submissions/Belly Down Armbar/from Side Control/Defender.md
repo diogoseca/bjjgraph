@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the belly down armbar from side control. Recognition cues, early prevention, grip defense, and escape techniques to survive this high-finish submission."
+description: "Pinned in Side Control, clasp your hands to stop the Belly Down Armbar. During the step over, turn into them and slide a knee in to recover guard."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Learn to defend the belly down armbar from side control. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Side Control Defender",
-  "description": "Learn to defend the belly down armbar from side control. Recognition cues, early prevention, grip defense, and escape techniques to survive this high-finish submission.",
+  "description": "Pinned in Side Control, clasp your hands to stop the Belly Down Armbar. During the step over, turn into them and slide a knee in to recover guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,19 +115,19 @@ description: "Learn to defend the belly down armbar from side control. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Side-Control/Defender"
     }
   ]
 }

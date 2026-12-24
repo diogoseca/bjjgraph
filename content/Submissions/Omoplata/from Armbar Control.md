@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Armbar Control | BJJ Submission | BJJ Graph"
-description: "Master the omoplata from armbar control in BJJ. Complete guide covering chain attack mechanics, finishing details, defensive strategies, and training drills."
+description: "The Omoplata from Armbar Control answers a bent arm. Keep the wrist, swing your far leg over their head, sit up and hold the far hip so they cannot roll."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata from armbar control in BJJ. Complete guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Armbar Control",
-  "description": "Master the omoplata from armbar control in BJJ. Complete guide covering chain attack mechanics, finishing details, defensive strategies, and training drills.",
+  "description": "The Omoplata from Armbar Control answers a bent arm. Keep the wrist, swing your far leg over their head, sit up and hold the far hip so they cannot roll.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the omoplata from armbar control in BJJ. Complete guide cov
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Armbar Control", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Armbar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Armbar Control", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Armbar-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the omoplata from armbar control in BJJ. Complete guide cov
   "@type": "DefinedTerm",
   "name": "Omoplata from Armbar Control",
   "description": "The Omoplata from Armbar Control is a chain shoulder lock where the attacker exploits the opponent's bent-arm armbar defense by swinging a leg over their head to trap and internally rotate the shoulder for the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

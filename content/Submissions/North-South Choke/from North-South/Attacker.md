@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from North-South Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the North-South Choke from North-South. Step-by-step guide to setup, grip placement, shoulder pressure, and finishing mechanics for this blood choke."
+description: "The North-South Choke from North-South hides its setup under chest pressure. Walk toward the choking side, thread your arm deep and turn your hips down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the North-South Choke from North-South. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from North-South Attacker",
-  "description": "Learn to attack with the North-South Choke from North-South. Step-by-step guide to setup, grip placement, shoulder pressure, and finishing mechanics for this blood choke.",
+  "description": "The North-South Choke from North-South hides its setup under chest pressure. Walk toward the choking side, thread your arm deep and turn your hips down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the North-South Choke from North-South. Step-
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from North-South",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-North-South"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-North-South"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-North-South/Attacker"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-North-South/Attacker"
     }
   ]
 }

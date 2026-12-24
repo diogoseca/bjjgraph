@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook Defense Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master heel hook defense escape execution from Honey Hole bottom. Step-by-step rotational escape mechanics, grip fighting sequences, and guard recovery protocols for leg lock survival."
+description: "The Heel Hook Defense Escape works from under Cross Ashi-Garami. Curl your toes, strip their hands, turn with the heel hook and pull your knee to your chest."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master heel hook defense escape execution from Honey Hole bottom. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook Defense Escape Attacker",
-  "description": "Master heel hook defense escape execution from Honey Hole bottom. Step-by-step rotational escape mechanics, grip fighting sequences, and guard recovery protocols for leg lock survival.",
+  "description": "The Heel Hook Defense Escape works from under Cross Ashi-Garami. Curl your toes, strip their hands, turn with the heel hook and pull your knee to your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master heel hook defense escape execution from Honey Hole bottom. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak to Deep Half Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Jailbreak to Deep Half Entry in BJJ. Recognition cues, defensive options, and escape strategies from top position."
+description: "Stopping Jailbreak to Deep Half Entry from on top: sprawl to shut the space, strip the underhook with a whizzer or crossface their head off your hip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Jailbreak to Deep Half Entry in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak to Deep Half Entry Defender",
-  "description": "How to defend against Jailbreak to Deep Half Entry in BJJ. Recognition cues, defensive options, and escape strategies from top position.",
+  "description": "Stopping Jailbreak to Deep Half Entry from on top: sprawl to shut the space, strip the underhook with a whizzer or crossface their head off your hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Jailbreak to Deep Half Entry in BJJ. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

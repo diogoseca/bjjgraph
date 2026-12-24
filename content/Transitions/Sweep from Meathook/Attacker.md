@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Meathook Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Sweep from Meathook in BJJ. Step-by-step guide covering hip mechanics, timing, directional force, and sweep-to-mount transitions from Rubber Guard."
+description: "Before the Sweep from Meathook, make sure your shin hook is tight and feel where their weight sits. Keep that hook and your collar grip until they are over."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Sweep from Meathook in BJJ. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Meathook Attacker",
-  "description": "Learn to execute the Sweep from Meathook in BJJ. Step-by-step guide covering hip mechanics, timing, directional force, and sweep-to-mount transitions from Rubber Guard.",
+  "description": "Before the Sweep from Meathook, make sure your shin hook is tight and feel where their weight sits. Keep that hook and your collar grip until they are over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Sweep from Meathook in BJJ. Step-by-step guid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

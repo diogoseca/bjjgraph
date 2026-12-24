@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle Top | BJJ Position Guide | BJJ Graph"
-description: "Master Turtle Top position in BJJ. Offensive position with multiple attacking options. Learn back takes, chokes, and submissions with 60-75% advancement rate at advanced level."
+description: "Turtle Top attacks an opponent on hands and knees. Get your grips before they move, then take the back, a front headlock or flatten them out."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Turtle Top position in BJJ. Offensive position with multipl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle Top",
-  "description": "Master Turtle Top position in BJJ. Offensive position with multiple attacking options. Learn back takes, chokes, and submissions with 60-75% advancement rate at advanced level.",
+  "description": "Turtle Top attacks an opponent on hands and knees. Get your grips before they move, then take the back, a front headlock or flatten them out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Turtle Top position in BJJ. Offensive position with multipl
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Turtle Top",
-      "item": "https://bjjgraph.org/Positions/Turtle-Top"
+      "item": "https://bjjgraph.org/Positions/Turtle/Top"
     }
   ]
 }

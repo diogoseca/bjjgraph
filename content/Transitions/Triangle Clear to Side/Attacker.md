@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Clear to Side Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Triangle Clear to Side in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "From the bottom of a Body Triangle, Triangle Clear to Side guards your neck first. Then find which leg crosses, bridge and use a hand on the lock."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Triangle Clear to Side in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Clear to Side Attacker",
-  "description": "How to execute Triangle Clear to Side in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "From the bottom of a Body Triangle, Triangle Clear to Side guards your neck first. Then find which leg crosses, bridge and use a hand on the lock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Triangle Clear to Side in BJJ. Attacking perspectiv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Stack from Inverted Lasso",
   "summary": "Stack from Inverted Lasso is a pressure-based top guard pass that folds the inverted bottom player over their own spine, collapsing their hip elevation and lasso hook to clear the legs into half guard or side control.",
-  "description": "Master the stack pass from inverted lasso guard in BJJ. Complete guide to pressure mechanics, arm extraction, and passing technique for all levels.",
+  "description": "Stack from Inverted Lasso folds them on their own spine to slacken the lasso hook, so you can pull your arm out and pass to half or side control.",
   "tags": [
     "guard-passing",
     "stack-pass",
@@ -118,7 +118,7 @@
   ],
   "attacker": {
     "name": "Stack from Inverted Lasso Attacker",
-    "description": "Learn to execute the stack pass from inverted lasso guard. Step-by-step guide covering pressure mechanics, arm extraction timing, and completion to dominant passing positions.",
+    "description": "Stack from Inverted Lasso starts as their shoulders touch the mat. Grip the hips, fold them, draw your arm out of the slack lasso and settle on top.",
     "overview": "The stack from inverted lasso guard is a pressure-based passing technique where the top player exploits the bottom player's extended inverted posture by driving compressive forward pressure through their shoulders and chest. This folds the inverted player over their own spine, neutralizing hip elevation and sweep mechanics while creating slack in the lasso hook for arm extraction. The technique requires precise timing and angle selection — initiating the stack during the commitment phase of the inversion creates maximum compression while the bottom player's defensive options are limited by their inverted body position. Success depends on controlling the angle of pressure to compress rather than elevate, maintaining wide base throughout to resist counter-sweeps, and systematically extracting the lassoed arm once sufficient slack is generated.",
     "key_principles": [
       "Direct compressive pressure at the midsection and lower chest rather than the hips — hip-directed pressure feeds sweep mechanics instead of neutralizing them",

@@ -1,6 +1,6 @@
 {
   "name": "Half Guard Recovery",
-  "description": "Master Half Guard Recovery from leg drag bottom. Step-by-step defense to recover knee shield position with precise timing and frame mechanics.",
+  "description": "Half Guard Recovery rebuilds your guard from under Leg Drag Control. Frame, wait for their passing motion, shrimp toward them and insert a knee shield.",
   "summary": "Half Guard Recovery is a defensive transition from leg drag bottom where the trapped player builds frames, times the passer's movement, and inserts a knee shield to rebuild half guard before the pass consolidates.",
   "tags": [
     "bjj",
@@ -106,7 +106,7 @@
   ],
   "attacker": {
     "name": "Half Guard Recovery Attacker",
-    "description": "How to execute Half Guard Recovery in BJJ. Attacking perspective with setup, execution steps, and counters for recovering guard from leg drag bottom.",
+    "description": "From the bottom of Leg Drag Control, Half Guard Recovery puts your free shin on their hip and waits for them to move before you shrimp in toward them.",
     "overview": "Half Guard Recovery from the leg drag bottom is a critical defensive transition that allows you to re-establish a functional guard position when your opponent has compromised your hip and leg control. This technique represents the primary pathway for transforming a dangerous passing situation into a manageable half guard where you can rebuild your offensive and defensive options. The recovery requires precise timing, proper frame creation, and explosive hip movement to insert your knee shield before the pass completes.\n\nThe fundamental challenge of this recovery lies in the mechanical disadvantage created by the leg drag position. Your opponent has pinned your hip with chest pressure while controlling your dragged leg, severely limiting your ability to shrimp or create frames. Successful half guard recovery demands that you address both the pressure and the leg control simultaneously, using your free leg and far-side arm to create the space necessary for inserting a knee shield or quarter guard hook. The timing window is narrow - attempt the recovery during the opponent's transitions rather than against their static pressure.\n\nStrategically, half guard recovery is preferred over other escape options when your opponent begins a knee slice or pressure pass, as their forward movement creates the exact space you need to insert your knee. The position you recover to - ideally knee shield half guard - gives you immediate offensive threats including underhook battles, sweeps, and leg lock entries. This makes the recovery not just a defensive technique but a positional reset that can shift momentum in your favor.",
     "key_principles": [
       "Time the recovery to opponent's passing transitions, not against static pressure",
@@ -392,7 +392,7 @@
   },
   "defender": {
     "name": "Half Guard Recovery Defender",
-    "description": "How to prevent Half Guard Recovery in BJJ. Top player strategies for maintaining leg drag control, shutting down guard recovery, and advancing to dominant positions.",
+    "description": "Keeping Leg Drag Control against Half Guard Recovery: pin their near hip with your chest, strip the arm frame, or backstep behind as they turn.",
     "overview": "As the top player in leg drag control, your opponent's half guard recovery represents the primary threat to your passing sequence. The defender's role here is to prevent the bottom player from re-establishing knee shield half guard, which would negate your leg drag advantage and force you to restart the passing process from a neutral position. Your defensive strategy centers on maintaining constant hip pressure, controlling the bottom player's framing attempts, and capitalizing on their recovery movements to advance to more dominant positions like side control or back control.\n\nThe key to shutting down half guard recovery lies in understanding its timing dependencies. The bottom player needs your movement to create recovery space, so applying patient, heavy pressure while controlling their frames denies them the windows they need. When you do transition, you must do so decisively and with awareness of the recovery attempt, ready to drive your weight back down or change angles to prevent knee shield insertion. Every recovery attempt the bottom player makes should be met with a positional improvement on your end - their movement becomes your opportunity to advance rather than a defensive crisis to manage.",
     "key_principles": [
       "Maintain constant chest-to-hip pressure on the bottom player's near hip to deny the space needed for knee shield insertion",

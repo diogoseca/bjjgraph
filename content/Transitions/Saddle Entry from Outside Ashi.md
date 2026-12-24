@@ -4,7 +4,7 @@
 
 ---
 title: "Saddle Entry from Outside Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Saddle Entry from Outside Ashi in BJJ. Advanced counter-entanglement technique converting defensive leg position into dominant saddle control."
+description: "A Saddle Entry from Outside Ashi turns their leg lock around. You guard your heel, backstep over their body and thread your legs into the Saddle on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Saddle Entry from Outside Ashi in BJJ. Advanced counter
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Saddle Entry from Outside Ashi",
-  "description": "Master the Saddle Entry from Outside Ashi in BJJ. Advanced counter-entanglement technique converting defensive leg position into dominant saddle control.",
+  "description": "A Saddle Entry from Outside Ashi turns their leg lock around. You guard your heel, backstep over their body and thread your legs into the Saddle on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Saddle Entry from Outside Ashi in BJJ. Advanced counter
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Saddle Entry from Outside Ashi", "item": "https://bjjgraph.org/Transitions/Saddle-Entry-from-Outside-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Saddle Entry from Outside Ashi in BJJ. Advanced counter
   "@type": "DefinedTerm",
   "name": "Saddle Entry from Outside Ashi",
   "description": "The Saddle Entry from Outside Ashi is a counter-entanglement transition where a practitioner whose leg is trapped in an opponent's outside ashi-garami backsteps over their body to establish their own dominant saddle control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

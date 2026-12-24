@@ -67,7 +67,7 @@ description: "Defensive guide for surviving and escaping the paper cutter choke 
       "name": "When should you tap to the paper cutter choke to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot strip the grip or escape the forearm position. Blood chokes produce unconsciousness within 8-10 seconds of full compression. If you feel lightheaded, experience vision changes, or sense your defensive grip strength fading, tap without delay. Use verbal, hand, or foot taps as appropriate."
+        "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot strip the grip or escape the forearm position. Blood chokes produce unconsciousness within 8-10 seconds of full compression. Lightheadedness or vision changes mean you are already late. Use verbal, hand, or foot taps as appropriate."
       }
     },
     {
@@ -121,19 +121,19 @@ description: "Defensive guide for surviving and escaping the paper cutter choke 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Paper Cutter Choke from Kuzure Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Paper-Cutter-Choke-from-Kuzure-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Paper-Cutter-Choke/from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Paper-Cutter-Choke-from-Kuzure-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Paper-Cutter-Choke/from-Kuzure-Kesa-Gatame/Defender"
     }
   ]
 }

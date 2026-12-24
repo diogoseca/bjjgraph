@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Vaporizer Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Escape Vaporizer in BJJ. Step-by-step guide to releasing lockdown control and transitioning to open guard when the Vaporizer position becomes unproductive."
+description: "Escape Vaporizer lets a spent lockdown go in stages: forearm frame first, then uncross your feet, plant one on their hip and then the other, and shrimp."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the Escape Vaporizer in BJJ. Step-by-step guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Vaporizer Attacker",
-  "description": "Learn to execute the Escape Vaporizer in BJJ. Step-by-step guide to releasing lockdown control and transitioning to open guard when the Vaporizer position becomes unproductive.",
+  "description": "Escape Vaporizer lets a spent lockdown go in stages: forearm frame first, then uncross your feet, plant one on their hip and then the other, and shrimp.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the Escape Vaporizer in BJJ. Step-by-step guide t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

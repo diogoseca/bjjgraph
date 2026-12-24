@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Guard Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Williams Guard Sweep execution in BJJ. Step-by-step guide covering shoulder lock grip mechanics, butterfly hook elevation, and sweep follow-through to mount position."
+description: "For the Williams Guard Sweep, hip escape toward their trapped arm, set a butterfly hook and load them onto it. Drive the lock forward as you lift them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Williams Guard Sweep execution in BJJ. Step-by-step gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Williams Guard Sweep Attacker",
-  "description": "Master the Williams Guard Sweep execution in BJJ. Step-by-step guide covering shoulder lock grip mechanics, butterfly hook elevation, and sweep follow-through to mount position.",
+  "description": "For the Williams Guard Sweep, hip escape toward their trapped arm, set a butterfly hook and load them onto it. Drive the lock forward as you lift them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the Williams Guard Sweep execution in BJJ. Step-by-step gui
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

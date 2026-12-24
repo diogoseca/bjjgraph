@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Defense Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Armbar Defense in BJJ. Attacking perspective with setup, execution steps, and counters for escaping the armbar."
+description: "Armbar Defense takes you from the bottom to the top. A gable grip keeps your arm bent while you stack them, clear their legs and come up inside their guard."
 ---
 
 
@@ -27,7 +27,7 @@ description: "How to execute Armbar Defense in BJJ. Attacking perspective with s
     {
       "@type": "HowToStep",
       "name": "Lock hands together",
-      "text": "Immediately clasp both hands together in a gable grip (palm-to-palm with fingers interlocked) to prevent full arm extension. Keep thumbs pointed upward and elbows tight to your body. This creates a structural frame using bone alignment that makes it significantly harder for opponent to straighten your arm.",
+      "text": "Immediately clasp both hands together in a gable grip (palm-to-palm with fingers interlocked) to prevent full arm extension. Keep your elbows tight to your body. This creates a structural frame using bone alignment that makes it significantly harder for opponent to straighten your arm.",
       "position": 2
     },
     {
@@ -101,7 +101,7 @@ description: "How to execute Armbar Defense in BJJ. Attacking perspective with s
       "name": "What is the hitchhiker position and when should it be used during armbar defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The hitchhiker position involves keeping the thumb pointed upward (like hitchhiking gesture) with the elbow bent, even if your defensive grip has been broken. This position reduces the angle of attack on the elbow joint and prevents full extension. It should be used as a last-resort defensive measure when opponent has broken your hand clasp but you are still executing the rotational escape and stacking sequence. The position buys critical time to complete the escape mechanics."
+        "text": "The hitchhiker position involves turning the thumb toward your own head (like a hitchhiker) with the elbow bent, even if your defensive grip has been broken. This position reduces the angle of attack on the elbow joint and prevents full extension. It should be used as a last-resort defensive measure when opponent has broken your hand clasp but you are still executing the rotational escape and stacking sequence. The position buys critical time to complete the escape mechanics."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "How to execute Armbar Defense in BJJ. Attacking perspective with s
       "name": "Why is early recognition of armbar setups more critical than in defenses for other submissions?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Armbar defenses become exponentially more difficult once the opponent achieves full positioning with legs secured and arm extended. Unlike chokes where you may have several seconds before losing consciousness, the armbar can be completed in under one second once proper leverage is established, and continued resistance results in immediate elbow injury. The mechanical efficiency of the armbar means that defensive windows are extremely narrow, making early recognition and immediate defensive response absolutely critical for successful escape without injury."
+        "text": "Armbar defenses become exponentially more difficult once the opponent achieves full positioning with legs secured and arm extended. The armbar can be completed in under one second once proper leverage is established, and continued resistance results in immediate elbow injury. The mechanical efficiency of the armbar means that defensive windows are extremely narrow, making early recognition and immediate defensive response absolutely critical for successful escape without injury."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "How to execute Armbar Defense in BJJ. Attacking perspective with s
       "name": "They break your grip and start extending your arm; what adjustment saves the position?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately rotate your thumb toward the ceiling (hitchhiker position) while bending at the elbow and continuing to turn your body toward opponent's head. This thumb-up orientation creates the strongest anatomical position for resisting hyperextension. Simultaneously drive your hips forward to maintain stacking pressure. If space allows, reach your free hand to grip your trapped wrist and re-establish a defensive frame while continuing the rotational escape."
+        "text": "Immediately rotate your thumb toward your own head (hitchhiker position) while bending at the elbow and continuing to turn your body toward opponent's head. This turns the elbow out of the line in which their hips push. Simultaneously drive your hips forward to maintain stacking pressure. If space allows, reach your free hand to grip your trapped wrist and re-establish a defensive frame while continuing the rotational escape. If the arm is already straight and you cannot bend it again at once, tap."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "How to execute Armbar Defense in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Defense Attacker",
-  "description": "How to execute Armbar Defense in BJJ. Attacking perspective with setup, execution steps, and counters for escaping the armbar.",
+  "description": "Armbar Defense takes you from the bottom to the top. A gable grip keeps your arm bent while you stack them, clear their legs and come up inside their guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Armbar Defense in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -260,7 +260,7 @@ The urgency of execution cannot be overstated. Unlike many positional escapes wh
 <p class="section-subtitle">What are the key principles for executing Armbar Defense?</p>
 
 - Recognize armbar attacks early before full extension occurs - defense difficulty increases exponentially with each second of delay
-- Maintain defensive hand positioning with thumbs up and elbows tight to create skeletal resistance rather than relying on muscular effort
+- Maintain defensive hand positioning with hands clasped and elbows tight to create skeletal resistance rather than relying on muscular effort
 - Create rotational movement toward opponent's head to reduce the angle of attack on the elbow joint
 - Stack opponent's hips to eliminate the hip elevation they need for finishing leverage
 - Rotate arm toward opponent's head to reduce joint pressure rather than pulling straight back against their legs
@@ -293,7 +293,7 @@ The urgency of execution cannot be overstated. Unlike many positional escapes wh
 <p class="section-subtitle">How do you execute Armbar Defense step by step?</p>
 
 1. **Recognize the attack**: Identify armbar setup immediately as opponent begins to pivot their body perpendicular to yours, isolates your arm, or starts to swing their leg across your head or chest. Early recognition is critical as defenses become exponentially more difficult once full extension begins.
-2. **Lock hands together**: Immediately clasp both hands together in a gable grip (palm-to-palm with fingers interlocked) to prevent full arm extension. Keep thumbs pointed upward and elbows tight to your body. This creates a structural frame using bone alignment that makes it significantly harder for opponent to straighten your arm.
+2. **Lock hands together**: Immediately clasp both hands together in a gable grip (palm-to-palm with fingers interlocked) to prevent full arm extension. Keep your elbows tight to your body. This creates a structural frame using bone alignment that makes it significantly harder for opponent to straighten your arm.
 3. **Rotate toward opponent**: Turn your body and trapped shoulder toward your opponent's head, moving from supine position to your side. This rotation reduces the angle of attack on your elbow joint and begins to stack opponent's hips, compromising their leverage for the submission.
 4. **Posture up and stack**: Drive your weight forward over opponent's hips, stacking their lower back and legs toward their head. Use your free hand to post on the mat near their head for base. This stacking action removes the hip extension necessary for armbar completion and creates escape opportunities.
 5. **Extract trapped arm**: While maintaining stacking pressure, begin extracting your trapped arm by pulling it back toward your body in a circular motion, keeping the elbow bent. Pull arm across opponent's centerline toward their opposite hip, using the momentum of your stack to assist the extraction.
@@ -325,7 +325,7 @@ The urgency of execution cannot be overstated. Unlike many positional escapes wh
 
 - **Opponent switches to triangle choke as you turn toward them** (Effectiveness: High) - Your Response: Maintain posture by keeping head up and posting free hand on opponent's hip. Stack aggressively to prevent triangle lock and work to extract trapped arm while defending the choke. If necessary, stand up to eliminate both submission angles. → Leads to [[Positions/Triangle Control]]
 - **Opponent transitions to omoplata when you rotate shoulder forward** (Effectiveness: Medium) - Your Response: As opponent begins to thread your arm through for omoplata, roll forward over your trapped shoulder in a controlled somersault to alleviate shoulder pressure and come up in top position inside their guard. → Leads to [[Positions/Armbar Control]]
-- **Opponent applies wrist control and breaks your defensive grip** (Effectiveness: High) - Your Response: Focus on keeping elbow bent even if hands separate. Turn thumb upward into hitchhiker position while continuing rotation toward opponent's head to reduce joint angle and maintain defensive posture. → Leads to [[Positions/Closed Guard]]
+- **Opponent applies wrist control and breaks your defensive grip** (Effectiveness: High) - Your Response: Focus on keeping elbow bent even if hands separate. Turn your thumb toward your own head (hitchhiker position) while continuing rotation toward opponent's head to reduce joint angle and maintain defensive posture. → Leads to [[Positions/Closed Guard]]
 - **Opponent elevates hips explosively to finish before you can stack** (Effectiveness: Medium) - Your Response: Accelerate your rotation and drive weight laterally across opponent's hips rather than straight forward. Use lateral pressure to compromise their hip elevation angle and buy time to re-establish defensive structure. → Leads to [[Positions/Closed Guard]]
 
 
@@ -355,7 +355,7 @@ The urgency of execution cannot be overstated. Unlike many positional escapes wh
 ### 4. Failing to protect elbow angle when hands are separated
 
 - **Consequence**: Permits rapid hyperextension of elbow joint, requiring immediate tap to prevent injury
-- **Correction**: Even if grip is broken, maintain bent elbow position and rotate thumb upward (hitchhiker position) to reduce joint pressure while continuing rotational escape
+- **Correction**: Even if grip is broken, maintain bent elbow position and rotate your thumb toward your own head (hitchhiker position) to reduce joint pressure while continuing rotational escape
 
 ### 5. Stacking with arms extended and minimal hip pressure
 

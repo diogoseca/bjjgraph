@@ -129,7 +129,7 @@ description: "Posture from Chill Dog (defender): Keep the opposing hand on the m
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

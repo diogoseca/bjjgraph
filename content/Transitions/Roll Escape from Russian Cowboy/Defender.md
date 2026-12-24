@@ -115,7 +115,7 @@ description: "Defend against the Roll Escape from Russian Cowboy in BJJ. Learn r
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

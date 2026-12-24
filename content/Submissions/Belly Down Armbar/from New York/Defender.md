@@ -39,7 +39,7 @@ description: "Defend the belly down armbar from New York rubber guard. Recognize
     {
       "@type": "HowToStep",
       "name": "Hand clasp and elbow bend defense",
-      "text": "Last resort when the belly down rotation is complete and you cannot escape the position - buy time to create a micro-opening If successful: Prevents the immediate tap and creates time to find an extraction angle, though the position remains deeply unfavorable",
+      "text": "Last resort while the belly down rotation is closing and your arm is still bent - buy time to create a micro-opening; once it is complete and you cannot free the arm, tap If successful: Prevents the extension and creates time to find an extraction angle, though the position remains deeply unfavorable",
       "position": 4
     }
   ],
@@ -129,19 +129,19 @@ description: "Defend the belly down armbar from New York rubber guard. Recognize
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from New York",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-New-York"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-New-York"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-New-York/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-New-York/Defender"
     }
   ]
 }
@@ -288,9 +288,9 @@ Defending the belly down armbar from New York requires early recognition of the 
 
 ### 4. Hand clasp and elbow bend defense
 
-- **When to use**: Last resort when the belly down rotation is complete and you cannot escape the position - buy time to create a micro-opening
+- **When to use**: Last resort while the belly down rotation is closing and your arm is still bent - buy time to create a micro-opening; once it is complete and you cannot free the arm, tap
 - **Targets**: [[Positions/Rubber Guard/New York]]
-- **If successful**: Prevents the immediate tap and creates time to find an extraction angle, though the position remains deeply unfavorable
+- **If successful**: Prevents the extension and creates time to find an extraction angle, though the position remains deeply unfavorable
 - **Risk**: This is a temporary delay, not an escape - the attacker's mechanical advantage will eventually break the clasp, and prolonged resistance risks sudden elbow damage when the grip fails
 
 

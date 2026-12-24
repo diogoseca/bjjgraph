@@ -1,7 +1,7 @@
 {
   "name": "Front Headlock to Darce",
   "summary": "Front Headlock to Darce is a no-gi submission setup from front headlock top where you insert a deep underhook under the opponent's near arm and lock a figure-four around their head and trapped arm to establish Darce Control.",
-  "description": "Learn Front Headlock to Darce transition in BJJ. Step-by-step execution from Front Headlock to Darce Control with chain attacks and defense.",
+  "description": "Front Headlock to Darce threads your arm under their near arm and locks a figure four around head and arm, then you circle and drop to your hip.",
   "tags": [
     "bjj",
     "transition",
@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Front Headlock to Darce Attacker",
-    "description": "How to execute Front Headlock to Darce in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Front Headlock to Darce digs an underhook below their near arm and locks a figure four. Circle toward the choking side and drop your hip to the mat.",
     "overview": "The Front Headlock to Darce transition represents one of the most powerful finishing sequences from the front headlock position. This technique capitalizes on the opponent's defensive posture in turtle or scramble situations, where they attempt to protect their neck while maintaining a low base. The transition exploits the natural tendency of opponents to circle away from the choking arm, creating the perfect angle for the Darce configuration.\n\nThe effectiveness of this transition lies in its seamless flow from control to submission. Unlike many submission entries that require dramatic position changes, the Front Headlock to Darce maintains constant pressure while incrementally improving control points. The practitioner uses the front headlock grip as a foundation, then methodically secures the underhook and locks the figure-four configuration without releasing primary controls. This continuity makes the technique particularly difficult to defend once properly initiated.\n\nThis transition is fundamental to modern no-gi grappling and represents a cornerstone of systematic front headlock attack systems. It combines well with other front headlock finishes, creating a web of attacks that force opponents into submission dilemmas. Mastery of this technique provides both a high-percentage finishing option and a powerful position from which to chain multiple submission attempts.",
     "key_principles": [
       "Maintain constant downward pressure on opponent's head throughout the transition to prevent posture recovery",
@@ -410,7 +410,7 @@
   },
   "defender": {
     "name": "Front Headlock to Darce Defender",
-    "description": "How to defend against Front Headlock to Darce in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against Front Headlock to Darce, act before the grip locks. Elbows tight, hold their choking arm, and drive into their leg so they cannot circle.",
     "overview": "Defending the Front Headlock to Darce transition requires immediate recognition of the attack pattern and decisive defensive action before the figure-four grip is locked. Once your opponent secures the Darce configuration from front headlock, your escape window narrows dramatically, making early intervention the highest-percentage defensive strategy. The defender must understand that their opponent's goal is to thread an underhook beneath the far arm while maintaining head control, then circle to a perpendicular angle to finish.\n\nThe defensive framework centers on disrupting the transition at its earliest stages. Your primary objectives are: prevent the underhook insertion, keep your elbows tight to your body, and create angles that deny your opponent's circling path. If the underhook is already established, the priority shifts to extracting the trapped arm before the figure-four locks, or driving forward to prevent the circle. The worst outcome is passively allowing your opponent to complete all transition steps unchallenged.\n\nSuccessful defense requires understanding the biomechanics of the Darce. The choke relies on your arm being trapped against your own neck to create the compression necessary for blood flow restriction. By keeping your elbows pinched, controlling the choking arm at the wrist, and moving strategically toward or away from the attack angle, you can systematically dismantle the setup. Even when caught deep, defensive techniques like the granby roll, forward drive, or arm extraction provide viable escape routes back to front headlock bottom, turtle, or guard recovery.",
     "key_principles": [
       "Protect the underhook at all costs - keep elbows tight to your ribs to deny the arm threading that initiates the Darce configuration",

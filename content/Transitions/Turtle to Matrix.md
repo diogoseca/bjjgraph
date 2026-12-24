@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Matrix | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Matrix position from turtle top in BJJ. Setup mechanics, hip threading, and rotational entry for establishing the dynamic back take platform."
+description: "Turtle to Matrix walks your knees toward the far side, threads your near arm under the armpit and a leg between elbow and knee, setting you crosswise."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Matrix position from turtle top in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Matrix",
-  "description": "Master the Transition to Matrix position from turtle top in BJJ. Setup mechanics, hip threading, and rotational entry for establishing the dynamic back take platform.",
+  "description": "Turtle to Matrix walks your knees toward the far side, threads your near arm under the armpit and a leg between elbow and knee, setting you crosswise.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Transition to Matrix position from turtle top in BJJ. S
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Matrix", "item": "https://bjjgraph.org/Transitions/Turtle-to-Matrix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Transition to Matrix position from turtle top in BJJ. S
   "@type": "DefinedTerm",
   "name": "Turtle to Matrix",
   "description": "Turtle to Matrix is a turtle-top entry where the attacker threads perpendicular to a turtled opponent and establishes the angular Matrix platform, the launching point for back takes, truck entries, and crucifix attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

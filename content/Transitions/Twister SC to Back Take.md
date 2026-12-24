@@ -4,7 +4,7 @@
 
 ---
 title: "Twister SC to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Twister Side Control to Back Take in BJJ. Complete guide with step-by-step execution, defensive counters, and training strategies for this 10th Planet transition."
+description: "Twister SC to Back Take follows their turn away. Get the seatbelt before your legs come loose, hook behind the near hip and square your chest behind."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister Side Control to Back Take in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister SC to Back Take",
-  "description": "Master the Twister Side Control to Back Take in BJJ. Complete guide with step-by-step execution, defensive counters, and training strategies for this 10th Planet transition.",
+  "description": "Twister SC to Back Take follows their turn away. Get the seatbelt before your legs come loose, hook behind the near hip and square your chest behind.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Twister Side Control to Back Take in BJJ. Complete guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Twister SC to Back Take", "item": "https://bjjgraph.org/Transitions/Twister-SC-to-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Twister Side Control to Back Take in BJJ. Complete guid
   "@type": "DefinedTerm",
   "name": "Twister SC to Back Take",
   "description": "Twister SC to Back Take is a 10th Planet transition where the top player follows the opponent's defensive turn out of Twister Side Control, threading hooks behind the hips and securing a seatbelt to convert lateral control into dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

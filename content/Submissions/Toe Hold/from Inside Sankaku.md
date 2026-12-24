@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from Inside Sankaku. Learn grip mechanics, rotational finishing details, defensive counters, and safety protocols for this leg lock."
+description: "For the Toe Hold from Inside Sankaku, keep your hips close, cup the toes with your near hand and thread the far one under the foot. Then pull it to your chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from Inside Sankaku. Learn grip mechanics, rot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Inside Sankaku",
-  "description": "Master the toe hold from Inside Sankaku. Learn grip mechanics, rotational finishing details, defensive counters, and safety protocols for this leg lock.",
+  "description": "For the Toe Hold from Inside Sankaku, keep your hips close, cup the toes with your near hand and thread the far one under the foot. Then pull it to your chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the toe hold from Inside Sankaku. Learn grip mechanics, rot
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Sankaku" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Sankaku" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the toe hold from Inside Sankaku. Learn grip mechanics, rot
   "@type": "DefinedTerm",
   "name": "Toe Hold from Inside Sankaku",
   "description": "The toe hold from Inside Sankaku is a figure-four footlock that rotates the trapped foot medially to torque the ankle and midfoot, functioning as the primary chain attack when the opponent hides their heel to defend the inside heel hook.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

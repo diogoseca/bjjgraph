@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies for surviving Anaconda Control from bottom position. Learn escape routes, survival techniques, and systematic defense with 30% escape success rate for advanced practitioners."
+description: "Anaconda Control Bottom is a bad place: the choke grip is already around your neck and arm. Ease the neck and fight the grip first, then escape."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive strategies for surviving Anaconda Control from bo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Control Bottom",
-  "description": "Master defensive strategies for surviving Anaconda Control from bottom position. Learn escape routes, survival techniques, and systematic defense with 30% escape success rate for advanced practitioners.",
+  "description": "Anaconda Control Bottom is a bad place: the choke grip is already around your neck and arm. Ease the neck and fight the grip first, then escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master defensive strategies for surviving Anaconda Control from bo
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Anaconda Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Anaconda-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Anaconda-Control/Bottom"
     }
   ]
 }

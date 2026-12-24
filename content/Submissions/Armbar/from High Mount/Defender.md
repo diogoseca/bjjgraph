@@ -67,7 +67,7 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
       "name": "High Mount Armbar, defending: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when your arm is fully extended with the attacker's hips positioned under your elbow and their knees pinched around your upper arm. At this point, any hip elevation produces direct hyperextension force on the elbow joint. Early recognition is critical because the elbow can be damaged in a fraction of a second once full extension is achieved. There is no benefit to resisting a fully locked armbar—the risk of permanent injury far outweighs any competitive advantage."
+        "text": "Tap immediately when your arm is pulled straight and you cannot bend it again at once, with the attacker's hips under your elbow and their knees pinched around your upper arm. From there, any hip elevation produces direct hyperextension force on the elbow joint. Early recognition is critical because the elbow can be damaged in a fraction of a second once full extension is achieved. There is no benefit to resisting a fully locked armbar—the risk of permanent injury far outweighs any competitive advantage."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend and escape the Armbar from High Mount in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-High-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-High-Mount/Defender"
     }
   ]
 }

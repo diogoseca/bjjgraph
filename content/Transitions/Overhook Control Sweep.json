@@ -1,6 +1,6 @@
 {
   "name": "Overhook Control Sweep",
-  "description": "Master the Overhook Control Sweep in BJJ. Complete guide to sweeping from bottom whizzer grip to mount with execution steps, counters, and defense strategies.",
+  "description": "The Overhook Control Sweep starts with their arm clamped under your armpit. Add a butterfly hook, angle your hips to that side and roll them over into Mount.",
   "summary": "The Overhook Control Sweep is a bottom guard sweep that traps the top player's arm with a tight overhook (whizzer) grip and uses coordinated hip and leg drive to topple them over the controlled side directly into mount.",
   "tags": [
     "bjj",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Overhook Control Sweep Attacker",
-    "description": "Master executing the Overhook Control Sweep from bottom position. Step-by-step technique guide covering setup, timing, hip mechanics, and follow-through to mount.",
+    "description": "Overhook Control Sweep seals your armpit over their arm. Control them with the free hand, hook under a thigh, angle your hips and lift as you pull.",
     "overview": "Executing the Overhook Control Sweep requires precise coordination between your overhook grip, hip angle, and leg positioning. The sweep depends on breaking your opponent's base through the overhook side while simultaneously generating upward or rotational force with your legs and hips. Timing is critical: initiating the sweep when your opponent's weight is committed forward or when they are transitioning between positions dramatically increases success rate. Your free hand must actively contribute by controlling their head, collar, or opposite arm to prevent the posting that would stop the sweep. The most common execution error is treating this as an arm-strength technique rather than a full-body coordinated movement. Power generation comes from hip drive and leg elevation while the overhook serves as the directional control mechanism that prevents your opponent from recovering their base.",
     "key_principles": [
       "Armpit seal creates sweep control - the tight connection between your armpit and their shoulder is the foundation that makes the entire sweep possible",
@@ -382,7 +382,7 @@
   },
   "defender": {
     "name": "Overhook Control Sweep Defender",
-    "description": "Master defending the Overhook Control Sweep in BJJ. Recognition cues, defensive options, and counter strategies when opponent attempts to sweep from bottom overhook.",
+    "description": "Against the Overhook Control Sweep from on top, post your free hand toward the side they sweep, or limp your trapped arm out before they angle the hips.",
     "overview": "Defending the Overhook Control Sweep requires recognizing the setup cues early and addressing the structural vulnerability before the sweep is initiated. The primary threat comes from the combination of your trapped arm removing your posting ability on one side while the bottom player generates lifting force with their legs and hips. Early recognition of hip angle changes, hook insertion, and overhook tightening allows you to address the sweep threat before it becomes unstoppable through base adjustments and grip breaking. The fundamental defensive principle is maintaining bilateral posting ability: as long as you can post on both sides of the bottom player, no directional sweep can succeed. This means either freeing your trapped arm, establishing an alternative posting mechanism, or removing the leg leverage that powers the sweep.",
     "key_principles": [
       "Maintain base width - keep feet and knees wide enough that no single-direction sweep can topple your structure even with one arm controlled",

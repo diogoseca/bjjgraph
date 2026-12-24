@@ -129,7 +129,7 @@ description: "Prevent posture recovery against your triangle choke in BJJ. Maint
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

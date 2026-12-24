@@ -123,19 +123,19 @@ description: "Defend against the toe hold from leg entanglement in BJJ. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Leg Entanglement",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Leg-Entanglement"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Leg-Entanglement/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Leg-Entanglement/Defender"
     }
   ]
 }

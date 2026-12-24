@@ -9,7 +9,7 @@ Used by:
 
 and `quartz_page_path` below, the ONE copy of Quartz's page-path rule, by regenerate_graph.py
 (`targetPath`, re-exported as `quartz_slug` for its importers), regenerate_explorer_tree.py and
-regenerate_md_from_json.py (hrefs). Until v1.216.1 each of those three carried its own copy.
+regenerate_md_from_json.py (hrefs), and through `page_url` by every address in structured data. Until v1.216.1 each of those three carried its own copy.
 
 Before this module existed there were THREE divergent slugify functions: the
 graph's kept accents (Unicode `\\w`), the md/redirects pair transliterated them,
@@ -48,6 +48,26 @@ def quartz_page_path(rel: str) -> str:
             seg = re.sub(pattern, repl, seg)
         segments.append(seg)
     return "/".join(segments).rstrip("/")
+
+
+SITE = "https://bjjgraph.org"
+
+
+def page_url(rel: str) -> str:
+    """The full address of a content path ("Submissions/Armbar/from Crucifix"), as its page answers it.
+
+    Structured data takes its addresses from here and from the FILE's path, never from a name or an alias slug. Until
+    v1.425.0 the templates and the category lists each built their own, from the display name or in lower case: 3,417
+    addresses named no page (a nested page called itself /Submissions/Armbar-from-Crucifix), and nothing failed, because
+    a browser never opens them. check_internal_links.py now reads them in the built site.
+
+    No path is an error and not the home page: a template rendered without its `content_path` hands "" or "/Attacker" to
+    this function, and the page would name the home page as its own address, which is a page, so no gate would say so.
+    """
+    rel = str(rel)
+    if not rel or rel.startswith("/"):
+        raise ValueError(f"page_url needs a page's content path, got {rel!r}: was the template rendered without content_path?")
+    return f"{SITE}/{quartz_page_path(rel)}"
 
 
 def slugify(name: str) -> str:

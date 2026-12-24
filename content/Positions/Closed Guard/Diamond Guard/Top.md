@@ -4,7 +4,7 @@
 
 ---
 title: "Diamond Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Diamond Guard in BJJ. Closed guard variation using overhook and head control to create a diamond frame for posture breaking, triangle setups, and omoplata chains."
+description: "Diamond Guard Top means your arm is overhooked and your head held. Lift your head above your hips first, drive forward and keep a hand free to base."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Master Diamond Guard in BJJ. Closed guard variation using overhook
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Diamond Guard Top",
-  "description": "Master Diamond Guard in BJJ. Closed guard variation using overhook and head control to create a diamond frame for posture breaking, triangle setups, and omoplata chains.",
+  "description": "Diamond Guard Top means your arm is overhooked and your head held. Lift your head above your hips first, drive forward and keep a hand free to base.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -128,13 +128,13 @@ description: "Master Diamond Guard in BJJ. Closed guard variation using overhook
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Diamond Guard Top",
-      "item": "https://bjjgraph.org/Positions/Diamond-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Closed-Guard/Diamond-Guard/Top"
     }
   ]
 }

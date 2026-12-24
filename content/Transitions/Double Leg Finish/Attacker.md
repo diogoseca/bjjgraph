@@ -4,7 +4,7 @@
 
 ---
 title: "Double Leg Finish Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Double Leg Finish in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Double Leg Finish has your hands clasped behind their knees. Drive your hips, angle their hips back and shoulders over, then guide the fall to the mat."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Double Leg Finish in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Leg Finish Attacker",
-  "description": "How to execute Double Leg Finish in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Double Leg Finish has your hands clasped behind their knees. Drive your hips, angle their hips back and shoulders over, then guide the fall to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Double Leg Finish in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

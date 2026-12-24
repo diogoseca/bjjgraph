@@ -1,7 +1,7 @@
 {
   "name": "Calf Slicer from Twister Control",
   "summary": "The calf slicer from twister control is a 10th Planet compression submission that wedges the attacker's shin behind the opponent's knee and folds the lower leg, crushing the calf against the bone while the twister entanglement prevents them from straightening to relieve the pressure.",
-  "description": "Master the calf slicer from twister control in BJJ. Learn setup mechanics, finishing details, and safety protocols for this advanced compression submission.",
+  "description": "The Calf Slicer from Twister Control slides your shin behind the knee while the entanglement holds them. Grip the foot or ankle and slowly fold the leg.",
   "tags": [
     "bjj",
     "submission",
@@ -133,7 +133,7 @@
   ],
   "attacker": {
     "name": "from Twister Control Attacker",
-    "description": "Learn to attack with the calf slicer from twister control. Step-by-step finishing mechanics, setup requirements, and counter responses for BJJ practitioners.",
+    "description": "Twister Control already twists their spine and holds a leg, which limits escapes from the Calf Slicer. Keep that structure while your shin goes in.",
     "overview": "Attacking with the calf slicer from twister control leverages the position's inherent leg entanglement to create a compression submission that is both high-percentage and difficult to defend. The attacker already controls the opponent's leg through the truck configuration, and the spinal rotation of twister control prevents the defender from generating the hip extension needed to straighten their leg and relieve pressure. The key to finishing lies in precise shin placement behind the knee crease, controlled folding of the lower leg, and maintaining the overall twister control structure throughout the submission attempt. This creates a genuine offensive dilemma where the defender must choose between protecting against the twister and defending the calf slicer, allowing the attacker to exploit whichever opening the defense provides.",
     "key_principles": [
       "Maintain the overall twister control structure while transitioning to the calf slicer to prevent position loss",
@@ -514,7 +514,7 @@
       },
       {
         "question": "When should you tap to the calf slicer from twister control rather than keep escaping?",
-        "answer": "Tap immediately when you feel sharp pain in the calf muscle, when the shin is fully seated behind your knee and your lower leg is being folded past ninety degrees, or when you cannot generate any movement to reduce compression despite effort. Because the entangled twister position may limit your ability to physically tap with your hands, use verbal taps or any clear vocalization. Never wait for pain to become severe, as calf compression injuries occur rapidly once the position is locked.",
+        "answer": "Tap immediately when the shin is fully seated behind your knee and your lower leg is being folded, or when no movement of yours reduces the compression. Because the entangled twister position may limit your ability to physically tap with your hands, use verbal taps or any clear vocalization. Never wait for pain, as calf compression injuries occur rapidly once the position is locked.",
         "safety_critical": true,
         "answer_line": "Tap early, vocalize the tap",
         "distractors": {

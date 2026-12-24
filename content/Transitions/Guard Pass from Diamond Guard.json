@@ -1,6 +1,6 @@
 {
   "name": "Guard Pass from Diamond Guard",
-  "description": "Master the Guard Pass from Diamond Guard in BJJ. Systematic techniques for breaking the overhook-head control frame and passing to dominant side control.",
+  "description": "Guard Pass from Diamond Guard goes in order: circle your head free, strip the overhook, then stand to open their legs and drive into Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Guard Pass from Diamond Guard Attacker",
-    "description": "Complete guide to passing diamond guard in BJJ. Learn the sequential grip-stripping method, posture recovery mechanics, and systematic passing techniques against the overhook and head control frame.",
+    "description": "A Guard Pass from Diamond Guard starts by circling your head free. Drive your hips in, strip the overhook, plant a foot to stand and pass at an angle.",
     "overview": "Passing diamond guard requires a methodical grip-stripping approach that differs fundamentally from standard closed guard passing. The dual-control structure of overhook plus head control creates a self-reinforcing frame where addressing either control point in isolation is insufficient. The passer must follow a strict sequence: neutralize head control through positional escape, strip the overhook using hip drive and arm rotation, then open the closed guard and execute a passing sequence. Throughout this process, maintaining heavy hips is essential to prevent the guard player from capitalizing on weight shifts with hip bump sweeps or submission entries. The passer who understands this sequential methodology can systematically dismantle the diamond and advance to side control without exposing themselves to the guard player's primary weapons.",
     "key_principles": [
       "Address head control before the overhook — the head circle escape must precede arm extraction because the head-controlling grip reinforces the overhook's depth and effectiveness",

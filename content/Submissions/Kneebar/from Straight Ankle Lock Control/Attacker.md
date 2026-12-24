@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Straight Ankle Lock Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the kneebar from straight ankle lock control. Step-by-step guide covering grip transitions, hip mechanics, and finishing details for this leg lock chain."
+description: "The Kneebar from Straight Ankle Lock Control answers someone who straightens, stands or turns in. Stay tight to the leg as your grip goes from ankle to thigh."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the kneebar from straight ankle lock control. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Straight Ankle Lock Control Attacker",
-  "description": "Learn to execute the kneebar from straight ankle lock control. Step-by-step guide covering grip transitions, hip mechanics, and finishing details for this leg lock chain.",
+  "description": "The Kneebar from Straight Ankle Lock Control answers someone who straightens, stands or turns in. Stay tight to the leg as your grip goes from ankle to thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the kneebar from straight ankle lock control. Ste
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Straight Ankle Lock Control",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Straight-Ankle-Lock-Control"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Straight-Ankle-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Straight-Ankle-Lock-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Straight-Ankle-Lock-Control/Attacker"
     }
   ]
 }

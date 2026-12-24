@@ -35,7 +35,7 @@
     },
     "description": {
       "type": "string",
-      "description": "SEO meta description 140-180 characters",
+      "description": "SEO meta description 140-160 characters",
       "minLength": 140,
       "maxLength": 180,
       "examples": [

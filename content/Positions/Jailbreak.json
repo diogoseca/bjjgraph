@@ -1,7 +1,7 @@
 {
   "name": "Jailbreak",
   "slug": "jailbreak",
-  "description": "Master the Jailbreak position in BJJ. Advanced half guard escape system with 60% success rate covering defensive mechanics, offensive opportunities, and complete perspective analysis.",
+  "description": "The Jailbreak is a moment in half guard, not a place to stay. The bottom player breaks out with commitment, and the top player tries to pass first.",
   "variant_uniqueness": "Explosive inversion trades stability for escape",
   "summary": "The Jailbreak is a dynamic half guard junction where the bottom player explosively inverts off an underhook to escape crushing pressure while the top player navigates extended leg frames to finish the pass.",
   "overview": "The Jailbreak position represents a critical dynamic state in the half guard game, characterized by explosive movement and strategic risk-taking to escape dominant pressure. This position manifests in two distinct perspectives: from bottom, it is an advanced escape technique using inversion and momentum to break free from crushing pressure, while from top, it is a transitional passing position where maintaining control through extended leg barriers determines success.\n\nThe Jailbreak concept emerged prominently within the 10th Planet Jiu-Jitsu system as a solution to modern half guard pressure passing. The position's effectiveness lies in its ability to transform defensive disadvantage into offensive opportunity through explosive, committed movement. Unlike traditional half guard escapes that rely on incremental frame creation, the Jailbreak demands full commitment to dynamic motion, making it both high-reward and high-risk.\n\nFrom bottom perspective, the practitioner uses underhook control combined with inverting motion to roll through pressure, creating separation and pathways to turtle, guard recovery, or back takes. This requires excellent timing, flexibility, and spatial awareness. From top perspective, the passer must read leg configurations and maintain forward pressure while navigating extended leg barriers to complete passes to dominant positions. Mastering both perspectives provides complete understanding of this critical half guard junction point.\n\nThe biomechanical principle underlying the Jailbreak from bottom involves converting the opponent's forward pressure into rotational momentum. When the top player commits their weight forward with crossface or shoulder pressure, their center of gravity advances and their base becomes narrow. The underhook serves as the pivotal connection point that prevents the top player from re-establishing control during the inversion. From top, the challenge is navigating extended leg frames while maintaining upper body pressure, reading whether to weave through, smash past, or backstep around the defensive barriers. The position rewards practitioners who develop sensitivity to weight distribution and the ability to commit decisively to their chosen action.",
@@ -54,7 +54,7 @@
   ],
   "top": {
     "name": "Jailbreak Top",
-    "description": "Master Jailbreak Top Position in BJJ. Advanced half guard passing position with 65-75% success rate covering pressure maintenance, leg navigation, and multiple passing strategies.",
+    "description": "Jailbreak Top is a pass in progress while the bottom player tries to get the guard back. Drive your hips to their center and finish the Smash Pass.",
     "tags": [
       "bjj",
       "position",
@@ -471,7 +471,7 @@
   },
   "bottom": {
     "name": "Jailbreak Bottom",
-    "description": "Master the Jailbreak escape from bottom half guard. Advanced 10th Planet technique with 60-70% success rate covering explosive inversion mechanics and back-taking opportunities.",
+    "description": "Jailbreak Bottom escapes half guard with an underhook that you keep to the end. It can lead to turtle, to the back or into deep half guard.",
     "tags": [
       "bjj",
       "position",

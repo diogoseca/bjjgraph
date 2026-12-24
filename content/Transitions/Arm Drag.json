@@ -1,6 +1,6 @@
 {
   "name": "Arm Drag",
-  "description": "Master the Arm Drag in BJJ. Complete guide covering grip setup, angular back takes, and chain attacks with attacker and defender perspectives.",
+  "description": "The Arm Drag pulls their arm across their body with a wrist and tricep grip. Step outside as you drag, take the waist and work both hooks in from behind.",
   "tags": [
     "bjj",
     "technique",
@@ -85,7 +85,7 @@
   ],
   "attacker": {
     "name": "Arm Drag Attacker",
-    "description": "How to execute the Arm Drag in BJJ. Attacking perspective with grip setup, execution steps, counters, and chain attacks to back control.",
+    "description": "The Arm Drag sends their arm past their centerline in a circle while you move behind the shoulder. A seatbelt and both hooks complete the back take.",
     "overview": "The Arm Drag from the attacker's perspective is fundamentally about manufacturing an angular advantage through grip control and simultaneous body movement. Your goal is to redirect the opponent's arm past their centerline while circling your body behind their shoulder line, creating a positional disparity they cannot recover from before you secure back control. The technique succeeds when the hand pull and the foot movement happen as one coordinated action rather than two sequential steps.\n\nThe attacking methodology requires understanding that the arm drag is not a strength technique but a timing and angle technique. You are exploiting moments when the opponent's arm is extended, posted, or reaching, using their own structural commitment against them. The wrist-and-tricep grip combination controls the entire arm as a lever, and the circular pulling path across their body creates maximum structural disruption with minimum force. Your body movement behind them compounds this disruption into a positional crisis they cannot solve without giving up back exposure.\n\nAdvanced arm drag attacking integrates setups, feints, and chain reactions into a complete system. Rather than attempting isolated arm drags, you create the conditions for success through preliminary movements like snap downs, push-pull sequences, and level changes that force the opponent to extend or post their arms. When they defend the arm drag, their defensive reaction itself becomes the setup for your next attack, whether that is a re-drag, single leg entry, or front headlock transition.",
     "key_principles": [
       "Control both the wrist and tricep simultaneously to prevent arm retraction and maximize mechanical leverage on the entire arm structure",
@@ -495,7 +495,7 @@
   },
   "defender": {
     "name": "Arm Drag Defender",
-    "description": "How to defend against the Arm Drag in BJJ. Recognition cues, grip prevention, whizzer defense, and recovery strategies from the defender perspective.",
+    "description": "Defending the Arm Drag, yank your arm back to your own hip and square up. A whizzer on their arm, or a sprawl while circling away, also guards your back.",
     "overview": "Defending the arm drag requires understanding that the technique exploits a specific vulnerability: an extended or posted arm combined with the attacker's ability to circle behind your shoulder line. Your defensive methodology operates on three time-windows. In the prevention phase, you deny the grips entirely through active hand fighting and arm retraction. In the early defense phase, you counter the pull with a whizzer, hip square, or sprawl before the attacker reaches your back. In the late defense phase, you address the positional crisis by turning to face the attacker before they establish hooks and seatbelt control.\n\nThe most effective arm drag defense is prevention through proper posture and grip discipline. Keep your elbows close to your body, avoid reaching or posting with extended arms, and maintain awareness of the two-on-one grip threat on your wrist and tricep. When you feel the initial wrist grip, your immediate response should be to retract the arm sharply toward your own hip while squaring your hips toward the attacker. This eliminates the across-the-body pulling path they need and removes the angular advantage before it develops.\n\nWhen prevention fails and the attacker begins circling behind your shoulder line, your defensive priority shifts to hip orientation. The arm drag only works if the attacker reaches a position behind your back. By aggressively turning your hips to face them as they move, you convert their back take attempt into a neutral engagement or even a defensive scramble where you can counter-attack. The whizzer is your strongest tool in this phase: threading your arm over theirs and driving your hip into them stops their circular path and creates an anchor point from which you can re-square your position.",
     "key_principles": [
       "Maintain elbow discipline by keeping arms close to your body and avoiding extended or posted positions that give the attacker grip access to your wrist and tricep",

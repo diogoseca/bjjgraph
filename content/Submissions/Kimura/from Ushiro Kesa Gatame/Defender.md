@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Kimura from Ushiro Kesa Gatame covering recognition cues, grip defense, and escape techniques."
+description: "Under Ushiro Kesa Gatame, the Kimura goes for your far arm, so keep it bent and close. Strip their wrist grip early, or bridge and hip escape as they switch."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the Kimura from Ushiro Kesa Gatam
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Ushiro Kesa Gatame Defender",
-  "description": "Complete defensive guide against the Kimura from Ushiro Kesa Gatame covering recognition cues, grip defense, and escape techniques.",
+  "description": "Under Ushiro Kesa Gatame, the Kimura goes for your far arm, so keep it bent and close. Strip their wrist grip early, or bridge and hip escape as they switch.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Complete defensive guide against the Kimura from Ushiro Kesa Gatam
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Ushiro Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Ushiro-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Ushiro-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Ushiro-Kesa-Gatame/Defender"
     }
   ]
 }

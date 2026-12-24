@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Armbar from Gift Wrap Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, escape timing, arm recovery techniques, and survival strategies against this dominant submission."
+description: "Defending the Gift Wrap Armbar means keeping your free arm tight, elbow on ribs. Clasp your hands or grip your lapel, turn into them or bridge and hip away."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, esc
       "name": "At what point should you tap to the Gift Wrap Armbar rather than continuing to resist?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the arm reaching full extension with the attacker's hips elevated beneath your elbow and your wrist secured at their chest. At this point, the mechanical advantage makes escape nearly impossible and continued resistance risks ligament damage. Also tap if you feel any sharp pain, popping, or instability in the elbow joint regardless of the submission stage. The gift wrap makes recovery after a failed armbar defense extremely difficult since you return to an already-compromised position with a potentially injured arm."
+        "text": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. Do not wait until the attacker's hips rise beneath your elbow: from there, the mechanical advantage makes escape nearly impossible and continued resistance risks ligament damage. Also tap if you feel any sharp pain, popping, or instability in the elbow joint regardless of the submission stage. The gift wrap makes recovery after a failed armbar defense extremely difficult since you return to an already-compromised position with a potentially injured arm."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Armbar from Gift Wrap Defender",
-  "description": "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, escape timing, arm recovery techniques, and survival strategies against this dominant submission.",
+  "description": "Defending the Gift Wrap Armbar means keeping your free arm tight, elbow on ribs. Clasp your hands or grip your lapel, turn into them or bridge and hip away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, esc
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Gift Wrap Armbar from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap/Defender"
+      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap/Defender"
     }
   ]
 }

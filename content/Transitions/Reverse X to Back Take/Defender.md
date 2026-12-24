@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X to Back Take Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Reverse X to Back Take in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Your own backstep can trigger the Reverse X to Back Take. Drop your hips and sit back, post a hand and turn to face them, or smash them before they spin."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Reverse X to Back Take in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X to Back Take Defender",
-  "description": "How to defend against Reverse X to Back Take in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Your own backstep can trigger the Reverse X to Back Take. Drop your hips and sit back, post a hand and turn to face them, or smash them before they spin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Reverse X to Back Take in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

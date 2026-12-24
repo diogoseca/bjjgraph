@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Crucifix Transition in BJJ. Attacking perspective with setup, execution steps, and counters from standing back control."
+description: "Crucifix Transition starts in Standing Back Control: you threaten the choke, catch the arm that reaches up, step your leg through and break them down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Crucifix Transition in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Transition Attacker",
-  "description": "How to execute Crucifix Transition in BJJ. Attacking perspective with setup, execution steps, and counters from standing back control.",
+  "description": "Crucifix Transition starts in Standing Back Control: you threaten the choke, catch the arm that reaches up, step your leg through and break them down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Crucifix Transition in BJJ. Attacking perspective w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

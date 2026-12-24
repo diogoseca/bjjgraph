@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Armbar | BJJ Technique | BJJ Graph"
-description: "Learn Triangle to Armbar transition in BJJ. Step-by-step execution from triangle control to armbar finish. High-percentage submission chain for guard players."
+description: "Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and fall back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Triangle to Armbar transition in BJJ. Step-by-step execution
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Armbar",
-  "description": "Learn Triangle to Armbar transition in BJJ. Step-by-step execution from triangle control to armbar finish. High-percentage submission chain for guard players.",
+  "description": "Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and fall back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Triangle to Armbar transition in BJJ. Step-by-step execution
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle to Armbar", "item": "https://bjjgraph.org/Transitions/Triangle-to-Armbar" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Triangle to Armbar transition in BJJ. Step-by-step execution
   "@type": "DefinedTerm",
   "name": "Triangle to Armbar",
   "description": "Triangle to Armbar is a guard submission chain where the attacker, holding a triangle that traps one arm and the head, isolates that trapped arm and pivots perpendicular to finish an armbar when the opponent defends the choke by posturing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -239,7 +239,7 @@ The triangle-to-armbar system exemplifies the principle of submission chains, wh
 
 - Stack your weight forward when the opponent begins pivoting to compress their hips and eliminate finishing space
 
-- Turn your thumb toward the ceiling if the arm becomes extended, strengthening the elbow joint's resistance to hyperextension
+- If the arm is being straightened, bend it again at once and clasp your hands; if you cannot bend it, tap
 
 - Stay calm and systematic rather than explosively pulling the arm, which often accelerates the opponent's control
 

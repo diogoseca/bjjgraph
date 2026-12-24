@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up from Open Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for Technical Stand Up from Open Guard. Step-by-step execution covering posting mechanics, hip elevation, defensive frames, and timing for safely returning to standing from bottom position."
+description: "The Technical Stand Up from Open Guard lifts you on a posted hand and foot. Keep them off with your legs, sweep the other leg back under you and stand up."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
     {
       "@type": "HowToStep",
       "name": "Set Base Foot",
-      "text": "Bring your same-side foot matching the posting hand flat to the mat with your knee bent at approximately ninety degrees, positioned close to your hip. This foot and your posting hand now form two points of your tripod base. The foot should be flat with full sole contact for maximum stability and pushing power.",
+      "text": "Bring the foot opposite your posting hand flat to the mat with your knee bent at approximately ninety degrees, positioned close to your hip. This foot and your posting hand now form two points of your tripod base. The foot should be flat with full sole contact for maximum stability and pushing power.",
       "position": 3
     },
     {
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up from Open Guard Attacker",
-  "description": "Master the attacker perspective for Technical Stand Up from Open Guard. Step-by-step execution covering posting mechanics, hip elevation, defensive frames, and timing for safely returning to standing from bottom position.",
+  "description": "The Technical Stand Up from Open Guard lifts you on a posted hand and foot. Keep them off with your legs, sweep the other leg back under you and stand up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -238,7 +238,7 @@ As the attacker executing the Technical Stand Up from Open Guard, your objective
 
 <p class="section-subtitle">What are the key principles for executing Technical Stand Up from Open Guard?</p>
 
-- Post the hand behind your hip on the same side as your base foot, creating a strong tripod structure before any upward movement begins
+- Post the hand behind your hip on the side opposite your base foot, creating a strong tripod structure before any upward movement begins
 - Maintain at least one defensive frame controlling your opponent's distance throughout the entire standing sequence, using foot on hip or stiff-arm
 - Drive your hips up and forward explosively once committed, minimizing time spent in the vulnerable transitional phase between guard and standing
 - Keep your eyes on your opponent throughout the movement to read their reactions and adjust your speed and defensive positioning accordingly
@@ -271,7 +271,7 @@ As the attacker executing the Technical Stand Up from Open Guard, your objective
 
 1. **Establish Distance Frame**: Place one or both feet on your opponent's hips or knees to create and maintain distance. This frame prevents them from closing the gap and gives you the space needed to initiate the stand-up sequence. Push firmly to create at least an arm's length of separation between your torso and your opponent.
 2. **Post Hand Behind Hip**: Place your posting hand flat on the mat directly behind your same-side hip with fingers pointing away from your body. This posting hand becomes the foundation of your tripod base. Choose the side that gives you the best angle relative to your opponent's position, typically the side away from their primary pressure.
-3. **Set Base Foot**: Bring your same-side foot matching the posting hand flat to the mat with your knee bent at approximately ninety degrees, positioned close to your hip. This foot and your posting hand now form two points of your tripod base. The foot should be flat with full sole contact for maximum stability and pushing power.
+3. **Set Base Foot**: Bring the foot opposite your posting hand flat to the mat with your knee bent at approximately ninety degrees, positioned close to your hip. This foot and your posting hand now form two points of your tripod base. The foot should be flat with full sole contact for maximum stability and pushing power.
 4. **Elevate Hips**: Drive your hips up and forward by pushing through your posted hand and base foot simultaneously. Your hips should rise to at least knee height, creating the space beneath you to bring your trailing leg through. Maintain your distance-controlling foot on the opponent's hip throughout this elevation to prevent them from rushing forward.
 5. **Sweep Trailing Leg Under Body**: Sweep your non-base leg underneath your body and behind you, placing it on the mat to complete the tripod stance. This leg passes through the space created by your hip elevation. As this foot contacts the mat behind you, begin transferring weight from your posting hand to your feet to prepare for the final standing phase.
 6. **Remove Posting Hand and Establish Defensive Frame**: Lift your posting hand from the mat and bring it forward to join your other hand in a defensive frame position. Both hands should now be up in front of your chest and face, ready to defend against incoming grips, shots, or collar ties. Your weight should be fully on your feet at this point with an athletic knee bend maintained.

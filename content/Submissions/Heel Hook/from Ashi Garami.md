@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Ashi Garami | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Ashi Garami with systematic grip mechanics, rotational finishing details, and hierarchy-based attack strategy for no-gi grappling."
+description: "The Heel Hook from Ashi Garami uses the outside entanglement. Capture the heel, lock a figure four, clamp the foot to your chest and turn your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Ashi Garami with systematic grip mechani
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Ashi Garami",
-  "description": "Master the heel hook from Ashi Garami with systematic grip mechanics, rotational finishing details, and hierarchy-based attack strategy for no-gi grappling.",
+  "description": "The Heel Hook from Ashi Garami uses the outside entanglement. Capture the heel, lock a figure four, clamp the foot to your chest and turn your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from Ashi Garami with systematic grip mechani
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Ashi Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Ashi Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ashi-Garami" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the heel hook from Ashi Garami with systematic grip mechani
   "@type": "DefinedTerm",
   "name": "Heel Hook from Ashi Garami",
   "description": "The heel hook from Ashi Garami is a rotational leg-lock submission from the standard outside leg entanglement that twists the captured heel to stress the knee's cruciate and collateral ligaments, forcing a tap or opening advances up the leg-lock hierarchy.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

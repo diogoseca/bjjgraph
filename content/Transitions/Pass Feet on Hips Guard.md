@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Feet on Hips Guard | BJJ Technique | BJJ Graph"
-description: "Master passing the feet on hips guard in BJJ. Complete guide to breaking leg frames, establishing grip control, and executing systematic passes from top."
+description: "Pass Feet on Hips Guard starts with both pant legs gripped at the knees. You push one foot off your hip, pin that leg to the mat and then deal with the other."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master passing the feet on hips guard in BJJ. Complete guide to br
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Feet on Hips Guard",
-  "description": "Master passing the feet on hips guard in BJJ. Complete guide to breaking leg frames, establishing grip control, and executing systematic passes from top.",
+  "description": "Pass Feet on Hips Guard starts with both pant legs gripped at the knees. You push one foot off your hip, pin that leg to the mat and then deal with the other.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master passing the feet on hips guard in BJJ. Complete guide to br
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Feet on Hips Guard", "item": "https://bjjgraph.org/Transitions/Pass-Feet-on-Hips-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master passing the feet on hips guard in BJJ. Complete guide to br
   "@type": "DefinedTerm",
   "name": "Pass Feet on Hips Guard",
   "description": "Pass Feet on Hips Guard is the top player's systematic dismantling of an open-guard player's bilateral foot frames, controlling the knees with pants grips, breaking one frame at a time to create asymmetry, then driving through to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -161,7 +161,7 @@ description: "Execute the Back Take from Kesa Gatame. Step-by-step guide for bot
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle from Side Control Bottom | BJJ Technique | BJJ Graph"
-description: "Master the turtle turn escape from side control bottom in BJJ. Complete guide covering turning mechanics, timing, and grip fighting for positional recovery."
+description: "Turtle from Side Control Bottom gets you off your back to hands and knees. Frame on their hip, bridge, turn and join elbow to knee, then keep moving."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the turtle turn escape from side control bottom in BJJ. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle from Side Control Bottom",
-  "description": "Master the turtle turn escape from side control bottom in BJJ. Complete guide covering turning mechanics, timing, and grip fighting for positional recovery.",
+  "description": "Turtle from Side Control Bottom gets you off your back to hands and knees. Frame on their hip, bridge, turn and join elbow to knee, then keep moving.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the turtle turn escape from side control bottom in BJJ. Com
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle from Side Control Bottom", "item": "https://bjjgraph.org/Transitions/Turtle-from-Side-Control-Bottom" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the turtle turn escape from side control bottom in BJJ. Com
   "@type": "DefinedTerm",
   "name": "Turtle from Side Control Bottom",
   "description": "Turtle from Side Control Bottom is a defensive escape in which the pinned bottom player frames, bridges, and rotates to hands and knees, trading the flat side-control pin for a transitional turtle from which to recover guard or stand.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

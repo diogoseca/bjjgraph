@@ -1,7 +1,7 @@
 {
   "name": "Guard Pass from Williams Guard",
   "summary": "The guard pass from Williams Guard is a top-position passing sequence that first neutralizes the bottom player's shoulder-lock arm trap through circular extraction, then immediately drives into a stack or pressure pass to side control before guard recovery.",
-  "description": "Master the guard pass from Williams Guard in BJJ. Complete guide to extracting trapped arm, neutralizing shoulder lock threats, and completing passes to side control.",
+  "description": "Guard Pass from Williams Guard circles your trapped arm out of their shoulder lock first, then stacks or presses past their legs into Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -129,7 +129,7 @@
   ],
   "attacker": {
     "name": "Guard Pass from Williams Guard Attacker",
-    "description": "Complete guide to passing Williams Guard from top position. Learn systematic arm extraction, shoulder lock neutralization, and high-percentage passing sequences to side control.",
+    "description": "Guard Pass from Williams Guard starts by rotating your trapped arm in a circle, then driving the shoulder in. Once free, control their legs and pass.",
     "overview": "Passing Williams Guard from the top requires a disciplined two-phase approach that prioritizes arm extraction before any passing mechanics engage. The trapped arm creates a mechanical constraint that makes traditional passing impossible—attempting to pass with the arm still controlled virtually guarantees either a deeper shoulder lock submission or an omoplata transition. The attacker must treat arm extraction as the primary objective, using circular disengagement mechanics and angle changes to gradually strip the figure-four grip before explosively transitioning into a pressure pass or stack pass during the brief window when the bottom player has lost their primary control mechanism. Success depends on understanding that patience during extraction enables speed during the pass—rushing either phase collapses the entire sequence.",
     "key_principles": [
       "Protect shoulder joint alignment throughout extraction—never allow the shoulder lock to reach full extension or rotation into submission depth",
@@ -409,7 +409,7 @@
         }
       }
     ],
-    "safety_considerations": "Shoulder joint safety is paramount during this technique. The trapped arm is already in a compromised position within the shoulder lock configuration—aggressive extraction attempts or poor mechanics can cause rotator cuff strain, labral tears, or shoulder dislocation. Always maintain the trapped elbow in a bent position close to the body to prevent full extension into the submission. Never yank or jerk the trapped arm. If the shoulder lock reaches a pain threshold during extraction, tap and reset rather than fighting through joint stress. During training, partners should communicate clearly about shoulder lock pressure levels and release immediately on tap signals. Avoid this technique entirely if you have pre-existing shoulder injuries until cleared by a medical professional.",
+    "safety_considerations": "Shoulder joint safety is paramount during this technique. The trapped arm is already in a compromised position within the shoulder lock configuration—aggressive extraction attempts or poor mechanics can cause rotator cuff strain, labral tears, or shoulder dislocation. Always maintain the trapped elbow in a bent position close to the body to prevent full extension into the submission. Never yank or jerk the trapped arm. If the shoulder lock tightens during the extraction and you cannot relieve it at once, tap and reset; do not wait for pain. During training, partners should communicate clearly about shoulder lock pressure levels and release immediately on tap signals. Avoid this technique entirely if you have pre-existing shoulder injuries until cleared by a medical professional.",
     "clips": []
   },
   "defender": {

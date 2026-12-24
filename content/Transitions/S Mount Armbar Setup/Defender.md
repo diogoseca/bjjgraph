@@ -91,7 +91,7 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
       "name": "S Mount Armbar, defending: when do you tap instead of keep defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if your arm reaches full extension with the attacker's hips tight against your shoulder and their legs controlling your upper body. At that point, the armbar is mechanically complete and further resistance risks serious elbow ligament damage. Also tap if you feel any sharp pain or popping sensation in the elbow joint. Training safety always takes absolute priority over positional survival."
+        "text": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. At that point, the armbar is mechanically complete and further resistance risks serious elbow ligament damage. Do not wait for sharp pain or a popping sensation in the elbow joint: these mean you are already late. Training safety always takes absolute priority over positional survival."
       }
     },
     {
@@ -137,7 +137,7 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

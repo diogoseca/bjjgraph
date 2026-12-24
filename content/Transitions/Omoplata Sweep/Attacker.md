@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective with setup requirements, step-by-step execution, and counter-responses."
+description: "Omoplata Sweep starts from Closed Guard. You open your legs, turn across, swing a leg over their shoulder and use their defense to roll them to Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata Sweep Attacker",
-  "description": "How to execute the Omoplata Sweep in BJJ. Attacking perspective with setup requirements, step-by-step execution, and counter-responses.",
+  "description": "Omoplata Sweep starts from Closed Guard. You open your legs, turn across, swing a leg over their shoulder and use their defense to roll them to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

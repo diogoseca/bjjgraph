@@ -129,7 +129,7 @@ description: "Defend the Worm Guard Sweep in BJJ. Recognition cues, base managem
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

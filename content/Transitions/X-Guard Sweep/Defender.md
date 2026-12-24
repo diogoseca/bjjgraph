@@ -4,7 +4,7 @@
 
 ---
 title: "X-Guard Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against X-Guard Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top position."
+description: "On top against the X-Guard Sweep, drop your hips and widen your base. Strip the ankle grip, step your far leg out of the X-hook or crossface them flat."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against X-Guard Sweep in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "X-Guard Sweep Defender",
-  "description": "How to defend against X-Guard Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top position.",
+  "description": "On top against the X-Guard Sweep, drop your hips and widen your base. Strip the ankle grip, step your far leg out of the X-hook or crossface them flat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against X-Guard Sweep in BJJ. Recognition cues, defe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

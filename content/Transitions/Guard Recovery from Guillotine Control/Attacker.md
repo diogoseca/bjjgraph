@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Guillotine Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to recover guard from guillotine control as the bottom player in BJJ. Complete guide covering grip transition timing, hip repositioning, and open guard reestablishment after a failed guillotine."
+description: "Guard Recovery from Guillotine Control sets your feet or hooks before letting go. Your choking hands become frames, you shrimp and put a knee inside."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to recover guard from guillotine control as the bottom playe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Guillotine Control Attacker",
-  "description": "Learn to recover guard from guillotine control as the bottom player in BJJ. Complete guide covering grip transition timing, hip repositioning, and open guard reestablishment after a failed guillotine.",
+  "description": "Guard Recovery from Guillotine Control sets your feet or hooks before letting go. Your choking hands become frames, you shrimp and put a knee inside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to recover guard from guillotine control as the bottom playe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

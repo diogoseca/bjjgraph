@@ -1,6 +1,6 @@
 {
   "name": "Kimura from Lasso Guard",
-  "description": "Master the Kimura shoulder lock from Lasso Guard top position. Learn setup mechanics, figure-four grip details, finishing sequences, and defensive counters.",
+  "description": "The Kimura from Lasso Guard is the top player's answer to the free hand. Flatten them, thread a figure four on the arm outside the lasso and turn it back.",
   "summary": "The Kimura from Lasso Guard is a figure-four shoulder lock the top player applies to the bottom player's exposed non-lasso arm, using internal rotation to attack the shoulder while simultaneously threatening to clear the lasso and pass.",
   "tags": [
     "bjj",
@@ -138,7 +138,7 @@
   ],
   "attacker": {
     "name": "Kimura from Lasso Guard Attacker",
-    "description": "Learn to execute the Kimura shoulder lock from Lasso Guard top. Complete guide covering grip setup, arm isolation, finishing mechanics, and counter responses.",
+    "description": "The Kimura from Lasso Guard takes the arm they are not using for the lasso. Press your chest down, thread a figure four and turn the arm behind their back.",
     "overview": "Attacking with the Kimura from Lasso Guard top requires recognizing the moment when the bottom player's non-lasso arm becomes vulnerable. The attack capitalizes on the guard player's structural commitment to maintaining the lasso—their focus on sleeve control and shin placement creates a window where the free arm drifts into an exposed position. Success depends on rapid arm isolation, heavy chest pressure to pin the opponent's hips, and controlled rotational finishing mechanics that attack the shoulder joint through the figure-four grip system. The dual-purpose nature of this attack makes it especially valuable: even unsuccessful attempts degrade the opponent's guard by forcing them to release grips or compromise posture to defend.",
     "key_principles": [
       "Identify the vulnerability window when the opponent's non-lasso arm extends for grips, posts, or adjustments before committing to the attack",
@@ -440,7 +440,7 @@
   },
   "defender": {
     "name": "Kimura from Lasso Guard Defender",
-    "description": "Complete defense guide for the Kimura from Lasso Guard. Learn early recognition cues, arm protection mechanics, escape paths, and safe recovery strategies.",
+    "description": "Playing Lasso Guard, your free arm is the Kimura target. Keep that elbow on your hip, and if they take the wrist, pull back and grip your own lapel.",
     "overview": "Defending against the Kimura from Lasso Guard requires understanding the specific moments of vulnerability that the top player exploits. As the lasso guard player, your commitment to maintaining sleeve control and shin positioning creates windows where your non-lasso arm becomes exposed—particularly when reaching for collar grips, posting on the mat, or adjusting hip angles. Successful defense begins with recognizing the attack early, before the figure-four grip locks, and involves a combination of arm retraction, hip movement, and grip fighting to prevent the top player from establishing the mechanical advantage needed to finish the submission. The critical defensive principle is maintaining elbow connection to your torso at all times, denying the space the attacker needs to thread the figure-four.",
     "key_principles": [
       "Keep your non-lasso elbow connected to your hip or ribs whenever not actively gripping—the Kimura requires space between your arm and body to thread the figure-four",
@@ -480,7 +480,7 @@
       },
       {
         "action": "Roll with the Kimura rotation toward the attacker to relieve pressure and create a scramble situation",
-        "when_to_use": "Last resort when rotation has begun and the submission is approaching the finishing range",
+        "when_to_use": "Last resort at the first rotation; if the roll does not relieve the shoulder at once, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "The roll disrupts the attacker's base and may create a scramble opportunity or transition to a less dangerous position",
         "risk": "If the attacker follows the roll while maintaining the grip, you may end up in a worse position with the Kimura still locked from mount or side control"
@@ -546,7 +546,7 @@
         "answer_line": "As soon as you can't stop rotation",
         "distractors": {
           "plausible": [
-            "Once your lasso hook is cleared",
+            "After one more try to roll out",
             "Only if they step over your head"
           ],
           "trap": [

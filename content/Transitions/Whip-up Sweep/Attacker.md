@@ -4,7 +4,7 @@
 
 ---
 title: "Whip-up Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Whip-up Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Whip-up Sweep uses their forward pressure. From Lockdown, extend your legs, climb from elbow to hand to knees and drive on if their base gives way."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Whip-up Sweep in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Whip-up Sweep Attacker",
-  "description": "How to execute Whip-up Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Whip-up Sweep uses their forward pressure. From Lockdown, extend your legs, climb from elbow to hand to knees and drive on if their base gives way.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Whip-up Sweep in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

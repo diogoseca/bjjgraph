@@ -1,7 +1,7 @@
 {
   "name": "Kimura Defense",
   "summary": "Kimura Defense is the systematic set of escapes and counters against the figure-four shoulder lock, layering early grip fighting, arm-circling with the lock, and base-attacking rolls to free the trapped arm or reverse the Kimura Trap into your own offense.",
-  "description": "Master Kimura Defense in BJJ. Complete defensive framework covering grip breaking, rolling escapes, and counter-attacks from Kimura Trap positions.",
+  "description": "Kimura Defense starts at the wrist, with your elbow tight to your ribs. If the lock is on, circle with it, unbalance them and roll over that shoulder.",
   "tags": [
     "bjj",
     "defense",
@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Kimura Defense Attacker",
-    "description": "How to execute Kimura Defense in BJJ. Step-by-step escape mechanics covering grip breaking, arm circling, rolling escapes, and counter-attacks.",
+    "description": "In Kimura Defense you are escaping the lock. Spot the wrist grab early, pull your elbow in and keep the figure four from closing around your arm.",
     "overview": "The Kimura Defense attacker is the practitioner escaping from an opponent's kimura grip. This defense operates on three levels: prevention through hand fighting and grip denial, early escape before full lock completion, and late-stage survival when the lock is deep. Success requires recognizing threat stages, maintaining defensive frames, and exploiting timing windows during opponent transitions. Unlike many submission defenses that focus purely on escape, kimura defense integrates offensive transitions, as the attacker's grip commitment creates vulnerabilities. Advanced practitioners transform defensive sequences into offensive opportunities, using the opponent's kimura grip against them through rolling escapes, back takes, or sweep reversals.",
     "key_principles": [
       "Prevent the figure-four lock by defending the wrist before completion",
@@ -156,7 +156,7 @@
       {
         "counter": "Opponent switches to armbar during escape attempt",
         "effectiveness": "Medium",
-        "your_response": "Recognize the transition immediately and defend armbar by keeping elbow inside and turning thumb up. Use the momentum of your roll to extract arm before armbar is secured.",
+        "your_response": "Recognize the transition immediately and defend armbar by keeping the elbow bent and inside and clasping your hands. Use the momentum of your roll to extract arm before armbar is secured.",
         "targets_outcome": "Side Control/Bottom"
       },
       {
@@ -401,7 +401,7 @@
   },
   "defender": {
     "name": "Kimura Defense Defender",
-    "description": "How to maintain Kimura control when your opponent defends. Grip retention, angle adjustments, and transition options to keep offensive pressure.",
+    "description": "Holding the Kimura Trap against Kimura Defense, keep the grip deep near their elbow and your chest heavy, shifting your weight as they roll or turn.",
     "overview": "The Kimura Defense Defender is the practitioner who holds the kimura grip from top position and must maintain control while the bottom player attempts to escape. When your opponent begins defending your kimura through arm circling, rolling escapes, or base attacks, your priority shifts from finishing the submission to retaining grip integrity and positional control. The defender must read the escape attempts early and apply appropriate countermeasures: tightening the grip when the opponent circles, following rolls to maintain top position, and adjusting weight distribution when the opponent attacks your base. Skilled defenders treat each escape attempt as a transition opportunity rather than a crisis, flowing between kimura finishes, back takes, mount transitions, and positional consolidation based on how the bottom player defends.\n\nThe key challenge is maintaining the figure-four grip structure while the opponent generates movement and momentum. Rather than fighting every escape with static resistance, the defender uses dynamic pressure adjustments - walking feet for angle, switching between chest pressure and hip pressure, and leveraging the grip itself as a steering mechanism to guide the opponent into worse positions. The defender who reads escape timing and preempts defensive movement maintains offensive initiative throughout the exchange.",
     "key_principles": [
       "Maintain deep figure-four grip near the elbow rather than the wrist to maximize control retention during escape attempts",

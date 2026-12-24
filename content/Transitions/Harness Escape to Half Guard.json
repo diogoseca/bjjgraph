@@ -1,6 +1,6 @@
 {
   "name": "Harness Escape to Half Guard",
-  "description": "Master the Harness Escape to Half Guard in BJJ. Complete guide to escaping back control through systematic grip fighting, hip movement, and half guard recovery.",
+  "description": "The Harness Escape to Half Guard holds the choking arm, clears the bottom hook and hip escapes toward the underhook side to catch their leg as you turn.",
   "summary": "The Harness Escape to Half Guard is a back-control escape where the bottom player neutralizes the seatbelt grip with two-on-one control, hip escapes diagonally toward the underhook side, and threads the legs to recover half guard.",
   "tags": [
     "bjj",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Harness Escape to Half Guard Attacker",
-    "description": "Complete guide to executing the Harness Escape to Half Guard. Learn grip fighting sequences, hip escape mechanics, and leg threading technique to recover half guard from back control.",
+    "description": "The Harness Escape to Half Guard starts with both hands on the choking arm. Then push the bottom hook off, shrimp diagonally and thread your leg between theirs.",
     "overview": "Executing the Harness Escape to Half Guard requires a disciplined sequence that prioritizes choking arm control before any positional movement. The escape begins with systematic grip fighting to neutralize the rear naked choke threat, progresses through hook clearing and hip escape mechanics, and concludes with threading your legs around the opponent's leg to establish half guard. Success depends on disrupting the opponent's chest-to-back alignment through diagonal movement rather than explosive bridging, and on catching the half guard position before the opponent can transition to mount or re-establish hooks. The escape is most effective when executed as part of a chain with other back defense options, creating a defensive system where each attempt feeds into the next if unsuccessful.",
     "key_principles": [
       "Always control the choking arm with a two-on-one grip before initiating any positional escape movement",
@@ -424,7 +424,7 @@
   },
   "defender": {
     "name": "Harness Escape to Half Guard Defender",
-    "description": "Learn to prevent and counter the Harness Escape to Half Guard from back control. Systematic retention strategies, counter-movements, and transition options for maintaining dominant position.",
+    "description": "When they try the Harness Escape to Half Guard, keep your chest on their back, put cleared hooks back in or follow their turn and come on top in mount.",
     "overview": "Defending against the Harness Escape to Half Guard means you are the practitioner maintaining back control with a harness grip while your opponent attempts to slide their hips down, turn, and catch your leg in half guard. Your primary objective is to maintain the chest-to-back alignment and harness grip integrity that make back control dominant. Early recognition of escape attempts is essential—the escape becomes exponentially harder to prevent once the opponent has cleared a hook and created significant hip angle. Successful defense requires a combination of grip re-tightening, hook management, hip following, and the tactical option of transitioning to mount if the opponent's turn becomes unstoppable rather than losing position entirely.",
     "key_principles": [
       "Maintain constant chest-to-back pressure to deny the space needed for hip escape initiation",

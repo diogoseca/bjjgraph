@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Armbar from Mount in BJJ. Recognition, escape paths, and defensive strategies."
+description: "To survive the Armbar from Mount, keep your elbows tight and clasp your hands early. If the leg swings, turn toward the caught arm and roll to your knees."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
       "name": "Mount Armbar: when should you tap instead of continuing to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel your arm reaching full extension with the attacker's hips tight to your shoulder and knees clamped around your head. Additional indicators requiring immediate tap include: any popping or cracking sensation in the elbow, sharp pain in the joint, inability to bend the arm despite effort, and the feeling of the joint being mechanically locked with no remaining defensive space. Attempting to resist a fully locked armbar risks ligament tears (UCL/MCL) requiring 3-6 months recovery, elbow dislocation requiring 6-12 weeks, or in extreme cases surgical repair. No training round is worth a permanent elbow injury."
+        "text": "You should tap immediately when your arm is pulled straight and you cannot bend it again at once, with the attacker's hips tight to your shoulder and knees clamped around your head. Do not wait for pain: a popping or cracking sensation or sharp pain in the elbow means you are already late. Attempting to resist a fully locked armbar risks ligament tears (UCL/MCL) requiring 3-6 months recovery, elbow dislocation requiring 6-12 weeks, or in extreme cases surgical repair. No training round is worth a permanent elbow injury."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Mount Defender",
-  "description": "How to defend against Armbar from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "To survive the Armbar from Mount, keep your elbows tight and clasp your hands early. If the leg swings, turn toward the caught arm and roll to your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Mount",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Mount/Defender"
     }
   ]
 }
