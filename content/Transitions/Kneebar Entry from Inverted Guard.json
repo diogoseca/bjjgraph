@@ -1,6 +1,6 @@
 {
   "name": "Kneebar Entry from Inverted Guard",
-  "summary": "Kneebar Entry from Inverted Guard is a leg attack that inverts beneath a standing passer to thread and isolate their lead leg, aligning the back of the knee against your hip for a straight-line hyperextension finish.",
+  "summary": "Kneebar Entry from Inverted Guard is a leg attack that inverts beneath a standing passer to thread and isolate their lead leg, aligning the front of the knee against your hip for a straight-line hyperextension finish.",
   "description": "Kneebar Entry from Inverted Guard goes under a standing passer. Turn your hips beneath their lead leg, hold the heel, pinch your knees and bridge into it.",
   "tags": [
     "bjj",
@@ -43,7 +43,7 @@
     "gi": 55,
     "nogi": 55
   },
-  "overview": "The Kneebar Entry from Inverted Guard represents one of the highest-percentage leg attack entries available from inverted guard configurations. The inverted position provides unique access to the opponent's lead leg that standing passers rarely anticipate. By inverting and positioning your hips beneath their leg, you create immediate hyperextension threat on the knee joint before they can establish passing grips or pressure.\n\nThis technique exploits the fundamental vulnerability of standing guard passers: their weight distribution and base require at least one leg to remain relatively stationary. When you invert into inverted, that stationary leg becomes your primary target. The entry involves threading your legs around their knee while your hips rotate to position the back of their knee directly against your hip crease - the optimal fulcrum point for kneebar mechanics.\n\nFrom a systematic perspective, the Kneebar Entry from Inverted Guard functions as both a submission threat and a sweep setup. Even if the opponent defends the kneebar by straightening their leg or stepping back, your position often converts directly into X-Guard or Single Leg X entries. This chain-attack potential makes the technique valuable beyond just the submission itself - it forces defensive reactions that open other attacking pathways.\n\nThe inverted nature of this entry makes it particularly effective in no-gi competition where the absence of gi grips means the top player cannot easily control your inverting motion. The technique gained prominence through modern leg lock systems that emphasize attacking from bottom positions against standing opponents, reversing traditional assumptions about who holds positional advantage.",
+  "overview": "The Kneebar Entry from Inverted Guard represents one of the highest-percentage leg attack entries available from inverted guard configurations. The inverted position provides unique access to the opponent's lead leg that standing passers rarely anticipate. By inverting and positioning your hips beneath their leg, you create immediate hyperextension threat on the knee joint before they can establish passing grips or pressure.\n\nThis technique exploits the fundamental vulnerability of standing guard passers: their weight distribution and base require at least one leg to remain relatively stationary. When you invert into inverted, that stationary leg becomes your primary target. The entry involves threading your legs around their knee while your hips rotate to set your hip crease just above their kneecap - the optimal fulcrum point for kneebar mechanics.\n\nFrom a systematic perspective, the Kneebar Entry from Inverted Guard functions as both a submission threat and a sweep setup. Even if the opponent defends the kneebar by straightening their leg or stepping back, your position often converts directly into X-Guard or Single Leg X entries. This chain-attack potential makes the technique valuable beyond just the submission itself - it forces defensive reactions that open other attacking pathways.\n\nThe inverted nature of this entry makes it particularly effective in no-gi competition where the absence of gi grips means the top player cannot easily control your inverting motion. The technique gained prominence through modern leg lock systems that emphasize attacking from bottom positions against standing opponents, reversing traditional assumptions about who holds positional advantage.",
   "conditions": [
     "Attacker has established inverted guard with hips elevated and shoulders on mat",
     "Opponent is in a standing or combat base position within leg range",
@@ -92,9 +92,9 @@
   "attacker": {
     "name": "Kneebar Entry from Inverted Guard Attacker",
     "description": "From Inverted Guard, the Kneebar Entry sends your outside leg behind their lead leg. Catch heel and ankle, squeeze the thigh and only then extend.",
-    "overview": "The Kneebar Entry from Inverted Guard represents one of the highest-percentage leg attack entries available from inverted guard configurations. The inverted position provides unique access to the opponent's lead leg that standing passers rarely anticipate. By inverting and positioning your hips beneath their leg, you create immediate hyperextension threat on the knee joint before they can establish passing grips or pressure.\n\nThis technique exploits the fundamental vulnerability of standing guard passers: their weight distribution and base require at least one leg to remain relatively stationary. When you invert into inverted, that stationary leg becomes your primary target. The entry involves threading your legs around their knee while your hips rotate to position the back of their knee directly against your hip crease - the optimal fulcrum point for kneebar mechanics.\n\nFrom a systematic perspective, the Kneebar Entry from Inverted Guard functions as both a submission threat and a sweep setup. Even if the opponent defends the kneebar by straightening their leg or stepping back, your position often converts directly into X-Guard or Single Leg X entries. This chain-attack potential makes the technique valuable beyond just the submission itself - it forces defensive reactions that open other attacking pathways.\n\nThe inverted nature of this entry makes it particularly effective in no-gi competition where the absence of gi grips means the top player cannot easily control your inverting motion. The technique gained prominence through modern leg lock systems that emphasize attacking from bottom positions against standing opponents, reversing traditional assumptions about who holds positional advantage.",
+    "overview": "The Kneebar Entry from Inverted Guard represents one of the highest-percentage leg attack entries available from inverted guard configurations. The inverted position provides unique access to the opponent's lead leg that standing passers rarely anticipate. By inverting and positioning your hips beneath their leg, you create immediate hyperextension threat on the knee joint before they can establish passing grips or pressure.\n\nThis technique exploits the fundamental vulnerability of standing guard passers: their weight distribution and base require at least one leg to remain relatively stationary. When you invert into inverted, that stationary leg becomes your primary target. The entry involves threading your legs around their knee while your hips rotate to set your hip crease just above their kneecap - the optimal fulcrum point for kneebar mechanics.\n\nFrom a systematic perspective, the Kneebar Entry from Inverted Guard functions as both a submission threat and a sweep setup. Even if the opponent defends the kneebar by straightening their leg or stepping back, your position often converts directly into X-Guard or Single Leg X entries. This chain-attack potential makes the technique valuable beyond just the submission itself - it forces defensive reactions that open other attacking pathways.\n\nThe inverted nature of this entry makes it particularly effective in no-gi competition where the absence of gi grips means the top player cannot easily control your inverting motion. The technique gained prominence through modern leg lock systems that emphasize attacking from bottom positions against standing opponents, reversing traditional assumptions about who holds positional advantage.",
     "key_principles": [
-      "Hip positioning beneath opponent's knee creates the fulcrum for hyperextension - your hip crease contacts the back of their knee",
+      "Hip positioning at opponent's knee creates the fulcrum for hyperextension - your hip crease sits just above their kneecap",
       "Control the heel and ankle first before attempting to extend - grip security determines finishing success",
       "The inversion must be committed and explosive - half-measures allow opponent to step away or sprawl",
       "Pinch your knees together to prevent them from pulling their leg free during the finish",
@@ -124,7 +124,7 @@
       {
         "step_number": 3,
         "action": "Hip rotation entry",
-        "description": "Explosively rotate your hips so that your hip crease positions directly behind their knee joint. Your body should turn perpendicular to their leg, with your belly facing toward their hip. This rotation is the critical moment - it must be fast and committed."
+        "description": "Explosively rotate your hips so that your hip crease lands just above their kneecap. Your body should turn perpendicular to their leg, with your belly facing toward their foot. This rotation is the critical moment - it must be fast and committed."
       },
       {
         "step_number": 4,
@@ -139,7 +139,7 @@
       {
         "step_number": 6,
         "action": "Bridge hips for extension",
-        "description": "With heel secured and knees pinched, bridge your hips upward while pulling their foot toward your chest. The extension pressure comes from your hip driving against the back of their knee. Apply pressure gradually, allowing time for tap."
+        "description": "With heel secured and knees pinched, bridge your hips upward while pulling their foot toward your chest. The extension pressure comes from your hip driving in just above their kneecap. Apply pressure gradually, allowing time for tap."
       }
     ],
     "common_counters": [
@@ -204,7 +204,7 @@
       {
         "phase": "Week 1-2",
         "focus": "Entry mechanics",
-        "description": "Practice the hip rotation and leg threading motion with a cooperative partner standing stationary. Focus on achieving correct body positioning with hip crease behind knee. No resistance, no finishing - purely positional drilling."
+        "description": "Practice the hip rotation and leg threading motion with a cooperative partner standing stationary. Focus on achieving correct body positioning with the hip crease just above the kneecap. No resistance, no finishing - purely positional drilling."
       },
       {
         "phase": "Week 3-4",
@@ -253,12 +253,12 @@
       },
       {
         "question": "What is the most critical mechanical detail during the hip rotation phase?",
-        "answer": "The rotation must position your hip crease directly behind their knee joint with your belly facing toward their hip. This creates the fulcrum necessary for hyperextension. The rotation must be both explosive and complete - partial rotation leaves your hips at a wrong angle where extension pressure goes sideways rather than directly against the knee joint, making the finish impossible.",
-        "answer_line": "Hip crease behind their knee",
+        "answer": "The rotation must set your hip crease just above their kneecap with your belly facing toward their foot. This creates the fulcrum necessary for hyperextension. The rotation must be both explosive and complete - partial rotation leaves your hips at a wrong angle where extension pressure goes sideways rather than directly against the knee joint, making the finish impossible.",
+        "answer_line": "Hip crease above their kneecap",
         "distractors": {
           "plausible": [
             "Partial rotation is enough",
-            "Face away from their hip"
+            "Turn your belly to their hip"
           ],
           "trap": [
             "Rotate slowly to conserve energy"
@@ -295,7 +295,7 @@
       },
       {
         "question": "Which direction should force be applied during the finishing extension?",
-        "answer": "Force is applied perpendicular to the long axis of their femur, driving your hips upward and forward against the back of their knee while simultaneously pulling their heel and ankle toward your chest. The combined vector creates hyperextension at the knee joint. The force comes primarily from hip bridge and back arch - not from arm pulling alone - making it a full-body mechanical advantage.",
+        "answer": "Force is applied perpendicular to the long axis of their femur, driving your hips upward and forward just above their kneecap while simultaneously pulling their heel and ankle toward your chest. The combined vector creates hyperextension at the knee joint. The force comes primarily from hip bridge and back arch - not from arm pulling alone - making it a full-body mechanical advantage.",
         "answer_line": "Bridge hips, pull heel to chest",
         "distractors": {
           "plausible": [
@@ -459,7 +459,7 @@
       },
       {
         "error": "Allowing your leg to straighten while they have heel control established",
-        "consequence": "A straight leg with heel control is a finished kneebar - once your leg extends with their hips against the back of your knee and their hands on your heel, the submission is effectively complete",
+        "consequence": "A straight leg with heel control is a finished kneebar - once your leg extends with their hips just above your kneecap and their hands on your heel, the submission is effectively complete",
         "correction": "Fight to maintain a deeply bent knee at all costs when they have heel control. Even partial heel grip combined with a straight leg creates dangerous extension pressure. Your bent knee is your last line of defense."
       }
     ],

@@ -1,6 +1,6 @@
 {
   "name": "Flying Kneebar from Standing Position",
-  "summary": "The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip behind the knee to hyperextend the joint and threaten the PCL, MCL, and LCL.",
+  "summary": "The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip into the front of the leg just above the kneecap to hyperextend the joint and threaten the PCL, MCL, and LCL.",
   "description": "The Flying Kneebar from Standing Position is timed to a forward step. Jump, grip the leg, turn your hips around it and land already in control.",
   "tags": [
     "bjj",
@@ -178,7 +178,7 @@
       "Control the targeted leg immediately upon contact - secure ankle and control the knee line before rotation",
       "Protect yourself during the fall - tuck chin, distribute impact across back/shoulders, never post with arms",
       "Maintain tight connection throughout rotation - gap between your hip and opponent's knee destroys finishing leverage",
-      "Hip positioning determines effectiveness - your hip must be directly behind opponent's knee at the moment of extension",
+      "Hip positioning determines effectiveness - your hip must be just above opponent's kneecap at the moment of extension",
       "Rotation must be complete before finishing - attempting to finish mid-rotation causes injury and escape opportunities",
       "Progressive pressure application - even in competition, ramp pressure over 2-3 seconds to allow tap response time"
     ],
@@ -208,19 +208,19 @@
       {
         "step_number": 3,
         "action": "Hip Entry and Rotational Mechanics",
-        "description": "As you descend, drive your inside hip directly into the back of the opponent's knee while simultaneously threading your inside leg across their hip line. Your outside leg hooks over their torso (typically over the shoulder or upper back area). Begin your backward rotation, pulling the ankle toward your chest while pushing your hip into the back of their knee. The rotation should be smooth and continuous - this is NOT a static position. Your shoulders will rotate toward the mat as your legs configure around the target leg. Maintain absolute grip security on the ankle throughout this phase.",
+        "description": "As you descend, drive your inside hip into the front of the opponent's leg, just above the kneecap, while simultaneously threading your inside leg across their hip line. Your outside leg hooks over their torso (typically over the shoulder or upper back area). Begin your backward rotation, pulling the ankle toward your chest while pushing your hip against the front of their knee. The rotation should be smooth and continuous - this is NOT a static position. Your shoulders will rotate toward the mat as your legs configure around the target leg. Maintain absolute grip security on the ankle throughout this phase.",
         "timing": "0.8-1.5 seconds"
       },
       {
         "step_number": 4,
         "action": "Landing and Position Consolidation",
-        "description": "Complete your rotation and land on your back/shoulders with proper breakfall mechanics - chin tucked, impact distributed across upper back, never landing on head or neck. The opponent's leg should now be trapped between your legs in classic kneebar configuration. Your inside leg is across their hip, outside leg over their torso, and their knee is positioned directly against your hip bone. Immediately upon landing, make micro-adjustments: ensure the knee is perfectly aligned with your hip, verify both hands control the ankle/foot, check that your hip makes full contact with the back of their knee. Take 1-2 seconds to consolidate position before any pressure application.",
+        "description": "Complete your rotation and land on your back/shoulders with proper breakfall mechanics - chin tucked, impact distributed across upper back, never landing on head or neck. The opponent's leg should now be trapped between your legs in classic kneebar configuration. Your inside leg is across their hip, outside leg over their torso, and their knee is positioned directly against your hip bone. Immediately upon landing, make micro-adjustments: ensure the knee is perfectly aligned with your hip, verify both hands control the ankle/foot, check that your hip makes full contact just above their kneecap. Take 1-2 seconds to consolidate position before any pressure application.",
         "timing": "1.5-2.5 seconds"
       },
       {
         "step_number": 5,
         "action": "Leg Configuration Adjustment",
-        "description": "Refine your leg positioning for maximum control and finishing power. Your inside leg (across opponent's hip) should have the foot hooked behind their far hip to prevent them turning into you. Your outside leg (over torso) should be heavy and slightly toward their head to prevent them sitting up or rolling forward. Adjust your hip so it sits precisely behind their knee - too high targets the thigh (ineffective), too low allows knee bend (escape). The opponent's toes should point upward or slightly toward you. Squeeze your knees together to immobilize their leg and prevent rotation. This configuration must be locked before attempting to finish.",
+        "description": "Refine your leg positioning for maximum control and finishing power. Your inside leg (across opponent's hip) should have the foot hooked behind their far hip to prevent them turning into you. Your outside leg (over torso) should be heavy and slightly toward their head to prevent them sitting up or rolling forward. Adjust your hip so it sits just above their kneecap - too high targets the thigh (ineffective), too low allows knee bend (escape). The opponent's toes should point upward or slightly toward you. Squeeze your knees together to immobilize their leg and prevent rotation. This configuration must be locked before attempting to finish.",
         "timing": "2.5-4.0 seconds"
       },
       {
@@ -232,7 +232,7 @@
       {
         "step_number": 7,
         "action": "Finishing Extension (Training Speed)",
-        "description": "Apply progressive extension by arching your back and driving your hip upward into the back of the opponent's knee. The extension comes from hip elevation and spinal arch, NOT from pulling the ankle - the ankle pull only maintains zero slack in the system. Apply pressure gradually over 3-5 seconds minimum in training, watching for tap signals continuously. The knee hyperextension should be felt immediately by the opponent. In training, stop at the FIRST sign of discomfort and wait for verbal confirmation before adding pressure. Never jerk or spike the finish. The submission is achieved when the knee is forced into slight hyperextension against the hip fulcrum point. Release immediately upon tap signal.",
+        "description": "Apply progressive extension by arching your back and driving your hip upward into the front of the opponent's leg, just above the kneecap. The extension comes from hip elevation and spinal arch, NOT from pulling the ankle - the ankle pull only maintains zero slack in the system. Apply pressure gradually over 3-5 seconds minimum in training, watching for tap signals continuously. The knee hyperextension should be felt immediately by the opponent. In training, stop at the FIRST sign of discomfort and wait for verbal confirmation before adding pressure. Never jerk or spike the finish. The submission is achieved when the knee is forced into slight hyperextension against the hip fulcrum point. Release immediately upon tap signal.",
         "timing": "5.0-10.0 seconds (training), 2.0-4.0 seconds (competition)"
       }
     ],
@@ -258,7 +258,7 @@
       {
         "counter": "Lock their hands together (gable grip) around their own knee to create defensive structure",
         "effectiveness": "Medium",
-        "your_response": "Attack the grip by driving your hip deeper behind the knee - this forces them to defend knee integrity rather than maintain grip. Alternatively, transition to toe hold or ankle lock which their grip doesn't defend.",
+        "your_response": "Attack the grip by driving your hip tighter against the front of the knee - this forces them to defend knee integrity rather than maintain grip. Alternatively, transition to toe hold or ankle lock which their grip doesn't defend.",
         "targets_outcome": "game-over"
       },
       {
@@ -296,9 +296,9 @@
         "correction": "Keep arms committed to ankle grip throughout landing. Accept back/shoulder impact with proper breakfall - chin tucked, rounded spine, no arm posting."
       },
       {
-        "error": "Hip positioned too high on opponent's thigh rather than directly behind knee",
+        "error": "Hip positioned too high on opponent's thigh rather than just above the kneecap",
         "consequence": "No hyperextension pressure on knee joint, easy escape by turning into position",
-        "correction": "After landing, make precise micro-adjustment to place your hip bone directly on the back of their knee joint line. Lower hip position slightly if needed."
+        "correction": "After landing, make precise micro-adjustment to place your hip bone just above their kneecap. Lower hip position slightly if needed."
       },
       {
         "error": "Allowing opponent's toes to point downward (knee bent position)",
@@ -356,13 +356,13 @@
       },
       {
         "question": "Which three positioning elements must be correct before extending on the flying kneebar?",
-        "answer": "First, your hip must be positioned directly behind the opponent's knee joint (not on thigh, not too low). Second, the opponent's ankle must be pulled tight to your chest with both hands, creating zero slack in the system. Third, your leg configuration must be locked with inside leg across hip (foot hooked), outside leg over torso, and knees squeezed together to prevent rotation. Without all three elements aligned, finishing pressure either fails completely or applies dangerous torque from incorrect angles.",
+        "answer": "First, your hip must sit just above the opponent's kneecap (not high on the thigh, not down on the shin). Second, the opponent's ankle must be pulled tight to your chest with both hands, creating zero slack in the system. Third, your leg configuration must be locked with inside leg across hip (foot hooked), outside leg over torso, and knees squeezed together to prevent rotation. Without all three elements aligned, finishing pressure either fails completely or applies dangerous torque from incorrect angles.",
         "safety_critical": false,
         "answer_line": "Hip, ankle tight, legs locked",
         "distractors": {
           "plausible": [
             "Grip strength over hip placement",
-            "Hip on the thigh, chest loose"
+            "Hip high on the thigh, chest loose"
           ],
           "trap": [
             "Fall back with no ankle control"
@@ -446,7 +446,7 @@
       },
       {
         "question": "They bend the knee, heel toward the buttock, during your kneebar finish — what grip stops it?",
-        "answer": "Immediately increase plantarflexion pressure on the ankle by driving their toes down toward the mat, which engages the ankle joint and makes knee bend biomechanically more difficult. Simultaneously, pull the ankle tighter to your chest and increase hip drive into the back of their knee. If they continue bending, consider transitioning to calf slicer position where their bent leg actually works in your favor. The key is controlling the ankle angle - without plantarflexion control, they can always create enough knee bend to relieve hyperextension pressure.",
+        "answer": "Immediately increase plantarflexion pressure on the ankle by driving their toes down toward the mat, which engages the ankle joint and makes knee bend biomechanically more difficult. Simultaneously, pull the ankle tighter to your chest and increase hip drive into the leg just above their kneecap. If they continue bending, consider transitioning to calf slicer position where their bent leg actually works in your favor. The key is controlling the ankle angle - without plantarflexion control, they can always create enough knee bend to relieve hyperextension pressure.",
         "safety_critical": false,
         "answer_line": "Drive toes down, hip in tighter",
         "distractors": {
@@ -461,7 +461,7 @@
       },
       {
         "question": "In the flying kneebar, what marks the point of no escape and signals the finish is imminent?",
-        "answer": "The point of no escape occurs when three conditions are met simultaneously: (1) your hip is wedged firmly behind their knee with no gap, (2) their ankle is pinned against your chest with plantarflexion, and (3) your legs have squeezed together to prevent any rotational escape. Indicators of imminent finish include: opponent's leg becoming completely straight with visible extension, cessation of defensive movement as they recognize the position is locked, verbal sounds of distress or discomfort, and any attempt to tap. At this point, maintain steady pressure rather than adding more - the submission is complete.",
+        "answer": "The point of no escape occurs when three conditions are met simultaneously: (1) your hip is wedged firmly just above their kneecap with no gap, (2) their ankle is pinned against your chest with plantarflexion, and (3) your legs have squeezed together to prevent any rotational escape. Indicators of imminent finish include: opponent's leg becoming completely straight with visible extension, cessation of defensive movement as they recognize the position is locked, verbal sounds of distress or discomfort, and any attempt to tap. At this point, maintain steady pressure rather than adding more - the submission is complete.",
         "safety_critical": false,
         "answer_line": "Hip, ankle, legs all locked in",
         "distractors": {
@@ -476,7 +476,7 @@
       },
       {
         "question": "Your flying kneebar hip landed too high on the thigh — what adjustment completes the finish?",
-        "answer": "First, squeeze your knees together to prevent opponent from rotating while you adjust. Second, bridge your hips up slightly to create space, then slide your hip down toward their knee while maintaining ankle control. Third, re-establish hip contact directly behind the knee joint by feeling for the crease where thigh meets calf. Fourth, verify ankle is still tight to chest before reapplying extension pressure. This adjustment should take 1-2 seconds maximum. If opponent begins escaping during adjustment, consider transitioning to heel hook or calf slicer rather than forcing a poorly-positioned kneebar.",
+        "answer": "First, squeeze your knees together to prevent opponent from rotating while you adjust. Second, bridge your hips up slightly to create space, then slide your hip down toward their knee while maintaining ankle control. Third, re-establish hip contact on the front of the leg by feeling for their kneecap and stopping just above it. Fourth, verify ankle is still tight to chest before reapplying extension pressure. This adjustment should take 1-2 seconds maximum. If opponent begins escaping during adjustment, consider transitioning to heel hook or calf slicer rather than forcing a poorly-positioned kneebar.",
         "safety_critical": false,
         "answer_line": "Squeeze knees, slide hip down",
         "distractors": {
@@ -506,7 +506,7 @@
       },
       {
         "question": "They grip their own leg to block your kneebar extension — how do you break that defense?",
-        "answer": "Rather than fighting their grip strength directly, attack the structural weakness of their defense. First, increase hip pressure into the back of their knee while maintaining ankle control - this forces them to focus on preventing hyperextension rather than maintaining their grip. Second, use small hip circles or pulses to create micro-extensions that fatigue their grip. Third, if they're grabbing around their own knee, transition threat to toe hold by adjusting your far hand to their toes and rotating - this creates a dilemma where they must release the grip to defend the new attack. The key is making their defensive grip unsustainable rather than trying to overpower it.",
+        "answer": "Rather than fighting their grip strength directly, attack the structural weakness of their defense. First, increase hip pressure just above their kneecap while maintaining ankle control - this forces them to focus on preventing hyperextension rather than maintaining their grip. Second, use small hip circles or pulses to create micro-extensions that fatigue their grip. Third, if they're grabbing around their own knee, transition threat to toe hold by adjusting your far hand to their toes and rotating - this creates a dilemma where they must release the grip to defend the new attack. The key is making their defensive grip unsustainable rather than trying to overpower it.",
         "safety_critical": false,
         "answer_line": "Pulse hip, threaten toe hold",
         "distractors": {
@@ -535,7 +535,7 @@
   "defender": {
     "name": "Flying Kneebar Defender",
     "description": "Facing a Flying Kneebar from Standing Position, pull the lead leg back as they set up. If caught, keep that knee bent and turn toward the trapped leg.",
-    "overview": "Defending the Flying Kneebar requires a two-phase approach: pre-contact recognition and prevention, followed by post-contact escape mechanics. The flying entry provides a narrow but critical window for defense before the attacker establishes position. Because the technique relies on surprise and commitment, early recognition of the setup cues - the attacker's angle change, penetration step, and hand positioning toward your lead leg - gives you the best opportunity to shut down the attack entirely by pulling your leg back or changing stance before they leave the ground. Once the attacker has committed to the jump and secured your ankle, the defensive priorities shift to preventing them from completing the rotation and consolidating kneebar position. The most dangerous moment for the defender is the 1-2 seconds after landing when the attacker is adjusting hip position and leg configuration - this is when escape attempts have the highest success rate. After the attacker locks their legs together and establishes proper hip alignment behind your knee, escape becomes exponentially more difficult and the priority shifts to tapping early to protect your knee. Understanding the biomechanics of the kneebar finish - specifically that extension comes from their hip drive, not their arm pull - informs which escape directions are viable and which defensive grips actually prevent the finish versus merely delaying it.",
+    "overview": "Defending the Flying Kneebar requires a two-phase approach: pre-contact recognition and prevention, followed by post-contact escape mechanics. The flying entry provides a narrow but critical window for defense before the attacker establishes position. Because the technique relies on surprise and commitment, early recognition of the setup cues - the attacker's angle change, penetration step, and hand positioning toward your lead leg - gives you the best opportunity to shut down the attack entirely by pulling your leg back or changing stance before they leave the ground. Once the attacker has committed to the jump and secured your ankle, the defensive priorities shift to preventing them from completing the rotation and consolidating kneebar position. The most dangerous moment for the defender is the 1-2 seconds after landing when the attacker is adjusting hip position and leg configuration - this is when escape attempts have the highest success rate. After the attacker locks their legs together and establishes proper hip alignment just above your kneecap, escape becomes exponentially more difficult and the priority shifts to tapping early to protect your knee. Understanding the biomechanics of the kneebar finish - specifically that extension comes from their hip drive, not their arm pull - informs which escape directions are viable and which defensive grips actually prevent the finish versus merely delaying it.",
     "key_principles": [
       "Early recognition is your greatest asset - identify setup cues before the attacker leaves the ground and deny the entry entirely by pulling your lead leg back or stepping offline",
       "Never straighten your trapped leg once caught - maintain maximum knee bend by actively pulling your heel toward your buttock to deny the hyperextension angle",
@@ -650,7 +650,7 @@
       },
       {
         "question": "At what point should you abandon escape attempts and tap to a flying kneebar?",
-        "answer": "You should tap immediately when these conditions are present: the attacker's hip is fully wedged behind your knee with no gap, your ankle is pinned to their chest with plantarflexion control, their legs are squeezed together preventing rotation, and you cannot create meaningful knee bend despite active effort. If you cannot bend the knee again at once, tap without hesitation. The flying kneebar attacks PCL, MCL, and LCL simultaneously, and damage occurs rapidly once hyperextension begins. No competitive outcome justifies a 6-12 month surgical reconstruction and rehabilitation period.",
+        "answer": "You should tap immediately when these conditions are present: the attacker's hip is fully wedged against the front of your knee with no gap, your ankle is pinned to their chest with plantarflexion control, their legs are squeezed together preventing rotation, and you cannot create meaningful knee bend despite active effort. If you cannot bend the knee again at once, tap without hesitation. The flying kneebar attacks PCL, MCL, and LCL simultaneously, and damage occurs rapidly once hyperextension begins. No competitive outcome justifies a 6-12 month surgical reconstruction and rehabilitation period.",
         "safety_critical": true,
         "answer_line": "Hip wedged, you can't bend the knee",
         "distractors": {
@@ -664,7 +664,7 @@
         }
       },
       {
-        "question": "Flying kneebar: their hip is behind your knee but legs aren't locked yet — how do you escape?",
+        "question": "Flying kneebar: hip on your knee, legs not locked: how do you escape?",
         "answer": "In this 1-2 second window before full consolidation, immediately perform three actions simultaneously: (1) bend your trapped knee maximally by pulling your heel toward your buttock, (2) clasp both hands behind your own hamstring to create a structural barrier against extension, and (3) begin turning your body toward your trapped leg. The combination of knee bend and rotation collapses the kneebar angle while their loose leg configuration gives you freedom to turn. Continue rotating until you can face the attacker, then drive forward with your free leg to establish top pressure and begin extracting your trapped leg.",
         "safety_critical": false,
         "answer_line": "Bend knee, clasp leg, turn in",
@@ -676,7 +676,8 @@
           "trap": [
             "Kick leg straight, turn away"
           ]
-        }
+        },
+        "id": "76b39a08"
       },
       {
         "question": "Which cues distinguish a flying kneebar setup from a guard pull or single leg?",
