@@ -67,7 +67,7 @@ type W = any
 const RS = [2.0, 2.8, 3.2, 5, 8]
 const STATES = ["none", "out", "in", "both"] as const
 
-// how often the camera's search halves its range (v1.424.10; it was 40, 80 drawings of the map a size beside the four that are judged).
+// how often the camera's search halves its range (v1.425.1; it was 40, 80 drawings of the map a size beside the four that are judged).
 // The range is 8.7 in the width's logarithm, so 20 leave the width known to 1 part in 120,000: at rs 3.2, where the inside has to be full,
 // that is 0.00003 px, and an inside that is full only from 3.201 is still red (the mutant row `gold-inside-full-a-hair-late`)
 const HALVINGS = 20

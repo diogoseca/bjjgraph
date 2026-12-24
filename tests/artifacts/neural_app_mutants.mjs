@@ -148,11 +148,11 @@ export const controls = [
   // The ride: the board comes up with its place. A first opening's board stands still since v1.422.0, so it is a restart's.
   ['noride-restart', 'opening-camera.spec.ts', 'a restart \\(Book on\\) breathes out',
     [['this._openStamp(String(Math.round(r*1e4)/1e4),o.toFixed(2)+"px")', 'this._openStamp(String(Math.round(r*1e4)/1e4),"0px")']], 'TRAVEL: the name never jumps'],
-  // ...and its breath out holds the old article where it sat, read against the settled board before the restart (v1.424.10).
+  // ...and its breath out holds the old article where it sat, read against the settled board before the restart (v1.425.1).
   ['restart-article-not-held', 'opening-camera.spec.ts', 'a restart \\(Book on\\) breathes out',
     [['Math.abs(t.artOff-d)>.25?', 'Math.abs(t.artOff-d)>1e9?']], 'HOLD-ARTICLE: the fading article stays where it sat'],
   // THE MAP'S GOLD: the size at which a move's inside is full, and the one below which there is none. A thousandth of a pixel late is
-  // red: the search for each size (`HALVINGS`) is finer than that (v1.424.10).
+  // red: the search for each size (`HALVINGS`) is finer than that (v1.425.1).
   ['gold-inside-full-a-hair-late', 'map-gold.spec.ts', "the map's gold 1440x900 dpr 2",
     [['inFrom:2.4,inFull:3.2}', 'inFrom:2.4,inFull:3.201}']], 'the inside is gold when and only when the questions are answered'],
   ['gold-inside-from-the-smallest', 'map-gold.spec.ts', "the map's gold 1440x900 dpr 2",

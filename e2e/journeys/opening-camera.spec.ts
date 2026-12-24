@@ -215,7 +215,7 @@ const bootTo = async (page: Page, title: string, book: "on" | "off" = "on", fres
 /** Frames until `s` seconds after the pick, whenever the place was drawn (v1.422.0: at the first frame that holds the curriculum) */
 const recordToPick = (page: Page, s: number) => recordUntil(page, (f) => f.pick != null && f.t >= f.pick + s, 400);
 /** THE FIRST OPENING FLOWN TO ITS END (5 s of the game's clock, it takes 3.7) and read there, once: the restart cases only look at what it
- *  leaves. Half a second to a call (v1.424.10), where each of the 300 frames was a call of its own that read the whole board for nothing.
+ *  leaves. Half a second to a call (v1.425.1), where each of the 300 frames was a call of its own that read the whole board for nothing.
  *  Between two calls the page has its turn, and its CSS transitions, which run on the WALL clock, are waited for: 300 calls had outlasted them. */
 const settle = async (page: Page, j: ReturnType<typeof journey>) => {
   for (let i = 0; i < 10; i++) await j.advance(500);

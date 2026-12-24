@@ -308,7 +308,7 @@ test('a transition keeps the words Also known as, which only a position\'s own t
 const widths: number[] = [1349, 1350]
 for (let w = 1024; w <= 1920; w += 64) widths.push(w)
 widths.sort((a, b) => a - b)
-// ONE PAGE FOR THE SWEEP (v1.424.10). Each width was a page load of its own, 49 s in all. A window resized to a width measures what a page
+// ONE PAGE FOR THE SWEEP (v1.425.1). Each width was a page load of its own, 49 s in all. A window resized to a width measures what a page
 // loaded at it does: all 17 widths, up and down, every figure below and every tile's edge and width, 0 of 68 readings apart. So the page is
 // loaded at 1024 (no index) and at 1350 (the first width with one), and resized to the others; that it took the width is a premise here.
 // MUTANTS (reader.src.js, run on this form of the test): row-keeps-inset and row-full-width → red at 1024; width-right-edge, and the index 6px
