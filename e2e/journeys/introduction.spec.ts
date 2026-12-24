@@ -167,8 +167,11 @@ test.describe("at a desk", () => {
     await page.keyboard.press("Escape"); await givenBack(page)
   })
 
-  test("Settings shows it once more to who has met it, and counts nothing", async ({ page }) => {
+  // (from an article: a roll's clock does not start while somebody reads, so the story has to end the reading itself)
+  test("Settings shows it once more to who has met it, from an article too, and counts nothing", async ({ page }) => {
     const j = await arrive(page, "/", "film"); await title(page, TITLES.film[0]); await press(page, ".ngi-skip"); await givenBack(page)
+    await page.evaluate(() => (window as W).__neural._readArticle("/Positions/Mount/Top", true, true)); await expect.poll(() => page.evaluate(() => (window as W).__neural._reader.root.dataset.readerReady)).toBe("true")
+    expect(await page.evaluate(() => (window as W).__neural._readerIntent), "premise: an article is being read").toBe(true)
     const before = [await sent(page), await key(page)]; await j.openSettings(); await page.locator("[data-intro-again]").scrollIntoViewIfNeeded(); await press(page, "[data-intro-again]")
     await play(page, "film"); await press(page, GO.film[6]); await givenBack(page); expect([await sent(page), await key(page)]).toEqual(before)
   })

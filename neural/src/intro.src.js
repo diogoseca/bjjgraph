@@ -45,15 +45,16 @@ const CALM2 = "Arrows out are your moves. Arrows in lead here.";
 const real = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const el = (tag, cls, html = "") => { const e = document.createElement(tag); e.className = cls; e.innerHTML = html; return e; };
 
-/** Called once per app, by the reader when it stands. `look`: the group asked for in the address, or null. */
-export async function ngIntro(app, look) {
+/** Called once per app, by the reader when it stands. `look`: the group asked for in the address, or null. And by Settings (`now`), from
+ *  wherever its player stands: an article, a System's page, the bare map. No landing is waited for there, for there may be none. */
+export async function ngIntro(app, look, now) {
   if (look != null && !NG_INTRO_GROUPS.includes(look)) return;
   // the page this app was opened on: `_syncUrl` has already given the address to the first landing
   const front = document.body.dataset.slug === "index" && !app._sharedIncoming, dev = new IntroDevice(app, { look });
   const left = dev.owed(), reload = performance.getEntriesByType("navigation")[0]?.type === "reload";
   // a story left in the middle goes on on the front page, or where it was reloaded: never on another page somebody came to read
   if (!(look || front || left?.begun && reload)) return app._sharedIncoming ? undefined : offer(app, dev);
-  if (!await settled(app, !look && !left?.begun)) return;
+  if (!now && !await settled(app, !look && !left?.begun)) return;
   const got = left || await dev.draw("auto");
   if (!got || got.g === "today") return;
   if (!dev.begin()) return;   // that it began could not be kept: it would come back on every page
@@ -74,7 +75,7 @@ async function offer(app, dev) {
   if (!got || got.g === "today" || !here()) return;
   const line = r.meterEl = el("p", "ng-meter-left"), b = el("button", "", "Show me how it works");
   line.dataset.introOffer = ""; b.type = "button"; b.style.cssText = "width:100%;padding:0;border:0;background:none;color:#adc9ff;text-align:left";
-  b.onclick = () => { line.remove(); r.meterEl = null; r.beginPlay(); if (dev.begin()) new Intro(app, dev).play(got.g, 0); };
+  b.onclick = () => { line.remove(); r.meterEl = null; if (dev.begin()) new Intro(app, dev).play(got.g, 0); };
   line.append(b); page.prepend(line); r.layout();
 }
 
@@ -200,6 +201,7 @@ export class Intro {
     const a = this.app;
     if (!this.calm) { const f = this.parts("hand", "land", "film", "reader", "chrome").map((e) => e.animate([{}, { opacity: 0.01 }], { duration: 300, fill: "forwards" })); await this.nap(300); this.hush(...Object.keys(PARTS)); f.forEach((x) => x.cancel()); }
     else this.hush(...Object.keys(PARTS));
+    a._reader?.beginPlay();   // from an article: the app starts no clock while somebody reads (`setPaused`)
     const { cx, cy, vw } = a.cam; a.releaseCamera(); this.queue.length = 0; const dealt = this.beat("options_dealt");
     a.rollFromPosition(this.seat, false, "top"); a.setPaused(false); if (!this.calm) Object.assign(a.cam, { cx, cy, vw });
     if (first === 1) this.wide(); else this.into();

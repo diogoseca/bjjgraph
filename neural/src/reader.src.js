@@ -318,7 +318,7 @@ export async function installReader(app) {
   reader.hooked = true; reader.publishCard(app._landEl);
   // THE INTRODUCTION (v1.427.0, intro.src.js) IS ASKED FOR HERE, in a later file, so that the first download pays nothing for it. It waits
   // for the landing by itself; a file that does not come draws nobody, and the next page asks again.
-  const show = (look) => import(app._appAsset("intro.js")).then((m) => m.ngIntro(app, look));
+  const show = (look, now) => import(app._appAsset("intro.js")).then((m) => m.ngIntro(app, look, now));
   app._introAgain = { met: () => ngIntroMet(), show };   // Settings' row
   if (ngIntroWanted(app)) show(new URLSearchParams(location.search).get("onboarding")).catch((e) => console.warn("[intro] could not load", e));
 }

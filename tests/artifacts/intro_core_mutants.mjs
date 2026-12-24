@@ -4,7 +4,7 @@
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { spawnSync } from "node:child_process";
+import { execFile } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 5, src = readFileSync(ROOT + "neural/src/intro.src.js", "utf8");
@@ -22,6 +22,7 @@ const M = [
   ["a name that is no group is played", 4, "if (look != null && !NG_INTRO_GROUPS.includes(look)) return;", ""],
   // (`begin` refuses it too, so in claim 3 this one is not seen)
   ["`today` on request fetches a file", 4, 'if (!got || got.g === "today") return;\n  if (!dev', "if (!got) return;\n  if (!dev"],
+  ["Settings waits for a hand there is none of", 4, "if (!now && !await settled", "if (!await settled"],
   ["the line is drawn as the test's own", 5, 'dev.draw("asked")', 'dev.draw("auto")'],
   ["`today` gets the line", 5, 'if (!got || got.g === "today" || !here()) return;', "if (!got || !here()) return;"],
   // (that it comes on one page only is the draw's own rule, "never drawn again": tests/intro_draw.test.mjs)
@@ -30,24 +31,29 @@ const M = [
   ["the line where nobody reads", 5, "&& app._readerIntent && r.body", "&& r.body"],
   ["the line on a page opened meanwhile", 5, "&& r.body === page && page?.isConnected", "&& page"],
   ["the line before the article stands", 5, 'r?.root.dataset.readerReady !== "true"', "!r"],
-  ["the article still counts as being read", 5, "r.beginPlay(); ", ""],
   ["a press that nothing remembers", 5, "if (dev.begin()) new Intro", "new Intro"],
 ];
 const only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-core-")); let bad = 0, ran = 0;
 function run(text) {
   const dir = mkdtempSync(join(work, "m-")); mkdirSync(join(dir, "neural/src"), { recursive: true }); mkdirSync(join(dir, "tests"));
   writeFileSync(join(dir, "neural/src/intro.src.js"), text); cpSync(ROOT + "neural/src/intro-draw.src.js", join(dir, "neural/src/intro-draw.src.js")); cpSync(ROOT + "tests/intro_core.test.mjs", join(dir, "tests/intro_core.test.mjs")); cpSync(ROOT + "package.json", join(dir, "package.json"));
-  const out = spawnSync(process.execPath, ["--test", "--test-reporter=tap", "tests/intro_core.test.mjs"], { cwd: dir, encoding: "utf8", timeout: 40000 }).stdout || "";
+  return new Promise((done) => execFile(process.execPath, ["--test", "--test-reporter=tap", "tests/intro_core.test.mjs"], { cwd: dir, timeout: 40000 }, (e, out = "") => done(read(out))));
+}
+function read(out) {
   return { ok: [...out.matchAll(/^ok \d+ - (\d+)\./gm)].map((m) => +m[1]), red: [...out.matchAll(/^not ok \d+ - (\d+)\./gm)].map((m) => +m[1]) };
 }
 try {
-  const clean = run(src);
+  const clean = await run(src);
   if (clean.ok.length !== TESTS || clean.red.length) { console.error("the file itself is not green:", clean); process.exit(2); }
-  for (const [name, want, a, b] of M) {
-    if (only.length && !only.some((o) => name.includes(o))) continue; ran++;
-    if (src.split(a).length !== 2) { bad++; console.log("NO SINGLE MATCH", name); continue; }
-    const { red } = run(src.replace(a, () => b)), hit = red.includes(want); if (!hit) bad++;
-    console.log(hit ? "killed  " : "SURVIVED", `${want}. ${name}${hit ? "" : `   (red: ${red.join(", ") || "none"})`}`);
-  }
+  // five side by side: the tests mostly wait, so together they cost hardly more than one
+  const todo = M.filter(([name]) => !only.length || only.some((o) => name.includes(o)));
+  await Promise.all(Array.from({ length: 5 }, async () => {
+    for (let m; (m = todo.shift());) {
+      const [name, want, a, b] = m; ran++;
+      if (src.split(a).length !== 2) { bad++; console.log("NO SINGLE MATCH", name); continue; }
+      const { red } = await run(src.replace(a, () => b)), hit = red.includes(want); if (!hit) bad++;
+      console.log(hit ? "killed  " : "SURVIVED", `${want}. ${name}${hit ? "" : `   (red: ${red.join(", ") || "none"})`}`);
+    }
+  }));
 } finally { rmSync(work, { recursive: true, force: true }); }
 console.log(`${ran - bad} of ${ran} killed`); process.exit(bad || !ran ? 1 : 0);

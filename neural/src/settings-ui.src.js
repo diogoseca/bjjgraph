@@ -642,7 +642,7 @@ renderSettings() {
       const met = this._introAgain?.met();
       if (met) {
         const r = words(el("div", "ng-set-row side"), "Introduction", "The first roll with its explanations, once more. It starts a new roll.");
-        const go = this.segBtn("Show it", false, false, () => { this.closeModal(); this._introAgain.show(met).catch(() => this.setEvent("The introduction could not load", "Please try again", "muted")); });
+        const go = this.segBtn("Show it", false, false, () => { this.closeModal(); this._introAgain.show(met, true).catch(() => this.setEvent("The introduction could not load", "Please try again", "muted")); });
         go.type = "button"; go.setAttribute("data-intro-again", "");
         const s = el("div", "ng-set-seg ng-set-ctl"); s.appendChild(go); r.appendChild(s); sec.appendChild(r);
       }

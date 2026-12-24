@@ -15,14 +15,14 @@ function device() {
   const rows = new Map(), store = { get length() { return rows.size; }, key: (i) => [...rows.keys()][i], getItem: (k) => rows.get(k) ?? null, setItem: (k, v) => rows.set(k, String(v)), removeItem: (k) => rows.delete(k) };
   const d = { store, sent: [], fetched: [], get key() { return JSON.parse(store.getItem(KEY)); },
     /** One page: its app, and the story asked for. `file`: what the telling's file does when it runs. */
-    page({ file = HANGS, slug = "index", rng = 0.6, app = {}, look = null, reload = false } = {}) {
+    page({ file = HANGS, slug = "index", rng = 0.6, app = {}, look = null, now, reload = false } = {}) {
       const w = { localStorage: store, location: { search: "" }, posthog: { __loaded: true, capture: (e, p) => d.sent.push([e.replace("neural_onboarding_", ""), p.step, p.why].filter((x) => x != null).join(" ")), register() {}, set_config() {}, config: {} } };
       globalThis.window = w; globalThis.localStorage = store; globalThis.document = { createElement: node, body: { dataset: { slug } }, visibilityState: "visible" };
       performance.getEntriesByType = () => [{ type: reload ? "reload" : "navigate" }];
       globalThis.__fetched = (name) => { d.fetched.push([name, d.key?.r]); };
       const a = { _returningVisitor: () => false, _auth: () => null, rng: () => rng, _reducedMotion: () => false, posNodeForId: () => 0, nodes: [{}], _optList: [{}], wrapRef: { current: { dataset: {} } }, modalRef: { current: { style: {} } },
         track(e, p) { w.posthog.capture(e, p); }, _appAsset: (f) => "data:text/javascript," + encodeURIComponent(`globalThis.__fetched("${f}");${file};//${++files}`), ...app };
-      return { a, done: ngIntro(a, look) };
+      return { a, done: ngIntro(a, look, now) };
     } };
   return d;
 }
@@ -58,14 +58,15 @@ test("4. a story left in the middle goes on on the front page, or where it was r
   const e = device(); await e.page({ app: { _sharedIncoming: { items: [] } } }).done; assert.deepEqual(e.sent, [], "a shared class is met first");
   const l = device(); await l.page({ look: "nonsense" }).done; await l.page({ look: "today" }).done; assert.deepEqual([l.sent, l.fetched, l.store.getItem(KEY)], [[], [], null]);
   const m = device(); m.page({ look: "map", slug: "Positions/Mount" }); await tick(30); assert.deepEqual([m.sent, m.fetched.map((f) => f[0]), m.store.getItem(KEY)], [[], ["intro-map.js"], null], "on request: anywhere, and nothing is kept");
+  const n = device(); n.page({ look: "map", now: true, slug: "Systems/x", app: { _optList: [] } }); await tick(30); assert.deepEqual(n.fetched.map((f) => f[0]), ["intro-map.js"], "from Settings also where no hand is dealt");
 });
 
 test("5. an article is not stopped: one quiet line for a newcomer whose group has a story, once, and its press begins that story", async () => {
-  const article = (more) => { const r = { root: { dataset: { readerReady: "true" } }, meterEl: false, body: Object.assign(node("div"), { isConnected: true }), layouts: 0, layout() { this.layouts++; }, played: 0, beginPlay() { this.played++; }, ...more }; return { r, app: { _readerIntent: true, _reader: r } }; };
+  const article = (more) => { const r = { root: { dataset: { readerReady: "true" } }, meterEl: false, body: Object.assign(node("div"), { isConnected: true }), layouts: 0, layout() { this.layouts++; }, ...more }; return { r, app: { _readerIntent: true, _reader: r } }; };
   const open = async (d, o = {}, more = {}) => { const { r, app } = article(more); await d.page({ slug: "Positions/Mount", ...o, app: { ...app, ...o.app } }).done; return r; };
   const d = device(), r = await open(d), [line] = r.body.kids; assert.equal(line.kids[0].innerHTML, "Show me how it works"); assert.equal(r.meterEl, line); assert.equal(r.layouts, 1);
   assert.deepEqual([d.sent, d.key.how, d.key.b, d.fetched], [["drawn"], "asked", 0, []], "drawn as asked for, and nothing has begun");
-  line.kids[0].onclick(); await tick(30); assert.deepEqual([line.gone, r.meterEl, r.played, d.key.b, d.fetched], [true, null, 1, 1, [["intro-film.js", 1]]]);
+  line.kids[0].onclick(); await tick(30); assert.deepEqual([line.gone, r.meterEl, d.key.b, d.fetched], [true, null, 1, [["intro-film.js", 1]]]);
   const again = device(); await open(again); assert.deepEqual((await open(again)).body.kids, [], "one page only"); assert.deepEqual(again.sent, ["drawn"]);
   const t = device(); assert.deepEqual((await open(t, { rng: 0.1 })).body.kids, [], "`today` has no line"); assert.deepEqual([t.sent, t.key.how, t.key.d], [["drawn"], "asked", 1]);
   for (const [o, more] of [[{ app: { _returningVisitor: () => true } }], [{ app: { _sharedIncoming: { items: [] } } }], [{ app: { _readerIntent: false } }], [{ app: { _reader: null } }], [{}, { meterEl: node("p") }], [{}, { body: null }]]) {
