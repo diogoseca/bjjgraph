@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slide from Flattened Half | BJJ Technique | BJJ Graph"
-description: "Master the knee slide from flattened half guard in BJJ. Step-by-step passing mechanics, crossface pressure, and hip movement for completing the guard pass."
+description: "Knee Slide from Flattened Half starts with them already flat. Move your hips aside first, then angle the trapped knee over the thigh and stay chest down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee slide from flattened half guard in BJJ. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slide from Flattened Half",
-  "description": "Master the knee slide from flattened half guard in BJJ. Step-by-step passing mechanics, crossface pressure, and hip movement for completing the guard pass.",
+  "description": "Knee Slide from Flattened Half starts with them already flat. Move your hips aside first, then angle the trapped knee over the thigh and stay chest down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the knee slide from flattened half guard in BJJ. Step-by-st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slide from Flattened Half", "item": "https://bjjgraph.org/Transitions/Knee-Slide-from-Flattened-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the knee slide from flattened half guard in BJJ. Step-by-st
   "@type": "DefinedTerm",
   "name": "Knee Slide from Flattened Half",
   "description": "The Knee Slide from Flattened Half Guard is a top-position guard pass that extracts the trapped leg by angling the knee diagonally across the flattened opponent's thigh line while maintaining crushing crossface and chest pressure to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

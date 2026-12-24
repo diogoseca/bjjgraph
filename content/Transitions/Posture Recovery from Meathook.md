@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Meathook | BJJ Technique | BJJ Graph"
-description: "Master Posture Recovery from Meathook in BJJ. Learn systematic grip stripping, posture recovery mechanics, and guard passing from Rubber Guard control."
+description: "Posture Recovery from Meathook puts freeing the trapped arm first. Widen your base with the free arm, weaken their grip and spiral the arm out as they move."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Posture Recovery from Meathook in BJJ. Learn systematic gri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Meathook",
-  "description": "Master Posture Recovery from Meathook in BJJ. Learn systematic grip stripping, posture recovery mechanics, and guard passing from Rubber Guard control.",
+  "description": "Posture Recovery from Meathook puts freeing the trapped arm first. Widen your base with the free arm, weaken their grip and spiral the arm out as they move.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Posture Recovery from Meathook in BJJ. Learn systematic gri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Recovery from Meathook", "item": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Meathook" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Posture Recovery from Meathook in BJJ. Learn systematic gri
   "@type": "DefinedTerm",
   "name": "Posture Recovery from Meathook",
   "description": "Posture Recovery from Meathook is the top player's systematic escape from 10th Planet Rubber Guard's Meathook control, using rotational arm extraction and free-arm base widening to free the trapped arm and restore upright posture in Closed Guard before passing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from Kuzure Kesa Gatame. Complete guide covering finishing mechanics, defensive counters, and progressive training drills for BJJ."
+description: "The Americana from Kuzure Kesa Gatame is a shoulder lock on the near arm the pin already holds. Pin the wrist to the mat and thread your arm under the elbow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from Kuzure Kesa Gatame. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Kuzure Kesa Gatame",
-  "description": "Master the Americana shoulder lock from Kuzure Kesa Gatame. Complete guide covering finishing mechanics, defensive counters, and progressive training drills for BJJ.",
+  "description": "The Americana from Kuzure Kesa Gatame is a shoulder lock on the near arm the pin already holds. Pin the wrist to the mat and thread your arm under the elbow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Americana shoulder lock from Kuzure Kesa Gatame. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Americana-from-Kuzure-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Americana/from-Kuzure-Kesa-Gatame" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Americana shoulder lock from Kuzure Kesa Gatame. Comple
   "@type": "DefinedTerm",
   "name": "Americana from Kuzure Kesa Gatame",
   "description": "The Americana from Kuzure Kesa Gatame is a figure-four shoulder lock applied from the modified scarf hold, using the position's pre-trapped near arm to force external rotation of the glenohumeral joint until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

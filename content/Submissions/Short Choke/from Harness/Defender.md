@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Harness Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Short Choke from Harness in BJJ. Recognition cues, hand fighting sequences, and escape paths from back control."
+description: "Defending the Short Choke from Harness is urgent before their hand finds the sleeve. Keep two hands on that arm, or peel the fingers off the cloth in time."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend and escape the Short Choke from Harness in BJJ. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Harness Defender",
-  "description": "Learn to defend and escape the Short Choke from Harness in BJJ. Recognition cues, hand fighting sequences, and escape paths from back control.",
+  "description": "Defending the Short Choke from Harness is urgent before their hand finds the sleeve. Keep two hands on that arm, or peel the fingers off the cloth in time.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Learn to defend and escape the Short Choke from Harness in BJJ. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Harness",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Harness"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Harness"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Harness/Defender"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Harness/Defender"
     }
   ]
 }

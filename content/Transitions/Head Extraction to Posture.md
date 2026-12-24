@@ -27,7 +27,7 @@ description: "Escape gogoplata control by extracting head and recovering posture
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Head Extraction to Posture", "item": "https://bjjgraph.org/Transitions/Head-Extraction-to-Posture" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Escape gogoplata control by extracting head and recovering posture
   "@type": "DefinedTerm",
   "name": "Head Extraction to Posture",
   "description": "Head Extraction to Posture is the systematic escape from gogoplata control in which the trapped top player loosens the foot hooked behind their head, slides their head out laterally, and rebuilds posture to return to closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

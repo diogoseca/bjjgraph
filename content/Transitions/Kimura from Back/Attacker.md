@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kimura from Back in BJJ. Attacking perspective with setup, execution steps, and counters from rear triangle."
+description: "The Kimura from Back attacks the arm your Rear Triangle already traps. Keep the legs engaged, pin their elbow to their ribs and turn the wrist slowly."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Kimura from Back in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Back Attacker",
-  "description": "How to execute Kimura from Back in BJJ. Attacking perspective with setup, execution steps, and counters from rear triangle.",
+  "description": "The Kimura from Back attacks the arm your Rear Triangle already traps. Keep the legs engaged, pin their elbow to their ribs and turn the wrist slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Kimura from Back in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

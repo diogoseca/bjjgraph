@@ -161,7 +161,7 @@ description: "Execute the hip escape from cross body ride in BJJ. Step-by-step g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Top | BJJ Position Guide | BJJ Graph"
-description: "Master North-South top position in BJJ. Complete guide to establishing crushing pressure control, submission attacks, and positional transitions from this dominant pinning position."
+description: "North-South Top keeps your hips low and base wide against bridge and roll. Press the chest down while your hands claim their arms before you move on."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master North-South top position in BJJ. Complete guide to establis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Top",
-  "description": "Master North-South top position in BJJ. Complete guide to establishing crushing pressure control, submission attacks, and positional transitions from this dominant pinning position.",
+  "description": "North-South Top keeps your hips low and base wide against bridge and roll. Press the chest down while your hands claim their arms before you move on.",
   "alternateName": ["Kami Shiho Gatame", "North South Position", "69 Position"],
   "disambiguatingDescription": "Often confused with North-South Choke \u2014 the North-South Choke is a submission finished from this position, not the position itself.",
   "isPartOf": {
@@ -142,13 +142,13 @@ description: "Master North-South top position in BJJ. Complete guide to establis
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Top",
-      "item": "https://bjjgraph.org/Positions/North-South-Top"
+      "item": "https://bjjgraph.org/Positions/North-South/Top"
     }
   ]
 }

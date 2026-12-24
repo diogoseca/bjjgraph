@@ -4,7 +4,7 @@
 
 ---
 title: "Combat Base to Headquarters Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Combat Base to Headquarters transition. Step-by-step leg control entry with grip sequences, weight transfer mechanics, and troubleshooting."
+description: "Combat Base to Headquarters is your advance on top: grip a leg, strip their frames and hooks, then drive the knee down and post the other leg wide."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Combat Base to Headquarters transi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Combat Base to Headquarters Attacker",
-  "description": "Complete guide to executing the Combat Base to Headquarters transition. Step-by-step leg control entry with grip sequences, weight transfer mechanics, and troubleshooting.",
+  "description": "Combat Base to Headquarters is your advance on top: grip a leg, strip their frames and hooks, then drive the knee down and post the other leg wide.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Combat Base to Headquarters transi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

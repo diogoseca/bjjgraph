@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Guillotine Control | BJJ Submission | BJJ Graph"
-description: "Master the guillotine choke finish from guillotine control. Complete guide covering grip mechanics, finishing sequences, and defensive responses."
+description: "From Guillotine Control, the Guillotine Choke finishes a neck you already hold. Clasp your hands, pin your elbows to your ribs and curl your wrist up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the guillotine choke finish from guillotine control. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Guillotine Control",
-  "description": "Master the guillotine choke finish from guillotine control. Complete guide covering grip mechanics, finishing sequences, and defensive responses.",
+  "description": "From Guillotine Control, the Guillotine Choke finishes a neck you already hold. Clasp your hands, pin your elbows to your ribs and curl your wrist up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the guillotine choke finish from guillotine control. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Guillotine-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Guillotine-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the guillotine choke finish from guillotine control. Comple
   "@type": "DefinedTerm",
   "name": "Guillotine Choke from Guillotine Control",
   "description": "The guillotine choke from Guillotine Control is the finishing sequence of a front-headlock blood choke, sealing a forearm-and-grip loop around an already-trapped neck to compress the carotid arteries until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -244,7 +244,7 @@ Strategically, the guillotine finish from control forces a binary defensive dile
 
 - Opponent's chest tightening against the back of your head, creating a sealed compression chamber
 
-- Difficulty breathing or sudden lightheadedness indicating blood flow restriction has begun
+- Difficulty breathing or sudden lightheadedness: you are already late and must tap immediately
 
 
 > Tap early and often. [Injury risks ↓](#safety-considerations)

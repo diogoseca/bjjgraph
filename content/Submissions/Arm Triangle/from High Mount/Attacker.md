@@ -155,19 +155,19 @@ description: "Step-by-step guide to finishing the arm triangle from high mount. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-High-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-High-Mount/Attacker"
     }
   ]
 }

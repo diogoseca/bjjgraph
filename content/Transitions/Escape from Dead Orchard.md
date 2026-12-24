@@ -28,7 +28,7 @@ description: "Leaving Dead Orchard from bottom releases the high both-arm leg tr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape from Dead Orchard", "item": "https://bjjgraph.org/Transitions/Escape-from-Dead-Orchard" }
   ]
 }
@@ -89,7 +89,7 @@ description: "Leaving Dead Orchard from bottom releases the high both-arm leg tr
   "@type": "DefinedTerm",
   "name": "Escape from Dead Orchard",
   "description": "Leaving Dead Orchard from the bottom releases the high both-arm leg triangle and returns the knees and frames to a comfortable guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Ashi-Garami Top | BJJ Position Guide | BJJ Graph"
-description: "Master Cross Ashi-Garami from top position. Outside leg entanglement with advanced control mechanics and high-percentage heel hook setups."
+description: "Cross Ashi-Garami Top sits facing the opponent with their leg across your body. Keep it extended, hook deep behind the hip and take the heel with both hands."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Cross Ashi-Garami from top position. Outside leg entangleme
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Ashi-Garami Top",
-  "description": "Master Cross Ashi-Garami from top position. Outside leg entanglement with advanced control mechanics and high-percentage heel hook setups.",
+  "description": "Cross Ashi-Garami Top sits facing the opponent with their leg across your body. Keep it extended, hook deep behind the hip and take the heel with both hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Cross Ashi-Garami from top position. Outside leg entangleme
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Ashi-Garami Top",
-      "item": "https://bjjgraph.org/Positions/Cross-Ashi-Garami-Top"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Cross-Ashi-Garami/Top"
     }
   ]
 }

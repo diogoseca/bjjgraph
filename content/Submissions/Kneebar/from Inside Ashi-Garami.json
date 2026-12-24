@@ -1,7 +1,7 @@
 {
   "name": "Kneebar from Inside Ashi-Garami",
   "summary": "The kneebar from inside ashi-garami is a leg lock that hyperextends the opponent's knee by trapping their foot against your chest and driving your hips over their knee line while your inside leg pins their hip.",
-  "description": "Master the kneebar from inside ashi-garami. Learn hip positioning, foot control mechanics, and progressive finishing techniques for this powerful leg lock.",
+  "description": "The Kneebar from Inside Ashi-Garami comes when they straighten the leg to get away. Hold the foot, pivot until your hips cover the knee line and extend.",
   "tags": [
     "bjj",
     "submission",
@@ -23,7 +23,7 @@
     "gi": 60,
     "nogi": 60
   },
-  "overview": "Inside ashi-garami offers one of the most reliable pathways to the kneebar because the opponent's own escape attempts hand you the finish: when they extend their trapped leg to create distance or scramble to stand, they straighten the knee and expose the joint to a hyperextension attack. The existing control over their lower leg, with the inside leg across the near hip and the outside leg hooking behind the knee, gives you the structural foundation to transition into the kneebar without ever releasing the entanglement. Because the breaking force comes from driving extension against the knee's natural bending direction rather than from grip strength, the finish is both powerful and energy-efficient once your hips are seated over the knee line.\n\nUnlike kneebars attempted from other entanglements, the inside ashi-garami entry allows the attacker to maintain continuous leg control throughout the entire transition. The attacker pivots their hips over the opponent's knee while keeping the foot trapped against their torso, creating a fulcrum point at the knee joint. This configuration generates tremendous hyperextension pressure through hip extension rather than arm strength, making the finish both powerful and energy-efficient. The inside leg position across the opponent's hip serves double duty: controlling distance during the ashi position and then becoming the primary wedge that prevents the opponent from retracting their knee during kneebar application.\n\nCompetition data shows the kneebar from inside ashi-garami succeeds at approximately 60% when properly secured, with the primary defensive response being foot extraction before full hip engagement. Training this technique requires strict adherence to progressive pressure application and immediate release upon tap, as the hyperextension mechanism can damage the posterior cruciate ligament and surrounding knee structures with minimal warning to the defender.",
+  "overview": "Inside ashi-garami offers one of the most reliable pathways to the kneebar because the opponent's own escape attempts hand you the finish: when they extend their trapped leg to create distance or scramble to stand, they straighten the knee and expose the joint to a hyperextension attack. The existing control over their lower leg, with the inside leg across the near hip and the outside leg hooking behind the knee, gives you the structural foundation to transition into the kneebar without ever releasing the entanglement. Because the breaking force comes from driving extension against the knee's natural bending direction rather than from grip strength, the finish is both powerful and energy-efficient once your hips are seated over the knee line.\n\nUnlike kneebars attempted from other entanglements, the inside ashi-garami entry allows the attacker to maintain continuous leg control throughout the entire transition. The attacker pivots their hips over the opponent's knee while keeping the foot trapped against their torso, creating a fulcrum point at the knee joint. This configuration generates tremendous hyperextension pressure through hip extension rather than arm strength, making the finish both powerful and energy-efficient. The inside leg position across the opponent's hip serves double duty: controlling distance during the ashi position and then becoming the primary wedge that prevents the opponent from retracting their knee during kneebar application.\n\nThe primary defensive response is foot extraction before full hip engagement. Training this technique requires strict adherence to progressive pressure application and immediate release upon tap, as the hyperextension mechanism can damage the posterior cruciate ligament and surrounding knee structures with minimal warning to the defender.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -386,7 +386,7 @@
       },
       {
         "question": "How fast should you apply the kneebar, and why is progressive pressure critical for safety?",
-        "answer": "In training, the kneebar must be applied with slow, progressive hip extension over a minimum of 3-5 seconds from initial engagement to full pressure. Progressive application is critical because knee ligament damage occurs rapidly once the hyperextension threshold is crossed, and the defender has very little warning between feeling pressure and experiencing injury. Unlike chokes where blood flow restriction provides gradual warning signs, knee hyperextension can tear the PCL with a sudden spike of force. Slow application gives the defender time to recognize danger and tap safely.",
+        "answer": "In training, the kneebar must be applied with slow, progressive hip extension over a minimum of 3-5 seconds from initial engagement to full pressure. Progressive application is critical because knee ligament damage occurs rapidly once the hyperextension threshold is crossed, and the defender has very little warning between feeling pressure and experiencing injury. Knee hyperextension can tear the PCL with a sudden spike of force. Slow application gives the defender time to recognize danger and tap safely.",
         "safety_critical": true,
         "answer_line": "Slow, progressive, 3-5 seconds",
         "distractors": {
@@ -531,7 +531,7 @@
       {
         "error": "Ignoring the tap threshold and continuing to fight a fully locked kneebar",
         "consequence": "Catastrophic knee injury including PCL tear, MCL damage, meniscus tears, and potential joint capsule damage requiring surgical intervention and 6-12 months of recovery",
-        "correction": "Recognize the point of no return: if the attacker's hips are engaged, legs clamped, foot secured, and hip extension has begun, tap immediately. No training round is worth a torn knee ligament. Develop clear personal thresholds for when to tap versus when to continue escaping."
+        "correction": "Recognize the point of no return: if the attacker's hips are engaged, your leg is clamped and your foot is secured, tap at once. Do not wait for the hips to extend. No training round is worth a torn knee ligament. Develop clear personal thresholds for when to tap versus when to continue escaping."
       }
     ],
     "flashcards": [
@@ -553,7 +553,7 @@
       },
       {
         "question": "Kneebar, fully locked: what is the safest way to tap?",
-        "answer": "Tap immediately using the clearest available signal. Physical hand tap on the attacker's body or the mat is the most reliable signal. Verbal tap by saying 'tap' clearly is the fastest signal when your hands are occupied. If hands and voice are compromised, tap with your free foot on the mat or attacker. The critical point is to tap before the attacker reaches full hip extension, as knee ligament damage can occur rapidly once the hyperextension threshold is crossed. Never delay tapping to attempt a last-second escape from a fully locked position.",
+        "answer": "Tap immediately using the clearest available signal. Physical hand tap on the attacker's body or the mat is the most reliable signal. Verbal tap by saying 'tap' clearly is the fastest signal when your hands are occupied. If hands and voice are compromised, tap with your free foot on the mat or attacker. The critical point is to tap before the hips extend at all, as knee ligament damage can occur rapidly once the hyperextension threshold is crossed. Never delay tapping to attempt a last-second escape from a fully locked position.",
         "safety_critical": true,
         "answer_line": "Tap hand, mat, or say tap",
         "distractors": {
@@ -569,7 +569,7 @@
       },
       {
         "question": "Kneebar from Inside Ashi-Garami: which defense fits each stage?",
-        "answer": "During the early transition phase when the attacker is shifting grips and beginning to pivot, boot extraction is the highest-percentage defense with low risk. During the mid-transition when hips are moving but not fully engaged, knee retraction combined with active bending denies the extension. Once hips are partially over the knee, inward knee rotation can misalign the hyperextension angle but risks exposing the heel. Once the kneebar is fully locked with hips engaged, legs clamped, and extension beginning, the only safe response is to tap immediately.",
+        "answer": "During the early transition phase when the attacker is shifting grips and beginning to pivot, boot extraction is the highest-percentage defense with low risk. During the mid-transition when hips are moving but not fully engaged, knee retraction combined with active bending denies the extension. Once hips are partially over the knee, inward knee rotation can misalign the hyperextension angle but risks exposing the heel. Once the kneebar is fully locked with hips engaged, legs clamped and your foot secured, the only safe response is to tap immediately.",
         "safety_critical": true,
         "answer_line": "Extract early, retract, then tap",
         "distractors": {

@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape to Guard | BJJ Technique | BJJ Graph"
-description: "Master the Hip Escape to Guard escape from Gift Wrap Bottom in BJJ. Complete guide to shrimping mechanics, frame insertion, and arm extraction for guard recovery."
+description: "Hip Escape to Guard is a way out of the Gift Wrap. Cover your neck, shrimp as their weight shifts, wedge your knee in and then free the trapped arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Hip Escape to Guard escape from Gift Wrap Bottom in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape to Guard",
-  "description": "Master the Hip Escape to Guard escape from Gift Wrap Bottom in BJJ. Complete guide to shrimping mechanics, frame insertion, and arm extraction for guard recovery.",
+  "description": "Hip Escape to Guard is a way out of the Gift Wrap. Cover your neck, shrimp as their weight shifts, wedge your knee in and then free the trapped arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Hip Escape to Guard escape from Gift Wrap Bottom in BJJ
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape to Guard", "item": "https://bjjgraph.org/Transitions/Hip-Escape-to-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Hip Escape to Guard escape from Gift Wrap Bottom in BJJ
   "@type": "DefinedTerm",
   "name": "Hip Escape to Guard",
   "description": "Hip Escape to Guard is the primary escape from Gift Wrap Bottom, chaining sequential shrimps and knee-shield frames to create space, extract the trapped arm, and recover open guard while never abandoning neck defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

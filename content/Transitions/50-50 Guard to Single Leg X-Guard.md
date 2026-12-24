@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Single Leg X-Guard | BJJ Technique | BJJ Graph"
-description: "Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Convert symmetrical leg entanglement into an asymmetrical sweeping platform."
+description: "Going from 50-50 Guard to Single Leg X-Guard, you hide your heel, hip away and pull your outside leg free. Set butterfly and X hooks, then slide underneath."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Single Leg X-Guard",
-  "description": "Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Convert symmetrical leg entanglement into an asymmetrical sweeping platform.",
+  "description": "Going from 50-50 Guard to Single Leg X-Guard, you hide your heel, hip away and pull your outside leg free. Set butterfly and X hooks, then slide underneath.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "50-50 Guard to Single Leg X-Guard", "item": "https://bjjgraph.org/Transitions/50-50-Guard-to-Single-Leg-X-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Co
   "@type": "DefinedTerm",
   "name": "50-50 Guard to Single Leg X-Guard",
   "description": "The 50-50 Guard to Single Leg X-Guard transition extracts your outside leg from the symmetrical 50-50 entanglement while retaining control of the opponent's trapped leg, converting a heel-hook-prone stalemate into an asymmetrical sweeping platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

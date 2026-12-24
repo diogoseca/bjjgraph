@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount to Mount | BJJ Technique | BJJ Graph"
-description: "Master Technical Mount to Mount consolidation in BJJ. Learn leg retraction mechanics, pressure maintenance, and escape prevention for dominant mount cycling."
+description: "Technical Mount to Mount brings your posted leg back once the armbar or back take has passed. Drive your weight forward first, then slide the foot back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Technical Mount to Mount consolidation in BJJ. Learn leg re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount to Mount",
-  "description": "Master Technical Mount to Mount consolidation in BJJ. Learn leg retraction mechanics, pressure maintenance, and escape prevention for dominant mount cycling.",
+  "description": "Technical Mount to Mount brings your posted leg back once the armbar or back take has passed. Drive your weight forward first, then slide the foot back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Technical Mount to Mount consolidation in BJJ. Learn leg re
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Technical Mount to Mount", "item": "https://bjjgraph.org/Transitions/Technical-Mount-to-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Technical Mount to Mount consolidation in BJJ. Learn leg re
   "@type": "DefinedTerm",
   "name": "Technical Mount to Mount",
   "description": "Technical Mount to Mount is a positional consolidation that retracts the posted leg back into a symmetric full-mount base, preserving top dominance when armbar and back-take threats from the asymmetric technical mount have been defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

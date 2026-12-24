@@ -1,6 +1,6 @@
 {
   "name": "Heel Grab Sweep",
-  "description": "Master the Heel Grab Sweep from Single Leg X Guard. Complete technical breakdown covering setup, timing, execution, and defensive strategies.",
+  "description": "With the Heel Grab Sweep you cup their heel in both hands from Single Leg X-Guard, extend your legs, pull the heel and follow them down to come on top.",
   "summary": "The Heel Grab Sweep is an off-balancing sweep from Single Leg X-Guard where the bottom player cups the opponent's trapped heel with both hands and scissors their legs to topple a standing opponent backward into a Side Control finish.",
   "tags": [
     "bjj",
@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Heel Grab Sweep Attacker",
-    "description": "How to execute the Heel Grab Sweep from Single Leg X Guard. Attacking perspective with setup, execution steps, timing cues, and counters.",
+    "description": "For the Heel Grab Sweep, you set your inside leg deep, shift your hips away from it, then push with both legs while your hands drag their heel back.",
     "overview": "The Heel Grab Sweep is executed from Single Leg X Guard by controlling the opponent's heel with both hands and using a coordinated leg extension combined with a heel pull to topple them backward. The technique exploits the fundamental vulnerability of standing on one leg while that leg is controlled at two points: the knee line by your X-hook and the heel by your hands. The sweeper creates a lever system where the legs drive the opponent's trapped leg upward and outward while the hands rotate and pull the heel backward, generating opposing forces that no single-base adjustment can neutralize. Success depends on timing the explosive coordinated motion for when the opponent's weight is forward or transitioning, creating a diagonal sweeping angle rather than sweeping straight backward, and immediately following through to top position. This sweep serves as the primary attacking threat from Single Leg X, with countered attempts flowing naturally into leg entanglements and alternative sweeps.",
     "key_principles": [
       "Maintain tight connection between your legs and opponent's trapped leg throughout the entire sweep sequence",
@@ -400,7 +400,7 @@
   },
   "defender": {
     "name": "Heel Grab Sweep Defender",
-    "description": "How to defend against Heel Grab Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top player perspective.",
+    "description": "Facing the Heel Grab Sweep, you stand with one leg caught. Push their hands off your heel, sit your hips down and step your free leg wide and back.",
     "overview": "Defending the Heel Grab Sweep requires the top player to recognize the threat early, neutralize the opponent's heel control, and systematically address the Single Leg X Guard hooks that power the sweep. As the defender, you are standing or semi-standing with one leg trapped in the opponent's Single Leg X configuration, and your primary goal is to prevent them from coordinating the explosive leg extension with the heel pull that generates the sweep. Early recognition is essential because the sweep becomes nearly impossible to stop once both elements fire simultaneously. Your defensive hierarchy prioritizes breaking heel grips first, then addressing your base and posture, and finally working to extract your trapped leg or pass the guard. Understanding that the sweep requires diagonal force generation helps you position your base to take away the sweeping angle. The most effective defensive strategy combines grip fighting on your heel with proactive base adjustments and systematic hook removal rather than simply trying to muscle through or yank your leg free.",
     "key_principles": [
       "Break or prevent heel grips before the opponent can secure dual-hand control on your heel bone",
@@ -433,7 +433,7 @@
         "risk": "Sitting exposes you to leg entanglement transitions as the opponent may pivot to Ashi Garami or heel hook entries"
       },
       {
-        "action": "Step your free leg wide and back diagonally opposite the sweeping direction, establishing a wide triangular base that resists the off-balancing forces",
+        "action": "Step your free leg wide and back on the side you are being swept toward, establishing a wide triangular base that resists the off-balancing forces",
         "when_to_use": "When you recognize the opponent creating a diagonal sweeping angle with their hip shift",
         "targets_outcome": "Single Leg X-Guard/Bottom",
         "if_successful": "Wide base absorbs the sweeping forces and prevents you from toppling, allowing you to work on grip stripping and guard passing",

@@ -4,7 +4,7 @@
 
 ---
 title: "Choke from Crucifix Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Choke from Crucifix in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "Position comes before the Choke from Crucifix: trap both arms, keep your weight on them so they cannot roll, then feed the arm and squeeze gradually."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Choke from Crucifix in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Choke from Crucifix Attacker",
-  "description": "How to execute Choke from Crucifix in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "Position comes before the Choke from Crucifix: trap both arms, keep your weight on them so they cannot roll, then feed the arm and squeeze gradually.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Choke from Crucifix in BJJ. Attacking perspective w
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

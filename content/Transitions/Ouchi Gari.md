@@ -4,7 +4,7 @@
 
 ---
 title: "Ouchi Gari | BJJ Technique | BJJ Graph"
-description: "Master Ouchi Gari inner reap takedown in BJJ. Step-by-step execution from standing clinch to side control with combinations, counters, and defense strategies."
+description: "Ouchi Gari, the major inner reap, sweeps their leg out from the inside as you drive them back to the rear corner. It usually lands you in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ouchi Gari inner reap takedown in BJJ. Step-by-step executi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ouchi Gari",
-  "description": "Master Ouchi Gari inner reap takedown in BJJ. Step-by-step execution from standing clinch to side control with combinations, counters, and defense strategies.",
+  "description": "Ouchi Gari, the major inner reap, sweeps their leg out from the inside as you drive them back to the rear corner. It usually lands you in Side Control.",
   "alternateName": ["Major Inner Reap", "O Uchi Gari"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Ouchi Gari inner reap takedown in BJJ. Step-by-step executi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ouchi Gari", "item": "https://bjjgraph.org/Transitions/Ouchi-Gari" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master Ouchi Gari inner reap takedown in BJJ. Step-by-step executi
   "@type": "DefinedTerm",
   "name": "Ouchi Gari",
   "description": "Ouchi Gari (major inner reap) is a standing takedown in which you sweep the opponent's inside leg out from under them while breaking their posture to the rear corner, typically landing in side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

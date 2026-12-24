@@ -1,6 +1,6 @@
 {
   "name": "Bow and Arrow Choke from Back Control",
-  "description": "Master the Bow and Arrow Choke from back control. Learn collar grip setup, leg leverage mechanics, finishing details, and defenses for this high-percentage gi submission.",
+  "description": "From Back Control, the Bow and Arrow Choke feeds a deep collar grip, then drops one hook to take the far leg. Slide sideways and stretch them apart.",
   "tags": [
     "bjj",
     "submission",
@@ -148,7 +148,7 @@
   ],
   "attacker": {
     "name": "from Back Control Attacker",
-    "description": "Learn to attack the Bow and Arrow Choke from back control. Step-by-step collar grip entry, leg leverage, finishing mechanics, and counter-strategies for this elite gi choke.",
+    "description": "Bow and Arrow Choke from Back Control: hooks and seatbelt come first, the collar next. Holding collar and leg, you slide out sideways and extend.",
     "overview": "Attacking with the Bow and Arrow Choke from back control requires methodical grip establishment before committing to the finish. The attack begins from a position of complete dominance with hooks and seatbelt control already secured. Your primary challenge is establishing the deep collar grip across the opponent's neck without losing positional control. Once the collar is secured, the transition to the finishing position involves controlling the opponent's far leg and extending your body to create the two-directional pull that compresses the carotid arteries. The key insight is that this choke should never be rushed. Patient grip establishment followed by decisive commitment to the finish yields far higher success rates than hurried attempts that sacrifice positional control.",
     "key_principles": [
       "Secure complete back control with hooks and seatbelt before initiating any collar grip attempt to prevent losing position",
@@ -469,7 +469,7 @@
   },
   "defender": {
     "name": "from Back Control Defender",
-    "description": "Learn to defend and escape the Bow and Arrow Choke from back control. Recognition cues, grip fighting, escape sequences, and survival tactics against this powerful gi choke.",
+    "description": "With someone on your back, strip the collar grip of the Bow and Arrow Choke before it goes deep, or turn into them as they drop a hook to reach your leg.",
     "overview": "Defending the Bow and Arrow Choke from back control requires recognizing the attack early and addressing it at each stage of development. The defense is most effective before the collar grip is established, becomes significantly harder once the grip is locked, and is nearly impossible once the attacker reaches the perpendicular finishing position with both grips secured. Your defensive strategy must focus on preventing the collar grip, fighting the grip if established, and denying the transition to the finishing angle. Understanding the attack's progression allows you to deploy the right defense at each stage rather than wasting energy on defenses that are inappropriate for the current threat level. The critical window for escape is during the attacker's transition from seatbelt to collar, when their control is temporarily reduced.",
     "key_principles": [
       "Protect the collar first by maintaining inside hand position and preventing the top seatbelt hand from accessing the far collar",
@@ -572,9 +572,9 @@
       },
       {
         "question": "Bow and Arrow Choke: when should you tap?",
-        "answer": "Tap immediately when you feel effective blood restriction to the brain, indicated by dimming vision, lightheadedness, or a tightening sensation in your head. Do not wait to see if you can escape once the choke is fully locked and applied from the perpendicular position. Use clear signals: tap your hand on the attacker's body or the mat repeatedly, tap your foot on the mat, or verbally say tap. In training, err on the side of tapping early to prevent loss of consciousness.",
+        "answer": "Tap immediately when the choke is locked from the perpendicular position and you feel it tighten on both sides of your neck. Do not wait to see if you can escape, and do not wait for dimming vision or lightheadedness. Use clear signals: tap your hand on the attacker's body or the mat repeatedly, tap your foot on the mat, or verbally say tap. In training, err on the side of tapping early to prevent loss of consciousness.",
         "safety_critical": true,
-        "answer_line": "Tap at first dizziness or dimming",
+        "answer_line": "Tap once it tightens on both sides",
         "distractors": {
           "plausible": [
             "Tap only when neck pain spikes",

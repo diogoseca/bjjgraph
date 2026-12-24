@@ -1,7 +1,7 @@
 {
   "name": "Sweep from Combat Base",
   "summary": "Sweep from Combat Base is a bottom-player reversal that exploits the asymmetric stance's diagonal weakness by loading the passer's weight onto the posted knee or planted foot, then removing that support to topple them into a top position.",
-  "description": "Master sweeps against Combat Base in BJJ. Complete guide to exploiting the asymmetric stance with hook elevation, ankle picks, and grip-based reversals.",
+  "description": "The Sweep from Combat Base hooks under their posted knee, pulls their weight onto that hook, then lifts and tips them toward their planted foot.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Sweep from Combat Base Attacker",
-    "description": "Master offensive sweeps against Combat Base in BJJ. Step-by-step guide to hook placement, grip strategy, angular displacement, and finishing to mount position.",
+    "description": "A butterfly hook under their posted knee starts the Sweep from Combat Base. Hip escape toward the planted foot for the angle, then follow into Mount.",
     "overview": "As the attacker executing the sweep from combat base, your primary task is converting the opponent's asymmetric stance into a vulnerability. Combat base provides strong forward-backward resistance but creates a diagonal line of weakness from the posted knee to the planted foot. Your systematic approach involves three phases: establishing grip control and hook placement to create connection, generating an off-balancing angle through hip escape and weight loading, and executing the sweep by elevating the hook while directing the opponent's upper body along their weakest structural line. The entire sequence depends on timing your attack to moments when the opponent's weight shifts forward during passing attempts or grip fighting, as a settled, weight-back combat base is significantly harder to sweep. Reading weight distribution through your hook contact is the critical skill that separates successful sweeps from wasted energy.",
     "key_principles": [
       "Attack the diagonal weakness: direct sweep force from the posted knee toward the planted foot, which is the line of least structural resistance in combat base",
@@ -383,7 +383,7 @@
   },
   "defender": {
     "name": "Sweep from Combat Base Defender",
-    "description": "Master defending sweeps from Combat Base in BJJ. Learn to recognize sweep setups, maintain base stability, and counter guard player attacks from combat base.",
+    "description": "Holding Combat Base against a sweep, fight their grips and watch the posted knee. Post your far hand, backstep off the hook or smash through to pass.",
     "overview": "As the defender in combat base facing sweep attempts, your primary objective is maintaining the structural integrity of your asymmetric stance while continuing to advance your passing game. The guard player's sweep attacks target the diagonal weakness inherent in combat base, so your defense centers on neutralizing the three elements they need: hook engagement, upper body grip control, and angular displacement. Effective sweep defense does not mean becoming passive and static, which actually increases sweep vulnerability by giving the guard player time to establish optimal grips and angles. Instead, the best defense integrates active base adjustment with forward pressure and grip fighting that disrupts the guard player's setup while maintaining your passing posture. Understanding the specific mechanics of how sweeps work against combat base allows you to feel the early stages of a sweep attempt and shut it down before the guard player reaches the point of no return.",
     "key_principles": [
       "Fight grips aggressively to prevent the guard player from establishing the upper body control needed to load your weight onto their hook",

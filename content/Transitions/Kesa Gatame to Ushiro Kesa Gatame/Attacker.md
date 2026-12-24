@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Ushiro Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the transition from Kesa Gatame to Ushiro Kesa Gatame. Step-by-step rotation mechanics, arm isolation, and pressure maintenance guide."
+description: "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. Pivot around your chest toward their legs, then settle and attack the far arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the transition from Kesa Gatame to Ushiro Kesa Gata
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Ushiro Kesa Gatame Attacker",
-  "description": "How to execute the transition from Kesa Gatame to Ushiro Kesa Gatame. Step-by-step rotation mechanics, arm isolation, and pressure maintenance guide.",
+  "description": "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. Pivot around your chest toward their legs, then settle and attack the far arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the transition from Kesa Gatame to Ushiro Kesa Gata
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

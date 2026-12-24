@@ -4,7 +4,7 @@
 
 ---
 title: "Sprawl and Disengage | BJJ Technique | BJJ Graph"
-description: "Learn Sprawl and Disengage in BJJ. Escape inverted guards safely by driving hips back and creating distance. Complete guide with execution steps and counters."
+description: "Sprawl and Disengage is for when they invert under you. Post on their hips or thighs, throw your hips back, pull your legs out and reset standing."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Sprawl and Disengage in BJJ. Escape inverted guards safely b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sprawl and Disengage",
-  "description": "Learn Sprawl and Disengage in BJJ. Escape inverted guards safely by driving hips back and creating distance. Complete guide with execution steps and counters.",
+  "description": "Sprawl and Disengage is for when they invert under you. Post on their hips or thighs, throw your hips back, pull your legs out and reset standing.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Sprawl and Disengage in BJJ. Escape inverted guards safely b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sprawl and Disengage", "item": "https://bjjgraph.org/Transitions/Sprawl-and-Disengage" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Sprawl and Disengage in BJJ. Escape inverted guards safely b
   "@type": "DefinedTerm",
   "name": "Sprawl and Disengage",
   "description": "Sprawl and Disengage is a defensive guard-passing reaction where the top player drives their hips back and down to strip their legs out of an inverting opponent's inverted guard, resetting to a standing base rather than risking leg entanglements.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

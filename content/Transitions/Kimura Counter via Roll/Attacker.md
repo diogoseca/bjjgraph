@@ -155,7 +155,7 @@ description: "Execute the Kimura Counter via Roll from bottom. Step-by-step roll
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -332,7 +332,7 @@ During positional sparring from Kimura Trap Bottom, work the complete system: at
 
 <p class="section-subtitle">What are the safety concerns for Kimura Counter via Roll?</p>
 
-The Kimura Counter via Roll involves rapid rotational movement that can stress the neck, shoulders, and spine. During the grip transition phase, the shoulder joint remains under residual Kimura pressure and sudden movement can cause injury if the grip is not released smoothly. Always practice at controlled speed before attempting in live sparring. Communicate with training partners before drilling to prevent unexpected rolls that could cause collision injuries. If you experience sharp pain in the shoulder or neck during execution, stop immediately and assess before continuing. Partners should avoid resisting with rigid, locked-out arms during the Kimura phase, as the rolling motion can amplify joint pressure unpredictably.
+The Kimura Counter via Roll involves rapid rotational movement that can stress the neck, shoulders, and spine. During the grip transition phase, the shoulder joint remains under residual Kimura pressure and sudden movement can cause injury if the grip is not released smoothly. Always practice at controlled speed before attempting in live sparring. Communicate with training partners before drilling to prevent unexpected rolls that could cause collision injuries. If your partner taps or the lock tightens on their shoulder during the roll, let go at once; if your own shoulder or neck hurts, stop and do not continue. Partners should avoid resisting with rigid, locked-out arms during the Kimura phase, as the rolling motion can amplify joint pressure unpredictably.
 
 </section>
 

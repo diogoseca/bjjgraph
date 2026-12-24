@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield to Closed Guard | BJJ Technique | BJJ Graph"
-description: "Master the Knee Shield to Closed Guard recovery in BJJ. Complete guide covering leg extraction, hip mechanics, and guard closure from half guard bottom."
+description: "Knee Shield to Closed Guard uses the frame to make room. Hip escape, draw your bottom leg out, bring it around their back and lock your ankles."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Shield to Closed Guard recovery in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield to Closed Guard",
-  "description": "Master the Knee Shield to Closed Guard recovery in BJJ. Complete guide covering leg extraction, hip mechanics, and guard closure from half guard bottom.",
+  "description": "Knee Shield to Closed Guard uses the frame to make room. Hip escape, draw your bottom leg out, bring it around their back and lock your ankles.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Knee Shield to Closed Guard recovery in BJJ. Complete g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Shield to Closed Guard", "item": "https://bjjgraph.org/Transitions/Knee-Shield-to-Closed-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Knee Shield to Closed Guard recovery in BJJ. Complete g
   "@type": "DefinedTerm",
   "name": "Knee Shield to Closed Guard",
   "description": "Knee Shield to Closed Guard is a bottom-player half guard recovery in which the knee shield frame creates the distance to thread the trapped leg free and lock full closed guard, upgrading from a defensive frame to an offensive sweep-and-submission platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

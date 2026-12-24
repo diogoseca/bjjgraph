@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Leg Entanglement Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing guard recovery from leg entanglement. Step-by-step extraction techniques, grip breaking, and reguarding methods for escaping ashi garami positions."
+description: "Guard Recovery from Leg Entanglement protects the heel, plants a foot on their hip, pushes off the inside leg and frees your knee line before extracting."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing guard recovery from leg entanglement. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Leg Entanglement Attacker",
-  "description": "Complete guide to executing guard recovery from leg entanglement. Step-by-step extraction techniques, grip breaking, and reguarding methods for escaping ashi garami positions.",
+  "description": "Guard Recovery from Leg Entanglement protects the heel, plants a foot on their hip, pushes off the inside leg and frees your knee line before extracting.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing guard recovery from leg entanglement. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

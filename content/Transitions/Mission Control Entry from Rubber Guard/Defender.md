@@ -121,7 +121,7 @@ description: "Defend and counter the Mission Control entry from Rubber Guard. Le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control Entry from Rubber Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the New York Control entry from Rubber Guard in BJJ. Attacking perspective with setup, leg-walk execution steps, and counters."
+description: "New York Control Entry from Rubber Guard starts with their arm trapped. You thread the overhook, hold your shin with the free hand and walk it upward."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the New York Control entry from Rubber Guard in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control Entry from Rubber Guard Attacker",
-  "description": "How to execute the New York Control entry from Rubber Guard in BJJ. Attacking perspective with setup, leg-walk execution steps, and counters.",
+  "description": "New York Control Entry from Rubber Guard starts with their arm trapped. You thread the overhook, hold your shin with the free hand and walk it upward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the New York Control entry from Rubber Guard in BJJ
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

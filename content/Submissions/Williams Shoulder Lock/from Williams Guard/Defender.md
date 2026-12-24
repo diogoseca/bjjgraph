@@ -67,7 +67,7 @@ description: "Defend the Williams Shoulder Lock from Williams Guard. Recognition
       "name": "When should you tap to the Williams Shoulder Lock to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel progressive rotational pressure on your shoulder that you cannot relieve through defensive movement. The shoulder joint has minimal structural reinforcement compared to the elbow, and damage occurs rapidly once the lock reaches its mechanical endpoint. If you feel pressure building and your defensive options are exhausted, tap before pain becomes sharp. Shoulder injuries from delayed tapping can require 6-12 months of recovery and may cause chronic joint instability."
+        "text": "Tap immediately when you feel progressive rotational pressure on your shoulder that you cannot relieve through defensive movement. The shoulder joint has minimal structural reinforcement compared to the elbow, and damage occurs rapidly once the lock reaches its mechanical endpoint. If you feel pressure building and your defensive options are exhausted, tap before it hurts. Shoulder injuries from delayed tapping can require 6-12 months of recovery and may cause chronic joint instability."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend the Williams Shoulder Lock from Williams Guard. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Williams Shoulder Lock from Williams Guard",
-      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock-from-Williams-Guard"
+      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock/from-Williams-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock-from-Williams-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock/from-Williams-Guard/Defender"
     }
   ]
 }
@@ -156,7 +156,7 @@ description: "Defend the Williams Shoulder Lock from Williams Guard. Recognition
 
 <section id="overview" class="content-section">
 
-Defending the Williams Shoulder Lock from Williams Guard requires immediate recognition of the overhook figure-four grip configuration and understanding of shoulder joint vulnerability during external (posterior) rotation. The defender must prioritize joint protection above all else—posture recovery and arm extraction are secondary to preventing the submission from reaching its mechanical breaking point. Effective defense combines proper shoulder alignment to reduce rotational vulnerability with systematic grip breaking and base recovery techniques that address the lock's structure rather than fighting its force directly. The most dangerous aspect of this submission is that it chains seamlessly into omoplata, triangle, and armbar attacks, meaning defensive actions that relieve shoulder pressure may inadvertently open alternative submission pathways.
+Defending the Williams Shoulder Lock from Williams Guard requires immediate recognition of the overhook figure-four grip configuration and understanding of shoulder joint vulnerability during internal rotation. The defender must prioritize joint protection above all else—posture recovery and arm extraction are secondary to preventing the submission from reaching its mechanical breaking point. Effective defense combines proper shoulder alignment to reduce rotational vulnerability with systematic grip breaking and base recovery techniques that address the lock's structure rather than fighting its force directly. The most dangerous aspect of this submission is that it chains seamlessly into omoplata, triangle, and armbar attacks, meaning defensive actions that relieve shoulder pressure may inadvertently open alternative submission pathways.
 
 **Opponent's Starting Position**: [[Positions/Williams Guard]] (Bottom)
 
@@ -188,7 +188,7 @@ Defending the Williams Shoulder Lock from Williams Guard requires immediate reco
 
 <p class="section-subtitle">What are the key principles for defending Williams Shoulder Lock from Williams Guard?</p>
 
-- Protect shoulder alignment first—keep elbow close to body and prevent full external rotation before addressing anything else
+- Protect shoulder alignment first—keep elbow close to body and prevent full internal rotation before addressing anything else
 - Address the grip structure through circular extraction rather than fighting the rotational force directly
 - Maintain posture and base to prevent the guard player from establishing optimal hip angle for the lock
 - Recognize transition triggers early since the shoulder lock chains to omoplata, triangle, and armbar

@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Deep Half Guard Top with defensive counters, pressure maintenance, and systematic passing strategies. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "Deep Half Guard Top has the opponent wedged under your hips. Keep your weight balanced so you are not swept, then free the leg and pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Deep Half Guard Top with defensive counters, pressure maint
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Guard Top",
-  "description": "Master Deep Half Guard Top with defensive counters, pressure maintenance, and systematic passing strategies. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "Deep Half Guard Top has the opponent wedged under your hips. Keep your weight balanced so you are not swept, then free the leg and pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Deep Half Guard Top with defensive counters, pressure maint
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Deep Half Guard Top",
-      "item": "https://bjjgraph.org/Positions/Deep-Half-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Deep-Half-Guard/Top"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Lapel Wrap | BJJ Technique | BJJ Graph"
-description: "Master Leg Extraction from Lapel Wrap in BJJ. Systematic method to escape Ringworm Guard lapel control and restore neutral passing position."
+description: "Leg Extraction from Lapel Wrap is your way out of Ringworm Guard. Control their hand, make slack, peel the lapel off your leg and step back to a wide base."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Extraction from Lapel Wrap in BJJ. Systematic method to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Lapel Wrap",
-  "description": "Master Leg Extraction from Lapel Wrap in BJJ. Systematic method to escape Ringworm Guard lapel control and restore neutral passing position.",
+  "description": "Leg Extraction from Lapel Wrap is your way out of Ringworm Guard. Control their hand, make slack, peel the lapel off your leg and step back to a wide base.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Leg Extraction from Lapel Wrap in BJJ. Systematic method to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction from Lapel Wrap", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Lapel-Wrap" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Leg Extraction from Lapel Wrap in BJJ. Systematic method to
   "@type": "DefinedTerm",
   "name": "Leg Extraction from Lapel Wrap",
   "description": "Leg Extraction from Lapel Wrap is the top player's systematic escape from Ringworm Guard, peeling the threaded gi lapel off the trapped leg and circling it free to restore a neutral combat-base passing position while defending sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

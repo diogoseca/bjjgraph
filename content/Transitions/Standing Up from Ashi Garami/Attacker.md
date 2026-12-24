@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Up from Ashi Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker's approach to standing up from Ashi Garami. Step-by-step disengagement mechanics, timing windows, and strategic repositioning from leg entanglements."
+description: "Standing Up from Ashi Garami drops the minor hooks first. Frame on the mat or their body, lift your hips back, free the last leg, stand and step away."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker's approach to standing up from Ashi Garami. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Up from Ashi Garami Attacker",
-  "description": "Master the attacker's approach to standing up from Ashi Garami. Step-by-step disengagement mechanics, timing windows, and strategic repositioning from leg entanglements.",
+  "description": "Standing Up from Ashi Garami drops the minor hooks first. Frame on the mat or their body, lift your hips back, free the last leg, stand and step away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacker's approach to standing up from Ashi Garami. St
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

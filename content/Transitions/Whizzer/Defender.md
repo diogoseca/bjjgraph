@@ -4,7 +4,7 @@
 
 ---
 title: "Whizzer Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Whizzer overhook in BJJ. Recognition cues, escape strategies, and counter-attacks to neutralize overhook control."
+description: "Escaping a Whizzer, keep your head up and your elbow tight. Circle toward the overhook to square your hips, or turn your shoulder in to limp the arm out."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against the Whizzer overhook in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Whizzer Defender",
-  "description": "How to defend against the Whizzer overhook in BJJ. Recognition cues, escape strategies, and counter-attacks to neutralize overhook control.",
+  "description": "Escaping a Whizzer, keep your head up and your elbow tight. Circle toward the overhook to square your hips, or turn your shoulder in to limp the arm out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against the Whizzer overhook in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Turtle | BJJ Submission | BJJ Graph"
-description: "Master Kimura from Turtle in BJJ. Complete guide with safety protocols, setup, execution steps. Success: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Kimura from Turtle threads your arm in to lock the figure-four, then breaks the base. Keep control of the body while you turn the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kimura from Turtle in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Turtle",
-  "description": "Master Kimura from Turtle in BJJ. Complete guide with safety protocols, setup, execution steps. Success: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Kimura from Turtle threads your arm in to lock the figure-four, then breaks the base. Keep control of the body while you turn the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Kimura from Turtle in BJJ. Complete guide with safety proto
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Turtle", "item": "https://bjjgraph.org/Submissions/Kimura-from-Turtle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Turtle", "item": "https://bjjgraph.org/Submissions/Kimura/from-Turtle" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "Master Kimura from Turtle in BJJ. Complete guide with safety proto
   "@type": "DefinedTerm",
   "name": "Kimura from Turtle",
   "description": "The Kimura from Turtle is a figure-four shoulder lock applied from top turtle control that isolates the opponent's exposed arm to torque the shoulder for a tap, while doubling as a control grip to break the turtle, take the back, or roll to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

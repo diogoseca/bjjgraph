@@ -1,7 +1,7 @@
 {
   "name": "Whizzer from Deep Half",
   "summary": "The Whizzer from Deep Half is a top-game counter where the trapped player overhooks the bottom player's deep underhooking arm and sprawls, jamming their sweep leverage to flatten them, free the trapped leg, and pass to side control.",
-  "description": "Master the Whizzer from Deep Half Guard in BJJ. Complete guide to using the overhook to neutralize sweeps, extract your trapped leg, and pass to side control.",
+  "description": "Whizzer from Deep Half stops the sweep threat: overhook the arm under your leg, post wide, sprawl, crossface and circle the trapped leg free.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Whizzer from Deep Half Attacker",
-    "description": "Master the attacker perspective of the Whizzer from Deep Half Guard. Learn overhook mechanics, sprawl pressure, and systematic leg extraction to pass deep half guard to side control.",
+    "description": "Using the Whizzer from Deep Half, overhook early, then post your free leg before you sprawl. Flatten them, clear the grips and hooks and pass to Side Control.",
     "overview": "As the attacker executing the whizzer from deep half guard, your primary objective is to neutralize the bottom player's deep underhook and convert their offensive position into a passing opportunity. The whizzer is applied as an overhook on the arm your opponent has wrapped around your far leg, creating counter-pressure that prevents them from using that underhook to generate sweep leverage. Combined with proper hip sprawling, weight distribution, and systematic leg extraction, the whizzer transforms the dangerous deep half position into a controlled passing sequence. The key to success lies in timing the whizzer establishment before the bottom player fully loads their sweep, then methodically working through the flattening, extraction, and passing phases without rushing any single step.",
     "key_principles": [
       "Establish the overhook before the bottom player fully loads their sweep - early application prevents momentum from building",
@@ -365,7 +365,7 @@
   },
   "defender": {
     "name": "Whizzer from Deep Half Defender",
-    "description": "Master defending against the Whizzer from Deep Half Guard. Learn to recognize the overhook, maintain sweep leverage, and counter with transitions to retain or improve position.",
+    "description": "When your underhook meets the Whizzer from Deep Half, do not stay still. Pump it deeper with hips high, or switch to electric chair or X-Guard.",
     "overview": "As the defender against the whizzer from deep half guard, you are the bottom player whose deep underhook is being countered by the top player's overhook. Your primary challenge is that your main offensive weapon, the deep underhook, is being jammed by the whizzer while the top player sprawls to flatten you and extract their leg. Successful defense requires early recognition of the whizzer attempt, decisive action before it fully locks, and the ability to transition to alternative attacks or guard positions when the deep half becomes compromised. The whizzer fundamentally changes the dynamic of deep half guard from offense-dominant to neutral or defensive, so your response must be proactive rather than passive. Holding onto the underhook stubbornly while being flattened is a losing strategy - instead, you must either fight through the whizzer before it consolidates or redirect your attack to exploit the openings the whizzer creates.",
     "key_principles": [
       "Recognize the whizzer attempt early through tactile cues before the top player can fully lock and sprawl - early detection creates the largest window for counter-action",

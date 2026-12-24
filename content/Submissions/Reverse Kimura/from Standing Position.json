@@ -1,7 +1,7 @@
 {
   "name": "Reverse Kimura from Standing Position",
   "summary": "The Reverse Kimura from Standing Position is a shoulder lock that traps the opponent's arm in a reversed figure-four grip—forearm in front rather than behind—to drive internal rotation, entered from standing clinches, front headlocks, and turtle scrambles.",
-  "description": "Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Reverse Kimura from Standing Position changes the grip, and with it the angle on the shoulder. Isolate the arm, thread yours through and turn.",
   "tags": [
     "bjj",
     "submission",
@@ -176,7 +176,7 @@
   ],
   "attacker": {
     "name": "Reverse Kimura Attacker",
-    "description": "How to execute Reverse Kimura in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Reverse Kimura from Standing Position grips your wrist in front of their arm, not behind. Take wrist control first, then rotate the shoulder inward, slowly.",
     "overview": "The Reverse Kimura is a shoulder lock variation that applies the same rotational mechanics as the traditional Kimura but with a reversed grip configuration. Instead of the standard figure-four grip with your hand grabbing your own wrist behind the opponent's arm, the Reverse Kimura involves gripping your wrist in front of the opponent's arm, creating a different leverage angle and control pattern. This submission is particularly effective from standing positions, front headlocks, and scrambles where traditional Kimura grips may not be accessible. The Reverse Kimura shares the same target area and injury mechanism as the standard Kimura—the shoulder joint and rotator cuff—but the reversed grip often provides superior control in dynamic situations and allows for unique transitions to back takes and other submissions. The technique is highly valued in wrestling-based grappling and no-gi contexts where grip fighting and hand fighting create opportunities for unconventional entries. Understanding both the standard and reverse Kimura variations creates a more complete shoulder lock system that adapts to different gripping scenarios.",
     "key_principles": [
       "Grip reversal provides different leverage angle and control compared to standard Kimura",
@@ -530,7 +530,7 @@
   },
   "defender": {
     "name": "Reverse Kimura Defender",
-    "description": "How to defend against Reverse Kimura in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Reverse Kimura from Standing Position starts before the grip locks. Keep your elbow on your ribs and turn toward them, or strip your wrist free.",
     "overview": "Defending the Reverse Kimura requires understanding its unique grip mechanics and the specific dangers posed by the reversed figure-four configuration. Unlike the standard Kimura where the attacker's forearm sits behind your arm, the Reverse Kimura places the forearm in front, which changes the direction of escape and the timing window for defensive reactions. The primary danger is that this grip can finish more abruptly than a standard Kimura because the reversed leverage angle accelerates internal rotation once the shoulder reaches its mechanical limit. Defense begins with early recognition—feeling the attacker thread their arm in front of yours and grip their own wrist is the critical moment where prevention is easiest. Once the grip is locked, your defensive priority shifts to preventing rotation by keeping your elbow tight to your body and fighting to straighten the arm or turn into the attacker. The reverse Kimura is most commonly encountered from standing, front headlock, and turtle positions, so familiarity with positional escapes from those contexts is essential. Successful defense often results in returning to a neutral standing position or recovering guard, but poorly timed escapes—particularly turning away from the attacker—can expose the back and create worse problems than the original submission threat.",
     "key_principles": [
       "Recognize the reverse grip entry early and fight the grip before it locks—prevention is far easier than escape",

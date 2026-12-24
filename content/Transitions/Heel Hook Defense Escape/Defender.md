@@ -129,7 +129,7 @@ description: "Defend against heel hook escape attempts from Honey Hole top. Cont
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

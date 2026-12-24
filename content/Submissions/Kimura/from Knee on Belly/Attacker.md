@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Knee on Belly Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Kimura from Knee on Belly. Step-by-step guide covering grip capture, pressure maintenance, and finishing mechanics from the dominant top position."
+description: "Your knee pressure sets up the Kimura from Knee on Belly. Thread your near hand under the arm they offer and pin the elbow before you turn the wrist."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to attack the Kimura from Knee on Belly. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Knee on Belly Attacker",
-  "description": "Learn to attack the Kimura from Knee on Belly. Step-by-step guide covering grip capture, pressure maintenance, and finishing mechanics from the dominant top position.",
+  "description": "Your knee pressure sets up the Kimura from Knee on Belly. Thread your near hand under the arm they offer and pin the elbow before you turn the wrist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to attack the Kimura from Knee on Belly. Step-by-step guide 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Knee-on-Belly/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Knee-on-Belly/Attacker"
     }
   ]
 }

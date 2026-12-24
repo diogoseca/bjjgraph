@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Setup | BJJ Technique | BJJ Graph"
-description: "Master Kneebar Setup from Outside Ashi-Garami. Step-by-step leg extension attack with chain submissions and defensive counters for all levels."
+description: "The Kneebar Setup from Outside Ashi-Garami uses their forward drive, which straightens the leg. Let go of the heel, turn across and clamp above the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kneebar Setup from Outside Ashi-Garami. Step-by-step leg ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Setup",
-  "description": "Master Kneebar Setup from Outside Ashi-Garami. Step-by-step leg extension attack with chain submissions and defensive counters for all levels.",
+  "description": "The Kneebar Setup from Outside Ashi-Garami uses their forward drive, which straightens the leg. Let go of the heel, turn across and clamp above the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Kneebar Setup from Outside Ashi-Garami. Step-by-step leg ex
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar Setup", "item": "https://bjjgraph.org/Transitions/Kneebar-Setup" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Kneebar Setup from Outside Ashi-Garami. Step-by-step leg ex
   "@type": "DefinedTerm",
   "name": "Kneebar Setup",
   "description": "Kneebar Setup is a leg-lock transition from Outside Ashi-Garami that converts an opponent's extended leg—triggered by their forward stacking pressure or heel-hook defense—into isolated kneebar control threatening a knee-joint hyperextension finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

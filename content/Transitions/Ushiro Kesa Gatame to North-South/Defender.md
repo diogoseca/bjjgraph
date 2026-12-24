@@ -137,7 +137,7 @@ description: "Defend and counter the Ushiro Kesa Gatame to North-South transitio
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

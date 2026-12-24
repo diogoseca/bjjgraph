@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Leg Attack Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Counter Leg Attack in BJJ. Recognition cues, defensive options, and strategies to maintain Inside Sankaku control."
+description: "Facing the Counter Leg Attack from your Inside Sankaku, pull your free leg in close, hold your hips heavy or take Saddle on the leg they thread."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Counter Leg Attack in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Leg Attack Defender",
-  "description": "How to defend against Counter Leg Attack in BJJ. Recognition cues, defensive options, and strategies to maintain Inside Sankaku control.",
+  "description": "Facing the Counter Leg Attack from your Inside Sankaku, pull your free leg in close, hold your hips heavy or take Saddle on the leg they thread.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Counter Leg Attack in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,19 +129,19 @@ description: "Arm Triangle from Hindulotine (defender): Recover the arm before i
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Hindulotine",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Hindulotine"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Hindulotine/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Hindulotine/Defender"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "Toe Hold from Kneebar Control",
   "summary": "The Toe Hold from Kneebar Control is a rotational footlock applied when an opponent bends their knee to defend the kneebar, attacking the ankle and foot ligaments while forming a chain attack where defending one submission exposes the other.",
-  "description": "Master the toe hold from kneebar control in BJJ. Learn grip transitions, rotational finishing mechanics, and safe application for this essential leg lock chain attack.",
+  "description": "A Toe Hold from Kneebar Control takes the foot when they bend the knee to defend. Cup the toes, lock a figure-four and twist the foot inward to finish.",
   "tags": [
     "bjj",
     "submission",
@@ -150,7 +150,7 @@
   ],
   "attacker": {
     "name": "Toe Hold from Kneebar Control Attacker",
-    "description": "Learn to attack with the toe hold from kneebar control. Step-by-step grip transitions, execution sequence, and finishing mechanics for BJJ leg lock practitioners.",
+    "description": "The Toe Hold from Kneebar Control only works if the kneebar is a real threat. Keep your hips connected, let go of that grip and catch the foot quickly.",
     "overview": "Attacking with the toe hold from kneebar control exploits a fundamental defensive dilemma in leg lock systems. When the opponent bends their knee to defend the kneebar, their foot becomes accessible for the toe hold grip. The attacker must maintain hip connection and leg entanglement throughout the grip transition, switching from the kneebar arm configuration to the toe hold figure-four without creating escape windows. The key is reading the opponent's defensive posture and timing the grip switch to coincide with their commitment to knee defense. Successful execution requires seamless integration of the kneebar threat as a setup, precise hand placement over the forefoot, and controlled rotational pressure that allows the opponent adequate time to tap.",
     "key_principles": [
       "The kneebar threat must be genuine before transitioning - opponents who do not respect the kneebar will not bend their knee to create toe hold access",
@@ -375,7 +375,7 @@
       },
       {
         "question": "Why must rotational pressure be applied gradually rather than quickly when finishing the toe hold?",
-        "answer": "Toe holds attack small ligaments and joints that can fail suddenly and catastrophically with minimal warning. Unlike chokes where the opponent gradually loses consciousness, ankle ligaments can tear instantly under sudden rotational load. The 5-7 second minimum application window gives the defender adequate time to recognize the submission threat and tap before structural damage occurs. Snapping the toe hold risks severe, potentially career-ending ankle injury.",
+        "answer": "Toe holds attack small ligaments and joints that can fail suddenly and catastrophically with minimal warning. Ankle ligaments can tear instantly under sudden rotational load. The 5-7 second minimum application window gives the defender adequate time to recognize the submission threat and tap before structural damage occurs. Snapping the toe hold risks severe, potentially career-ending ankle injury.",
         "safety_critical": true,
         "answer_line": "Ankle ligaments fail with no warning",
         "distractors": {
@@ -449,7 +449,7 @@
       "Never allow the figure-four to close fully - once the figure-four locks around the ankle, the toe hold becomes exponentially harder to defend",
       "Straightening the leg strips the toe hold but re-exposes the kneebar - this trade must be deliberate, not reflexive",
       "Hip rotation toward the attacker relieves rotational pressure on the ankle and creates space to begin leg extraction",
-      "Tap early when caught - toe holds cause sudden ligament failure with minimal warning compared to chokes or straight joint locks"
+      "Tap early when caught - toe holds cause sudden ligament failure with minimal warning"
     ],
     "recognition_cues": [
       "Attacker releases their kneebar grip configuration and their hands move toward your foot rather than maintaining leg control",
@@ -561,7 +561,7 @@
       },
       {
         "question": "Why is the toe hold considered more dangerous than many other submissions in terms of injury risk?",
-        "answer": "The toe hold attacks small ligaments and joints in the ankle and foot that can fail suddenly and catastrophically with minimal warning sensation. Unlike chokes which produce gradual unconsciousness, or armbars which create progressive elbow pressure, ankle ligaments can tear instantly once their structural threshold is exceeded. The rotational force vector distributes across multiple small structures simultaneously, meaning damage can be severe and affect multiple ligaments in a single failure event.",
+        "answer": "The toe hold attacks small ligaments and joints in the ankle and foot that can fail suddenly and catastrophically with minimal warning sensation. Ankle ligaments can tear instantly once their structural threshold is exceeded. The rotational force vector distributes across multiple small structures simultaneously, meaning damage can be severe and affect multiple ligaments in a single failure event.",
         "safety_critical": true,
         "answer_line": "Sudden failure, minimal warning",
         "distractors": {

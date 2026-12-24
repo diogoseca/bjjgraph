@@ -155,7 +155,7 @@ description: "Execute the pressure pass from Shin-to-Shin Guard with systematic 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

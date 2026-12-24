@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse X-Guard Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Reverse X-Guard Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Reverse X-Guard Entry has you facing away under their near leg. Grip the pants, hip out toward that side, shoot the far leg deep and then add the other."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Reverse X-Guard Entry in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse X-Guard Entry Attacker",
-  "description": "How to execute Reverse X-Guard Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Reverse X-Guard Entry has you facing away under their near leg. Grip the pants, hip out toward that side, shoot the far leg deep and then add the other.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Reverse X-Guard Entry in BJJ. Attacking perspective
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

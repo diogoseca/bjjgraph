@@ -1,7 +1,7 @@
 {
   "name": "Technical Mount to Back Control",
   "summary": "Technical Mount to Back Control is a high-percentage positional advance where the top player follows the opponent's defensive turn away from the armbar threat, converting the stepped-leg configuration into back hooks and a seatbelt grip to secure full back control.",
-  "description": "Master the Technical Mount to Back Control transition in BJJ. Step-by-step guide covering back takes, hook insertion, seatbelt control, and defensive counters.",
+  "description": "Technical Mount to Back Control follows them as they turn away from the armbar. Your posted leg becomes a hook, then you add a seatbelt and the other hook.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Technical Mount to Back Control Attacker",
-    "description": "Learn to execute the Technical Mount to Back Control transition. Complete attacking guide with hook insertion timing, seatbelt grip mechanics, and responses to defensive reactions.",
+    "description": "From the top, Technical Mount to Back Control begins when their shoulders start to turn. Hold the wrist and drive your hips into their lower back.",
     "overview": "From the attacker's perspective, the Technical Mount to Back Control transition represents the highest-value positional upgrade available from mount. When your opponent turns away to defend the armbar threat inherent in Technical Mount, you follow their rotation with precise timing, converting your leg configuration into hooks and your arm control into seatbelt grip. The transition demands reading subtle cues in the opponent's shoulder and hip movement to time your commitment perfectly. Initiating too early telegraphs the attack, while hesitating allows the defender to complete their turn and recover guard. Mastery of this transition makes your entire Technical Mount offense more dangerous, as the opponent faces an unresolvable choice between exposing their arm to armbar or their back to control.",
     "key_principles": [
       "Read the opponent's shoulder rotation as the primary trigger—the moment they begin turning away from the armbar threat, commit to following their rotation without hesitation",

@@ -4,7 +4,7 @@
 
 ---
 title: "Transition to Diamond Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the transition to Diamond Guard. Recognize overhook attempts early, strip grips before the diamond completes, and maintain posture against systematic guard attacks."
+description: "Defending the Transition to Diamond Guard, pull your arm back before the overhook gets deep, walk your hands back to posture or stand to open the guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the transition to Diamond Guard. Recognize overho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Transition to Diamond Guard Defender",
-  "description": "Master defending the transition to Diamond Guard. Recognize overhook attempts early, strip grips before the diamond completes, and maintain posture against systematic guard attacks.",
+  "description": "Defending the Transition to Diamond Guard, pull your arm back before the overhook gets deep, walk your hands back to posture or stand to open the guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Master defending the transition to Diamond Guard. Recognize overho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Single Leg X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against 50-50 Guard to Single Leg X-Guard in BJJ. Recognition cues, defensive options, and strategies to maintain top position."
+description: "Defending the 50-50 Guard to Single Leg X-Guard, drive your hips forward as they hip escape, attack their heel, or backstep out to stand and pass."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against 50-50 Guard to Single Leg X-Guard in BJJ. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Single Leg X-Guard Defender",
-  "description": "How to defend against 50-50 Guard to Single Leg X-Guard in BJJ. Recognition cues, defensive options, and strategies to maintain top position.",
+  "description": "Defending the 50-50 Guard to Single Leg X-Guard, drive your hips forward as they hip escape, attack their heel, or backstep out to stand and pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against 50-50 Guard to Single Leg X-Guard in BJJ. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

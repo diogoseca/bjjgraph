@@ -140,13 +140,13 @@ description: "Survive and escape High Mount Bottom in BJJ. Emergency defensive s
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "High Mount Bottom",
-      "item": "https://bjjgraph.org/Positions/High-Mount-Bottom"
+      "item": "https://bjjgraph.org/Positions/Mount/High-Mount/Bottom"
     }
   ]
 }

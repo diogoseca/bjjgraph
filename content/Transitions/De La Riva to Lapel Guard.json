@@ -1,6 +1,6 @@
 {
   "name": "De La Riva to Lapel Guard",
-  "description": "Learn the De La Riva to Lapel Guard entry in BJJ. Extract the opponent's lapel from De La Riva and feed it around their leg to establish worm-style lapel control.",
+  "description": "The De La Riva to Lapel Guard change pulls their lapel out of the belt, passes it under your hooking leg and wraps it behind their knee to hold them.",
   "tags": [
     "bjj",
     "transition",
@@ -97,7 +97,7 @@
   ],
   "attacker": {
     "name": "De La Riva to Lapel Guard Attacker",
-    "description": "How to enter lapel guard from De La Riva in BJJ. Attacking perspective with lapel extraction, threading mechanics, worm guard establishment, and counters.",
+    "description": "De La Riva to Lapel Guard is a gi change from the bottom: free their lapel with one hand, feed it under your hooking leg and regrip on the far side.",
     "overview": "As the bottom player in De La Riva, you are the attacker in this entry, working to convert a grip-dependent hook into a fabric-based control system. The objective is to free the opponent's same-side lapel, thread it under your De La Riva leg, and feed it behind their hooked knee so their own gi traps the leg. This is the foundational entry into worm guard and the broader lapel guard system.\n\nThe entry capitalizes on the geometry De La Riva already provides: your hook is around the outside of their committed lead leg, and their forward posture exposes the lapel for extraction. The critical skill is maintaining your De La Riva hook and sleeve control while your free hand pulls the lapel from their belt and passes it underneath your leg, then re-grips on the far side of their knee. Done correctly, the wrap persists even if your hand grip is later broken, giving you a low-energy control point from which to launch sweeps, back takes, and submissions.\n\nThe transition rewards patience and timing over speed. Rushing the extraction before the opponent commits their weight forward usually results in losing the hook and conceding the guard. The strongest entries happen when the opponent stands to pass or postures aggressively, momentarily fixing their lead leg in place and giving you the window to complete the wrap.",
     "key_principles": [
       "Preserve your De La Riva hook throughout the extraction - the hook holds the leg in place while you thread the lapel",
@@ -316,7 +316,7 @@
   },
   "defender": {
     "name": "De La Riva to Lapel Guard Defender",
-    "description": "How to defend the De La Riva to Lapel Guard entry in BJJ. Recognition cues, lapel-extraction prevention, backstep counters, and passing opportunities.",
+    "description": "Defending De La Riva to Lapel Guard, protect your own lapel. Strip the hand feeding it, or backstep and circle your leg out before the wrap is set.",
     "overview": "As the top player facing a De La Riva hook, you are the defender against this lapel-guard entry. Your opponent is attempting to free your own lapel and wrap it behind your knee, converting their grip-dependent hook into a semi-permanent fabric control that is far harder to escape once complete. The decisive defensive principle is prevention: it is dramatically easier to deny the lapel extraction than to escape a finished worm-guard wrap.\n\nThe critical defensive window opens the moment you feel your opponent reach for your lapel and begins to close as the fabric threads behind your knee. During this window you have several responses: protect and pin your own lapel to deny the extraction, kill the De La Riva hook by sitting your weight back and circling the leg out, or backstep aggressively to clear the entanglement before the wrap completes. Each carries trade-offs, and once the lapel is secured on the far side of your knee, your options narrow sharply to specialized lapel-clearing sequences.\n\nThe highest-percentage defense keeps your posture and base such that your opponent never gets the committed-leg window they need. By managing your weight and protecting your lapel, you deny the entry at its source. When the extraction is already underway, decisive early action - stripping their feeding hand or backstepping out - prevents you from being trapped in a control system specifically designed to neutralize athletic, pressure-based passing.",
     "key_principles": [
       "Prevent the lapel extraction at its source - it is far easier than escaping a completed worm-guard wrap",

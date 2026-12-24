@@ -129,7 +129,7 @@ description: "Prevent the inversion escape from your leg entanglement by recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

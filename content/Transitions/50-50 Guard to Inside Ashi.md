@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Inside Ashi | BJJ Technique | BJJ Graph"
-description: "Learn the 50-50 Guard to Inside Ashi transition. Extract from symmetrical entanglement to superior heel control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "From 50-50 Guard to Inside Ashi-Garami: hold the heel, wait until their hip pressure drops, then pull your inside leg free and drive it across the hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the 50-50 Guard to Inside Ashi transition. Extract from symm
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Inside Ashi",
-  "description": "Learn the 50-50 Guard to Inside Ashi transition. Extract from symmetrical entanglement to superior heel control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "From 50-50 Guard to Inside Ashi-Garami: hold the heel, wait until their hip pressure drops, then pull your inside leg free and drive it across the hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the 50-50 Guard to Inside Ashi transition. Extract from symm
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "50-50 Guard to Inside Ashi", "item": "https://bjjgraph.org/Transitions/50-50-Guard-to-Inside-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the 50-50 Guard to Inside Ashi transition. Extract from symm
   "@type": "DefinedTerm",
   "name": "50-50 Guard to Inside Ashi",
   "description": "The 50-50 Guard to Inside Ashi transition extracts your inside leg from the symmetrical 50-50 entanglement and drives it across the opponent's near hip to establish dominant inside ashi-garami with superior heel control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

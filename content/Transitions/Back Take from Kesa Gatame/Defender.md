@@ -121,7 +121,7 @@ description: "Defend against the Back Take from Kesa Gatame. Guide for top playe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Entry from Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Ashi Entry from Leg Entanglement. Recognition cues, prevention timing, escape sequences, and counter-attacks to prevent Inside Ashi-Garami establishment."
+description: "Defending the Ashi Entry from Leg Entanglement, frame on their inside leg and hip away before it crosses you. Pull your leg out, or bridge and stand."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the Ashi Entry from Leg Entanglem
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Entry from Leg Entanglement Defender",
-  "description": "Complete defensive guide against the Ashi Entry from Leg Entanglement. Recognition cues, prevention timing, escape sequences, and counter-attacks to prevent Inside Ashi-Garami establishment.",
+  "description": "Defending the Ashi Entry from Leg Entanglement, frame on their inside leg and hip away before it crosses you. Pull your leg out, or bridge and stand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defensive guide against the Ashi Entry from Leg Entanglem
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

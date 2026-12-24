@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Defense | BJJ Technique | BJJ Graph"
-description: "Master Armbar Defense in BJJ. Learn systematic escapes including stacking, hitchhiker, and rolling defenses with position-specific strategies."
+description: "Armbar Defense starts as soon as they pivot for the arm. Clasp your hands, turn your trapped shoulder toward them, stack their hips and draw the elbow out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Armbar Defense in BJJ. Learn systematic escapes including s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Defense",
-  "description": "Master Armbar Defense in BJJ. Learn systematic escapes including stacking, hitchhiker, and rolling defenses with position-specific strategies.",
+  "description": "Armbar Defense starts as soon as they pivot for the arm. Clasp your hands, turn your trapped shoulder toward them, stack their hips and draw the elbow out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Armbar Defense in BJJ. Learn systematic escapes including s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar Defense", "item": "https://bjjgraph.org/Transitions/Armbar-Defense" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Armbar Defense in BJJ. Learn systematic escapes including s
   "@type": "DefinedTerm",
   "name": "Armbar Defense",
   "description": "Armbar Defense is the systematic escape from armbar control, combining a bent-elbow defensive grip, rotation toward the opponent's head, and hip stacking to neutralize the joint lock and recover to a top or guard position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -172,7 +172,7 @@ Successful armbar defense demands an understanding of the submission's mechanics
 
 - Recognize armbar attacks early before full extension occurs - defense difficulty increases exponentially with each second of delay
 
-- Maintain defensive hand positioning with thumbs up and elbows tight to create skeletal resistance rather than relying on muscular effort
+- Maintain defensive hand positioning with hands clasped and elbows tight to create skeletal resistance rather than relying on muscular effort
 
 - Create rotational movement toward opponent's head to reduce the angle of attack on the elbow joint
 
@@ -252,7 +252,7 @@ Successful armbar defense demands an understanding of the submission's mechanics
 
 - Opponent drives hips forward and begins walking their feet toward your head, creating forward pressure - indicates aggressive stacking attempt to fold your hips over your head
 
-- Opponent rotates thumb upward into hitchhiker position while pulling elbow toward their chest - indicates they are using the last-resort rotational escape after grip has been broken
+- Opponent rotates thumb toward their own head (hitchhiker position) while pulling elbow toward their chest - indicates they are using the last-resort rotational escape after grip has been broken
 
 - Opponent's free hand reaches for the leg you have across their face, attempting to push it away - indicates they are addressing your head control to create space for sitting up
 

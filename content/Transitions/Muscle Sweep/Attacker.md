@@ -4,7 +4,7 @@
 
 ---
 title: "Muscle Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Muscle Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Muscle Sweep needs their posture broken first. From Closed Guard, take collar and sleeve, turn your hips out, lift and pull, then follow to Mount."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Muscle Sweep in BJJ. Attacking perspective with set
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Muscle Sweep Attacker",
-  "description": "How to execute Muscle Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Muscle Sweep needs their posture broken first. From Closed Guard, take collar and sleeve, turn your hips out, lift and pull, then follow to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Muscle Sweep in BJJ. Attacking perspective with set
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

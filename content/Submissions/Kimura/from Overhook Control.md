@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Overhook Control | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from overhook control. Complete guide to grip transitions, rotational finishing mechanics, and defensive counter-strategies."
+description: "The Kimura from Overhook Control starts with their arm already trapped. Slide your free hand to the wrist, form a figure-four and turn it toward their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from overhook control. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Overhook Control",
-  "description": "Master the Kimura shoulder lock from overhook control. Complete guide to grip transitions, rotational finishing mechanics, and defensive counter-strategies.",
+  "description": "The Kimura from Overhook Control starts with their arm already trapped. Slide your free hand to the wrist, form a figure-four and turn it toward their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura shoulder lock from overhook control. Complete gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Overhook Control", "item": "https://bjjgraph.org/Submissions/Kimura-from-Overhook-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Overhook Control", "item": "https://bjjgraph.org/Submissions/Kimura/from-Overhook-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Kimura shoulder lock from overhook control. Complete gu
   "@type": "DefinedTerm",
   "name": "Kimura from Overhook Control",
   "description": "The Kimura from Overhook Control is a figure-four shoulder lock executed by converting an established whizzer/overhook arm wrap into forced internal rotation, attacking the rotator cuff and shoulder capsule from top, turtle, clinch, and half-guard contexts.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

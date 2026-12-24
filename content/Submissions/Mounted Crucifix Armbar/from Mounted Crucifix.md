@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Armbar from Mounted Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm isolation finishing mechanics, step-by-step execution, escape defense, and safety protocols."
+description: "The Mounted Crucifix Armbar from Mounted Crucifix: pick a trapped arm, take the wrist, pivot your hips toward it and cross a leg over before straightening it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Armbar from Mounted Crucifix",
-  "description": "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm isolation finishing mechanics, step-by-step execution, escape defense, and safety protocols.",
+  "description": "The Mounted Crucifix Armbar from Mounted Crucifix: pick a trapped arm, take the wrist, pivot your hips toward it and cross a leg over before straightening it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Mounted Crucifix Armbar from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar-from-Mounted-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Mounted Crucifix Armbar from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar/from-Mounted-Crucifix" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm i
   "@type": "DefinedTerm",
   "name": "Mounted Crucifix Armbar from Mounted Crucifix",
   "description": "The Mounted Crucifix Armbar is an elbow-hyperextension finish applied from the mounted crucifix, where the attacker's legs have already trapped the arm—eliminating the hardest phase of a standard armbar and forcing the defender into a choke-or-armbar dilemma.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Twister Control | BJJ Position Guide | BJJ Graph"
-description: "Master Twister Control in BJJ. Complete guide covering entries, spinal rotation mechanics, submission paths, and strategic analysis for advanced practitioners."
+description: "Twister Control is a no-gi position that traps one leg and twists the spine. The back is exposed, so the twister, leg locks and neck attacks open."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Twister Control in BJJ. Complete guide covering entries, sp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister Control",
-  "description": "Master Twister Control in BJJ. Complete guide covering entries, spinal rotation mechanics, submission paths, and strategic analysis for advanced practitioners.",
+  "description": "Twister Control is a no-gi position that traps one leg and twists the spine. The back is exposed, so the twister, leg locks and neck attacks open.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Twister Control in BJJ. Complete guide covering entries, sp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Twister Control", "item": "https://bjjgraph.org/Positions/Twister-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Twister Control in BJJ. Complete guide covering entries, sp
   "@type": "DefinedTerm",
   "name": "Twister Control",
   "description": "Twister Control is a 10th Planet no-gi position that traps one of the opponent's legs while torquing their spine into rotation, simultaneously exposing the back and opening the twister, leg locks, and neck attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

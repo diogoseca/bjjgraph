@@ -1,7 +1,7 @@
 {
   "name": "Leg Extraction from Lapel Wrap",
   "summary": "Leg Extraction from Lapel Wrap is the top player's systematic escape from Ringworm Guard, peeling the threaded gi lapel off the trapped leg and circling it free to restore a neutral combat-base passing position while defending sweeps and back takes.",
-  "description": "Master Leg Extraction from Lapel Wrap in BJJ. Systematic method to escape Ringworm Guard lapel control and restore neutral passing position.",
+  "description": "Leg Extraction from Lapel Wrap is your way out of Ringworm Guard. Control their hand, make slack, peel the lapel off your leg and step back to a wide base.",
   "tags": [
     "bjj",
     "transition",
@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Leg Extraction from Lapel Wrap Attacker",
-    "description": "How to execute Leg Extraction from Lapel Wrap in BJJ. Systematic grip breaking, slack creation, and leg extraction to escape Ringworm Guard and restore neutral passing position.",
+    "description": "Leg Extraction from Lapel Wrap begins by reading how the cloth runs round your leg. Fight the grips before you pass, and keep your shoulders from turning.",
     "overview": "Leg Extraction from Lapel Wrap is a critical defensive technique for escaping the mechanical disadvantage created when an opponent establishes Ringworm Guard. The position creates significant mobility restrictions by threading the gi lapel around your leg, effectively tethering your lower body to the bottom player's control system. This extraction technique provides a systematic method to break free from this compromised position and return to a neutral passing stance.\n\nThe technique requires understanding the mechanical principles of how the lapel wrap functions. The wrap creates friction and leverage that restricts your leg movement and disrupts your base. Rather than fighting directly against these forces, successful extraction involves creating slack in the system, controlling the grip-fighting hand, and systematically peeling the material away while protecting against sweeps and back takes.\n\nStrategically, this extraction must be completed before attempting any guard passing sequences. The lapel wrap converts your forward pressure and explosive movements into sweeping momentum for the bottom player, making aggressive passing attempts counterproductive. Master this extraction to neutralize modern lapel guard systems and restore your ability to implement your preferred passing game.",
     "key_principles": [
       "Address the lapel grip before attempting any passing movements, as the wrap converts your energy into sweeping momentum",
@@ -414,7 +414,7 @@
   },
   "defender": {
     "name": "Leg Extraction from Lapel Wrap Defender",
-    "description": "How to defend against Leg Extraction from Lapel Wrap in BJJ. Maintain Ringworm Guard control through re-gripping, angle creation, and back take threats.",
+    "description": "As the Ringworm Guard player facing Leg Extraction from Lapel Wrap, tighten the wrap when it slackens, sweep while both their hands are busy or take the back.",
     "overview": "As the Ringworm Guard player, your goal when the opponent begins extracting is to maintain the lapel configuration and punish their grip-breaking attempts. The extraction sequence forces the top player to commit both hands to grip fighting, which temporarily compromises their base and defensive posture. This creates windows for sweeps, back takes, and transitions to other lapel guard configurations. Your defensive strategy revolves around three pillars: retightening the wrap when they create slack, threatening sweeps when they commit both hands, and attacking the back when they turn their shoulders.\n\nRecognizing the extraction attempt early is critical because the technique becomes exponentially harder to counter once the top player has created slack in the system. The earliest cues are their hand moving toward the lapel material and their trapped leg stepping inward. By the time they begin peeling, you must already be loading a counter-attack rather than passively holding the grip. The defender who waits to react will consistently lose the grip battle because the top player has mechanical advantage in the stripping motion once slack exists.\n\nYour most powerful tool is forcing the top player into a dilemma: if they commit fully to extraction, they expose themselves to sweeps and back takes. If they prioritize base defense, they cannot generate enough coordinated hand movement to strip the grip. Maintain secondary grips on their collar or sleeve so that even if they break the lapel, you retain enough control to transition to another guard system rather than losing position entirely.",
     "key_principles": [
       "Maintain constant tension on the lapel wrap by pulling the tail toward your hip whenever you feel slack developing in the system",

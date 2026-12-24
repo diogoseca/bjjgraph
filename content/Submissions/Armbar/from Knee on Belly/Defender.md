@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Knee on Belly Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the armbar from knee on belly. Recognition cues, prevention strategies, escape sequences, and guard recovery techniques for this common submission threat."
+description: "Under Knee on Belly, the arm you use to push the knee is the armbar's target. Frame on their hips instead, and pull a caught arm back to your middle."
 ---
 
 
@@ -61,7 +61,7 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
       "name": "Locked armbar from Knee on Belly: what risk makes you tap early?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The elbow joint provides very little tactile warning before structural failure. Unlike chokes where you may feel gradually increasing pressure, the elbow can transition from uncomfortable but manageable to ligament tear in a fraction of a second, especially when the attacker has tight hips and good knee squeeze. The rapid entry speed of this particular armbar means the attacker may have maximum leverage before you realize escape is impossible. Tapping early preserves your training longevity — elbow ligament injuries take 4-12 weeks minimum to heal and may require surgery."
+        "text": "The elbow joint provides very little tactile warning before structural failure. The elbow can transition from uncomfortable but manageable to ligament tear in a fraction of a second, especially when the attacker has tight hips and good knee squeeze. The rapid entry speed of this particular armbar means the attacker may have maximum leverage before you realize escape is impossible. Tapping early preserves your training longevity — elbow ligament injuries take 4-12 weeks minimum to heal and may require surgery."
       }
     },
     {
@@ -90,7 +90,7 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Knee on Belly Defender",
-  "description": "Master defending the armbar from knee on belly. Recognition cues, prevention strategies, escape sequences, and guard recovery techniques for this common submission threat.",
+  "description": "Under Knee on Belly, the arm you use to push the knee is the armbar's target. Frame on their hips instead, and pull a caught arm back to your middle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,19 +115,19 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Knee-on-Belly/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Knee-on-Belly/Defender"
     }
   ]
 }

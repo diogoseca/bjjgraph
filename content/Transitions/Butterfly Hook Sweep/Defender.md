@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Hook Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Butterfly Hook Sweep. Recognition cues, base maintenance, counter-passing strategies, and defensive training progressions."
+description: "Facing the Butterfly Hook Sweep from on top, you can post a hand wide, stand to shed the hooks, or drive a crossface to flatten the player under you."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending the Butterfly Hook Sweep. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Hook Sweep Defender",
-  "description": "Complete guide to defending the Butterfly Hook Sweep. Recognition cues, base maintenance, counter-passing strategies, and defensive training progressions.",
+  "description": "Facing the Butterfly Hook Sweep from on top, you can post a hand wide, stand to shed the hooks, or drive a crossface to flatten the player under you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete guide to defending the Butterfly Hook Sweep. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

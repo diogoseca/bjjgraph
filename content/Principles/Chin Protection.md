@@ -79,7 +79,7 @@ description: "Chin protection makes neck access harder while your hands clear gr
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Chin Protection", "item": "https://bjjgraph.org/Principles/Chin-Protection"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Chin protection makes neck access harder while your hands clear gr
   "@type": "DefinedTerm",
   "name": "Chin Protection",
   "description": "Chin protection uses head and shoulder position to make neck access harder while you hand fight and work toward escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

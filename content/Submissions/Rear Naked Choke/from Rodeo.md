@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Rodeo | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Rodeo Ride in BJJ. Complete guide covering finishing mechanics, control strategies, and defensive escapes from this turtle attack position."
+description: "The Rear Naked Choke from Rodeo works on a turtled opponent without hooks, so balance matters. Ride chest to back, hold the near arm and reach under the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Rodeo Ride in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Rodeo",
-  "description": "Master the Rear Naked Choke from Rodeo Ride in BJJ. Complete guide covering finishing mechanics, control strategies, and defensive escapes from this turtle attack position.",
+  "description": "The Rear Naked Choke from Rodeo works on a turtled opponent without hooks, so balance matters. Ride chest to back, hold the near arm and reach under the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rear Naked Choke from Rodeo Ride in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Rodeo", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rodeo" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Rodeo", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rodeo" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Rear Naked Choke from Rodeo Ride in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Rodeo",
   "description": "Rear Naked Choke from Rodeo is a strangle finished from the Rodeo Ride turtle-attack position, where the top player threads a forearm under the chin to compress both carotid arteries while riding the opponent's back without hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

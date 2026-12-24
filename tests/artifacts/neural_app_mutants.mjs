@@ -67,6 +67,28 @@ export const controls = [
     [['||this.wrapRef?.current?.dataset?.ngOpen==="faint"||', '||']], 'nothing is graded and nothing is stored'],
   ['open-focus-not-asked-again', 'opening-once.spec.ts', 'its article in before the board',
     [['try{this._reader?.anchor(location.hash)}catch{}', ';']], 'the section named in the address has it'],
+  ['open-hand-x-alone', 'opening-once.spec.ts', "a place.s own page, computer the hand, the film",
+    [['[data-ng-open] [data-hand-close]{visibility:hidden!important}', '']], 'WITH IT'],
+  // SHELL (v1.425.0): the outline a page shows until its app can draw, and the map that takes over from it. (By hand, in the served
+  // prescript.js: the rule kept without data-variant, the picture hung from the middle, no reduced motion, no spa-preserve; each red in "the outline".)
+  ['outline-not-handed-on', 'opening-once.spec.ts', 'the outline, the front page, phone',
+    [[',m<1&&!this._reducedMotion()){t.lineCap', ',!1){t.lineCap']], 'as bright'],
+  ['outline-covered-by-the-app', 'opening-once.spec.ts', 'the outline, the front page, phone',
+    [['style="position:fixed;inset:0;overflow:hidden;font-family:', 'style="position:fixed;inset:0;background:#1a1a2e;overflow:hidden;font-family:']], 'without covering them'],
+  ['outline-late-frame-jumps', 'opening-once.spec.ts', "the outline, a place.s own page, computer",
+    [['Math.min(.25,.02+(t.at-t.t0)/1.3)', '.25']], 'no dot takes a step'],
+  ['outline-fades-by-frames', 'opening-once.spec.ts', "a place.s own page, phone, 5 frames a second",
+    [['Math.max(0,Math.min(.25,t))/1.3', 'Math.max(0,Math.min(.05,t))/1.3']], 'BY THE CLOCK'],
+  ['outline-says-words', 'opening-once.spec.ts', 'the outline, the front page, phone',
+    [['opacity:0;pointer-events:none;">Loading the graph', 'pointer-events:none;">Loading the graph']], 'QUIET'],
+  ['outline-words-at-once', 'opening-once.spec.ts', 'CALM: reduced motion: the page.s colour alone',
+    [], 'WORDS: not at once', [['animation:ngSaid 0s 1s forwards', 'animation:ngSaid 0s 0s forwards']]],
+  ['outline-no-words-in-high-contrast', 'opening-once.spec.ts', 'high contrast: the outline is faint',
+    [], 'after a second they stand', [['(prefers-reduced-motion:reduce),(forced-colors:active){.ng-loading', '(prefers-reduced-motion:reduce){.ng-loading']]],
+  ['outline-in-reduced-motion', 'opening-once.spec.ts', 'CALM: reduced motion: the page.s colour alone',
+    [[',m<1&&!this._reducedMotion()){t.lineCap', ',m<1){t.lineCap']], 'the app draws no outline either'],
+  ['outline-under-a-failed-map', 'opening-once.spec.ts', 'LEAVES: a map whose frames fail',
+    [[',this.wrapRef.current.style.background="#1a1a2e"', '']], 'nothing of the outline'],
   // MAPL1 (v1.417.0): the lights that show direction, on their own layer over the map. (What needs no browser: the 25 in the header
   // of tests/map_lights.test.mjs.)
   ['lights-layer-a-control', 'map-lights.spec.ts', 'the names stand',
@@ -876,7 +898,7 @@ export const controls = [
     [['t?this.pauseTimers():this.resumeTimers(),this.endZoom', 't&&this.pauseTimers(),this.endZoom']], "the round's own restart lands"],
   ['wait-held-board-stays-away', 'restart-notice.spec.ts', "390x631 touch, the clock held during the round's end the drawer opened while the verdict is up",
     [['this.endZoom&&this._endBoard(!t))}resetRoll(', '0)}resetRoll(']], 'the article is back'],
-  // THE CARDS TRAVEL WHEN THE HAND SORTS ITSELF (v1.424.9, `_slideCards`)
+  // THE CARDS TRAVEL WHEN THE HAND SORTS ITSELF (v1.425.2, `_slideCards`)
   ['sort-slide-rising-card-behind', 'sort-slide.spec.ts', 'each card starts where it stood',
     [['(a.style.zIndex=2,o.onfinish=', '(o.onfinish=']], 'over the others if it rises'],
   ['sort-slide-runs-on-under-a-wheel', 'sort-slide.spec.ts', 'a wheel that moves the row lands the cards at once',

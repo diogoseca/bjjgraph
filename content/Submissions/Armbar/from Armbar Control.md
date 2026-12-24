@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Armbar Control | BJJ Submission | BJJ Graph"
-description: "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step elbow hyperextension mechanics, grip details, and counters. Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Armbar from Armbar Control is the finish itself: hips close, knees pinched, thumb the right way up, wrist to your chest, then slow pressure."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Armbar Control",
-  "description": "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step elbow hyperextension mechanics, grip details, and counters. Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Armbar from Armbar Control is the finish itself: hips close, knees pinched, thumb the right way up, wrist to your chest, then slow pressure.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Armbar Control", "item": "https://bjjgraph.org/Submissions/Armbar-from-Armbar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Armbar Control", "item": "https://bjjgraph.org/Submissions/Armbar/from-Armbar-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Learn the Armbar Finish from Armbar Control in BJJ. Step-by-step e
   "@type": "DefinedTerm",
   "name": "Armbar from Armbar Control",
   "description": "The Armbar from Armbar Control is the finishing phase of the armbar, hyperextending the opponent's isolated elbow by bridging the hips into the trapped arm while pulling the wrist to the chest until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -239,7 +239,7 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 
 - Bend the trapped arm immediately and maintain flexion at all costs—a straight arm is a finished arm regardless of other defensive actions
 
-- Rotate your forearm so the thumb points toward the ceiling, strengthening the elbow joint's structural resistance to hyperextension
+- Clasp your hands or grip your own wrist to hold the bend; a thumb turned to the ceiling does not protect the elbow
 
 - Connect your trapped hand to your own body by clasping hands, gripping your lapel, or grabbing your own bicep to create a unified defensive structure
 

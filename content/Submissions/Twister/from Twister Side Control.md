@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Twister Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Twister spinal lock from Twister Side Control with step-by-step finishing mechanics, safety protocols, and proven defensive strategies for grapplers."
+description: "The Twister from Twister Side Control flattens the near shoulder while your leg hook holds the hips. Your far arm goes under the head to clasp the far wrist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister spinal lock from Twister Side Control with step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Twister Side Control",
-  "description": "Master the Twister spinal lock from Twister Side Control with step-by-step finishing mechanics, safety protocols, and proven defensive strategies for grapplers.",
+  "description": "The Twister from Twister Side Control flattens the near shoulder while your leg hook holds the hips. Your far arm goes under the head to clasp the far wrist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Twister spinal lock from Twister Side Control with step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Twister from Twister Side Control", "item": "https://bjjgraph.org/Submissions/Twister-from-Twister-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Twister from Twister Side Control", "item": "https://bjjgraph.org/Submissions/Twister/from-Twister-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Twister spinal lock from Twister Side Control with step
   "@type": "DefinedTerm",
   "name": "Twister from Twister Side Control",
   "description": "The Twister from Twister Side Control is a 10th Planet spinal lock that pins the near shoulder, anchors the hips with a leg entanglement, and cranks the head and shoulders against the fixed lower body to torque the cervical and thoracic spine.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

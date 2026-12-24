@@ -79,7 +79,7 @@ description: "Forward pressure uses connected weight and movement to take space,
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Forward Pressure", "item": "https://bjjgraph.org/Principles/Forward-Pressure"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Forward pressure uses connected weight and movement to take space,
   "@type": "DefinedTerm",
   "name": "Forward Pressure",
   "description": "Forward pressure is controlled advancing force through your base and contact points that takes space and limits the opponent’s movement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

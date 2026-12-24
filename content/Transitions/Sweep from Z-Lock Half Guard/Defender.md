@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Z-Lock Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending and countering the Sweep from Z-Lock Half Guard. Recognition cues, defensive options, and counter strategies for top players facing Z-Lock sweeps."
+description: "Against the Sweep from Z-Lock Half Guard, you are on top. Post your far hand, flatten their shoulders or sit back on your heels and widen your base."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending and countering the Sweep from Z-Lock H
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Z-Lock Half Guard Defender",
-  "description": "Complete guide to defending and countering the Sweep from Z-Lock Half Guard. Recognition cues, defensive options, and counter strategies for top players facing Z-Lock sweeps.",
+  "description": "Against the Sweep from Z-Lock Half Guard, you are on top. Post your far hand, flatten their shoulders or sit back on your heels and widen your base.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to defending and countering the Sweep from Z-Lock H
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

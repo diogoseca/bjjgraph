@@ -4,7 +4,7 @@
 
 ---
 title: "Squid Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Squid Guard Bottom in BJJ. Advanced asymmetrical guard with lapel control offering sweeps and back takes. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "Squid Guard Bottom threads a leg through the opponent's legs and holds the lapel. The odd angle upsets the base for sweeps and the berimbolo."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Squid Guard Bottom in BJJ. Advanced asymmetrical guard with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid Guard Bottom",
-  "description": "Master Squid Guard Bottom in BJJ. Advanced asymmetrical guard with lapel control offering sweeps and back takes. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "Squid Guard Bottom threads a leg through the opponent's legs and holds the lapel. The odd angle upsets the base for sweeps and the berimbolo.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Squid Guard Bottom in BJJ. Advanced asymmetrical guard with
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Squid Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Squid-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Squid-Guard/Bottom"
     }
   ]
 }

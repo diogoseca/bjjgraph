@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Ushiro Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the inside heel hook from ushiro ashi-garami with detailed finishing mechanics, grip adjustments, and safety protocols for this advanced leg lock."
+description: "The Inside Heel Hook from Ushiro Ashi-Garami catches someone spinning out of a leg entanglement. Follow them, pinch above the knee and cup the turned heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the inside heel hook from ushiro ashi-garami with detailed 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Ushiro Ashi-Garami",
-  "description": "Master the inside heel hook from ushiro ashi-garami with detailed finishing mechanics, grip adjustments, and safety protocols for this advanced leg lock.",
+  "description": "The Inside Heel Hook from Ushiro Ashi-Garami catches someone spinning out of a leg entanglement. Follow them, pinch above the knee and cup the turned heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the inside heel hook from ushiro ashi-garami with detailed 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Inside Heel Hook from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Ushiro-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Inside Heel Hook from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Ushiro-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the inside heel hook from ushiro ashi-garami with detailed 
   "@type": "DefinedTerm",
   "name": "Inside Heel Hook from Ushiro Ashi-Garami",
   "description": "The inside heel hook from ushiro ashi-garami is a rotational knee submission that attacks the medial ligaments by cupping and turning an inverted opponent's heel after they spin away to escape a standard ashi-garami entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

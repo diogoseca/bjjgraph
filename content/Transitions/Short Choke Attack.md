@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke Attack | BJJ Technique | BJJ Graph"
-description: "Learn Short Choke Attack from Gift Wrap in BJJ. Step-by-step execution for this strangle. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Short Choke Attack starts in Gift Wrap. The opponent's own trapped arm becomes part of the choke once you flatten them and clear the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Short Choke Attack from Gift Wrap in BJJ. Step-by-step execu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke Attack",
-  "description": "Learn Short Choke Attack from Gift Wrap in BJJ. Step-by-step execution for this strangle. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Short Choke Attack starts in Gift Wrap. The opponent\u0027s own trapped arm becomes part of the choke once you flatten them and clear the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Short Choke Attack from Gift Wrap in BJJ. Step-by-step execu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Short Choke Attack", "item": "https://bjjgraph.org/Transitions/Short-Choke-Attack" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Short Choke Attack from Gift Wrap in BJJ. Step-by-step execu
   "@type": "DefinedTerm",
   "name": "Short Choke Attack",
   "description": "Short Choke Attack is a high-percentage strangle from the Gift Wrap where the attacker slides their free arm under the chin and links it to the opponent's already-trapped arm, forming a figure-four that crushes both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

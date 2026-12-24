@@ -4,7 +4,7 @@
 
 ---
 title: "Squid Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Squid Guard Sweep in BJJ. Complete guide to lapel-based sweep mechanics, timing windows, and finishing to mount from this advanced open guard."
+description: "The Squid Guard Sweep joins lapel tension with your threading hook behind their knee. You load them onto that side, turn your hips and follow to Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Squid Guard Sweep in BJJ. Complete guide to lapel-based
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid Guard Sweep",
-  "description": "Master the Squid Guard Sweep in BJJ. Complete guide to lapel-based sweep mechanics, timing windows, and finishing to mount from this advanced open guard.",
+  "description": "The Squid Guard Sweep joins lapel tension with your threading hook behind their knee. You load them onto that side, turn your hips and follow to Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Squid Guard Sweep in BJJ. Complete guide to lapel-based
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Squid Guard Sweep", "item": "https://bjjgraph.org/Transitions/Squid-Guard-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Squid Guard Sweep in BJJ. Complete guide to lapel-based
   "@type": "DefinedTerm",
   "name": "Squid Guard Sweep",
   "description": "The Squid Guard Sweep is a lapel-based off-balancing technique from bottom Squid Guard that combines lapel tension with a threading-leg hook to collapse the top player's base and sweep them into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

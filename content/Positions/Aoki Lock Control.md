@@ -27,7 +27,7 @@ description: "Aoki Lock Control captures a turned-out foot against the attacker'
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Aoki Lock Control", "item": "https://bjjgraph.org/Positions/Aoki-Lock-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Aoki Lock Control captures a turned-out foot against the attacker'
   "@type": "DefinedTerm",
   "name": "Aoki Lock Control",
   "description": "Aoki Lock Control captures a turned-out foot against the attacker's upper body while the legs manage the opponent's hip, preparing a rotational foot lock that can also stress the knee.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

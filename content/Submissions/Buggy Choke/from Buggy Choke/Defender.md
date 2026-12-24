@@ -113,19 +113,19 @@ description: "Recognize Buggy Choke from Buggy Choke and interrupt its required 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Buggy Choke from Buggy Choke",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Buggy-Choke"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Buggy-Choke"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Buggy-Choke/Defender"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Buggy-Choke/Defender"
     }
   ]
 }

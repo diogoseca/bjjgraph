@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Guard Pass with Distance Creation Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Standing Guard Pass with Distance Creation in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "As they rise for the Standing Guard Pass with Distance Creation, sweep or invert while your lapel wrap holds, or let it go and take new guard grips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Standing Guard Pass with Distance Creation i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Guard Pass with Distance Creation Defender",
-  "description": "How to defend against Standing Guard Pass with Distance Creation in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "As they rise for the Standing Guard Pass with Distance Creation, sweep or invert while your lapel wrap holds, or let it go and take new guard grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Standing Guard Pass with Distance Creation i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

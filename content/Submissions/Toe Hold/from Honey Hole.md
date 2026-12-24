@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from Honey Hole in BJJ. Complete finishing guide with grip mechanics, rotational pressure application, defense strategies, and safety."
+description: "When the heel is hidden in Honey Hole, the Toe Hold from Honey Hole takes the forefoot instead. Tighten your leg triangle before you let go of the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from Honey Hole in BJJ. Complete finishing gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Honey Hole",
-  "description": "Master the toe hold from Honey Hole in BJJ. Complete finishing guide with grip mechanics, rotational pressure application, defense strategies, and safety.",
+  "description": "When the heel is hidden in Honey Hole, the Toe Hold from Honey Hole takes the forefoot instead. Tighten your leg triangle before you let go of the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the toe hold from Honey Hole in BJJ. Complete finishing gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Honey Hole", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Honey Hole", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Honey-Hole" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the toe hold from Honey Hole in BJJ. Complete finishing gui
   "@type": "DefinedTerm",
   "name": "Toe Hold from Honey Hole",
   "description": "The Toe Hold from Honey Hole is a rotational foot lock applied from the inside leg triangle, twisting the trapped foot medially with a figure-four grip to attack the ankle and midfoot when the opponent hides their heel.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

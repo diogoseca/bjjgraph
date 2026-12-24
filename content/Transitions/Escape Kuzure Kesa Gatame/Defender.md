@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Kuzure Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to maintain Kuzure Kesa Gatame against frame-and-hip escape attempts. Master pressure adjustment, frame neutralization, and transition timing to deny systematic escapes."
+description: "Stopping the Kuzure Kesa Gatame escape means collapsing the frame on your hip early, then following each shrimp so your chest stays on the bottom player."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Learn to maintain Kuzure Kesa Gatame against frame-and-hip escape 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Kuzure Kesa Gatame Defender",
-  "description": "Learn to maintain Kuzure Kesa Gatame against frame-and-hip escape attempts. Master pressure adjustment, frame neutralization, and transition timing to deny systematic escapes.",
+  "description": "Stopping the Kuzure Kesa Gatame escape means collapsing the frame on your hip early, then following each shrimp so your chest stays on the bottom player.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -113,7 +113,7 @@ description: "Learn to maintain Kuzure Kesa Gatame against frame-and-hip escape 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

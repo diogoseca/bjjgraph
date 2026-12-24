@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Standing Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Turtle to Standing escape in BJJ. Complete attacking guide with setup, execution steps, and counter-responses for standing up from turtle."
+description: "Turtle to Standing begins with a choice of side, away from their weight. Plant your hand, drive the lead leg forward, extend your hips and circle off."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Turtle to Standing escape in BJJ. Complete attackin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Standing Attacker",
-  "description": "How to execute Turtle to Standing escape in BJJ. Complete attacking guide with setup, execution steps, and counter-responses for standing up from turtle.",
+  "description": "Turtle to Standing begins with a choice of side, away from their weight. Plant your hand, drive the lead leg forward, extend your hips and circle off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Turtle to Standing escape in BJJ. Complete attackin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

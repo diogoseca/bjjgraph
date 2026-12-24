@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Pummeling from Clinch | BJJ Technique | BJJ Graph"
-description: "Master underhook pummeling from the clinch in BJJ. Complete guide to pummel sequences, timing windows, and hand fighting for dominant inside position control."
+description: "Underhook pummeling from the clinch swims your arm back inside theirs. Make an opening, drop your elbow tight, thread through and drive your head in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master underhook pummeling from the clinch in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Pummeling from Clinch",
-  "description": "Master underhook pummeling from the clinch in BJJ. Complete guide to pummel sequences, timing windows, and hand fighting for dominant inside position control.",
+  "description": "Underhook pummeling from the clinch swims your arm back inside theirs. Make an opening, drop your elbow tight, thread through and drive your head in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master underhook pummeling from the clinch in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook Pummeling from Clinch", "item": "https://bjjgraph.org/Transitions/Underhook-Pummeling-from-Clinch" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master underhook pummeling from the clinch in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Underhook Pummeling from Clinch",
   "description": "Underhook pummeling from the clinch is the systematic arm-swimming battle to recover inside position, threading your forearm beneath the opponent's controlling arm to establish an underhook that grants head control, takedown entries, and back-take access.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

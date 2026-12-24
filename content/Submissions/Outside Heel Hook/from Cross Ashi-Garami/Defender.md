@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Cross Ashi-Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the outside heel hook from cross ashi-garami. Recognition cues, grip fighting, escape timing, and counter-entanglement strategies."
+description: "Defending the Outside Heel Hook from Cross Ashi-Garami, flex your knee and hide the heel. Break their hand grip, or enter their legs with your free one."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Learn to defend the outside heel hook from cross ashi-garami. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Cross Ashi-Garami Defender",
-  "description": "Learn to defend the outside heel hook from cross ashi-garami. Recognition cues, grip fighting, escape timing, and counter-entanglement strategies.",
+  "description": "Defending the Outside Heel Hook from Cross Ashi-Garami, flex your knee and hide the heel. Break their hand grip, or enter their legs with your free one.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "Learn to defend the outside heel hook from cross ashi-garami. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Cross Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Cross-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Cross-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Cross-Ashi-Garami/Defender"
     }
   ]
 }

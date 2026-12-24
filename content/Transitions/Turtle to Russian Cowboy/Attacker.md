@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Russian Cowboy Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to enter the Russian Cowboy single-hook back ride from Turtle Top in BJJ. Attacking setup, deep-hook insertion, seatbelt control, and counters."
+description: "Turtle to Russian Cowboy rides their back on a single hook. Hold the upper body, thread your foot and shin under their near thigh and post the free leg."
 ---
 
 
@@ -116,7 +116,7 @@ description: "How to enter the Russian Cowboy single-hook back ride from Turtle 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Russian Cowboy Attacker",
-  "description": "How to enter the Russian Cowboy single-hook back ride from Turtle Top in BJJ. Attacking setup, deep-hook insertion, seatbelt control, and counters.",
+  "description": "Turtle to Russian Cowboy rides their back on a single hook. Hold the upper body, thread your foot and shin under their near thigh and post the free leg.",
   "alternateName": ["Turtle Back Ride to Russian Cowboy", "Single Hook Back Ride from Turtle"],
   "isPartOf": {
     "@type": "WebSite",
@@ -142,7 +142,7 @@ description: "How to enter the Russian Cowboy single-hook back ride from Turtle 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

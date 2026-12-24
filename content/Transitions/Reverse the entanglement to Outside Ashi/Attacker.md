@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse the entanglement to Outside Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Reverse the entanglement to Outside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Reverse the entanglement to Outside Ashi turns Leg Knot defense into attack. Protect your heel, clear the leg, spin your hips and hook behind their knee."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Reverse the entanglement to Outside Ashi in BJJ. At
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse the entanglement to Outside Ashi Attacker",
-  "description": "How to execute Reverse the entanglement to Outside Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Reverse the entanglement to Outside Ashi turns Leg Knot defense into attack. Protect your heel, clear the leg, spin your hips and hook behind their knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Reverse the entanglement to Outside Ashi in BJJ. At
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

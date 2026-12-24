@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair from Electric Chair | BJJ Submission | BJJ Graph"
-description: "Master the Electric Chair in BJJ. Complete lockdown submission guide targeting the hip and groin. Systematic setup, execution, and defense strategies."
+description: "The Electric Chair attacks the hip and groin from the lockdown. Underhook their back, extend your hips, take the far ankle and split their legs apart."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Electric Chair in BJJ. Complete lockdown submission gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair from Electric Chair",
-  "description": "Master the Electric Chair in BJJ. Complete lockdown submission guide targeting the hip and groin. Systematic setup, execution, and defense strategies.",
+  "description": "The Electric Chair attacks the hip and groin from the lockdown. Underhook their back, extend your hips, take the far ankle and split their legs apart.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Electric Chair in BJJ. Complete lockdown submission gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Electric Chair from Electric Chair", "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Electric-Chair" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Electric Chair from Electric Chair", "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Electric-Chair" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Electric Chair in BJJ. Complete lockdown submission gui
   "@type": "DefinedTerm",
   "name": "Electric Chair from Electric Chair",
   "description": "The Electric Chair is a 10th Planet lockdown half-guard submission that hyperabducts the opponent's trapped leg through combined lockdown, deep underhook, and far-ankle control, forcing a tap with intense pressure on the hip joint, adductors, and groin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

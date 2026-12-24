@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Drag | BJJ Technique | BJJ Graph"
-description: "Master the Collar Drag in BJJ. Essential standing technique for creating angles and transitioning to back control through collar and arm manipulation."
+description: "The Collar Drag from standing yanks their collar across their body as you hold the arm and step outside, turning them until you can reach their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Collar Drag in BJJ. Essential standing technique for cr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Drag",
-  "description": "Master the Collar Drag in BJJ. Essential standing technique for creating angles and transitioning to back control through collar and arm manipulation.",
+  "description": "The Collar Drag from standing yanks their collar across their body as you hold the arm and step outside, turning them until you can reach their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Collar Drag in BJJ. Essential standing technique for cr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Collar Drag", "item": "https://bjjgraph.org/Transitions/Collar-Drag" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Collar Drag in BJJ. Essential standing technique for cr
   "@type": "DefinedTerm",
   "name": "Collar Drag",
   "description": "The Collar Drag is a standing BJJ technique where you pull an opponent's collar or neck across their centerline while controlling their opposite arm, rotating them off-balance to open a path to back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

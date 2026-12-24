@@ -4,7 +4,7 @@
 
 ---
 title: "Neck Crank from Mounted Crucifix Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Neck Crank from Mounted Crucifix. Step-by-step head control, grip mechanics, and progressive force application for safe taps."
+description: "The Neck Crank from Mounted Crucifix starts by checking both arm traps. Put your weight on their chest, anchor your elbows and draw the head to one side."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Learn to finish the Neck Crank from Mounted Crucifix. Step-by-step
       "name": "How fast should neck crank force be applied, and why is that speed critical for safety?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Force must be applied slowly and progressively over 3-5 seconds minimum, never with explosive or jerking movements. This is critical because the cervical spine provides minimal proprioceptive warning before catastrophic failure—unlike a joint lock where the defender feels increasing pain along a gradient, spinal compression can transition from uncomfortable to structurally damaging in a fraction of a second. Slow application gives the defender adequate time to recognize the submission and tap before the injury threshold is reached."
+        "text": "Force must be applied slowly and progressively over 3-5 seconds minimum, never with explosive or jerking movements. This is critical because the cervical spine provides minimal proprioceptive warning before catastrophic failure: spinal compression can transition from uncomfortable to structurally damaging in a fraction of a second. Slow application gives the defender adequate time to recognize the submission and tap before the injury threshold is reached."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "Learn to finish the Neck Crank from Mounted Crucifix. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Neck Crank from Mounted Crucifix Attacker",
-  "description": "Learn to finish the Neck Crank from Mounted Crucifix. Step-by-step head control, grip mechanics, and progressive force application for safe taps.",
+  "description": "The Neck Crank from Mounted Crucifix starts by checking both arm traps. Put your weight on their chest, anchor your elbows and draw the head to one side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to finish the Neck Crank from Mounted Crucifix. Step-by-step
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Neck Crank from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Mounted-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Mounted-Crucifix/Attacker"
     }
   ]
 }

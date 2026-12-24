@@ -1,6 +1,6 @@
 {
   "name": "Short Choke from Gift Wrap",
-  "description": "Master the Short Choke from Gift Wrap in BJJ. Complete guide to finishing this forearm choke using arm trap control, with safety protocols and defense strategies.",
+  "description": "The Short Choke from Gift Wrap waits until their one free hand is busy. Slip your forearm under the chin and press your shoulder into the back of the head.",
   "summary": "The Short Choke from Gift Wrap is a high-percentage blood choke that exploits the Gift Wrap arm trap, threading the choking forearm beneath the chin to compress both carotid arteries while the defender has only one free hand left to resist.",
   "tags": [
     "bjj",
@@ -148,7 +148,7 @@
   ],
   "attacker": {
     "name": "Short Choke from Gift Wrap Attacker",
-    "description": "Learn to finish the Short Choke from Gift Wrap. Step-by-step forearm threading, shoulder pressure mechanics, and grip adjustments for high-percentage choke finishes.",
+    "description": "The Short Choke from Gift Wrap leaves one hand to fight you. When it pushes elsewhere, slide your wrist under the chin and drop your shoulder behind the head.",
     "overview": "Attacking with the Short Choke from Gift Wrap leverages the position's fundamental asymmetry: one of the defender's arms is trapped across their body, leaving only a single hand to protect the neck. This dramatically reduces the defensive resources available compared to standard back control choke attacks where the defender has both hands for grip fighting. The attacker's task is to thread the choking forearm beneath the chin against one-handed resistance, then apply bilateral carotid compression using shoulder-driven pressure. The key insight is that the Gift Wrap arm trap does most of the work by removing defensive options, so the choke entry becomes a matter of patient positioning rather than explosive force. Timing the forearm insertion when the defender uses their free hand for escape attempts rather than neck protection creates the highest-percentage finishing windows.",
     "key_principles": [
       "The Gift Wrap arm trap removes half the defender's grip fighting ability, making forearm insertion far easier than from standard back control",
@@ -564,8 +564,8 @@
         "answer_line": "Forearm under chin, shoulder in",
         "distractors": {
           "plausible": [
-            "As the arm first crosses your face",
-            "Whenever your breathing gets short"
+            "When your vision starts to narrow",
+            "After one more escape attempt"
           ],
           "trap": [
             "Ride it out until the grip slips"

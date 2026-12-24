@@ -129,7 +129,7 @@ description: "Counter the Frame and Posture escape from Anaconda Control. Mainta
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

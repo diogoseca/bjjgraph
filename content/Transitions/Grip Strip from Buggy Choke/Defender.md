@@ -129,7 +129,7 @@ description: "Grip Strip from Buggy Choke (defender): Use safe shoulder and hip 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

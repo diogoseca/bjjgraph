@@ -4,7 +4,7 @@
 
 ---
 title: "Smash from Knee Shield | BJJ Technique | BJJ Graph"
-description: "Master the Smash from Knee Shield pass in BJJ. Complete guide to collapsing knee shield frames using angled pressure, grip control, and weight distribution techniques."
+description: "A Smash from Knee Shield grips their shield ankle, angles your body and drives your shoulder down, pushing the shin across until you sit in Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Smash from Knee Shield pass in BJJ. Complete guide to c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash from Knee Shield",
-  "description": "Master the Smash from Knee Shield pass in BJJ. Complete guide to collapsing knee shield frames using angled pressure, grip control, and weight distribution techniques.",
+  "description": "A Smash from Knee Shield grips their shield ankle, angles your body and drives your shoulder down, pushing the shin across until you sit in Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Smash from Knee Shield pass in BJJ. Complete guide to c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash from Knee Shield", "item": "https://bjjgraph.org/Transitions/Smash-from-Knee-Shield" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Smash from Knee Shield pass in BJJ. Complete guide to c
   "@type": "DefinedTerm",
   "name": "Smash from Knee Shield",
   "description": "The Smash from Knee Shield is a pressure-based half guard pass where the top player uses a 45-degree angle, crossface, and ankle control to collapse the bottom player's shin frame and advance to standard half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

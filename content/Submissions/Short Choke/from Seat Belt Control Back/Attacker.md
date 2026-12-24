@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Seat Belt Control Back Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Short Choke from Seat Belt Control Back. Step-by-step gi lapel choke execution, grip mechanics, and competition finishing strategies."
+description: "The Short Choke from Seat Belt Control Back frees your over arm for the far collar. Draw the lapel across the throat, take it with the under arm and expand."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Short Choke from Seat Belt Control Back. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Seat Belt Control Back Attacker",
-  "description": "Learn to attack with the Short Choke from Seat Belt Control Back. Step-by-step gi lapel choke execution, grip mechanics, and competition finishing strategies.",
+  "description": "The Short Choke from Seat Belt Control Back frees your over arm for the far collar. Draw the lapel across the throat, take it with the under arm and expand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Short Choke from Seat Belt Control Back. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Seat Belt Control Back",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Seat-Belt-Control-Back"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Seat-Belt-Control-Back/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Seat-Belt-Control-Back/Attacker"
     }
   ]
 }

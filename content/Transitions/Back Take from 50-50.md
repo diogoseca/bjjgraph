@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from 50-50 | BJJ Technique | BJJ Graph"
-description: "Master the Back Take from 50-50 Guard in BJJ. Learn step-by-step execution for transitioning from leg entanglement to back control with expert techniques."
+description: "The Back Take from 50-50 starts as they defend your leg attacks. Secure the upper body and near hip, let go of the legs, circle behind and add your hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Take from 50-50 Guard in BJJ. Learn step-by-step e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from 50-50",
-  "description": "Master the Back Take from 50-50 Guard in BJJ. Learn step-by-step execution for transitioning from leg entanglement to back control with expert techniques.",
+  "description": "The Back Take from 50-50 starts as they defend your leg attacks. Secure the upper body and near hip, let go of the legs, circle behind and add your hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Back Take from 50-50 Guard in BJJ. Learn step-by-step e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from 50-50", "item": "https://bjjgraph.org/Transitions/Back-Take-from-50-50" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Back Take from 50-50 Guard in BJJ. Learn step-by-step e
   "@type": "DefinedTerm",
   "name": "Back Take from 50-50",
   "description": "The Back Take from 50-50 is a transition that abandons the symmetrical leg entanglement to circle behind the opponent and secure Back Control, converting a neutral leg-lock stalemate into the highest-scoring dominant position when heel attacks are defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

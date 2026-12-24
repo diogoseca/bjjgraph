@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Escape to Von Flue | BJJ Technique | BJJ Graph"
-description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete guide to countering bottom guillotine attempts with shoulder pressure from side control."
+description: "The Guillotine Escape to Von Flue turns their own grip on them: pass their guard while they hold on, then drive your shoulder into the side of their neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Escape to Von Flue",
-  "description": "Master the Guillotine Escape to Von Flue choke in BJJ. Complete guide to countering bottom guillotine attempts with shoulder pressure from side control.",
+  "description": "The Guillotine Escape to Von Flue turns their own grip on them: pass their guard while they hold on, then drive your shoulder into the side of their neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Escape to Von Flue", "item": "https://bjjgraph.org/Transitions/Guillotine-Escape-to-Von-Flue" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete gu
   "@type": "DefinedTerm",
   "name": "Guillotine Escape to Von Flue",
   "description": "The Guillotine Escape to Von Flue is a counter to a bottom-guard guillotine in which the trapped top player passes toward the choking-arm side and drives shoulder pressure into the exposed carotid, weaponizing the opponent's own grip into a Von Flue choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -149,7 +149,7 @@ description: "Sweep from Zombie Guard (attacker): Maintain posture control while
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

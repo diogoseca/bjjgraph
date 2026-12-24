@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold to Straight Ankle Lock | BJJ Technique | BJJ Graph"
-description: "Master the Toe Hold to Straight Ankle Lock transition in BJJ. Complete guide to grip switching, timing windows, and leg lock chain attacks for all levels."
+description: "When their boot defends the rotation, Toe Hold to Straight Ankle Lock moves your forearm to the Achilles while your legs keep hold of the trapped leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toe Hold to Straight Ankle Lock transition in BJJ. Comp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold to Straight Ankle Lock",
-  "description": "Master the Toe Hold to Straight Ankle Lock transition in BJJ. Complete guide to grip switching, timing windows, and leg lock chain attacks for all levels.",
+  "description": "When their boot defends the rotation, Toe Hold to Straight Ankle Lock moves your forearm to the Achilles while your legs keep hold of the trapped leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Toe Hold to Straight Ankle Lock transition in BJJ. Comp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toe Hold to Straight Ankle Lock", "item": "https://bjjgraph.org/Transitions/Toe-Hold-to-Straight-Ankle-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Toe Hold to Straight Ankle Lock transition in BJJ. Comp
   "@type": "DefinedTerm",
   "name": "Toe Hold to Straight Ankle Lock",
   "description": "The Toe Hold to Straight Ankle Lock is a leg-lock chain attack in which the attacker abandons rotational ankle pressure and re-grips across the Achilles, switching to extension-based compression once the defender's boot defense neutralizes the toe hold.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

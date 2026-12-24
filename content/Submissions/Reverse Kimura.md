@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Kimura | BJJ Submission Family | BJJ Graph"
-description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Reverse Kimura takes its figure-four grip in front of the arm, not behind it. It fits scrambles where the usual Kimura grip is out of reach."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Reverse Kimura",
-  "description": "Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Reverse Kimura takes its figure-four grip in front of the arm, not behind it. It fits scrambles where the usual Kimura grip is out of reach.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse Kimura", "item": "https://bjjgraph.org/Submissions/Reverse-Kimura" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols
   "@type": "DefinedTerm",
   "name": "Reverse Kimura",
   "description": "The Reverse Kimura is a shoulder lock that applies the Kimura's rotational shoulder pressure through a reversed figure-four grip taken in front of the opponent's arm, enabling high-percentage finishes from standing, front headlock, turtle, and crucifix scrambles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

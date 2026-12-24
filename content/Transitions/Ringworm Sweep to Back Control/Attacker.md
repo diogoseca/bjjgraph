@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Sweep to Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Ringworm Sweep to Back Control in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Ringworm Sweep to Back Control is yours once the lapel is tight. Take the collar, hip away, bridge toward the wrapped leg and thread your near hook."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Ringworm Sweep to Back Control in BJJ. Attacking pe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Sweep to Back Control Attacker",
-  "description": "How to execute Ringworm Sweep to Back Control in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Ringworm Sweep to Back Control is yours once the lapel is tight. Take the collar, hip away, bridge toward the wrapped leg and thread your near hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Ringworm Sweep to Back Control in BJJ. Attacking pe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

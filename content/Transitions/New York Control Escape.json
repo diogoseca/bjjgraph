@@ -1,7 +1,7 @@
 {
   "name": "New York Control Escape",
   "summary": "The New York Control Escape is the top player's disciplined extraction from 10th Planet rubber guard New York Control: free the trapped overhook first, then clear the shoulder leg wrap to recover open guard top while defending triangle, omoplata, and gogoplata threats.",
-  "description": "Master New York Control Escape in BJJ. Systematic overhook extraction, posture recovery, and passing strategies against rubber guard control positions.",
+  "description": "New York Control Escape frees your trapped arm before touching their leg. With the arm out, you push the leg off your shoulder and recover posture.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "New York Control Escape Attacker",
-    "description": "Complete guide to executing the New York Control Escape from top position. Step-by-step overhook extraction, posture recovery, and guard passing mechanics against rubber guard.",
+    "description": "The New York Control Escape starts with a wide, low base. Move your hips toward the trapped arm, rotate that shoulder forward and draw your elbow out.",
     "overview": "Executing the New York Control Escape requires the top player to override natural instincts that worsen the position and instead follow a disciplined sequential protocol. The attacker must resist the urge to drive forward or posture up vertically, as both movements feed into the bottom player's submission chains. Instead, the escape relies on patient overhook extraction through shoulder rotation and angle creation, followed by systematic leg control removal once the arm is freed. The entire sequence demands awareness of submission threats at every stage while maintaining enough base to prevent sweeps during transitional moments. Success produces open guard top position where the top player immediately gains access to standard passing sequences.",
     "key_principles": [
       "Extract the overhook before attempting to remove leg control - reversed priority creates submission exposure",
@@ -182,7 +182,7 @@
       {
         "counter": "Bottom player uses hip bump or overhook leverage to sweep during lateral angle creation",
         "effectiveness": "Medium",
-        "your_response": "Post your free hand wide to the mat on the opposite side of the sweep direction while driving your hip weight downward. If the sweep begins to succeed, immediately abandon the escape attempt and focus on base recovery. Consider a controlled transition to half guard rather than being fully swept to mount.",
+        "your_response": "Post your free hand wide to the mat on the side you are being swept toward while driving your hip weight downward. If the sweep begins to succeed, immediately abandon the escape attempt and focus on base recovery. Consider a controlled transition to half guard rather than being fully swept to mount.",
         "targets_outcome": "Half Guard/Bottom"
       },
       {
@@ -324,8 +324,8 @@
       },
       {
         "question": "How do you prevent being swept during the lateral weight shift phase of the escape?",
-        "answer": "Maintain a wide base with knees spread beyond shoulder width and hips heavy on the mat throughout the lateral shift. Your free hand should be prepared to post on the mat opposite to the shift direction if you feel sweep pressure. Move your weight laterally in small increments rather than committing large positional changes that compromise balance. If sweep momentum develops despite your base, immediately abandon the escape attempt and prioritize base recovery before the sweep completes, potentially accepting half guard rather than a full sweep to mount.",
-        "answer_line": "Wide base, post hand opposite",
+        "answer": "Maintain a wide base with knees spread beyond shoulder width and hips heavy on the mat throughout the lateral shift. Your free hand should be prepared to post on the mat on the side you are being swept toward if you feel sweep pressure. Move your weight laterally in small increments rather than committing large positional changes that compromise balance. If sweep momentum develops despite your base, immediately abandon the escape attempt and prioritize base recovery before the sweep completes, potentially accepting half guard rather than a full sweep to mount.",
+        "answer_line": "Wide base, post on the sweep side",
         "distractors": {
           "plausible": [
             "Commit to one big weight shift",
@@ -384,7 +384,7 @@
   },
   "defender": {
     "name": "New York Control Escape Defender",
-    "description": "Master defending against the New York Control Escape. Maintain rubber guard position through overhook re-engagement, submission threats, and sweep counters from bottom.",
+    "description": "Against the New York Control Escape, you keep their arm in your overhook from below. Deepen it as they pull, or shoot a leg around their neck instead.",
     "overview": "Defending against the New York Control Escape requires the bottom player to recognize escape patterns early and respond with targeted counter-techniques that either restore full control or transition to advantageous positions. The defender's primary objective is to prevent overhook extraction, as the overhook constitutes the structural foundation of New York Control's submission system. When extraction cannot be prevented, the defender must immediately transition to alternative attacks or sweep attempts that punish the escape attempt rather than allowing free position advancement. Understanding the escape's sequential nature allows the defender to identify which phase the top player is in and apply the appropriate counter at each stage, transforming defensive retention into offensive opportunity.",
     "key_principles": [
       "Monitor overhook depth constantly and immediately re-engage when extraction begins before the arm clears your armpit",

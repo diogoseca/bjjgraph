@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Inside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from inside ashi-garami. Learn hip positioning, foot control mechanics, and progressive finishing techniques for this powerful leg lock."
+description: "The Kneebar from Inside Ashi-Garami comes when they straighten the leg to get away. Hold the foot, pivot until your hips cover the knee line and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from inside ashi-garami. Learn hip positioning,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Inside Ashi-Garami",
-  "description": "Master the kneebar from inside ashi-garami. Learn hip positioning, foot control mechanics, and progressive finishing techniques for this powerful leg lock.",
+  "description": "The Kneebar from Inside Ashi-Garami comes when they straighten the leg to get away. Hold the foot, pivot until your hips cover the knee line and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from inside ashi-garami. Learn hip positioning,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the kneebar from inside ashi-garami. Learn hip positioning,
   "@type": "DefinedTerm",
   "name": "Kneebar from Inside Ashi-Garami",
   "description": "The kneebar from inside ashi-garami is a leg lock that hyperextends the opponent's knee by trapping their foot against your chest and driving your hips over their knee line while your inside leg pins their hip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -96,7 +96,7 @@ Inside ashi-garami offers one of the most reliable pathways to the kneebar becau
 
 Unlike kneebars attempted from other entanglements, the inside ashi-garami entry allows the attacker to maintain continuous leg control throughout the entire transition. The attacker pivots their hips over the opponent's knee while keeping the foot trapped against their torso, creating a fulcrum point at the knee joint. This configuration generates tremendous hyperextension pressure through hip extension rather than arm strength, making the finish both powerful and energy-efficient. The inside leg position across the opponent's hip serves double duty: controlling distance during the ashi position and then becoming the primary wedge that prevents the opponent from retracting their knee during kneebar application.
 
-Competition data shows the kneebar from inside ashi-garami succeeds at approximately 60% when properly secured, with the primary defensive response being foot extraction before full hip engagement. Training this technique requires strict adherence to progressive pressure application and immediate release upon tap, as the hyperextension mechanism can damage the posterior cruciate ligament and surrounding knee structures with minimal warning to the defender.
+The primary defensive response is foot extraction before full hip engagement. Training this technique requires strict adherence to progressive pressure application and immediate release upon tap, as the hyperextension mechanism can damage the posterior cruciate ligament and surrounding knee structures with minimal warning to the defender.
 
 **Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] · **From**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 

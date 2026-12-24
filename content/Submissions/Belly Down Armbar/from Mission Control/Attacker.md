@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Mission Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking with the belly down armbar from Mission Control. Complete guide to rubber guard arm isolation, transition mechanics, and finishing details."
+description: "Rubber guard gives you broken posture and a trapped shoulder. The Belly Down Armbar from Mission Control adds wrist control and a full turn to prone."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master attacking with the belly down armbar from Mission Control. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Mission Control Attacker",
-  "description": "Master attacking with the belly down armbar from Mission Control. Complete guide to rubber guard arm isolation, transition mechanics, and finishing details.",
+  "description": "Rubber guard gives you broken posture and a trapped shoulder. The Belly Down Armbar from Mission Control adds wrist control and a full turn to prone.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Master attacking with the belly down armbar from Mission Control. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Mission Control",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mission-Control"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mission-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mission-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mission-Control/Attacker"
     }
   ]
 }

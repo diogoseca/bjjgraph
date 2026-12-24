@@ -68,7 +68,7 @@ async function sorts(page: Page, h: { before: { t: string; n: number; x: number;
   expect(clock.at, "the sort began a hold").not.toBeNull();
   expect(clock.at, "the hold began with the sort").toBeGreaterThan(t0);
   expect(clock.at, "the hold began with the sort").toBeLessThanOrEqual(clock.now);
-  // the cards travel to their places for a quarter second (v1.424.9, `_slideCards`): where they lie is read once they lie there
+  // the cards travel to their places for a quarter second (v1.425.2, `_slideCards`): where they lie is read once they lie there
   await page.waitForFunction(() => (window as W).__neural._optionCards.every((c: W) => ["none", "0px"].includes(getComputedStyle(c.card).translate)), null, { timeout: 10_000 });
   const now = await inView(page);
   const moved = h.before.flatMap((b) => { const c = now.find((c) => Math.abs(c.x - b.x) < 2 && Math.abs(c.y - b.y) < 2); return c && c.t !== b.t ? [{ x: b.x, y: b.y, n: b.n, was: b.t, is: c.t }] : []; });

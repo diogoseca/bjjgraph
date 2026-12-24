@@ -4,7 +4,7 @@
 
 ---
 title: "Strip Lapel from Piranha Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Strip Lapel from Piranha as the top player. Systematic grip-fighting approach to neutralize Piranha Guard and restore passing position."
+description: "Strip Lapel from Piranha is grip fighting from the top. Clear neck wraps first, then back controls, and keep a wide base so their sweeps find nothing."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Strip Lapel from Piranha as the top player. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Strip Lapel from Piranha Attacker",
-  "description": "Learn to execute the Strip Lapel from Piranha as the top player. Systematic grip-fighting approach to neutralize Piranha Guard and restore passing position.",
+  "description": "Strip Lapel from Piranha is grip fighting from the top. Clear neck wraps first, then back controls, and keep a wide base so their sweeps find nothing.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Strip Lapel from Piranha as the top player. S
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

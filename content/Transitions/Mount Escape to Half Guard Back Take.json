@@ -1,7 +1,7 @@
 {
   "name": "Mount Escape to Half Guard Back Take",
   "summary": "Mount Escape to Half Guard Back Take is a chained counter from mount bottom where you recover half guard with an underhook, then exploit the opponent's leg-extraction attempt to climb onto their back and lock in seat-belt control.",
-  "description": "Master Mount Escape to Half Guard Back Take in BJJ. Multi-step escape combining bridge, half guard recovery, and back take during opponent's leg extraction.",
+  "description": "Mount Escape to Half Guard Back Take recovers Half Guard with an underhook from under Mount. As they pull their leg out, you come up and take the back.",
   "tags": [
     "bjj",
     "transition",
@@ -86,7 +86,7 @@
   ],
   "attacker": {
     "name": "Mount Escape to Half Guard Back Take Attacker",
-    "description": "How to execute Mount Escape to Half Guard Back Take in BJJ. Complete chain technique from mount bottom through half guard to back control.",
+    "description": "Mount Escape to Half Guard Back Take starts by trapping their foot and bridging. Underhook early, let them pull their leg out, then circle to the back.",
     "overview": "This chain technique transforms the worst position in BJJ (mount bottom) into the best position (back control) through a calculated multi-step sequence. The key insight is that the escape to half guard is not the end goal—it is the setup for the back take. By planning the entire sequence before initiating the escape, you position your body optimally for each subsequent step rather than reacting to each phase independently.\n\nThe technique requires reading the opponent's response at the half guard checkpoint. If they settle into half guard top and begin passing, you default to standard half guard defense. If they aggressively try to extract their leg (the more common response), you capitalize on their movement to take the back. This read-and-react element makes the technique highly adaptable.",
     "key_principles": [
       "Plan the entire chain before initiating—the bridge is setup for half guard which is setup for back take",
@@ -367,7 +367,7 @@
   },
   "defender": {
     "name": "Mount Escape to Half Guard Back Take Defender",
-    "description": "How to defend against the Mount Escape to Half Guard Back Take chain in BJJ. Prevent the back take after recovering mount or settling into half guard top.",
+    "description": "Mount Escape to Half Guard Back Take is aimed at your back. Once your Mount is lost, crossface them and deny the underhook before they can come up on it.",
     "overview": "Defending against this chain technique requires understanding that the half guard recovery is not the opponent's end goal—the back take is. When you find yourself in half guard after your mount is escaped, you must recognize whether the opponent has established the underhook and is preparing the back take chain. The defense centers on denying the underhook, applying heavy crossface pressure, and either settling into a strong half guard top position or extracting your leg safely without exposing your back.\n\nThe critical defensive decision point is the leg extraction. If you feel the opponent has a deep underhook and is inviting you to extract your leg, you must either deny the extraction entirely (consolidate half guard top with crossface) or extract while simultaneously shutting down the come-up with heavy shoulder pressure and hip positioning.",
     "key_principles": [
       "Deny the underhook immediately after the mount escape—crossface is your first priority",

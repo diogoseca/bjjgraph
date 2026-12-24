@@ -1,7 +1,7 @@
 {
   "name": "Calf Slicer from 50-50 Guard",
   "summary": "The calf slicer from 50-50 Guard is a compression submission that wedges your shin behind the opponent's bent knee and drives your hips forward, crushing their calf against their own femur when they tuck the heel to defend leg locks.",
-  "description": "Master the calf slicer from 50-50 Guard. Complete guide covering setup, finishing mechanics, defense, and safety for this advanced compression submission.",
+  "description": "In 50-50 Guard, an opponent who hides the heel leaves the knee bent. The Calf Slicer puts your shin behind that knee, locks your legs and drives the hips.",
   "tags": [
     "bjj",
     "submission",
@@ -148,7 +148,7 @@
   ],
   "attacker": {
     "name": "Calf Slicer from 50-50 Guard Attacker",
-    "description": "Learn to attack the calf slicer from 50-50 Guard with step-by-step execution, setup requirements, counters, and finishing mechanics for this compression lock.",
+    "description": "In 50-50 Guard, a Calf Slicer waits when they bend the knee against Heel Hooks. Your shin is already across the calf; pull the foot and extend your hips.",
     "overview": "Attacking the calf slicer from 50-50 Guard requires converting the existing leg entanglement into a compression lock. Your primary advantage is that the 50-50 configuration already places your shin across the opponent's calf, eliminating the most difficult setup step found in other entries. The key technical challenge is consolidating your leg position into a tight figure-four, securing the opponent's foot to prevent extraction, and generating hip-driven compression without losing inside position or exposing your own legs to counter-attacks. Success depends on recognizing when the opponent's heel-hiding defense creates the bent-knee angle that makes this submission available, then transitioning smoothly from heel hook pursuit to calf slicer attack before the opponent can adjust their defensive posture.",
     "key_principles": [
       "Exploit the pre-existing leg entanglement rather than fighting to create a new configuration from scratch",
@@ -596,9 +596,9 @@
       },
       {
         "question": "At what point should you abandon escape attempts and tap to the calf slicer?",
-        "answer": "Tap when the figure-four lock is fully consolidated around your bent knee, the attacker has secure foot control, hip extension is generating increasing compression against your calf, and your escape attempts over the last three to five seconds have not created measurable progress toward disassembling the lock or extracting your leg. The calf slicer can cause muscle tears and Achilles damage before pain fully registers, so the threshold for tapping should be lower than for joint locks where onset is more gradual.",
+        "answer": "Tap when the figure-four lock is fully consolidated around your bent knee, the attacker has secure foot control and you cannot loosen the lock or free your leg at once. Do not wait for the compression to build. The calf slicer can cause muscle tears and Achilles damage before pain fully registers, so tap early.",
         "safety_critical": true,
-        "answer_line": "No progress in 3 to 5 seconds",
+        "answer_line": "Lock closed and you can't loosen it",
         "distractors": {
           "plausible": [
             "Wait until sharp pain begins",

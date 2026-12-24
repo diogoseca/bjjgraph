@@ -137,7 +137,7 @@ description: "Defend and survive the body triangle squeeze submission in BJJ. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Kimura Counter via Roll",
   "summary": "The Kimura Counter via Roll is a defensive transition from Kimura Trap bottom where the bottom player redirects a failing Kimura grip into a rolling motion, recovering closed guard before the top player can extract their arm and pass.",
-  "description": "Master the Kimura Counter via Roll in BJJ. Defensive rolling technique from Kimura Trap bottom to re-establish closed guard when opponent escapes the grip.",
+  "description": "When your grip is failing, Kimura Counter via Roll turns it into a roll from the bottom, swinging your legs round their waist to close your guard.",
   "tags": [
     "bjj",
     "transition",
@@ -354,7 +354,7 @@
         }
       }
     ],
-    "safety_considerations": "The Kimura Counter via Roll involves rapid rotational movement that can stress the neck, shoulders, and spine. During the grip transition phase, the shoulder joint remains under residual Kimura pressure and sudden movement can cause injury if the grip is not released smoothly. Always practice at controlled speed before attempting in live sparring. Communicate with training partners before drilling to prevent unexpected rolls that could cause collision injuries. If you experience sharp pain in the shoulder or neck during execution, stop immediately and assess before continuing. Partners should avoid resisting with rigid, locked-out arms during the Kimura phase, as the rolling motion can amplify joint pressure unpredictably.",
+    "safety_considerations": "The Kimura Counter via Roll involves rapid rotational movement that can stress the neck, shoulders, and spine. During the grip transition phase, the shoulder joint remains under residual Kimura pressure and sudden movement can cause injury if the grip is not released smoothly. Always practice at controlled speed before attempting in live sparring. Communicate with training partners before drilling to prevent unexpected rolls that could cause collision injuries. If your partner taps or the lock tightens on their shoulder during the roll, let go at once; if your own shoulder or neck hurts, stop and do not continue. Partners should avoid resisting with rigid, locked-out arms during the Kimura phase, as the rolling motion can amplify joint pressure unpredictably.",
     "clips": []
   },
   "defender": {

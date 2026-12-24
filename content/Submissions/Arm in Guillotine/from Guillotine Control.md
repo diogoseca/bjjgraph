@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine from Guillotine Control | BJJ Submission | BJJ Graph"
-description: "Master the arm-in guillotine from guillotine control. Learn grip mechanics, finishing details, and defensive counters for this high-percentage choke variation."
+description: "From Guillotine Control, the Arm in Guillotine starts with their arm already inside. Slide your wrist deeper, clamp your elbow to your ribs and lift."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm-in guillotine from guillotine control. Learn grip m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine from Guillotine Control",
-  "description": "Master the arm-in guillotine from guillotine control. Learn grip mechanics, finishing details, and defensive counters for this high-percentage choke variation.",
+  "description": "From Guillotine Control, the Arm in Guillotine starts with their arm already inside. Slide your wrist deeper, clamp your elbow to your ribs and lift.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the arm-in guillotine from guillotine control. Learn grip m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Guillotine-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Guillotine-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the arm-in guillotine from guillotine control. Learn grip m
   "@type": "DefinedTerm",
   "name": "Arm in Guillotine from Guillotine Control",
   "description": "The arm-in guillotine from guillotine control finishes by trapping the opponent's arm inside an established front-headlock grip, so their own shoulder compresses the far carotid while your forearm blade attacks the near side for rapid bilateral occlusion.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -240,7 +240,7 @@ Strategically, this submission creates a particularly difficult defensive puzzle
 
 - Your opponent angles their body toward their choking arm side and begins driving their hips forward, signaling the final finishing sequence is beginning
 
-- You notice your vision darkening or hearing changing, indicating carotid compression has begun and immediate defensive action or tap is required
+- You notice your vision darkening or hearing changing: you are already past the safe defense window and must tap immediately
 
 
 > Tap early and often. [Injury risks ↓](#safety-considerations)

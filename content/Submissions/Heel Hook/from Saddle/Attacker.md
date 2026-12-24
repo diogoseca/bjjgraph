@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Saddle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete guide to executing the heel hook from saddle position. Step-by-step finishing mechanics, grip configurations, counter-responses, and systematic training progressions for this high-percentage leg lock."
+description: "Finishing the Heel Hook from Saddle means position first. Confirm every control point, then join a figure four and turn the heel toward the little toe."
 ---
 
 
@@ -77,7 +77,7 @@ description: "Complete guide to executing the heel hook from saddle position. St
       "name": "What does the saddle heel hook attack, and why is it more dangerous than other joint locks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The heel hook attacks the knee's ligamentous complex—primarily the ACL (anterior cruciate ligament) and MCL (medial collateral ligament)—through rotational force transmitted via the heel and shin as a lever. It is considered more dangerous than most joint locks because the knee's ligaments provide almost no pain warning before catastrophic failure. Unlike an armbar where the defender feels increasing elbow pain before structural damage, a heel hook can cause complete ligament rupture before the defender registers significant discomfort, making the tap window extremely small."
+        "text": "The heel hook attacks the knee's ligamentous complex—primarily the ACL (anterior cruciate ligament) and MCL (medial collateral ligament)—through rotational force transmitted via the heel and shin as a lever. It is considered more dangerous than most joint locks because the knee's ligaments provide almost no pain warning before catastrophic failure. A heel hook can cause complete ligament rupture before the defender registers significant discomfort, making the tap window extremely small."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Complete guide to executing the heel hook from saddle position. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Saddle Attacker",
-  "description": "Complete guide to executing the heel hook from saddle position. Step-by-step finishing mechanics, grip configurations, counter-responses, and systematic training progressions for this high-percentage leg lock.",
+  "description": "Finishing the Heel Hook from Saddle means position first. Confirm every control point, then join a figure four and turn the heel toward the little toe.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Complete guide to executing the heel hook from saddle position. St
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Saddle/Attacker"
     }
   ]
 }

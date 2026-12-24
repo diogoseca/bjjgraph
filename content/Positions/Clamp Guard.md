@@ -4,7 +4,7 @@
 
 ---
 title: "Clamp Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Clamp Guard in BJJ. Complete guide to trapping opponent's arm with shin-on-bicep control for armbars, triangles, omoplatas, and sweeps. Effective in no-gi."
+description: "Clamp Guard is an open guard that traps one arm between the legs with a shin on the bicep. It links armbars, triangles and omoplatas with sweep threats."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Clamp Guard in BJJ. Complete guide to trapping opponent's a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clamp Guard",
-  "description": "Master Clamp Guard in BJJ. Complete guide to trapping opponent\u0027s arm with shin-on-bicep control for armbars, triangles, omoplatas, and sweeps. Effective in no-gi.",
+  "description": "Clamp Guard is an open guard that traps one arm between the legs with a shin on the bicep. It links armbars, triangles and omoplatas with sweep threats.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Clamp Guard in BJJ. Complete guide to trapping opponent's a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Clamp Guard", "item": "https://bjjgraph.org/Positions/Clamp-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Clamp Guard in BJJ. Complete guide to trapping opponent's a
   "@type": "DefinedTerm",
   "name": "Clamp Guard",
   "description": "Clamp Guard is a no-gi-friendly open guard that pins one of the opponent's arms between the legs via shin-on-bicep pressure, isolating the limb to chain armbars, triangles, and omoplatas while threatening sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

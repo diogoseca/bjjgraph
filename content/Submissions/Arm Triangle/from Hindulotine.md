@@ -27,8 +27,8 @@ description: "Arm Triangle from Hindulotine requires a new head-and-arm enclosur
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Hindulotine", "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Hindulotine" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Hindulotine", "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Hindulotine" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Arm Triangle from Hindulotine requires a new head-and-arm enclosur
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Hindulotine",
   "description": "The Arm Triangle encloses the head and one arm so the attacker's upper arm and the defender's trapped shoulder compress opposite sides of the neck.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

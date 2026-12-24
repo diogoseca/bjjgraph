@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Cross Ashi-Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the toe hold from cross ashi-garami. Step-by-step grip setup, rotational finishing mechanics, and counter strategies for common defenses."
+description: "The Toe Hold from Cross Ashi-Garami has your top hand reach over the toes to your own wrist. Pull the foot snug to your body and rotate from the core."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Learn to attack with the toe hold from cross ashi-garami. Step-by-
       "name": "Why must the toe hold be applied slowly, and how do pain signals make it dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The toe hold generates structural damage to ankle ligaments before the defender experiences significant pain. Unlike chokes where the sensation of pressure provides clear warning, the ankle's ligaments can be stretched or torn while the defender still feels only moderate discomfort. This disconnect between damage and pain means training partners may not tap in time if pressure is applied quickly. Application must take 5-7 seconds minimum with frequent pauses, giving the partner time to assess their joint integrity and tap before injury occurs."
+        "text": "The toe hold generates structural damage to ankle ligaments before the defender experiences significant pain. The ankle's ligaments can be stretched or torn while the defender still feels only moderate discomfort. This disconnect between damage and pain means training partners may not tap in time if pressure is applied quickly. Application must take 5-7 seconds minimum with frequent pauses, giving the partner time to assess their joint integrity and tap before injury occurs."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "Learn to attack with the toe hold from cross ashi-garami. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Cross Ashi-Garami Attacker",
-  "description": "Learn to attack with the toe hold from cross ashi-garami. Step-by-step grip setup, rotational finishing mechanics, and counter strategies for common defenses.",
+  "description": "The Toe Hold from Cross Ashi-Garami has your top hand reach over the toes to your own wrist. Pull the foot snug to your body and rotate from the core.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to attack with the toe hold from cross ashi-garami. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Cross Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Cross-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Cross-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Cross-Ashi-Garami/Attacker"
     }
   ]
 }

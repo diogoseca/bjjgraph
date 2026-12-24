@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Armbar | BJJ Technique | BJJ Graph"
-description: "Master the back take from armbar control in BJJ. Learn to convert failed armbar attempts into dominant back control using systematic grip and hook transitions."
+description: "The Back Take from Armbar is for when they turn into you to save the arm. Free the leg over their face, hook as they rotate and wrap a seat belt grip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the back take from armbar control in BJJ. Learn to convert 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Armbar",
-  "description": "Master the back take from armbar control in BJJ. Learn to convert failed armbar attempts into dominant back control using systematic grip and hook transitions.",
+  "description": "The Back Take from Armbar is for when they turn into you to save the arm. Free the leg over their face, hook as they rotate and wrap a seat belt grip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the back take from armbar control in BJJ. Learn to convert 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from Armbar", "item": "https://bjjgraph.org/Transitions/Back-Take-from-Armbar" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the back take from armbar control in BJJ. Learn to convert 
   "@type": "DefinedTerm",
   "name": "Back Take from Armbar",
   "description": "Back Take from Armbar is a chain-attack transition where the attacker abandons a well-defended armbar and exploits the opponent's defensive rotation to thread hooks and secure dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 {
   "name": "Saddle Entry from Outside Ashi",
-  "description": "Master the Saddle Entry from Outside Ashi in BJJ. Advanced counter-entanglement technique converting defensive leg position into dominant saddle control.",
+  "description": "A Saddle Entry from Outside Ashi turns their leg lock around. You guard your heel, backstep over their body and thread your legs into the Saddle on top.",
   "summary": "The Saddle Entry from Outside Ashi is a counter-entanglement transition where a practitioner whose leg is trapped in an opponent's outside ashi-garami backsteps over their body to establish their own dominant saddle control.",
   "tags": [
     "bjj",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Saddle Entry from Outside Ashi Attacker",
-    "description": "Master the offensive counter-entanglement from Outside Ashi-Garami to Saddle. Step-by-step backstep mechanics, timing windows, and grip sequences for establishing dominant leg control.",
+    "description": "Saddle Entry from Outside Ashi starts with your leg caught. Grip their foot, post your free leg, backstep to break their triangle and turn sideways to them.",
     "overview": "As the attacker executing the Saddle Entry from Outside Ashi, you begin in a disadvantageous defensive position with your leg trapped in your opponent's outside ashi-garami. Your objective is to convert this defensive scenario into an offensive advantage by establishing your own saddle position on your opponent's leg through a precise counter-rotation. This requires protecting your heel throughout the transition, controlling your opponent's foot to prevent them from finishing a submission during the exchange, and executing a technically precise backstep or rotation that threads your legs into saddle configuration around their leg. The transition demands composure under submission threat, awareness of timing windows created by opponent's grip adjustments, and confident commitment to the rotation once initiated.",
     "key_principles": [
       "Use opponent's own leg connection as an anchor for your counter-rotation rather than fighting against it",

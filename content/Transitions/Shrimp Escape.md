@@ -4,7 +4,7 @@
 
 ---
 title: "Shrimp Escape | BJJ Technique | BJJ Graph"
-description: "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Control Bottom to Guard Recovery. Success: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Shrimp Escape gets you out from under Side Control. Frame first, bridge a little, turn onto your hip and slide away until a knee fits in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shrimp Escape",
-  "description": "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Control Bottom to Guard Recovery. Success: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Shrimp Escape gets you out from under Side Control. Frame first, bridge a little, turn onto your hip and slide away until a knee fits in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Contr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shrimp Escape", "item": "https://bjjgraph.org/Transitions/Shrimp-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Contr
   "@type": "DefinedTerm",
   "name": "Shrimp Escape",
   "description": "The Shrimp Escape is a foundational side control escape where the bottom player establishes frames, bridges to unweight the hips, then drives the hips away at an angle to create space and recover guard from underneath a pinning opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

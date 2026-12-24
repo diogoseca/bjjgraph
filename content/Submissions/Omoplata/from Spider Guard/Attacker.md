@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Spider Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master attacking the Omoplata from Spider Guard. Step-by-step entry mechanics, finishing details, grip management, and chain attacks for shoulder lock success."
+description: "The Omoplata from Spider Guard takes one foot off their bicep so that leg can cross the shoulder. Sit up, flatten them and lean forward, sleeve still held."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master attacking the Omoplata from Spider Guard. Step-by-step entr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Spider Guard Attacker",
-  "description": "Master attacking the Omoplata from Spider Guard. Step-by-step entry mechanics, finishing details, grip management, and chain attacks for shoulder lock success.",
+  "description": "The Omoplata from Spider Guard takes one foot off their bicep so that leg can cross the shoulder. Sit up, flatten them and lean forward, sleeve still held.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Master attacking the Omoplata from Spider Guard. Step-by-step entr
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Spider Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Spider-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Spider-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Spider-Guard/Attacker"
     }
   ]
 }

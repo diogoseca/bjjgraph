@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Gift Wrap Transition in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Gift Wrap Transition begins in High Mount. Control an isolated wrist, thread under that armpit, switch the grip and drag the arm across their chest."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Gift Wrap Transition in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Transition Attacker",
-  "description": "How to execute Gift Wrap Transition in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Gift Wrap Transition begins in High Mount. Control an isolated wrist, thread under that armpit, switch the grip and drag the arm across their chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Gift Wrap Transition in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

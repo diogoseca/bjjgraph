@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge and Turn to Turtle | BJJ Technique | BJJ Graph"
-description: "Master the Bridge and Turn to Turtle escape from North-South. Step-by-step execution with timing cues and defensive counters for both perspectives."
+description: "Bridge and Turn to Turtle answers North-South. Bridge as their weight shifts, turn toward them onto hands and knees, and keep moving from the turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bridge and Turn to Turtle escape from North-South. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge and Turn to Turtle",
-  "description": "Master the Bridge and Turn to Turtle escape from North-South. Step-by-step execution with timing cues and defensive counters for both perspectives.",
+  "description": "Bridge and Turn to Turtle answers North-South. Bridge as their weight shifts, turn toward them onto hands and knees, and keep moving from the turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Bridge and Turn to Turtle escape from North-South. Step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge and Turn to Turtle", "item": "https://bjjgraph.org/Transitions/Bridge-and-Turn-to-Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Bridge and Turn to Turtle escape from North-South. Step
   "@type": "DefinedTerm",
   "name": "Bridge and Turn to Turtle",
   "description": "Bridge and Turn to Turtle is a North-South bottom escape in which the pinned player times an angled bridge to a weight shift, then rotates toward the opponent to surface on hands and knees in turtle rather than stay crushed under the pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

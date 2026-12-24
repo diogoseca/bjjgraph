@@ -129,19 +129,19 @@ description: "Defend against the kneebar from Honey Hole in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Honey-Hole/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Honey-Hole/Defender"
     }
   ]
 }

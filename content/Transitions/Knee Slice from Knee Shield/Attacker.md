@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Knee Shield Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for the knee slice pass against knee shield half guard. Learn crossface control, shield collapse mechanics, and the diagonal knee drive to finish the pass to side control."
+description: "Knee Slice from Knee Shield is patient work: crossface first, ankle second, knee last. Once through, pull the trapped leg out and settle in Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the knee slice pass against knee shie
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Knee Shield Attacker",
-  "description": "Complete attacking guide for the knee slice pass against knee shield half guard. Learn crossface control, shield collapse mechanics, and the diagonal knee drive to finish the pass to side control.",
+  "description": "Knee Slice from Knee Shield is patient work: crossface first, ankle second, knee last. Once through, pull the trapped leg out and settle in Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacking guide for the knee slice pass against knee shie
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Baratoplata Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Baratoplata Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "From the Meathook, the Baratoplata Setup builds a figure four around their trapped arm, then turns your hips and pulls to rotate the shoulder inward."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Baratoplata Setup in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Baratoplata Setup Attacker",
-  "description": "How to execute Baratoplata Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "From the Meathook, the Baratoplata Setup builds a figure four around their trapped arm, then turns your hips and pulls to rotate the shoulder inward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Baratoplata Setup in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

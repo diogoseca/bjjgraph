@@ -1,6 +1,6 @@
 {
   "name": "Whip-up Sweep",
-  "description": "Learn Whip-up Sweep from Lockdown in BJJ. Momentum-based reversal using leg entanglement to reach top. Success: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Whip-up Sweep starts in Lockdown with an underhook. Stretch the legs and drive the upper body up in the same moment to reach Dogfight Position.",
   "tags": [
     "bjj",
     "sweep",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Whip-up Sweep Attacker",
-    "description": "How to execute Whip-up Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Whip-up Sweep uses their forward pressure. From Lockdown, extend your legs, climb from elbow to hand to knees and drive on if their base gives way.",
     "overview": "The Whip-up Sweep is the primary offensive sweep from the 10th Planet lockdown system, using the figure-four leg entanglement to generate explosive upward momentum that brings the bottom player from flat on their back to a neutral or dominant position. The sweep works by coordinating a lockdown extension that off-balances the top player with a simultaneous upper-body drive that exploits forward weight commitment. When the opponent drives pressure forward to flatten the lockdown player or establish crossface control, their weight shifts over their base, creating the mechanical window for the whip-up.\n\nThe technique derives its name from the explosive whipping motion where the bottom player comes up to their elbow, then their hand, then fully upright while maintaining the lockdown entanglement throughout. This progressive elevation creates a lever system where the lockdown pulls the opponent's trapped leg backward while the underhook drives their upper body forward, collapsing their base structure. The sweep typically lands in the dogfight position, a neutral scramble state where both players are on their knees fighting for underhook dominance.\n\nStrategically, the whip-up sweep creates a binary dilemma when paired with the Old School sweep. If the opponent sits back with their weight to defend the whip-up, they expose themselves to the Old School. If they drive forward to prevent the Old School, the whip-up becomes available. This forced choice is the foundation of lockdown offense and the reason the system has proven effective at the highest levels of no-gi competition. Advanced practitioners chain the whip-up with immediate back takes, truck entries, and submission threats during the dogfight scramble that follows a successful sweep.",
     "key_principles": [
       "Coordinate lockdown extension with upper-body drive so the off-balancing force and the upward motion happen simultaneously rather than sequentially",
@@ -411,7 +411,7 @@
   },
   "defender": {
     "name": "Whip-up Sweep Defender",
-    "description": "How to defend against Whip-up Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Caught in Lockdown against the Whip-up Sweep, keep your weight back over your base. Crossface them flat, or strip the underhook before they can rise.",
     "overview": "Defending the Whip-up Sweep requires understanding the lockdown system's core mechanic: the coordination of leg extension and upper-body drive that generates the sweeping force. As the top player trapped in lockdown, your primary defensive strategy centers on controlling weight distribution to deny the opponent the forward pressure they need while simultaneously working to neutralize their underhook and extract your trapped leg. The whip-up is most dangerous when you commit weight forward carelessly, so disciplined posture and base management are your first line of defense.\n\nThe critical defensive window occurs during the opponent's transition from flat to elevated. Once they reach their elbow with the underhook secured and lockdown extended, the sweep becomes increasingly difficult to stop. Early recognition and intervention are essential. Your defensive toolkit includes crossface control to flatten the bottom player, weight distribution management to deny forward loading, whizzer control to counter the underhook, and systematic leg extraction to eliminate the lockdown entirely. The defender who understands the timing of the whip-up can shut it down before the explosive phase begins, forcing the bottom player into lower-percentage alternatives.",
     "key_principles": [
       "Maintain disciplined weight distribution with center of gravity over your base, never committing excessive forward pressure that loads the whip-up",

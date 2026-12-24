@@ -4,7 +4,7 @@
 
 ---
 title: "Harness Escape to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Harness Escape to Half Guard in BJJ. Complete guide to escaping back control through systematic grip fighting, hip movement, and half guard recovery."
+description: "The Harness Escape to Half Guard holds the choking arm, clears the bottom hook and hip escapes toward the underhook side to catch their leg as you turn."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Harness Escape to Half Guard in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness Escape to Half Guard",
-  "description": "Master the Harness Escape to Half Guard in BJJ. Complete guide to escaping back control through systematic grip fighting, hip movement, and half guard recovery.",
+  "description": "The Harness Escape to Half Guard holds the choking arm, clears the bottom hook and hip escapes toward the underhook side to catch their leg as you turn.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Harness Escape to Half Guard in BJJ. Complete guide to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Harness Escape to Half Guard", "item": "https://bjjgraph.org/Transitions/Harness-Escape-to-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Harness Escape to Half Guard in BJJ. Complete guide to 
   "@type": "DefinedTerm",
   "name": "Harness Escape to Half Guard",
   "description": "The Harness Escape to Half Guard is a back-control escape where the bottom player neutralizes the seatbelt grip with two-on-one control, hip escapes diagonally toward the underhook side, and threads the legs to recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

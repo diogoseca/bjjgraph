@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Recovery | BJJ Technique | BJJ Graph"
-description: "Master Single Leg X Recovery from Ushiro Ashi-Garami. Complete guide to leg extraction, Single Leg X-Guard establishment, and offensive transitions."
+description: "The Single Leg X Recovery turns a bad entanglement into an attacking base: your hips open an angle, the caught leg threads out and your hooks go back in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Single Leg X Recovery from Ushiro Ashi-Garami. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Recovery",
-  "description": "Master Single Leg X Recovery from Ushiro Ashi-Garami. Complete guide to leg extraction, Single Leg X-Guard establishment, and offensive transitions.",
+  "description": "The Single Leg X Recovery turns a bad entanglement into an attacking base: your hips open an angle, the caught leg threads out and your hooks go back in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Single Leg X Recovery from Ushiro Ashi-Garami. Complete gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg X Recovery", "item": "https://bjjgraph.org/Transitions/Single-Leg-X-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Single Leg X Recovery from Ushiro Ashi-Garami. Complete gui
   "@type": "DefinedTerm",
   "name": "Single Leg X Recovery",
   "description": "Single Leg X Recovery is a defensive-to-offensive transition from Ushiro Ashi-Garami in which the bottom player threads their trapped leg free and establishes Single Leg X-Guard, converting a compromised leg entanglement into an attacking platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

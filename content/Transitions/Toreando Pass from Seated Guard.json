@@ -1,6 +1,6 @@
 {
   "name": "Toreando Pass from Seated Guard",
-  "description": "Master the Toreando Pass from Seated Guard in BJJ. Complete guide covering grip fighting, leg control, and lateral passing mechanics to reach side control.",
+  "description": "Passing Seated Guard with the Toreando means winning grips on both legs, breaking their frames, pinning the legs to one side and stepping around them.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Toreando Pass from Seated Guard Attacker",
-    "description": "Master executing the Toreando Pass from Seated Guard. Step-by-step guide to grip fighting, leg redirection, and lateral movement for completing the pass to side control.",
+    "description": "Beating Seated Guard with a Toreando relies on footwork more than muscle. Push their legs past the hip line, then land chest on chest with a crossface.",
     "overview": "As the attacker executing the Toreando Pass from Seated Guard, your objective is to control both of your opponent's legs, redirect them laterally to one side, and step around to establish side control on the opposite side. This pass relies on winning the initial grip battle on the legs, generating explosive lateral movement to bypass the seated player's defensive structure, and immediately consolidating side control before the opponent can recover guard. The toreando is most effective when you maintain standing posture and use your mobility advantage over the seated player, whose posted hands limit their ability to follow your lateral movement. Success depends on timing your lateral explosion precisely when you have dominant leg control and your opponent's defensive frames are neutralized.",
     "key_principles": [
       "Win the grip battle on both legs before initiating any lateral movement—never attempt the pass with only one leg controlled",
@@ -418,7 +418,7 @@
   },
   "defender": {
     "name": "Toreando Pass from Seated Guard Defender",
-    "description": "Master defending the Toreando Pass from Seated Guard. Recognition cues, grip fighting defense, and guard recovery techniques to maintain position against lateral passes.",
+    "description": "Against the Toreando Pass from Seated Guard, grip their sleeves or collar first. Keep one leg free, hip escape to follow them or close your guard.",
     "overview": "As the defender against the Toreando Pass from Seated Guard, your primary goal is to prevent the passer from establishing simultaneous control of both your legs and redirecting them laterally. Your seated guard provides excellent base through posted hands but limited ability to chase a passer who successfully redirects your legs. Defense begins with active grip fighting to prevent double leg control, progresses to hip mobility and leg recovery when grips are established, and culminates in guard recovery or guard improvement when the pass is partially completed. Understanding the attacker's timing windows allows you to deploy defensive responses at the most effective moments—before grips are secured, during leg redirection, or during the lateral step when the passer is committed to one direction.",
     "key_principles": [
       "Prevent double leg control at all costs—fight grips aggressively and keep at least one leg free and active at all times",

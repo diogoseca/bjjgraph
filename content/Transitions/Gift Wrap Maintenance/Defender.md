@@ -129,7 +129,7 @@ description: "Defend against Gift Wrap Maintenance in BJJ. Learn to recognize co
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

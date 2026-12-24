@@ -1,7 +1,7 @@
 {
   "name": "Ashi Entry from Leg Entanglement",
   "summary": "The Ashi Entry from Leg Entanglement is a positional transition that converts a loose or neutral leg entanglement into structured Inside Ashi-Garami by threading the inside leg across the opponent's hip and hooking the outside leg behind their knee.",
-  "description": "Master the Ashi Entry from Leg Entanglement in BJJ. Learn systematic transitions to Inside Ashi-Garami with heel control, hip positioning, and attack chains.",
+  "description": "The Ashi Entry from Leg Entanglement picks a leg and fakes a submission to draw attention. Your inside leg crosses their hip before the outside hook goes in.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Ashi Entry from Leg Entanglement Attacker",
-    "description": "Complete guide to executing the Ashi Entry from Leg Entanglement. Step-by-step mechanics for threading into Inside Ashi-Garami with timing, grip sequences, and troubleshooting.",
+    "description": "Ashi Entry from Leg Entanglement turns a loose tangle into Inside Ashi-Garami. Thread your inside leg across their hip, hook the other behind the knee.",
     "overview": "The attacker's objective in the Ashi Entry from Leg Entanglement is to convert a loosely defined or neutral leg exchange into the structured Inside Ashi-Garami configuration. This requires establishing the two defining control points of inside ashi: threading the inside leg across the opponent's near hip to control rotation, and hooking the outside leg behind their knee to prevent leg extraction. The attacker must create timing windows through submission threats or positional pressure, then execute the threading sequence before the opponent can re-establish defensive barriers. Success depends on reading the opponent's weight distribution, identifying moments of divided attention, and maintaining constant forward pressure toward the target leg throughout the entry sequence.",
     "key_principles": [
       "Create timing windows through submission feints or positional threats before attempting the entry, as forcing the thread against an alert opponent drastically reduces success rate",
@@ -394,7 +394,7 @@
   },
   "defender": {
     "name": "Ashi Entry from Leg Entanglement Defender",
-    "description": "Complete defensive guide against the Ashi Entry from Leg Entanglement. Recognition cues, prevention timing, escape sequences, and counter-attacks to prevent Inside Ashi-Garami establishment.",
+    "description": "Defending the Ashi Entry from Leg Entanglement, frame on their inside leg and hip away before it crosses you. Pull your leg out, or bridge and stand.",
     "overview": "Defending against the Ashi Entry from Leg Entanglement requires early recognition and immediate preventive action before the attacker can establish the two-point control structure of Inside Ashi-Garami. The defender's primary objective is to prevent the attacker's inside leg from crossing their hip, as this single control point enables the entire Inside Ashi-Garami configuration. Once the inside leg is established, defensive options become significantly more difficult and energy-intensive. Successful defense relies on maintaining active leg pummeling, controlling distance through hip positioning, and recognizing the attacker's timing windows to deny them the opportunity to thread. When prevention fails, the defender must transition immediately to Inside Ashi-Garami escape protocols rather than attempting to fight the established position from a compromised angle.",
     "key_principles": [
       "Prevent the inside leg from crossing your hip as the highest priority, since this single control point enables the entire Inside Ashi-Garami structure and all downstream submission threats",

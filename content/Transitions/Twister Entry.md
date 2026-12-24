@@ -4,7 +4,7 @@
 
 ---
 title: "Twister Entry | BJJ Technique | BJJ Graph"
-description: "Learn the Twister entry from Cross Body Ride in BJJ. Step-by-step leg threading to Twister Control with figure-four mechanics and defensive counters."
+description: "From Cross Body Ride, the Twister Entry slides your near leg between their thighs from behind, then brings the other leg over to lock the figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Twister entry from Cross Body Ride in BJJ. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister Entry",
-  "description": "Learn the Twister entry from Cross Body Ride in BJJ. Step-by-step leg threading to Twister Control with figure-four mechanics and defensive counters.",
+  "description": "From Cross Body Ride, the Twister Entry slides your near leg between their thighs from behind, then brings the other leg over to lock the figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Twister entry from Cross Body Ride in BJJ. Step-by-step 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Twister Entry", "item": "https://bjjgraph.org/Transitions/Twister-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the Twister entry from Cross Body Ride in BJJ. Step-by-step 
   "@type": "DefinedTerm",
   "name": "Twister Entry",
   "description": "Twister Entry is a no-gi transition from Cross Body Ride that threads the near-side leg between the opponent's thighs to lock the figure-four of Twister Control, unlocking the twister, calf slicer, and banana split.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

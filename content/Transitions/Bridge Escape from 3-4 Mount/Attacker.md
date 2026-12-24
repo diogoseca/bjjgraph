@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from 3-4 Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the bridge escape technique from 3-4 mount bottom. Step-by-step execution guide with timing, directional mechanics, and follow-up options for mount reversal and guard recovery."
+description: "For the Bridge Escape from 3-4 Mount, hold their arm on the posted side, hook that foot, then bridge hard and keep going until you are the one on top."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the bridge escape technique from 3-4 mount bottom. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from 3-4 Mount Attacker",
-  "description": "Master the bridge escape technique from 3-4 mount bottom. Step-by-step execution guide with timing, directional mechanics, and follow-up options for mount reversal and guard recovery.",
+  "description": "For the Bridge Escape from 3-4 Mount, hold their arm on the posted side, hook that foot, then bridge hard and keep going until you are the one on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the bridge escape technique from 3-4 mount bottom. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

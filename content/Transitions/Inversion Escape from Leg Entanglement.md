@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape from Leg Entanglement | BJJ Technique | BJJ Graph"
-description: "Master the inversion escape from leg entanglement in BJJ. Complete guide to rolling mechanics, heel protection, timing windows, and butterfly guard recovery."
+description: "Inversion Escape from Leg Entanglement rolls over the shoulder on the trapped side, with a foot on their hip, to carry your knee past their legs and sit up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the inversion escape from leg entanglement in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape from Leg Entanglement",
-  "description": "Master the inversion escape from leg entanglement in BJJ. Complete guide to rolling mechanics, heel protection, timing windows, and butterfly guard recovery.",
+  "description": "Inversion Escape from Leg Entanglement rolls over the shoulder on the trapped side, with a foot on their hip, to carry your knee past their legs and sit up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the inversion escape from leg entanglement in BJJ. Complete
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inversion Escape from Leg Entanglement", "item": "https://bjjgraph.org/Transitions/Inversion-Escape-from-Leg-Entanglement" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the inversion escape from leg entanglement in BJJ. Complete
   "@type": "DefinedTerm",
   "name": "Inversion Escape from Leg Entanglement",
   "description": "The Inversion Escape from Leg Entanglement is a rolling defensive technique where the trapped bottom player inverts over the shoulder on the entangled side to carry their knee past the attacker's leg lines, extract the foot, and recover to butterfly guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Lasso Guard in BJJ. Complete guide covering setup mechanics, sweeps, submissions, and transitions. Learn advanced control systems and techniques."
+description: "Lasso Guard is a sleeve-based gi open guard. A shin wraps outside one arm and loads the shoulder, controlling one side for sweeps and submissions."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lasso Guard in BJJ. Complete guide covering setup mechanics
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard",
-  "description": "Master Lasso Guard in BJJ. Complete guide covering setup mechanics, sweeps, submissions, and transitions. Learn advanced control systems and techniques.",
+  "description": "Lasso Guard is a sleeve-based gi open guard. A shin wraps outside one arm and loads the shoulder, controlling one side for sweeps and submissions.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Lasso Guard in BJJ. Complete guide covering setup mechanics
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Lasso Guard", "item": "https://bjjgraph.org/Positions/Lasso-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Lasso Guard in BJJ. Complete guide covering setup mechanics
   "@type": "DefinedTerm",
   "name": "Lasso Guard",
   "description": "Lasso Guard is a gi open guard in which the bottom player wraps a shin around the outside of the opponent's arm and grips the same-side sleeve, trapping the limb to manage distance and set up sweeps and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

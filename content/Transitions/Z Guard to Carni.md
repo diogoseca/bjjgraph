@@ -27,7 +27,7 @@ description: "From bottom Z-Guard, the Carni entry passes through the Jersey sho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Z Guard to Carni", "item": "https://bjjgraph.org/Transitions/Z-Guard-to-Carni" }
   ]
 }
@@ -44,7 +44,7 @@ description: "From bottom Z-Guard, the Carni entry passes through the Jersey sho
   "@type": "DefinedTerm",
   "name": "Z Guard to Carni",
   "description": "From bottom Z-Guard, the Carni entry passes through the Jersey shoulder connection, clears the high leg around the head, and establishes the upper-arm clamp before finishing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

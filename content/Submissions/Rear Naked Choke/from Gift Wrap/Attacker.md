@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Gift Wrap Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step guide to transitioning from arm trap to choke, timing the release, and securing the finish."
+description: "The Rear Naked Choke from Gift Wrap is a timing problem: let go too soon and both hands return. Get to the chin, seat your forearm, then release the trap."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Gift Wrap Attacker",
-  "description": "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step guide to transitioning from arm trap to choke, timing the release, and securing the finish.",
+  "description": "The Rear Naked Choke from Gift Wrap is a timing problem: let go too soon and both hands return. Get to the chin, seat your forearm, then release the trap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step gu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Gift-Wrap/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Gift-Wrap/Attacker"
     }
   ]
 }

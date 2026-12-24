@@ -149,7 +149,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

@@ -20,7 +20,7 @@ from pathlib import Path
 from jinja2 import Template, Environment, FileSystemLoader
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _slug import slugify, quartz_page_path  # shared slugify, and Quartz's page-path rule
+from _slug import slugify, quartz_page_path, page_url  # shared slugify, Quartz's page-path rule, a page's address
 from _ruleset import is_ruleset_map, present_rulesets  # the per-ruleset contract (calibration-v2)
 from _ruleset import cell as _ruleset_cell             # one frame's value, or None where it does not exist
 from _votes import migrate_entry, folded_rate  # published (folded-votes) rate for display (2.3)
@@ -359,6 +359,8 @@ _quartz_url_slug = quartz_page_path
 
 
 _JINJA_ENV.filters["quartz_url_slug"] = _quartz_url_slug
+# a content path -> the page's full address, for structured data; the path is the file's own (`content_path`)
+_JINJA_ENV.filters["page_url"] = page_url
 
 
 def _with_utm(url, system_name='', product_id=''):
@@ -718,7 +720,7 @@ def load_template(category, template_name):
         raise Exception(f"Failed to load template {template_path}: {e}")
 
 
-def generate_markdown(json_data, template, resolve_fn=None):
+def generate_markdown(json_data, template, resolve_fn=None, content_path=None):
     """Generate markdown from JSON data using Jinja2 template.
 
     Raises:
@@ -737,6 +739,8 @@ def generate_markdown(json_data, template, resolve_fn=None):
             kwargs["reading_links"] = [link for link in links if link["url"] != own_url]
         if resolve_fn is not None:
             kwargs['resolve'] = resolve_fn
+        if content_path is not None:
+            kwargs['content_path'] = content_path
         return template.render(**kwargs)
     except Exception as e:
         raise RuntimeError(f"Template rendering failed: {e}")
@@ -1026,6 +1030,9 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
 
     data = _frame_for_render(raw)
 
+    # This page's place in the site, from its file: role wikilinks and every address in its structured data
+    content_path = str(json_path.relative_to(Path('content')).with_suffix(''))
+
     # Handle Transitions and Submissions with attacker/defender structure
     if category in ("Transitions", "Submissions"):
         # Display the PUBLISHED (folded-votes, calibrated) success rate — same source as graph.json —
@@ -1047,7 +1054,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             variants_comparison = aggregate_submission_variants(data, json_path)
             hub_data = {**data, 'variants_comparison': variants_comparison}
             hub_template = load_template(category, "TEMPLATE-FAMILY.md.jinja2")
-            hub_content = hub_template.render(**hub_data, resolve=resolve_fn)
+            hub_content = hub_template.render(**hub_data, resolve=resolve_fn, content_path=content_path)
             [hub_path] = pages_written_for(category, json_path, data)
             write_markdown_file(hub_path, hub_content, dry_run)
             return [hub_path]
@@ -1056,9 +1063,6 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             # Render 3 files: hub, attacker, defender
             generated_files = []
             technique_name = data.get('name', json_path.stem)
-
-            # Compute content-relative path for role wikilinks
-            content_path = str(json_path.relative_to(Path('content')).with_suffix(''))
 
             # Render hub page
             hub_template = load_template(category, "TEMPLATE-DUAL.md.jinja2")
@@ -1112,7 +1116,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
         else:
             # Legacy SINGLE: render single file using old flat template
             template = load_template(category, f"{category}.md.jinja2")
-            markdown_content = generate_markdown(data, template, resolve_fn=resolve_fn)
+            markdown_content = generate_markdown(data, template, resolve_fn=resolve_fn, content_path=content_path)
             [md_path] = pages_written_for(category, json_path, data)
             write_markdown_file(md_path, markdown_content, dry_run)
             return [md_path]
@@ -1120,7 +1124,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
     # Handle other flat categories (Principles, Systems)
     if category not in ("Positions",):
         template = load_template(category, f"{category}.md.jinja2")
-        markdown_content = generate_markdown(data, template, resolve_fn=resolve_fn)
+        markdown_content = generate_markdown(data, template, resolve_fn=resolve_fn, content_path=content_path)
         [md_path] = pages_written_for(category, json_path, data)
         write_markdown_file(md_path, markdown_content, dry_run)
         return [md_path]
@@ -1131,7 +1135,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
     if template_type == 'SINGLE':
         # Render single file
         template = load_template(category, "TEMPLATE-SINGLE.md.jinja2")
-        markdown_content = template.render(data=data, resolve=resolve_fn)
+        markdown_content = template.render(data=data, resolve=resolve_fn, content_path=content_path)
         [md_path] = pages_written_for(category, json_path, data)
         write_markdown_file(md_path, markdown_content, dry_run)
         return [md_path]
@@ -1153,7 +1157,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             'top_summary': data['top'],
             'variants_comparison': variants_comparison
         }
-        hub_content = hub_template.render(**hub_data, resolve=resolve_fn)
+        hub_content = hub_template.render(**hub_data, resolve=resolve_fn, content_path=content_path)
         hub_path, bottom_path, top_path = pages_written_for(category, json_path, data)
         write_markdown_file(hub_path, hub_content, dry_run)
         generated_files.append(hub_path)
@@ -1168,7 +1172,6 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
 
         # Render bottom page
         position_name = data.get('name', json_path.stem)  # Use position name for clean URLs
-        content_path = str(json_path.relative_to(Path('content')).with_suffix(''))  # the hub's page, as techniques pass it
         bottom_template = load_template(category, "TEMPLATE-BOTTOM.md.jinja2")
         bottom_content = bottom_template.render(
             bottom=data['bottom'],

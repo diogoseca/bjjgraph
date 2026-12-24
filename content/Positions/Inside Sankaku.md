@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Sankaku | BJJ Position Guide | BJJ Graph"
-description: "Master Inside Sankaku (Honey Hole) in BJJ. Complete guide covering setup, control mechanics, escapes, and finishing sequences with systematic breakdown."
+description: "Inside Sankaku traps the opponent's leg in a figure-four between your legs. It controls their hip and knee line and exposes the heel for an inside heel hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inside Sankaku (Honey Hole) in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Sankaku",
-  "description": "Master Inside Sankaku (Honey Hole) in BJJ. Complete guide covering setup, control mechanics, escapes, and finishing sequences with systematic breakdown.",
+  "description": "Inside Sankaku traps the opponent\u0027s leg in a figure-four between your legs. It controls their hip and knee line and exposes the heel for an inside heel hook.",
   "alternateName": ["411", "Inside Senkaku"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Inside Sankaku (Honey Hole) in BJJ. Complete guide covering
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Sankaku", "item": "https://bjjgraph.org/Positions/Inside-Sankaku" }
   ]
 }
@@ -45,7 +45,7 @@ description: "Master Inside Sankaku (Honey Hole) in BJJ. Complete guide covering
   "@type": "DefinedTerm",
   "name": "Inside Sankaku",
   "description": "Inside Sankaku is a dominant leg entanglement that traps the opponent's leg in a figure-four with your legs, exposing their inside heel for high-percentage inside heel hook attacks while controlling their hip and knee line.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

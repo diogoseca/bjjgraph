@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kneebar entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Kneebar entry is your option in 50-50 Guard when they defend the heel. Grip the ankle, clamp the foot in your armpit and then bridge into the knee."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kneebar entry in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar entry Attacker",
-  "description": "How to execute Kneebar entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Kneebar entry is your option in 50-50 Guard when they defend the heel. Grip the ankle, clamp the foot in your armpit and then bridge into the knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Kneebar entry in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

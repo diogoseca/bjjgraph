@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Americana from Side Control in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "Your cross face and hip control come first in the Side Control Americana. Then take wrist and elbow and keep their elbow on the mat while the hand turns."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Americana from Side Control in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Side Control Attacker",
-  "description": "How to execute Americana from Side Control in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "Your cross face and hip control come first in the Side Control Americana. Then take wrist and elbow and keep their elbow on the mat while the hand turns.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Americana from Side Control in BJJ. Attacking persp
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Side-Control/Attacker"
     }
   ]
 }

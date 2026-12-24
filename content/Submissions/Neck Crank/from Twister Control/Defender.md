@@ -4,7 +4,7 @@
 
 ---
 title: "Neck Crank from Twister Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the neck crank from Twister Control. Recognition cues, early prevention strategies, and critical safety protocols for cervical spine protection."
+description: "Defending the Neck Crank from Twister Control is about denying the grip on your head. Fight their hands, press your chin to your chest and free the trapped leg."
 ---
 
 
@@ -106,7 +106,7 @@ description: "Learn to defend and escape the neck crank from Twister Control. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Neck Crank from Twister Control Defender",
-  "description": "Learn to defend and escape the neck crank from Twister Control. Recognition cues, early prevention strategies, and critical safety protocols for cervical spine protection.",
+  "description": "Defending the Neck Crank from Twister Control is about denying the grip on your head. Fight their hands, press your chin to your chest and free the trapped leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -131,19 +131,19 @@ description: "Learn to defend and escape the neck crank from Twister Control. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Neck Crank from Twister Control",
-      "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Twister-Control"
+      "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Twister-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Twister-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Twister-Control/Defender"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Diamond Guard in BJJ. Learn to leverage the diamond guard structure to off-balance opponents and achieve mount position."
+description: "The Sweep from Diamond Guard keeps your overhook deep while you sit up and drive them over the trapped side. Open your guard and swing over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Diamond Guard in BJJ. Learn to leverage the 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Diamond Guard",
-  "description": "Master the Sweep from Diamond Guard in BJJ. Learn to leverage the diamond guard structure to off-balance opponents and achieve mount position.",
+  "description": "The Sweep from Diamond Guard keeps your overhook deep while you sit up and drive them over the trapped side. Open your guard and swing over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Diamond Guard in BJJ. Learn to leverage the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Diamond Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Diamond-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Sweep from Diamond Guard in BJJ. Learn to leverage the 
   "@type": "DefinedTerm",
   "name": "Sweep from Diamond Guard",
   "description": "The Sweep from Diamond Guard is a closed-guard reversal that uses the overhook-and-head-control diamond frame to off-balance an opponent over their trapped-arm side and land in mount, where they cannot post to stop the rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

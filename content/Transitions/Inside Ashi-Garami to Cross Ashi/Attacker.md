@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami to Cross Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Inside Ashi-Garami to Cross Ashi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "With Inside Ashi-Garami to Cross Ashi, you grip the heel with both hands as they adjust, turn your hips to their leg and rebuild your legs in a cross."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute Inside Ashi-Garami to Cross Ashi in BJJ. Attacking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami to Cross Ashi Attacker",
-  "description": "How to execute Inside Ashi-Garami to Cross Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "With Inside Ashi-Garami to Cross Ashi, you grip the heel with both hands as they adjust, turn your hips to their leg and rebuild your legs in a cross.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "How to execute Inside Ashi-Garami to Cross Ashi in BJJ. Attacking 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

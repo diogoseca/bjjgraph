@@ -122,13 +122,13 @@ description: "Escape the Standing Rear Clinch in BJJ. Defensive guide to survivi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Standing Rear Clinch Bottom",
-      "item": "https://bjjgraph.org/Positions/Standing-Rear-Clinch-Bottom"
+      "item": "https://bjjgraph.org/Positions/Standing-Rear-Clinch/Bottom"
     }
   ]
 }

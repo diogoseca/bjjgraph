@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Inverted Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the omoplata from inverted guard. Step-by-step execution guide with setup details, finishing mechanics, and counter responses."
+description: "The Omoplata from Inverted Guard catches the arm they reach in with. Thread your far leg, rotate to a right angle and reach across to hold down their hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the omoplata from inverted guard. Step-by-step exe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Inverted Guard Attacker",
-  "description": "Learn to attack the omoplata from inverted guard. Step-by-step execution guide with setup details, finishing mechanics, and counter responses.",
+  "description": "The Omoplata from Inverted Guard catches the arm they reach in with. Thread your far leg, rotate to a right angle and reach across to hold down their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the omoplata from inverted guard. Step-by-step exe
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Inverted Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Inverted-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Inverted-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Inverted-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Inverted-Guard/Attacker"
     }
   ]
 }

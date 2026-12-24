@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Ashi Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Cross Ashi Transition in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "As the Cross Ashi Transition loosens their legs for a moment, pull your leg out, turn your hips away or entangle their free leg. Keep your heel hidden."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Cross Ashi Transition in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Ashi Transition Defender",
-  "description": "How to defend against Cross Ashi Transition in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "As the Cross Ashi Transition loosens their legs for a moment, pull your leg out, turn your hips away or entangle their free leg. Keep your heel hidden.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Cross Ashi Transition in BJJ. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -10,7 +10,7 @@ description: "Compare BJJ course topics, find a useful starting chapter, and exp
   "@type": "WebPage",
   "name": "Systems | BJJ Course Companions and Study Guides",
   "description": "Compare BJJ course topics, find a useful starting chapter, and explore related techniques. Independent BJJGraph guides with official sources and course previews where available.",
-  "url": "https://bjjgraph.org/systems",
+  "url": "https://bjjgraph.org/Systems",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -30,499 +30,499 @@ description: "Compare BJJ course topics, find a useful starting chapter, and exp
       "@type": "ListItem",
       "position": 1,
       "name": "Eddie Bravo: Bottom Half in The Ultimate Rubber Guard",
-      "url": "https://bjjgraph.org/Systems/10th-planet-half-guard-bottom-system"
+      "url": "https://bjjgraph.org/Systems/10th-Planet-Half-Guard-Bottom-System"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Eddie Bravo: The Ultimate Rubber Guard",
-      "url": "https://bjjgraph.org/Systems/10th-planet-no-gi-guard-system"
+      "url": "https://bjjgraph.org/Systems/10th-Planet-No-Gi-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Eddie Bravo: Rubber Guard",
-      "url": "https://bjjgraph.org/Systems/10th-planet-rubber-guard-system"
+      "url": "https://bjjgraph.org/Systems/10th-Planet-Rubber-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Aaron Benzrihem: Ankle Picks",
-      "url": "https://bjjgraph.org/Systems/aaron-benzrihem-ankle-pick-system"
+      "url": "https://bjjgraph.org/Systems/Aaron-Benzrihem-Ankle-Pick-System"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "Adam Wardzinski: Single Leg X in the Gi",
-      "url": "https://bjjgraph.org/Systems/adam-wardzinski-single-leg-x-system"
+      "url": "https://bjjgraph.org/Systems/Adam-Wardzinski-Single-Leg-X-System"
     },
     {
       "@type": "ListItem",
       "position": 6,
       "name": "Half Guard: Recovering Closed Guard",
-      "url": "https://bjjgraph.org/Systems/andrew-wiltse-half-guard-system"
+      "url": "https://bjjgraph.org/Systems/Andrew-Wiltse-Half-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 7,
       "name": "Ariel Tabak: Outside Passing and Finishing",
-      "url": "https://bjjgraph.org/Systems/ariel-tabak-outside-passing-system"
+      "url": "https://bjjgraph.org/Systems/Ariel-Tabak-Outside-Passing-System"
     },
     {
       "@type": "ListItem",
       "position": 8,
       "name": "Craig Jones: Triangle and Leg-Lock Combinations",
-      "url": "https://bjjgraph.org/Systems/b-team-dilemma-system"
+      "url": "https://bjjgraph.org/Systems/B-Team-Dilemma-System"
     },
     {
       "@type": "ListItem",
       "position": 9,
       "name": "John Danaher: Back Attacks",
-      "url": "https://bjjgraph.org/Systems/back-attack-system"
+      "url": "https://bjjgraph.org/Systems/Back-Attack-System"
     },
     {
       "@type": "ListItem",
       "position": 10,
       "name": "Brian Glick: Dynamic Back Escapes",
-      "url": "https://bjjgraph.org/Systems/back-defense-protocol"
+      "url": "https://bjjgraph.org/Systems/Back-Defense-Protocol"
     },
     {
       "@type": "ListItem",
       "position": 11,
       "name": "Berimbolo: Foundations with Mikey Musumeci",
-      "url": "https://bjjgraph.org/Systems/berimbolo"
+      "url": "https://bjjgraph.org/Systems/Berimbolo"
     },
     {
       "@type": "ListItem",
       "position": 12,
       "name": "Bernardo Faria: Omoplata Everyone",
-      "url": "https://bjjgraph.org/Systems/bernardo-faria-omoplata-system"
+      "url": "https://bjjgraph.org/Systems/Bernardo-Faria-Omoplata-System"
     },
     {
       "@type": "ListItem",
       "position": 13,
       "name": "Bernardo Faria: No-Gi Pressure Passing",
-      "url": "https://bjjgraph.org/Systems/bernardo-faria-pressure-system"
+      "url": "https://bjjgraph.org/Systems/Bernardo-Faria-Pressure-System"
     },
     {
       "@type": "ListItem",
       "position": 14,
       "name": "Blue to Purple: Development and Promotion",
-      "url": "https://bjjgraph.org/Systems/blue-to-purple-progression"
+      "url": "https://bjjgraph.org/Systems/Blue-to-Purple-Progression"
     },
     {
       "@type": "ListItem",
       "position": 15,
       "name": "Brian Glick: Half Butterfly",
-      "url": "https://bjjgraph.org/Systems/brian-glick-half-butterfly-system"
+      "url": "https://bjjgraph.org/Systems/Brian-Glick-Half-Butterfly-System"
     },
     {
       "@type": "ListItem",
       "position": 16,
       "name": "Neiman Gracie: Jiu-Jitsu for MMA",
-      "url": "https://bjjgraph.org/Systems/cage-clinch-to-ground-system"
+      "url": "https://bjjgraph.org/Systems/Cage-Clinch-to-Ground-System"
     },
     {
       "@type": "ListItem",
       "position": 17,
       "name": "Caio Terra: Guard Recovery",
-      "url": "https://bjjgraph.org/Systems/caio-terra-guard-retention-system"
+      "url": "https://bjjgraph.org/Systems/Caio-Terra-Guard-Retention-System"
     },
     {
       "@type": "ListItem",
       "position": 18,
       "name": "Competition Preparation with Matt D\u2019Aquino",
-      "url": "https://bjjgraph.org/Systems/competition-preparation-system"
+      "url": "https://bjjgraph.org/Systems/Competition-Preparation-System"
     },
     {
       "@type": "ListItem",
       "position": 19,
       "name": "IBJJF Points, Control and Tiebreakers",
-      "url": "https://bjjgraph.org/Systems/competition-scoring-strategy"
+      "url": "https://bjjgraph.org/Systems/Competition-Scoring-Strategy"
     },
     {
       "@type": "ListItem",
       "position": 20,
       "name": "Competition Game Plans",
-      "url": "https://bjjgraph.org/Systems/competition-strategy"
+      "url": "https://bjjgraph.org/Systems/Competition-Strategy"
     },
     {
       "@type": "ListItem",
       "position": 21,
       "name": "Craig Jones: Kneebars",
-      "url": "https://bjjgraph.org/Systems/craig-jones-kneebar-system"
+      "url": "https://bjjgraph.org/Systems/Craig-Jones-Kneebar-System"
     },
     {
       "@type": "ListItem",
       "position": 22,
       "name": "Craig Jones: Down Under Leg Attacks",
-      "url": "https://bjjgraph.org/Systems/craig-jones-leg-lock-system"
+      "url": "https://bjjgraph.org/Systems/Craig-Jones-Leg-Lock-System"
     },
     {
       "@type": "ListItem",
       "position": 23,
       "name": "Craig Jones: No-Gi Octopus Guard",
-      "url": "https://bjjgraph.org/Systems/craig-jones-octopus-guard-system"
+      "url": "https://bjjgraph.org/Systems/Craig-Jones-Octopus-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 24,
       "name": "Craig Jones: Riding Control with Power Ride",
-      "url": "https://bjjgraph.org/Systems/craig-jones-riding-control-system"
+      "url": "https://bjjgraph.org/Systems/Craig-Jones-Riding-Control-System"
     },
     {
       "@type": "ListItem",
       "position": 25,
       "name": "Craig Jones: Triangle-to-Leg Transitions",
-      "url": "https://bjjgraph.org/Systems/craig-jones-triangle-to-leg-lock-system"
+      "url": "https://bjjgraph.org/Systems/Craig-Jones-Triangle-to-Leg-Lock-System"
     },
     {
       "@type": "ListItem",
       "position": 26,
       "name": "John Danaher: Arm Bars",
-      "url": "https://bjjgraph.org/Systems/danaher-armbar-system"
+      "url": "https://bjjgraph.org/Systems/Danaher-Armbar-System"
     },
     {
       "@type": "ListItem",
       "position": 27,
       "name": "John Danaher: Front Headlock Attacks",
-      "url": "https://bjjgraph.org/Systems/danaher-front-headlock-system"
+      "url": "https://bjjgraph.org/Systems/Danaher-Front-Headlock-System"
     },
     {
       "@type": "ListItem",
       "position": 28,
       "name": "John Danaher: Leglocks \u2014 Enter The System",
-      "url": "https://bjjgraph.org/Systems/danaher-leg-lock-system"
+      "url": "https://bjjgraph.org/Systems/Danaher-Leg-Lock-System"
     },
     {
       "@type": "ListItem",
       "position": 29,
       "name": "John Danaher: Pin Escapes and Turtle Escapes",
-      "url": "https://bjjgraph.org/Systems/danaher-pin-escape-fundamentals-system"
+      "url": "https://bjjgraph.org/Systems/Danaher-Pin-Escape-Fundamentals-System"
     },
     {
       "@type": "ListItem",
       "position": 30,
       "name": "John Danaher: Side Crucifix and Arm Isolation",
-      "url": "https://bjjgraph.org/Systems/danaher-side-crucifix-system"
+      "url": "https://bjjgraph.org/Systems/Danaher-Side-Crucifix-System"
     },
     {
       "@type": "ListItem",
       "position": 31,
       "name": "John Danaher: Straightjacket Back Attacks",
-      "url": "https://bjjgraph.org/Systems/danaher-straight-jacket-system"
+      "url": "https://bjjgraph.org/Systems/Danaher-Straight-Jacket-System"
     },
     {
       "@type": "ListItem",
       "position": 32,
       "name": "John Danaher: Triangles Enter The System",
-      "url": "https://bjjgraph.org/Systems/danaher-triangle-system"
+      "url": "https://bjjgraph.org/Systems/Danaher-Triangle-System"
     },
     {
       "@type": "ListItem",
       "position": 33,
       "name": "Dante Leon: No-Gi Reverse De La Riva",
-      "url": "https://bjjgraph.org/Systems/dante-leon-reverse-de-la-riva-system"
+      "url": "https://bjjgraph.org/Systems/Dante-Leon-Reverse-De-La-Riva-System"
     },
     {
       "@type": "ListItem",
       "position": 34,
       "name": "Dante Leon: Wrestling Up From Guard",
-      "url": "https://bjjgraph.org/Systems/dante-leon-wrestling-up-from-guard-system"
+      "url": "https://bjjgraph.org/Systems/Dante-Leon-Wrestling-Up-From-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 35,
       "name": "Defensive Priorities Under IBJJF Rules",
-      "url": "https://bjjgraph.org/Systems/defensive-prioritization-framework"
+      "url": "https://bjjgraph.org/Systems/Defensive-Prioritization-Framework"
     },
     {
       "@type": "ListItem",
       "position": 36,
       "name": "Understanding Guard Changes",
-      "url": "https://bjjgraph.org/Systems/dynamic-guard-system"
+      "url": "https://bjjgraph.org/Systems/Dynamic-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 37,
       "name": "Eduardo Telles: Octopus Guard in the Gi",
-      "url": "https://bjjgraph.org/Systems/eduardo-telles-gi-octopus-guard-system"
+      "url": "https://bjjgraph.org/Systems/Eduardo-Telles-Gi-Octopus-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 38,
       "name": "Edwin Najmi: Darces, Triangles and Estima Locks",
-      "url": "https://bjjgraph.org/Systems/edwin-najmi-submission-attack-system"
+      "url": "https://bjjgraph.org/Systems/Edwin-Najmi-Submission-Attack-System"
     },
     {
       "@type": "ListItem",
       "position": 39,
       "name": "Eoghan O\u2019Flanagan: Shin-to-Shin and Seated Engagement",
-      "url": "https://bjjgraph.org/Systems/eoghan-o'flanagan-shin-to-shin-system"
+      "url": "https://bjjgraph.org/Systems/Eoghan-O'Flanagan-Shin-to-Shin-System"
     },
     {
       "@type": "ListItem",
       "position": 40,
       "name": "Garry Tonon: Wrestling, Scrambles and Submissions",
-      "url": "https://bjjgraph.org/Systems/garry-tonon-leg-lock-to-back-system"
+      "url": "https://bjjgraph.org/Systems/Garry-Tonon-Leg-Lock-to-Back-System"
     },
     {
       "@type": "ListItem",
       "position": 41,
       "name": "Roger Gracie\u2019s Closed Guard",
-      "url": "https://bjjgraph.org/Systems/gi-specific-strategy"
+      "url": "https://bjjgraph.org/Systems/Gi-Specific-Strategy"
     },
     {
       "@type": "ListItem",
       "position": 42,
       "name": "Giancarlo Bodoni: Turtle Breakdowns and Back Attacks",
-      "url": "https://bjjgraph.org/Systems/giancarlo-bodoni-turtle-to-back-system"
+      "url": "https://bjjgraph.org/Systems/Giancarlo-Bodoni-Turtle-to-Back-System"
     },
     {
       "@type": "ListItem",
       "position": 43,
       "name": "Gordon Ryan: Mount Maintenance and Attacks",
-      "url": "https://bjjgraph.org/Systems/gordon-ryan-mount-control-system"
+      "url": "https://bjjgraph.org/Systems/Gordon-Ryan-Mount-Control-System"
     },
     {
       "@type": "ListItem",
       "position": 44,
       "name": "Gordon Ryan: No-Gi Guard Passing",
-      "url": "https://bjjgraph.org/Systems/gordon-ryan-passing-system"
+      "url": "https://bjjgraph.org/Systems/Gordon-Ryan-Passing-System"
     },
     {
       "@type": "ListItem",
       "position": 45,
       "name": "Gordon Ryan: Side Control and North-South",
-      "url": "https://bjjgraph.org/Systems/gordon-ryan-side-control-to-north-south-system"
+      "url": "https://bjjgraph.org/Systems/Gordon-Ryan-Side-Control-to-North-South-System"
     },
     {
       "@type": "ListItem",
       "position": 46,
       "name": "IBJJF Competition Requirements",
-      "url": "https://bjjgraph.org/Systems/ibjjf-strategy-guide"
+      "url": "https://bjjgraph.org/Systems/IBJJF-Strategy-Guide"
     },
     {
       "@type": "ListItem",
       "position": 47,
       "name": "Jason Rau: Dynamic Ankle Locks",
-      "url": "https://bjjgraph.org/Systems/jason-rau-ankle-lock-system"
+      "url": "https://bjjgraph.org/Systems/Jason-Rau-Ankle-Lock-System"
     },
     {
       "@type": "ListItem",
       "position": 48,
       "name": "Jeff Glover: No-Gi Deep Half",
-      "url": "https://bjjgraph.org/Systems/jeff-glover-deep-half-system"
+      "url": "https://bjjgraph.org/Systems/Jeff-Glover-Deep-Half-System"
     },
     {
       "@type": "ListItem",
       "position": 49,
       "name": "Jimmy Sheptock: Single-Leg Takedowns",
-      "url": "https://bjjgraph.org/Systems/jimmy-sheptock-single-leg-system"
+      "url": "https://bjjgraph.org/Systems/Jimmy-Sheptock-Single-Leg-System"
     },
     {
       "@type": "ListItem",
       "position": 50,
       "name": "Jonathan Thomas: Double Sleeve Guard",
-      "url": "https://bjjgraph.org/Systems/jonathan-thomas-double-sleeve-guard-system"
+      "url": "https://bjjgraph.org/Systems/Jonathan-Thomas-Double-Sleeve-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 51,
       "name": "Lapel Guard: What Stops the Entry",
-      "url": "https://bjjgraph.org/Systems/keenan-cornelius-lapel-guard-system"
+      "url": "https://bjjgraph.org/Systems/Keenan-Cornelius-Lapel-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 52,
       "name": "Kenta Iwamoto: Foot Sweeps and Leg Trips",
-      "url": "https://bjjgraph.org/Systems/kenta-iwamoto-foot-sweep-system"
+      "url": "https://bjjgraph.org/Systems/Kenta-Iwamoto-Foot-Sweep-System"
     },
     {
       "@type": "ListItem",
       "position": 53,
       "name": "John Danaher: Kimura \u2014 Enter The System",
-      "url": "https://bjjgraph.org/Systems/kimura-trap-system"
+      "url": "https://bjjgraph.org/Systems/Kimura-Trap-System"
     },
     {
       "@type": "ListItem",
       "position": 54,
       "name": "Lachlan Giles: Body-Lock Passing",
-      "url": "https://bjjgraph.org/Systems/lachlan-giles-body-lock-passing-system"
+      "url": "https://bjjgraph.org/Systems/Lachlan-Giles-Body-Lock-Passing-System"
     },
     {
       "@type": "ListItem",
       "position": 55,
       "name": "Lachlan Giles: K-Guard Entries and Offense",
-      "url": "https://bjjgraph.org/Systems/lachlan-giles-k-guard-system"
+      "url": "https://bjjgraph.org/Systems/Lachlan-Giles-K-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 56,
       "name": "Lachlan Giles: 50/50 Leg Locks and Defense",
-      "url": "https://bjjgraph.org/Systems/lachlan-giles-leg-lock-defense-framework"
+      "url": "https://bjjgraph.org/Systems/Lachlan-Giles-Leg-Lock-Defense-Framework"
     },
     {
       "@type": "ListItem",
       "position": 57,
       "name": "Giles and Tabak: Guard Retention Around and Under",
-      "url": "https://bjjgraph.org/Systems/lachlan-giles-and-ariel-tabak-guard-retention-system"
+      "url": "https://bjjgraph.org/Systems/Lachlan-Giles-and-Ariel-Tabak-Guard-Retention-System"
     },
     {
       "@type": "ListItem",
       "position": 58,
       "name": "Tom DeBlass: The Lockdown Blueprint",
-      "url": "https://bjjgraph.org/Systems/lockdown-to-electric-chair-system"
+      "url": "https://bjjgraph.org/Systems/Lockdown-to-Electric-Chair-System"
     },
     {
       "@type": "ListItem",
       "position": 59,
       "name": "Lucas Lepri: Gi Half-Guard Passing",
-      "url": "https://bjjgraph.org/Systems/lucas-lepri-half-guard-passing-system"
+      "url": "https://bjjgraph.org/Systems/Lucas-Lepri-Half-Guard-Passing-System"
     },
     {
       "@type": "ListItem",
       "position": 60,
       "name": "Lucas Lepri: Knee-Cut Passing",
-      "url": "https://bjjgraph.org/Systems/lucas-lepri-knee-cut-system"
+      "url": "https://bjjgraph.org/Systems/Lucas-Lepri-Knee-Cut-System"
     },
     {
       "@type": "ListItem",
       "position": 61,
       "name": "Grappling Under MMA Rules",
-      "url": "https://bjjgraph.org/Systems/mma-crossover-strategy"
+      "url": "https://bjjgraph.org/Systems/MMA-Crossover-Strategy"
     },
     {
       "@type": "ListItem",
       "position": 62,
       "name": "Marcelo Garcia: Butterfly Guard",
-      "url": "https://bjjgraph.org/Systems/marcelo-garcia-butterfly-guard-system"
+      "url": "https://bjjgraph.org/Systems/Marcelo-Garcia-Butterfly-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 63,
       "name": "Marcelo Garcia: The Marcelotine",
-      "url": "https://bjjgraph.org/Systems/marcelo-garcia-guillotine-system"
+      "url": "https://bjjgraph.org/Systems/Marcelo-Garcia-Guillotine-System"
     },
     {
       "@type": "ListItem",
       "position": 64,
       "name": "Marcelo Garcia: The North-South Choke",
-      "url": "https://bjjgraph.org/Systems/marcelo-garcia-north-south-choke-system"
+      "url": "https://bjjgraph.org/Systems/Marcelo-Garcia-North-South-Choke-System"
     },
     {
       "@type": "ListItem",
       "position": 65,
       "name": "Marcelo Garcia: X-Guard Entries and Sweeps",
-      "url": "https://bjjgraph.org/Systems/marcelo-garcia-x-guard-system"
+      "url": "https://bjjgraph.org/Systems/Marcelo-Garcia-X-Guard-System"
     },
     {
       "@type": "ListItem",
       "position": 66,
       "name": "Champions Stay Present: Competition Mindset",
-      "url": "https://bjjgraph.org/Systems/mental-game-framework"
+      "url": "https://bjjgraph.org/Systems/Mental-Game-Framework"
     },
     {
       "@type": "ListItem",
       "position": 67,
       "name": "Mikey Musumeci: Berimbolo Variations",
-      "url": "https://bjjgraph.org/Systems/mikey-musumeci-berimbolo-system"
+      "url": "https://bjjgraph.org/Systems/Mikey-Musumeci-Berimbolo-System"
     },
     {
       "@type": "ListItem",
       "position": 68,
       "name": "No-Gi Guard-Passing Courses",
-      "url": "https://bjjgraph.org/Systems/modern-no-gi-passing-system"
+      "url": "https://bjjgraph.org/Systems/Modern-No-Gi-Passing-System"
     },
     {
       "@type": "ListItem",
       "position": 69,
       "name": "Neil Melanson: The Filthy Kimura",
-      "url": "https://bjjgraph.org/Systems/neil-melanson-kimura-system"
+      "url": "https://bjjgraph.org/Systems/Neil-Melanson-Kimura-System"
     },
     {
       "@type": "ListItem",
       "position": 70,
       "name": "No-Gi Competition: IBJJF and ADCC",
-      "url": "https://bjjgraph.org/Systems/no-gi-competition-approach"
+      "url": "https://bjjgraph.org/Systems/No-Gi-Competition-Approach"
     },
     {
       "@type": "ListItem",
       "position": 71,
       "name": "Power Ride: Craig Jones\u2019s Pinning System",
-      "url": "https://bjjgraph.org/Systems/no-gi-tactical-framework"
+      "url": "https://bjjgraph.org/Systems/No-Gi-Tactical-Framework"
     },
     {
       "@type": "ListItem",
       "position": 72,
       "name": "Priit Mihkelson: Turtle Defense and Exits",
-      "url": "https://bjjgraph.org/Systems/priit-mihkelson-turtle-defense-system"
+      "url": "https://bjjgraph.org/Systems/Priit-Mihkelson-Turtle-Defense-System"
     },
     {
       "@type": "ListItem",
       "position": 73,
       "name": "Roger Gracie: Closed Guard",
-      "url": "https://bjjgraph.org/Systems/roger-gracie-fundamental-system"
+      "url": "https://bjjgraph.org/Systems/Roger-Gracie-Fundamental-System"
     },
     {
       "@type": "ListItem",
       "position": 74,
       "name": "Eddie Bravo: Rubber Guard to Omoplata",
-      "url": "https://bjjgraph.org/Systems/rubber-guard-to-omoplata-system"
+      "url": "https://bjjgraph.org/Systems/Rubber-Guard-to-Omoplata-System"
     },
     {
       "@type": "ListItem",
       "position": 75,
       "name": "Rubber Guard and Triangle Attacks",
-      "url": "https://bjjgraph.org/Systems/rubber-guard-to-triangle-system"
+      "url": "https://bjjgraph.org/Systems/Rubber-Guard-to-Triangle-System"
     },
     {
       "@type": "ListItem",
       "position": 76,
       "name": "Ryan Hall: The Modern Triangle",
-      "url": "https://bjjgraph.org/Systems/ryan-hall-triangle-system"
+      "url": "https://bjjgraph.org/Systems/Ryan-Hall-Triangle-System"
     },
     {
       "@type": "ListItem",
       "position": 77,
       "name": "Sport Grappling and Self-Defense",
-      "url": "https://bjjgraph.org/Systems/self-defense-application-framework"
+      "url": "https://bjjgraph.org/Systems/Self-Defense-Application-Framework"
     },
     {
       "@type": "ListItem",
       "position": 78,
       "name": "Alex Enriquez: Wrestling Takedown Defense",
-      "url": "https://bjjgraph.org/Systems/standing-defense-strategy"
+      "url": "https://bjjgraph.org/Systems/Standing-Defense-Strategy"
     },
     {
       "@type": "ListItem",
       "position": 79,
       "name": "Straight Ankle Locks and Kneebars",
-      "url": "https://bjjgraph.org/Systems/straight-footlock-to-kneebar-chain"
+      "url": "https://bjjgraph.org/Systems/Straight-Footlock-to-Kneebar-Chain"
     },
     {
       "@type": "ListItem",
       "position": 80,
       "name": "John Danaher: Kimura Control and Attacks",
-      "url": "https://bjjgraph.org/Systems/submission-clinic-system"
+      "url": "https://bjjgraph.org/Systems/Submission-Clinic-System"
     },
     {
       "@type": "ListItem",
       "position": 81,
       "name": "Teaching BJJ: Explanation, Recall and Application",
-      "url": "https://bjjgraph.org/Systems/teaching-methodology-framework"
+      "url": "https://bjjgraph.org/Systems/Teaching-Methodology-Framework"
     },
     {
       "@type": "ListItem",
       "position": 82,
       "name": "Twister and Truck Entries",
-      "url": "https://bjjgraph.org/Systems/twister-system"
+      "url": "https://bjjgraph.org/Systems/Twister-System"
     },
     {
       "@type": "ListItem",
       "position": 83,
       "name": "Vagner Rocha: Float, Knee-Cut and Standing Passing",
-      "url": "https://bjjgraph.org/Systems/vagner-rocha-float-passing-system"
+      "url": "https://bjjgraph.org/Systems/Vagner-Rocha-Float-Passing-System"
     }
   ]
 }
@@ -543,7 +543,7 @@ description: "Compare BJJ course topics, find a useful starting chapter, and exp
       "@type": "ListItem",
       "position": 2,
       "name": "Systems",
-      "item": "https://bjjgraph.org/systems"
+      "item": "https://bjjgraph.org/Systems"
     }
   ]
 }

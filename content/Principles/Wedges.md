@@ -79,7 +79,7 @@ description: "Place a knee, shin, elbow, or forearm in useful space and support 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Wedges", "item": "https://bjjgraph.org/Principles/Wedges"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Place a knee, shin, elbow, or forearm in useful space and support 
   "@type": "DefinedTerm",
   "name": "Wedges",
   "description": "Wedges are body parts inserted into gaps to preserve space, redirect pressure, or block a movement route while you reposition.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

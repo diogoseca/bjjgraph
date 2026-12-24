@@ -4,7 +4,7 @@
 
 ---
 title: "Back Step Pass | BJJ Technique | BJJ Graph"
-description: "Master the Back Step Pass in BJJ. Escape leg entanglements from Inverted Guard to Side Control with systematic extraction and pressure mechanics."
+description: "The Back Step Pass takes your threatened leg out of Inverted Guard hooks. Shift onto the other leg, step back and away, then drive in with a crossface."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Step Pass in BJJ. Escape leg entanglements from In
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Step Pass",
-  "description": "Master the Back Step Pass in BJJ. Escape leg entanglements from Inverted Guard to Side Control with systematic extraction and pressure mechanics.",
+  "description": "The Back Step Pass takes your threatened leg out of Inverted Guard hooks. Shift onto the other leg, step back and away, then drive in with a crossface.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Back Step Pass in BJJ. Escape leg entanglements from In
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Step Pass", "item": "https://bjjgraph.org/Transitions/Back-Step-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Back Step Pass in BJJ. Escape leg entanglements from In
   "@type": "DefinedTerm",
   "name": "Back Step Pass",
   "description": "The Back Step Pass is a guard-passing technique where the top player steps the endangered leg backward at an angle to extract it from an inverted guard's leg entanglement, or to switch when the pass stalls from half guard or headquarters, then drives forward into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

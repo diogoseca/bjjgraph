@@ -149,19 +149,19 @@ description: "The short armbar from Dead Orchard uses the high triangle around b
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Dead Orchard Control",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Dead-Orchard-Control"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Dead-Orchard-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Dead-Orchard-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Dead-Orchard-Control/Attacker"
     }
   ]
 }

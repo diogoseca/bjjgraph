@@ -1,7 +1,7 @@
 {
   "name": "50-50 Guard to Single Leg X-Guard",
   "summary": "The 50-50 Guard to Single Leg X-Guard transition extracts your outside leg from the symmetrical 50-50 entanglement while retaining control of the opponent's trapped leg, converting a heel-hook-prone stalemate into an asymmetrical sweeping platform.",
-  "description": "Master the 50-50 Guard to Single Leg X-Guard transition in BJJ. Convert symmetrical leg entanglement into an asymmetrical sweeping platform.",
+  "description": "Going from 50-50 Guard to Single Leg X-Guard, you hide your heel, hip away and pull your outside leg free. Set butterfly and X hooks, then slide underneath.",
   "tags": [
     "bjj",
     "transition",
@@ -99,7 +99,7 @@
   ],
   "attacker": {
     "name": "50-50 Guard to Single Leg X-Guard Attacker",
-    "description": "How to execute 50-50 Guard to Single Leg X-Guard in BJJ. Complete attacking perspective with setup, execution steps, timing windows, and counter management.",
+    "description": "The 50-50 Guard to Single Leg X-Guard keeps hold of their trapped leg while you leave the tangle. Your inside leg becomes the X hook under their base.",
     "overview": "Executing the 50-50 Guard to Single Leg X-Guard transition requires understanding that you are converting a symmetrical defensive position into an asymmetrical offensive platform. The attacker's job is to extract the outside leg from the 50-50 entanglement while maintaining continuous control of opponent's trapped leg, then immediately establish the characteristic Single Leg X-Guard hooks that create sweep leverage. The entire movement hinges on a strong hip escape that creates the extraction angle, followed by precise hook placement that prevents opponent from following or disengaging.\n\nThe transition exploits a fundamental timing principle: opponent cannot simultaneously attack your heel and defend against positional change. When they commit focus to heel hook offense, their hip pressure and positional awareness decrease, creating the extraction window. Conversely, when they adjust grips or reposition for better control, their submission threat temporarily diminishes. Reading these commitment moments and executing during the correct window separates successful application from dangerous failed attempts that expose your knee to rotational force.",
     "key_principles": [
       "Extract outside leg first while maintaining inside hook control on opponent's trapped leg throughout the entire movement",
@@ -412,7 +412,7 @@
   },
   "defender": {
     "name": "50-50 Guard to Single Leg X-Guard Defender",
-    "description": "How to defend against 50-50 Guard to Single Leg X-Guard in BJJ. Recognition cues, defensive options, and strategies to maintain top position.",
+    "description": "Defending the 50-50 Guard to Single Leg X-Guard, drive your hips forward as they hip escape, attack their heel, or backstep out to stand and pass.",
     "overview": "Defending the 50-50 Guard to Single Leg X-Guard transition requires the top player to recognize the extraction attempt early and respond with specific counters that either maintain the 50-50 entanglement or exploit the vulnerability created by the movement. As the top player in 50-50, your dominant position gives you both submission opportunity and positional control. When opponent begins extracting their outside leg, they are temporarily abandoning the defensive symmetry that protects them, creating a window where your offensive options actually increase if you react correctly.\n\nThe defender's strategic framework centers on a simple principle: the transitioning player cannot simultaneously extract their leg and defend their heel. When they commit to the extraction hip escape, their heel becomes more accessible. When they focus on heel defense, they cannot complete the extraction. Your job is to recognize which phase they are in and attack the vulnerability of that phase. Early recognition of the hip escape motion is the single most important defensive skill, as it gives you the reaction time needed to choose the optimal counter.",
     "key_principles": [
       "Maintain constant hip pressure driving downward to prevent the lateral hip escape that enables leg extraction",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Toe Hold Control | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from toe hold control in BJJ. Complete guide to reading defensive reactions, transitioning attacks, and finishing the knee hyperextension."
+description: "The Kneebar from Toe Hold Control follows their defense of the toe hold. Clamp the thigh, let go of the foot, set your hips tight to the knee and bridge."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from toe hold control in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Toe Hold Control",
-  "description": "Master the kneebar from toe hold control in BJJ. Complete guide to reading defensive reactions, transitioning attacks, and finishing the knee hyperextension.",
+  "description": "The Kneebar from Toe Hold Control follows their defense of the toe hold. Clamp the thigh, let go of the foot, set your hips tight to the knee and bridge.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from toe hold control in BJJ. Complete guide to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Toe Hold Control", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Toe-Hold-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Toe Hold Control", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Toe-Hold-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the kneebar from toe hold control in BJJ. Complete guide to
   "@type": "DefinedTerm",
   "name": "Kneebar from Toe Hold Control",
   "description": "The kneebar from toe hold control is a chain submission that exploits an opponent's toe hold defense — straightening or rotating the trapped leg — by repositioning the hips against the back of the knee to force a hyperextension finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

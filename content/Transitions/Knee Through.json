@@ -1,6 +1,6 @@
 {
   "name": "Knee Through",
-  "description": "Master the Knee Through pass in BJJ. Systematic half guard passing technique using knee insertion and forward pressure to achieve side control.",
+  "description": "Knee Through passes Shin-to-Shin Guard. With a crossface and their near arm controlled, you drive your trapped knee straight through and settle in Side Control.",
   "tags": [
     "bjj",
     "guard passing",
@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Knee Through Attacker",
-    "description": "How to execute the Knee Through pass in BJJ. Complete attacking guide with setup requirements, step-by-step execution, and counter responses.",
+    "description": "Knee Through drives your trapped knee straight forward, not across. Put shoulder pressure on first, stack hips behind shoulders and free the leg.",
     "overview": "The Knee Through pass attacks from half guard top by driving the trapped knee forward in a straight line through the opponent's guard structure while maintaining crushing upper body pressure. This pass rewards patience and systematic control establishment over explosive movement. The key mechanical principle is that forward knee drive combined with aligned shoulder pressure creates a unified force vector that the bottom player cannot redirect with frames or hip escapes. Unlike passes that require you to create angles or change levels, the Knee Through succeeds through direct, relentless forward pressure that compresses the opponent's defensive structure until it collapses. Mastery requires understanding the precise sequence of upper body control, hip alignment, knee insertion, leg clearing, and immediate consolidation that transforms half guard top into dominant side control.",
     "key_principles": [
       "Establish dominant shoulder pressure before initiating any knee movement to compress defensive frames",
@@ -393,7 +393,7 @@
   },
   "defender": {
     "name": "Knee Through Defender",
-    "description": "How to defend the Knee Through pass in BJJ. Recognition cues, defensive options, escape strategies, and guard recovery techniques.",
+    "description": "Against Knee Through, keep off your back. Win the near side underhook, put a knee shield across their chest or hips, or shrimp away to break their line.",
     "overview": "Defending the Knee Through pass requires recognizing the attack early and disrupting the passer's control sequence before they align their pressure and begin driving the knee forward. The Knee Through is most dangerous when the top player has established dominant crossface pressure, denied your underhook, and aligned their hips behind their shoulders. Your defensive priority is to prevent this alignment from forming, and if it does form, to disrupt it before the knee begins its forward drive. The window for effective defense narrows dramatically once the knee is actively moving through your guard structure, so early recognition and immediate response are essential. Your primary defensive weapons are the underhook on the near side, the knee shield to create distance, hip escape movement to create angles, and deep half guard entry to completely change the positional dynamic. Each defensive option targets a different phase of the pass and becomes more or less available depending on how far the pass has progressed.",
     "key_principles": [
       "Win the underhook battle early because the near side underhook is your most powerful tool for preventing the pass and creating offensive opportunities",

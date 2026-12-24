@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva to X-Guard Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against De La Riva to X-Guard Transition in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "From on top, you stop De La Riva to X-Guard Transition while the hook is moving: drop your hips, stay square to them and strip the underhook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against De La Riva to X-Guard Transition in BJJ. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva to X-Guard Transition Defender",
-  "description": "How to defend against De La Riva to X-Guard Transition in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "From on top, you stop De La Riva to X-Guard Transition while the hook is moving: drop your hips, stay square to them and strip the underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against De La Riva to X-Guard Transition in BJJ. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

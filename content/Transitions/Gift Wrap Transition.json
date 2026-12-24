@@ -1,6 +1,6 @@
 {
   "name": "Gift Wrap Transition",
-  "description": "Master Gift Wrap Transition from High Mount in BJJ. Arm isolation technique to Gift Wrap control with systematic setup and execution strategies.",
+  "description": "The Gift Wrap Transition picks an exposed arm from High Mount, threads your arm under their armpit and drags that wrist across to the other shoulder.",
   "tags": [
     "bjj",
     "transition",
@@ -82,7 +82,7 @@
   ],
   "attacker": {
     "name": "Gift Wrap Transition Attacker",
-    "description": "How to execute Gift Wrap Transition in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Gift Wrap Transition begins in High Mount. Control an isolated wrist, thread under that armpit, switch the grip and drag the arm across their chest.",
     "overview": "The Gift Wrap Transition is a fundamental arm isolation technique executed from High Mount that establishes dominant control by trapping one of the opponent's arms across their own body. This transition removes half of the opponent's defensive capability in a single action, transforming an already dominant position into a submission-rich control point. The technique capitalizes on the high mount's proximity to the opponent's upper body, making arm isolation more accessible than from standard mount.\n\nStrategically, the Gift Wrap Transition serves as a gateway to multiple high-percentage attacks. Once the arm is trapped across the opponent's chest, the path to back control opens significantly, the rear naked choke becomes substantially easier to finish, and the free arm becomes an isolated target for straight armbar attacks. The position exemplifies modern positional methodology where control is systematically refined before submission attempts, creating situations where the defender faces multiple threats with reduced defensive tools.\n\nThe transition rewards patience and methodical execution. Rushing the arm isolation typically results in the opponent recovering their defensive posture, while careful setup and precise mechanics create an inescapable trap. Advanced practitioners use feints toward other submissions to bait defensive arm movements that facilitate the Gift Wrap entry, turning the opponent's defensive reactions into the mechanism of their own entrapment.",
     "key_principles": [
       "Isolate the arm before attempting to wrap - failed isolation attempts expose your position",
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Gift Wrap Transition Defender",
-    "description": "How to defend against Gift Wrap Transition in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Stopping the Gift Wrap Transition under High Mount: pull your arm in once they take the wrist, or strip the threading arm with both of your hands.",
     "overview": "Defending the Gift Wrap Transition requires recognizing the attack in its earliest stages and acting before the arm trap is consolidated. Once the Gift Wrap is fully established, defensive options diminish dramatically because half of your defensive tools are neutralized. The defender's strategy centers on preventing the arm isolation, maintaining elbow connection to the torso, and exploiting the attacker's weight shifts during the threading process to create escape opportunities.\n\nThe critical defensive window occurs between the moment the attacker begins targeting your arm and the moment the threading is completed. During this period, the attacker must redistribute weight, shift hand positioning, and commit to one side of your body - all of which create momentary instability in their mount control. Effective defenders learn to recognize these transitional moments and time explosive defensive actions to coincide with the attacker's commitment to the wrap.\n\nFrom a positional hierarchy perspective, the defender should prioritize keeping elbows tight and connected to the torso, preventing any single arm from being isolated away from centerline. If the wrap begins, the defender's immediate goal shifts to preventing completion by fighting the grip transfer and using bridges timed to the attacker's threading motion. Understanding that the attacker needs both hands temporarily committed to the wrap creates a brief window where neither choking nor secondary control is active.",
     "key_principles": [
       "Keep elbows pinned tight to your ribs at all times - arm isolation is the prerequisite for every Gift Wrap entry",

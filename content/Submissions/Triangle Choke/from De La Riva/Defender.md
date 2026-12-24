@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from De La Riva Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle from De La Riva in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Triangle Choke from De La Riva begins before the leg swims over: posture up and strip the hook. Later, stack them or draw your arm out."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Triangle from De La Riva in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from De La Riva Defender",
-  "description": "How to defend against Triangle from De La Riva in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Triangle Choke from De La Riva begins before the leg swims over: posture up and strip the hook. Later, stack them or draw your arm out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Triangle from De La Riva in BJJ. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from De La Riva",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-De-La-Riva"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-De-La-Riva/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-De-La-Riva/Defender"
     }
   ]
 }

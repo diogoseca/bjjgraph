@@ -27,8 +27,8 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Crackhead Control", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Crackhead-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Crackhead Control", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Crackhead-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
   "@type": "DefinedTerm",
   "name": "Omoplata from Crackhead Control",
   "description": "An omoplata from Crackhead Control requires releasing the reinforcing clinch, isolating one shoulder with the leg, and establishing finishing control before applying pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

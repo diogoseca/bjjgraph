@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Backside 50-50 | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Backside 50-50 in BJJ. Complete guide to leg isolation, finishing mechanics, and defense from this dominant leg entanglement position."
+description: "The Kneebar from Backside 50-50 swaps the heel threat for the straight leg. Hold the heel, swing your hips across, triangle the leg and extend slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Backside 50-50 in BJJ. Complete guide to l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Backside 50-50",
-  "description": "Master the kneebar from Backside 50-50 in BJJ. Complete guide to leg isolation, finishing mechanics, and defense from this dominant leg entanglement position.",
+  "description": "The Kneebar from Backside 50-50 swaps the heel threat for the straight leg. Hold the heel, swing your hips across, triangle the leg and extend slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from Backside 50-50 in BJJ. Complete guide to l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Backside-50-50" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the kneebar from Backside 50-50 in BJJ. Complete guide to l
   "@type": "DefinedTerm",
   "name": "Kneebar from Backside 50-50",
   "description": "The kneebar from Backside 50-50 is a leg-lock submission where the top player isolates the opponent's trapped leg, pivots perpendicular, and hyperextends the knee against the hips as a fulcrum to attack the cruciate ligaments.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount | BJJ Position Guide | BJJ Graph"
-description: "Master S Mount in BJJ - the ultimate armbar setup position. Complete technical guide covering control mechanics, submission chains, and transition strategies from both perspectives."
+description: "S Mount sits you sideways across a flattened opponent, one leg over the head and one across the torso. The near arm is isolated for an immediate armbar."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master S Mount in BJJ - the ultimate armbar setup position. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount",
-  "description": "Master S Mount in BJJ - the ultimate armbar setup position. Complete technical guide covering control mechanics, submission chains, and transition strategies from both perspectives.",
+  "description": "S Mount sits you sideways across a flattened opponent, one leg over the head and one across the torso. The near arm is isolated for an immediate armbar.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master S Mount in BJJ - the ultimate armbar setup position. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "S Mount", "item": "https://bjjgraph.org/Positions/S-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "S Mount", "item": "https://bjjgraph.org/Positions/Mount/S-Mount" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master S Mount in BJJ - the ultimate armbar setup position. Comple
   "@type": "DefinedTerm",
   "name": "S Mount",
   "description": "S Mount is a dominant mount variation where the top player sits perpendicular to a flattened opponent, one leg over the head and one across the torso, isolating the near arm to create a near-inescapable armbar threat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -213,7 +213,7 @@ Historically, S Mount has been a fundamental component of Japanese judo groundwo
 
 - ❌ **Attempting to sit up or crunch toward opponent while arm is trapped**
   - Consequence: Feeds arm deeper into opponent's control, makes armbar completion easier by removing defensive space
-  - ✅ Correction: Stay flat or slightly turned away, create frames with free arm, escape hips away from opponent
+  - ✅ Correction: Stay flat with square shoulders, create frames with free arm, escape hips away from opponent
 
 - ❌ **Failing to control opponent's near leg with free hand during escape attempts**
   - Consequence: Opponent easily steps over head to complete armbar or transitions to mounted triangle

@@ -123,19 +123,19 @@ description: "Defend against the calf slicer from Honey Hole. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Honey-Hole/Defender"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Honey-Hole/Defender"
     }
   ]
 }

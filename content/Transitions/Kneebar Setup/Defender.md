@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar Setup in BJJ. Recognition cues, defensive options, and escape strategies from Outside Ashi-Garami."
+description: "On top in Outside Ashi-Garami, stop the Kneebar Setup by bending your knee and hiding the heel. Step over toward them or stack them before it locks."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Kneebar Setup in BJJ. Recognition cues, defe
       "name": "They have your ankle on their chest and are elevating their hips; what is your priority?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At this late stage, your immediate priority is to rotate your hip and turn your body toward the attacker to relieve extension pressure on the knee. Simultaneously, use your free hand to fight their grip on your ankle and your free leg to push against their hip to create separation. If you cannot break free within seconds, tap rather than risk ligament damage—the knee provides very little warning before injury."
+        "text": "At this late stage, first keep the knee bent: pull your heel toward your glute. Only while it stays bent, turn your body toward the attacker to relieve the pressure. Simultaneously, use your free hand to fight their grip on your ankle and your free leg to push against their hip to create separation. If they pull the leg straight and you cannot bend it again at once, tap rather than risk ligament damage—the knee provides very little warning before injury."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Kneebar Setup in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Setup Defender",
-  "description": "How to defend against Kneebar Setup in BJJ. Recognition cues, defensive options, and escape strategies from Outside Ashi-Garami.",
+  "description": "On top in Outside Ashi-Garami, stop the Kneebar Setup by bending your knee and hiding the heel. Step over toward them or stack them before it locks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Kneebar Setup in BJJ. Recognition cues, defe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

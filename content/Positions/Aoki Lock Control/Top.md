@@ -110,13 +110,13 @@ description: "Aoki Lock Control top perspective: A turned-out foot enclosed besi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Aoki Lock Control Top",
-      "item": "https://bjjgraph.org/Positions/Aoki-Lock-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Aoki-Lock-Control/Top"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Boot Defense from Toe Hold | BJJ Technique | BJJ Graph"
-description: "Master the Boot Defense from Toe Hold in BJJ. Complete guide covering ankle rigidity mechanics, grip escape sequences, and guard recovery from leg entanglement."
+description: "Boot Defense from Toe Hold points your toes and turns the foot inward, making it rigid. That buys time to strip their grips and recover Open Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Boot Defense from Toe Hold in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boot Defense from Toe Hold",
-  "description": "Master the Boot Defense from Toe Hold in BJJ. Complete guide covering ankle rigidity mechanics, grip escape sequences, and guard recovery from leg entanglement.",
+  "description": "Boot Defense from Toe Hold points your toes and turns the foot inward, making it rigid. That buys time to strip their grips and recover Open Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Boot Defense from Toe Hold in BJJ. Complete guide cover
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Boot Defense from Toe Hold", "item": "https://bjjgraph.org/Transitions/Boot-Defense-from-Toe-Hold" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Boot Defense from Toe Hold in BJJ. Complete guide cover
   "@type": "DefinedTerm",
   "name": "Boot Defense from Toe Hold",
   "description": "Boot Defense from Toe Hold is a leg-lock escape where the trapped player plantarflexes and internally rotates the foot into a rigid, boot-like structure that resists the toe hold's rotational torque, buying time to grip-fight and extract the leg.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -114,7 +114,7 @@ Strategic deployment requires reading the toe hold threat early in the grip esta
 
 - Internal foot rotation and plantarflexion work together to create maximum ankle rigidity against the rotational pressure vector
 
-- The boot is a temporary shield lasting three to five seconds, not a permanent defense—you must progress to grip fighting immediately
+- The boot is a short, temporary shield, not a permanent defense—you must progress to grip fighting immediately
 
 - Two-on-one wrist control on the opponent's top grip hand is the highest-priority target for breaking the figure-four chain
 

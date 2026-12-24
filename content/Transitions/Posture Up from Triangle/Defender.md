@@ -121,7 +121,7 @@ description: "Defend against the Posture Up from Triangle in BJJ. Maintain trian
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

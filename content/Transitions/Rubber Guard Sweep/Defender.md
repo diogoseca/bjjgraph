@@ -4,7 +4,7 @@
 
 ---
 title: "Rubber Guard Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Rubber Guard Sweep from top position. Recognition cues, base maintenance, and counter-strategies to prevent being swept to bottom mount."
+description: "Countering the Rubber Guard Sweep from on top, keep your hips low and a hand ready. Post it wide on the sweep side, flatten them or pull your arm free."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend the Rubber Guard Sweep from top position. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rubber Guard Sweep Defender",
-  "description": "Learn to defend the Rubber Guard Sweep from top position. Recognition cues, base maintenance, and counter-strategies to prevent being swept to bottom mount.",
+  "description": "Countering the Rubber Guard Sweep from on top, keep your hips low and a hand ready. Post it wide on the sweep side, flatten them or pull your arm free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to defend the Rubber Guard Sweep from top position. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

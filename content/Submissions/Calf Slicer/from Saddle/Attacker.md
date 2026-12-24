@@ -149,19 +149,19 @@ description: "Step-by-step guide to finishing the calf slicer from saddle positi
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Saddle/Attacker"
     }
   ]
 }

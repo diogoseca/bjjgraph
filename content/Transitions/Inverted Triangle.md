@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Triangle | BJJ Technique | BJJ Graph"
-description: "Master the Inverted Triangle in BJJ. Reverse-angle triangle choke when opponent defends standard triangle by turning shoulder inward. Complete execution guide."
+description: "When they turn the trapped shoulder inward in your triangle, the Inverted Triangle pivots on your shoulder, swings your hips around and locks in reverse."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inverted Triangle in BJJ. Reverse-angle triangle choke 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Triangle",
-  "description": "Master the Inverted Triangle in BJJ. Reverse-angle triangle choke when opponent defends standard triangle by turning shoulder inward. Complete execution guide.",
+  "description": "When they turn the trapped shoulder inward in your triangle, the Inverted Triangle pivots on your shoulder, swings your hips around and locks in reverse.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Inverted Triangle in BJJ. Reverse-angle triangle choke 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inverted Triangle", "item": "https://bjjgraph.org/Transitions/Inverted-Triangle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Inverted Triangle in BJJ. Reverse-angle triangle choke 
   "@type": "DefinedTerm",
   "name": "Inverted Triangle",
   "description": "The Inverted Triangle is a reverse-angle triangle choke launched from triangle control when the opponent turns their trapped shoulder inward, requiring a 180-degree hip rotation to compress the carotids from behind their neck.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

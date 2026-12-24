@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Break and Face Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Grip Break and Face in BJJ. Recognition cues, defensive options, and strategies to maintain standing back control."
+description: "Defending your Standing Back Control from Grip Break and Face: keep your hands clasped, hook their legs, and circle with them when they start to turn."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against Grip Break and Face in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Break and Face Defender",
-  "description": "How to defend against Grip Break and Face in BJJ. Recognition cues, defensive options, and strategies to maintain standing back control.",
+  "description": "Defending your Standing Back Control from Grip Break and Face: keep your hands clasped, hook their legs, and circle with them when they start to turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend against Grip Break and Face in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

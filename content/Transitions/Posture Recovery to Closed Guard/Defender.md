@@ -129,7 +129,7 @@ description: "Posture Recovery to Closed Guard (defender): Establish the first h
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

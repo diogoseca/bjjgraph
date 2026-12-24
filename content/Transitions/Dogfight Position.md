@@ -27,7 +27,7 @@ description: "The bottom player counters a leg-weave pass by establishing an und
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Dogfight Position", "item": "https://bjjgraph.org/Transitions/Dogfight-Position" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The bottom player counters a leg-weave pass by establishing an und
   "@type": "DefinedTerm",
   "name": "Dogfight Position",
   "description": "The bottom player counters a leg-weave pass by establishing an underhook and far-leg connection, then rising into dogfight without assuming a completed sweep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Williams Guard Top defense and passing strategies. Learn to defend shoulder lock threats, extract trapped arm, and complete guard passes from this unique position."
+description: "Williams Guard Top means passing with your shoulder under threat. Keep the arm from being fully turned, base on your free hand and legs and ease it out."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Williams Guard Top defense and passing strategies. Learn to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Williams Guard Top",
-  "description": "Master Williams Guard Top defense and passing strategies. Learn to defend shoulder lock threats, extract trapped arm, and complete guard passes from this unique position.",
+  "description": "Williams Guard Top means passing with your shoulder under threat. Keep the arm from being fully turned, base on your free hand and legs and ease it out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Williams Guard Top defense and passing strategies. Learn to
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Williams Guard Top",
-      "item": "https://bjjgraph.org/Positions/Williams-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Williams-Guard/Top"
     }
   ]
 }

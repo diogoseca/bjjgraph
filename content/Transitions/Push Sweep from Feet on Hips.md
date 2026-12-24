@@ -4,7 +4,7 @@
 
 ---
 title: "Push Sweep from Feet on Hips | BJJ Technique | BJJ Graph"
-description: "Master the push sweep from feet on hips guard in BJJ. Complete guide covering timing, leg extension mechanics, and follow-up strategies to top position."
+description: "The Push Sweep from Feet on Hips times a two-leg push to their weight coming forward. Grip, pull, extend both legs to send them back and sit up at once."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the push sweep from feet on hips guard in BJJ. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Push Sweep from Feet on Hips",
-  "description": "Master the push sweep from feet on hips guard in BJJ. Complete guide covering timing, leg extension mechanics, and follow-up strategies to top position.",
+  "description": "The Push Sweep from Feet on Hips times a two-leg push to their weight coming forward. Grip, pull, extend both legs to send them back and sit up at once.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the push sweep from feet on hips guard in BJJ. Complete gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Push Sweep from Feet on Hips", "item": "https://bjjgraph.org/Transitions/Push-Sweep-from-Feet-on-Hips" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the push sweep from feet on hips guard in BJJ. Complete gui
   "@type": "DefinedTerm",
   "name": "Push Sweep from Feet on Hips",
   "description": "The Push Sweep from Feet on Hips is an open-guard sweep where the bottom player times a bilateral leg extension against the opponent's forward weight, projecting them backward to come up into a top or standing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

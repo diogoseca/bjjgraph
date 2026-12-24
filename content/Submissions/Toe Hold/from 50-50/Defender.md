@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Toe Hold from 50-50 in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Toe Hold from 50-50 starts with breaking their figure four before the chest joins it. Pull your foot back, or turn with a partly locked twist."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Toe Hold from 50-50 in BJJ. Recognition, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from 50-50 Defender",
-  "description": "How to defend against Toe Hold from 50-50 in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Toe Hold from 50-50 starts with breaking their figure four before the chest joins it. Pull your foot back, or turn with a partly locked twist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "How to defend against Toe Hold from 50-50 in BJJ. Recognition, esc
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from 50-50",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-50-50"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-50-50/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-50-50/Defender"
     }
   ]
 }
@@ -341,7 +341,7 @@ Rotate with the toe hold pressure to alleviate torque, then use the rotational m
 
 ### 4. Tapping too late or trying to be tough through ankle pressure in training
 
-- **Consequence**: Ankle ligament tears and joint capsule damage that can sideline you for weeks to months. Unlike chokes where you may safely go unconscious, ankle locks cause permanent structural damage that accumulates over time.
+- **Consequence**: Ankle ligament tears and joint capsule damage that can sideline you for weeks to months. Ankle locks cause permanent structural damage that accumulates over time.
 - **Correction**: Tap immediately at the first sensation of uncomfortable pressure on your ankle in training. There is no honor in enduring ankle lock pressure. Tap early, reset, and work on preventing the position rather than surviving the finish.
 
 ### 5. Leaving your free leg passive and uninvolved in the defensive sequence

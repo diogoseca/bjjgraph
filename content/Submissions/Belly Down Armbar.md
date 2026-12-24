@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar | BJJ Submission Family | BJJ Graph"
-description: "Master the Belly Down Armbar in BJJ. Complete guide with safety protocols, precise setup from turtle and scrambles, and finishing mechanics for this high-percentage joint lock."
+description: "The Belly Down Armbar finishes face down, stretching an exposed arm against the mat. It shows up on turtled opponents and in scrambles as they defend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Belly Down Armbar in BJJ. Complete guide with safety pr
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Belly Down Armbar",
-  "description": "Master the Belly Down Armbar in BJJ. Complete guide with safety protocols, precise setup from turtle and scrambles, and finishing mechanics for this high-percentage joint lock.",
+  "description": "The Belly Down Armbar finishes face down, stretching an exposed arm against the mat. It shows up on turtled opponents and in scrambles as they defend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Belly Down Armbar in BJJ. Complete guide with safety pr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Belly Down Armbar in BJJ. Complete guide with safety pr
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar",
   "description": "The Belly Down Armbar is a face-down (prone) armbar that isolates and hyperextends an exposed arm against the mat, finishing turtled or scrambling opponents when traditional leg-controlled armbars from guard or mount are unavailable.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

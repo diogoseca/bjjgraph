@@ -1,7 +1,7 @@
 {
   "name": "North-South to Kimura",
   "summary": "North-South to Kimura is a top-control submission setup that isolates the opponent's near-side arm from the North-South pin and locks a figure-four grip to advance into the Kimura Trap, threatening a high-percentage shoulder lock.",
-  "description": "Master North-South to Kimura transition in BJJ. Step-by-step arm isolation and figure-four grip control from dominant top position to Kimura Trap.",
+  "description": "North-South to Kimura takes the near arm from your pin. You pull the wrist across their body, lock a figure four grip and move into the Kimura Trap.",
   "tags": [
     "bjj",
     "transition",
@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "North-South to Kimura Attacker",
-    "description": "How to execute North-South to Kimura in BJJ. Attacking perspective with setup, execution steps, and counters for securing the Kimura Trap.",
+    "description": "North-South to Kimura uses your hand under their near arm to isolate it. Pull the wrist across their body, take the figure four and shift toward their head.",
     "overview": "The North-South to Kimura transition is executed from one of BJJ's most dominant pinning positions. The attacker uses perpendicular chest-to-chest pressure to pin the opponent's shoulders flat, then systematically isolates the near-side arm and feeds it across the body to establish the figure-four Kimura grip. The technique capitalizes on the bottom player's severely compromised mobility under North-South pressure, where effective defensive framing is difficult and arm exposure is common during escape attempts. The attacker must maintain continuous downward pressure throughout the grip transition phase, as any momentary weight shift creates space for the opponent to turn, bridge, or recover guard. Once the Kimura grip is locked with elbows tight and proper wrist-to-wrist connection, the attacker adjusts body angle to establish the Kimura Trap control position, from which multiple finishing and transitional options become available. The position's effectiveness stems from combining positional dominance with joint lock control, creating an overwhelming double-threat that forces the defender into increasingly compromised defensive choices.",
     "key_principles": [
       "Maintain constant chest-to-chest pressure throughout the transition to prevent opponent escape and keep shoulders pinned",
@@ -445,7 +445,7 @@
   },
   "defender": {
     "name": "North-South to Kimura Defender",
-    "description": "How to defend against North-South to Kimura in BJJ. Recognition cues, defensive options, and escape strategies from bottom position.",
+    "description": "Defending North-South to Kimura, you pinch your elbows to your ribs and grip your belt, shorts or own hands so your arm cannot be fed across your body.",
     "overview": "Defending the North-South to Kimura transition requires early recognition and disciplined arm management from the bottom position. The defender faces a significant positional disadvantage: their shoulders are pinned under the attacker's perpendicular chest pressure, their hip mobility is restricted, and breathing is labored. The primary defensive strategy centers on preventing arm isolation before the Kimura grip is established, as once the figure-four is locked with proper depth, escape becomes exponentially more difficult. Defenders must understand the sequential nature of the attack - arm exposure, wrist control, cross-body feed, figure-four grip, angle adjustment - and interrupt the chain at the earliest possible stage. Keeping elbows pinched tight to the ribs, fighting for inside wrist control, and timing defensive movements to the attacker's weight shifts are the cornerstones of effective defense. When prevention fails and the grip is established, the defender must choose between turning into the attacker to relieve shoulder pressure (risking back exposure), bridging explosively during the attacker's angle adjustment phase, or inserting a knee to recover half guard. Each defensive option carries specific risks and rewards that must be weighed against the attacker's progression toward the finish.",
     "key_principles": [
       "Keep elbows pinched tight to your ribs at all times to prevent arm isolation - never let your arm extend away from your torso",

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Escape Position Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master finishing the triangle from the attacking guard position in BJJ. Complete guide covering angle, posture control, the choke finish, and chaining to armbar, omoplata, and the back with 50-75% success rates across skill levels."
+description: "Triangle Escape Position Bottom is the side with the legs locked. Win the angle before you squeeze, pull the head down and pin the wrist to your chest."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Master finishing the triangle from the attacking guard position in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Escape Position Bottom",
-  "description": "Master finishing the triangle from the attacking guard position in BJJ. Complete guide covering angle, posture control, the choke finish, and chaining to armbar, omoplata, and the back with 50-75% success rates across skill levels.",
+  "description": "Triangle Escape Position Bottom is the side with the legs locked. Win the angle before you squeeze, pull the head down and pin the wrist to your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -134,13 +134,13 @@ description: "Master finishing the triangle from the attacking guard position in
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Escape Position Bottom",
-      "item": "https://bjjgraph.org/Positions/Triangle-Escape-Position-Bottom"
+      "item": "https://bjjgraph.org/Positions/Triangle-Escape-Position/Bottom"
     }
   ]
 }

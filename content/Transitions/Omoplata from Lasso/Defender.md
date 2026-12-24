@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Lasso Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the Omoplata from Lasso Guard as the top player. Recognition cues, posture management, escape timing, and counter-attack strategies for preventing the shoulder lock entry."
+description: "Stop the Omoplata from Lasso as their hips begin to turn. Posture up and pull your elbow to your hip, or step over the leg coming toward your shoulder."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and counter the Omoplata from Lasso Guard as the t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Lasso Defender",
-  "description": "Learn to defend and counter the Omoplata from Lasso Guard as the top player. Recognition cues, posture management, escape timing, and counter-attack strategies for preventing the shoulder lock entry.",
+  "description": "Stop the Omoplata from Lasso as their hips begin to turn. Posture up and pull your elbow to your hip, or step over the leg coming toward your shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend and counter the Omoplata from Lasso Guard as the t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

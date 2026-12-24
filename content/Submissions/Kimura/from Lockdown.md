@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Lockdown | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Lockdown in BJJ. Learn how the lockdown half guard creates unique shoulder lock opportunities with trapped-leg control mechanics."
+description: "The Kimura from Lockdown stretches the top player with your legs to break posture. Overhook the near arm, slide down to the wrist, angle out and rotate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Lockdown in BJJ. Learn how the lockdown hal
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Lockdown",
-  "description": "Master the Kimura from Lockdown in BJJ. Learn how the lockdown half guard creates unique shoulder lock opportunities with trapped-leg control mechanics.",
+  "description": "The Kimura from Lockdown stretches the top player with your legs to break posture. Overhook the near arm, slide down to the wrist, angle out and rotate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Lockdown in BJJ. Learn how the lockdown hal
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Lockdown", "item": "https://bjjgraph.org/Submissions/Kimura-from-Lockdown" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Lockdown", "item": "https://bjjgraph.org/Submissions/Kimura/from-Lockdown" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Kimura from Lockdown in BJJ. Learn how the lockdown hal
   "@type": "DefinedTerm",
   "name": "Kimura from Lockdown",
   "description": "The Kimura from Lockdown is a 10th Planet half guard shoulder lock where the bottom player uses the figure-four leg entanglement to break the opponent's posture and isolate the near arm for a rotational shoulder submission.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

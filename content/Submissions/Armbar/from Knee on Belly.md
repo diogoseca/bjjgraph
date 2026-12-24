@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Knee on Belly | BJJ Submission | BJJ Graph"
-description: "Master the armbar from knee on belly in BJJ. Complete guide to setup, execution, defense, and finishing mechanics from this dynamic dominant position."
+description: "A push against your knee gives the Armbar from Knee on Belly its arm. Hold the wrist in two hands, bring a leg across their head and lower your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the armbar from knee on belly in BJJ. Complete guide to set
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Knee on Belly",
-  "description": "Master the armbar from knee on belly in BJJ. Complete guide to setup, execution, defense, and finishing mechanics from this dynamic dominant position.",
+  "description": "A push against your knee gives the Armbar from Knee on Belly its arm. Hold the wrist in two hands, bring a leg across their head and lower your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the armbar from knee on belly in BJJ. Complete guide to set
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Armbar-from-Knee-on-Belly" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Armbar/from-Knee-on-Belly" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the armbar from knee on belly in BJJ. Complete guide to set
   "@type": "DefinedTerm",
   "name": "Armbar from Knee on Belly",
   "description": "The armbar from knee on belly is a joint lock that traps the bottom player's arm when they push against the knee, then swings a leg over their head to hyperextend the elbow for the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

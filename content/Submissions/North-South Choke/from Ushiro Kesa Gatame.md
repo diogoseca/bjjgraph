@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Ushiro Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the North-South Choke from Ushiro Kesa Gatame Hold. Complete finishing mechanics, escape strategies, and progressive training drills for BJJ grapplers."
+description: "The North-South Choke from Ushiro Kesa Gatame begins facing their legs. Pin the far arm, slip your near arm under the neck and swing your hips round."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Choke from Ushiro Kesa Gatame Hold. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Ushiro Kesa Gatame",
-  "description": "Master the North-South Choke from Ushiro Kesa Gatame Hold. Complete finishing mechanics, escape strategies, and progressive training drills for BJJ grapplers.",
+  "description": "The North-South Choke from Ushiro Kesa Gatame begins facing their legs. Pin the far arm, slip your near arm under the neck and swing your hips round.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the North-South Choke from Ushiro Kesa Gatame Hold. Complet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Ushiro-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Ushiro-Kesa-Gatame" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the North-South Choke from Ushiro Kesa Gatame Hold. Complet
   "@type": "DefinedTerm",
   "name": "North-South Choke from Ushiro Kesa Gatame",
   "description": "The North-South Choke from Ushiro Kesa Gatame Hold is a bilateral blood choke that converts the reverse scarf pin into carotid compression by threading the choking arm beneath the opponent's neck and shifting the hips into north-south alignment.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

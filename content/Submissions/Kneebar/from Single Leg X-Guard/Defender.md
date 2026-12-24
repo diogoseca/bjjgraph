@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Single Leg X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. Recognition, hook retraction, escape paths, and defensive strategies for the guard player."
+description: "In Single Leg X-Guard, a Kneebar starts with them grabbing your foot, so pull your hooks back at once. If they step round, sit up and bend that knee deeply."
 ---
 
 
@@ -53,7 +53,7 @@ description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. 
       "name": "Why tap as soon as kneebar finishing pressure begins instead of trying a late escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Unlike chokes where unconsciousness provides a gradual progression, knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound injury risk. The cost of tapping is restarting the roll; the cost of a late escape attempt is potentially 6-12 months of surgical recovery."
+        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound injury risk. The cost of tapping is restarting the roll; the cost of a late escape attempt is potentially 6-12 months of surgical recovery."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Single Leg X-Guard Defender",
-  "description": "How to defend against the kneebar from Single Leg X-Guard in BJJ. Recognition, hook retraction, escape paths, and defensive strategies for the guard player.",
+  "description": "In Single Leg X-Guard, a Kneebar starts with them grabbing your foot, so pull your hooks back at once. If they step round, sit up and bend that knee deeply.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Single Leg X-Guard",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Single-Leg-X-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Single-Leg-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Single-Leg-X-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Single-Leg-X-Guard/Defender"
     }
   ]
 }

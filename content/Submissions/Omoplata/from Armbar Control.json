@@ -1,7 +1,7 @@
 {
   "name": "Omoplata from Armbar Control",
   "summary": "The Omoplata from Armbar Control is a chain shoulder lock where the attacker exploits the opponent's bent-arm armbar defense by swinging a leg over their head to trap and internally rotate the shoulder for the tap.",
-  "description": "Master the omoplata from armbar control in BJJ. Complete guide covering chain attack mechanics, finishing details, defensive strategies, and training drills.",
+  "description": "The Omoplata from Armbar Control answers a bent arm. Keep the wrist, swing your far leg over their head, sit up and hold the far hip so they cannot roll.",
   "tags": [
     "bjj",
     "submission",
@@ -155,7 +155,7 @@
   ],
   "attacker": {
     "name": "Omoplata from Armbar Control Attacker",
-    "description": "Learn to attack the omoplata from armbar control position. Step-by-step execution guide with counters, common errors, and progressive training methods.",
+    "description": "The Omoplata from Armbar Control turns their defense into your chance. As the arm bends, keep the wrist, open your legs and swing the far one over the head.",
     "overview": "Attacking the omoplata from armbar control requires recognizing the precise moment your opponent bends their trapped arm and immediately transitioning your leg position to trap the shoulder. The technical challenge lies in maintaining wrist control throughout the leg-swing phase — releasing the wrist prematurely allows arm extraction and complete position loss. Advanced execution involves a seamless flow from the supine armbar position to an upright seated omoplata, using explosive hip rotation to close the transition window. The finish demands patient, progressive shoulder rotation with far hip control preventing the forward roll escape that serves as the opponent's primary defensive option.",
     "key_principles": [
       "Treat the arm bend defense as an opportunity rather than a setback — the omoplata chain makes armbar control more dangerous, not less",
@@ -554,12 +554,12 @@
       },
       {
         "question": "Omoplata defense: when do you tap to prevent injury?",
-        "answer": "Tap immediately when you feel your shoulder being forced into internal rotation beyond your comfortable range and you cannot execute any remaining escape option. If the attacker has seated position with hip control established and your shoulder is rotating despite your defensive efforts, the mechanical advantage has shifted irreversibly. Tap before you feel sharp pain or a popping sensation — the shoulder joint can suffer permanent damage quickly once the rotational threshold is exceeded. Never hesitate to tap early in training.",
+        "answer": "Tap immediately when you feel your shoulder being forced toward the end of your comfortable range and you cannot stop it. If the attacker has seated position with hip control established and your shoulder is rotating despite your defensive efforts, the mechanical advantage has shifted irreversibly. Tap before you feel sharp pain or a popping sensation — the shoulder joint can suffer permanent damage quickly once the rotational threshold is exceeded. Never hesitate to tap early in training.",
         "safety_critical": true,
         "answer_line": "Shoulder rotating, escape gone",
         "distractors": {
           "plausible": [
-            "The instant your arm is trapped",
+            "When the pain becomes sharp",
             "Only once you're flat on your back"
           ],
           "trap": [

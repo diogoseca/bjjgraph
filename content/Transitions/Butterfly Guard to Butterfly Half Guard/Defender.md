@@ -121,7 +121,7 @@ description: "Defend against butterfly hook clearing from bottom butterfly guard
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

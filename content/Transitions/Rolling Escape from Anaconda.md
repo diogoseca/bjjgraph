@@ -27,7 +27,7 @@ description: "An Anaconda escape must first address the head-and-arm enclosure; 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling Escape from Anaconda", "item": "https://bjjgraph.org/Transitions/Rolling-Escape-from-Anaconda" }
   ]
 }
@@ -77,7 +77,7 @@ description: "An Anaconda escape must first address the head-and-arm enclosure; 
   "@type": "DefinedTerm",
   "name": "Rolling Escape from Anaconda",
   "description": "An Anaconda escape must first address the head-and-arm enclosure; a roll is conditional on an open neck space and does not automatically create Dead Orchard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

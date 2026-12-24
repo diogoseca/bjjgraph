@@ -4,7 +4,7 @@
 
 ---
 title: "Clinch Top | BJJ Position Guide | BJJ Graph"
-description: "Master the clinch position in BJJ with comprehensive grip fighting, takedown setups, and standing control strategies for gi and no-gi grappling."
+description: "Clinch Top is about winning head position and grips. Press your forehead in, take underhooks, break their posture and keep your own stance stable."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master the clinch position in BJJ with comprehensive grip fighting
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clinch Top",
-  "description": "Master the clinch position in BJJ with comprehensive grip fighting, takedown setups, and standing control strategies for gi and no-gi grappling.",
+  "description": "Clinch Top is about winning head position and grips. Press your forehead in, take underhooks, break their posture and keep your own stance stable.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master the clinch position in BJJ with comprehensive grip fighting
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Clinch Top",
-      "item": "https://bjjgraph.org/Positions/Clinch-Top"
+      "item": "https://bjjgraph.org/Positions/Clinch/Top"
     }
   ]
 }

@@ -129,19 +129,19 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Double Sleeve Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Double-Sleeve-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Double-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Double-Sleeve-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Double-Sleeve-Guard/Defender"
     }
   ]
 }

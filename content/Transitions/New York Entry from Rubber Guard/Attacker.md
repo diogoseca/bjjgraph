@@ -161,7 +161,7 @@ description: "Execute the New York entry from Rubber Guard with precise overhook
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

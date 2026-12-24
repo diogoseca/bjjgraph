@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Americana from Ushiro Kesa Gatame, covering recognition cues, grip defense, escape paths, and guard recovery options."
+description: "In Ushiro Kesa Gatame you cannot frame on their face. Against the Americana, hold your own belt, lapel or far hip so they cannot pull your far arm away."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the Americana from Ushiro Kesa Ga
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Ushiro Kesa Gatame Defender",
-  "description": "Complete defensive guide against the Americana from Ushiro Kesa Gatame, covering recognition cues, grip defense, escape paths, and guard recovery options.",
+  "description": "In Ushiro Kesa Gatame you cannot frame on their face. Against the Americana, hold your own belt, lapel or far hip so they cannot pull your far arm away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Complete defensive guide against the Americana from Ushiro Kesa Ga
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Ushiro Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Ushiro-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Ushiro-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Ushiro-Kesa-Gatame/Defender"
     }
   ]
 }
@@ -277,7 +277,7 @@ Defending the Americana from Ushiro Kesa Gatame demands immediate recognition of
 
 - Bridge toward trapped arm side to create space, execute hip escape, insert knee for half guard recovery
 - Grip fight to prevent wrist isolation, then turn into the attacker to close distance and work to recover closed guard or half guard
-- If figure-four is locked but rotation has not begun, straighten the arm explosively while bridging simultaneously to break the grip configuration
+- If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration
 
 
 </section>

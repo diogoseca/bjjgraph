@@ -1,6 +1,6 @@
 {
   "name": "Toss Pass from Double Unders",
-  "description": "Master the Toss Pass from Double Unders in BJJ. Explosive guard pass redirecting opponent's legs laterally to establish dominant side control position.",
+  "description": "Faster than a stack, the Toss Pass from Double Unders presses into their thighs, then turns your hips to throw both legs aside and drops you into Side Control.",
   "tags": [
     "guard-pass",
     "double-unders",
@@ -119,13 +119,13 @@
   ],
   "attacker": {
     "name": "Toss Pass from Double Unders Attacker",
-    "description": "Master the Toss Pass attacker strategy from Double Unders. Step-by-step execution with grip mechanics, hip rotation timing, and follow-through techniques for explosive lateral guard passing.",
+    "description": "The Toss Pass starts in Double Unders like a stack. Drive forward, then turn your hips and fling the trapped legs to one side to land in Side Control.",
     "overview": "The Toss Pass attacker operates from an already dominant double unders control position, using the bilateral underhook grip to execute an explosive lateral redirection of the opponent's legs. The attacker's primary challenge is disguising the toss direction while maintaining sufficient forward pressure to prevent early defensive adjustment. Success requires coordinating grip mechanics, hip rotation, and immediate follow-through into side control within a narrow execution window. The attacker must read the opponent's frame orientation to select the optimal toss direction and commit fully to the directional change, as half-committed attempts allow easy defensive recovery.",
     "key_principles": [
       "Load vertical pressure before redirecting laterally to create misdirection that catches defensive frames in the wrong orientation",
       "Generate toss power through hip rotation and core engagement rather than arm strength alone for sustainable and explosive redirection",
       "Commit fully to the toss direction with no hesitation, as partial commitment allows the defender time to adjust their frames",
-      "Follow the toss immediately with chest-to-mat contact on the passing side to eliminate guard recovery space",
+      "Follow the toss immediately with chest-to-chest contact on the passing side to eliminate guard recovery space",
       "Select toss direction based on opponent's weaker frame side and your preferred side control configuration",
       "Maintain deep grip behind opponent's back throughout the entire toss motion to prevent legs from separating mid-redirection"
     ],
@@ -165,7 +165,7 @@
       {
         "step_number": 6,
         "action": "Follow through to the mat",
-        "description": "Immediately after the legs clear, drop your chest to the mat on the passing side. Your near arm drives across for crossface control while your body fills the space where the opponent's legs were. This follow-through must happen within one second of the toss to prevent guard recovery. Speed of follow-through determines success more than the toss power itself."
+        "description": "Immediately after the legs clear, drop your chest onto theirs from the passing side. Your near arm drives across for crossface control while your body fills the space where the opponent's legs were. This follow-through must happen within one second of the toss to prevent guard recovery. Speed of follow-through determines success more than the toss power itself."
       },
       {
         "step_number": 7,
@@ -211,9 +211,9 @@
         "correction": "Drive sustained forward pressure for minimum 2-3 seconds before initiating the toss, forcing the opponent to commit their frames to vertical resistance"
       },
       {
-        "error": "Failing to follow through with immediate chest-to-mat contact after the toss",
+        "error": "Failing to follow through with immediate chest-to-chest contact after the toss",
         "consequence": "Creates a gap between the toss completion and side control establishment that allows the opponent to insert a knee, create frames, or hip escape to recover guard",
-        "correction": "Treat the toss and follow-through as one continuous motion - your chest should hit the mat on the passing side within one second of the legs clearing"
+        "correction": "Treat the toss and follow-through as one continuous motion - your chest should land on theirs within one second of the legs clearing"
       },
       {
         "error": "Tossing with straight lateral motion rather than incorporating hip rotation",
@@ -245,7 +245,7 @@
       {
         "phase": "Follow-Through Integration",
         "focus": "Toss-to-side-control as one motion",
-        "description": "Combine the toss with immediate follow-through to side control. Practice dropping chest to mat, establishing crossface, and settling hips as a continuous sequence after the toss. Partner provides light resistance during consolidation phase. Develop the habit of treating toss and follow-through as inseparable."
+        "description": "Combine the toss with immediate follow-through to side control. Practice dropping your chest onto theirs, establishing crossface, and settling hips as a continuous sequence after the toss. Partner provides light resistance during consolidation phase. Develop the habit of treating toss and follow-through as inseparable."
       },
       {
         "phase": "Live Chain Passing",
@@ -312,7 +312,7 @@
       },
       {
         "question": "What should your immediate priority be in the first two seconds after completing the toss?",
-        "answer": "Immediate chest-to-mat contact on the passing side is the absolute priority. Your crossface arm must reach across and control the opponent's head before they can turn toward you, and your hips must drop heavy against their hips to prevent any guard recovery. The two-second window after the toss is critical because the opponent is momentarily disoriented by the directional change. Any delay allows them to establish defensive frames or insert a knee for half guard.",
+        "answer": "Immediate chest-to-chest contact on the passing side is the absolute priority. Your crossface arm must reach across and control the opponent's head before they can turn toward you, and your hips must drop heavy against their hips to prevent any guard recovery. The two-second window after the toss is critical because the opponent is momentarily disoriented by the directional change. Any delay allows them to establish defensive frames or insert a knee for half guard.",
         "answer_line": "Chest down, crossface immediately",
         "distractors": {
           "plausible": [

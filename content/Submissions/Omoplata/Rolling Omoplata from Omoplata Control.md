@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Omoplata from Omoplata Control | BJJ Submission | BJJ Graph"
-description: "Master the Rolling Omoplata in BJJ. Dynamic shoulder lock from failed sweeps or scrambles. Complete guide with finishing mechanics and safety protocols."
+description: "The Rolling Omoplata from Omoplata Control rolls backward over your own shoulder to catch a posted arm, then drives your hips into the trapped joint."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rolling Omoplata in BJJ. Dynamic shoulder lock from fai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Omoplata from Omoplata Control",
-  "description": "Master the Rolling Omoplata in BJJ. Dynamic shoulder lock from failed sweeps or scrambles. Complete guide with finishing mechanics and safety protocols.",
+  "description": "The Rolling Omoplata from Omoplata Control rolls backward over your own shoulder to catch a posted arm, then drives your hips into the trapped joint.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rolling Omoplata in BJJ. Dynamic shoulder lock from fai
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rolling Omoplata from Omoplata Control", "item": "https://bjjgraph.org/Submissions/Rolling-Omoplata-from-Omoplata-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rolling Omoplata from Omoplata Control", "item": "https://bjjgraph.org/Submissions/Omoplata/Rolling-Omoplata-from-Omoplata-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Rolling Omoplata in BJJ. Dynamic shoulder lock from fai
   "@type": "DefinedTerm",
   "name": "Rolling Omoplata from Omoplata Control",
   "description": "The Rolling Omoplata is a dynamic shoulder lock finished by inverting into your opponent's posted arm during scrambles or failed sweeps, isolating the shoulder and driving rotational torque through hip extension while pinning their head with your leg.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

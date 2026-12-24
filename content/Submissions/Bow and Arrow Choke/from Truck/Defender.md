@@ -129,19 +129,19 @@ description: "Defend the Bow and Arrow Choke from Truck. Recognition cues, colla
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Truck",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Truck/Defender"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Truck/Defender"
     }
   ]
 }

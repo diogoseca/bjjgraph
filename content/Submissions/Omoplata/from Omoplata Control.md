@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Omoplata Control | BJJ Submission | BJJ Graph"
-description: "Master the omoplata finish from omoplata control position. Complete guide covering shoulder lock mechanics, finishing sequences, and defensive counters."
+description: "The Omoplata from Omoplata Control is the finish once their shoulder is caught. Hold the far hip, angle out, sit up, lean away and drive your hips forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata finish from omoplata control position. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Omoplata Control",
-  "description": "Master the omoplata finish from omoplata control position. Complete guide covering shoulder lock mechanics, finishing sequences, and defensive counters.",
+  "description": "The Omoplata from Omoplata Control is the finish once their shoulder is caught. Hold the far hip, angle out, sit up, lean away and drive your hips forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the omoplata finish from omoplata control position. Complet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Omoplata Control", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Omoplata-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Omoplata Control", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Omoplata-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the omoplata finish from omoplata control position. Complet
   "@type": "DefinedTerm",
   "name": "Omoplata from Omoplata Control",
   "description": "Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to drive the isolated shoulder into external rotation until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

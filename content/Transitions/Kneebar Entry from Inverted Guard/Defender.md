@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Entry from Inverted Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar Entry from Inverted Guard in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Passing an Inverted Guard, defend the Kneebar Entry early. Step your lead leg out before their hips turn, sprawl them flat or drop your knee to the mat."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Kneebar Entry from Inverted Guard in BJJ. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Entry from Inverted Guard Defender",
-  "description": "How to defend against Kneebar Entry from Inverted Guard in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Passing an Inverted Guard, defend the Kneebar Entry early. Step your lead leg out before their hips turn, sprawl them flat or drop your knee to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Kneebar Entry from Inverted Guard in BJJ. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

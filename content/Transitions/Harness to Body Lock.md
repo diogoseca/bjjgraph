@@ -4,7 +4,7 @@
 
 ---
 title: "Harness to Body Lock | BJJ Technique | BJJ Graph"
-description: "Master the Harness to Body Lock transition in BJJ. Learn grip switching mechanics, hip positioning, and control transfer for standing back control advancement."
+description: "Harness to Body Lock is for when they stand to shed your hooks. Stay chest to back, rise with them and slide your locked hands down around the waist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Harness to Body Lock transition in BJJ. Learn grip swit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness to Body Lock",
-  "description": "Master the Harness to Body Lock transition in BJJ. Learn grip switching mechanics, hip positioning, and control transfer for standing back control advancement.",
+  "description": "Harness to Body Lock is for when they stand to shed your hooks. Stay chest to back, rise with them and slide your locked hands down around the waist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Harness to Body Lock transition in BJJ. Learn grip swit
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Harness to Body Lock", "item": "https://bjjgraph.org/Transitions/Harness-to-Body-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Harness to Body Lock transition in BJJ. Learn grip swit
   "@type": "DefinedTerm",
   "name": "Harness to Body Lock",
   "description": "Harness to Body Lock is a transition that converts a seated or grounded seat belt (harness) grip into a standing body lock around the opponent's waist, preserving chest-to-back connection as they stand to unlock mat returns, throws, and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

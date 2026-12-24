@@ -4,7 +4,7 @@
 
 ---
 title: "Crotch Ripper from Lockdown Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Crotch Ripper in BJJ. Recognition, escape paths, and defensive strategies against lockdown groin compression."
+description: "Caught in the Crotch Ripper from Lockdown, drive your weight forward with a crossface and strip the underhook first, then push their knee off your groin."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Crotch Ripper in BJJ. Recognition, escape pa
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crotch Ripper from Lockdown Defender",
-  "description": "How to defend against Crotch Ripper in BJJ. Recognition, escape paths, and defensive strategies against lockdown groin compression.",
+  "description": "Caught in the Crotch Ripper from Lockdown, drive your weight forward with a crossface and strip the underhook first, then push their knee off your groin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Crotch Ripper in BJJ. Recognition, escape pa
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crotch Ripper from Lockdown",
-      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper-from-Lockdown"
+      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper/from-Lockdown"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper-from-Lockdown/Defender"
+      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper/from-Lockdown/Defender"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Worm Guard Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Worm Guard Entry threads their pulled-out lapel under their lead thigh and wraps it to your shin. That locks the leg for sweeps and back takes from bottom."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Worm Guard Entry in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard Entry Attacker",
-  "description": "How to execute Worm Guard Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Worm Guard Entry threads their pulled-out lapel under their lead thigh and wraps it to your shin. That locks the leg for sweeps and back takes from bottom.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Worm Guard Entry in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

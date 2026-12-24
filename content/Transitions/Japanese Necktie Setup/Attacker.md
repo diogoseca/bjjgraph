@@ -4,7 +4,7 @@
 
 ---
 title: "Japanese Necktie Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Japanese Necktie Setup in BJJ. Attacking perspective with setup, execution steps, and counters from front headlock position."
+description: "The Japanese Necktie Setup is your choke on a turtled opponent. Keep your choking elbow pointing down and step your far leg over their back to roll."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Japanese Necktie Setup in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Japanese Necktie Setup Attacker",
-  "description": "How to execute Japanese Necktie Setup in BJJ. Attacking perspective with setup, execution steps, and counters from front headlock position.",
+  "description": "The Japanese Necktie Setup is your choke on a turtled opponent. Keep your choking elbow pointing down and step your far leg over their back to roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Japanese Necktie Setup in BJJ. Attacking perspectiv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Switch to Darce Configuration Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Switch to Darce Configuration in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Switch to Darce Configuration, you are on top in Buggy Choke. Stay low on them, or free your head and arm when the leg connection lets go."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Switch to Darce Configuration in BJJ. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Switch to Darce Configuration Defender",
-  "description": "How to defend against Switch to Darce Configuration in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Switch to Darce Configuration, you are on top in Buggy Choke. Stay low on them, or free your head and arm when the leg connection lets go.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "How to defend against Switch to Darce Configuration in BJJ. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

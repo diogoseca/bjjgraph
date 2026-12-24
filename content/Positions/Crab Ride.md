@@ -4,7 +4,7 @@
 
 ---
 title: "Crab Ride | BJJ Position Guide | BJJ Graph"
-description: "Master Crab Ride position in BJJ. Strategic guide covering turtle attack entries, back control pathways, and submission setups with complete perspective analysis."
+description: "Crab Ride is a way to attack a turtle: the top player rides across the spine with one hook under the near hip and uses it as a gateway to the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Crab Ride position in BJJ. Strategic guide covering turtle 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crab Ride",
-  "description": "Master Crab Ride position in BJJ. Strategic guide covering turtle attack entries, back control pathways, and submission setups with complete perspective analysis.",
+  "description": "Crab Ride is a way to attack a turtle: the top player rides across the spine with one hook under the near hip and uses it as a gateway to the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Crab Ride position in BJJ. Strategic guide covering turtle 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Crab Ride", "item": "https://bjjgraph.org/Positions/Crab-Ride" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Crab Ride position in BJJ. Strategic guide covering turtle 
   "@type": "DefinedTerm",
   "name": "Crab Ride",
   "description": "Crab Ride is a turtle-attacking position where the top player rides perpendicular to the opponent's spine with a single asymmetric hook under the near hip, using that one-sided control as a high-tempo gateway to back control, crucifix, and front-headlock chokes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

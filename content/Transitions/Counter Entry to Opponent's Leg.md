@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Entry to Opponent's Leg | BJJ Technique | BJJ Graph"
-description: "Learn Counter Entry to Opponent's Leg in BJJ. Neutralize ankle lock attacks by entering 50-50 Guard with counter-offense from defensive position."
+description: "Counter Entry to Opponent's Leg is for a leg caught in an ankle lock. Deal with the threat, turn toward them and thread through to take their far leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Counter Entry to Opponent's Leg in BJJ. Neutralize ankle loc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Entry to Opponent\u0027s Leg",
-  "description": "Learn Counter Entry to Opponent\u0027s Leg in BJJ. Neutralize ankle lock attacks by entering 50-50 Guard with counter-offense from defensive position.",
+  "description": "Counter Entry to Opponent\u0027s Leg is for a leg caught in an ankle lock. Deal with the threat, turn toward them and thread through to take their far leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Counter Entry to Opponent's Leg in BJJ. Neutralize ankle loc
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Entry to Opponent\u0027s Leg", "item": "https://bjjgraph.org/Transitions/Counter-Entry-to-Opponent\u0027s-Leg" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Counter Entry to Opponent's Leg in BJJ. Neutralize ankle loc
   "@type": "DefinedTerm",
   "name": "Counter Entry to Opponent's Leg",
   "description": "Counter Entry to Opponent's Leg is a defensive-to-offensive leg-lock transition in which a defender trapped in straight ankle lock control threads through to attack the opponent's far leg, establishing 50-50 Guard and equalizing the exchange.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

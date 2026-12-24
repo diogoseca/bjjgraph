@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata from Gogoplata Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Gogoplata in BJJ. Recognition, escape paths, and defensive strategies."
+description: "When a Gogoplata from Gogoplata Control threatens, get your posture back before the shin crosses. Turn your chin to their knee or drive your hips back."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Gogoplata in BJJ. Recognition, escape paths,
       "name": "Gogoplata defense: when must you act with full urgency, and how?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maximum defensive urgency should engage the instant you feel a hard bony surface (the shin) making contact with the front of your throat while your posture is broken. At this point, you have seconds before the attacker secures full head control and the choke becomes extremely dangerous. Your immediate response should be to tuck your chin, turn your head toward the attacker's knee, and explosively drive your hips backward while simultaneously fighting their grip on your head with both hands. If these actions do not create immediate space within 2-3 seconds, you should tap rather than continuing to fight a locked tracheal choke."
+        "text": "Maximum defensive urgency should engage the instant you feel a hard bony surface (the shin) making contact with the front of your throat while your posture is broken. At this point, you have seconds before the attacker secures full head control and the choke becomes extremely dangerous. Your immediate response should be to tuck your chin, turn your head toward the attacker's knee, and explosively drive your hips backward while simultaneously fighting their grip on your head with both hands. If these actions do not create space at once, you should tap rather than continuing to fight a locked tracheal choke."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Gogoplata in BJJ. Recognition, escape paths,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata from Gogoplata Control Defender",
-  "description": "How to defend against Gogoplata in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "When a Gogoplata from Gogoplata Control threatens, get your posture back before the shin crosses. Turn your chin to their knee or drive your hips back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Gogoplata in BJJ. Recognition, escape paths,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Gogoplata from Gogoplata Control",
-      "item": "https://bjjgraph.org/Submissions/Gogoplata-from-Gogoplata-Control"
+      "item": "https://bjjgraph.org/Submissions/Gogoplata/from-Gogoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Gogoplata-from-Gogoplata-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Gogoplata/from-Gogoplata-Control/Defender"
     }
   ]
 }

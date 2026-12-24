@@ -129,7 +129,7 @@ description: "Standing Escape (defender): Use the remaining high leg and knee hu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

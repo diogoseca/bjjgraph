@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from High Mount | BJJ Submission | BJJ Graph"
-description: "Master the Armbar from High Mount in BJJ. Complete guide to setup mechanics, finishing sequences, defensive escapes, and progressive training methods."
+description: "From High Mount, the Armbar starts with both your hands on one arm. Plant a foot, post by their far ear, swing your leg over their head and sit back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from High Mount in BJJ. Complete guide to setup 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from High Mount",
-  "description": "Master the Armbar from High Mount in BJJ. Complete guide to setup mechanics, finishing sequences, defensive escapes, and progressive training methods.",
+  "description": "From High Mount, the Armbar starts with both your hands on one arm. Plant a foot, post by their far ear, swing your leg over their head and sit back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Armbar from High Mount in BJJ. Complete guide to setup 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from High Mount", "item": "https://bjjgraph.org/Submissions/Armbar-from-High-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from High Mount", "item": "https://bjjgraph.org/Submissions/Armbar/from-High-Mount" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Armbar from High Mount in BJJ. Complete guide to setup 
   "@type": "DefinedTerm",
   "name": "Armbar from High Mount",
   "description": "The Armbar from High Mount is an elbow-hyperextension joint lock executed by isolating one of the opponent's arms and rotating perpendicular from the elevated mount, where their bridge escape is already neutralized before the attack begins.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -118,7 +118,7 @@ The Armbar from High Mount is one of the highest-percentage submissions in Brazi
 
 The submission operates by isolating one of the defender's arms and rotating the body perpendicular to apply controlled hyperextension against the elbow joint. The high mount starting point is critical because the defender's bridge leverage is already neutralized by the attacker's elevated knee positioning, meaning the primary defense against the armbar—explosive hip movement—is mechanically compromised before the attack even begins. This creates a compounding advantage where positional dominance feeds directly into submission probability.
 
-Strategically, the Armbar from High Mount functions as the centerpiece of mount attack systems. It creates a binary dilemma: defenders who protect their arms by tucking elbows expose their neck to collar chokes, while those who extend arms to frame against the mounting pressure expose themselves to armbar attacks. Elite practitioners use this dilemma to force predictable defensive reactions, then execute the armbar against the reaction they have trained to exploit. Competition data consistently shows this as one of the most successful submission finishes from mount at all belt levels.
+Strategically, the Armbar from High Mount functions as the centerpiece of mount attack systems. It creates a binary dilemma: defenders who protect their arms by tucking elbows expose their neck to collar chokes, while those who extend arms to frame against the mounting pressure expose themselves to armbar attacks. Elite practitioners use this dilemma to force predictable defensive reactions, then execute the armbar against the reaction they have trained to exploit. This is one of the main submission finishes from mount.
 
 **Starting Position**: [[Positions/Mount/High Mount]] · **From**: [[Positions/Mount/High Mount]] (Top)
 

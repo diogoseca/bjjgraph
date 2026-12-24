@@ -79,7 +79,7 @@ description: "Support shoulder contact with body alignment and base to control t
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Shoulder Pressure", "item": "https://bjjgraph.org/Principles/Shoulder-Pressure"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Support shoulder contact with body alignment and base to control t
   "@type": "DefinedTerm",
   "name": "Shoulder Pressure",
   "description": "Shoulder pressure directs body weight through shoulder contact to control an opponent’s upper body and limit the turns needed for frames or escapes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

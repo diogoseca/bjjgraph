@@ -1,7 +1,7 @@
 {
   "name": "Explosive Bridge to Guard Recovery",
   "summary": "The Explosive Bridge to Guard Recovery is a North-South bottom escape that times an explosive 45-degree hip bridge to a weight shift, off-balancing the top player just enough to insert the legs and recompose closed or half guard.",
-  "description": "Master the Explosive Bridge to Guard Recovery from North-South bottom. Learn the bridging mechanics, timing windows, and frames to recompose closed or half guard.",
+  "description": "The Explosive Bridge to Guard Recovery waits for their weight to shift in North-South, then drives your hips up at an angle and brings your legs in.",
   "tags": [
     "bjj",
     "escape",
@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Explosive Bridge to Guard Recovery Attacker",
-    "description": "How to execute Explosive Bridge to Guard Recovery in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Explosive Bridge to Guard Recovery is timed, not forced: feet flat, elbows in, bridge toward their knees, frame on their hips and pull your knees in.",
     "overview": "As the bottom player in North-South, your explosive bridge to guard recovery succeeds on timing rather than strength: you pre-load the hips, wait for the top player's weight to shift during a transition or submission attempt, and convert that brief drop in pressure into the space you need to insert your legs. The bridge is not a desperate buck but a measured, diagonal hip extension paired with immediate frames.\n\nThe technique requires patience to feel the opponent's micro-transitions, then explosive commitment once the window opens. The bridge must be directed at a 45-degree angle toward the opponent's knees rather than straight up, as this creates rotational force that disrupts their base instead of simply lifting weight they can ride. Hip frames must follow the bridge instantly so the space you create does not collapse before your legs arrive.\n\nStrategically, this escape keeps you on your back with your legs as your primary defensive weapons, making it ideal for guard players who would rather rebuild closed or half guard than scramble through turtle. Treat it as a reset mechanism: when other North-South escapes stall, the bridge buys the inch of space needed to re-enter your guard game.",
     "key_principles": [
       "Time the bridge to coincide with opponent's weight shifts during transitions or submission attempts",
@@ -383,7 +383,7 @@
   },
   "defender": {
     "name": "Explosive Bridge to Guard Recovery Defender",
-    "description": "How to defend against Explosive Bridge to Guard Recovery in BJJ. Maintain North-South control through pressure, base adjustment, and counter-transitions.",
+    "description": "Pinning in North-South, you ride out the Explosive Bridge to Guard Recovery with a wide base and low hips, slide to mount or catch a kimura on the frame.",
     "overview": "As the top player in North-South, your opponent will attempt to use an explosive bridge to create space and recompose their guard. Your role as defender is to maintain your dominant pin by neutralizing their bridging power through proper weight distribution, base management, and anticipatory pressure adjustments. Understanding the mechanics of the bridge to guard recovery allows you to predict when the escape attempt is coming and preemptively shut down the space creation that makes it work.\n\nThe critical defensive window occurs during the opponent's bridge itself. Your ability to absorb the bridge without losing chest-to-chest pressure determines whether their escape succeeds. This requires maintaining a low, wide base with hips heavy and forward, and immediately responding to upward force by sprawling your hips back and widening your knees. The most dangerous moment for you as the top player is the split second after the bridge peaks, when the escaper attempts to insert frames and legs. Shutting down this transition from bridge to guard insertion is the key to maintaining your North-South control and preserving your dominant position.",
     "key_principles": [
       "Maintain constant chest-to-chest pressure with weight distributed forward over opponent's upper body to minimize space for bridging",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Ushiro Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing mechanics, grip transitions, and defensive counters for this high-percentage shoulder lock."
+description: "The Kimura from Ushiro Kesa Gatame has you facing their legs with the far arm in reach. Take the wrist, pin the elbow to your hip and turn the forearm down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Ushiro Kesa Gatame",
-  "description": "Master the Kimura from Ushiro Kesa Gatame with expert finishing mechanics, grip transitions, and defensive counters for this high-percentage shoulder lock.",
+  "description": "The Kimura from Ushiro Kesa Gatame has you facing their legs with the far arm in reach. Take the wrist, pin the elbow to your hip and turn the forearm down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing me
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura-from-Ushiro-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura/from-Ushiro-Kesa-Gatame" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing me
   "@type": "DefinedTerm",
   "name": "Kimura from Ushiro Kesa Gatame",
   "description": "The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to force the shoulder past its internal-rotation limit.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

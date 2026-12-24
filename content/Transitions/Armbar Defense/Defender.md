@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Defense Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to maintain armbar control and prevent escape in BJJ. Counter the defender's escape attempts with grip adjustments, hip repositioning, and submission chains."
+description: "Defending against Armbar Defense, peel their clasped hands apart and keep your legs heavy. If they rotate in to stack, you can switch to a triangle."
 ---
 
 
@@ -72,7 +72,7 @@ description: "How to maintain armbar control and prevent escape in BJJ. Counter 
     },
     {
       "@type": "Question",
-      "name": "How do you counter the hitchhiker escape where opponent rotates their thumb upward and turns away?",
+      "name": "How do you counter the hitchhiker escape where opponent turns their thumb toward their own head?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When you feel the hitchhiker rotation beginning, immediately follow their rotation by adjusting your hip position to stay perpendicular to their shoulder. Maintain control of their wrist and squeeze your knees together tighter to prevent them from sliding the elbow through. If they commit fully to the hitchhiker roll, follow them and transition to a belly-down armbar by maintaining wrist control as they rotate to their stomach."
@@ -104,7 +104,7 @@ description: "How to maintain armbar control and prevent escape in BJJ. Counter 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Defense Defender",
-  "description": "How to maintain armbar control and prevent escape in BJJ. Counter the defender's escape attempts with grip adjustments, hip repositioning, and submission chains.",
+  "description": "Defending against Armbar Defense, peel their clasped hands apart and keep your legs heavy. If they rotate in to stack, you can switch to a triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to maintain armbar control and prevent escape in BJJ. Counter 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -217,7 +217,7 @@ Maintaining the armbar requires constant adjustment to your opponent's escape at
 - Opponent clasps both hands together in gable grip or S-grip, creating structural resistance against arm extension - indicates they are initiating the standard defensive sequence
 - Opponent begins rotating their body and trapped shoulder toward your head, turning from flat on their back to their side - indicates stacking defense is being initiated
 - Opponent drives hips forward and begins walking their feet toward your head, creating forward pressure - indicates aggressive stacking attempt to fold your hips over your head
-- Opponent rotates thumb upward into hitchhiker position while pulling elbow toward their chest - indicates they are using the last-resort rotational escape after grip has been broken
+- Opponent rotates thumb toward their own head (hitchhiker position) while pulling elbow toward their chest - indicates they are using the last-resort rotational escape after grip has been broken
 - Opponent's free hand reaches for the leg you have across their face, attempting to push it away - indicates they are addressing your head control to create space for sitting up
 
 

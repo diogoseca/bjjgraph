@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Headquarters | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Headquarters in BJJ. Complete guide to reversing headquarters guard passing with underhook sweeps, hooks, and technical entries."
+description: "The Sweep from Headquarters starts with frames and a moving free leg. Get an underhook or grip, hip escape, then bridge and topple them off their base."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Headquarters in BJJ. Complete guide to rever
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Headquarters",
-  "description": "Master the Sweep from Headquarters in BJJ. Complete guide to reversing headquarters guard passing with underhook sweeps, hooks, and technical entries.",
+  "description": "The Sweep from Headquarters starts with frames and a moving free leg. Get an underhook or grip, hip escape, then bridge and topple them off their base.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Headquarters in BJJ. Complete guide to rever
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Headquarters", "item": "https://bjjgraph.org/Transitions/Sweep-from-Headquarters" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Sweep from Headquarters in BJJ. Complete guide to rever
   "@type": "DefinedTerm",
   "name": "Sweep from Headquarters",
   "description": "The Sweep from Headquarters is a bottom-player reversal that exploits the passer's committed weight and triangulated base, combining an underhook or shin contact with a free-leg hook to topple them diagonally past their support and recover top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Guard Entry | BJJ Technique | BJJ Graph"
-description: "Master Ringworm Guard Entry in BJJ. Advanced lapel configuration combining worm and squid guard elements for devastating sweeps and back takes."
+description: "Ringworm Guard Entry wraps one lapel around both their leg and their posting arm. Set the leg wrap first, catch the sleeve, then loop the fabric over the arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ringworm Guard Entry in BJJ. Advanced lapel configuration c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Guard Entry",
-  "description": "Master Ringworm Guard Entry in BJJ. Advanced lapel configuration combining worm and squid guard elements for devastating sweeps and back takes.",
+  "description": "Ringworm Guard Entry wraps one lapel around both their leg and their posting arm. Set the leg wrap first, catch the sleeve, then loop the fabric over the arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Ringworm Guard Entry in BJJ. Advanced lapel configuration c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ringworm Guard Entry", "item": "https://bjjgraph.org/Transitions/Ringworm-Guard-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Ringworm Guard Entry in BJJ. Advanced lapel configuration c
   "@type": "DefinedTerm",
   "name": "Ringworm Guard Entry",
   "description": "Ringworm Guard Entry is a gi-specific lapel transition from Lapel Guard bottom that combines worm guard's leg entanglement with squid guard's arm wrap, establishing dual control that simultaneously traps the opponent's leg and posting arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

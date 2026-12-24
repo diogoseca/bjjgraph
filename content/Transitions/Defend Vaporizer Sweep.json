@@ -1,7 +1,7 @@
 {
   "name": "Defend Vaporizer Sweep",
   "summary": "Defend Vaporizer Sweep is the top player's defensive sequence against the 10th Planet Vaporizer, using base widening, shoulder pressure, and systematic lockdown clearing to neutralize whip-up sweeps and escape to half guard top.",
-  "description": "Master Vaporizer sweep defense in BJJ. Learn to counter lockdown whip-up sweeps, maintain top position, and escape to half guard with proven defensive techniques.",
+  "description": "Defend Vaporizer Sweep is the top player's answer to that lockdown attack: widen your base, press your shoulder into their chest and work your leg free.",
   "tags": [
     "bjj",
     "defense",
@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Defend Vaporizer Sweep Attacker",
-    "description": "Learn to defend Vaporizer sweeps from top position. Step-by-step guide to base management, lockdown clearing, and systematic escape to half guard top against 10th Planet attacks.",
+    "description": "Defend Vaporizer Sweep begins with reading which way they mean to roll you. Sprawl your free leg, shoulder into their chest and turn your caught knee down.",
     "overview": "The Defend Vaporizer Sweep attacker is the top player caught in the Vaporizer position who must neutralize the bottom player's sweep attempts while systematically clearing the lockdown entanglement. This requires coordinated defensive responses across multiple threat vectors including the Old School sweep, rolling back takes, and Electric Chair transitions. The attacker must manage their base width, shoulder pressure placement, and hip positioning simultaneously to deny the bottom player the momentum and leverage needed for sweep completion. Success depends on recognizing which specific sweep is being attempted, applying the precise countermeasure at the optimal timing window, and then transitioning into lockdown clearing mechanics that lead to half guard top extraction. The defensive mindset must be active rather than passive, using controlled adjustments and constant pressure rather than explosive reactions that create the space the bottom player needs for their attacks.",
     "key_principles": [
       "Widen base immediately upon detecting whip-up motion by sprawling the free leg laterally to create a stable platform resistant to rolling forces",
@@ -129,7 +129,7 @@
       {
         "step_number": 2,
         "action": "Widen base and lower center of gravity",
-        "description": "Immediately sprawl your free leg out to the side opposite the sweep direction, posting your foot wide on the mat. Lower your hips toward the mat to drop your center of gravity, making it significantly harder for the bottom player to generate the rotational momentum needed to complete the sweep attempt."
+        "description": "Immediately sprawl your free leg out to the side you are being swept toward, posting your foot wide on the mat. Lower your hips toward the mat to drop your center of gravity, making it significantly harder for the bottom player to generate the rotational momentum needed to complete the sweep attempt."
       },
       {
         "step_number": 3,
@@ -240,7 +240,7 @@
     "flashcards": [
       {
         "question": "They whip up hard and your weight shifts sideways in vaporizer top — what is your first response?",
-        "answer": "Immediately widen your base by sprawling your free leg out to the side opposite the sweep direction and lower your hips toward the mat. This creates a wider platform that resists the rotational force of the whip-up. Simultaneously drive your shoulder into their chest to limit their hip driving ability. The instinct to post your hand should be overridden by the base widening response, as a hand post near their hip creates a lever point they can exploit for the Old School sweep.",
+        "answer": "Immediately widen your base by sprawling your free leg out to the side you are being swept toward and lower your hips toward the mat. This creates a wider platform that resists the rotational force of the whip-up. Simultaneously drive your shoulder into their chest to limit their hip driving ability. The instinct to post your hand should be overridden by the base widening response, as a hand post near their hip creates a lever point they can exploit for the Old School sweep.",
         "answer_line": "Widen base, sprawl, drop hips",
         "distractors": {
           "plausible": [
@@ -268,7 +268,7 @@
       },
       {
         "question": "How does defending an old school sweep differ from defending a rolling back take from vaporizer?",
-        "answer": "The Old School sweep operates on a lateral rolling plane where the bottom player uses their posted foot and underhook to roll you sideways. Defense requires widening base in the opposite direction of the roll. The rolling back take operates on a rotational plane where they attempt to rotate your body to expose your back for Truck entry. Defense requires turning your hips toward them rather than allowing rotation away. Misidentifying the attack and applying the wrong defense can accelerate the technique rather than stopping it.",
+        "answer": "The Old School sweep operates on a lateral rolling plane where the bottom player uses their posted foot and underhook to roll you sideways. Defense requires widening base on the side they roll you toward. The rolling back take operates on a rotational plane where they attempt to rotate your body to expose your back for Truck entry. Defense requires turning your hips toward them rather than allowing rotation away. Misidentifying the attack and applying the wrong defense can accelerate the technique rather than stopping it.",
         "answer_line": "Widen base vs roll, turn in vs spin",
         "distractors": {
           "plausible": [
@@ -339,7 +339,7 @@
   },
   "defender": {
     "name": "Defend Vaporizer Sweep Defender",
-    "description": "Learn to complete Vaporizer sweeps against defensive opponents. Adapt sweep strategy, chain attacks, and exploit defensive reactions to maintain offensive pressure from Vaporizer bottom.",
+    "description": "When Defend Vaporizer Sweep shuts down your first attempt, you switch: to the Electric Chair if they widen, or to a rolling back take if they drive forward.",
     "overview": "The Defend Vaporizer Sweep defender is the bottom player whose sweep attempts from the Vaporizer position are being actively countered by a technically aware top player. When the top player successfully reads and defends the initial sweep, the bottom player must adapt by adjusting sweep mechanics, transitioning to alternative attacks such as the Electric Chair or Truck entry, or re-establishing Vaporizer control to threaten from a different angle. Understanding how the top player defends each specific sweep enables the bottom player to set traps and create chains of attacks that exploit defensive commitments. The key insight is that each defensive response the top player makes opens a different offensive opportunity, and the bottom player who can flow between these threats maintains offensive pressure even against well-prepared opponents.",
     "key_principles": [
       "Read the top player's defensive response and immediately transition to the attack that exploits their specific positional commitment",

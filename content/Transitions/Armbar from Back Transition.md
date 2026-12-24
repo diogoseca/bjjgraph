@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back Transition | BJJ Technique | BJJ Graph"
-description: "Master the Armbar from Back Transition in BJJ. Step-by-step guide from Standing Back Control to Armbar Control with timing cues, counters, and defensive strategies."
+description: "The Armbar from Back Transition begins standing behind them. When a hand comes up to guard the neck, you take that wrist, swing a leg over and go down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from Back Transition in BJJ. Step-by-step guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back Transition",
-  "description": "Master the Armbar from Back Transition in BJJ. Step-by-step guide from Standing Back Control to Armbar Control with timing cues, counters, and defensive strategies.",
+  "description": "The Armbar from Back Transition begins standing behind them. When a hand comes up to guard the neck, you take that wrist, swing a leg over and go down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Armbar from Back Transition in BJJ. Step-by-step guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar from Back Transition", "item": "https://bjjgraph.org/Transitions/Armbar-from-Back-Transition" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Armbar from Back Transition in BJJ. Step-by-step guide 
   "@type": "DefinedTerm",
   "name": "Armbar from Back Transition",
   "description": "The Armbar from Back Transition is a submission setup that converts standing back control into an armbar by isolating the arm an opponent commits to neck defense, then rotating to the ground to attack the exposed elbow joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -218,7 +218,7 @@ The key to success lies in recognizing the correct timing window: when the oppon
 
 - Exploit the structural instability of the transition - the attacker's leg swing and rotation momentarily weaken their back control, creating escape opportunities
 
-- If caught in the armbar position, prioritize bending your arm and turning your thumb toward the ceiling to create the strongest anatomical resistance to hyperextension
+- If caught in the armbar position, prioritize bending your arm and clasping your hands to hold the bend
 
 - Stay connected to the attacker's body during the descent rather than trying to separate, as connection gives you more control over the landing position and escape angles
 

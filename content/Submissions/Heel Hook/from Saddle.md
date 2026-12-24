@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Saddle | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from saddle position in BJJ. Complete guide to setup, finishing mechanics, defense, and safety protocols for this devastating leg lock."
+description: "The Heel Hook from Saddle pins their hip, then moves your outside hand to the ankle to expose the heel. Set your wrist on the Achilles and turn the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from saddle position in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Saddle",
-  "description": "Master the heel hook from saddle position in BJJ. Complete guide to setup, finishing mechanics, defense, and safety protocols for this devastating leg lock.",
+  "description": "The Heel Hook from Saddle pins their hip, then moves your outside hand to the ankle to expose the heel. Set your wrist on the Achilles and turn the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from saddle position in BJJ. Complete guide t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Saddle", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Saddle", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Saddle" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "Master the heel hook from saddle position in BJJ. Complete guide t
   "@type": "DefinedTerm",
   "name": "Heel Hook from Saddle",
   "description": "The heel hook from saddle is a high-percentage inside leg lock that torques the knee's ligaments by rotating the trapped heel while the saddle entanglement pins the hip and knee line to eliminate defensive rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

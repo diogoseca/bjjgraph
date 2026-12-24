@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Harness | BJJ Submission | BJJ Graph"
-description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke mechanics, grip threading sequences, and finishing details from seatbelt back control."
+description: "With the Short Choke from Harness, you tie up their defending hand. Your forearm crosses the neck, and gripping your own sleeve stops it being peeled away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Harness",
-  "description": "Learn the Short Choke from Harness in BJJ. Master gi lapel choke mechanics, grip threading sequences, and finishing details from seatbelt back control.",
+  "description": "With the Short Choke from Harness, you tie up their defending hand. Your forearm crosses the neck, and gripping your own sleeve stops it being peeled away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Harness", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Harness" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Harness", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Harness" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke m
   "@type": "DefinedTerm",
   "name": "Short Choke from Harness",
   "description": "The Short Choke from Harness is a gi blood choke from back control where the attacker drives a forearm across the neck and feeds the hand into their own opposite sleeve, compressing both carotids without needing to clear the chin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

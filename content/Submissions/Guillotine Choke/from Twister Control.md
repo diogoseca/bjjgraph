@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Twister Control | BJJ Submission | BJJ Graph"
-description: "Master the guillotine choke from Twister Control. Learn setup mechanics, finishing sequences, and defensive strategies for this 10th Planet submission chain."
+description: "The Guillotine Choke from Twister Control waits for them to turn into you to escape the twist. Keep your legs tangled and thread a forearm under the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the guillotine choke from Twister Control. Learn setup mech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Twister Control",
-  "description": "Master the guillotine choke from Twister Control. Learn setup mechanics, finishing sequences, and defensive strategies for this 10th Planet submission chain.",
+  "description": "The Guillotine Choke from Twister Control waits for them to turn into you to escape the twist. Keep your legs tangled and thread a forearm under the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the guillotine choke from Twister Control. Learn setup mech
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Twister Control", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Twister-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Twister Control", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Twister-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the guillotine choke from Twister Control. Learn setup mech
   "@type": "DefinedTerm",
   "name": "Guillotine Choke from Twister Control",
   "description": "The Guillotine Choke from Twister Control is a 10th Planet blood choke that catches the opponent's neck as they turn into you to escape the spinal twist, threading a forearm under the chin to compress the carotids while leg entanglement denies their posture defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

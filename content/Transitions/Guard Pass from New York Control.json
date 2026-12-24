@@ -1,6 +1,6 @@
 {
   "name": "Guard Pass from New York Control",
-  "description": "Master the guard pass from New York Control. Step-by-step system for escaping rubber guard overhook, extracting posture, and completing the pass to side control.",
+  "description": "Guard Pass from New York Control rotates your shoulder to pull the trapped arm free, then pushes their leg off your shoulder and closes chest to chest.",
   "tags": [
     "bjj",
     "transition",
@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Guard Pass from New York Control Attacker",
-    "description": "Complete guide to executing the guard pass from New York Control. Systematic approach covering overhook extraction, posture recovery, and pass completion against rubber guard.",
+    "description": "The Guard Pass from New York Control drops your hips, works the trapped arm free by turning the shoulder, then clears their leg and drives to the side.",
     "overview": "Executing the guard pass from New York Control requires abandoning standard passing instincts in favor of a methodical extraction sequence. The top player faces a compound control problem where an overhook traps one arm while a leg draped over the shoulder prevents posture recovery. The solution lies in prioritizing arm extraction before addressing the leg control, using lateral movement and angle creation rather than forward pressure. Each phase of the pass builds on the previous one, creating a sequential escape that transforms a trapped defensive position into a dominant passing opportunity. Understanding precisely why standard passing mechanics fail against this position is as important as learning the specific escape sequence, because instinctive responses consistently feed the bottom player's submission chains.",
     "key_principles": [
       "Extract the overhook before addressing leg control - reversed priority exposes you to submission chains",
@@ -358,7 +358,7 @@
   },
   "defender": {
     "name": "Guard Pass from New York Control Defender",
-    "description": "Complete guide to defending against guard pass attempts from New York Control. Maintain rubber guard structure, retain position, and counter with submissions.",
+    "description": "Keeping New York Control against the Guard Pass means a deep overhook and a heavy leg on their back. Attack a triangle when the arm starts to leave.",
     "overview": "Defending against the guard pass from New York Control requires understanding the sequential nature of the top player's escape and disrupting their process at each phase. The bottom player's primary advantage lies in the compound control structure where the overhook and leg wrap work together as an integrated system. As long as both remain engaged, submission threats stay active and the pass cannot succeed. Defensive strategy centers on preventing the overhook extraction that initiates the entire passing sequence, while maintaining active leg pressure that denies posture recovery. When the top player begins their extraction attempt, the defender must recognize the specific variant being used and deploy the appropriate counter, whether that means deepening the overhook, transitioning to an alternative rubber guard position, or launching a submission attack that punishes the extraction movement itself.",
     "key_principles": [
       "Maintain deep overhook control as the primary defensive anchor - shallow overhook enables extraction and initiates guard collapse",
