@@ -14605,9 +14605,11 @@ class Component extends DCLogic {
     // the list is gone the old code answered with perfect silence: nothing lit, no offer, no
     // message, on a URL whose entire job is to show a class. The record loses to the list set.
     if (seen && seen.s === "saved") {
-      const mine = seen.listId && this._listsMap()[seen.listId] && this._listsMap()[seen.listId].items.length ? seen.listId : null;
-      if (mine) { this._classSaved(shareId, mine); return; }
-      this.track("neural_share_list_reoffered", { share_id: shareId, reason: "saved_list_missing" });
+      // ...AND ONLY IF THE LIST HOLDS ALL OF THIS CLASS (v1.424.11), as a Save asks (`_classHeld`): the record is by the link's first 12 characters, so
+      // a corrected link, one technique swapped, can share them: it was never offered, and its player was told that they had it.
+      const list = this._listsMap()[seen.listId];
+      if (list && res.ids.every((id) => list.items.includes(id))) { this._classSaved(shareId, seen.listId); return; }
+      this.track("neural_share_list_reoffered", { share_id: shareId, reason: list ? "saved_list_differs" : "saved_list_missing" });
       // fall through and OFFER it again — exactly as if it had never been saved
     } else if (seen && seen.s === "dismissed" && sameVisit) {
       this.track("neural_share_list_reopened", { share_id: shareId, state: "dismissed" });
