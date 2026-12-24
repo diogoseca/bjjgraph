@@ -17,6 +17,7 @@
 //   13 the page closed, or put in the background, while a Save waits; 14 a sign-in that throws in that wait;
 //   15 an account's own Save before its lists are read waits for them; 16 an answer in one tab leaves what another tab answered;
 //   18 the later answer wins, whatever the clock of the one it has read; 19 a corrected link of a class kept before is on offer;
+//   20 an answer to it leaves the first link's record alone;
 //   5  the guest's foot: a definite guest with Master the game shut, and nobody else; an account still being verified is no guest.
 // MUTANTS: see the table at the end of this file.
 // Run: node --test tests/list_door.test.mjs
@@ -516,21 +517,25 @@ test("19. a corrected link, one technique swapped, whose first characters are th
   }
 }, LONG, { is: LONG.slice(0, 10), two: [...LONG.slice(0, 9), LONG[10]] }));
 
-test("20. an answer to the corrected link leaves the first one's record alone: its list, added to or cut since, is found again; and the record an older version reads stays as it was", () => twoTabs(async ({ tab, link, link2, settled, pause, fresh, shared, known, stand }) => {
+test("20. an answer to the corrected link leaves the first one's record alone: its list, added to or cut since, is found again; and the record an older version reads stays as it was", () => twoTabs(async ({ tab, link, link2, settled, pause, fresh, shared, known, stand, cloud }) => {
   const id = ngListShareId(link.slice(3)), ONE = LONG.slice(0, 10), TWO = [...LONG.slice(0, 9), LONG[10]], EXTRA = LONG[11], keys = (t) => Object.keys(t.app._shareSeen()).sort(), names = (t, k) => t.app._shareSeen()[k];
-  for (const signed of [false, true]) for (const answer of ["Save", "Not for me"]) { const what = `${signed ? "an account" : "a guest"}, ${answer}`, open = async (path) => { const t = tab(path, signed); stand(t); await t.boot(); if (signed) assert.ok(await settled(() => t.app._pulled)); return t; };
+  for (const signed of [false, true]) for (const answer of ["Save", "Not for me"]) { const what = `${signed ? "an account" : "a guest"}, ${answer}`, open = async (path) => { on?.app.destroy(); const t = on = tab(path, signed); stand(t); await t.boot(); if (signed) assert.ok(await settled(() => t.app._pulled)); return t; };
+    // (one tab at a time: lists join by adding, `ngMergeLists`, so a technique taken out, or a list deleted, stays so once the account has it and no
+    //  other tab writes its older copy back)
+    const kept = async (is) => { await pause(); if (signed) assert.ok(await settled(() => is(cloud.get("P").lists?.[L]?.items || [])), what + ", premise: the account has it"); }; let L, on;
     fresh(); if (signed) { known(); shared.session = P; } const say = (t) => (answer === "Save" ? t.app._saveClass() : t.app.dismissSharedList());
-    const first = await open(link); first.app._saveClass(); const L = first.app.listsArray()[0]; first.app.addToList(EXTRA, L); first.app._flushSave(); await pause(); const was = structuredClone(names(first, id)); assert.deepEqual([was.s, was.listId], ["saved", L], "premise: the first class is kept, and a technique added to its list");
+    const first = await open(link); first.app._saveClass(); L = first.app.listsArray()[0]; first.app.addToList(EXTRA, L); first.app._flushSave(); await kept((x) => x.includes(EXTRA)); const was = structuredClone(names(first, id)); assert.deepEqual([was.s, was.listId], ["saved", L], "premise: the first class is kept, and a technique added to its list");
     const next = await open(link2); assert.equal(offered(next), true, "premise: the corrected class is on offer"); say(next); await pause();
     assert.deepEqual([names(next, id), keys(next)], [was, [id, link2.slice(3)].sort()], what + ": the first record stands as it was, the answer beside it under the whole code");
     const back = await open(link), all = answer === "Save" ? 2 : 1; assert.deepEqual([offered(back), back.said, back.app._listFocusId, back.lists().length], [false, ["Already saved"], L, all], what + ": the first link shows its list, and offers no second copy of it");
     // a technique of the class taken out: the link offers the class whole again; refused, and the technique put back, the link finds the list again
-    back.app.removeFromList(ONE[0], L); back.app._flushSave(); await pause(); const cut = await open(link); assert.equal(offered(cut), true, what + ": its list has not all of it any more: on offer"); cut.app.dismissSharedList(); await pause(); assert.deepEqual(names(cut, id), was, what + ": refused, and the record goes on naming the list");
-    cut.app.addToList(ONE[0], L); cut.app._flushSave(); await pause(); const again = await open(link); assert.deepEqual([offered(again), again.said, again.app._listFocusId, again.lists().length], [false, ["Already saved"], L, all], what + ": put back: found again");
-    // the corrected link, once more: kept, it shows its own list; refused, it is on offer at a new visit, as every class refused is
+    back.app.removeFromList(ONE[0], L); back.app._flushSave(); await kept((x) => !x.includes(ONE[0])); const cut = await open(link); assert.equal(offered(cut), true, what + ": its list has not all of it any more: on offer"); cut.app.dismissSharedList(); await pause(); assert.deepEqual(names(cut, id), was, what + ": refused, and the record goes on naming the list");
+    cut.app.addToList(ONE[0], L); cut.app._flushSave(); await kept((x) => x.includes(ONE[0])); const again = await open(link); assert.deepEqual([offered(again), again.said, again.app._listFocusId, again.lists().length], [false, ["Already saved"], L, all], what + ": put back: found again");
+    // the corrected link, once more: kept, it shows its own list, though the first one has all of its techniques by now too; refused, it is on offer at a new visit, as every class refused is
+    if (answer === "Save") { again.app.addToList(LONG[10], L); again.app._flushSave(); await kept((x) => x.includes(LONG[10])); }
     const two = await open(link2); assert.deepEqual([offered(two), two.lists().includes(TWO.join())], answer === "Save" ? [false, true] : [true, false], what + ": the corrected link goes by its own answer"); if (answer === "Save") assert.equal(two.app.lists[two.app._listFocusId].items.join(), TWO.join(), what + ": and shows its own list");
     // the first list gone: the record is free again, and is written as before
-    two.app.deleteList(L); two.app._flushSave(); await pause(); const gone = await open(link); assert.equal(offered(gone), true, what + ": its list deleted: on offer"); gone.app._saveClass(); await pause(); assert.equal(gone.lists().filter((x) => x === ONE.join()).length, 1, what + ": and kept, once");
+    two.app.deleteList(L); two.app._flushSave(); await kept((x) => !x.length); const gone = await open(link); assert.equal(offered(gone), true, what + ": its list deleted: on offer"); gone.app._saveClass(); await pause(); assert.equal(gone.lists().filter((x) => x === ONE.join()).length, 1, what + ": and kept, once");
   }
 }, LONG, { is: LONG.slice(0, 10), two: [...LONG.slice(0, 9), LONG[10]] }));
 
@@ -621,6 +626,8 @@ test("5. the guest's foot is a definite guest's, Master the game shut; an accoun
 //      a refusal does not read it · a refusal overwrites the list's record · a tie is no later; and at 13: a note takes a Save's debt back · every press waits by itself
 //   13, 15, 18 and 19 (six, the independent read of the twelve): the background keeps nothing · a reading asked for in the wait only, not after the
 //      door · a tie alone is later · one more than the clock, not than the stamp read · the record alone called saved · any technique in common enough
+//   6, 19 and 20 (seven, a record for each of two classes that share their first characters): the short id alone · the whole code always · an answer of
+//      its own before a list that holds the class · the short id first · the link read by the short id · a Save, and a refusal, written under it
 //   4b the refresh shuts it too · any caller leaves it · with the drawer moving · with its star gone · with no star · the hook not a refresh
 //      (v1.418.2, 7 of 7) a star built again is not looked for · on any surface · though not drawn · is not told its menu is open · the
 //      menu is not moved to it · a class's Save is not looked for · any class's Save is taken
