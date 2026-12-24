@@ -97,6 +97,7 @@ test("a finish no position lists in no-gi is reached by the move that lands in i
   for (const [n, posId, fr] of LANDED) {
     const a = app(WIRE, fr), at = a.nodes.find((m) => m.ty === "positions" && m.posId === posId && m.role === n.fromRole);
     assert.ok(a.rsAllows(at) && a.rsAllows(a.nodes.find((m) => m.id === n.id)), "the position and the finish are both there");
+    a.currentPos = at.idx; a.playerRole = n.fromRole; a.aiSkill = 0.13;
     const dealt = a.optionsFor(at.idx, n.fromRole).map((o) => o.node), landing = (m) => (m.cal?.outcomes || []).some((o) => a.resolveOutcomeTo(o.to).idx === a.nodes.findIndex((x) => x.id === n.id));
     assert.ok(dealt.length > 1 && !dealt.some((m) => m.t === n.t), "the hand holds no card for the finish itself");
     assert.ok(dealt.some(landing), "and holds a move that lands in it");
