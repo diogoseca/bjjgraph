@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { barTakes, journey } from "../dsl"
+import { holdPrice } from "../price-hold"
 
 /** THE EMPTY CARD FRAME (v1.400.0; U266 a, answered 7 Dec 2026, to the question of what shows in the
  * half second before the first practice card, while the planner works). At once, where the card will be, the card's own sheet
@@ -320,15 +321,7 @@ test.describe("1440x900, mouse", () => {
   })
 
   test("10: a price later than 3 s: the plan's first card without a price opens then, and stays when the price lands", async ({ page }) => {
-    // the price is worked out in slices, each a timer (practice-queue.src.js `slice`, the one that counts `slices`): held here from
-    // the start, let go by `__price`
-    await page.addInitScript(() => {
-      const w = window as W, real = w.setTimeout, held: W[] = []
-      let open = false
-      w.__held = held
-      w.setTimeout = (fn: W, ms: number, ...a: W[]) => (!open && typeof fn === "function" && /\.slices\+\+/.test(String(fn)) ? (held.push(fn), 0) : real(fn, ms, ...a))
-      w.__price = () => { open = true; held.splice(0).forEach((fn) => real(fn, 0)) }
-    })
+    const priceIn = await holdPrice(page)
     const j = await boot(page, false)
     const f = await openFramed(page, j, false)
     j.releasePayload("app/gameplan.js")
@@ -342,7 +335,7 @@ test.describe("1440x900, mouse", () => {
     expect([shown.price, shown.held, shown.open], "the first of the plan, still without a price").toEqual(["pending", true, shown.first])
     const c = await now(page)
     expect(near(c.sheet, f.sheet) && near(c.bar, f.bar), "in the frame's box").toBe(true)
-    await page.evaluate(() => (window as W).__price())
+    await priceIn()
     await expect.poll(async () => (await state()).price, { timeout: 30_000, message: "the whole price in" }).toBe("ok")
     expect(await page.evaluate(() => (window as W).__neural.planSummary().visits[0].seat), "premise: the price puts another place first").not.toBe(shown.open)
     expect((await state()).open, "the place shown is still the one open").toBe(shown.open)
