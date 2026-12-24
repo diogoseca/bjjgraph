@@ -37,7 +37,7 @@ const cssPath = process.env.NEURAL_MUTANT_CSS, cssOriginal = cssPath ? readFileS
 // v1.255.1 (the dossier retired): the minifier renamed locals in four rows' functions; noahead-exchange-1440/-390, ask-fit-late
 // and film-none-close-back are retargeted (f -> m), and replay against the served bundle as before.
 const controls = [
-  // OPENC (v1.419.0): the opening comes once and turns about its place. (What needs no browser: those in the header of
+  // OPENC (v1.421.0): the opening comes once and turns about its place. (What needs no browser: those in the header of
   // tests/camera_opening.test.mjs. By hand, in reader.js: the first article's line without its opacity 0 → WORDS.)
   ['open-board-not-held', 'opening-once.spec.ts', 'the front page, phone a slow reader',
     [['t.still=this._boardWhole(t)?', 't.still=t.mounted?']], 'ONCE'],
@@ -476,6 +476,17 @@ const controls = [
   // with that wait gone, at the label's own deadline.
   ['winbar3-m10-no-deadline-timer', 'map-sleeps.spec.ts', "due: the pointer's label goes half a second",
     [['this._zzTo=setTimeout(', 'this._zzTo=(()=>0)(']], 'the name goes'],
+  // the hover's pulse and the roll's, held to the browser's own frames (`browserFrames`): one that skips frames, one that stops short.
+  ...[['hover', 'hoverpulse: a resting mouse sends a pulse'], ['roll', 'rollpulse: over a roll']].flatMap(([k, title]) => [
+    ['map-sleeps-pulse-skips-' + k, 'map-sleeps.spec.ts', title, [['this._live("hoverpulse")', 'this._due(this.now+.05,"hoverpulse")']], 'its whole way, on every frame the browser drew'],
+    ['map-sleeps-pulse-short-' + k, 'map-sleeps.spec.ts', title, [['%2.6<1.1?', '%2.6<.98?']], 'its whole way, on every frame the browser drew'],
+  ]),
+  // the drawer's slide, there in one frame: opened, closed by its key, closed by a press on the map (`recordSlide`).
+  ['map-sleeps-drawer-opens-at-once', 'map-sleeps.spec.ts', 'the drawer opened at rest', [['*(1-Math.exp(-t/.4))', '*(e?1:1-Math.exp(-t/.4))']], 'no frame of the slide jumps ({"n"'],
+  ...[['key', 'the drawer opened at rest'], ['press', 'a press on the bare map beside the open drawer']].map(([k, title]) =>
+    ['map-sleeps-drawer-shuts-at-once-' + k, 'map-sleeps.spec.ts', title, [['*(1-Math.exp(-t/.4))', '*(e?1-Math.exp(-t/.4):1)']], 'no frame of the slide back jumps ({"n"']),
+  // map-sleeps' M11 (built alone from source on v1.388.0): a travel past its edge's tension no longer keeps the map awake.
+  ['map-sleeps-m11-travel', 'map-sleeps.spec.ts', 'travel: a pulse sent from outside any frame', [['t>0&&this._live("travel");', '']], 'a pulse in flight on a sleeping map (frozen where it was drawn)'],
   // v1.254.0: the search icon beside the drawer button: its own press path (§6.1), hidden with the drawer open, one seam with "/".
   ['search-icon-capture', 'legend-search.spec.ts', 'search icon.*1440x900',
     [['querySelectorAll(".ng-logo,.ng-search"))n.addEventListener', 'querySelectorAll(".ng-logo"))n.addEventListener']], 'a press opens the drawer'],
