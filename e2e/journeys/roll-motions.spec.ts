@@ -7,6 +7,8 @@ import { journey } from "../dsl"
  *
  * MUTANTS (by hand, on the served bundle): a hand that refuses a press while the lights travel → "one press, one move"; the player's
  * own finished travel taken for the failed arrow's → "drawn out, not there at once".
+ * BEFORE AND AFTER, the same test on both bundles: "a landing's moves are lit as one" is red on v1.424.2, at "lit within 0.7 s" and at
+ * "no arrowhead on a line whose light travels".
  */
 const at = (page: Page) => page.evaluate(() => {
   const a = (window as any).__neural
@@ -43,6 +45,40 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     await page.evaluate(() => (window as any).__neural.resetRoll())
     const after = await at(page)
     expect([after.swept, after.sweep, after.chain], "nothing of the roll is left on the map").toEqual([false, false, false])
+  })
+
+  test("a landing's moves are lit as one, and a line's arrowheads come after its own light", async ({ page }) => {
+    const j = journey(page)
+    await j.boot("/")
+    await j.land("Mount Top")
+    await j.openingBoardIn()
+    const name = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions").node.t)
+    await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
+    await j.pick(name)
+    // a move that works, to its landing and 1.6 s on, in 1/30 s: which moves are lit, and how strongly each line's arrowheads are PAINTED
+    // (the opacity of the fill itself: one fill a line, in the lines' order, after the layer is wiped)
+    const { hand, seen } = await page.evaluate(async () => {
+      const a = (window as any).__neural, g = a._wayG, C = Object.getPrototypeOf(g), from = a.now
+      let k = 0, now: { b: number; o: number }[] = []
+      g.clearRect = function (...x: any[]) { k = 0; now = []; return C.clearRect.apply(this, x) }
+      g.fill = function (...x: any[]) { const w = a._ways[k++]; if (w) now.push({ b: w.n.idx, o: Number(/rgba\(.*, *([\d.]+)\)/.exec(this.fillStyle)?.[1] ?? 1) }); return C.fill.apply(this, x) }
+      for (let n = 0; n < 900 && !(a.ripples?.length && a.ripples[0].t0 > from); n++) { a.advance(1000 / 30); if (n % 5 === 0) await new Promise(requestAnimationFrame) }
+      const lights = a.ripples.slice(), t0 = lights[0]?.t0, seen: { t: number; lit: number; ways: { b: number; o: number; run: boolean }[] }[] = []
+      for (let n = 0; n < 50; n++) {
+        seen.push({ t: a.now - t0, lit: lights.filter((r: any) => r.done).length, ways: now.map((w) => { const r = lights.find((q: any) => q.b === w.b); return { ...w, run: !!r && a.now >= r.t0 && a.now < r.t0 + r.dur } }) })
+        a.advance(1000 / 30)
+      }
+      return { hand: lights.length, seen }
+    })
+    const running = seen.flatMap((f) => f.ways.filter((w) => w.run)), end = seen[seen.length - 1].ways, at1 = seen.find((f) => f.t >= 1)!.ways
+    expect(hand, "premise: a hand of moves").toBeGreaterThan(3)
+    expect(end.filter((w) => w.o > 0.2).length, "premise: arrowheads stand on the lines in the end").toBeGreaterThan(3)
+    expect(running.length, "premise: lines were painted while their light travelled").toBeGreaterThan(3)
+    const lit = seen.find((f) => f.lit === hand)?.t ?? 99
+    console.log(`${width}: ${hand} moves, all lit at ${lit.toFixed(2)} s; arrowheads painted under a travelling light: ${running.filter((w) => w.o > 0.02).length} of ${running.length}`)
+    expect.soft(lit, "every move is lit within 0.7 s of the landing").toBeLessThan(0.75)
+    expect.soft(running.filter((w) => w.o > 0.02).length, "no arrowhead on a line whose light travels").toBe(0)
+    expect.soft(Math.min(...at1.map((w) => w.o / (end.find((e) => e.b === w.b)?.o || w.o))), "which way each line leads can be read 1 s after the landing").toBeGreaterThan(0.9)
   })
 
   test("after a real miss the failed arrow is drawn out, then the opponent's arrows one after the other", async ({ page }) => {
