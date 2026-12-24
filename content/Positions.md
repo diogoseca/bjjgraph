@@ -1,6 +1,6 @@
 ---
 title: "Positions | BJJ Position Guide | BJJ Graph"
-description: "Complete guide to all BJJ positions. Learn the positional hierarchy, point values, and transitions. From standing to submissions - master every position in Brazilian Jiu-Jitsu."
+description: "BJJ positions by family: closed and open guards, half guard, mount, side control, the back and leg entanglements. Each page shows both sides and their moves."
 ---
 
 <!-- Schema Markup for SEO -->
@@ -9,7 +9,7 @@ description: "Complete guide to all BJJ positions. Learn the positional hierarch
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Positions | BJJ Position Guide",
-  "description": "Complete guide to all BJJ positions. Learn the positional hierarchy, point values, and transitions. From standing to submissions - master every position in Brazilian Jiu-Jitsu.",
+  "description": "BJJ positions by family: closed and open guards, half guard, mount, side control, the back and leg entanglements. Each page shows both sides and their moves.",
   "url": "https://bjjgraph.org/positions",
   "isPartOf": {
     "@type": "WebSite",
@@ -849,7 +849,7 @@ description: "Complete guide to all BJJ positions. Learn the positional hierarch
 }
 </script>
 
-Complete guide to all BJJ positions. Learn the positional hierarchy, point values, and transitions. From standing to submissions - master every position in Brazilian Jiu-Jitsu.
+BJJ positions by family: closed and open guards, half guard, mount, side control, the back and leg entanglements. Each page shows both sides and their moves.
 
 
 

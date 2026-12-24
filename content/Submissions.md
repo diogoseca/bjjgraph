@@ -1,6 +1,6 @@
 ---
 title: "Submissions | BJJ Technique Guide | BJJ Graph"
-description: "Master all BJJ submission techniques. Complete guide to chokes, joint locks, and finishing positions. Learn setups, and escapes."
+description: "BJJ submissions: chokes, armlocks, shoulder locks and leg locks, each with the positions it starts from. The pages have steps, defenses and injury risks."
 ---
 
 <!-- Schema Markup for SEO -->
@@ -9,7 +9,7 @@ description: "Master all BJJ submission techniques. Complete guide to chokes, jo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Submissions | BJJ Technique Guide",
-  "description": "Master all BJJ submission techniques. Complete guide to chokes, joint locks, and finishing positions. Learn setups, and escapes.",
+  "description": "BJJ submissions: chokes, armlocks, shoulder locks and leg locks, each with the positions it starts from. The pages have steps, defenses and injury risks.",
   "url": "https://bjjgraph.org/submissions",
   "isPartOf": {
     "@type": "WebSite",
@@ -2145,7 +2145,7 @@ description: "Master all BJJ submission techniques. Complete guide to chokes, jo
 }
 </script>
 
-Master all BJJ submission techniques. Complete guide to chokes, joint locks, and finishing positions. Learn setups, and escapes.
+BJJ submissions: chokes, armlocks, shoulder locks and leg locks, each with the positions it starts from. The pages have steps, defenses and injury risks.
 
 
 

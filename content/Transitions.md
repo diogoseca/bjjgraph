@@ -1,6 +1,6 @@
 ---
 title: "Transitions | BJJ Technique Guide | BJJ Graph"
-description: "Master all BJJ transitions and techniques. Complete guide to sweeps, passes, takedowns, and escapes. Learn execution steps, and success rates."
+description: "BJJ transitions are the moves between positions: sweeps, guard passes, takedowns, escapes and back takes. Each page shows where a move starts and can end."
 ---
 
 <!-- Schema Markup for SEO -->
@@ -9,7 +9,7 @@ description: "Master all BJJ transitions and techniques. Complete guide to sweep
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Transitions | BJJ Technique Guide",
-  "description": "Master all BJJ transitions and techniques. Complete guide to sweeps, passes, takedowns, and escapes. Learn execution steps, and success rates.",
+  "description": "BJJ transitions are the moves between positions: sweeps, guard passes, takedowns, escapes and back takes. Each page shows where a move starts and can end.",
   "url": "https://bjjgraph.org/transitions",
   "isPartOf": {
     "@type": "WebSite",
@@ -6117,7 +6117,7 @@ description: "Master all BJJ transitions and techniques. Complete guide to sweep
 }
 </script>
 
-Master all BJJ transitions and techniques. Complete guide to sweeps, passes, takedowns, and escapes. Learn execution steps, and success rates.
+BJJ transitions are the moves between positions: sweeps, guard passes, takedowns, escapes and back takes. Each page shows where a move starts and can end.
 
 
 

@@ -1,6 +1,6 @@
 ---
 title: "Principles | BJJ Concept Guide | BJJ Graph"
-description: "Master fundamental BJJ principles and concepts. Complete guide to leverage, positioning, control, and strategic thinking. Build a deep understanding of the art."
+description: "BJJ principles explain why moves work: base, frames, grips, levers, posture and timing. Each page takes one idea, says where it applies and what goes wrong."
 ---
 
 <!-- Schema Markup for SEO -->
@@ -9,7 +9,7 @@ description: "Master fundamental BJJ principles and concepts. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Principles | BJJ Concept Guide",
-  "description": "Master fundamental BJJ principles and concepts. Complete guide to leverage, positioning, control, and strategic thinking. Build a deep understanding of the art.",
+  "description": "BJJ principles explain why moves work: base, frames, grips, levers, posture and timing. Each page takes one idea, says where it applies and what goes wrong.",
   "url": "https://bjjgraph.org/principles",
   "isPartOf": {
     "@type": "WebSite",
@@ -429,7 +429,7 @@ description: "Master fundamental BJJ principles and concepts. Complete guide to 
 }
 </script>
 
-Master fundamental BJJ principles and concepts. Complete guide to leverage, positioning, control, and strategic thinking. Build a deep understanding of the art.
+BJJ principles explain why moves work: base, frames, grips, levers, posture and timing. Each page takes one idea, says where it applies and what goes wrong.
 
 
 
