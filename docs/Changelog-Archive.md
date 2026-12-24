@@ -29341,7 +29341,7 @@ Until the list is opened again the days never go up. The rating is read when the
 - *A second tap.* The first tap on a number moves the map, and the second one's lift could find a hidden dot where the number had been, and began a roll there. A press that came down on a number is the number's, or nothing's.
 - *Beside the open drawer* a press on a number shut the drawer. And number after number showed more map than the wheel does (5.4 graphs wide; the limit is 2.6).
 - *The place a mouse rests on* lost its lines to dots held for the place you stand on (13 of 37 at one). Its lines run to where the dots are.
-- *A mark as big as its dot*, 40 to 190 px in half on a wide or a close map: over the place's name, over its neighbour round a corner, or, no edge being long enough, no mark at all. A mark is at most 24 px in half; where a dot fills the screen a mark may stand on it, never on the name or a control. 2,640 random cameras on four screens, up to 3440x1440, from the wheel's one limit to the other: none of these.
+- *A mark as big as its dot*, 40 to 190 px in half on a wide or a close map: over the place's name, over its neighbour round a corner, or, no edge being long enough, no mark at all. A mark is at most 24 px in half. Random cameras on four screens, up to 3440x1440, from the wheel's one limit to the other, every fourth one close on a linked dot: none of these.
 
 **What it does not do.** A number is drawn, not a button: a keyboard and a screen reader do not reach it (the same moves are in the hand and in the lists). Lines that are no way in or out are counted in a number, but no light speaks for them. `map-lights` measured the lights on each way with a line of its own; a number has one line, as strong as its strongest.
 

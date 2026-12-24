@@ -14,7 +14,7 @@
 //   names: a move's name over a mark · a mark reported as a name
 //   the graph: places not given back · nor after a frame that threw · the press picks at the true place
 //   what the first form got wrong: the index taken for a card · packed in the order they are in · the drawer's eased edge · a mark as big
-//     as its dot, or drawn so · no mark where dots fill the screen · the second tap goes on · a number shuts the drawer · past the wheel's
+//     as its dot, or drawn so · the second tap goes on · a number shuts the drawer · past the wheel's
 //     limit · a hovered place's lines to the marks · the stand-in of a held dot left behind
 //   the press: a number opens a dot · its edge given to a dot lying under it · three times the map · away from its dots · not held
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
@@ -383,11 +383,12 @@ function seeded(n) { return () => { n = (n + 0x6d2b79f5) | 0; let t = Math.imul(
 test("any camera on any screen: no dot out of sight without a mark, no mark on the place's name or on another", () => {
   const rnd = seeded(11), all = [], per = +process.env.EDGE_CAMERAS || 40, much = { "390x691": per, "1280x800": per, "1920x1080": per, "3440x1440": per }; let looked = 0, near = 0;
   for (const [size, n] of Object.entries(much)) for (const [slug, role] of PLACES) {
-    const [W, H] = size.split("x").map(Number), f = stand(slug, role, SCREENS[size] || wide(W, H)), { a, n: me } = f, home = a.cam.vw; a.ctx = blank();
+    const [W, H] = size.split("x").map(Number), f = stand(slug, role, SCREENS[size] || wide(W, H)), { a, n: me } = f, home = a.cam.vw, ways = a.adj[me.idx].filter((k) => a._rulesetMask()[k]); a.ctx = blank();
     for (let i = 0; i < n; i++) {
       // from the widest map the wheel shows to the closest, the place anywhere on the visible map and a little beyond
-      const vw = Math.exp(Math.log(a.graphW * 0.006) + rnd() * Math.log(2.6 / 0.006)), v = i % 2 ? home * (0.6 + rnd()) : vw, k = W / v, x = W * (rnd() * 1.1 - 0.05), y = H * (rnd() * 0.45 - 0.03); if (home / v > 4) near++;
-      a.cam = { vw: v, cx: me.x - (x - W / 2) / k, cy: a._LY ? a._LY(me) - (y - H / 2) / k : me.y }; for (let j = 0; j < 3; j++) f.frame(0.4); const r = f.frame(0.4); looked++; all.push(...faults(f, r).map((s) => `${size}: ${s}`));
+      const on = i % 4 === 3, vw = a.graphW * 0.006 * Math.exp(rnd() * Math.log(on ? 10 : 2.6 / 0.006)), v = i % 2 && !on ? home * (0.6 + rnd()) : vw, k = W / v, x = W * (rnd() * 1.1 - 0.05), y = H * (rnd() * 0.45 - 0.03); if (home / v > 4) near++;
+      const o = on ? a.nodes[ways[Math.floor(rnd() * ways.length)]] : me;   // (every fourth one stands close on a linked dot: it can fill the screen)
+      a.cam = { vw: v, cx: o.x - (x - W / 2) / k, cy: a._LY ? a._LY(o) - (y - H / 2) / k : o.y }; for (let j = 0; j < 3; j++) f.frame(0.4); const r = f.frame(0.4); looked++; all.push(...faults(f, r).map((s) => `${size}: ${s}`));
     }
   }
   assert.ok(looked >= 12 * per && near > per, `premise: ${looked} cameras, ${near} close`); assert.deepEqual(tally(all), []);

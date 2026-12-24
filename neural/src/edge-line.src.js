@@ -25,9 +25,8 @@
 // 2. A dot whose middle is on that map is left alone.
 // 3. Free stretches: an edge less 21 px at each corner and whatever stands within 35 px of it: a control, the place's own name (where the
 //    last frame wrote it, carried along with the place), the place and its other half, a linked dot on the screen. One too short for a
-//    mark of each kind, a number or the biggest dot, is none. Where that leaves none at all (so close that a dot fills the screen), a
-//    mark may stand on a dot, never on a control or the name. A mark is at most 24 px in half (BIG), however close the map: less than
-//    the 35, and what two marks at a corner need of the 21.
+//    mark of each kind, a number or the biggest dot, is none. A mark is at most 24 px in half (BIG),
+//    however close the map: less than the 35, and what two marks at a corner need of the 21.
 // 4. On one stretch dots of a kind (your likeliest move there, your other moves, all the rest) nearer than a REACH are one mark. The reach
 //    grows by a quarter until the line fits: all inside, none pushed far from where its line leaves. The likeliest gives up its own dot
 //    only when the line has no room at all.
@@ -53,12 +52,12 @@ export function installEdgeLine(app) {
     // drawer covers the whole map)
     if (!me || f !== app.focusIdx || !app.adj || app.deckShown && app.isMobile() || app.pulse && !app.pulse.done || dop && !dop.cancelled || app._replay || app._chain) return pins;
     nb = blocks.call(app); at = app._frameN;
-    const px = (n) => [(n.x - cam.cx) * sc + W / 2, (LY(n) - cam.cy) * sc + H / 2], P = place = px(me), kp = app._nodeK * sc, l = app._paneLayout(true).left, K = [], D = [], rows = [];
+    const px = (n) => [(n.x - cam.cx) * sc + W / 2, (LY(n) - cam.cy) * sc + H / 2], P = place = px(me), kp = app._nodeK * sc, l = app._paneLayout(true).left, K = [], rows = [];
     P[2] = f;
     // the place's own name is known once it is written: a place just come to holds its dots from its second frame
     if (p0?.[2] !== f) { app._live("edge"); return pins; }
     // what a mark keeps off, as [left, top, right, bottom]
-    const box = (q, x = 0, y = 0) => K.push([q.l + x, q.t + y, q.r + x, q.b + y]), ball = ([x, y], d) => D.push([x - d, y - d, x + d, y + d]);
+    const box = (q, x = 0, y = 0) => K.push([q.l + x, q.t + y, q.r + x, q.b + y]), ball = ([x, y], d) => K.push([x - d, y - d, x + d, y + d]);
     // (the name on either side of the place: it may change sides in any frame, and never onto a mark)
     if (U) for (const q of [U.usual, U.mirror]) box(q, P[0] - p0[0], P[1] - p0[1]);
     if (nb.you) box(nb.you);
@@ -84,7 +83,7 @@ export function installEdgeLine(app) {
       for (const q of K) if (q[i] < c + 17 * n + 18 && q[i + 2] > c + 17 * n - 18) S = S.flatMap(([a, b]) => [[a, Math.min(b, q[1 - i] - 4)], [Math.max(a, q[3 - i] + 4), b]].filter(room));
       return S.map(([lo, hi]) => ({ i, c, n, id, lo, hi, it: [] }));
     });
-    let F = free([...K, ...D]); if (!F[0]) F = free(K); if (!F[0]) return pins;   // (K: controls and names; D: dots)
+    const F = free(K); if (!F[0]) return pins;
     // where each line leaves the map, by halving (from a place out of sight: the dot's own side); then the nearest free place on an edge
     for (const r of rows) {
       const way = (u) => [P[0] + (r.z[0] - P[0]) * u, P[1] + (r.z[1] - P[1]) * u]; let u = 1, best = 1e9, to;
