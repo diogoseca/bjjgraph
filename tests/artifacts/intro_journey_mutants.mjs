@@ -24,6 +24,7 @@ const M = [
   ["drawer", "intro", SET, "the drawer Settings stood in", "if (a.deckShown) a.setDeckOpen(false);", ""],
   ["reading", "intro", SET, "", "a._reader?.beginPlay();   // from", "// from"],
   ["nofit", "intro", FILM, "stands clear above the hand", "    this.onto(n, [(n.x - t.cx)", "    0 && this.onto(n, [(n.x - t.cx)"],
+  ["back", "intro", FILM, "and again once it is answered", "async unfit() { if (this.was == null) return;", "async unfit() { return;"],
   ["frame", "intro", FILM, "nothing of the answered card", ".ng-landcard,.ng-landstack,[data-land-nav]", ".ng-landcard,[data-land-nav]"],
   ["hides", "intro", FILM, "toEqual", "root.remove(); style.remove(); this.hides.remove();", "root.remove(); style.remove();"],
   ["undone", "intro", FILM, "toEqual", "if (own) a[name] = was; else delete a[name];", ""],

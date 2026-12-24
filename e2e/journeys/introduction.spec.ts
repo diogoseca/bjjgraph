@@ -104,6 +104,7 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
   }
   await title(page, T[3]); await onScreen(page, "4")
   expect(await page.evaluate(() => { const a = (window as W).__neural, o = a._optList.find((q: any) => !q.threat); return a._optionCards.find((c: any) => c.opt === o).card.querySelector(".ngodds").textContent }), "the number the words speak of is there").toMatch(numbers === "never" ? /^\u2014$/ : /\d/)
+  if (g !== "map") await expect.poll(() => clear(page), { message: "...and again once it is answered" }).toBe("")
   const said = expect(page.locator("#ng-intro [data-words]:not(.ngi-out)").last(), "a number is spoken of where there is one, late as it may come, and nowhere else")
   await (numbers === "never" ? said.not : said).toContainText("says how often it works"); if (numbers === "never") await page.evaluate(() => (window as W).__give())
   if (g === "map") expect(await page.evaluate(() => [...document.querySelectorAll<HTMLElement>(".ngm-tag span")].map((s) => { const r = document.createRange(); r.selectNodeContents(s); return [s.textContent, Math.round(s.getBoundingClientRect().width - r.getBoundingClientRect().width)] }).filter((q) => +q[1] < 16)), "every name tag has room for its name and number").toEqual([])

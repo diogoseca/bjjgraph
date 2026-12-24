@@ -126,7 +126,7 @@ export class Intro {
     // the question first: it is about the place just named, and the numbers it raises are the ones the player then chooses by
     if (first <= 3 && await this.question()) {
       this.n = 3; await this.rest(); await t.say(3);
-      this.queue.length = 0; const answered = this.beat("land_q_answered"); this.show("land"); this.free = PARTS.land; if (a._landAsk) a._landReveal(); this.nap(350).then(() => this.fit());
+      this.queue.length = 0; const answered = this.beat("land_q_answered"); this.show("land"); this.free = PARTS.land; this.at = a._reader?.root.scrollTop; if (a._landAsk) a._landReveal(); this.nap(350).then(() => this.fit());
       this.right = !!(await answered).correct; this.free = ""; dev.pass(3); await this.nap(1100, true);
     }
     this.hush("land"); await this.unfit();
@@ -289,12 +289,13 @@ export class Intro {
     await this.nap(3000, true);
   }
   /** The whole question on the screen, all its answers: the column is scrolled by what is missing, and the place goes up with it, clear of
-   *  the hand. */
+   *  the hand. On a short phone the app has scrolled it already, in the press that opened the question (`_landReveal`, G1), and knows
+   *  nothing of a place: `at` is where the column stood before. */
   fit() {
-    const a = this.app, r = a._reader?.root, over = Math.max(0, ...[...document.querySelectorAll("[data-land-q] button")].map((b) => b.getBoundingClientRect().bottom)) + 14 - innerHeight;
-    if (!(over > 0) || !r) return;
+    const a = this.app, r = a._reader?.root, over = Math.max(0, ...[...document.querySelectorAll("[data-land-q] button")].map((b) => b.getBoundingClientRect().bottom + 14 - innerHeight));
+    if (!r || !over && r.scrollTop === this.at) return;
     const n = this.here(), t = a.camTarget, top = Math.min(...this.parts("hand").map((e) => e.getBoundingClientRect().top)) - over;
-    this.was = r.scrollTop; r.scrollBy({ top: over, behavior: this.calm ? "auto" : "smooth" });
+    this.was = this.at; if (over) r.scrollBy({ top: over, behavior: this.calm ? "auto" : "smooth" });
     this.onto(n, [(n.x - t.cx) * a.W / t.vw + a.W / 2, Math.max(56, top * 0.55)], t.vw);
   }
   /** ...and back again once it is answered: the next words are placed by where the cards stand, so they wait for it. */
