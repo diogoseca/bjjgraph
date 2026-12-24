@@ -59,7 +59,6 @@
   /* UXLAB #9, #35: the KEY, its first seconds on the page over, fades for .6s and is then hidden for the visit (`data-gone`; after
      the rule above, so its .6s wins) */
   .ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important;}
-  @keyframes ngSpin{to{transform:rotate(360deg);}}
   @keyframes ngCardIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
   /* THE RIGHT ANSWER'S EMPHASIS (F3, v1.416.2): the same 8px rise over the same .3s, without the fade. It played ngCardIn, which starts
      at opacity 0, on an option already on screen, so the right answer blinked out before it was marked. */

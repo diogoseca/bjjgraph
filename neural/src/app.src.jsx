@@ -1994,7 +1994,9 @@ class Component extends DCLogic {
     // critical path. _ensureSystems() is called from those read sites, and warmed at idle only
     // AFTER the first hand is dealt (see the options_dealt path): an idle callback fires long
     // before a hand exists, so warming here would have put all 324KB back on the boot bill.
-    if (this.loaderRef.current) this.loaderRef.current.style.display = "none";
+    // ...and the box takes its ground, which was the page's until now (the outline of the map, source/quartz/opening.inline.ts): the first
+    // frame, asked for below, is drawn before the next paint, and a map whose frames fail does not leave the outline standing under the app
+    if (this.loaderRef.current) this.loaderRef.current.style.display = "none", this.wrapRef.current.style.background = "#1a1a2e";
     this._csStep("app_ready"); // graph ingested, loader down: the first frame the user can see
     // durability: the pagehide/visibility flush that keeps a belt win from being lost to a quick
     // reload is armed in _csArmHide(), called from _csInit() at the TOP of boot — registering it
@@ -24924,6 +24926,10 @@ class Component extends DCLogic {
     Object.assign(this.camTarget, this.cam);
     this._cm = null; // adopt the hand's pose at rest on the next deliberate camera move
   }
+  /** The dots of the outline every page shows until its app can draw (v1.425.0): the map's best-connected places, [x, y] on the ground,
+   *  where `draw` puts a pair seen from afar. `draw` puts them under the map while it fades in, so nothing changes hands on the screen.
+   *  The page's copy is a file, static/opening/outline.svg, made and checked from this by tests/opening_outline.test.mjs. */
+  _mapOutline() { return this.nodes.filter((n) => n.rep && n.siteDeg > 9).map((n) => [n.x, n.z ? n.y + n.z * n.h : n.y]); }
   /** The directed arrival's PANE-FREE pose {x, y, w} for this frame (see NG_CAM_OPEN_*),
    *  or null once it has landed. Closed-form in `now`, so the frame pump and a live 144 Hz screen
    *  draw the same curve; `_camStep` only records it. Everything the board and the heading need
@@ -24939,8 +24945,10 @@ class Component extends DCLogic {
     if (op.landed) return null;
     // A STALL IS NOT SKIPPED: the reader and the article are built on the main thread while the map flies (measured on a place's own page:
     // 1.4 s without a frame, and the zoom was over before its place was named). What a frame lasts beyond 0.25 s moves the clock on
-    const lost = op.restart ? 0 : t - (op.at ?? t) - 0.25; op.at = t;
-    if (lost > 0 && op.land) { op.pick += lost; op.t0 += lost; op.land += lost; if (this._arriveLabelT) this._arriveLabelT += lost; }
+    // ...and less while the map is only coming up over the page's outline of it (v1.425.0): the second frame came 0.33 s after the first
+    // (the graph read in, the reader asked for), and the map stepped 14 % closer on it, away from the outline
+    const lost = op.restart ? 0 : t - (op.at ?? t) - Math.min(0.25, 0.02 + this.alpha); op.at = t;
+    if (lost > 0) { op.t0 += lost; if (op.land) { op.pick += lost; op.land += lost; if (this._arriveLabelT) this._arriveLabelT += lost; } }
     // the whole map comes slowly closer about its centre until there is a place; then one zoom of NG_CAM_OPEN_LAND, from that speed
     const Lp = op.L0 - NG_CAM_OPEN_V0 * (op.L0 - lstar) / NG_CAM_OPEN_LAND * ((op.pick ?? t) - op.t0);
     if (op.pick == null) return { x: this.gcx, y: this.gcy, w: Math.exp(Lp) };
@@ -26737,6 +26745,13 @@ class Component extends DCLogic {
     if (this._shake) { const sa = this.now - this._shake.t0; if (sa < 0.22) { shk = Math.sin(sa * 80) * 5 * (1 - sa / 0.22); this._live("shake"); } else this._shake = null; }
     const ox = W / 2 - this.cam.cx * scale + shk, oy = H / 2 - this.cam.cy * scale + shk;
     ctx.setTransform(scale * dpr, 0, 0, scale * dpr, ox * dpr, oy * dpr);
+
+    // the outline the page showed until now, leaving as the map comes up (`_mapOutline`; its width, colour and strength are the file's)
+    if (A < 1 && !this._reducedMotion()) {
+      ctx.lineCap = "round"; ctx.lineWidth = 18; ctx.strokeStyle = "rgba(178,192,232," + 0.5 * (1 - A) + ")"; ctx.beginPath();
+      for (const [x, y] of this._mapOutline()) { ctx.moveTo(x, y); ctx.lineTo(x, y); }
+      ctx.stroke(); ctx.lineCap = "butt";
+    }
 
     // grid
     const halfW = this.cam.vw / 2, halfH = (H / scale) / 2;

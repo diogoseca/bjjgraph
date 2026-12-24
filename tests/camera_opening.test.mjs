@@ -24,7 +24,7 @@ const K = evalApp("return { ngOpenZoom, ngBezier, NG_CAM_OPEN_EASE, NG_CAM_OPEN_
 // the app's own kicker (an instance field, which Object.create skips): the reveal is this long after the pick (OPEN1: 0.8 s)
 const KICK = Number(/\n  NG_ARRIVE_KICKER = ([\d.]+);/.exec(source)[1]);
 const make = () => Object.assign(Object.create(Component.prototype), {
-  W: 1440, H: 900, graphW: 1600, gcx: 0, gcy: 0, now: 0, NG_ARRIVE_KICKER: KICK,
+  W: 1440, H: 900, graphW: 1600, gcx: 0, gcy: 0, now: 0, alpha: 1, NG_ARRIVE_KICKER: KICK,
   cam: { cx: 0, cy: 0, vw: 3680 }, camTarget: { cx: 0, cy: 0, vw: 1600 },
 });
 const dt = 1 / 60;
@@ -156,6 +156,23 @@ test("a frame the machine could not draw is not skipped: the first opening goes 
   const { a, q } = world(), op = a._camOpen = { pick: null, cancelled: false };
   fly(a, q, op, 20); const live = fly(a, q, op, 300, 2, (t) => { op.pick ??= t; }).filter(Boolean);
   assert.ok(live.at(-1).pose.last && Math.abs(live.at(-1).t - 2 - K.NG_CAM_OPEN_LAND) < 2 * dt, `it lands ${K.NG_CAM_OPEN_LAND} s after its pick (${live.at(-1).t - 2})`);
+});
+
+test("the frame after the first comes late: the map does not step away from the outline the page showed until then", () => {
+  // the graph is read in and the reader asked for between the two: 0.33 s of the app's clock, measured on both entrances and at both sizes
+  for (const url of [true, false]) {
+    const run = (gap) => {
+      const { a, q } = world(), op = a._camOpen = { url, pick: null, cancelled: false, ...(url && { idx: 0 }) };
+      if (url) { a.currentPos = null; a.focusIdx = -1; }
+      let was = 0; a.alpha = 0;   // (the map's fade, as `_tick` moves it before the camera: 1.3 s, no frame for more than 0.05 of it)
+      const fade = (t) => { a.alpha = Math.min(1, a.alpha + Math.min(0.05, t - was) / 1.3); was = t; if (!url && t > 0) op.pick ??= t; };
+      const live = fly(a, q, op, 1, 0, fade).concat(fly(a, q, op, 300, gap, fade)).filter(Boolean);
+      return { step: Math.log(live[0].pose.w / live[1].pose.w), lands: live.findIndex((f) => f.pose.last) };
+    };
+    const [onTime, late] = [run(dt), run(0.34)], who = url ? "a place's own page" : "the front page";
+    assert.ok(late.step > 0 && late.step < 0.02, `${who}: the late frame brings the map ${(100 * late.step).toFixed(1)} % closer (${(100 * onTime.step).toFixed(1)} on time)`);
+    assert.ok(onTime.lands > 100 && Math.abs(late.lands - onTime.lands) <= 3, `${who}: and it lands as many frames later as on time (${late.lands}, ${onTime.lands})`);
+  }
 });
 
 test("a place's own page follows the seat its reader takes: the place it lights is the one the board stands on", () => {
