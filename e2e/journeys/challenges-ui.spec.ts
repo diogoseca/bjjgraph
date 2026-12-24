@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { journey, masterListSeam } from "../dsl";
+import { heldReward, journey, masterListSeam } from "../dsl";
 
 const progressBlob = (overrides: Record<string, unknown> = {}) => ({
   v: 2,
@@ -311,6 +311,7 @@ test.describe("Challenges UI", () => {
 
     const reward = page.locator(".ng-challenge-reward[data-reward='coin']");
     await expect(reward).toContainText("MAT COIN MINTED");
+    await heldReward(page);
     await expect(reward).toContainText("Houdini");
     // v1.280.0 (GOLD1-R3): the card's close draws the map AFTER View Collection's own work, and never before the frame clock's
     // first tick (this journey closes it there: a frame drawn inside `dismiss` threw and stopped the handler, and the Path did

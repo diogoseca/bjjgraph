@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
 
@@ -103,7 +103,7 @@ for (const [width, height, touch] of [[1440, 900, false], [768, 1024, true]] as 
       const landed = await legend(page)
       expect(landed.card || landed.article, `premise: the node's card or article is on screen ${JSON.stringify(landed)}`).toBe(true)
       // A patch earned at this landing shows its notice at the top; put it away first, so no tap below lands on it.
-      const reward = await page.evaluate(() => { const b = document.querySelector("[data-reward-close]"), r = b?.getBoundingClientRect(); return r && r.width ? [r.left + r.width / 2, r.top + r.height / 2] as [number, number] : null })
+      const reward = await heldReward(page)
       if (reward) { if (touch) await page.touchscreen.tap(...reward); else await page.mouse.click(...reward); await j.advance(600); await j.readerLayoutSettled() }
       // Free roam: one press on the bare map closes the page, and the article goes with it (U123; BGCLOSE, v1.294.0): the map
       // alone again, where the key used to come back

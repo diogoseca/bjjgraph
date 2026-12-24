@@ -306,8 +306,7 @@ const openMountInExplore = async (page: Page, j: ReturnType<typeof journey>) => 
   // the DSL boot pre-completes the White track, so a landing can mint a patch whose phone toast
   // (`.ng-challenge-reward`) covers the pane's tabs for 4.8s — dismiss it the way a player would
   // (landcard-deck.spec.ts does the same)
-  if (await page.locator("[data-reward-close]").isVisible())
-    await j.clickByMouse("[data-reward-close]", "dismiss the harness visitor's earned patch");
+  await j.dismissReward("dismiss the harness visitor's earned patch");
   await j.clickByMouse(".ng-logo", "the logo opens the pane");
   await j.advance(400);
   await j.clickByMouse("[data-view='explore']", "the Explore tab");

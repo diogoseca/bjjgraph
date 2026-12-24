@@ -365,7 +365,7 @@ const searchState = (page: Page) =>
 async function readerStudyTools(page: Page, j: ReturnType<typeof journey>) {
   await expect(page.locator('[data-reader-ready="true"]')).toBeVisible({ timeout: 20000 });
   expect(await page.evaluate(() => { const a = (window as any).__neural; return { hand: a.optionIdxs.length, question: !!a._landQ, played: !!a._played }; })).toEqual({ hand: 0, question: false, played: false });
-  if (await page.locator("[data-reward-close]").isVisible()) await j.clickByMouse("[data-reward-close]", "dismiss the fixture's grandfathered reward");
+  await j.dismissReward("dismiss the fixture's grandfathered reward");
   await j.clickByMouse("[data-reader-study]", "open the page's related practice");
 }
 
