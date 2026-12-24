@@ -95,6 +95,10 @@ async function play(page: Page, g: string, { from = 1, right = true, roll = 0.01
   await title(page, T[3]); await onScreen(page, "4")
   expect(await page.evaluate(() => { const a = (window as W).__neural, o = a._optList.find((q: any) => !q.threat); return a._optionCards.find((c: any) => c.opt === o).card.querySelector(".ngodds").textContent }), "the number the words speak of is there").toMatch(/\d/)
   if (g === "map") expect(await page.evaluate(() => [...document.querySelectorAll<HTMLElement>(".ngm-tag span")].map((s) => { const r = document.createRange(); r.selectNodeContents(s); return [s.textContent, Math.round(s.getBoundingClientRect().width - r.getBoundingClientRect().width)] }).filter((q) => +q[1] < 16)), "every name tag has room for its name and number").toEqual([])
+  if (g === "map" && think) {   // (put back by the app's own next paint of the hand)
+    await page.evaluate(() => { for (const c of (window as W).__neural._optionCards) c.card.querySelector(".ngodds").textContent = "\u2014" }); await page.waitForTimeout(700)
+    expect(await page.evaluate(() => [...document.querySelectorAll(".ngm-tag span")].filter((s) => /\u2014|%/.test(s.textContent!)).length), "a number that is not worked out yet is not written").toBe(0)
+  }
   await expect.poll(() => page.evaluate(() => { const e = [...document.querySelectorAll(".ng-landcard,.ng-landstack,[data-land-nav]")].filter((x) => x.getClientRects().length); return [e.length > 0, e.filter((x) => getComputedStyle(x).clipPath === "none").map((x) => x.className)] }), { message: "nothing of the answered card is left under the words" }).toEqual([true, []])
   await press(page, g === "map" ? ".ngm-tag span" : ".ng-opttray [data-tech], [data-tech]")
   await expect(page.locator(TITLE).last()).toHaveText(new RegExp(T[4].source + "|[Ff]inish it"), { timeout: 60_000 })

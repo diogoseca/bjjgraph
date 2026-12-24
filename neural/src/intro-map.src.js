@@ -46,7 +46,7 @@ export function tell(T) {
   const tag = (o, n, dx, dy, w0) => {
     const k = a._mapColor(a.nodes[o.idx]), name = label(o), b = T.el("button", "ngm-tag ngi-in", `<span>${a.escHTML(name)}<b></b></span>`), X = -dx - w0 / 2, Y = -dy - 22; b.type = "button"; b.style.width = w0 + "px"; b.style.setProperty("--c", `rgb(${k.r | 0},${k.g | 0},${k.b | 0})`);
     if (n.idx === o.idx && (Math.abs(dy + 22) > 4 || Math.abs(X) > w0 / 2 - 8)) b.insertAdjacentHTML("afterbegin", `<i style="width:${Math.hypot(X, Y).toFixed(0)}px;transform:rotate(${Math.atan2(Y, X).toFixed(4)}rad)"></i>`);   // stepped aside from its dot: a thin line keeps them together
-    const read = () => { const p = T.works(o); b.querySelector("b").textContent = p && p + "%"; b.setAttribute("aria-label", name + (/\d/.test(p) ? ", works " + p + " percent" : "")); if (b.isConnected) T.nap(400, true).then(read); };
+    const read = () => { const p = /\d/.test(T.works(o)) ? T.works(o) : ""; b.querySelector("b").textContent = p && p + "%"; b.setAttribute("aria-label", name + (p && ", works " + p + " percent")); if (b.isConnected) T.nap(400, true).then(read); };
     b.onclick = () => { const f = a._optPick; if (f) { a._handTouched = true; a.setPaused(false); f(o); } };
     pin(b, n, dx, dy, { tag: true }); read();
   };
