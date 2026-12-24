@@ -218,7 +218,7 @@
       {
         "step_number": 7,
         "action": "Complete the finish",
-        "description": "Continue steady pressure until the opponent taps. If resistance continues, increase pressure gradually while maintaining your leg triangle. Your body weight should assist the finish by settling your hips slightly forward. Be ready to release immediately upon any tap signal.",
+        "description": "Hold steady pressure and wait for the tap. If no tap comes, add nothing: keep your leg triangle and ask them, or let go. Let your body weight hold the pressure for you, with your hips settled slightly forward. Be ready to release immediately upon any tap signal.",
         "timing": "2-5 seconds to finish after pressure begins"
       }
     ],
@@ -370,7 +370,7 @@
       },
       {
         "question": "What is the most common finishing error when applying the toe hold from Honey Hole?",
-        "answer": "The most common finishing error is applying rotational pressure too quickly. Practitioners accustomed to heel hooks apply sudden twisting force, but the smaller joints of the foot fail with less force and less warning than knee ligaments. The toe hold requires 5-7 seconds of gradual pressure. Rushing the finish risks serious injury to training partners and also reduces mechanical efficiency since the figure-four works best with steady progressive torque.",
+        "answer": "The most common finishing error is applying rotational pressure too quickly. Practitioners accustomed to heel hooks apply sudden twisting force, but the smaller joints of the foot fail with little force and almost no warning. The toe hold requires 5-7 seconds of gradual pressure. Rushing the finish risks serious injury to training partners and also reduces mechanical efficiency since the figure-four works best with steady progressive torque.",
         "safety_critical": true,
         "answer_line": "Applying rotation too fast",
         "distractors": {
@@ -415,13 +415,13 @@
       },
       {
         "question": "What safety protocols must you follow when training the toe hold from Honey Hole?",
-        "answer": "Apply all pressure over 5-7 seconds minimum with no sudden rotational force. Always grip across multiple toes and the ball of foot, never isolate individual toes. Maintain clear tap access for your partner at all times. Stop immediately at any unusual popping sound or sign of discomfort. Never combine toe hold pressure with explosive hip extension. Release gradually upon tap rather than dropping the foot. Verify your partner is okay before continuing.",
+        "answer": "Apply all pressure over 5-7 seconds minimum with no sudden rotational force. Always grip across multiple toes and the ball of foot, never isolate individual toes. Maintain clear tap access for your partner at all times. Stop immediately at any unusual popping sound or sign of discomfort. Never combine toe hold pressure with explosive hip extension. At the tap take the pressure off at once, then let the foot down rather than dropping it. Verify your partner is okay before continuing.",
         "safety_critical": true,
         "answer_line": "Slow 5-7 sec, grip whole foot",
         "distractors": {
           "plausible": [
             "Grip big toe only, go slow",
-            "Release fast the moment they tap"
+            "Three seconds is slow enough"
           ],
           "trap": [
             "Snap it quick like a heel hook"

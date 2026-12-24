@@ -222,8 +222,8 @@
       {
         "step_number": 7,
         "action": "Increase pressure to completion",
-        "description": "Progressively increase the arc of the wrist movement while maintaining the elbow pin. The opponent will reach their rotational limit and tap. If they resist, micro-adjust your chest position closer to their head to increase leverage. Never jerk or spike the pressure—maintain steady, progressive force throughout.",
-        "timing": "1-3 seconds to tap, stop immediately on tap signal"
+        "description": "Progressively increase the arc of the wrist movement while maintaining the elbow pin. At firm resistance in the shoulder, hold there and wait for the tap. If the arm still turns freely, move your chest a little closer to their head and turn slowly again. Never jerk or spike the pressure.",
+        "timing": "1-3 seconds, then hold; let go at once at the tap"
       }
     ],
     "common_counters": [
@@ -429,9 +429,9 @@
       },
       {
         "question": "Which signs show the Americana finish is imminent and you must control the pace?",
-        "answer": "The breaking point is signaled by the opponent's forearm reaching the mat-parallel position while their elbow stays pinned, their shoulder visibly rotating externally past the neutral line, and a sudden loss of resistance as the joint reaches end range. At this stage the tap is seconds away, so you must slow your pace, not accelerate. Continuing to drive past this point risks rotator cuff or capsule damage before the partner can react, so apply the final degrees of rotation gradually and stop the instant you feel the tap or see distress.",
+        "answer": "The breaking point is signaled by the opponent's forearm reaching the mat-parallel position while their elbow stays pinned, their shoulder visibly rotating externally past the neutral line, and firm resistance as the joint reaches end range. At this stage the tap is seconds away, so stop adding rotation and hold; if the resistance suddenly goes, let go at once. Continuing to drive past this point risks rotator cuff or capsule damage before the partner can react, so wait there for the tap, and let go the instant you feel it or see distress.",
         "safety_critical": true,
-        "answer_line": "Forearm mat-parallel, sudden give",
+        "answer_line": "Forearm near mat, firm resistance",
         "distractors": {
           "plausible": [
             "Opponent taps loudly first",

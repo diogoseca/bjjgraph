@@ -445,9 +445,9 @@
       },
       {
         "question": "Which structures does the omoplata attack, and what sensations signal the breaking point?",
-        "answer": "The Omoplata primarily attacks the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the glenohumeral joint capsule through forced internal rotation and extension. Secondary stress is placed on the AC joint and labrum. The breaking point approaches when the defender feels deep rotational tension in the posterior shoulder, sharp pain at the joint line, and inability to further rotate the shoulder internally. The attacker should feel increased resistance to hip extension and may notice the defender's body starting to twist to relieve pressure - these are signals to stop in training.",
+        "answer": "The Omoplata primarily attacks the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the glenohumeral joint capsule through forced internal rotation and extension. Secondary stress is placed on the AC joint and labrum. The breaking point is near when the shoulder cannot turn any further. The attacker feels increased resistance to hip extension and may notice the defender's body starting to twist to relieve pressure - these are signals to stop, hold, and wait for the tap. Sharp pain at the joint line comes late, so do not wait for it.",
         "safety_critical": true,
-        "answer_line": "Rotator cuff strain, sharp pain",
+        "answer_line": "Rotator cuff; shoulder stops turning",
         "distractors": {
           "plausible": [
             "Only bicep tension signals limit",

@@ -362,11 +362,11 @@
       },
       {
         "question": "Near max dorsiflexion with no tap: what signs show the break is near and how do you proceed?",
-        "answer": "Key indicators include: visible strain in the Achilles tendon area, opponent's resistance suddenly decreasing as pain threshold approaches, audible distress sounds or rapid breathing changes, and the foot approaching maximum dorsiflexion angle with toes being pulled toward their shin. At these indicators, maintain steady progressive pressure without increasing speed or force. Be prepared for the tap at any moment, monitoring all five tap signals continuously. Never spike pressure at this stage as the transition from discomfort to injury is extremely rapid.",
-        "answer_line": "Hold steady, don't spike pressure",
+        "answer": "Key indicators include: visible strain in the Achilles tendon area, audible distress sounds or rapid breathing changes, and the foot approaching maximum dorsiflexion angle with toes being pulled toward their shin. At these indicators, stop adding pressure and hold what you have; if the foot suddenly gives way, let go. Be prepared for the tap at any moment, monitoring all five tap signals continuously. Never spike pressure at this stage as the transition from discomfort to injury is extremely rapid.",
+        "answer_line": "Stop adding pressure, hold steady",
         "distractors": {
           "plausible": [
-            "Ease off and let them recover",
+            "Add a little more until they tap",
             "Switch to a different submission"
           ],
           "trap": [

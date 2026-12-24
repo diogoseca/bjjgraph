@@ -192,8 +192,8 @@
       {
         "step_number": 7,
         "action": "Complete the Submission",
-        "description": "Continue progressive rotation, monitoring opponent's resistance carefully. Increasing resistance indicates you are approaching the structural limit of the shoulder joint. Apply steady controlled pressure maintaining the elbow-to-body clamp throughout. Be prepared to release immediately upon any tap signal—verbal, hand tap, foot tap, or any distress sound. Never jerk or spike the final rotation.",
-        "timing": "2-4 seconds of final progressive pressure until tap"
+        "description": "Continue progressive rotation, monitoring opponent's resistance carefully. Increasing resistance indicates you are approaching the structural limit of the shoulder joint. Stop turning there, keep the elbow-to-body clamp, and wait for the tap. Be prepared to release immediately upon any tap signal—verbal, hand tap, foot tap, or any distress sound. Never jerk or spike the final rotation.",
+        "timing": "2-4 seconds of slow pressure, then hold"
       }
     ],
     "common_counters": [

@@ -206,7 +206,7 @@
       {
         "step_number": 7,
         "action": "Complete the finish with structural pressure",
-        "description": "Continue the controlled rotation until the opponent taps or you reach the natural endpoint of shoulder internal rotation. Maintain chest pressure on the defender's upper body throughout the entire finishing sequence to prevent them from rolling toward you to relieve rotational pressure on the shoulder. The finishing force comes from your body structure and weight distribution, not from muscular effort in your arms.",
+        "description": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. Maintain chest pressure on the defender's upper body throughout the entire finishing sequence to prevent them from rolling toward you to relieve rotational pressure on the shoulder. The finishing force comes from your body structure and weight distribution, not from muscular effort in your arms.",
         "timing": "1-2 seconds"
       }
     ],
@@ -403,7 +403,7 @@
         "answer_line": "Stop, ease the arm back slowly",
         "distractors": {
           "plausible": [
-            "Release the grip instantly",
+            "Keep the lock on until they speak",
             "Roll away to give them space"
           ],
           "trap": [

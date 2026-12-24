@@ -216,7 +216,7 @@
       {
         "step_number": 7,
         "action": "Follow through to finish or advance",
-        "description": "Continue progressive rotation until the opponent taps, or if they successfully defend by straightening or stripping, immediately transition the defensive reaction into a positional advancement by threading deeper for Inside Ashi or following their roll to establish Saddle control where finishing percentages increase dramatically.",
+        "description": "When the slack is gone, stop the rotation, hold, and wait for the tap. If they successfully defend by straightening or stripping, immediately transition the defensive reaction into a positional advancement by threading deeper for Inside Ashi or following their roll to establish Saddle control where finishing percentages increase dramatically.",
         "timing": "2-4 seconds"
       }
     ],
@@ -323,7 +323,7 @@
       },
       {
         "question": "Why does the heel hook produce minimal pain before causing structural damage to the knee?",
-        "answer": "Knee ligaments have significantly fewer pain receptors compared to joint capsules and tendons targeted by other submissions like armbars or kimuras. The rotational stress on the ACL, MCL, and LCL can exceed their structural failure threshold before the defender experiences meaningful pain signals. This is why early tap recognition based on positional awareness rather than pain is critical for safe training and competition.",
+        "answer": "Knee ligaments have few pain receptors. The rotational stress on the ACL, MCL, and LCL can exceed their structural failure threshold before the defender experiences meaningful pain signals. This is why early tap recognition based on positional awareness rather than pain is critical for safe training and competition. The same holds for armbars and kimuras, where damage can also come before pain.",
         "safety_critical": true,
         "answer_line": "Knee ligaments have few pain nerves",
         "distractors": {

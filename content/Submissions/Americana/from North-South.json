@@ -134,7 +134,7 @@
   ],
   "attacker": {
     "name": "Americana from North-South Attacker",
-    "description": "Your ribcage in North-South holds their elbow while your hands build the Americana. Keep your chest on theirs and increase the arc if no tap comes.",
+    "description": "Your ribcage in North-South holds their elbow while your hands build the Americana. Keep your chest on theirs, turn slowly to firm resistance, then hold and wait for the tap.",
     "overview": "Attacking with the Americana from North-South requires capitalizing on the crushing chest pressure inherent to the position while isolating the defender's near arm for the figure-four lock. The in-line body alignment creates a unique angle of attack where your ribcage weight naturally pins the defender's elbow while you secure the wrist and rotate the shoulder into submission. Success depends on maintaining positional dominance throughout the entire attack sequence, because any loss of chest pressure during the grip work allows defensive escapes. The key mechanical insight is that your body structure generates the finishing force, not your arms.",
     "key_principles": [
       "Maintain unrelenting chest-to-chest pressure throughout the entire submission sequence to prevent the defender from creating space or establishing defensive frames",
@@ -190,9 +190,9 @@
       },
       {
         "step_number": 7,
-        "action": "Increase Leverage if Needed",
-        "description": "If the initial arc does not produce a tap, increase the rotational force by slightly walking your base toward the defender's head to change the attack angle on the shoulder joint. Press your chest more heavily onto the pinned elbow to prevent any upward escape of the arm. Maintain constant awareness of the defender's tap signals throughout this intensification phase.",
-        "timing": "2-3 seconds additional pressure"
+        "action": "Check the Lock if No Tap Comes",
+        "description": "If you feel firm resistance in the joint, add no force: hold there and wait for the tap. If the arm still turns freely, the elbow has slipped: press your chest onto it, walk your base slightly toward the defender's head, and turn slowly again. Watch for tap signals throughout.",
+        "timing": "Hold, without adding pressure"
       }
     ],
     "common_counters": [
@@ -328,7 +328,7 @@
         "answer_line": "Slow and progressive, 3-5 seconds",
         "distractors": {
           "plausible": [
-            "Hold it static and just wait",
+            "One second, if it is smooth",
             "Pump the arm in short bursts"
           ],
           "trap": [
@@ -398,12 +398,12 @@
       },
       {
         "question": "In competition your Americana is locked but they won't tap despite distress — what do you do?",
-        "answer": "Maintain steady pressure without increasing it suddenly or explosively. Look to the referee for intervention, as they should be monitoring for joint compromise. In training you should release if you believe injury is imminent regardless of the tap because training partner safety always takes priority. In competition the referee bears responsibility for stopping the match when the defender is in danger. Never apply explosive force to force a tap as this dramatically increases injury severity.",
+        "answer": "Maintain steady pressure without increasing it. Look to the referee for intervention, as they should be monitoring for joint compromise. In training you should release if you believe injury is imminent regardless of the tap because training partner safety always takes priority. In competition the referee bears responsibility for stopping the match when the defender is in danger. Never apply explosive force to force a tap as this dramatically increases injury severity.",
         "safety_critical": true,
         "answer_line": "Hold steady, look to the referee",
         "distractors": {
           "plausible": [
-            "Loosen up and wait for a tap",
+            "Add a little every second",
             "Call out to your corner coach"
           ],
           "trap": [

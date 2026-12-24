@@ -214,7 +214,7 @@
       {
         "step_number": 6,
         "action": "Complete the finish with sustained pressure",
-        "description": "Continue the full-body rotation while maintaining the compact elbow-to-body connection and tight hip positioning. The opponent will feel increasing pressure across their lateral ankle ligaments and midfoot structures. In competition, maintain steady escalating pressure until the tap or referee stoppage. In training, stop at the first sign of discomfort or verbal signal, then release by unwinding the rotation before opening the grip.",
+        "description": "Continue the full-body rotation while maintaining the compact elbow-to-body connection and tight hip positioning. The opponent will feel increasing pressure across their lateral ankle ligaments and midfoot structures. In competition, hold the pressure without increasing it until the tap or referee stoppage. In training, stop at the first sign of discomfort or verbal signal, then release by unwinding the rotation before opening the grip.",
         "timing": "2-4 seconds to completion"
       }
     ],
@@ -346,7 +346,7 @@
       },
       {
         "question": "When is the opponent past the point of no escape and obliged to tap to the toe hold?",
-        "answer": "The point of no escape occurs when three conditions are simultaneously met: the figure-four grip is fully locked with elbows cinched to the ribcage, the hips are flush against the ankle eliminating all space, and the torso rotation has begun generating inward pressure on the ankle ligaments. Once all three are established, the defender cannot strip the grip, cannot create distance, and cannot counter-rotate effectively. The submission becomes a matter of increasing rotational pressure until the tap. Experienced defenders recognize this convergence point and tap before damage occurs rather than attempting to escape once all three elements are locked in.",
+        "answer": "The point of no escape occurs when three conditions are simultaneously met: the figure-four grip is fully locked with elbows cinched to the ribcage, the hips are flush against the ankle eliminating all space, and the torso rotation has begun generating inward pressure on the ankle ligaments. Once all three are established, the defender cannot strip the grip, cannot create distance, and cannot counter-rotate effectively. From here the attacker stops adding rotation, holds, and waits for the tap. Experienced defenders recognize this convergence point and tap before damage occurs rather than attempting to escape once all three elements are locked in.",
         "safety_critical": false,
         "answer_line": "Grip locked, hips flush, rotating",
         "distractors": {

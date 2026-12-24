@@ -204,7 +204,7 @@
       {
         "step_number": 6,
         "action": "Finish with Progressive Pressure",
-        "description": "Complete the submission by continuing gradual internal rotation while maintaining all control points. The finish comes from sustained increasing pressure not sudden force. Watch for tap signals continuously as the opponent should feel progressive discomfort building steadily with clear opportunity to tap.",
+        "description": "Complete the submission by continuing gradual internal rotation while maintaining all control points. The finish comes from slow, steady pressure, not sudden force. When you feel firm resistance in the joint, hold there and wait for the tap. Watch for tap signals continuously, and do not count on pain to warn your partner.",
         "timing": "8-15 seconds"
       },
       {
@@ -392,7 +392,7 @@
       },
       {
         "question": "What is the minimum safe application speed for this submission in training and why?",
-        "answer": "The Williams Shoulder Lock should be applied over a minimum of 5-7 seconds of progressive pressure and never spiked or jerked. The shoulder joint has significantly less structural reinforcement than the elbow or knee, making it extremely vulnerable to sudden rotational forces. In training always err on the side of slower application. If your partner does not tap within 7-10 seconds of progressive pressure, reassess your position mechanics rather than rapidly increasing force.",
+        "answer": "The Williams Shoulder Lock should be applied over a minimum of 5-7 seconds of progressive pressure and never spiked or jerked. The shoulder joint has significantly less structural reinforcement than the elbow or knee, making it extremely vulnerable to sudden rotational forces. In training always err on the side of slower application. If your partner does not tap within 7-10 seconds of progressive pressure, let go and check your position rather than increasing force.",
         "safety_critical": true,
         "answer_line": "Build over 5-7 seconds",
         "distractors": {

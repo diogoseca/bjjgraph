@@ -201,7 +201,7 @@
       {
         "step_number": 7,
         "action": "Maintain position until tap or release",
-        "description": "Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip.",
+        "description": "Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal, and at once if they go limp. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip.",
         "timing": "Hold until tap"
       }
     ],

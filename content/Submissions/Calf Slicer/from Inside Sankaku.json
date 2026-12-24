@@ -46,7 +46,7 @@
         "recovery_time": "2-4 weeks, rare cases require emergency surgery"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum in training. Never spike or jerk. Compression produces pain faster than most practitioners expect.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum in training. Never spike or jerk. Compression can tear the calf before pain gives a warning.",
     "tap_signals": [
       "Verbal tap strongly encouraged due to leg entanglement limiting hand mobility",
       "Physical hand tap on partner, their leg, or the mat",
@@ -159,7 +159,7 @@
       "Control the ankle with both hands to prevent the opponent from straightening or retracting their leg out of the compression",
       "Generate compression by extending hips forward while pulling the foot toward your chest, creating opposing forces against the shin fulcrum",
       "Chain the calf slicer with heel hook attempts to create genuine dilemmas where defending one attack exposes the other",
-      "Apply pressure gradually in training — the calf slicer produces pain faster than most opponents expect"
+      "Apply pressure gradually in training — the slicer can tear the calf before pain gives a warning"
     ],
     "setup_requirements": [
       "Established inside sankaku position with proper figure-four leg configuration around opponent's trapped leg",
@@ -334,7 +334,7 @@
       },
       {
         "question": "How fast should you apply the calf slicer in training, and what happens if you go too fast?",
-        "answer": "Apply pressure over a minimum of 5-7 seconds in training, using gradual steady force and never spiking or jerking. The calf slicer produces intense pain very rapidly once the fulcrum is properly positioned, and your partner may not have adequate time to signal a tap if pressure is applied at competition speed. Fast application risks serious calf muscle tears, posterior cruciate ligament sprains, and potential Achilles tendon damage.",
+        "answer": "Apply pressure over a minimum of 5-7 seconds in training, using gradual steady force and never spiking or jerking. The calf slicer can do damage very rapidly once the fulcrum is properly positioned, and your partner may not have adequate time to signal a tap if pressure is applied at competition speed. Fast application risks serious calf muscle tears, posterior cruciate ligament sprains, and potential Achilles tendon damage.",
         "safety_critical": true,
         "answer_line": "Apply slow, 5-7 seconds steady",
         "distractors": {

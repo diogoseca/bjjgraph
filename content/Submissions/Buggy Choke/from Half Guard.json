@@ -492,7 +492,7 @@
       },
       {
         "question": "They stiffen and slow down as you finish the buggy choke — what does that mean?",
-        "answer": "Decreased activity and stiffening are indicators of approaching loss of consciousness from carotid compression. This is a critical safety moment requiring heightened awareness of tap signals. The opponent may be unable to tap. If you notice these signs without a tap, consider releasing slightly to check responsiveness before continuing.",
+        "answer": "Decreased activity and stiffening are indicators of approaching loss of consciousness from carotid compression. This is a critical safety moment requiring heightened awareness of tap signals. The opponent may be unable to tap. If you notice these signs without a tap, let go at once and check that they respond.",
         "safety_critical": true,
         "answer_line": "Signals approaching unconsciousness",
         "distractors": {

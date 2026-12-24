@@ -28,7 +28,7 @@
     "gi": 40,
     "nogi": 40
   },
-  "overview": "The ankle lock from X-Guard is a high-percentage submission that capitalizes on the natural leg control inherent in the X-Guard position. When the bottom player has established X-Guard with hooks behind the opponent's knee and on the far hip, the opponent's ankle becomes directly accessible for attack. The transition from guard control to submission grip requires precise timing, with the optimal window occurring when the opponent's weight shifts forward or laterally during base adjustments or sweep defense.\n\nThis submission functions as both a standalone finishing technique and a gateway into the broader leg entanglement system. When the straight ankle lock is defended, the attacker naturally transitions into Ashi Garami variations where heel hooks, toe holds, and kneebars become available. This chain-attack philosophy makes the ankle lock from X-Guard particularly dangerous because defending the initial submission often exposes the opponent to higher-percentage leg attacks from progressively more dominant entanglement positions.\n\nThe mechanical advantage stems from controlling the opponent's hip rotation with your legs while isolating their ankle against your chest with a figure-four grip. The finish requires hip extension driving your body away from the opponent while the ankle remains pinned, creating a lever effect on the Achilles tendon and ankle joint. Progressive pressure application is essential for training safety, as the straight ankle lock allows adequate time for the defender to recognize danger and tap before serious injury occurs.",
+  "overview": "The ankle lock from X-Guard is a high-percentage submission that capitalizes on the natural leg control inherent in the X-Guard position. When the bottom player has established X-Guard with hooks behind the opponent's knee and on the far hip, the opponent's ankle becomes directly accessible for attack. The transition from guard control to submission grip requires precise timing, with the optimal window occurring when the opponent's weight shifts forward or laterally during base adjustments or sweep defense.\n\nThis submission functions as both a standalone finishing technique and a gateway into the broader leg entanglement system. When the straight ankle lock is defended, the attacker naturally transitions into Ashi Garami variations where heel hooks, toe holds, and kneebars become available. This chain-attack philosophy makes the ankle lock from X-Guard particularly dangerous because defending the initial submission often exposes the opponent to higher-percentage leg attacks from progressively more dominant entanglement positions.\n\nThe mechanical advantage stems from controlling the opponent's hip rotation with your legs while isolating their ankle against your chest with a figure-four grip. The finish requires hip extension driving your body away from the opponent while the ankle remains pinned, creating a lever effect on the Achilles tendon and ankle joint. Progressive pressure application is essential for training safety: the Achilles tendon and the ankle can be injured before pain gives a warning, so apply the lock slowly and let go at the tap.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -398,7 +398,7 @@
       },
       {
         "question": "Why is the straight ankle lock safer than a heel hook, and what injury risks remain?",
-        "answer": "It is safer because dorsiflexion pain escalates progressively, so the defender feels it building and can tap before serious damage occurs. Heel hooks instead attack the knee through rotation, which can cause ligament damage before adequate pain signals reach the brain. However, ankle locks still carry significant injury risks including Achilles tendon strains and partial tears requiring three to six months recovery, ankle ligament sprains requiring four to twelve weeks, and midfoot Lisfranc injuries. Practitioners must always apply pressure slowly and progressively, never jerk or spike the ankle, and release immediately upon any tap signal.",
+        "answer": "It is safer because it loads the ankle and does not twist the knee: a heel hook can tear several knee ligaments at once. It is not safer because it hurts first. The Achilles tendon gives very little warning before it fails, so do not count on pain. Ankle locks carry significant injury risks including Achilles tendon strains and partial tears requiring three to six months recovery, ankle ligament sprains requiring four to twelve weeks, and midfoot Lisfranc injuries. Practitioners must always apply pressure slowly and progressively, never jerk or spike the ankle, and release immediately upon any tap signal.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -409,7 +409,7 @@
             "Hold pressure while they work free"
           ]
         },
-        "answer_line": "Pain builds slowly, time to tap"
+        "answer_line": "It loads the ankle, not the knee"
       },
       {
         "question": "Your opponent stalls in your X-guard late in a match — how do you open up the ankle lock?",

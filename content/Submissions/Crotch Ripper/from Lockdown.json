@@ -316,7 +316,7 @@
       },
       {
         "question": "What does the Crotch Ripper target, and why does that differ from a joint lock?",
-        "answer": "The Crotch Ripper targets the hip flexor muscles (particularly the iliopsoas), the adductor muscle group (adductor longus, brevis, and magnus), and the soft tissue where the inner thigh meets the hip. Unlike joint locks that attack ligaments and joint capsules at specific mechanical limits, the Crotch Ripper creates muscular compression without a clear mechanical endpoint. This means the submission relies on pain compliance from muscle tissue being compressed, which can be damaged without obvious warning signs beyond increasing pain.",
+        "answer": "The Crotch Ripper targets the hip flexor muscles (particularly the iliopsoas), the adductor muscle group (adductor longus, brevis, and magnus), and the soft tissue where the inner thigh meets the hip. Unlike joint locks that attack ligaments and joint capsules at specific mechanical limits, the Crotch Ripper creates muscular compression without a clear mechanical endpoint. This means nothing stops you mechanically, and the muscle can be damaged without an obvious warning: apply it slowly, stop adding pressure early, hold, and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Adductors and hip flexors, no stop",
         "distractors": {
@@ -451,7 +451,7 @@
       },
       {
         "question": "Why is the Crotch Ripper riskier to train than joint locks, and what precautions are essential?",
-        "answer": "Compression submissions like the Crotch Ripper are more dangerous because muscles lack the clear mechanical stopping point that joints have. With an armbar, the elbow joint reaches maximum extension before catastrophic failure. With muscular compression, tissue can be damaged at any point along a continuous spectrum of pressure - there is no built-in warning before injury. Essential precautions include: always applying pressure progressively over 4-6 seconds, never using competition intensity in training, tapping early rather than late when receiving the technique, and avoiding this submission on partners with existing groin or hip injuries.",
+        "answer": "Compression submissions like the Crotch Ripper are more dangerous because muscles lack the clear mechanical stopping point that joints have. With an armbar you can at least feel the arm come straight, though that leaves no safe margin either. With muscular compression, tissue can be damaged at any point along a continuous spectrum of pressure - there is no built-in warning before injury. Essential precautions include: always applying pressure progressively over 4-6 seconds, never using competition intensity in training, tapping early rather than late when receiving the technique, and avoiding this submission on partners with existing groin or hip injuries.",
         "safety_critical": true,
         "answer_line": "No stop point, go slow, tap early",
         "distractors": {

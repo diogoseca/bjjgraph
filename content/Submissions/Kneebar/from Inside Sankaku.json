@@ -203,7 +203,7 @@
       {
         "step_number": 6,
         "action": "Complete the finish with full extension",
-        "description": "Continue extending hips while maintaining tight thigh squeeze and deep ankle control until the opponent taps. Keep the foot positioned so toes point toward the ceiling to maximize pressure on the PCL and MCL. Release all hip pressure immediately upon receiving any tap signal and allow controlled extraction.",
+        "description": "Extend the hips slowly until the leg is straight, then hold with a tight thigh squeeze and deep ankle control and wait for the tap. Keep the foot positioned so toes point toward the ceiling to maximize pressure on the PCL and MCL. Release all hip pressure immediately upon receiving any tap signal and allow controlled extraction.",
         "timing": "Immediate release upon tap"
       }
     ],
@@ -374,13 +374,13 @@
       },
       {
         "question": "What is the proper application speed for the kneebar from Inside Sankaku in training?",
-        "answer": "Apply minimum 3-5 seconds of progressive pressure from initial hip contact to full extension in training. Never spike or jerk the kneebar at any speed. The knee joint provides less proprioceptive feedback than the elbow, meaning your partner may not feel the submission until structural damage has already begun. Always communicate with your partner about their comfort level and release immediately upon any tap signal including verbal taps, physical taps, or distress vocalizations.",
+        "answer": "Apply minimum 3-5 seconds of progressive pressure from initial hip contact to full extension in training. Never spike or jerk the kneebar at any speed. The knee gives little feedback under this load: your partner may not feel the submission until structural damage has already begun. Always communicate with your partner about their comfort level and release immediately upon any tap signal including verbal taps, physical taps, or distress vocalizations.",
         "safety_critical": true,
         "answer_line": "3-5 sec progressive, never spike",
         "distractors": {
           "plausible": [
             "Any speed if grips are correct",
-            "Hold static, no gradual build"
+            "Slow at first, fast at the end"
           ],
           "trap": [
             "Jerk sharply to get the tap"

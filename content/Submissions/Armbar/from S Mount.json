@@ -328,9 +328,9 @@
       },
       {
         "question": "What are the breaking point indicators that tell you the submission is close to causing injury?",
-        "answer": "The primary indicators include the opponent's arm reaching near-full extension with visible muscle trembling as they resist, any audible popping or clicking sound from the elbow joint, sudden loss of resistance indicating ligament failure, and the opponent's verbal or physical expressions of pain. The elbow reaches its breaking point within 2-3 degrees of full extension under load. As the attacker, you must apply pressure slowly enough to recognize these signs and allow adequate tap time before injury occurs.",
+        "answer": "The sign to act on is the opponent's arm reaching near-full extension with visible muscle trembling as they resist. A popping or clicking sound, a sudden loss of resistance or an expression of pain comes too late: the ligament may already be damaged. The elbow reaches its breaking point within 2-3 degrees of full extension under load. As the attacker, stop adding pressure at the first sign, hold, and wait for the tap.",
         "safety_critical": true,
-        "answer_line": "Popping sound or sudden give",
+        "answer_line": "Arm almost straight and trembling",
         "distractors": {
           "plausible": [
             "Opponent's face flushes red",
@@ -441,13 +441,13 @@
       },
       {
         "question": "Your partner hasn't tapped but you feel their elbow at its limit — what is the correct procedure?",
-        "answer": "Stop applying additional pressure immediately and hold the current position without releasing. Verbally ask your partner if they want to tap. If they do not respond or seem unaware of the danger, release the submission entirely and communicate that the armbar was fully locked. Never continue applying pressure past the point where you feel structural resistance decreasing—this indicates ligament failure is beginning. In training, your partner's safety always takes priority over finishing the submission. Report any unusual sounds or feelings to your instructor immediately.",
+        "answer": "Stop applying additional pressure immediately and hold the current position. Verbally ask your partner if they want to tap. If they do not respond or seem unaware of the danger, release the submission entirely and communicate that the armbar was fully locked. Do not keep adding until the resistance drops: by then the ligament is already failing. If it drops, let go at once. In training, your partner's safety always takes priority over finishing the submission. Report any unusual sounds or feelings to your instructor immediately.",
         "safety_critical": true,
         "answer_line": "Stop, hold, ask, then release",
         "distractors": {
           "plausible": [
             "Ease pressure, finish slowly",
-            "Release instantly without warning"
+            "Lift a little to test the joint"
           ],
           "trap": [
             "Keep applying until they tap"

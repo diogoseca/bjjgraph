@@ -210,7 +210,7 @@
       {
         "step_number": 7,
         "action": "Complete Finish or Release",
-        "description": "Maintain constant hip pressure and controlled rotation until the opponent taps verbally, physically, or shows any sign of distress. Upon receiving any tap signal, immediately cease all rotational force, release the figure-four grip, remove hip extension, and allow the opponent to straighten their leg naturally. Never maintain rotation while releasing other controls, as this can cause injury during the release sequence.",
+        "description": "Hold the hip pressure and the rotation where they are, without adding to them, until the opponent taps verbally, physically, or shows any sign of distress. Upon receiving any tap signal, immediately cease all rotational force, release the figure-four grip, remove hip extension, and allow the opponent to straighten their leg naturally. Never maintain rotation while releasing other controls, as this can cause injury during the release sequence.",
         "timing": "Immediate release upon tap"
       }
     ],

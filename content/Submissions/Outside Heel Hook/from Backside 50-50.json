@@ -419,9 +419,9 @@
       },
       {
         "question": "Why is explosive outside heel hook application more dangerous than an armbar?",
-        "answer": "Knee ligaments targeted by heel hooks offer almost no graduated pain response. The ligaments can tear before the defender experiences significant discomfort. Additionally, rotational forces on the knee can damage multiple structures simultaneously (LCL, ACL, meniscus, posterolateral corner), creating compound injuries far more severe than a single-structure failure. Explosive application eliminates the defender's already-narrow window to recognize danger and tap.",
+        "answer": "The knee ligaments can tear before the defender experiences significant discomfort, and rotational forces can damage multiple structures simultaneously (LCL, ACL, meniscus, posterolateral corner), creating compound injuries far more severe than a single-structure failure. An armbar gives no reliable warning either, so never apply one explosively. Explosive application eliminates the defender's already-narrow window to recognize danger and tap.",
         "safety_critical": true,
-        "answer_line": "No graduated warning like armbars",
+        "answer_line": "It twists several ligaments at once",
         "distractors": {
           "plausible": [
             "Pain builds steadily as you crank",

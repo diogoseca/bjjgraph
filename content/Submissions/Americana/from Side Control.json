@@ -458,7 +458,7 @@
       },
       {
         "question": "Americana: what do you feel, and where, near the breaking point?",
-        "answer": "The Americana primarily attacks the shoulder joint through external rotation, stressing the rotator cuff, shoulder capsule, and glenohumeral ligaments. Specifically it loads the rotator cuff muscles and tendons: supraspinatus, infraspinatus, subscapularis, and teres minor. The breaking point sensation is intense pressure deep in the shoulder joint accompanied by a feeling of the arm being twisted out of its socket. Training partners often describe a sharp, deep pain that differs from muscle fatigue - this is the point where tapping is essential to prevent injury. There is minimal warning before tissue damage occurs once this sensation begins.",
+        "answer": "The Americana primarily attacks the shoulder joint through external rotation, stressing the rotator cuff, shoulder capsule, and glenohumeral ligaments. Specifically it loads the rotator cuff muscles and tendons: supraspinatus, infraspinatus, subscapularis, and teres minor. The breaking point sensation is intense pressure deep in the shoulder joint accompanied by a feeling of the arm being twisted out of its socket. A sharp, deep pain means it is already late: there is minimal warning before tissue damage occurs. As the attacker, stop at the first firm resistance in the joint, hold, and wait for the tap.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -490,13 +490,13 @@
       },
       {
         "question": "Americana stalls in competition: what adjustments get the tap?",
-        "answer": "First, verify your weight distribution - shift more weight forward onto their chest to eliminate any space they're using to relieve pressure. Second, micro-adjust your elbow position by driving your elbows tighter to your own ribs, which increases the leverage on their shoulder. Third, try a slight hip switch where you drive your hip into their ribs while maintaining the grip - this added pressure often breaks defensive stalemates. Finally, consider the step-over variation where you bring your near leg over their head, eliminating their ability to roll and significantly increasing finishing pressure through the changed angle.",
+        "answer": "First, verify your weight distribution - shift more weight forward onto their chest to eliminate any space they're using to relieve pressure. Second, micro-adjust your elbow position by driving your elbows tighter to your own ribs, which increases the leverage on their shoulder. Third, try a slight hip switch where you drive your hip into their ribs while maintaining the grip - this added pressure often breaks defensive stalemates. Finally, consider the step-over variation where you bring your near leg over their head, eliminating their ability to roll and changing the angle. Once the shoulder gives firm resistance, add nothing: hold there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Weight forward, tight elbows",
         "distractors": {
           "plausible": [
             "Sit up tall for more leverage",
-            "Hold still and wait them out"
+            "Let your elbows drift out wide"
           ],
           "trap": [
             "Rise onto your knees to crank"

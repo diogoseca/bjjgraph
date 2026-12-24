@@ -438,13 +438,13 @@
       },
       {
         "question": "In competition your opponent looks red and disoriented but hasn't tapped: what do you do?",
-        "answer": "If opponent shows clear signs of blood choke effects (face color change, disorientation, going limp, or loss of resistance), you must be prepared to release immediately upon referee intervention. However, in competition you continue applying controlled pressure until the referee stops the match or opponent taps. The critical distinction from training is that competition allows you to hold until referee intervention, but you must never hold past that point. Watch for the referee and release the instant they touch you. Post-match, ensure your opponent is conscious and breathing before celebrating. This is a safety-critical scenario where you must balance competitive goals with responsibility for your opponent's wellbeing.",
+        "answer": "If opponent shows clear signs of blood choke effects (face color change, disorientation), they may be seconds from passing out: add nothing, and be ready to let go. In competition you hold the choke without adding to it until the referee stops the match or opponent taps; if they go limp or stop resisting, let go at once and alert the referee. The critical distinction from training is that competition allows you to hold until referee intervention, but you must never hold past that point. Watch for the referee and release the instant they touch you. Post-match, ensure your opponent is conscious and breathing before celebrating. This is a safety-critical scenario where you must balance competitive goals with responsibility for your opponent's wellbeing.",
         "safety_critical": true,
-        "answer_line": "Hold until ref stops, then release",
+        "answer_line": "Add nothing; if limp, let go at once",
         "distractors": {
           "plausible": [
-            "Let go early to be safe",
-            "Ease off and take the points"
+            "Squeeze harder before the ref sees",
+            "Keep the choke on if they go limp"
           ],
           "trap": [
             "Squeeze on after the whistle"

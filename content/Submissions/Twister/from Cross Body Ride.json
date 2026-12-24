@@ -211,7 +211,7 @@
       {
         "step_number": 7,
         "action": "Complete controlled finish or transition",
-        "description": "Continue slow, controlled rotation until the opponent taps verbally or physically. The finish combines spinal rotation from the leg entanglement with cervical flexion and lateral bending from the head control. If the opponent successfully defends the chin strap at this stage, maintain leg control and consider transitioning to a calf slicer, banana split, or back take rather than forcing a compromised finish.",
+        "description": "Rotate slowly; as soon as the trunk resists, hold there and wait for a verbal or physical tap. If none comes, let go. The finish combines spinal rotation from the leg entanglement with cervical flexion and lateral bending from the head control. If the opponent successfully defends the chin strap at this stage, maintain leg control and consider transitioning to a calf slicer, banana split, or back take rather than forcing a compromised finish.",
         "timing": "Variable - release immediately on any tap signal"
       }
     ],
@@ -425,7 +425,7 @@
       },
       {
         "question": "Twister: what signs show it is fully locked and they should tap?",
-        "answer": "The submission is fully locked when the chin strap grip is connected behind the head with the forearm deeply seated under the chin, the leg entanglement prevents any hip rotation, and initial rotational pressure produces visible spinal torque with the opponent unable to reduce the angle. Additional indicators include the opponent's breathing becoming visibly labored, their defensive hand fighting becoming weaker, and their body being unable to create any positional adjustment. At this point, continued pressure will produce a tap or potential injury.",
+        "answer": "The submission is fully locked when the chin strap grip is connected behind the head with the forearm deeply seated under the chin, the leg entanglement prevents any hip rotation, and initial rotational pressure produces visible spinal torque with the opponent unable to reduce the angle. Additional indicators include the opponent's breathing becoming visibly labored, their defensive hand fighting becoming weaker, and their body being unable to create any positional adjustment. At this point stop adding pressure, hold, and wait for the tap. If none comes, let go: more pressure brings injury.",
         "safety_critical": true,
         "answer_line": "No hip rotation, labored breath",
         "distractors": {

@@ -183,7 +183,7 @@
       {
         "step_number": 6,
         "action": "Arch and complete the bow and arrow finish",
-        "description": "Arch your back to maximize the distance between the collar pull and the leg extension, creating the characteristic bow and arrow shape. Your choking forearm blade drives deeper into the carotid as the extension increases. Maintain the triangle squeeze throughout the extension to prevent the opponent from creating rotation or extracting their trapped arm. Hold steady progressive pressure until you receive a tap signal.",
+        "description": "Arch your back to maximize the distance between the collar pull and the leg extension, creating the characteristic bow and arrow shape. Your choking forearm blade drives deeper into the carotid as the extension increases. Maintain the triangle squeeze throughout the extension to prevent the opponent from creating rotation or extracting their trapped arm. Hold steady pressure until you receive a tap signal; if they go limp, let go at once.",
         "timing": "2-4 seconds"
       },
       {
@@ -372,7 +372,7 @@
         "distractors": {
           "plausible": [
             "Check consciousness before applying",
-            "Ease pressure at five seconds"
+            "One second is enough if it is deep"
           ],
           "trap": [
             "Spike the choke for a quick finish"

@@ -341,7 +341,7 @@
     "flashcards": [
       {
         "question": "How long should a flying kneebar finish take in training, and why is that critical?",
-        "answer": "The minimum application time is 5-7 seconds of progressive pressure in training. This is critical because the knee joint has multiple ligaments (PCL, MCL, LCL) that can be damaged simultaneously with fast application, and the dynamic entry often masks early pain signals. Slow progression allows training partners to recognize the submission and tap before structural damage occurs. Knee submissions cause permanent ligament damage before the pain becomes unbearable.",
+        "answer": "The minimum application time is 5-7 seconds of progressive pressure in training. This is critical because the knee joint has multiple ligaments (PCL, MCL, LCL) that can be damaged simultaneously with fast application, and pain may come only after the damage. Slow progression allows training partners to recognize the submission and tap before structural damage occurs. Knee submissions can cause permanent ligament damage before pain gives a warning.",
         "safety_critical": true,
         "answer_line": "5-7 seconds, apply slowly",
         "distractors": {

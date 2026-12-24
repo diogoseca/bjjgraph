@@ -229,8 +229,8 @@
       },
       {
         "step_number": 8,
-        "action": "Apply finishing rotation until tap",
-        "description": "Continue the arc motion, externally rotating the shoulder joint by driving the wrist further toward the hip and the elbow toward the ceiling. Apply steady, progressive pressure—never spike or jerk. Monitor for tap signals throughout the rotation. The breaking point is reached when the wrist approaches hip level and the elbow is elevated significantly above the mat surface.",
+        "action": "Apply finishing rotation, then hold",
+        "description": "Continue the arc motion, externally rotating the shoulder joint by driving the wrist further toward the hip and the elbow toward the ceiling. Apply steady, progressive pressure—never spike or jerk. At firm resistance in the joint, hold there and wait for the tap. The breaking point is reached when the wrist approaches hip level and the elbow is elevated significantly above the mat surface.",
         "timing": "Progressive—stop immediately upon tap signal"
       }
     ],
@@ -412,7 +412,7 @@
       },
       {
         "question": "Why release the Americana at the first tap, and what injuries can a delayed release cause?",
-        "answer": "Immediate release is mandatory because the Americana attacks the shoulder joint through external rotation, and the transition from discomfort to structural damage is extremely rapid once the joint reaches end-range. Delayed release of even 1-2 seconds can cause rotator cuff tears requiring 3-6 months of rehabilitation and potential surgery, glenohumeral joint capsule damage causing chronic instability, and AC joint sprains that limit training for weeks. The shoulder joint lacks the gradual warning signs of other submissions like chokes—once the rotator cuff begins tearing, the damage is immediate and often irreversible. Release the figure-four grip completely at the first tap signal, every time.",
+        "answer": "Immediate release is mandatory because the Americana attacks the shoulder joint through external rotation, and the transition from discomfort to structural damage is extremely rapid once the joint reaches end-range. Delayed release of even 1-2 seconds can cause rotator cuff tears requiring 3-6 months of rehabilitation and potential surgery, glenohumeral joint capsule damage causing chronic instability, and AC joint sprains that limit training for weeks. The shoulder joint gives no reliable warning: once the rotator cuff begins tearing, the damage is immediate and often irreversible. Release the figure-four grip completely at the first tap signal, every time.",
         "safety_critical": true,
         "answer_line": "Release grip fully at first tap",
         "distractors": {
