@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "S Mount Armbar Setup Attacker",
-    "description": "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide covering arm isolation, fall-back mechanics, grip management, and submission chains from this dominant attacking transition.",
+    "description": "The S Mount Armbar Setup begins with the arm trapped between your thighs. Pin their free arm with your knee, seal your hips to their shoulder and fall back.",
     "overview": "The S Mount Armbar Setup from the attacker's perspective is about converting superior positional control into a high-percentage submission opportunity. As the attacker, you have already achieved S Mount - one of BJJ's most dominant positions - and your objective is to transition into armbar control while maintaining continuous arm isolation and pressure. The key challenge is committing to the fall-back without creating escape windows. This setup rewards patience and precision: rushing the transition creates space for escape, while methodical execution makes the armbar nearly inevitable. The attacker must coordinate wrist control, hip pressure, knee pinch, and weight transfer as a unified sequence rather than isolated steps.",
     "key_principles": [
       "Maintain unbroken wrist control from S Mount through the entire fall-back into armbar control",
@@ -432,7 +432,7 @@
   },
   "defender": {
     "name": "S Mount Armbar Setup Defender",
-    "description": "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape timing, arm protection strategies, and recovery techniques when opponent transitions from S Mount to armbar control.",
+    "description": "Against the S Mount Armbar Setup, never let the trapped arm go straight. Grip your own collar, frame on their hips and bridge toward their legs as they fall.",
     "overview": "Defending the S Mount Armbar Setup requires recognizing the transition from positional control to submission attack and disrupting it during the narrow window of opportunity. As the defender, you are already in S Mount bottom - one of BJJ's most compromised positions - and your opponent is now converting that positional dominance into a direct armbar threat. The critical defensive insight is that the transition from S Mount to armbar control creates a brief moment of reduced stability as the attacker shifts weight and commits to the fall-back. This window is your primary escape opportunity. Successful defense demands keeping the trapped arm bent, timing defensive actions to the transition moment, and creating enough disruption to prevent the attacker from establishing full armbar control.",
     "key_principles": [
       "Never allow the trapped arm to straighten - maintain bent elbow with hand gripping own collar at all times",

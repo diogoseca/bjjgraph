@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Posture in Triangle Escape Attacker",
-    "description": "Execute posture recovery to escape triangle chokes in BJJ. Step-by-step guide to hip-driven spinal alignment, free hand placement, and systematic pressure against locked triangles.",
+    "description": "For Posture in Triangle Escape, put your free hand on their hip and walk your knees under you. Extend your spine with the hips, and tap if the choke stays on.",
     "overview": "As the practitioner caught in the triangle, your primary objective is recovering vertical spinal alignment to relieve arterial compression and create the structural foundation for subsequent escape techniques. The posture recovery phase is the single most important component of triangle defense because it directly addresses the choking mechanism while simultaneously enabling all follow-up escape pathways. Your success depends on generating upward force through hip extension rather than neck muscles, maintaining trapped arm protection against armbar transitions throughout the posture attempt, and controlling the opponent's hip with your free hand to prevent the angle optimization that transforms marginal triangles into fight-ending submissions. The technique requires disciplined sequential execution starting from immediate survival through breathing space preservation, progressing to structural posture through hip-driven extension, and culminating in sufficient positional disruption to clear into half guard top.",
     "key_principles": [
       "Drive posture through hip extension and posterior chain engagement rather than pulling upward with neck muscles, which generates insufficient force and worsens neck exposure",
@@ -421,7 +421,7 @@
   },
   "defender": {
     "name": "Posture in Triangle Escape Defender",
-    "description": "Prevent posture recovery against your triangle choke in BJJ. Maintain choking pressure through hip extension, head control, and angle preservation to stop triangle escapes.",
+    "description": "Posture in Triangle Escape is your opponent trying to sit up in your triangle. Pull the head down with both hands, extend your hips and walk them sideways.",
     "overview": "As the triangle holder, your primary defensive objective against the posture recovery attempt is maintaining broken posture and preventing your opponent from recovering the vertical spinal alignment that enables escape. The posture-up is the most fundamental escape your opponent will attempt, and your ability to shut it down determines whether your triangle finishes or fails. Your defensive system relies on three interconnected mechanisms working simultaneously: active head control that resists the upward drive, hip extension that maintains choking pressure and leg compression, and angle preservation that ensures optimal choking geometry even as the opponent fights for posture. Understanding that the opponent's posture recovery is hip-driven rather than neck-driven is the critical insight that informs your defensive strategy, because you must address their hip movement and base positioning rather than simply pulling their head down. When the posture recovery does begin to succeed, recognizing the transition window to armbar on the trapped arm provides a secondary offensive pathway that maintains your submission threat throughout the exchange.",
     "key_principles": [
       "Maintain constant downward pull on opponent's head using grips behind their neck or on their collar to resist the hip-driven upward force of their posture attempt",

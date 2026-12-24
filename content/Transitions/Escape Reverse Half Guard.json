@@ -126,7 +126,7 @@
   ],
   "attacker": {
     "name": "Escape Reverse Half Guard Attacker",
-    "description": "Execute the Escape from Reverse Half Guard as the bottom player. Complete guide covering hip rotation mechanics, frame establishment, timing windows, and guard recovery techniques.",
+    "description": "Escape Reverse Half Guard starts with your back to them. Push a frame into their hip, turn as their weight or grips shift, then set up a knee shield.",
     "overview": "As the bottom player trapped in Reverse Half Guard, your primary objective is recovering standard Half Guard through controlled hip rotation and frame establishment. This position is inherently compromised because your back faces the opponent, limiting your offensive options and exposing you to back takes and passing sequences. The escape requires precise timing, coordinated frame creation against the opponent's hips and shoulders, and explosive hip rotation to re-establish a facing orientation. Success depends on maintaining leg control throughout the rotation to prevent the opponent from extracting their leg and completing a pass. The key to executing this escape effectively is reading the opponent's weight distribution and committing to the rotation when they shift their pressure or begin setting up their own attack.",
     "key_principles": [
       "Establish frames against opponent's hips before initiating rotation to create necessary space for hip movement",
@@ -396,7 +396,7 @@
   },
   "defender": {
     "name": "Escape Reverse Half Guard Defender",
-    "description": "Defend against the Escape from Reverse Half Guard in BJJ. Learn to recognize escape attempts, maintain reverse angle control, and capitalize on back take and passing opportunities.",
+    "description": "Against the Escape Reverse Half Guard, stay heavy from behind with chest and hips and add a crossface. If they still turn, put your hooks in or free your leg.",
     "overview": "As the top player in Reverse Half Guard, your opponent's escape attempt represents a critical juncture where they try to rotate from the compromised inverted position back to standard Half Guard. Your primary objective is preventing their hip rotation while maintaining the advantageous reverse angle that gives you superior passing and back take opportunities. Recognizing the early signs of the escape attempt allows you to counter proactively with crossface pressure, hook insertion, or leg extraction before the bottom player completes their recovery. The fundamental defensive principle is maintaining heavy hip-to-hip contact from behind while controlling their upper body to eliminate the space needed for rotation.",
     "key_principles": [
       "Maintain constant chest and hip pressure from behind to eliminate the space the bottom player needs for rotation",

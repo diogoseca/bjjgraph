@@ -152,7 +152,7 @@
   ],
   "attacker": {
     "name": "from Technical Mount Attacker",
-    "description": "Execute the Armbar from Technical Mount with precision. Step-by-step attacking guide covering arm isolation, swing-over mechanics, hip positioning, grip sequences, and finishing pressure for this high-percentage BJJ submission.",
+    "description": "In Technical Mount the Armbar starts with both hands on wrist and elbow. Move your hips close to the shoulder, swing a leg over the face and clamp your knees.",
     "overview": "Attacking the Armbar from Technical Mount is among the most mechanically efficient submissions in Brazilian Jiu-Jitsu because the position already provides the arm isolation and leg configuration needed for the finish. The attacker's primary advantage is that the transition from control to submission requires minimal movement — the posted leg simply swings over the opponent's face while the attacker sits back to apply breaking pressure. The key to high-percentage finishing lies in maintaining wrist and elbow control throughout the entire transition, keeping hips tight to the opponent's shoulder, and committing fully once the swing-over is initiated. Hesitation during execution allows the defender to retract their arm, establish defensive grips, or begin escape sequences that dramatically reduce success probability. The position rewards decisive action and punishes half-measures.",
     "key_principles": [
       "Secure complete arm isolation with dual grip control on wrist and elbow before initiating the swing-over transition",
@@ -481,7 +481,7 @@
   },
   "defender": {
     "name": "from Technical Mount Defender",
-    "description": "Defend and escape the Armbar from Technical Mount in BJJ. Recognition cues, arm protection strategies, escape timing, grip defense, and survival techniques against this high-percentage submission.",
+    "description": "In the Armbar from Technical Mount, their base is weakest as the leg swings over. Block it with your free hand and keep the trapped arm bent and gripped.",
     "overview": "Defending the Armbar from Technical Mount is one of the most challenging defensive scenarios in Brazilian Jiu-Jitsu because the attacker has already achieved the dominant arm isolation and leg positioning that precedes the finish. The defender's priority hierarchy is strict and non-negotiable: protect the trapped arm first by keeping it bent and gripped to the body, control the attacker's leg to prevent the swing-over, and exploit the attacker's transition windows to create escape opportunities. The margin for error is extremely small — once the attacker completes the swing-over and sits back with the arm extended, the submission is functionally complete and continued resistance risks serious injury.\n\nThe critical defensive principle is that a bent arm cannot be armbarred. As long as the defender keeps their elbow bent at a right angle or tighter with the hand gripping their own collar, clasping the opposite hand, or grabbing their own shoulder, the attacker cannot complete the hyperextension. Every defensive action — framing, escaping, grip fighting — must be performed while maintaining this bent-arm protection. Understanding the timing distinction between a defensible position and a finished submission is the foundation of armbar survival from Technical Mount.",
     "key_principles": [
       "Keep the trapped arm bent at a right angle or tighter at all times — a straightened arm is a finished armbar",

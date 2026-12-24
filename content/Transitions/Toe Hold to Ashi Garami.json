@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Toe Hold to Ashi Garami Attacker",
-    "description": "Execute the Toe Hold to Ashi Garami transition. Step-by-step guide covering grip changes, leg repositioning, and attack chain expansion from top leg entanglement position.",
+    "description": "Decide first if the toe hold can still finish. If not, Toe Hold to Ashi Garami brings your inside leg across their hip before you open the figure four grip.",
     "overview": "The attacker in the Toe Hold to Ashi Garami transition faces the challenge of releasing a partially defended toe hold while maintaining sufficient leg control to prevent escape and establish a new attacking platform. This requires precise coordination between grip release, leg repositioning, and immediate control re-establishment in the inside ashi-garami configuration. The attacker must read the opponent's defensive patterns to identify the optimal transition moment, using defensive reactions as triggers rather than fighting against established defenses. Success creates a dramatic expansion of offensive options, transforming a stalling single-attack scenario into a dynamic multi-threat position.",
     "key_principles": [
       "Maintain continuous leg-to-leg clamping pressure throughout the transition to prevent leg extraction during the grip change vulnerability window",
@@ -374,7 +374,7 @@
   },
   "defender": {
     "name": "Toe Hold to Ashi Garami Defender",
-    "description": "Defend against the Toe Hold to Ashi Garami transition. Recognition cues, escape timing, and defensive strategies for preventing leg entanglement advancement in BJJ.",
+    "description": "The moment to escape Toe Hold to Ashi Garami is when their grip opens. Pull your heel out at once, and block their inside leg before it crosses your hip.",
     "overview": "The defender in the Toe Hold to Ashi Garami transition occupies a critical window of opportunity that many practitioners fail to exploit. When the opponent releases their toe hold grip to reposition for ashi garami, they create a momentary vulnerability in their control structure that the defender must recognize and capitalize upon immediately. This grip change window represents the best escape opportunity the defender may encounter during the entire leg entanglement exchange, as the attacker's hands are transitioning between configurations and their legs are repositioning rather than applying maximum clamping pressure. The defender who recognizes the transition cues and acts decisively during this window can escape the leg entanglement entirely, recovering to half guard or better. Conversely, the defender who fails to recognize the transition allows the attacker to upgrade from a single-attack position to a multi-threat platform, dramatically worsening the defensive situation.",
     "key_principles": [
       "Recognize the grip change as your primary escape window rather than a neutral positional adjustment by the attacker",

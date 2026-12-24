@@ -1,7 +1,7 @@
 {
   "name": "Zombie",
   "slug": "zombie",
-  "description": "Zombie is the rubber-guard arm-pummeling action that moves the opponent's hand to the mat from Mission Control so the bottom player can hug the knee and establish New York.",
+  "description": "Zombie is a Rubber Guard step from Mission Control to New York. The bottom player's free arm pummels inside and moves the opponent's hand to the mat.",
   "variant_uniqueness": "Arm pummel from Mission Control to New York",
   "summary": "Zombie is the rubber-guard arm-pummeling action that moves the opponent's hand to the mat from Mission Control so the bottom player can hug the knee and establish New York.",
   "overview": "The bottom player has broken posture and supports a high Mission Control leg. The top player's hand or forearm is still obstructing the intended arm isolation. The bottom player's free arm pummels inside to guide that hand toward the mat. Once the hand is cleared and the knee hugged, the configuration has progressed to New York.\n\nZombie describes an action and its arm-clearing checkpoint. The high leg controls posture while the free arm works; a half-guard lockdown on an opposing leg is a different mechanism. Terminology: Zombie arm pummel.\n\nMaintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward. Guide the wrist and forearm through the available space without bending individual fingers.\n\nPummel slowly without finger manipulation or abrupt shoulder rotation. Support the high knee, and return to ordinary guard when the required angle is uncomfortable.\n\nInstructional sources: [Ben Eddy — the Zombie pummel](https://www.youtube.com/watch?v=JzSxFvNA5Uo); [Brandon McCaghren — Gogoplata from rubber guard](https://www.youtube.com/watch?v=wn39-wrfsbs).",
@@ -33,7 +33,7 @@
   ],
   "top": {
     "name": "Zombie Top",
-    "description": "Zombie top perspective: Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed.",
+    "description": "Zombie Top is about keeping your forearm inside. When a hand works under yours, move elbow and hand together and draw the elbow back toward your ribs.",
     "tags": [
       "bjj",
       "position",
@@ -338,7 +338,7 @@
   },
   "bottom": {
     "name": "Zombie Bottom",
-    "description": "Zombie bottom perspective: Maintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward.",
+    "description": "In Zombie Bottom, keep Mission Control and work your free arm through the gap near their hand. Guide it to the mat, cover the arm and close the knee hug.",
     "tags": [
       "bjj",
       "position",

@@ -50,7 +50,7 @@
   ],
   "top": {
     "name": "S Mount Top",
-    "description": "Dominate with S Mount attacks in BJJ. Master arm isolation, armbar mechanics, submission chains, and control principles from this high-percentage finishing position.",
+    "description": "S Mount Top keeps your hip tight to their shoulder and the isolated arm under control throughout. Attack the armbar at once or go back to standard mount.",
     "tags": [
       "dominant-position",
       "mount-variation",
@@ -540,7 +540,7 @@
   },
   "bottom": {
     "name": "S Mount Bottom",
-    "description": "Defend against S Mount attacks in BJJ. Critical escape techniques, arm protection strategies, and survival principles when trapped in this dangerous submission position.",
+    "description": "S Mount Bottom means saving the isolated arm first. Keep it bent, hold their near leg with your free hand and hip escape toward their legs to recover guard.",
     "tags": [
       "defensive-position",
       "mount-escape",

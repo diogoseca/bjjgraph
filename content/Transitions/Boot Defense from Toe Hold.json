@@ -1,7 +1,7 @@
 {
   "name": "Boot Defense from Toe Hold",
   "summary": "Boot Defense from Toe Hold is a leg-lock escape where the trapped player pulls the toes up toward the shin and turns the knee inward, making the foot a rigid, boot-like structure that resists the toe hold's rotational torque, buying time to grip-fight and extract the leg.",
-  "description": "Boot Defense from Toe Hold pulls your toes up toward the shin and turns the knee inward. That buys time to strip their grips and recover Open Guard.",
+  "description": "Boot Defense from Toe Hold makes your caught foot rigid for a short moment. That buys time to strip their grips, pull your leg free and recover Open Guard.",
   "tags": [
     "bjj",
     "transition",
@@ -399,7 +399,7 @@
   },
   "defender": {
     "name": "Boot Defense from Toe Hold Defender",
-    "description": "Counter the Boot Defense from Toe Hold as the attacking grappler. Angle adjustments, grip retention strategies, and leg lock transitions to defeat rigid ankle defenses in BJJ.",
+    "description": "Boot Defense from Toe Hold makes their ankle rigid but leaves your leg entanglement in place. Keep the grip and turn your hips across their leg for a kneebar.",
     "overview": "When your opponent deploys the Boot Defense against your toe hold, you face a time-sensitive decision matrix requiring rapid assessment and response. The boot creates temporary ankle rigidity that prevents immediate submission completion, but it does not improve their positional standing—your leg entanglement control remains intact. Your advantage lies in maintaining the grip configuration while the opponent diverts their attention to foot rigidity, creating opportunities for angle adjustment, grip tightening, or transition to alternative leg attacks. Reading the boot deployment early allows you to preemptively adjust before the defense fully solidifies, maintaining offensive pressure through technical adaptation rather than attempting to power through the rigid structure. The boot defense signals that your opponent has recognized the danger but committed to a static response—exploit this commitment by transitioning through your attack chain.",
     "key_principles": [
       "Maintain grip pressure continuously—the boot defense requires the opponent to split attention between foot rigidity and grip fighting",

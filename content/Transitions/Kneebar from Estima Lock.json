@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Kneebar from Estima Lock Attacker",
-    "description": "Execute the Kneebar from Estima Lock transition in BJJ. Step-by-step guide to converting defended footlock attempts into kneebar control through hip repositioning, grip changes, and continuous leg isolation.",
+    "description": "The Kneebar from Estima Lock moves your attack from ankle to knee. Pin their free leg first, switch your hips, clamp your legs and squeeze your knees together.",
     "overview": "As the attacker executing the Kneebar from Estima Lock, your objective is to capitalize on the opponent's footlock defense by redirecting your attack from the ankle to the knee joint. The transition requires recognizing specific defensive patterns—counter-rotation of the foot, leg straightening for extraction, or frame creation with the free leg—and responding with a decisive hip switch that repositions your body perpendicular to the opponent's thigh. The key mechanical insight is that you never fully release leg control during the transition; instead, you slide your control point from the foot up to the knee while maintaining continuous pressure that prevents the opponent from recovering guard or creating distance. Success depends on timing the transition to coincide with the opponent's defensive commitment, precise hip placement across the front of the knee joint, and rapid consolidation of kneebar control before the opponent can adjust their defense to address the new threat vector.",
     "key_principles": [
       "Maintain continuous leg control throughout the entire transition—never create a gap where the opponent can extract their leg completely",
@@ -381,7 +381,7 @@
   },
   "defender": {
     "name": "Kneebar from Estima Lock Defender",
-    "description": "Defend the Kneebar from Estima Lock transition in BJJ. Recognition cues, escape sequences, and defensive strategies to prevent kneebar consolidation when your opponent redirects from footlock to knee attack.",
+    "description": "To stop the Kneebar from Estima Lock, act the moment they release your foot. Post your free leg on their hip, bend your knee and turn toward them.",
     "overview": "As the defender against the Kneebar from Estima Lock, you are already in a compromised leg entanglement position and must now address a threat vector change from your ankle to your knee. The critical defensive window occurs during the attacker's transition—the grip change and hip switch—when their control is momentarily less consolidated than in either the Estima Lock or the completed kneebar. Your primary objective is to prevent the attacker from establishing their hips across your knee joint by using your free leg, hip movement, and grip fighting to disrupt the transition before consolidation. If the attacker completes the kneebar entry, your defensive options narrow significantly and the focus shifts to preventing hyperextension through knee bending, rotation, and systematic escape. Understanding the transition mechanics from the attacker's perspective allows you to identify precise windows where defensive actions are most effective and where attempting to defend is futile—requiring immediate tap to preserve joint health.",
     "key_principles": [
       "Recognize the transition initiation immediately—the moment the attacker releases your foot, they are switching to kneebar and your defensive response must begin instantly",
