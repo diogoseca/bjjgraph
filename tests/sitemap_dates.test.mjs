@@ -4,14 +4,20 @@
 // sitemap.xml. This file drives the real CLI over synthetic sitemaps, one per failure shape, so
 // each check is proven to fire on its own and to stay quiet on the honest shapes beside it.
 //
+// EVERY CASE HAS A REAL REPOSITORY (v1.425.1): git fast-import commits one source per page at the time
+// the case calls the truth, and the gate asks it. Until then the gate asked for 5 different days
+// (DISTINCT_DAYS), which an honest release can miss and one wrong date cannot.
 //   collapse        every date in one second after HEAD: the production sitemap of 7 Dec 2026
-//                   (4,547 values in 04:03:42.830-43.601, HEAD 04:02:41) — red on DISTINCT_DAYS and
-//                   AFTER_HEAD
-//   partial leak    honest dates plus 5% on the checkout clock: ONLY AFTER_HEAD sees it, which is
-//                   why that check exists and a spread check alone is not enough
+//                   (4,547 values in 04:03:42.830-43.601, HEAD 04:02:41) — red on AFTER_HEAD and
+//                   NOT_ITS_SOURCE, on all 4,547
+//   partial leak    honest dates plus 5% on the checkout clock: red on the same two, on those 5%
 //   deploy-day bulk 4,525 of 4,547 pages changed on the build day by a commit before HEAD (a
 //                   corpus-wide commit, then a deploy) — must PASS: round 1's build-day cap failed
 //                   it, and nothing in a sitemap alone tells it from a collapse
+//   one commit      every page changed in ONE commit — must PASS, on one day; and the same sitemap
+//                   where only some did is red on NOT_ITS_SOURCE alone
+//   one address     its neighbour's date, the build's time, its own time written another way
+//   no answer       a shallow checkout, a walk cut short, no address with a source — HISTORY, COMPARED
 //   no lastmod      a sitemap that prints no dates — red on DATED_SHARE
 //   empty / future / invalid / git cannot date HEAD — red on URLS / FUTURE / INVALID / HEAD_TIME
 //
@@ -21,7 +27,16 @@
 // MUTANTS THAT MUST TURN THIS FILE RED (each run on v1.393.1):
 //   - `dt > head` → `dt > now` in AFTER_HEAD                          … kills "partial leak"
 //   - a build-day share cap of 95% put back                           … kills "deploy-day bulk"
-//   - MIN_DISTINCT_DAYS = 1                                            … kills "collapse" (the FAIL list)
+//   (v1.425.1, each run on 24 Dec 2026)
+//   - the comparison finds nothing                                    … kills "one address ..." and seven more
+//   - it compares days, or instants, instead of the text              … kills "... its own time written another way"
+//   - the COMPARED floor dropped                                       … kills "nothing compared"
+//   - NO_SOURCE dropped                                                … kills "a dated address with no source"
+//   - AMBIGUOUS dropped                                                … kills "a listed page with no source file, or two"
+//   - HISTORY swallowed (a green gate when Git cannot answer)          … kills "a shallow checkout ..."
+//   - an address not unescaped, or "X/" not read as X/index            … kills "an address is traced ..."
+//   - --commit not handed to Git                                       … kills "--commit reads the history"
+//   - 5 different days asked for again                                 … kills "one commit"
 //   - `if not mod: continue` → count an undated URL as dated           … kills "no lastmod"
 //   - drop the URLS floor                                              … kills "empty"
 //   - head_time() answers the clock when git fails                     … kills "git cannot date HEAD"
@@ -76,10 +91,11 @@
 // exit code (all eight).
 import test from "node:test"
 import assert from "node:assert/strict"
+import { createHash } from "node:crypto"
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { join, resolve } from "node:path"
-import { spawnSync } from "node:child_process"
+import { execFileSync, spawnSync } from "node:child_process"
 
 const GATE = resolve("scripts/check_sitemap_dates.py")
 const HEAD = "2026-12-07T04:02:41Z"
@@ -172,24 +188,55 @@ function writeSplit(dir, { index, files }) {
     )
 }
 
-// sitemap.xml, its split, tags/ and content/ in a fresh directory; returns the gate's tree arguments.
-function writeTree(dir, dates, { tags, tz = "UTC", names = PLAIN, split } = {}) {
+// The repository the site was built from: page i's source file(s), last changed at truth[i], one commit per time,
+// oldest first, the author's date a year older. Many cases share one history, so each is made once.
+const REPOS = mkdtempSync(join(tmpdir(), "sitemap-dates-repos-"))
+process.on("exit", () => rmSync(REPOS, { recursive: true, force: true }))
+const made = new Map()
+function repository(truth, names = PLAIN) {
+  const at = new Map()
+  truth.forEach((d, i) => {
+    const files = names.file(i)
+    if (!at.has(d)) at.set(d, [])
+    at.get(d).push(...(files === null ? [] : [files].flat()))
+  })
+  const key = createHash("sha256").update(JSON.stringify([...at])).digest("hex")
+  if (made.has(key)) return made.get(key)
+  const dir = join(REPOS, String(made.size))
+  execFileSync("git", ["init", "-q", "-b", "main", dir])
+  const who = (ms) => `Date Fixture <fixture@example.invalid> ${ms / 1000} +0100`
+  const stream = ["blob\nmark :1\ndata 2\nx\n"]
+  for (const [d, files] of [...at].sort(([a], [b]) => Date.parse(a) - Date.parse(b))) {
+    const ms = Date.parse(d)
+    assert.equal(ms % 1000, 0, `a commit has no milliseconds: ${d}`)
+    stream.push(`commit refs/heads/main\nauthor ${who(ms - 365 * 86400e3)}\ncommitter ${who(ms)}\ndata 1\nx`)
+    for (const f of files) stream.push(`M 100644 :1 "content/${f}"`)
+    stream.push("")
+  }
+  execFileSync("git", ["fast-import", "--quiet"], { cwd: dir, input: stream.join("\n") + "\n" })
+  made.set(key, dir)
+  return dir
+}
+
+// sitemap.xml, its split, tags/ and content/ in a fresh directory; returns the gate's tree arguments. `truth` is what
+// Git says of each page: the sitemap's own dates, unless the case is about a sitemap that prints something else.
+function writeTree(dir, dates, { tags, tz = "UTC", names = PLAIN, split, truth = dates } = {}) {
   const file = join(dir, "sitemap.xml")
   writeFileSync(file, sitemap(dates, names))
   writeSplit(dir, split ?? honestSplit(dates, names))
   writeTags(dir, tags ?? honestTags(dates, tz, names), names)
   writeContent(dir, names)
-  return ["--sitemap", file, "--content", join(dir, "content")]
+  return ["--sitemap", file, "--content", join(dir, "content"), "--repo", repository(truth, names)]
 }
 
-function run(dates, extra = [], { tags, tz = "UTC", names = PLAIN, split } = {}) {
+function run(dates, extra = [], { tags, tz = "UTC", names = PLAIN, split, truth, env } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "sitemap-dates-"))
   try {
-    const tree = writeTree(dir, dates, { tags, tz, names, split })
+    const tree = writeTree(dir, dates, { tags, tz, names, split, truth })
     const r = spawnSync(
       "python3",
       [GATE, ...tree, "--head-time", HEAD, "--now", NOW, ...extra],
-      { encoding: "utf8", env: { ...process.env, TZ: tz } },
+      { encoding: "utf8", env: { ...process.env, TZ: tz, ...env } },
     )
     return { status: r.status, out: r.stdout + r.stderr }
   } finally {
@@ -210,56 +257,146 @@ test("an honest sitemap passes and says what it counted", () => {
   assert.equal(r.status, 0, r.out)
   assert.match(r.out, new RegExp(`Sitemap dates: ${N} URLs, ${N} dated \\(0 undated\\)`))
   assert.match(r.out, /on 31 UTC days/)
+  assert.match(r.out, new RegExp(`: ${N} addresses compared with their own source's date, 0 mismatches; 0 of ${N} sources not in the sitemap \\(none\\); addresses with no source and no date: none$`, "m"))
   assert.match(r.out, /^PASS sitemap dates/m)
 })
 
-test("collapse: the 7 Dec production shape is red on days and after-HEAD", () => {
+test("collapse: the 7 Dec production shape is red after HEAD and against every source", () => {
   const collapse = Array.from({ length: N }, (_, i) =>
     new Date(Date.parse("2026-12-07T04:03:42.830Z") + Math.round((i * 771) / N)).toISOString(),
   )
-  const r = run(collapse)
+  const r = run(collapse, [], { truth: honest })
   assert.equal(r.status, 1, r.out)
-  assert.deepEqual(fails(r.out), ["DISTINCT_DAYS", "AFTER_HEAD"], r.out)
-  assert.match(r.out, /DISTINCT_DAYS 1 < 5/)
+  assert.deepEqual(fails(r.out), ["AFTER_HEAD", "NOT_ITS_SOURCE"], r.out)
   assert.match(r.out, /AFTER_HEAD 4547 dates later than HEAD's commit/)
+  assert.match(r.out, /NOT_ITS_SOURCE 4547 of 4547 at /)
 })
 
-test("partial leak: 5% on the checkout clock is red on AFTER_HEAD alone", () => {
+test("partial leak: 5% on the checkout clock is red after HEAD and against those sources", () => {
   const leak = honest.map((d, i) => (i % 20 === 0 ? "2026-12-07T04:03:43.000Z" : d))
-  const r = run(leak)
+  const r = run(leak, [], { truth: honest })
   assert.equal(r.status, 1, r.out)
-  assert.deepEqual(fails(r.out), ["AFTER_HEAD"], r.out)
+  assert.deepEqual(fails(r.out), ["AFTER_HEAD", "NOT_ITS_SOURCE"], r.out)
+  assert.match(r.out, new RegExp(`NOT_ITS_SOURCE ${Math.ceil(N / 20)} of ${N} at `))
 })
 
 test("deploy-day bulk: a commit before HEAD that dates 4,525 of 4,547 pages on the build day passes", () => {
-  const bulk = honest.map((d, i) => (i < 4525 ? "2026-12-07T02:10:00Z" : d))
+  const bulk = honest.map((d, i) => (i < 4525 ? "2026-12-07T02:10:00.000Z" : d))
   const r = run(bulk)
   assert.equal(r.status, 0, r.out)
   assert.match(r.out, /largest days \[\('2026-12-07', 4525\)/)
-  assert.match(r.out, /on (\d+) UTC days/)
-  assert.ok(Number(r.out.match(/on (\d+) UTC days/)[1]) >= 5, r.out)
+})
+
+test("one commit: every page changed on one day passes, and is red where Git says only some did", () => {
+  // v1.425.0's shape, taken to its end: the 5-day floor was red here, for an honest release.
+  const all = honest.map(() => "2026-12-06T10:00:00.000Z")
+  const r = run(all)
+  assert.equal(r.status, 0, r.out)
+  assert.match(r.out, /1 values on 1 UTC days/)
+  const false_ = run(all, [], { truth: honest.map((d, i) => (i < 1000 ? all[i] : d)) })
+  assert.equal(false_.status, 1, false_.out)
+  assert.deepEqual(fails(false_.out), ["NOT_ITS_SOURCE"], false_.out)
+  assert.match(false_.out, new RegExp(`NOT_ITS_SOURCE ${N - 1000} of ${N} at `))
+})
+
+// What no floor saw: one address of 4,547.
+for (const [name, date, tokens] of [
+  ["its neighbour's date", honestDay(701), ["NOT_ITS_SOURCE"]],
+  ["the build's time", "2026-12-07T04:03:43.115Z", ["AFTER_HEAD", "NOT_ITS_SOURCE"]],
+  ["its own time written another way", honestDay(700).replace(".000Z", "Z"), ["NOT_ITS_SOURCE"]],
+])
+  test(`one address printing ${name} is red, and named`, () => {
+    const r = run(honest.map((d, i) => (i === 700 ? date : d)), [], { truth: honest })
+    assert.equal(r.status, 1, r.out)
+    assert.deepEqual(fails(r.out), tokens, r.out)
+    const line = r.out.split("\n").find((l) => l.startsWith("FAIL NOT_ITS_SOURCE"))
+    assert.match(line, new RegExp(`^FAIL NOT_ITS_SOURCE 1 of ${N} at [0-9a-f]{9} .*: https://bjjgraph\\.org/P/700 prints ${date}, but content/P/700\\.md is of ${honestDay(700)} \\(commit [0-9a-f]{9}\\)$`))
+  })
+
+test("an address is traced to its source as Quartz prints it: the home page, a folder's index, an escaped name", () => {
+  const odd = { 900: ["", "index.md"], 901: ["Learning/", "Learning/index.md"], 902: ["P/Mata-Le%C3%A3o", "P/Mata Leão.md"] }
+  const names = { slug: (i) => odd[i]?.[0] ?? `P/${i}`, file: (i) => odd[i]?.[1] ?? `P/${i}.md` }
+  const r = run(honest, [], { names })
+  assert.equal(r.status, 0, r.out)
+  assert.match(r.out, new RegExp(`: ${N} addresses compared`))
+  // and each of the three is compared, not passed over
+  const moved = run(honest.map((d, i) => (odd[i] ? honestDay(i + 1) : d)), [], { names, truth: honest })
+  assert.deepEqual(fails(moved.out), ["NOT_ITS_SOURCE"], moved.out)
+  assert.match(moved.out, new RegExp(`NOT_ITS_SOURCE 3 of ${N} at `))
+})
+
+test("a dated address with no source is red; an undated one is counted by its kind", () => {
+  const bare = { ...PLAIN, file: (i) => (i === 800 ? null : `P/${i}.md`) }
+  const r = run(honest, [], { names: bare })
+  assert.equal(r.status, 1, r.out)
+  assert.deepEqual(fails(r.out), ["NO_SOURCE"], r.out)
+  assert.match(r.out, /NO_SOURCE 1 dated addresses have no source in content\/ at [0-9a-f]{9}: https:\/\/bjjgraph\.org\/P\/800$/m)
+  const quiet = run(honest.map((d, i) => (i === 800 ? undefined : d)), [], { names: bare, truth: honest })
+  assert.equal(quiet.status, 0, quiet.out)
+  assert.match(quiet.out, /addresses with no source and no date: 1 x redirect or shell page$/m)
+})
+
+test("nothing compared is red, not clean", () => {
+  const r = run(honest.map(() => undefined), [], { truth: honest })
+  assert.ok(fails(r.out).includes("COMPARED"), r.out)
+  assert.match(r.out, /COMPARED 0 addresses with Git < 4000/)
+})
+
+test("a shallow checkout and a walk cut short are red by name, and the other checks still run", () => {
+  const dir = mkdtempSync(join(tmpdir(), "sitemap-dates-short-"))
+  try {
+    execFileSync("git", ["clone", "-q", "--depth", "3", `file://${repository(honest)}`, join(dir, "shallow")])
+    const shallow = run(honest, ["--repo", join(dir, "shallow")])
+    assert.equal(shallow.status, 1, shallow.out)
+    assert.deepEqual(fails(shallow.out), ["HISTORY", "COMPARED"], shallow.out)
+    assert.match(shallow.out, /FAIL HISTORY this checkout is shallow/)
+    assert.match(shallow.out, /^PASS tag listings/m)
+    // A `git` that exits 0 and hands over only the head of its own log.
+    const real = execFileSync("which", ["git"], { encoding: "utf8" }).trim()
+    const shim = `#!/bin/sh\ncase " $* " in *" --topo-order "*) "${real}" "$@" | head -c 20000; exit 0;; esac\nexec "${real}" "$@"\n`
+    writeFileSync(join(dir, "git"), shim, { mode: 0o755 })
+    const cut = run(honest, [], { env: { PATH: `${dir}:${process.env.PATH}` } })
+    assert.equal(cut.status, 1, cut.out)
+    assert.deepEqual(fails(cut.out), ["HISTORY", "COMPARED"], cut.out)
+  } finally {
+    rmSync(dir, { recursive: true, force: true })
+  }
+})
+
+test("--commit reads the history the site was built from, not the one after it", () => {
+  const next = honest.map((d, i) => (i === 5 ? "2026-12-06T10:00:00.000Z" : d))
+  // the last commit is page 5's second change: the site of the commit before it still prints its first
+  const dir = join(REPOS, "next")
+  execFileSync("git", ["clone", "-q", "--no-checkout", `file://${repository(honest)}`, dir])
+  const who = `Date Fixture <fixture@example.invalid> ${Date.parse(next[5]) / 1000} +0100`
+  const change = `commit refs/heads/main\nauthor ${who}\ncommitter ${who}\ndata 1\nx\nfrom refs/heads/main^0\nM 100644 inline content/P/5.md\ndata 5\nagain\n`
+  execFileSync("git", ["fast-import", "--quiet"], { cwd: dir, input: change })
+  assert.equal(run(next, ["--repo", dir]).status, 0)
+  const old = run(honest, ["--repo", dir])
+  assert.deepEqual(fails(old.out), ["NOT_ITS_SOURCE"], old.out)
+  assert.equal(run(honest, ["--repo", dir, "--commit", "HEAD^"]).status, 0)
 })
 
 test("no lastmod: a sitemap that prints no dates is red on DATED_SHARE", () => {
-  const r = run(Array.from({ length: N }, () => undefined))
+  const r = run(Array.from({ length: N }, () => undefined), [], { truth: honest })
   assert.equal(r.status, 1, r.out)
   assert.ok(fails(r.out).includes("DATED_SHARE"), r.out)
   assert.match(r.out, new RegExp(`${N} URLs, 0 dated \\(${N} undated\\)`))
 })
 
 test("an empty sitemap is not clean", () => {
-  const r = run([])
+  const r = run([], [], { truth: honest })
   assert.equal(r.status, 1, r.out)
   assert.ok(fails(r.out).includes("URLS"), r.out)
 })
 
 test("a future date is red, and so is an unreadable one", () => {
   const future = honest.map((d, i) => (i === 7 ? "2026-12-07T05:00:00Z" : d))
-  const r = run(future)
+  const r = run(future, [], { truth: honest })
   assert.equal(r.status, 1, r.out)
   assert.ok(fails(r.out).includes("FUTURE"), r.out)
   const invalid = honest.map((d, i) => (i === 7 ? "undefined" : d))
-  const s = run(invalid)
+  const s = run(invalid, [], { truth: honest })
   assert.equal(s.status, 1, s.out)
   assert.ok(fails(s.out).includes("INVALID"), s.out)
 })
@@ -335,12 +472,11 @@ test("ties in title order (the comparator not taken): red on TAG_ORDER alone", (
     return ta !== tb ? tb - ta : title(a[0]).toLowerCase() < title(b[0]).toLowerCase() ? -1 : 1
   })]))
   assert.notDeepEqual(byTitle, tags, "the fixture must put some tie's title order against its path order")
-  const control = run(tie) // two dates for all 4,547 URLs: the sitemap half's DISTINCT_DAYS fires, no TAG_ check
-  assert.deepEqual(tagFails(control.out), [], control.out)
+  const control = run(tie)
+  assert.equal(control.status, 0, control.out)
   const r = run(tie, [], { tags: byTitle })
   assert.equal(r.status, 1, r.out)
-  assert.deepEqual(tagFails(r.out), ["TAG_ORDER"], r.out)
-  assert.ok(fails(r.out).every((t) => t.startsWith("TAG_") || t === "DISTINCT_DAYS"), r.out)
+  assert.deepEqual(fails(r.out), ["TAG_ORDER"], r.out)
 })
 
 test("the source PATH orders a tie, not the slug: 'P/a b.md' (slug P/a-b) comes before 'P/a-a.md'", () => {
@@ -360,7 +496,7 @@ test("the source PATH orders a tie, not the slug: 'P/a b.md' (slug P/a-b) comes 
   assert.match(r.out, /TAG_ORDER 2: tags\/index\.html: P\/a-a\.md \(2026-07-01T10:00:00\+00:00\) before P\/a b\.md/)
 })
 
-test("a listed page with no source file, or two, is red on TAG_UNMAPPED alone", () => {
+test("a listed page with no source file, or two, is red on TAG_UNMAPPED, and by the sitemap's own names for both", () => {
   const names = {
     slug: (i) => (i === 6 ? "P/x-y" : `P/${i}`),
     file: (i) => (i === 5 ? null : i === 6 ? ["P/x y.md", "P/x-y.md"] : `P/${i}.md`),
@@ -368,6 +504,9 @@ test("a listed page with no source file, or two, is red on TAG_UNMAPPED alone", 
   const r = run(honest, [], { names })
   assert.equal(r.status, 1, r.out)
   assert.deepEqual(tagFails(r.out), ["TAG_UNMAPPED"], r.out)
+  // the sitemap's half names the same two faults for its own addresses
+  assert.deepEqual(fails(r.out).slice(0, 2), ["NO_SOURCE", "AMBIGUOUS"], r.out)
+  assert.match(r.out, /AMBIGUOUS 1: https:\/\/bjjgraph\.org\/P\/x-y \(content\/P\/x y\.md and content\/P\/x-y\.md\)/)
   assert.match(r.out, new RegExp(`${TAGS * PER * 2 - 4} mapped to a source file;`))
   // exact: the gate sorts each slug's files and the examples it prints, so this line is the same
   // bytes on every disk
@@ -392,6 +531,7 @@ const REVERSED_WALK = [
   "    return iter(found[::-1])",
   "pathlib.Path.rglob = rglob",
   "sys.argv = sys.argv[1:]",
+  "sys.path.insert(0, str(pathlib.Path(sys.argv[0]).parent))", // the gate's own folder, where `python3 <gate>` finds its imports
   "try:",
   "    runpy.run_path(sys.argv[0], run_name='__main__')",
   "finally:",
@@ -445,7 +585,7 @@ test("no tag pages is not clean", () => {
 
 test("listed pages missing from the sitemap are counted, and above 1% they fail", () => {
   const short = honest.slice(0, TAGS * PER - 20) // the last 20 listed pages have no <url>
-  const r = run(short, [], { tags: honestTags(honest) })
+  const r = run(short, [], { tags: honestTags(honest), truth: honest })
   assert.equal(r.status, 1, r.out)
   assert.deepEqual(tagFails(r.out), ["TAG_COMPARED"], r.out)
   assert.match(r.out, /\(40 not in the sitemap\)/)
@@ -471,10 +611,10 @@ test("the build's zone: a day printed in Lisbon summer time matches there, and n
 })
 
 // ── THE INDEX AND ITS FILES (v1.412.0) ──
-const splitCase = (edit, dates = honest) => {
-  const split = honestSplit(dates)
+const splitCase = (edit, dates = honest, names = PLAIN) => {
+  const split = honestSplit(dates, names)
   edit(split)
-  return run(dates, [], { split })
+  return run(dates, [], { split, names })
 }
 const redOn = (r, token, line) => {
   assert.equal(r.status, 1, r.out)
@@ -508,17 +648,22 @@ test("an address in no file is red on SPLIT_MISSING alone", () =>
 test("an address sitemap.xml does not list is red on SPLIT_EXTRA alone", () =>
   redOn(splitCase((s) => s.files["sitemap-odd.xml"].push(["dev/", honest[0]])), "SPLIT_EXTRA", /SPLIT_EXTRA 1: https:\/\/bjjgraph\.org\/dev\/ \(sitemap-odd\.xml\)/))
 
-test("one <lastmod> dropped, or written in another form, is red on SPLIT_DATE alone", () => {
+test("one <lastmod> dropped, written in another form, or its neighbour's, is red on SPLIT_DATE alone", () => {
+  // The files hold to Git through this check: their text is sitemap.xml's, and that is held to each source.
+  redOn(splitCase((s) => (s.files["sitemap-odd.xml"][2] = ["P/5", honest[6]])), "SPLIT_DATE", /SPLIT_DATE 1: https:\/\/bjjgraph\.org\/P\/5: /)
   redOn(splitCase((s) => (s.files["sitemap-odd.xml"][2] = ["P/5", undefined])), "SPLIT_DATE", /SPLIT_DATE 1: https:\/\/bjjgraph\.org\/P\/5: none, sitemap\.xml /)
   redOn(splitCase((s) => (s.files["sitemap-odd.xml"][2] = ["P/5", honest[5].replace(".000Z", "Z")])), "SPLIT_DATE", /SPLIT_DATE 1: /)
 })
 
 test("a file of 50,001 addresses is red on SPLIT_SIZE alone; 50,000, what the protocol allows, passes", () => {
   const big = Array.from({ length: 50_002 }, (_, i) => honestDay(i))
-  const [first, ...rest] = big.map((d, i) => [`P/${i}`, d])
+  // 500 to a folder: fast-import looks a file up in its folder one by one
+  const at = (i) => (i < 500 ? `P/${i}` : `P${Math.floor(i / 500)}/${i}`)
+  const folders = { slug: at, file: (i) => `${at(i)}.md` }
+  const [first, ...rest] = big.map((d, i) => [at(i), d])
   const names = ["sitemap-even.xml", "sitemap-odd.xml"]
-  redOn(splitCase((s) => (s.files = { [names[0]]: [first], [names[1]]: rest }), big), "SPLIT_SIZE", /SPLIT_SIZE sitemap-odd\.xml holds 50001 addresses/)
-  const full = splitCase((s) => (s.files = { [names[0]]: [first, rest[0]], [names[1]]: rest.slice(1) }), big)
+  redOn(splitCase((s) => (s.files = { [names[0]]: [first], [names[1]]: rest }), big, folders), "SPLIT_SIZE", /SPLIT_SIZE sitemap-odd\.xml holds 50001 addresses/)
+  const full = splitCase((s) => (s.files = { [names[0]]: [first, rest[0]], [names[1]]: rest.slice(1) }), big, folders)
   assert.equal(full.status, 0, full.out)
   assert.match(full.out, /largest file 50000$/m)
 })
