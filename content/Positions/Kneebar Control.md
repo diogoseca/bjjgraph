@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Control | BJJ Position Guide | BJJ Graph"
-description: "Master kneebar control position in BJJ. Complete guide covering entry mechanics, finishing sequences, defensive counters, and systematic leg attack applications with detailed analysis."
+description: "Kneebar Control traps one of the opponent's legs across your torso with your arms wrapped around it. With the knee lined up on your hip, you can hyperextend it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master kneebar control position in BJJ. Complete guide covering en
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Control",
-  "description": "Master kneebar control position in BJJ. Complete guide covering entry mechanics, finishing sequences, defensive counters, and systematic leg attack applications with detailed analysis.",
+  "description": "Kneebar Control traps one of the opponent\u0027s legs across your torso with your arms wrapped around it. With the knee lined up on your hip, you can hyperextend it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master kneebar control position in BJJ. Complete guide covering en
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar Control", "item": "https://bjjgraph.org/Positions/Kneebar-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master kneebar control position in BJJ. Complete guide covering en
   "@type": "DefinedTerm",
   "name": "Kneebar Control",
   "description": "Kneebar Control is a leg-attack position in which one practitioner traps and isolates an opponent's leg, aligning the knee joint against their hip to threaten a straight-line hyperextension finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

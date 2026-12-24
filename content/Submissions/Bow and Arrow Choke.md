@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke | BJJ Submission Family | BJJ Graph"
-description: "Master the Bow and Arrow Choke in BJJ. Complete guide with safety protocols, setup from back control, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%."
+description: "The Bow and Arrow Choke is a gi choke from back control. Pull the collar one way and the leg the other way, and your body draws like a bow behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke in BJJ. Complete guide with safety 
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Bow and Arrow Choke",
-  "description": "Master the Bow and Arrow Choke in BJJ. Complete guide with safety protocols, setup from back control, finishing mechanics. Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Bow and Arrow Choke is a gi choke from back control. Pull the collar one way and the leg the other way, and your body draws like a bow behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Bow and Arrow Choke in BJJ. Complete guide with safety 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master the Bow and Arrow Choke in BJJ. Complete guide with safety 
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke",
   "description": "The Bow and Arrow Choke is a gi blood choke from back control in which you grip the opponent's collar and pull their leg in the opposite direction, drawing your body like a bow to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

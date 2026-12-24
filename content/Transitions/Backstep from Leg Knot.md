@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Leg Knot | BJJ Technique | BJJ Graph"
-description: "Master the Backstep from Leg Knot in BJJ. A systematic guide to disengaging from leg entanglements and establishing dominant side control position."
+description: "The Backstep from Leg Knot gives up the leg lock battle for side control. Grip the far hip, switch your hips, free the trapped leg and step across theirs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Backstep from Leg Knot in BJJ. A systematic guide to di
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Leg Knot",
-  "description": "Master the Backstep from Leg Knot in BJJ. A systematic guide to disengaging from leg entanglements and establishing dominant side control position.",
+  "description": "The Backstep from Leg Knot gives up the leg lock battle for side control. Grip the far hip, switch your hips, free the trapped leg and step across theirs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Backstep from Leg Knot in BJJ. A systematic guide to di
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from Leg Knot", "item": "https://bjjgraph.org/Transitions/Backstep-from-Leg-Knot" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Backstep from Leg Knot in BJJ. A systematic guide to di
   "@type": "DefinedTerm",
   "name": "Backstep from Leg Knot",
   "description": "The Backstep from Leg Knot is a guard-passing transition in which the top player switches their hips, extracts their trapped leg from the mutual leg entanglement, and steps over the opponent's legs to establish dominant side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

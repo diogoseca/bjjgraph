@@ -4,7 +4,7 @@
 
 ---
 title: "Far Side Armbar from Side Control | BJJ Submission | BJJ Graph"
-description: "Master Far Side Armbar from top positions. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Far Side Armbar from Side Control takes the arm furthest from you. Control the wrist so the hands cannot clasp, trap it and set your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Far Side Armbar from top positions. Complete guide with saf
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Far Side Armbar from Side Control",
-  "description": "Master Far Side Armbar from top positions. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Far Side Armbar from Side Control takes the arm furthest from you. Control the wrist so the hands cannot clasp, trap it and set your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Far Side Armbar from top positions. Complete guide with saf
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Far Side Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Far Side Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master Far Side Armbar from top positions. Complete guide with saf
   "@type": "DefinedTerm",
   "name": "Far Side Armbar from Side Control",
   "description": "The Far Side Armbar is a top-position elbow lock that isolates and hyperextends the opponent's far arm (the one furthest from you) from side control, mount, or north-south, punishing the very arm they use to frame and create distance.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

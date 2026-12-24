@@ -129,19 +129,19 @@ description: "Defend the toe hold from Toe Hold Control. Complete guide to recog
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Toe Hold Control",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Toe-Hold-Control"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Toe-Hold-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Toe-Hold-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Toe-Hold-Control/Defender"
     }
   ]
 }

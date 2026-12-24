@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Control to Extract | BJJ Technique | BJJ Graph"
-description: "Master hand control extraction from gogoplata in BJJ. Systematic grip fighting and head extraction technique for escaping shin-across-throat control."
+description: "Hand Control to Extract escapes the gogoplata from the top. Strip the hands holding their own foot behind your head, then shift your hips and pull free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master hand control extraction from gogoplata in BJJ. Systematic g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Control to Extract",
-  "description": "Master hand control extraction from gogoplata in BJJ. Systematic grip fighting and head extraction technique for escaping shin-across-throat control.",
+  "description": "Hand Control to Extract escapes the gogoplata from the top. Strip the hands holding their own foot behind your head, then shift your hips and pull free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master hand control extraction from gogoplata in BJJ. Systematic g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hand Control to Extract", "item": "https://bjjgraph.org/Transitions/Hand-Control-to-Extract" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master hand control extraction from gogoplata in BJJ. Systematic g
   "@type": "DefinedTerm",
   "name": "Hand Control to Extract",
   "description": "Hand Control to Extract is a gogoplata escape where the trapped top player first strips the opponent's grips on their own foot to break the closed-loop structure, then extracts the head laterally to recover guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 {
   "name": "Rubber Guard to Closed Guard",
-  "description": "Master the Rubber Guard to Closed Guard transition in BJJ. Step-by-step guide covering leg repositioning, grip management, and guard retention techniques.",
+  "description": "Rubber Guard to Closed Guard swaps your high leg control for grips first, then slides that leg down their back so you can cross your ankles behind them.",
   "summary": "Rubber Guard to Closed Guard is a defensive positional reset where the bottom player lowers the high-threaded leg and re-crosses the ankles, trading the 10th Planet system's specialized arm control for closed guard's sustainable, versatile bottom game.",
   "tags": [
     "bjj",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Rubber Guard to Closed Guard Attacker",
-    "description": "Master the Rubber Guard to Closed Guard transition from the bottom player's perspective. Learn grip replacement sequences, leg repositioning mechanics, and timing for safe positional resets within the 10th Planet system.",
+    "description": "Rubber Guard to Closed Guard trades specialized arm control for a steadier position. Take new grips, let go of your foot and lock your ankles at the waist.",
     "overview": "As the bottom player executing the Rubber Guard to Closed Guard transition, your objective is to smoothly reset from the specialized rubber guard position to the foundational closed guard while maintaining continuous posture control over your opponent. This transition requires precise coordination between grip replacement and leg repositioning—the two actions must overlap so there is never a moment where the opponent has freedom to recover posture or open the guard. The attacker must think of this as a positional withdrawal that preserves offensive capability rather than a retreat, immediately establishing closed guard attack sequences upon completion. Success depends on timing the transition during moments of relative stability, establishing strong replacement grips before releasing rubber guard control, and executing the leg slide with deliberate smoothness rather than rushed urgency.",
     "key_principles": [
       "Establish replacement grips before releasing rubber guard leg control to ensure continuous posture disruption throughout the transition",

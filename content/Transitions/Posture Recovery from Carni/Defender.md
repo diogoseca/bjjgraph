@@ -121,7 +121,7 @@ description: "Posture Recovery from Carni (defender): Use the guard and shoulder
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

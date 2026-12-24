@@ -155,7 +155,7 @@ description: "Execute the Ringworm to Spider Guard transition. Step-by-step guid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

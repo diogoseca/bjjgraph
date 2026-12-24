@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Rubber Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the omoplata from Rubber Guard positions. Step-by-step finishing sequence from Mission Control through New York with counter responses and drilling progressions."
+description: "The Omoplata from Rubber Guard builds from broken posture, step by step. Push your leg past the shoulder, rotate your hips and grab the waist to stop a roll."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the omoplata from Rubber Guard positions. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Rubber Guard Attacker",
-  "description": "Learn to attack the omoplata from Rubber Guard positions. Step-by-step finishing sequence from Mission Control through New York with counter responses and drilling progressions.",
+  "description": "The Omoplata from Rubber Guard builds from broken posture, step by step. Push your leg past the shoulder, rotate your hips and grab the waist to stop a roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the omoplata from Rubber Guard positions. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Rubber Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Rubber-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Rubber-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Rubber-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Rubber-Guard/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Kuzure Kesa Gatame to Mount | BJJ Technique | BJJ Graph"
-description: "Master the Modified Kesa Gatame to Mount transition in BJJ. Learn weight transfer, leg clearance timing, and pressure maintenance to secure full mount control."
+description: "Kuzure Kesa Gatame to Mount swings your far leg over their torso. Before that, drive your chest weight in and block their far knee with your near hip or thigh."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Modified Kesa Gatame to Mount transition in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kuzure Kesa Gatame to Mount",
-  "description": "Master the Modified Kesa Gatame to Mount transition in BJJ. Learn weight transfer, leg clearance timing, and pressure maintenance to secure full mount control.",
+  "description": "Kuzure Kesa Gatame to Mount swings your far leg over their torso. Before that, drive your chest weight in and block their far knee with your near hip or thigh.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Modified Kesa Gatame to Mount transition in BJJ. Learn 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kuzure Kesa Gatame to Mount", "item": "https://bjjgraph.org/Transitions/Kuzure-Kesa-Gatame-to-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Modified Kesa Gatame to Mount transition in BJJ. Learn 
   "@type": "DefinedTerm",
   "name": "Kuzure Kesa Gatame to Mount",
   "description": "Kuzure Kesa Gatame to Mount is a top-position advancement that swings the free leg over a pinned opponent to convert Kuzure Kesa Gatame into full Mount, trading lateral chest pressure for the highest-scoring control position while keeping crossface and near-arm control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

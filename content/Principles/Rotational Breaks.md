@@ -79,7 +79,7 @@ description: "Recognize the isolation and rotation behind shoulder and leg attac
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Rotational Breaks", "item": "https://bjjgraph.org/Principles/Rotational-Breaks"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Recognize the isolation and rotation behind shoulder and leg attac
   "@type": "DefinedTerm",
   "name": "Rotational Breaks",
   "description": "Rotational breaks are joint attacks that use a controlled limb as a lever to rotate a joint beyond its available range.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

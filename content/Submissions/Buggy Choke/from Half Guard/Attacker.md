@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke from Half Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Buggy Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Buggy Choke from Half Guard suits moments when they try to flatten you. Hold your own leg to lock it, set your head on the other side and crunch."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Buggy Choke in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke from Half Guard Attacker",
-  "description": "How to execute Buggy Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Buggy Choke from Half Guard suits moments when they try to flatten you. Hold your own leg to lock it, set your head on the other side and crunch.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Buggy Choke in BJJ. Attacking perspective with setu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Buggy Choke from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard/Attacker"
     }
   ]
 }
@@ -297,7 +297,7 @@ The Buggy Choke is a devastating compression choke originating from half guard b
 
 <p class="section-subtitle">How might your opponent defend against Buggy Choke from Half Guard?</p>
 
-- **Posture up and create space by driving forward** (Effectiveness: High) - Your Response: Maintain your angle by turning harder into them and using your legs to break their posture down. If they successfully create space, transition to sweep attempts or deep half guard recovery. → Leads to [[Positions/Half Guard]]
+- **Posture up and create space by driving the hips back** (Effectiveness: High) - Your Response: Maintain your angle by turning harder into them and using your legs to break their posture down. If they successfully create space, transition to sweep attempts or deep half guard recovery. → Leads to [[Positions/Half Guard]]
 - **Free the trapped arm by swimming or pulling it back** (Effectiveness: High) - Your Response: Immediately tighten your grip on their wrist and use your head position to block their arm extraction. If the arm escapes, switch to alternative half guard attacks like the electric chair or old school sweep. → Leads to [[Positions/Half Guard]]
 - **Turn into the choke to relieve pressure** (Effectiveness: Medium) - Your Response: Use their turning motion to transition to back control or maintain the choke while adjusting your angle. Your leg position should prevent them from completing the turn. → Leads to [[Positions/Half Guard]]
 - **Tuck chin and protect neck with free hand** (Effectiveness: Medium) - Your Response: Maintain pressure and wait for their arm to fatigue from the defensive position. Often you can still get carotid compression despite the chin tuck if your angle is correct. Be patient and maintain position control. → Leads to [[game-over]]

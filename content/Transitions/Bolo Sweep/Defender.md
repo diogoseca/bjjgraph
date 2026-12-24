@@ -4,7 +4,7 @@
 
 ---
 title: "Bolo Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and counter the Bolo Sweep in BJJ. Recognition cues, base management, counter-rotation, and passing opportunities against inversion attacks."
+description: "Stop the Bolo Sweep by keeping your weight back and stripping the collar or sleeve. Backstep out of the hook, or smash forward and pin their hips down."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and counter the Bolo Sweep in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bolo Sweep Defender",
-  "description": "How to defend and counter the Bolo Sweep in BJJ. Recognition cues, base management, counter-rotation, and passing opportunities against inversion attacks.",
+  "description": "Stop the Bolo Sweep by keeping your weight back and stripping the collar or sleeve. Backstep out of the hook, or smash forward and pin their hips down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend and counter the Bolo Sweep in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

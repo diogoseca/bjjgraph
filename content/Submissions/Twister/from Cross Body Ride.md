@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Cross Body Ride | BJJ Submission | BJJ Graph"
-description: "Master the Twister spinal lock from Cross Body Ride. Complete guide with finishing mechanics, safety protocols, and defensive strategies for advanced grapplers."
+description: "The Twister from Cross Body Ride first swaps the ride for a hold on their far leg. You pin the far wrist, snake your near arm under the chin and rotate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister spinal lock from Cross Body Ride. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Cross Body Ride",
-  "description": "Master the Twister spinal lock from Cross Body Ride. Complete guide with finishing mechanics, safety protocols, and defensive strategies for advanced grapplers.",
+  "description": "The Twister from Cross Body Ride first swaps the ride for a hold on their far leg. You pin the far wrist, snake your near arm under the chin and rotate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Twister spinal lock from Cross Body Ride. Complete guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Twister from Cross Body Ride", "item": "https://bjjgraph.org/Submissions/Twister-from-Cross-Body-Ride" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Twister from Cross Body Ride", "item": "https://bjjgraph.org/Submissions/Twister/from-Cross-Body-Ride" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Twister spinal lock from Cross Body Ride. Complete guid
   "@type": "DefinedTerm",
   "name": "Twister from Cross Body Ride",
   "description": "The Twister from Cross Body Ride is a spinal lock that converts dominant turtle-top control into a leg-entangled chin-strap finish, torquing the cervical and thoracic spine through opposing upper- and lower-body rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

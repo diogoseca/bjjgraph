@@ -78,7 +78,7 @@ description: "{{ defender.description }}"
   "mainEntityOfPage": {
     "@type": "CollectionPage",
     "name": {{ family | jsonstr }},
-    "url": {{ ("https://bjjgraph.org/Families/" ~ (family | slugify)) | jsonstr }}
+    "url": {{ ("Submissions/" ~ family) | page_url | jsonstr }}
   }
   {%- endif %}
 }
@@ -100,19 +100,19 @@ description: "{{ defender.description }}"
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": {{ name | jsonstr }},
-      "item": {{ ("https://bjjgraph.org/Submissions/" ~ (name.replace(' ', '-'))) | jsonstr }}
+      "item": {{ content_path | page_url | jsonstr }}
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": {{ ("https://bjjgraph.org/Submissions/" ~ (name.replace(' ', '-')) ~ "/Defender") | jsonstr }}
+      "item": {{ (content_path ~ "/Defender") | page_url | jsonstr }}
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Triangle Control | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from triangle control in BJJ. Step-by-step guide to escaping triangle choke and recovering to closed guard with systematic arm extraction."
+description: "Guard Recovery from Triangle Control pushes your trapped arm past their middle, so you can drive into them, slip your head out and reset on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from triangle control in BJJ. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Triangle Control",
-  "description": "Master guard recovery from triangle control in BJJ. Step-by-step guide to escaping triangle choke and recovering to closed guard with systematic arm extraction.",
+  "description": "Guard Recovery from Triangle Control pushes your trapped arm past their middle, so you can drive into them, slip your head out and reset on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master guard recovery from triangle control in BJJ. Step-by-step g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Triangle Control", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Triangle-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master guard recovery from triangle control in BJJ. Step-by-step g
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Triangle Control",
   "description": "Guard Recovery from Triangle Control is the trapped top player's escape from an opponent's triangle, extracting the trapped arm across the centerline and clearing the head to reset in closed guard top rather than tapping.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

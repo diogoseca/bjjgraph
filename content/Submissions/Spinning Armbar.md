@@ -4,7 +4,7 @@
 
 ---
 title: "Spinning Armbar | BJJ Submission Family | BJJ Graph"
-description: "Master the Spinning Armbar in BJJ. Dynamic rotational submission targeting the elbow from guard, mount, and scrambles. Complete guide with attack and defense."
+description: "The Spinning Armbar is a family of armbars where you turn your whole body around their trapped arm. The spin makes a new angle on the elbow when others fail."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spinning Armbar in BJJ. Dynamic rotational submission t
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Spinning Armbar",
-  "description": "Master the Spinning Armbar in BJJ. Dynamic rotational submission targeting the elbow from guard, mount, and scrambles. Complete guide with attack and defense.",
+  "description": "The Spinning Armbar is a family of armbars where you turn your whole body around their trapped arm. The spin makes a new angle on the elbow when others fail.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Spinning Armbar in BJJ. Dynamic rotational submission t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Spinning Armbar", "item": "https://bjjgraph.org/Submissions/Spinning-Armbar" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Spinning Armbar in BJJ. Dynamic rotational submission t
   "@type": "DefinedTerm",
   "name": "Spinning Armbar",
   "description": "Spinning Armbar is a family of dynamic armbar submissions in which the attacker spins their body around the opponent's trapped arm to hyperextend the elbow, creating finishing angles from positions such as closed guard, mount, turtle, and a defended triangle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

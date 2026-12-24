@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Bottom Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Back Take from Bottom in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Turning out of a Hindulotine invites the Back Take from Bottom. Keep your elbows tight, square back up, or fight their overhook with both of your hands."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Back Take from Bottom in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Bottom Defender",
-  "description": "How to defend against Back Take from Bottom in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Turning out of a Hindulotine invites the Back Take from Bottom. Keep your elbows tight, square back up, or fight their overhook with both of your hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Back Take from Bottom in BJJ. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

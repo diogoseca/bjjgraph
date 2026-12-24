@@ -4,7 +4,7 @@
 
 ---
 title: "Shin-to-Shin to Single Leg X | BJJ Technique | BJJ Graph"
-description: "Master the Shin-to-Shin to Single Leg X-Guard transition in BJJ. Learn entry mechanics, hip threading, hook placement, and pathways to sweeps and leg attacks."
+description: "Shin-to-Shin to Single Leg X loads their weight over the trapped leg, slides your hips under, threads your inside leg and plants a hook on the far hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Shin-to-Shin to Single Leg X-Guard transition in BJJ. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin-to-Shin to Single Leg X",
-  "description": "Master the Shin-to-Shin to Single Leg X-Guard transition in BJJ. Learn entry mechanics, hip threading, hook placement, and pathways to sweeps and leg attacks.",
+  "description": "Shin-to-Shin to Single Leg X loads their weight over the trapped leg, slides your hips under, threads your inside leg and plants a hook on the far hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Shin-to-Shin to Single Leg X-Guard transition in BJJ. L
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shin-to-Shin to Single Leg X", "item": "https://bjjgraph.org/Transitions/Shin-to-Shin-to-Single-Leg-X" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Shin-to-Shin to Single Leg X-Guard transition in BJJ. L
   "@type": "DefinedTerm",
   "name": "Shin-to-Shin to Single Leg X",
   "description": "Shin-to-Shin to Single Leg X is a guard transition where the bottom player threads their inside leg around the opponent's trapped ankle and plants a hip hook, converting shin pressure into the Single Leg X sweeping and leg-lock platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

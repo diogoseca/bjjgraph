@@ -149,7 +149,7 @@ description: "Attack the Buggy Choke from bottom half guard: trap the arm and he
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

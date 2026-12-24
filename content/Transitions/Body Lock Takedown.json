@@ -1,6 +1,6 @@
 {
   "name": "Body Lock Takedown",
-  "description": "Master the Body Lock Takedown in BJJ. Step-by-step guide to execution, common counters, and defensive strategies for this essential standing technique.",
+  "description": "The Body Lock Takedown starts with your arms locked around their torso. Step outside their near foot, block that leg and drive through into Side Control.",
   "tags": [
     "takedown",
     "body-lock",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Body Lock Takedown Attacker",
-    "description": "Master the Body Lock Takedown from the attacker's perspective. Detailed execution mechanics, angle selection, grip management, and landing transitions for converting body lock control into side control.",
+    "description": "In the Body Lock Takedown, check your lock and read their weight. Step to the angle, dig your head into the far shoulder, then trip the near leg and drive.",
     "overview": "The Body Lock Takedown from the attacker's perspective is a systematic process of converting standing body lock control into a dominant ground position. The technique begins with an already-established body lock where chest-to-back connection and locked grip are maintained. The attacker's objective is to break the opponent's base through strategic foot placement, directional hip pressure, and controlled driving force that collapses the defender's stance and brings them to the mat. Success depends on reading the defender's weight distribution to choose the optimal angle of attack, maintaining the locked grip throughout the entire descent, and immediately transitioning to side control upon landing before the defender can establish guard. The attacker must commit decisively once the takedown is initiated while remaining responsive to defensive reactions that may require mid-execution adjustments to angle or force direction.",
     "key_principles": [
       "Maintain continuous chest-to-back connection throughout the entire takedown sequence to transfer all driving force directly into the opponent's center of gravity",
@@ -370,7 +370,7 @@
   },
   "defender": {
     "name": "Body Lock Takedown Defender",
-    "description": "Comprehensive defensive guide against the Body Lock Takedown. Recognition cues, sprawl techniques, reversal options, and controlled guard pull strategies for preventing the takedown or minimizing positional loss.",
+    "description": "When someone has you in a Body Lock Takedown, sprawl early and widen your stance. You can also switch your hips to reverse it or pull them into your guard.",
     "overview": "Defending the Body Lock Takedown requires recognizing the attacker's setup cues early and responding with immediate base adjustments before the driving force is fully committed. The defender must understand that once the attacker has established a locked body lock grip and begins driving forward with hip pressure, the window for prevention narrows rapidly. Effective defense begins with preventing the grip lock entirely through hand fighting, progresses to sprawl-based takedown defense when the grip is established, and includes controlled guard pull as a last resort when the takedown is imminent. The defender's primary objectives are maintaining upright posture, widening their base to resist the drive, and either breaking the attacker's grip connection or neutralizing their forward force through base adjustments and weight distribution. Advanced defenders develop the ability to counter-attack during the takedown attempt, using the attacker's forward commitment against them for reversals that yield top position.",
     "key_principles": [
       "React immediately to the first recognition cue rather than waiting for the full takedown to develop, as defensive effectiveness degrades exponentially with each passing second",

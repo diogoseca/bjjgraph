@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Russian Cowboy Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Russian Cowboy single-hook back ride from turtle bottom in BJJ. Recognition cues, hook-extraction defenses, and recovery to half guard."
+description: "Defending Turtle to Russian Cowboy means saving your near leg. Keep that knee tucked to your elbow, fight the seatbelt and move before the hook goes deep."
 ---
 
 
@@ -82,7 +82,7 @@ description: "How to defend the Russian Cowboy single-hook back ride from turtle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Russian Cowboy Defender",
-  "description": "How to defend the Russian Cowboy single-hook back ride from turtle bottom in BJJ. Recognition cues, hook-extraction defenses, and recovery to half guard.",
+  "description": "Defending Turtle to Russian Cowboy means saving your near leg. Keep that knee tucked to your elbow, fight the seatbelt and move before the hook goes deep.",
   "alternateName": ["Turtle Back Ride to Russian Cowboy", "Single Hook Back Ride from Turtle"],
   "isPartOf": {
     "@type": "WebSite",
@@ -108,7 +108,7 @@ description: "How to defend the Russian Cowboy single-hook back ride from turtle
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,6 +1,6 @@
 {
   "name": "Ouchi Gari",
-  "description": "Master Ouchi Gari inner reap takedown in BJJ. Step-by-step execution from standing clinch to side control with combinations, counters, and defense strategies.",
+  "description": "Ouchi Gari, the major inner reap, sweeps their leg out from the inside as you drive them back to the rear corner. It usually lands you in Side Control.",
   "summary": "Ouchi Gari (major inner reap) is a standing takedown in which you sweep the opponent's inside leg out from under them while breaking their posture to the rear corner, typically landing in side control top.",
   "tags": [
     "bjj",
@@ -100,7 +100,7 @@
   ],
   "attacker": {
     "name": "Ouchi Gari Attacker",
-    "description": "How to execute Ouchi Gari in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Ouchi Gari starts with collar and sleeve grips that pull them off balance. You step in close, reap between their legs and follow them down to the mat.",
     "overview": "Ouchi Gari (major inner reaping throw) is a fundamental judo technique that has become an essential tool in Brazilian Jiu-Jitsu's standing game. The technique involves reaping the opponent's lead leg from the inside while simultaneously breaking their posture and balance to the rear corner. Unlike pure throwing arts where the goal is a clean ippon, BJJ practitioners use Ouchi Gari both as a takedown to achieve dominant top position and as a setup for other attacks when the opponent defends. The technique's effectiveness lies in its ability to capitalize on natural standing posture—most grapplers stand with weight distributed between both legs, making them vulnerable to this inside leg attack. When executed properly, Ouchi Gari creates a powerful combination of off-balancing, sweeping action, and forward pressure that makes it extremely difficult for the opponent to maintain their base. The technique integrates seamlessly with BJJ's ground game, as a successful Ouchi Gari typically lands the practitioner in side control or a transitional position from which mount or back control can be achieved. Its versatility makes it valuable across all rulesets, from IBJJF competition to no-gi grappling and MMA applications.",
     "key_principles": [
       "Control opponent's posture through collar and sleeve grips before initiating throw",
@@ -417,7 +417,7 @@
   },
   "defender": {
     "name": "Ouchi Gari Defender",
-    "description": "How to defend against Ouchi Gari in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Stopping Ouchi Gari takes upright posture and light feet. When their leg comes inside, step the attacked leg back, sprawl or circle away from the reap.",
     "overview": "Defending Ouchi Gari requires recognizing the attack early and responding with the appropriate counter-movement before the throw reaches full commitment. The defender's primary challenge is that Ouchi Gari combines a leg attack with upper body manipulation, meaning a purely upper-body or purely lower-body defensive response will be insufficient. Effective defense begins well before the throw itself—it starts with grip denial and posture maintenance that prevent the attacker from establishing the control needed to initiate the technique. Once the attack is in progress, the defender must choose between stepping the attacked leg clear, sprawling to deny the reaping action, or using circular movement to create an angle that nullifies the throw. At the highest levels, skilled defenders convert Ouchi Gari defense into counter-attack opportunities, using the attacker's forward commitment against them through counter-throws or guard pulls that exploit their momentary single-leg base. Understanding the biomechanics of why Ouchi Gari works—the combination of rear-corner kuzushi with inside leg removal—allows the defender to address the root causes rather than merely reacting to symptoms.",
     "key_principles": [
       "Maintain strong upright posture with knees slightly bent and weight on the balls of your feet to resist the backward off-balancing that precedes the reap",

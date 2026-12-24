@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap | BJJ Position Guide | BJJ Graph"
-description: "Master Gift Wrap position in BJJ - a dominant back control variation where one arm is trapped. Complete guide covering control mechanics, submission attacks, and defensive escapes."
+description: "Gift Wrap is a form of back control where one arm goes under the defender's armpit and pins their arm high across the chest, halving their defense."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap position in BJJ - a dominant back control variati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap",
-  "description": "Master Gift Wrap position in BJJ - a dominant back control variation where one arm is trapped. Complete guide covering control mechanics, submission attacks, and defensive escapes.",
+  "description": "Gift Wrap is a form of back control where one arm goes under the defender\u0027s armpit and pins their arm high across the chest, halving their defense.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Gift Wrap position in BJJ - a dominant back control variati
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap", "item": "https://bjjgraph.org/Positions/Gift-Wrap" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master Gift Wrap position in BJJ - a dominant back control variati
   "@type": "DefinedTerm",
   "name": "Gift Wrap",
   "description": "Gift Wrap is a dominant back-control variation in BJJ where the attacker threads one arm under the defender's armpit and pins it high across their chest, stripping away half of their defensive capability.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

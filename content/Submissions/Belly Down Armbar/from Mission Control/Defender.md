@@ -123,19 +123,19 @@ description: "Defend the belly down armbar finish from Mission Control. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Mission Control",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mission-Control"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mission-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mission-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mission-Control/Defender"
     }
   ]
 }

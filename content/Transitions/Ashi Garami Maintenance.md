@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Ashi Garami maintenance in BJJ. Complete guide to systematic leg entanglement retention, connection point management, and escape prevention drills."
+description: "Ashi Garami Maintenance keeps you on their leg from the bottom. Stay close with your hips, hold ankle grips, follow their turns and hook again when cleared."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ashi Garami maintenance in BJJ. Complete guide to systemati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami Maintenance",
-  "description": "Master Ashi Garami maintenance in BJJ. Complete guide to systematic leg entanglement retention, connection point management, and escape prevention drills.",
+  "description": "Ashi Garami Maintenance keeps you on their leg from the bottom. Stay close with your hips, hold ankle grips, follow their turns and hook again when cleared.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Ashi Garami maintenance in BJJ. Complete guide to systemati
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ashi Garami Maintenance", "item": "https://bjjgraph.org/Transitions/Ashi-Garami-Maintenance" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Ashi Garami maintenance in BJJ. Complete guide to systemati
   "@type": "DefinedTerm",
   "name": "Ashi Garami Maintenance",
   "description": "Ashi Garami Maintenance is the skill of retaining bottom leg-entanglement control by managing connection points, following the opponent's hips, and re-hooking cleared grips to deny extraction before advancing the leg-lock hierarchy.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

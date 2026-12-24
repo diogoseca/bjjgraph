@@ -4,7 +4,7 @@
 
 ---
 title: "Knee on Belly | BJJ Position Guide | BJJ Graph"
-description: "Master Knee on Belly in BJJ. Strategic control position balancing mobility with pressure. Complete guide covering both top control and bottom escapes."
+description: "Knee on Belly is a top control with one knee across the torso and the other leg posted wide. It trades stability for quick transitions and heavy pressure."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Knee on Belly in BJJ. Strategic control position balancing 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee on Belly",
-  "description": "Master Knee on Belly in BJJ. Strategic control position balancing mobility with pressure. Complete guide covering both top control and bottom escapes.",
+  "description": "Knee on Belly is a top control with one knee across the torso and the other leg posted wide. It trades stability for quick transitions and heavy pressure.",
   "alternateName": ["Knee Mount", "Knee on Stomach", "Knee on Chest", "KOB", "Uki Gatame", "Joelho na Barriga"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Knee on Belly in BJJ. Strategic control position balancing 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Knee on Belly", "item": "https://bjjgraph.org/Positions/Knee-on-Belly" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master Knee on Belly in BJJ. Strategic control position balancing 
   "@type": "DefinedTerm",
   "name": "Knee on Belly",
   "description": "Knee on Belly is a mobile top control position where one practitioner drives a knee across the opponent's torso while posting the other leg wide, trading static stability for rapid transitions, point-scoring pressure, and submission threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -211,7 +211,7 @@ Within the BJJ positional hierarchy, Knee on Belly occupies a distinctive role b
 
 - ❌ **Lying completely flat without turning to side or creating frames**
   - Consequence: Maximum surface area exposed to pressure makes breathing extremely difficult and prevents any hip movement necessary for escape
-  - ✅ Correction: Immediately turn slightly to side facing away from knee pressure while establishing forearm frames to reduce pressure and enable hip escape mechanics
+  - ✅ Correction: Immediately turn slightly to your side, facing the opponent, while establishing forearm frames to reduce pressure and enable hip escape mechanics
 
 - ❌ **Reaching up to grab opponent's gi or arms during escape attempts**
   - Consequence: Exposes arms to submission attacks and prevents proper framing structure needed for effective hip escapes

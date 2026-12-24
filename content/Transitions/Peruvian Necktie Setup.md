@@ -4,7 +4,7 @@
 
 ---
 title: "Peruvian Necktie Setup | BJJ Technique | BJJ Graph"
-description: "Learn Peruvian Necktie Setup in BJJ. Step-by-step execution from Front Headlock with leg threading mechanics, overhook control, and finishing sequences."
+description: "The Peruvian Necktie Setup starts in Front Headlock. You overhook their near arm, drop to your hip and thread a leg underneath to choke against their shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Peruvian Necktie Setup in BJJ. Step-by-step execution from F
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peruvian Necktie Setup",
-  "description": "Learn Peruvian Necktie Setup in BJJ. Step-by-step execution from Front Headlock with leg threading mechanics, overhook control, and finishing sequences.",
+  "description": "The Peruvian Necktie Setup starts in Front Headlock. You overhook their near arm, drop to your hip and thread a leg underneath to choke against their shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Peruvian Necktie Setup in BJJ. Step-by-step execution from F
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Peruvian Necktie Setup", "item": "https://bjjgraph.org/Transitions/Peruvian-Necktie-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Peruvian Necktie Setup in BJJ. Step-by-step execution from F
   "@type": "DefinedTerm",
   "name": "Peruvian Necktie Setup",
   "description": "The Peruvian Necktie Setup is a front headlock attack where you secure an overhook, invert beneath a turtled opponent, and thread your leg through to lock a blood choke that uses the opponent's own shoulder as the fulcrum.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

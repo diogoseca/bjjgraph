@@ -1,7 +1,7 @@
 {
   "name": "Armbar from Mount",
   "summary": "The Armbar from Mount is an elbow-hyperextension joint lock attacked from the dominant mount, isolating one of the opponent's arms and swinging a leg over their head to extend the trapped elbow against your hips until they tap.",
-  "description": "Master Armbar from Mount in BJJ. Complete safety protocols, setup, execution steps. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "The Armbar from Mount holds the pin while you isolate an arm. Take the wrist with both hands, shift your angle and swing a leg over the head.",
   "tags": [
     "bjj",
     "submission",
@@ -158,7 +158,7 @@
   ],
   "attacker": {
     "name": "Armbar from Mount Attacker",
-    "description": "How to execute Armbar from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "On the Armbar from Mount, go after the arm they push you with. Their thumb should point up, and your knees pinch once your leg is over the head.",
     "overview": "The Armbar from Mount represents one of the most fundamental and high-percentage finishing techniques in Brazilian Jiu-Jitsu, targeting the elbow joint through hyperextension. From the dominant mount position, this submission leverages superior positional control to isolate an opponent's arm and create mechanical advantage through hip extension. The mount-to-armbar transition is particularly effective because it capitalizes on the defensive frames opponents naturally create when attempting to escape mount, turning their defensive structure into offensive opportunities. This technique exemplifies the core BJJ principle of using an opponent's energy against them - as they push to create space, you redirect that energy to capture and extend their arm. The armbar from mount serves as a gateway submission that opens pathways to multiple other attacks including triangles, Americanas, and back takes, making it essential for developing a complete offensive game from top position.",
     "key_principles": [
       "Maintain mount control throughout the transition to prevent escape during arm isolation",
@@ -518,7 +518,7 @@
   },
   "defender": {
     "name": "Armbar from Mount Defender",
-    "description": "How to defend against Armbar from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "To survive the Armbar from Mount, keep your elbows tight and clasp your hands early. If the leg swings, turn toward the caught arm and roll to your knees.",
     "overview": "Defending the armbar from mount requires understanding the submission's mechanical chain and intervening at the earliest possible stage. The armbar becomes progressively harder to escape as the attacker advances through each control checkpoint - from initial arm isolation in mount, through the leg swing transition, to the final extension position. Your defensive strategy must prioritize early recognition and prevention over late-stage escapes, because once both legs are clamped around your head with hips tight to your shoulder, the submission is nearly inevitable.\n\nThe defender's primary advantage lies in the transitional windows that the attacker must navigate. Every armbar attempt from mount requires the attacker to shift their weight, release some positional control, and reposition their legs. These transitional moments create brief but exploitable openings. The most effective defenses target these windows rather than attempting to resist the fully locked submission. Understanding which stage of the armbar you are in determines which escape is available and which has already been foreclosed.\n\nDefensive hierarchy follows a strict sequence: prevent arm isolation first, disrupt the leg swing second, stack or turn if caught in transition third, and protect the arm from extension as a last resort. Each successive layer of defense is lower-percentage than the previous one, reinforcing the critical importance of early recognition and proactive defense rather than reactive escaping.",
     "key_principles": [
       "Keep elbows tight to your body at all times in mount - isolated arms become armbar targets immediately",
@@ -644,13 +644,13 @@
       },
       {
         "question": "Mount Armbar: when should you tap instead of continuing to defend?",
-        "answer": "You should tap immediately when you feel your arm reaching full extension with the attacker's hips tight to your shoulder and knees clamped around your head. Additional indicators requiring immediate tap include: any popping or cracking sensation in the elbow, sharp pain in the joint, inability to bend the arm despite effort, and the feeling of the joint being mechanically locked with no remaining defensive space. Attempting to resist a fully locked armbar risks ligament tears (UCL/MCL) requiring 3-6 months recovery, elbow dislocation requiring 6-12 weeks, or in extreme cases surgical repair. No training round is worth a permanent elbow injury.",
+        "answer": "You should tap immediately when your arm is pulled straight and you cannot bend it again at once, with the attacker's hips tight to your shoulder and knees clamped around your head. Do not wait for pain: a popping or cracking sensation or sharp pain in the elbow means you are already late. Attempting to resist a fully locked armbar risks ligament tears (UCL/MCL) requiring 3-6 months recovery, elbow dislocation requiring 6-12 weeks, or in extreme cases surgical repair. No training round is worth a permanent elbow injury.",
         "safety_critical": true,
-        "answer_line": "Full extension, no space left",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
-            "As soon as they isolate the arm",
-            "When you can no longer bridge"
+            "When the elbow starts to hurt",
+            "After one more hip escape"
           ],
           "trap": [
             "Rip the arm out once locked"

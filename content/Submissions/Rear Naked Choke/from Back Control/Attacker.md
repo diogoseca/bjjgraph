@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Back Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the rear naked choke from back control. Step-by-step hand fighting, grip transitions, choking mechanics, and competition finishing tactics."
+description: "The Rear Naked Choke from Back Control needs both hooks and the harness set first. Clear their hands, lock the figure four and press your hand behind the head."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Back Control Attacker",
-  "description": "Learn to finish the rear naked choke from back control. Step-by-step hand fighting, grip transitions, choking mechanics, and competition finishing tactics.",
+  "description": "The Rear Naked Choke from Back Control needs both hooks and the harness set first. Clear their hands, lock the figure four and press your hand behind the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Back Control",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Back-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Back-Control/Attacker"
     }
   ]
 }

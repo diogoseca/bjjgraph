@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from De La Riva Guard | BJJ Submission | BJJ Graph"
-description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and angles to isolate the shoulder, with sweep-to-finish details for serious grapplers."
+description: "The Omoplata from De La Riva Guard takes the hooking leg over their shoulder when they post or reach. Turn your hips square, grab the far hip and sit up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from De La Riva Guard",
-  "description": "Master the omoplata from De La Riva Guard. Leverage DLR hooks and angles to isolate the shoulder, with sweep-to-finish details for serious grapplers.",
+  "description": "The Omoplata from De La Riva Guard takes the hooking leg over their shoulder when they post or reach. Turn your hips square, grab the far hip and sit up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from De La Riva Guard", "item": "https://bjjgraph.org/Submissions/Omoplata-from-De-La-Riva-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from De La Riva Guard", "item": "https://bjjgraph.org/Submissions/Omoplata/from-De-La-Riva-Guard" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
   "@type": "DefinedTerm",
   "name": "Omoplata from De La Riva Guard",
   "description": "The omoplata from De La Riva Guard is a shoulder lock attacked from the DLR open guard, swinging the hooking leg over the opponent's extended arm to trap and externally rotate their shoulder for the finish or a follow-up sweep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -121,7 +121,7 @@ description: "Defend and counter the Step Over pass from X-Guard. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

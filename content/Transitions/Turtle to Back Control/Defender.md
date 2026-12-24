@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Turtle to Back Control in BJJ. Recognition cues, defensive options, and escape strategies from turtle bottom."
+description: "Facing Turtle to Back Control, keep your elbows on your knees and never sit still. Sit back to guard early, granby roll away or strip the seatbelt."
 ---
 
 
@@ -110,7 +110,7 @@ description: "How to defend against Turtle to Back Control in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Back Control Defender",
-  "description": "How to defend against Turtle to Back Control in BJJ. Recognition cues, defensive options, and escape strategies from turtle bottom.",
+  "description": "Facing Turtle to Back Control, keep your elbows on your knees and never sit still. Sit back to guard early, granby roll away or strip the seatbelt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -135,7 +135,7 @@ description: "How to defend against Turtle to Back Control in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control | BJJ Position Guide | BJJ Graph"
-description: "Master back control in BJJ. Complete guide to hooks, harness grip, body triangle, submissions, and escapes from this dominant 4-point scoring position."
+description: "Back Control puts your chest on the opponent's back, with leg hooks or a body triangle and a harness grip. It opens submissions with little risk to you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master back control in BJJ. Complete guide to hooks, harness grip,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control",
-  "description": "Master back control in BJJ. Complete guide to hooks, harness grip, body triangle, submissions, and escapes from this dominant 4-point scoring position.",
+  "description": "Back Control puts your chest on the opponent\u0027s back, with leg hooks or a body triangle and a harness grip. It opens submissions with little risk to you.",
   "alternateName": ["Back Mount", "Rear Mount"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master back control in BJJ. Complete guide to hooks, harness grip,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Back Control", "item": "https://bjjgraph.org/Positions/Back-Control" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master back control in BJJ. Complete guide to hooks, harness grip,
   "@type": "DefinedTerm",
   "name": "Back Control",
   "description": "Back Control is the dominant rear position in BJJ where you attack an opponent from behind using leg hooks or a body triangle plus a harness grip, delivering the sport's highest submission rate at minimal defensive risk.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

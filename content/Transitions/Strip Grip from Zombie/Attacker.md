@@ -149,7 +149,7 @@ description: "Strip Grip from Zombie (attacker): Keep a useful forearm between t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

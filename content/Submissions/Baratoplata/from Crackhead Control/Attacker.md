@@ -149,19 +149,19 @@ description: "A Baratoplata attempt from Crackhead Control requires a separate D
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Baratoplata from Crackhead Control",
-      "item": "https://bjjgraph.org/Submissions/Baratoplata-from-Crackhead-Control"
+      "item": "https://bjjgraph.org/Submissions/Baratoplata/from-Crackhead-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Baratoplata-from-Crackhead-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Baratoplata/from-Crackhead-Control/Attacker"
     }
   ]
 }

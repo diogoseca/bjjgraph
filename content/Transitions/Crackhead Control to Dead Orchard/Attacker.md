@@ -149,7 +149,7 @@ description: "From Crackhead Control, the bottom player uses the double-bagger s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

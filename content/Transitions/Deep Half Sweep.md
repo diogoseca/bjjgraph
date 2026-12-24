@@ -4,7 +4,7 @@
 
 ---
 title: "Deep Half Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Deep Half Sweep in BJJ. Step-by-step guide to hip-lift sweep mechanics from deep half guard with setup, counters, and defensive strategies."
+description: "The Deep Half Sweep hugs their far leg, walks your feet toward their head and drives your hips up, tipping them over so you arrive in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Deep Half Sweep in BJJ. Step-by-step guide to hip-lift 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Deep Half Sweep",
-  "description": "Master the Deep Half Sweep in BJJ. Step-by-step guide to hip-lift sweep mechanics from deep half guard with setup, counters, and defensive strategies.",
+  "description": "The Deep Half Sweep hugs their far leg, walks your feet toward their head and drives your hips up, tipping them over so you arrive in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Deep Half Sweep in BJJ. Step-by-step guide to hip-lift 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Deep Half Sweep", "item": "https://bjjgraph.org/Transitions/Deep-Half-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Deep Half Sweep in BJJ. Step-by-step guide to hip-lift 
   "@type": "DefinedTerm",
   "name": "Deep Half Sweep",
   "description": "The Deep Half Sweep is a bottom-position reversal from deep half guard where the attacker wedges a shoulder under the opponent's far hip and drives hip elevation through a deep underhook to topple them into side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,6 +1,6 @@
 ---
 title: "Hold when you can, move when you need to | BJJ Learning | BJJ Graph"
-description: "Learn when to settle a pin and when to change position as frames appear. Practice staying connected through transitions without turning every escape into a scramble."
+description: "Static vs Dynamic Control is about holding top position. You practice settling a useful pin, adjusting it, and moving when an escape makes it hard to keep."
 tags: ["bjj", "strategy", "control", "pinning", "transitions", "pressure", "top-game", "movement"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "control", "pinning", "transitions", "pressure", "top-
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Hold when you can, move when you need to",
-  "description": "Learn when to settle a pin and when to change position as frames appear. Practice staying connected through transitions without turning every escape into a scramble.",
+  "description": "Static vs Dynamic Control is about holding top position. You practice settling a useful pin, adjusting it, and moving when an escape makes it hard to keep.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Static-vs-Dynamic-Control",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}
@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "control", "pinning", "transitions", "pressure", "top-
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Hold when you can, move when you need to", "item": "https://bjjgraph.org/Learning/Static-vs-Dynamic-Control"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "strategy", "control", "pinning", "transitions", "pressure", "top-
   "@type": "DefinedTerm",
   "name": "Hold when you can, move when you need to",
   "description": "Top control combines settling a useful pin with changing grips or position when the opponent’s escape makes that pin difficult to keep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

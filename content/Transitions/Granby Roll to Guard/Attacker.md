@@ -149,7 +149,7 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

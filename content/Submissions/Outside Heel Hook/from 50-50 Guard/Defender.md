@@ -129,19 +129,19 @@ description: "Defend the outside heel hook from 50-50 guard. Recognition cues, h
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from 50-50 Guard",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-50-50-Guard"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-50-50-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-50-50-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-50-50-Guard/Defender"
     }
   ]
 }

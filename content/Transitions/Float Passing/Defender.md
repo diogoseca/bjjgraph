@@ -4,7 +4,7 @@
 
 ---
 title: "Float Passing Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Float Passing in BJJ. Recognition cues, defensive options, and escape strategies for guard retention against movement-based passing."
+description: "Guard players stop Float Passing by staying connected: take a collar or sleeve, keep both feet working and turn your hips to follow their circles."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Float Passing in BJJ. Recognition cues, defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Float Passing Defender",
-  "description": "How to defend against Float Passing in BJJ. Recognition cues, defensive options, and escape strategies for guard retention against movement-based passing.",
+  "description": "Guard players stop Float Passing by staying connected: take a collar or sleeve, keep both feet working and turn your hips to follow their circles.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Float Passing in BJJ. Recognition cues, defe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

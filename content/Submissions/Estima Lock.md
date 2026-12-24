@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock | BJJ Submission Family | BJJ Graph"
-description: "Master Estima Lock foot submission with safety protocols, setup from 50-50 guard, execution steps, defense patterns. Success rates: Beginner 30%, Intermediate 45%, Advanced 65%."
+description: "The Estima Lock bends the trapped foot up, with the back of the knee as the fulcrum. It does not twist like a toe hold and comes mostly from 50-50 guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Estima Lock foot submission with safety protocols, setup fr
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Estima Lock",
-  "description": "Master Estima Lock foot submission with safety protocols, setup from 50-50 guard, execution steps, defense patterns. Success rates: Beginner 30%, Intermediate 45%, Advanced 65%.",
+  "description": "The Estima Lock bends the trapped foot up, with the back of the knee as the fulcrum. It does not twist like a toe hold and comes mostly from 50-50 guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Estima Lock foot submission with safety protocols, setup fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Estima Lock", "item": "https://bjjgraph.org/Submissions/Estima-Lock" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master Estima Lock foot submission with safety protocols, setup fr
   "@type": "DefinedTerm",
   "name": "Estima Lock",
   "description": "The Estima Lock is a foot-lock submission that dorsiflexes an opponent's trapped foot against a knee-line fulcrum, rather than rotating it like a toe hold, compressing the ankle and foot from 50-50 guard and related leg entanglements.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

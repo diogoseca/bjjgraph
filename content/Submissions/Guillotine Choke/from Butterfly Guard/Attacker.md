@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Butterfly Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Guillotine Choke from Butterfly Guard with step-by-step finishing mechanics, grip configurations, and responses to common defenses."
+description: "Your butterfly hooks drive their head down for the Guillotine Choke from Butterfly Guard. Wrap the neck, pull back and lift them as you arch your hips."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to attack the Guillotine Choke from Butterfly Guard with ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Butterfly Guard Attacker",
-  "description": "Learn to attack the Guillotine Choke from Butterfly Guard with step-by-step finishing mechanics, grip configurations, and responses to common defenses.",
+  "description": "Your butterfly hooks drive their head down for the Guillotine Choke from Butterfly Guard. Wrap the neck, pull back and lift them as you arch your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to attack the Guillotine Choke from Butterfly Guard with ste
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Butterfly Guard",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Butterfly-Guard"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Butterfly-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Butterfly-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Butterfly-Guard/Attacker"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The X Pass is a standing guard pass that controls the upper body a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "X Pass", "item": "https://bjjgraph.org/Transitions/X-Pass" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The X Pass is a standing guard pass that controls the upper body a
   "@type": "DefinedTerm",
   "name": "X Pass",
   "description": "The X Pass is a standing guard pass that controls the upper body and knees while kicking a leg back to clear the guard, then circles to a stable top pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

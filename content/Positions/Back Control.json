@@ -1,7 +1,7 @@
 {
   "name": "Back Control",
   "slug": "back-control",
-  "description": "Master back control in BJJ. Complete guide to hooks, harness grip, body triangle, submissions, and escapes from this dominant 4-point scoring position.",
+  "description": "Back Control puts your chest on the opponent's back, with leg hooks or a body triangle and a harness grip. It opens submissions with little risk to you.",
   "aliases": [
     "Back Mount",
     "Rear Mount"
@@ -58,7 +58,7 @@
   ],
   "top": {
     "name": "Back Control Top",
-    "description": "Master attacking from back control in BJJ. Learn hook control, harness grip, submission entries, and systematic breakdown of this dominant 4-point position.",
+    "description": "Back Control Top keeps your chest tight to their back, feet inside their thighs. Stop them turning to face you and control their arms to win the hand fight.",
     "tags": [
       "bjj position offensive dominant back control",
       "back control top attacking strategy submissions",
@@ -499,7 +499,7 @@
   },
   "bottom": {
     "name": "Back Control Bottom",
-    "description": "Master escaping back control in BJJ. Learn defensive frames, hand fighting, hip escapes, survival tactics, and systematic escape sequences from this position.",
+    "description": "Back Control Bottom means an opponent is behind you with hooks and a harness. Guard your neck first, fight the hands, then move your hips to make an escape.",
     "tags": [
       "bjj position defensive escape back control",
       "back control bottom defensive strategy escapes",

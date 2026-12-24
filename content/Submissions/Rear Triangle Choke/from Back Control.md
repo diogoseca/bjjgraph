@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke from Back Control | BJJ Submission | BJJ Graph"
-description: "Master Triangle Choke from Back Control in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Rear Triangle Choke from Back Control begins with a rear naked choke threat. Trap an arm inside, shift your hips and lock a leg over the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Choke from Back Control in BJJ. Complete guide wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke from Back Control",
-  "description": "Master Triangle Choke from Back Control in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Rear Triangle Choke from Back Control begins with a rear naked choke threat. Trap an arm inside, shift your hips and lock a leg over the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Triangle Choke from Back Control in BJJ. Complete guide wit
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Back-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Back-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master Triangle Choke from Back Control in BJJ. Complete guide wit
   "@type": "DefinedTerm",
   "name": "Rear Triangle Choke from Back Control",
   "description": "The Rear Triangle Choke from Back Control is a blood choke where the attacker isolates one of the defender's arms and laces a leg across the neck, compressing both carotid arteries between thigh and trapped shoulder while retaining back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In from Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mechanics, framing sequences, and half guard recovery techniques to escape this crushing pin."
+description: "Instead of shrimping away, Turn In from Ushiro Kesa Gatame bridges and rotates toward the top player, slips a knee inside and clamps their leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mecha
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In from Ushiro Kesa Gatame",
-  "description": "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mechanics, framing sequences, and half guard recovery techniques to escape this crushing pin.",
+  "description": "Instead of shrimping away, Turn In from Ushiro Kesa Gatame bridges and rotates toward the top player, slips a knee inside and clamps their leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mecha
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn In from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Turn-In-from-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mecha
   "@type": "DefinedTerm",
   "name": "Turn In from Ushiro Kesa Gatame",
   "description": "Turn In from Ushiro Kesa Gatame-Gatame is a bottom escape that bridges to unweight the pin, then rotates the hips toward the top player to thread a knee inside and recover half guard instead of shrimping away.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

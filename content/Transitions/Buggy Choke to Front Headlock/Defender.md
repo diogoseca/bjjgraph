@@ -129,7 +129,7 @@ description: "Buggy Choke to Front Headlock (defender): Use safe shoulder and hi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Omoplata from Butterfly Guard",
   "summary": "The Omoplata from Butterfly Guard is a shoulder lock launched from the seated bottom position, using butterfly-hook elevation and an overhook to clear a leg over the opponent's trapped shoulder and apply rotational pressure.",
-  "description": "Master the Omoplata from Butterfly Guard. Learn hook elevation entries, overhook setups, and finishing mechanics for this dynamic BJJ shoulder lock submission.",
+  "description": "The Omoplata from Butterfly Guard overhooks an arm and lifts them with the hook on that side. As they float, turn your hips and bring a leg over the shoulder.",
   "tags": [
     "bjj",
     "submission",
@@ -575,7 +575,7 @@
       },
       {
         "question": "What defensive options are available at each stage of the Omoplata from Butterfly Guard?",
-        "answer": "Early stage: fight the overhook by keeping elbows tight and posturing up. Mid stage: stack forward aggressively to prevent the leg from clearing over your shoulder. Late stage: forward roll over the trapped shoulder before hip control is established. Final stage: turn into the attacker to reduce the rotation angle, or tap immediately if pressure becomes dangerous to your shoulder joint.",
+        "answer": "Early stage: fight the overhook by keeping elbows tight and posturing up. Mid stage: stack forward aggressively to prevent the leg from clearing over your shoulder. Late stage: forward roll over the trapped shoulder before hip control is established. Final stage: turn into the attacker to reduce the rotation angle, or tap immediately once you feel pressure on your shoulder joint that you cannot relieve.",
         "safety_critical": false,
         "answer_line": "Fight grip, stack, roll, turn in",
         "distractors": {
@@ -584,7 +584,7 @@
             "Stack, fight grip, tap, roll"
           ],
           "trap": [
-            "Pull guard, then tap early"
+            "Lie flat until they sit up"
           ]
         }
       }

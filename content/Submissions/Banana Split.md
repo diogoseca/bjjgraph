@@ -4,7 +4,7 @@
 
 ---
 title: "Banana Split | BJJ Submission Family | BJJ Graph"
-description: "Master the Banana Split compression submission in BJJ. Complete guide covering setup from truck and deep half guard, execution, and safety. 48% success rate."
+description: "The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors until the tap, so go slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Banana Split compression submission in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Banana Split",
-  "description": "Master the Banana Split compression submission in BJJ. Complete guide covering setup from truck and deep half guard, execution, and safety. 48% success rate.",
+  "description": "The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors until the tap, so go slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Banana Split compression submission in BJJ. Complete gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Banana Split", "item": "https://bjjgraph.org/Submissions/Banana-Split" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Banana Split compression submission in BJJ. Complete gu
   "@type": "DefinedTerm",
   "name": "Banana Split",
   "description": "The Banana Split is a compression submission that pries an opponent's legs apart from the truck or lockdown, over-stretching the hip adductors and groin beyond their range until the splitting pressure forces a tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

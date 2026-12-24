@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Shoulder of Justice Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Americana from Shoulder of Justice. Setup requirements, execution steps, counters, and training drills for the shoulder lock finish."
+description: "With your shoulder crushing their jaw in Shoulder of Justice, the pain can push their near arm out. Hold that pressure as you take the wrist for Americana."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Americana from Shoulder of Justice. Setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Shoulder of Justice Attacker",
-  "description": "Learn to attack with the Americana from Shoulder of Justice. Setup requirements, execution steps, counters, and training drills for the shoulder lock finish.",
+  "description": "With your shoulder crushing their jaw in Shoulder of Justice, the pain can push their near arm out. Hold that pressure as you take the wrist for Americana.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Americana from Shoulder of Justice. Setup
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Shoulder of Justice",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Shoulder-of-Justice"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Shoulder-of-Justice/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Shoulder-of-Justice/Attacker"
     }
   ]
 }

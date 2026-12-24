@@ -1,7 +1,7 @@
 {
   "name": "Rear Naked Choke from Seat Belt Control Back",
   "summary": "The Rear Naked Choke from Seat Belt Control Back is the highest-percentage finish in BJJ, threading the over-arm forearm from the seat belt grip under the chin to compress both carotid arteries in a figure-four lock.",
-  "description": "Master the Rear Naked Choke from Seat Belt Control Back. Complete guide covering grip transitions, choking mechanics, defense, and training progressions.",
+  "description": "The Rear Naked Choke from Seat Belt Control Back starts with your choking arm already over the shoulder. Unclasp, strip their hands and drive under the chin.",
   "tags": [
     "bjj",
     "submission",
@@ -156,7 +156,7 @@
   ],
   "attacker": {
     "name": "from Seat Belt Control Back Attacker",
-    "description": "Learn to finish the Rear Naked Choke from Seat Belt Control Back. Step-by-step grip transitions, arm placement, squeeze mechanics, and counter strategies.",
+    "description": "The Rear Naked Choke from Seat Belt Control Back moves your over arm only a short way. Strip their hands with the under arm and wedge past their chin.",
     "overview": "The Rear Naked Choke from Seat Belt Control Back represents the single highest-percentage finishing sequence in grappling. The seat belt over-arm is already positioned along the choking pathway, requiring only a grip release and forearm thread to establish the strangle. The attacker's primary challenge is clearing the opponent's chin defense while maintaining hook security and chest-to-back connection. Systematic pressure cycling between grip fighting and choke attempts forces the defender into an unwinnable decision loop, creating incremental positional gains that compound until the forearm slides under the chin and the figure-four locks behind the head.",
     "key_principles": [
       "Grip transition economy — minimize movement distance from seat belt over-arm to choking position, keeping the forearm on the same pathway rather than withdrawing and re-entering",
@@ -618,7 +618,7 @@
       },
       {
         "question": "Seat belt back, forearm slips under chin: what do you do first?",
-        "answer": "Immediately two-on-one the choking wrist and pull it down and across your body toward your far hip with maximum urgency. Simultaneously re-tuck your chin as hard as possible, trying to slip the jawline back over the forearm to re-establish the chin barrier. Turn your head toward the bicep of the choking arm rather than away from it — this closes the remaining space. If these actions do not dislodge the forearm within 2-3 seconds and you feel the attacker establishing the figure-four behind your head, tap immediately. This is not a position where continued resistance is safe.",
+        "answer": "Immediately two-on-one the choking wrist and pull it down and across your body toward your far hip with maximum urgency. Simultaneously re-tuck your chin as hard as possible, trying to slip the jawline back over the forearm to re-establish the chin barrier. Turn your head toward the bicep of the choking arm rather than away from it — this closes the remaining space. If these actions do not dislodge the forearm and you feel the attacker establishing the figure-four behind your head, tap immediately. This is not a position where continued resistance is safe.",
         "safety_critical": true,
         "answer_line": "Two-on-one wrist, re-tuck chin",
         "distractors": {
@@ -627,7 +627,7 @@
             "Turn head away from the bicep"
           ],
           "trap": [
-            "Keep grip fighting past 3 seconds"
+            "Keep grip fighting once it is locked"
           ]
         },
         "id": "0cf6fa7d"

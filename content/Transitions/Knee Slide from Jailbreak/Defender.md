@@ -129,7 +129,7 @@ description: "Defend the Knee Slide from Jailbreak in BJJ. Recognition cues, def
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Bicep Slicer from Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Bicep Slicer in BJJ. Complete guide with safety protocols, setup from crucifix and truck positions. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Bicep Slicer from Crucifix uses your shin as the wedge behind a trapped elbow. Hold the wrist, close the angle, then add hip pressure bit by bit."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bicep Slicer in BJJ. Complete guide with safety protoco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bicep Slicer from Crucifix",
-  "description": "Master the Bicep Slicer in BJJ. Complete guide with safety protocols, setup from crucifix and truck positions. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Bicep Slicer from Crucifix uses your shin as the wedge behind a trapped elbow. Hold the wrist, close the angle, then add hip pressure bit by bit.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Bicep Slicer in BJJ. Complete guide with safety protoco
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bicep Slicer from Crucifix", "item": "https://bjjgraph.org/Submissions/Bicep-Slicer-from-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bicep Slicer from Crucifix", "item": "https://bjjgraph.org/Submissions/Bicep-Slicer/from-Crucifix" }
   ]
 }
 </script>
@@ -65,8 +65,8 @@ description: "Master the Bicep Slicer in BJJ. Complete guide with safety protoco
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Bicep Slicer from Crucifix",
-  "description": "The Bicep Slicer from Crucifix is a compression lock applied from the crucifix's bilateral arm trap, wedging the shin behind the opponent's elbow to crush the bicep against the humerus while hyperextending the joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Bicep Slicer from Crucifix is a compression lock applied from the crucifix's bilateral arm trap, wedging the shin into the crook of the opponent's elbow to crush the bicep against the humerus while hyperextending the joint.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -75,7 +75,7 @@ description: "Master the Bicep Slicer in BJJ. Complete guide with safety protoco
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Bicep Slicer from Crucifix is a compression lock applied from the crucifix's bilateral arm trap, wedging the shin behind the opponent's elbow to crush the bicep against the humerus while hyperextending the joint.**
+**The Bicep Slicer from Crucifix is a compression lock applied from the crucifix's bilateral arm trap, wedging the shin into the crook of the opponent's elbow to crush the bicep against the humerus while hyperextending the joint.**
 <div class="principle-meta">
 <span class="meta-chip">Compression</span>
 <span class="meta-chip">Bicep Compression Lock</span>
@@ -138,7 +138,7 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute and finish | Escape and survive |
-| **Key Principles** | Create maximum leverage by using your shin as a fulcrum agai... | Straighten the trapped arm immediately—extending the elbow r... |
+| **Key Principles** | Create maximum leverage by using your shin as a wedge in the... | Straighten the trapped arm immediately—extending the elbow r... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -152,7 +152,7 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 ### Key Principles
 
 
-- Create maximum leverage by using your shin as a fulcrum against the back of the opponent's elbow
+- Create maximum leverage by using your shin as a wedge in the crook of the opponent's bent elbow
 
 - Control the wrist to prevent the opponent from straightening their arm and escaping
 
@@ -176,11 +176,11 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 
 - **Isolate the target arm**: Identify the arm you will attack (typically the one closest to your legs or most exposed). Use your ...
 
-- **Insert shin behind elbow**: Slide your shin behind the opponent's elbow joint, positioning it perpendicular to their forearm. Yo...
+- **Insert shin into the crook of the elbow**: Slide your shin into the crook of the opponent's elbow, positioning it perpendicular to their forear...
 
 - **Secure wrist control**: Grip the opponent's wrist firmly with both hands if possible, or with one hand while using the other...
 
-- **Close the angle and apply compression**: Pull the opponent's wrist toward your chest while simultaneously pushing your shin deeper behind the...
+- **Close the angle and apply compression**: Pull the opponent's wrist toward your chest while simultaneously pushing your shin deeper into the c...
 
 - **Add hip pressure for finish**: Once the compression is established, use your hips to drive additional pressure into the submission....
 
@@ -194,9 +194,9 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
   - Consequence: High risk of serious bicep tear or elbow injury to your training partner
   - Correction: Always apply bicep slicers slowly and progressively, taking a minimum of 5-7 seconds to reach full pressure. Maintain constant verbal communication with your partner and release immediately upon tap.
 
-- **Positioning the shin across the forearm instead of behind the elbow**
+- **Positioning the shin across the forearm instead of in the crook of the elbow**
   - Consequence: Little to no submission pressure, allowing easy escape
-  - Correction: Ensure your shin is directly behind the elbow joint, perpendicular to the opponent's arm. The back of their elbow should be pressed into your shin bone, not their forearm or bicep.
+  - Correction: Ensure your shin lies in the crook of the elbow, perpendicular to the opponent's arm, so that the bent arm closes around your shin bone.
 
 - **Failing to control the opponent's wrist adequately**
   - Consequence: Opponent can straighten their arm and escape the submission completely
@@ -218,11 +218,11 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 
 - Fight wrist control as the first priority since the attacker cannot finish without controlling the wrist to maintain the bent arm position
 
-- Recognize the setup early by monitoring for shin placement behind the elbow, which signals the bicep slicer is being established
+- Recognize the setup early by monitoring for a shin sliding into the crook of your elbow, which signals the bicep slicer is being established
 
 - Tap early rather than late—the bicep slicer has a narrow window between pressure and injury, and heroic defense risks serious muscle or ligament damage
 
-- Use the free arm actively to push the attacker's shin away from behind the elbow before the fulcrum is fully seated
+- Use the free arm actively to push the attacker's shin out of the crook of your elbow before the fulcrum is fully seated
 
 - Create space through hip movement to reduce the attacker's chest pressure, which weakens the overall compression force
 
@@ -232,13 +232,13 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 ### Recognition Cues
 
 
-- Opponent's shin begins sliding behind your elbow joint while they maintain wrist or hand control—this is the primary setup indicator
+- Opponent's shin begins sliding into the crook of your elbow while they maintain wrist or hand control—this is the primary setup indicator
 
 - You feel your arm being pulled toward the opponent's chest while their leg positions across or behind your arm, creating a closing sensation around the elbow
 
 - From crucifix or truck position, the opponent shifts focus from neck attacks to isolating and bending one of your arms while repositioning their legs
 
-- Increasing pressure on the back of your elbow from a bony surface (shin bone) combined with wrist manipulation pulling your hand toward the opponent's body
+- Increasing pressure in the crook of your elbow from a bony surface (shin bone) combined with wrist manipulation pulling your hand toward the opponent's body
 
 
 > Tap early and often. [Injury risks ↓](#safety-considerations)
@@ -248,7 +248,7 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 
 - Arm straightening escape: Drive the elbow toward full extension before the fulcrum locks, then use the extended arm to frame and escape the underlying dominant position through hip escape or bridging
 
-- Shin displacement escape: Use the free hand to push the attacker's shin away from behind the elbow while simultaneously shrimping the hips to create space, then work to recover guard or turtle position
+- Shin displacement escape: Use the free hand to push the attacker's shin out of the crook of your elbow while simultaneously shrimping the hips to create space, then work to recover guard or turtle position
 
 - Rolling escape: When the attacker's base is compromised during the submission attempt, roll toward them to disrupt both the bicep slicer and the dominant position, fighting to turtle or half guard during the scramble
 
@@ -264,13 +264,13 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 **Bicep Slicer from Crucifix**: The most common and highest percentage application. From the crucifix position, you have both arms controlled, making it easier to isolate one arm for the bicep slicer. Use your leg positioning to trap their arm while your hands control their wrist, creating the perfect angle for compression. (When to use: When you have established crucifix control and the opponent is defending chokes by tucking their chin or protecting their neck. The bicep slicer becomes an excellent alternative finish.)
 
 
-**Bicep Slicer from Truck**: From the truck position (twister control), you can attack the near-side arm with a bicep slicer. This variation often surprises opponents who are focused on defending the twister or back take. The leg configuration in the truck provides natural leverage for the shin placement behind the elbow. (When to use: When attacking from the truck position and the opponent successfully defends the twister by straightening their body. The bicep slicer becomes available on the arm closest to your legs.)
+**Bicep Slicer from Truck**: From the truck position (twister control), you can attack the near-side arm with a bicep slicer. This variation often surprises opponents who are focused on defending the twister or back take. The leg configuration in the truck provides natural leverage for the shin placement in the crook of the elbow. (When to use: When attacking from the truck position and the opponent successfully defends the twister by straightening their body. The bicep slicer becomes available on the arm closest to your legs.)
 
 
-**Modified Mount Bicep Slicer**: From a modified or technical mount where you have one arm trapped under your leg, you can transition to a bicep slicer by threading your shin behind their elbow while controlling their wrist. This requires precise positioning and is typically a transition from failed mount attacks. (When to use: When mounted and the opponent is defending by keeping their arms tight to their body. If you can isolate one arm and trap it under your leg, the bicep slicer becomes an effective attacking option.)
+**Modified Mount Bicep Slicer**: From a modified or technical mount where you have one arm trapped under your leg, you can transition to a bicep slicer by threading your shin into the crook of their elbow while controlling their wrist. This requires precise positioning and is typically a transition from failed mount attacks. (When to use: When mounted and the opponent is defending by keeping their arms tight to their body. If you can isolate one arm and trap it under your leg, the bicep slicer becomes an effective attacking option.)
 
 
-**North-South Bicep Slicer**: A less common but effective variation from north-south position. Isolate one arm and use your leg to create the fulcrum behind their elbow while controlling the wrist with your hands. This requires significant flexibility and control but can catch opponents off-guard. (When to use: When transitioning through north-south and the opponent extends an arm defensively. The unusual angle can make this variation particularly difficult to defend.)
+**North-South Bicep Slicer**: A less common but effective variation from north-south position. Isolate one arm and use your leg to create the wedge in the crook of their elbow while controlling the wrist with your hands. This requires significant flexibility and control but can catch opponents off-guard. (When to use: When transitioning through north-south and the opponent extends an arm defensively. The unusual angle can make this variation particularly difficult to defend.)
 
 
 

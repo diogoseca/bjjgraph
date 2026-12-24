@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the arm-in guillotine from front headlock. Recognition cues, defensive priorities, and escape techniques to survive this dangerous choke."
+description: "A trapped arm takes away many Guillotine defenses. Against the Arm in Guillotine from Front Headlock, use the free arm to frame on the hip or shoulder."
 ---
 
 
@@ -61,7 +61,7 @@ description: "Learn to defend and escape the arm-in guillotine from front headlo
       "name": "Arm-In Guillotine on you: when should you tap to avoid injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. Warning signs requiring immediate tap include darkening vision, ringing ears, a feeling of lightheadedness, or the sensation that the choke is fully locked with no remaining space to relieve pressure. In training, there is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout."
+        "text": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. The sign to tap to is a choke that is locked with no space left to relieve the pressure. Darkening vision, ringing ears, or lightheadedness mean you are already late. In training, there is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "Learn to defend and escape the arm-in guillotine from front headlo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine from Front Headlock Defender",
-  "description": "Learn to defend and escape the arm-in guillotine from front headlock. Recognition cues, defensive priorities, and escape techniques to survive this dangerous choke.",
+  "description": "A trapped arm takes away many Guillotine defenses. Against the Arm in Guillotine from Front Headlock, use the free arm to frame on the hip or shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "Learn to defend and escape the arm-in guillotine from front headlo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm in Guillotine from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Front-Headlock/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Front-Headlock/Defender"
     }
   ]
 }
@@ -230,7 +230,7 @@ Defending the arm-in guillotine from front headlock is one of the most urgent de
 - You feel increasing bilateral pressure on both sides of your neck simultaneously, which distinguishes the arm-in from standard guillotine where pressure is primarily unilateral
 - The opponent adjusts their grip deeper while maintaining or increasing hip pressure, indicating they are transitioning from control to finishing mechanics
 - Your opponent angles their body toward their choking arm side and begins driving their hips forward, signaling the final finishing sequence is beginning
-- You notice your vision darkening or hearing changing, indicating carotid compression has begun and immediate defensive action or tap is required
+- You notice your vision darkening or hearing changing: you are already past the safe defense window and must tap immediately
 
 
 </section>

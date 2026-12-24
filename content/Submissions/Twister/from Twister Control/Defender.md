@@ -129,19 +129,19 @@ description: "Defend against the Twister from Twister Control with recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Twister from Twister Control",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Twister-Control"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Twister-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Twister-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Twister-Control/Defender"
     }
   ]
 }

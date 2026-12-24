@@ -129,19 +129,19 @@ description: "Defend against the heel hook from Honey Hole with early recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Honey-Hole/Defender"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Honey-Hole/Defender"
     }
   ]
 }

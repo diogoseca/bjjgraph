@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Twister Control | BJJ Submission | BJJ Graph"
-description: "Master the Twister submission from Twister Control. Complete guide covering spinal lock mechanics, safety protocols, and finishing details for advanced practitioners."
+description: "The Twister from Twister Control joins a leg hold on their lower body with a chin strap on the head. Check your legs first, then twist the spine slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister submission from Twister Control. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Twister Control",
-  "description": "Master the Twister submission from Twister Control. Complete guide covering spinal lock mechanics, safety protocols, and finishing details for advanced practitioners.",
+  "description": "The Twister from Twister Control joins a leg hold on their lower body with a chin strap on the head. Check your legs first, then twist the spine slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Twister submission from Twister Control. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Twister from Twister Control", "item": "https://bjjgraph.org/Submissions/Twister-from-Twister-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Twister from Twister Control", "item": "https://bjjgraph.org/Submissions/Twister/from-Twister-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Twister submission from Twister Control. Complete guide
   "@type": "DefinedTerm",
   "name": "Twister from Twister Control",
   "description": "The Twister from Twister Control is a no-gi spinal lock that pairs leg-entanglement rotation with a chin-strap crank, torquing the cervical and thoracic spine into lateral flexion to force the tap from a back-exposed, leg-trapped opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

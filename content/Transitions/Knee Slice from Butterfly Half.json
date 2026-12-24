@@ -1,6 +1,6 @@
 {
   "name": "Knee Slice from Butterfly Half",
-  "description": "Master the knee slice pass from butterfly half guard in BJJ. Learn to neutralize butterfly hooks, slice through half guard, and advance to side control.",
+  "description": "Knee Slice from Butterfly Half deals with the butterfly hook before anything else. Crossface, kill the hook, then cut your knee over the trapped thigh.",
   "summary": "The Knee Slice from Butterfly Half is a top guard pass that first neutralizes the bottom player's butterfly hook, then slices the knee diagonally across the trapped thigh to clear the half guard and advance into side control.",
   "tags": [
     "bjj",
@@ -133,7 +133,7 @@
   ],
   "attacker": {
     "name": "Knee Slice from Butterfly Half Attacker",
-    "description": "Complete guide to executing the knee slice pass from butterfly half guard top. Learn the sequential approach to neutralizing the butterfly hook, establishing upper body control, and completing the slice to side control with detailed mechanics and troubleshooting.",
+    "description": "In the Knee Slice from Butterfly Half, your chest stays on theirs all the way. Once the hook is dead, drive your hip forward and down as the knee cuts.",
     "overview": "Executing the knee slice from butterfly half guard top requires a disciplined sequential approach that distinguishes it from a standard knee slice. The primary challenge is the butterfly hook, which acts as an active defensive mechanism capable of elevating and sweeping you if you attempt to slice without first neutralizing it. The pass demands that you solve three problems in order: kill the butterfly hook through hip pressure or direct control, establish dominant upper body position through crossface or underhook, and then execute the slicing motion with committed forward drive while maintaining chest connection. Rushing any step exposes you to sweeps from the butterfly hook or reguarding through the half guard trap. The successful passer treats this as a methodical progression rather than a single explosive movement, reading the bottom player's defensive adjustments at each stage and adapting the passing angle accordingly.",
     "key_principles": [
       "Kill the butterfly hook before initiating the knee slice—attempting to slice over an active hook is the most common cause of failure and sweep",
@@ -446,7 +446,7 @@
   },
   "defender": {
     "name": "Knee Slice from Butterfly Half Defender",
-    "description": "Complete defensive guide against the knee slice pass from butterfly half guard bottom. Learn to recognize the attack early, maintain your butterfly hook, and counter with sweeps or guard transitions to deny the pass.",
+    "description": "Stopping the Knee Slice from Butterfly Half means keeping your hook or your leg entanglement alive. Elevate, add a knee shield or come up on the underhook.",
     "overview": "Defending the knee slice from butterfly half guard bottom centers on preserving the two structural elements that make the position viable: the butterfly hook elevation potential and the half guard leg entanglement. The passer must neutralize both to complete the slice, so your defensive strategy focuses on keeping at least one of these elements active at all times. Early recognition of the knee slice setup—specifically the passer dropping hip weight onto your butterfly hook and establishing crossface—gives you the critical seconds needed to choose between maintaining the position through active hook defense, transitioning to an alternative guard system like deep half or knee shield, or converting the passer's commitment into a counter-sweep. The defender who waits until the knee is already crossing the thigh line has significantly fewer options than one who recognizes and reacts at the hook neutralization phase.",
     "key_principles": [
       "Maintain an active butterfly hook with constant upward pressure as your primary line of defense—a live hook prevents the slice from starting",

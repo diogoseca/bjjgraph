@@ -27,8 +27,8 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Crackhead Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Crackhead-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Crackhead Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Crackhead-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
   "@type": "DefinedTerm",
   "name": "Triangle Choke from Crackhead Control",
   "description": "A triangle from Crackhead Control requires changing the two-leg high clinch into a head-and-one-arm enclosure, establishing the angle, and releasing immediately at a tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Duck Under from Clinch | BJJ Technique | BJJ Graph"
-description: "Master the Duck Under from Clinch in BJJ. Complete guide to level changes, arm clearance, and circling behind opponents for Standing Rear Clinch control."
+description: "The Duck Under from Clinch drops your head beneath their arm so you can circle behind. Bend at the knees, clear the elbow and connect your chest to their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Duck Under from Clinch in BJJ. Complete guide to level 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Duck Under from Clinch",
-  "description": "Master the Duck Under from Clinch in BJJ. Complete guide to level changes, arm clearance, and circling behind opponents for Standing Rear Clinch control.",
+  "description": "The Duck Under from Clinch drops your head beneath their arm so you can circle behind. Bend at the knees, clear the elbow and connect your chest to their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Duck Under from Clinch in BJJ. Complete guide to level 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Duck Under from Clinch", "item": "https://bjjgraph.org/Transitions/Duck-Under-from-Clinch" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Duck Under from Clinch in BJJ. Complete guide to level 
   "@type": "DefinedTerm",
   "name": "Duck Under from Clinch",
   "description": "The Duck Under from Clinch is a wrestling-based level change in which you dip your head beneath an opponent's controlling arm and circle behind them, converting a clinch exchange into dominant Standing Rear Clinch back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

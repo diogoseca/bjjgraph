@@ -155,19 +155,19 @@ description: "Step-by-step guide to finishing the Americana shoulder lock from U
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Ushiro Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Ushiro-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Ushiro-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Ushiro-Kesa-Gatame/Attacker"
     }
   ]
 }

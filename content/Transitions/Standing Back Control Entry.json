@@ -1,6 +1,6 @@
 {
   "name": "Standing Back Control Entry",
-  "description": "Master the Standing Back Control Entry in BJJ. Learn to follow opponents to standing while maintaining hooks, seatbelt grip, and chest-to-back connection.",
+  "description": "Standing Back Control Entry follows their stand-up. You cinch the seatbelt, drive your hooks deeper and rise with them, chest on their back.",
   "tags": [
     "back control",
     "standing transition",
@@ -119,7 +119,7 @@
   ],
   "attacker": {
     "name": "Standing Back Control Entry Attacker",
-    "description": "Master the attacker perspective for Standing Back Control Entry in BJJ. Learn to follow opponents to standing with systematic hook management, seatbelt retention, and chest connection.",
+    "description": "Standing Back Control Entry reads their hips as they load to rise. You tighten the seatbelt, set hooks deeper and come up with them, never losing contact.",
     "overview": "From the attacker perspective, Standing Back Control Entry requires precise coordination of hooks, harness grip, and hip movement to follow your opponent's standing attempt without losing any control points. The key challenge lies in adapting from a stable horizontal control platform to an inherently unstable vertical one while your opponent gains mechanical advantages from having their feet planted. Successful execution demands anticipation of the stand-up, immediate hip engagement to match their upward drive, and constant adjustment of hook depth and seatbelt tension throughout the transition. The reward is maintaining your dominant position and opening new attack pathways including mat returns, standing choke sequences, and body lock takedowns that are unavailable from grounded back control.",
     "key_principles": [
       "Maintain all three control points simultaneously throughout the transition: hooks for hip control, seatbelt for upper body control, and chest-to-back connection for weight distribution",
@@ -377,7 +377,7 @@
   },
   "defender": {
     "name": "Standing Back Control Entry Defender",
-    "description": "Master defending the Standing Back Control Entry in BJJ. Learn to exploit the mid-transition vulnerability window with systematic hook strips, grip breaks, and escape timing.",
+    "description": "Standing Back Control Entry is weakest mid-rise. Straighten your legs to push out their hooks, sit back hard or turn your hips and shoulders to face them.",
     "overview": "From the defender perspective, the opponent's attempt to follow you to standing during your escape creates a critical window where their control is most vulnerable. The transition from horizontal to vertical disrupts the attacker's hook depth, challenges their balance, and temporarily loosens their seatbelt grip as they must redistribute weight and adjust body mechanics. Recognizing these moments of weakened control and timing your defensive actions to coincide with the attacker's adjustment phase gives you the best chance of escaping. Understanding that the attacker is most vulnerable during the mid-transition, not at the beginning or end, allows you to focus your defensive energy at the optimal moment rather than wasting it fighting fully consolidated control.",
     "key_principles": [
       "Time defensive actions to the mid-transition phase when the attacker's controls are weakest during the angle change from horizontal to vertical",

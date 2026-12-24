@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Omoplata Entry | BJJ Technique | BJJ Graph"
-description: "Master Lapel Omoplata Entry from Lapel Guard bottom. Complete guide to trapping the posting arm for shoulder lock control with sweep-to-submission chains."
+description: "The Lapel Omoplata Entry starts in Lapel Guard. Trap the arm they post against your sweep, hip away and thread your leg over their shoulder to Omoplata Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Lapel Omoplata Entry from Lapel Guard bottom. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Omoplata Entry",
-  "description": "Master Lapel Omoplata Entry from Lapel Guard bottom. Complete guide to trapping the posting arm for shoulder lock control with sweep-to-submission chains.",
+  "description": "The Lapel Omoplata Entry starts in Lapel Guard. Trap the arm they post against your sweep, hip away and thread your leg over their shoulder to Omoplata Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Lapel Omoplata Entry from Lapel Guard bottom. Complete guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Omoplata Entry", "item": "https://bjjgraph.org/Transitions/Lapel-Omoplata-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Lapel Omoplata Entry from Lapel Guard bottom. Complete guid
   "@type": "DefinedTerm",
   "name": "Lapel Omoplata Entry",
   "description": "Lapel Omoplata Entry is a gi-specific attack from lapel guard bottom that traps the opponent's posting arm and rotates the hips beneath it to thread a leg over their shoulder, securing omoplata control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

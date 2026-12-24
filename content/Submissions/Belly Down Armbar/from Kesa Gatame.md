@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from Kesa Gatame. Learn the step-over transition, prone finishing mechanics, and defenses for this high-percentage arm lock."
+description: "The Belly Down Armbar from Kesa Gatame starts with their near arm under your armpit. Take the wrist in both hands, step over the head and turn prone."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from Kesa Gatame. Learn the st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Kesa Gatame",
-  "description": "Master the belly down armbar finish from Kesa Gatame. Learn the step-over transition, prone finishing mechanics, and defenses for this high-percentage arm lock.",
+  "description": "The Belly Down Armbar from Kesa Gatame starts with their near arm under your armpit. Take the wrist in both hands, step over the head and turn prone.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the belly down armbar finish from Kesa Gatame. Learn the st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Kesa-Gatame" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the belly down armbar finish from Kesa Gatame. Learn the st
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Kesa Gatame",
   "description": "The belly down armbar from Kesa Gatame is a prone elbow-hyperextension finish where the attacker steps the far leg over the opponent's head from scarf hold, isolates the trapped near arm between the thighs, and arches the hips to break the elbow.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

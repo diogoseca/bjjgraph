@@ -4,7 +4,7 @@
 
 ---
 title: "Limp leg extraction to Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Limp Leg Extraction to Half Guard in BJJ. Maintain leg entanglement control, counter extraction attempts, and advance to dominant positions."
+description: "Against the Limp leg extraction to Half Guard, move with their hips, climb to the saddle as the leg relaxes or knock their free foot off your hip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Limp Leg Extraction to Half Guard in BJJ. Ma
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Limp leg extraction to Half Guard Defender",
-  "description": "How to defend against Limp Leg Extraction to Half Guard in BJJ. Maintain leg entanglement control, counter extraction attempts, and advance to dominant positions.",
+  "description": "Against the Limp leg extraction to Half Guard, move with their hips, climb to the saddle as the leg relaxes or knock their free foot off your hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Limp Leg Extraction to Half Guard in BJJ. Ma
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

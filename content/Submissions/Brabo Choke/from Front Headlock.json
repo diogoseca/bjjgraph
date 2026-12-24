@@ -1,6 +1,6 @@
 {
   "name": "Brabo Choke from Front Headlock",
-  "description": "Master the Brabo Choke in BJJ. Complete guide with safety protocols, setup from front headlock, execution steps. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Brabo Choke from Front Headlock threads your arm under the near arm and across the neck, locks on your own bicep and closes with shoulder pressure.",
   "summary": "The Brabo Choke from Front Headlock is a blood choke where you thread your free arm under the opponent's near arm and across their neck, then grip your own bicep to compress both carotid arteries against their trapped shoulder.",
   "tags": [
     "bjj",
@@ -169,7 +169,7 @@
   ],
   "attacker": {
     "name": "Brabo Choke Attacker",
-    "description": "How to execute Brabo Choke in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Brabo Choke from Front Headlock is a cousin of the Darce and Anaconda. Turn your body across their spine, press the shoulder and widen your chest.",
     "overview": "The Brabo Choke is a powerful blood choke from the front headlock position, closely related to the Darce and Anaconda chokes. The technique involves threading your arm under the opponent's near arm and across their neck, securing a grip on your own bicep to create a vice-like constriction of the carotid arteries. The name 'Brabo' is a Portuguese pronunciation variation of 'Darce,' though some practitioners distinguish between the two based on subtle grip and angle differences. This submission is particularly effective when the opponent is defending a front headlock by keeping their elbows tight, creating the necessary space for arm insertion. The Brabo Choke excels in scramble situations, turtle attacks, and failed takedown defense scenarios. Its effectiveness comes from the mechanical advantage created by using your entire body weight to compress the opponent's neck against their own shoulder, making it extremely difficult to defend once properly locked. The choke works in both gi and no-gi contexts, though grip variations differ slightly between formats. Modern competitors favor this submission for its high finishing rate and the control it provides throughout the execution process.",
     "key_principles": [
       "Head and arm control from front headlock establishes submission opportunity",
@@ -536,7 +536,7 @@
   },
   "defender": {
     "name": "Brabo Choke Defender",
-    "description": "How to defend against Brabo Choke in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Against the Brabo Choke, keep your elbows tight so no arm can thread under. If it starts, grab that wrist, posture up or circle away and free your arm.",
     "overview": "Defending the Brabo Choke requires early recognition and immediate action, as this blood choke finishes rapidly once the grip circuit is completed. The defender's primary advantage is the narrow window between the attacker's initial arm threading and the locked bicep grip - once the circuit is closed, escape probability drops dramatically. Effective defense begins well before the choke is locked by preventing the arm from threading deep under your armpit. The defensive hierarchy prioritizes preventing arm insertion first, breaking the grip circuit second, and creating whole-body space to extract your head third. Understanding the attacker's mechanical requirements - deep arm insertion, perpendicular angle, and chest-to-back connection - reveals specific vulnerabilities at each stage that the defender can exploit. The most common defensive error is fighting the choking arm directly once it is threaded rather than addressing the positional requirements that make the choke effective. Successful defenders focus on posture recovery, angle denial, and space creation rather than isolated grip fighting.",
     "key_principles": [
       "Prevention is far more effective than escape - deny the arm threading before it reaches deep across your neck",
@@ -622,8 +622,8 @@
       },
       {
         "error": "Waiting too long to tap because the choke feels like pressure rather than a sharp submission",
-        "consequence": "Blood chokes cause unconsciousness without the sharp pain warning of joint locks. Delayed tapping results in going unconscious before recognizing severity.",
-        "correction": "Tap as soon as you recognize the grip is locked and you cannot execute an escape within 2-3 seconds. Blood chokes demand early taps because they finish faster than your brain registers danger."
+        "consequence": "Blood chokes cause unconsciousness without a warning pain. Delayed tapping results in going unconscious before recognizing severity.",
+        "correction": "Tap as soon as you recognize the grip is locked and you cannot escape at once. Blood chokes demand early taps because they finish faster than your brain registers danger."
       }
     ],
     "flashcards": [
@@ -659,7 +659,7 @@
       },
       {
         "question": "Why should you tap early in a Brabo choke instead of waiting for discomfort?",
-        "answer": "The Brabo Choke is a blood choke that compresses the carotid arteries, cutting blood supply to the brain. Unlike joint locks which produce sharp pain as a warning signal, blood chokes can cause unconsciousness within 5-10 seconds of full compression without significant pain preceding it. You may feel only moderate pressure or slight dizziness before losing consciousness entirely. Tapping early - as soon as you recognize the grip is locked and your escape has failed - is the only safe approach. Training partners and competitors who wait for pain before tapping frequently go unconscious, which carries neurological risks with repeated occurrences.",
+        "answer": "The Brabo Choke is a blood choke that compresses the carotid arteries, cutting blood supply to the brain. Blood chokes can cause unconsciousness within 5-10 seconds of full compression without significant pain preceding it. You may feel only moderate pressure or slight dizziness before losing consciousness entirely. Tapping early - as soon as you recognize the grip is locked and your escape has failed - is the only safe approach. Training partners and competitors who wait for pain before tapping frequently go unconscious, which carries neurological risks with repeated occurrences.",
         "safety_critical": true,
         "answer_line": "Blackout comes with no pain warning",
         "distractors": {

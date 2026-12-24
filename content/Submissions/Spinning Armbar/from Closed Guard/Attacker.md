@@ -4,7 +4,7 @@
 
 ---
 title: "Spinning Armbar from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Spinning Armbar from Closed Guard in BJJ. Attacking perspective with setup, rotation mechanics, and finishing details."
+description: "The Spinning Armbar from Closed Guard answers a stalled armbar entry. Hold the arm at the wrist and above the elbow, spin your hips under and scoot in close."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Spinning Armbar from Closed Guard in BJJ. Attac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spinning Armbar from Closed Guard Attacker",
-  "description": "How to execute the Spinning Armbar from Closed Guard in BJJ. Attacking perspective with setup, rotation mechanics, and finishing details.",
+  "description": "The Spinning Armbar from Closed Guard answers a stalled armbar entry. Hold the arm at the wrist and above the elbow, spin your hips under and scoot in close.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute the Spinning Armbar from Closed Guard in BJJ. Attac
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Spinning Armbar from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar/from-Closed-Guard/Attacker"
     }
   ]
 }

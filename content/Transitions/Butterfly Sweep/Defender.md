@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Butterfly Sweep in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Against the Butterfly Sweep, you on top post a hand on the sweep side, or sprawl your hips back and off the hooks while you drive a crossface."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Butterfly Sweep in BJJ. Recognition cues, de
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Sweep Defender",
-  "description": "How to defend against Butterfly Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Against the Butterfly Sweep, you on top post a hand on the sweep side, or sprawl your hips back and off the hooks while you drive a crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Butterfly Sweep in BJJ. Recognition cues, de
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

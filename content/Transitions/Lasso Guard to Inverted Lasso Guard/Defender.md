@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard to Inverted Lasso Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the transition to inverted lasso guard. Recognition cues, counter-timing, grip breaks, and pressure strategies to prevent lasso inversion."
+description: "When they invert from Lasso Guard to Inverted Lasso Guard, drive your hips onto their chest early, or yank your sleeve free while the roll strains it."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend the transition to inverted lasso guard. Recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard to Inverted Lasso Guard Defender",
-  "description": "How to defend the transition to inverted lasso guard. Recognition cues, counter-timing, grip breaks, and pressure strategies to prevent lasso inversion.",
+  "description": "When they invert from Lasso Guard to Inverted Lasso Guard, drive your hips onto their chest early, or yank your sleeve free while the roll strains it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend the transition to inverted lasso guard. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

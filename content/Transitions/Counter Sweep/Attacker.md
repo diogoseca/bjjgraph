@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Counter Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Counter Sweep is your answer on top to a guard sweep: read their grips and hips, set a wide base and drive your weight against the sweep as they commit."
 ---
 
 
@@ -33,7 +33,7 @@ description: "How to execute Counter Sweep in BJJ. Attacking perspective with se
     {
       "@type": "HowToStep",
       "name": "Execute base adjustment",
-      "text": "Widen your base in the direction opposite the sweep or step your leg back to create a stable posting position. For lateral sweeps, step the threatened leg back and angle your body. For elevation sweeps, lower your hips and drive your weight forward into their guard.",
+      "text": "Widen your base on the side you are being swept toward, or step your leg back to create a stable posting position. For lateral sweeps, step the threatened leg back and angle your body. For elevation sweeps, lower your hips and drive your weight forward into their guard.",
       "position": 3
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute Counter Sweep in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Sweep Attacker",
-  "description": "How to execute Counter Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Counter Sweep is your answer on top to a guard sweep: read their grips and hips, set a wide base and drive your weight against the sweep as they commit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Counter Sweep in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -274,7 +274,7 @@ Counter sweeping from the attacker's perspective means you are the top player ne
 
 1. **Recognize sweep initiation**: Identify the early indicators of the sweep attempt through opponent's grip changes, hip shifts, hook insertion, or weight redistribution. The moment you feel their base change or see grips adjusting for a sweep, your counter-sweep window opens.
 2. **Assess sweep direction and mechanics**: Quickly analyze which direction they are sweeping and what mechanical principles they are using: pushing or pulling your base, elevating your hips, or disrupting your posting hand. This determines your counter strategy and which base adjustment to apply.
-3. **Execute base adjustment**: Widen your base in the direction opposite the sweep or step your leg back to create a stable posting position. For lateral sweeps, step the threatened leg back and angle your body. For elevation sweeps, lower your hips and drive your weight forward into their guard.
+3. **Execute base adjustment**: Widen your base on the side you are being swept toward, or step your leg back to create a stable posting position. For lateral sweeps, step the threatened leg back and angle your body. For elevation sweeps, lower your hips and drive your weight forward into their guard.
 4. **Counter-grip or break critical grips**: Attack the grips enabling their sweep with aggressive grip breaks, or establish your own controlling grips on their sleeves, collar, or pants. Priority targets are sleeve grips controlling your posting arm or collar grips pulling you off balance.
 5. **Apply counter-pressure**: Drive your weight and pressure in the direction opposite their sweep vector while maintaining low center of gravity. For butterfly sweeps, drive your chest down and sprawl your legs back. For scissor sweeps, drive your shoulder into their bottom knee while circling away from their top leg.
 6. **Exploit reversal opportunity**: At the moment they are fully committed to the sweep with their weight shifted and base compromised, execute your counter by passing around their committed leg, circling to their back, or transitioning to a more dominant position. Their overcommitment creates the vulnerability you exploit.

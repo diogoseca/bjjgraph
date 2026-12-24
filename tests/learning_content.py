@@ -174,9 +174,16 @@ class LearningEmission(unittest.TestCase):
 
 
 class LearningStatic(unittest.TestCase):
-    def render(self, data):
+    def render(self, data, **page):
+        page = page or {"content_path": "Learning/Stable Learning Name"}
         return pages.load_template("Learning", "Learning.md.jinja2").render(
-            **data, reading_links=[{"title": "A focused guide", "url": "/Systems/Target-Guide"}], resolve=lambda name: name)
+            **data, **page, reading_links=[{"title": "A focused guide", "url": "/Systems/Target-Guide"}], resolve=lambda name: name)
+
+    def test_a_page_without_its_path_stops_instead_of_naming_the_home_page(self):
+        # Mutant: page_url without its guard returns https://bjjgraph.org/ for the first and //Attacker for the third.
+        for path in ({"content_path": ""}, {"no_path_at_all": True}, {"content_path": "/Attacker"}):
+            with self.subTest(path), self.assertRaisesRegex(ValueError, "page_url needs a page's content path"):
+                self.render(fixture(), **path)
 
     def test_frontmatter_preserves_tags_for_quartz_tag_routes(self):
         # The three migrated beginner guides used to carry handwritten frontmatter.

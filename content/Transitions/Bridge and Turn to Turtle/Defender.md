@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge and Turn to Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Bridge and Turn to Turtle from North-South top. Recognition cues, weight management, and counter-strategies to maintain control or take the back."
+description: "On top in North-South, meet Bridge and Turn to Turtle by sprawling your hips back and pressing down, following the turn to their back or trapping an arm."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Bridge and Turn to Turtle from North-South t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge and Turn to Turtle Defender",
-  "description": "How to defend against Bridge and Turn to Turtle from North-South top. Recognition cues, weight management, and counter-strategies to maintain control or take the back.",
+  "description": "On top in North-South, meet Bridge and Turn to Turtle by sprawling your hips back and pressing down, following the turn to their back or trapping an arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Bridge and Turn to Turtle from North-South t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

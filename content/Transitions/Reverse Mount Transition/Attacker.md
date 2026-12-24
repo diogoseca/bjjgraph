@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Reverse Mount Transition in BJJ. Attacking perspective with setup from North-South, execution steps, and counter management."
+description: "Reverse Mount Transition swaps North-South chest pressure for a seat on their torso. Your legs control the hips during the spin, then you secure an arm."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Reverse Mount Transition in BJJ. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount Transition Attacker",
-  "description": "How to execute the Reverse Mount Transition in BJJ. Attacking perspective with setup from North-South, execution steps, and counter management.",
+  "description": "Reverse Mount Transition swaps North-South chest pressure for a seat on their torso. Your legs control the hips during the spin, then you secure an arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute the Reverse Mount Transition in BJJ. Attacking pers
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

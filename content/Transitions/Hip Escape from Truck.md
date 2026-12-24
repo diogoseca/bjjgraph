@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Truck | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from truck position in BJJ. Step-by-step escape mechanics to recover half guard while defending against twister and calf slicer."
+description: "Hip Escape from Truck protects the neck, fights the boot with your free hand and frames on their upper body, then shrimps twice to draw the leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from truck position in BJJ. Step-by-step esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Truck",
-  "description": "Master the hip escape from truck position in BJJ. Step-by-step escape mechanics to recover half guard while defending against twister and calf slicer.",
+  "description": "Hip Escape from Truck protects the neck, fights the boot with your free hand and frames on their upper body, then shrimps twice to draw the leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the hip escape from truck position in BJJ. Step-by-step esc
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape from Truck", "item": "https://bjjgraph.org/Transitions/Hip-Escape-from-Truck" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the hip escape from truck position in BJJ. Step-by-step esc
   "@type": "DefinedTerm",
   "name": "Hip Escape from Truck",
   "description": "The hip escape from truck is a defensive escape that uses sequential shrimping to extract the trapped leg and recover half guard from the 10th Planet truck position while defending the twister and calf slicer threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

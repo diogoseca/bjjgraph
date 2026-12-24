@@ -1,6 +1,6 @@
 {
   "name": "Americana from Ushiro Kesa Gatame",
-  "description": "Master the Americana shoulder lock from Ushiro Kesa Gatame. Complete finishing guide covering setup, execution, counters, and safety protocols.",
+  "description": "The Americana from Ushiro Kesa Gatame attacks their far arm. Pin the wrist beside their head, thread a figure four and paint their knuckles along the mat.",
   "summary": "The Americana from Ushiro Kesa Gatame is a figure-four shoulder lock applied from the reverse scarf-hold pin, where the top player isolates the far arm and rotates the shoulder against the mat for a high-percentage finish.",
   "tags": [
     "bjj",
@@ -442,7 +442,7 @@
   },
   "defender": {
     "name": "Americana from Ushiro Kesa Gatame Defender",
-    "description": "Complete defensive guide against the Americana from Ushiro Kesa Gatame, covering recognition cues, grip defense, escape paths, and guard recovery options.",
+    "description": "In Ushiro Kesa Gatame you cannot frame on their face. Against the Americana, hold your own belt, lapel or far hip so they cannot pull your far arm away.",
     "overview": "Defending the Americana from Ushiro Kesa Gatame demands immediate recognition of the grip sequence and proactive arm protection before the figure-four is locked. The reverse orientation eliminates traditional framing options against the attacker's face, forcing the defender to rely on grip fighting, arm positioning, and precisely timed hip escapes to prevent the submission. Early intervention is critical because once the figure-four is fully secured with the wrist pinned to the mat, escape becomes exponentially more difficult. The defender's best strategy combines preventing wrist isolation through active hand fighting with systematic hip movement to disrupt the attacker's base and create space for guard recovery.",
     "key_principles": [
       "Fight the wrist control immediately upon recognition—prevention is far easier than escaping a locked figure-four grip",
@@ -491,7 +491,7 @@
     "escape_paths": [
       "Bridge toward trapped arm side to create space, execute hip escape, insert knee for half guard recovery",
       "Grip fight to prevent wrist isolation, then turn into the attacker to close distance and work to recover closed guard or half guard",
-      "If figure-four is locked but rotation has not begun, straighten the arm explosively while bridging simultaneously to break the grip configuration"
+      "If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration"
     ],
     "favorable_outcomes": [
       {

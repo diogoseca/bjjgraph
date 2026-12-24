@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag Pass to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag Pass to Side Control in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending Leg Drag Pass to Side Control, act as they let go of your leg. Slide a knee in, block the crossface with your forearm or turn in with an underhook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Drag Pass to Side Control in BJJ. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag Pass to Side Control Defender",
-  "description": "How to defend against Leg Drag Pass to Side Control in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending Leg Drag Pass to Side Control, act as they let go of your leg. Slide a knee in, block the crossface with your forearm or turn in with an underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Leg Drag Pass to Side Control in BJJ. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

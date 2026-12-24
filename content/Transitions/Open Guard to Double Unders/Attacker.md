@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Double Unders Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to enter Double Unders from Open Guard top in BJJ. Scoop both legs, elevate the hips, clasp behind the back, and stack to establish a dominant pressure-pass control."
+description: "Open Guard to Double Unders scoops both their legs onto your shoulders at once. You raise their hips, clasp behind their back and drop your chest in."
 ---
 
 
@@ -116,7 +116,7 @@ description: "How to enter Double Unders from Open Guard top in BJJ. Scoop both 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Double Unders Attacker",
-  "description": "How to enter Double Unders from Open Guard top in BJJ. Scoop both legs, elevate the hips, clasp behind the back, and stack to establish a dominant pressure-pass control.",
+  "description": "Open Guard to Double Unders scoops both their legs onto your shoulders at once. You raise their hips, clasp behind their back and drop your chest in.",
   "alternateName": ["Double Unders Entry", "Double Underhook Stack Entry"],
   "isPartOf": {
     "@type": "WebSite",
@@ -142,7 +142,7 @@ description: "How to enter Double Unders from Open Guard top in BJJ. Scoop both 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

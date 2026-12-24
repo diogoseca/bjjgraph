@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Rodeo Ride | BJJ Technique | BJJ Graph"
-description: "Master the Escape from Rodeo Ride in BJJ. Complete guide covering grip disruption, weight shift exploitation, and systematic transition to side control top."
+description: "The Escape from Rodeo Ride fights their grip on your near arm, knocks out their posted base and rotates you under them until you come out on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape from Rodeo Ride in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Rodeo Ride",
-  "description": "Master the Escape from Rodeo Ride in BJJ. Complete guide covering grip disruption, weight shift exploitation, and systematic transition to side control top.",
+  "description": "The Escape from Rodeo Ride fights their grip on your near arm, knocks out their posted base and rotates you under them until you come out on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Escape from Rodeo Ride in BJJ. Complete guide covering 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape from Rodeo Ride", "item": "https://bjjgraph.org/Transitions/Escape-from-Rodeo-Ride" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Escape from Rodeo Ride in BJJ. Complete guide covering 
   "@type": "DefinedTerm",
   "name": "Escape from Rodeo Ride",
   "description": "The Escape from Rodeo Ride is a dynamic turtle-defense transition where the bottom player strips the rider's near-arm control and exploits weight shifts to collapse their base, rotating underneath into side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

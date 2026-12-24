@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Rodeo Ride Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Bow and Arrow Choke from Rodeo Ride. Complete attacking guide with cross-collar grip setup, body extension mechanics, and step-by-step finishing sequence."
+description: "Rodeo Ride puts you across a turtled opponent. For the Bow and Arrow Choke, set the collar deep, shift your hips and take the far leg at the knee or pants."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Learn to execute the Bow and Arrow Choke from Rodeo Ride. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Rodeo Ride Attacker",
-  "description": "Learn to execute the Bow and Arrow Choke from Rodeo Ride. Complete attacking guide with cross-collar grip setup, body extension mechanics, and step-by-step finishing sequence.",
+  "description": "Rodeo Ride puts you across a turtled opponent. For the Bow and Arrow Choke, set the collar deep, shift your hips and take the far leg at the knee or pants.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to execute the Bow and Arrow Choke from Rodeo Ride. Complete
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Rodeo Ride",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rodeo-Ride"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rodeo-Ride/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rodeo-Ride/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Hook Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Hook Sweep from Butterfly Guard in BJJ. Attacking perspective with setup, angle creation, execution steps, and counter responses."
+description: "The Hook Sweep from Butterfly Guard uses your grips to break their base forward. Shift your hips to the side, lift their thigh with your hook and land on top."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Hook Sweep from Butterfly Guard in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hook Sweep Attacker",
-  "description": "How to execute Hook Sweep from Butterfly Guard in BJJ. Attacking perspective with setup, angle creation, execution steps, and counter responses.",
+  "description": "The Hook Sweep from Butterfly Guard uses your grips to break their base forward. Shift your hips to the side, lift their thigh with your hook and land on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Hook Sweep from Butterfly Guard in BJJ. Attacking p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

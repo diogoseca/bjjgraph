@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Sweep | BJJ Technique | BJJ Graph"
-description: "Master Counter Sweep defense in BJJ. Transform opponent's sweep attempts into your offensive advantage with precise timing and base mechanics."
+description: "A Counter Sweep reads their sweep from guard early, widens your base or breaks the key grip, then uses their committed weight to pass into control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Counter Sweep defense in BJJ. Transform opponent's sweep at
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Sweep",
-  "description": "Master Counter Sweep defense in BJJ. Transform opponent\u0027s sweep attempts into your offensive advantage with precise timing and base mechanics.",
+  "description": "A Counter Sweep reads their sweep from guard early, widens your base or breaks the key grip, then uses their committed weight to pass into control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Counter Sweep defense in BJJ. Transform opponent's sweep at
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Sweep", "item": "https://bjjgraph.org/Transitions/Counter-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Counter Sweep defense in BJJ. Transform opponent's sweep at
   "@type": "DefinedTerm",
   "name": "Counter Sweep",
   "description": "Counter Sweep is the top player's skill of reading and neutralizing an opponent's sweep attempt from guard, then exploiting their committed weight and momentum to pass or advance to a dominant position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -170,7 +170,7 @@ Against any sweep, the top player must recognize the early indicators: grip chan
 
 - **Assess sweep direction and mechanics**: Quickly analyze which direction they are sweeping and what mechanical principles they are using: pus...
 
-- **Execute base adjustment**: Widen your base in the direction opposite the sweep or step your leg back to create a stable posting...
+- **Execute base adjustment**: Widen your base on the side you are being swept toward, or step your leg back to create a stable pos...
 
 - **Counter-grip or break critical grips**: Attack the grips enabling their sweep with aggressive grip breaks, or establish your own controlling...
 

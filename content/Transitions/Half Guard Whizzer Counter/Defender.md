@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Whizzer Counter Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Half Guard Whizzer Counter in BJJ. Bottom-game perspective: recognize the overhook, protect your underhook, and recover guard or sweep before overhook control settles."
+description: "When you meet the Half Guard Whizzer Counter, dig your underhook deeper before the armpit seals, stay on your side or switch to the Old School sweep."
 ---
 
 
@@ -82,7 +82,7 @@ description: "How to defend the Half Guard Whizzer Counter in BJJ. Bottom-game p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Whizzer Counter Defender",
-  "description": "How to defend the Half Guard Whizzer Counter in BJJ. Bottom-game perspective: recognize the overhook, protect your underhook, and recover guard or sweep before overhook control settles.",
+  "description": "When you meet the Half Guard Whizzer Counter, dig your underhook deeper before the armpit seals, stay on your side or switch to the Old School sweep.",
   "alternateName": ["Half Guard Overhook Counter", "Whizzer over the Underhook"],
   "isPartOf": {
     "@type": "WebSite",
@@ -108,7 +108,7 @@ description: "How to defend the Half Guard Whizzer Counter in BJJ. Bottom-game p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

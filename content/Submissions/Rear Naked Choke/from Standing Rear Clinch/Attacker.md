@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Standing Rear Clinch Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master the offensive Standing RNC from Rear Clinch. Learn seatbelt-to-choke transitions, carotid compression mechanics, and standing finishing strategies for BJJ and no-gi."
+description: "The Rear Naked Choke from Standing Rear Clinch waits for their neck defense to weaken. Anchor one arm, seat the other under the chin and expand your chest."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the offensive Standing RNC from Rear Clinch. Learn seatbelt
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Standing Rear Clinch Attacker",
-  "description": "Master the offensive Standing RNC from Rear Clinch. Learn seatbelt-to-choke transitions, carotid compression mechanics, and standing finishing strategies for BJJ and no-gi.",
+  "description": "The Rear Naked Choke from Standing Rear Clinch waits for their neck defense to weaken. Anchor one arm, seat the other under the chin and expand your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Master the offensive Standing RNC from Rear Clinch. Learn seatbelt
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Standing Rear Clinch",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Standing-Rear-Clinch"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Standing-Rear-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Standing-Rear-Clinch/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Standing-Rear-Clinch/Attacker"
     }
   ]
 }

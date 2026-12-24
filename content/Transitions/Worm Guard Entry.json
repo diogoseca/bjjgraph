@@ -1,7 +1,7 @@
 {
   "name": "Worm Guard Entry",
   "summary": "Worm Guard Entry is the gi-only transition where the bottom player threads the opponent's extracted lapel under their lead thigh and wraps it to their own shin, locking that leg to set up Worm Guard sweeps and back takes.",
-  "description": "Learn Worm Guard Entry in BJJ. Step-by-step lapel threading from Lapel Guard to Worm Guard with sweeps and back takes. Essential gi guard transition.",
+  "description": "For the Worm Guard Entry, pull out their lapel, hip escape, feed it under their lead thigh, catch it around your shin and take up all the slack.",
   "tags": [
     "bjj",
     "transition",
@@ -96,7 +96,7 @@
   ],
   "attacker": {
     "name": "Worm Guard Entry Attacker",
-    "description": "How to execute Worm Guard Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Worm Guard Entry threads their pulled-out lapel under their lead thigh and wraps it to your shin. That locks the leg for sweeps and back takes from bottom.",
     "overview": "Worm Guard Entry is the foundational transition within the lapel guard system that transforms a basic lapel grip into one of modern gi grappling's most powerful control configurations. From Lapel Guard bottom, the practitioner feeds the opponent's extracted lapel under and around their lead leg, threading it through to the far side and connecting it to their own shin or foot. This creates the characteristic Worm Guard weave that pins the opponent's leg to the bottom player's lower body, generating massive mechanical advantage for sweeps and back takes.\n\nThe entry requires precise timing and lapel management. The bottom player must maintain sufficient lapel material, control distance with leg frames, and identify the correct moment to thread the fabric around the opponent's leg. The ideal window opens when the opponent attempts to stand, steps their lead leg forward into passing range, or shifts their weight backward. Each of these reactions creates space between the opponent's leg and the mat that allows the lapel to travel underneath.\n\nStrategically, completing the Worm Guard Entry represents a significant positional upgrade. While basic Lapel Guard offers control, the Worm Guard configuration locks the opponent's lead leg in place, severely limiting their passing options and loading powerful sweep mechanics. The position creates true dilemmas where defending the sweep exposes the back, and defending the back take opens sweep opportunities. For gi competitors, this entry is a gateway to an entire attacking subsystem that rewards technical precision over athleticism.",
     "key_principles": [
       "Extract sufficient lapel material before attempting the thread—at least a full arm's length of slack is needed to complete the weave around the opponent's leg",
@@ -387,7 +387,7 @@
   },
   "defender": {
     "name": "Worm Guard Entry Defender",
-    "description": "How to defend against Worm Guard Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Stopping Worm Guard Entry means keeping your lapel tucked. Once it is out, strip it, backstep your lead leg from the weave or drive in to close the gap.",
     "overview": "Defending the Worm Guard Entry requires understanding that the bottom player needs three things to complete the threading sequence: sufficient lapel material, a clear channel under your lead thigh, and time to feed the fabric through. Your defensive strategy targets at least one of these requirements. The most effective defense is prevention—addressing the lapel extraction before it reaches the threading phase. Once the bottom player has a fistful of your lapel with slack, you are already playing their game. Early grip fighting to control or retuck your lapel is far more energy-efficient than trying to strip a half-completed weave.\n\nWhen prevention fails and the bottom player begins threading, your options narrow but remain effective if timed correctly. Backstep immediately to remove your lead leg from the threading channel, strip the lapel grip before it connects to their shin, or drive heavy forward pressure to compress the space they need. Each counter creates a different positional outcome, so choose based on your passing style and the specific stage of the entry. The critical window is between the moment the lapel passes under your thigh and the moment it connects to their shin—once tension is established in a complete Worm Guard weave, defensive options become significantly more difficult and energy-intensive.",
     "key_principles": [
       "Prevent lapel extraction entirely by maintaining posture and retucking your lapel into your belt before the bottom player can accumulate slack material",

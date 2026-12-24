@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Half Guard in BJJ. Complete guide with safety protocols, setup from underhook battle, finishing mechanics. Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Kimura from Half Guard grows out of the underhook fight on the bottom. Take the wrist, lock the figure-four and walk your shoulders to an angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Half Guard in BJJ. Complete guide with safe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Half Guard",
-  "description": "Master the Kimura from Half Guard in BJJ. Complete guide with safety protocols, setup from underhook battle, finishing mechanics. Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Kimura from Half Guard grows out of the underhook fight on the bottom. Take the wrist, lock the figure-four and walk your shoulders to an angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Half Guard in BJJ. Complete guide with safe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Half Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Half Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Half-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Kimura from Half Guard in BJJ. Complete guide with safe
   "@type": "DefinedTerm",
   "name": "Kimura from Half Guard",
   "description": "The Kimura from Half Guard is a figure-four shoulder lock attacked from bottom half guard that rotates the opponent's arm behind their back, creating a trilemma between submission, sweep, and back take.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

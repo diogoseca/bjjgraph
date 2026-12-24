@@ -1,6 +1,6 @@
 {
   "name": "Tarikoplata from Closed Guard",
-  "description": "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submission combining omoplata mechanics with wrist control for devastating compound shoulder attacks.",
+  "description": "With the Tarikoplata from Closed Guard, you first set an Omoplata. Then take the wrist, angle your hips, turn the wrist and slowly extend into the shoulder.",
   "tags": [
     "bjj",
     "submission",
@@ -163,7 +163,7 @@
   ],
   "attacker": {
     "name": "Tarikoplata Attacker",
-    "description": "How to execute Tarikoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Tarikoplata from Closed Guard adds a second lever to the Omoplata. Your hips drive the shoulder while your grip on the wrist stops them rolling free.",
     "overview": "The Tarikoplata is an advanced shoulder lock submission that combines the mechanics of the omoplata with additional wrist control and torque. Named after Tarik Hopstock, this technique represents an evolution of the traditional omoplata position, adding a second lever through wrist manipulation to create a devastating shoulder attack. The submission works by trapping the opponent's arm in an omoplata configuration while simultaneously controlling and twisting their wrist, creating a compound lock that attacks both the shoulder joint and rotator cuff. This technique is particularly effective when the opponent attempts to defend the traditional omoplata by posturing or rolling, as the added wrist control prevents these common escape routes. The Tarikoplata has gained significant traction in modern no-gi grappling and is a staple of innovative guard systems, particularly within the 10th Planet Jiu-Jitsu methodology. The submission requires excellent hip mobility, precise timing, and thorough understanding of omoplata mechanics before attempting the wrist control variation.",
     "key_principles": [
       "Establish traditional omoplata control before adding wrist manipulation",
@@ -520,7 +520,7 @@
   },
   "defender": {
     "name": "Tarikoplata Defender",
-    "description": "How to defend against Tarikoplata in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Tarikoplata from Closed Guard means keeping your wrist from them. Clasp your hands, tuck it to your chest and do not roll forward once it is held.",
     "overview": "Defending the tarikoplata requires recognizing the threat early and acting decisively before the compound lock is fully established. The tarikoplata is most dangerous once both control vectors - the omoplata hip pressure and wrist rotation - are coordinated, so your defensive window narrows rapidly once the attacker secures the wrist grip. Unlike defending a standard omoplata where rolling forward is a viable escape, the tarikoplata's wrist control makes forward rolls extremely dangerous, as the rotational torque on the shoulder amplifies dramatically during any rolling attempt. Your primary defensive strategy must focus on preventing wrist isolation in the first place, and if that fails, on extracting your arm before the attacker can coordinate both pressure vectors. Understanding the attacker's progression sequence - omoplata establishment, wrist grip, hip adjustment, coordinated finish - gives you specific windows where defensive action is most effective. The earliest intervention produces the highest success rate, while late-stage defense against a fully locked tarikoplata carries significant injury risk and should prioritize tapping over fighting a losing position.",
     "key_principles": [
       "Deny wrist isolation at all costs - grip your own hand, tuck your wrist, or pin it against your body to prevent the attacker from establishing the second lever",
@@ -632,9 +632,9 @@
       },
       {
         "question": "When should you stop escaping and tap in a tarikoplata?",
-        "answer": "You should tap immediately once both pressure vectors are coordinated - meaning you feel simultaneous hip extension driving into your shoulder and wrist rotation turning your palm toward your head. Once the attacker achieves perpendicular hip angle with synchronized wrist torque, the compound lock can damage the rotator cuff and labrum faster than your nervous system can process pain signals. No late-stage defensive technique offers sufficient probability of escape to justify the catastrophic injury risk. Tapping early is not a sign of weakness but a recognition that the submission has been achieved and continued resistance risks permanent damage.",
+        "answer": "You should tap immediately once their leg pins your shoulder, your wrist is controlled and you cannot free the arm. Do not wait until the hip drive and the wrist rotation work together. Once the attacker achieves perpendicular hip angle with synchronized wrist torque, the compound lock can damage the rotator cuff and labrum faster than your nervous system can process pain signals. No late-stage defensive technique offers sufficient probability of escape to justify the catastrophic injury risk. Tapping early is not a sign of weakness but a recognition that the submission has been achieved and continued resistance risks permanent damage.",
         "safety_critical": true,
-        "answer_line": "Hip drive and wrist torque sync",
+        "answer_line": "Arm locked and you can't free it",
         "distractors": {
           "plausible": [
             "Only when you feel sharp pain",

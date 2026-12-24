@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fighting from Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute hand fighting defense from back control in BJJ. Complete attacking guide with two-on-one grip methodology, chin protection, and escape integration."
+description: "Hand Fighting from Back means catching the choking wrist with both hands, pulling it away from your neck and working your hips free while you clear the hooks."
 ---
 
 
@@ -136,7 +136,7 @@ description: "How to execute hand fighting defense from back control in BJJ. Com
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fighting from Back Attacker",
-  "description": "How to execute hand fighting defense from back control in BJJ. Complete attacking guide with two-on-one grip methodology, chin protection, and escape integration.",
+  "description": "Hand Fighting from Back means catching the choking wrist with both hands, pulling it away from your neck and working your hips free while you clear the hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "How to execute hand fighting defense from back control in BJJ. Com
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -67,7 +67,7 @@ description: "Defend against the High Elbow Guillotine from Guillotine Control. 
       "name": "What is the safest way to tap to the High Elbow Guillotine and when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap clearly by slapping the attacker's body, your own body, or the mat with your hand, or by verbal signal. Tap immediately when you feel bilateral carotid compression with the elbow fully elevated and your escape attempts have failed. Do not attempt to tough out a locked blood choke—the window from full compression to unconsciousness is five to ten seconds. A clear early tap prevents injury and allows you to resume training safely."
+        "text": "Tap clearly by slapping the attacker's body, your own body, or the mat with your hand, or by verbal signal. Tap immediately when you feel bilateral carotid compression and you cannot loosen it. Do not attempt to tough out a locked blood choke—the window from full compression to unconsciousness is five to ten seconds. A clear early tap prevents injury and allows you to resume training safely."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defend against the High Elbow Guillotine from Guillotine Control. 
       "name": "What defensive options are available when the attacker has fully locked the high elbow position?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the elbow reaches full ceiling height with bilateral carotid compression, your options are extremely limited. Your best chance is turning hard into the choking arm to reduce bilateral compression to single-side pressure, buying seconds to strip the wrist grip. If the attacker has closed guard locked, you can attempt to open the guard and pass to threaten a Von Flue counter. However, if neither escape is working within a few seconds, you must tap immediately to prevent loss of consciousness."
+        "text": "Once the elbow reaches full ceiling height with bilateral carotid compression, your options are extremely limited. Your best chance is turning hard into the choking arm to reduce bilateral compression to single-side pressure, buying seconds to strip the wrist grip. If the attacker has closed guard locked, you can attempt to open the guard and pass to threaten a Von Flue counter. However, if this does not loosen the choke at once, tap immediately: the window to unconsciousness is too short to outlast."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend against the High Elbow Guillotine from Guillotine Control. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "High Elbow Guillotine from Guillotine Control",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Guillotine-Control"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Guillotine-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Guillotine-Control/Defender"
     }
   ]
 }
@@ -329,7 +329,7 @@ Allow the attacker to maintain the guillotine grip while passing their guard to 
 - **Consequence**: Single-hand defense lacks the strength to strip the grip against a fully committed two-arm choke. The posting hand provides no defensive value against neck compression.
 - **Correction**: Commit both hands to the choking wrist for maximum stripping power. Accept temporary positional disadvantage to survive the submission—you cannot be passed if you are unconscious.
 
-### 4. Waiting too long to tap when the choke is locked and escape attempts have failed
+### 4. Waiting too long to tap when the choke is locked
 
 - **Consequence**: Blood chokes produce unconsciousness within five to ten seconds of full bilateral compression. Delayed tapping risks involuntary loss of consciousness and potential injury.
 - **Correction**: Tap immediately and decisively when you feel bilateral carotid compression with no available escape path. There is no benefit to resisting a locked blood choke—the window to unconsciousness is too short to outlast.

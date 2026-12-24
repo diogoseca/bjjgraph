@@ -4,7 +4,7 @@
 
 ---
 title: "Tomahawk Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Tomahawk Sweep in BJJ. Attacking perspective with setup, execution steps, and counters from X-Guard."
+description: "For the Tomahawk Sweep, hold their sleeve and turn your hips off center before the chop. Follow their fall right away so your chest lands on them in Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Tomahawk Sweep in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tomahawk Sweep Attacker",
-  "description": "How to execute Tomahawk Sweep in BJJ. Attacking perspective with setup, execution steps, and counters from X-Guard.",
+  "description": "For the Tomahawk Sweep, hold their sleeve and turn your hips off center before the chop. Follow their fall right away so your chest lands on them in Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Tomahawk Sweep in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

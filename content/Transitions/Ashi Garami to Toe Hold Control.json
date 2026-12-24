@@ -89,7 +89,7 @@
   ],
   "attacker": {
     "name": "Ashi Garami to Toe Hold Control Attacker",
-    "description": "How to enter Toe Hold Control from Ashi Garami in BJJ. Attacker guide to switching the ankle lock grip into a figure-four toe hold while keeping knee-line control.",
+    "description": "The Ashi Garami to Toe Hold Control switches grips while your legs keep their knee. Open the ankle grip, reach over the instep and clasp a figure four.",
     "overview": "As the attacker you begin already inside ashi garami with the entanglement doing the heavy lifting: the opponent's foot is committed past your hip, their knee is trapped between your legs, and your hooks control their hip and far leg. Your task in this transition is narrow and mechanical - convert your grip from the straight-ankle-lock blade configuration into a figure-four around the foot itself, isolating the ankle for rotation. The single most important idea is that you never trade away the entanglement to chase the new grip; the legs keep working while the hands change targets.\n\nThe entry is most reliable as a reaction rather than a forced setup. When the defender points their toes and rotates their heel inward to defend your straight ankle lock, they orient the foot perfectly for the toe hold. You read that rotation, thread your inside hand over the top of their foot to cup the toes, clasp your other wrist underneath, and rotate the foot toward their backside as you elevate. Done well, the defender's own ankle-lock defense is what feeds you the finish, and the chain between ankle lock and toe hold becomes a continuous threat they cannot solve by simply turning the foot.\n\nBecause the toe hold attacks ligaments quickly, control discipline matters more than speed. Establish the figure-four and the knee-line control completely before adding any rotational tension, then apply pressure progressively so your partner has a clear, early tap window. Rushing the rotation before the foot is fully isolated is both the most common failure and the most common cause of injury in this transition.",
     "key_principles": [
       "Preserve the ashi garami entanglement throughout the grip switch - the legs keep controlling the knee line while the hands change targets",
@@ -306,7 +306,7 @@
   },
   "defender": {
     "name": "Ashi Garami to Toe Hold Control Defender",
-    "description": "How to defend the toe hold entry from Ashi Garami in BJJ. Recognize the grip switch, fight the foot grip, and clear the knee line before the figure-four locks.",
+    "description": "Defending the Ashi Garami to Toe Hold Control, act as the grip switches. Strip the reaching hand, straighten the leg to clear the knee, or roll toward that leg.",
     "overview": "As the defender you are the player whose leg is trapped in ashi garami, and your priority is to prevent the attacker from converting their ankle-lock control into a toe hold by isolating your foot. The decisive moment is the grip switch itself: when the attacker releases their straight-ankle-lock blade grip to reach over the top of your foot, you have a brief window where their upper-body control is incomplete. Recognizing that release and reacting before the figure-four clasps is the difference between escaping cleanly and being locked into toe hold control.\n\nYour defense works on two fronts at once. First, deny the foot - keep your foot moving, jam your toes down, and grip-fight the hand that tries to thread over your instep so the attacker can never cup your toes. Second, attack the entanglement - because the attacker must keep their legs pinning your knee line throughout the switch, anything you do to free your knee or clear the entanglement strips the platform out from under the attack entirely. The most reliable escapes free the knee line rather than just fighting the hands.\n\nAbove all, manage risk. The toe hold injures fast, so you must distinguish between a position you can still escape and a finish that is already locked and rotating. If the figure-four is set and the rotation is on with no escape available, tap immediately - ankle ligaments do not give meaningful warning, and no training round or match is worth a long-term injury.",
     "key_principles": [
       "Recognize the grip switch - the attacker releasing the ankle-lock blade grip to reach over your foot is the moment to react",
@@ -410,8 +410,8 @@
       },
       {
         "question": "When should you stop trying to escape and tap instead?",
-        "answer": "Tap immediately once the figure-four is locked, your foot is isolated, and rotational pressure is being applied with no escape available. Toe holds attack the ankle ligaments through rotation and damage them within fractions of a second with almost no warning. Distinguishing a still-escapable position from an already-locked finish - and tapping early on the latter - is what protects your ankle from a serious, slow-healing injury.",
-        "answer_line": "Locked, isolated, pressure on",
+        "answer": "Tap immediately once the figure-four is locked on your isolated foot and you cannot free it at once; do not wait for the rotation. Toe holds attack the ankle ligaments through rotation and damage them within fractions of a second with almost no warning. Distinguishing a still-escapable position from an already-locked finish - and tapping early on the latter - is what protects your ankle from a serious, slow-healing injury.",
+        "answer_line": "Locked, isolated, can't free it",
         "distractors": {
           "plausible": [
             "Tap only if it truly hurts",

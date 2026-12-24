@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Leg Entanglement | BJJ Technique | BJJ Graph"
-description: "Master the Guard Pass from Leg Entanglement in BJJ. Complete guide to leg extraction, hook clearing, and systematic passing to side control from top leg lock positions."
+description: "Guard Pass from Leg Entanglement leaves the leg locks behind. You anchor on their upper body, strip the worst hook first and drive your hips past."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guard Pass from Leg Entanglement in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Leg Entanglement",
-  "description": "Master the Guard Pass from Leg Entanglement in BJJ. Complete guide to leg extraction, hook clearing, and systematic passing to side control from top leg lock positions.",
+  "description": "Guard Pass from Leg Entanglement leaves the leg locks behind. You anchor on their upper body, strip the worst hook first and drive your hips past.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Guard Pass from Leg Entanglement in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pass from Leg Entanglement", "item": "https://bjjgraph.org/Transitions/Guard-Pass-from-Leg-Entanglement" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Guard Pass from Leg Entanglement in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Guard Pass from Leg Entanglement",
   "description": "The Guard Pass from Leg Entanglement is a top-position transition in which the passer safely extracts their trapped leg, clears the opponent's hooks, and advances to side control rather than trading leg-lock attacks from the entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

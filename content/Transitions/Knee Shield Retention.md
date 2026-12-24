@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Shield Retention | BJJ Technique | BJJ Graph"
-description: "Master Knee Shield Retention in BJJ. Essential half guard defensive framework for maintaining structure against passing pressure with dynamic frames."
+description: "Knee Shield Retention keeps you on your side with a shin across them, a hand on their sleeve or wrist and your lower leg locked round the trapped one."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Knee Shield Retention in BJJ. Essential half guard defensiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Shield Retention",
-  "description": "Master Knee Shield Retention in BJJ. Essential half guard defensive framework for maintaining structure against passing pressure with dynamic frames.",
+  "description": "Knee Shield Retention keeps you on your side with a shin across them, a hand on their sleeve or wrist and your lower leg locked round the trapped one.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Knee Shield Retention in BJJ. Essential half guard defensiv
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Shield Retention", "item": "https://bjjgraph.org/Transitions/Knee-Shield-Retention" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Knee Shield Retention in BJJ. Essential half guard defensiv
   "@type": "DefinedTerm",
   "name": "Knee Shield Retention",
   "description": "Knee Shield Retention is the active half guard defense where the bottom player uses their top-leg shin as a dynamic frame against the opponent's torso, preserving distance to block pressure passing while opening sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

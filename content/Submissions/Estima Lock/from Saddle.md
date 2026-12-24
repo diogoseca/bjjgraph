@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock from Saddle | BJJ Submission | BJJ Graph"
-description: "Learn the Estima Lock from Saddle position with expert finishing mechanics, grip details, safety protocols, and defensive strategies for BJJ practitioners."
+description: "From Saddle, the Estima Lock catches a foot flexed to escape your heel hook threat. Seal it in your armpit, elbow to ribs, and extend your back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Estima Lock from Saddle position with expert finishing m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock from Saddle",
-  "description": "Learn the Estima Lock from Saddle position with expert finishing mechanics, grip details, safety protocols, and defensive strategies for BJJ practitioners.",
+  "description": "From Saddle, the Estima Lock catches a foot flexed to escape your heel hook threat. Seal it in your armpit, elbow to ribs, and extend your back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the Estima Lock from Saddle position with expert finishing m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Estima Lock from Saddle", "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Estima Lock from Saddle", "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Saddle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Learn the Estima Lock from Saddle position with expert finishing m
   "@type": "DefinedTerm",
   "name": "Estima Lock from Saddle",
   "description": "The Estima Lock from Saddle is a foot lock that seals the opponent's foot in your armpit and forces dorsiflexion through back extension, attacking the Lisfranc joint and ankle ligaments as the highest-percentage counter to heel hook defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

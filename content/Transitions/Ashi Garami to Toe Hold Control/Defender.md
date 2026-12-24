@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami to Toe Hold Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the toe hold entry from Ashi Garami in BJJ. Recognize the grip switch, fight the foot grip, and clear the knee line before the figure-four locks."
+description: "Defending the Ashi Garami to Toe Hold Control, act as the grip switches. Strip the reaching hand, straighten the leg to clear the knee, or roll toward that leg."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend the toe hold entry from Ashi Garami in BJJ. Recogniz
       "name": "When should you stop trying to escape and tap instead?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately once the figure-four is locked, your foot is isolated, and rotational pressure is being applied with no escape available. Toe holds attack the ankle ligaments through rotation and damage them within fractions of a second with almost no warning. Distinguishing a still-escapable position from an already-locked finish - and tapping early on the latter - is what protects your ankle from a serious, slow-healing injury."
+        "text": "Tap immediately once the figure-four is locked on your isolated foot and you cannot free it at once; do not wait for the rotation. Toe holds attack the ankle ligaments through rotation and damage them within fractions of a second with almost no warning. Distinguishing a still-escapable position from an already-locked finish - and tapping early on the latter - is what protects your ankle from a serious, slow-healing injury."
       }
     }
   ]
@@ -88,7 +88,7 @@ description: "How to defend the toe hold entry from Ashi Garami in BJJ. Recogniz
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami to Toe Hold Control Defender",
-  "description": "How to defend the toe hold entry from Ashi Garami in BJJ. Recognize the grip switch, fight the foot grip, and clear the knee line before the figure-four locks.",
+  "description": "Defending the Ashi Garami to Toe Hold Control, act as the grip switches. Strip the reaching hand, straighten the leg to clear the knee, or roll toward that leg.",
   "alternateName": ["Toe Hold Entry from Ashi Garami", "Ashi Garami Toe Hold Switch"],
   "isPartOf": {
     "@type": "WebSite",
@@ -114,7 +114,7 @@ description: "How to defend the toe hold entry from Ashi Garami in BJJ. Recogniz
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

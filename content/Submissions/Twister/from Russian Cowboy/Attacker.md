@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Russian Cowboy Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Twister Finish in BJJ. Attacking perspective with setup from Russian Cowboy, execution steps, and counters."
+description: "The Twister from Russian Cowboy turns their shoulders against their held hips. After the figure four, let go of the seatbelt and slide your arm to the head."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Twister Finish in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Russian Cowboy Attacker",
-  "description": "How to execute the Twister Finish in BJJ. Attacking perspective with setup from Russian Cowboy, execution steps, and counters.",
+  "description": "The Twister from Russian Cowboy turns their shoulders against their held hips. After the figure four, let go of the seatbelt and slide your arm to the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute the Twister Finish in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Twister from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Russian-Cowboy/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Russian-Cowboy/Attacker"
     }
   ]
 }

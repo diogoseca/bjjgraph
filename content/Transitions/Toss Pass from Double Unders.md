@@ -4,7 +4,7 @@
 
 ---
 title: "Toss Pass from Double Unders | BJJ Technique | BJJ Graph"
-description: "Master the Toss Pass from Double Unders in BJJ. Explosive guard pass redirecting opponent's legs laterally to establish dominant side control position."
+description: "Faster than a stack, the Toss Pass from Double Unders presses into their thighs, then turns your hips to throw both legs aside and drops you into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toss Pass from Double Unders in BJJ. Explosive guard pa
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toss Pass from Double Unders",
-  "description": "Master the Toss Pass from Double Unders in BJJ. Explosive guard pass redirecting opponent\u0027s legs laterally to establish dominant side control position.",
+  "description": "Faster than a stack, the Toss Pass from Double Unders presses into their thighs, then turns your hips to throw both legs aside and drops you into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Toss Pass from Double Unders in BJJ. Explosive guard pa
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toss Pass from Double Unders", "item": "https://bjjgraph.org/Transitions/Toss-Pass-from-Double-Unders" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Toss Pass from Double Unders in BJJ. Explosive guard pa
   "@type": "DefinedTerm",
   "name": "Toss Pass from Double Unders",
   "description": "The Toss Pass from Double Unders is an explosive guard pass in which the top player uses bilateral underhook control to fling the opponent's trapped legs laterally to one side, clearing them to land directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -117,7 +117,7 @@ Strategic deployment of the toss pass is most effective when paired with standar
 
 - Commit fully to the toss direction with no hesitation, as partial commitment allows the defender time to adjust their frames
 
-- Follow the toss immediately with chest-to-mat contact on the passing side to eliminate guard recovery space
+- Follow the toss immediately with chest-to-chest contact on the passing side to eliminate guard recovery space
 
 - Select toss direction based on opponent's weaker frame side and your preferred side control configuration
 
@@ -137,7 +137,7 @@ Strategic deployment of the toss pass is most effective when paired with standar
 
 - **Execute the toss**: Explosively rotate your hips toward the toss direction while sweeping your arms laterally, redirecti...
 
-- **Follow through to the mat**: Immediately after the legs clear, drop your chest to the mat on the passing side. Your near arm driv...
+- **Follow through to the mat**: Immediately after the legs clear, drop your chest onto theirs from the passing side. Your near arm d...
 
 - **Consolidate side control**: Establish crossface with your near arm driving forearm pressure across the opponent's jaw and neck. ...
 
@@ -153,9 +153,9 @@ Strategic deployment of the toss pass is most effective when paired with standar
   - Consequence: Opponent's defensive frames are not loaded in the vertical plane, allowing them to easily redirect their resistance laterally to match the toss direction
   - Correction: Drive sustained forward pressure for minimum 2-3 seconds before initiating the toss, forcing the opponent to commit their frames to vertical resistance
 
-- **Failing to follow through with immediate chest-to-mat contact after the toss**
+- **Failing to follow through with immediate chest-to-chest contact after the toss**
   - Consequence: Creates a gap between the toss completion and side control establishment that allows the opponent to insert a knee, create frames, or hip escape to recover guard
-  - Correction: Treat the toss and follow-through as one continuous motion - your chest should hit the mat on the passing side within one second of the legs clearing
+  - Correction: Treat the toss and follow-through as one continuous motion - your chest should land on theirs within one second of the legs clearing
 
 
 </section>

@@ -1,6 +1,6 @@
 {
   "name": "Rear Triangle to Armbar",
-  "description": "Master the Rear Triangle to Armbar transition in BJJ. Convert back triangle control into high-percentage armbar setups using hip rotation and arm isolation mechanics.",
+  "description": "When the choke from Rear Triangle is defended, keep the trapped arm, turn your hips side on and swing a leg over their face to reach Armbar Control.",
   "summary": "Rear Triangle to Armbar is a back-control submission transition that abandons the rear triangle choke to attack the trapped arm, pivoting the hips perpendicular and swinging a leg over the opponent's face to lock in armbar control.",
   "tags": [
     "bjj",
@@ -519,8 +519,8 @@
       },
       {
         "question": "They have completed the armbar control on you: highest-priority defensive action?",
-        "answer": "Immediately rotate your trapped arm so the thumb points toward the ceiling and bend the elbow as deeply as possible, pulling your wrist toward your shoulder using your free hand for assistance. Simultaneously begin turning your body toward the trapped arm side and look to control the attacker's leg across your face with your free hand. The arm bend prevents the finish, the thumb rotation strengthens the elbow structure, and the body turn begins creating the angle needed for escape sequences like the hitchhiker.",
-        "answer_line": "Thumb up, bend elbow, pull in",
+        "answer": "Immediately bend the elbow as deeply as possible, pulling your wrist toward your shoulder using your free hand for assistance. Simultaneously begin turning your body toward the trapped arm side and look to control the attacker's leg across your face with your free hand. The arm bend prevents the finish, and the body turn begins creating the angle needed for escape sequences like the hitchhiker.",
+        "answer_line": "Bend elbow, pull your wrist in",
         "distractors": {
           "plausible": [
             "Grab own belt to lock arm",

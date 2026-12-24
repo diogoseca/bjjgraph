@@ -1,6 +1,6 @@
 {
   "name": "Kneebar from Ushiro",
-  "description": "Master Kneebar from Ushiro Ashi-Garami. Step-by-step execution with hip rotation mechanics. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Kneebar from Ushiro Ashi-Garami comes when the opponent straightens the leg to save the heel. Hold the ankle, pivot and pinch your knees.",
   "tags": [
     "bjj",
     "transition",
@@ -83,7 +83,7 @@
   ],
   "attacker": {
     "name": "Kneebar from Ushiro Attacker",
-    "description": "How to execute Kneebar from Ushiro in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Kneebar from Ushiro punishes a leg straightened to hide the heel. From Ushiro Ashi-Garami, set their knee over your hip and pull the ankle in.",
     "overview": "The Kneebar from Ushiro Ashi-Garami exploits the unique reversed leg entanglement geometry to attack the opponent's knee joint when heel hook finishing becomes unavailable or when the opponent defends by straightening their leg. This transition capitalizes on the natural body positioning of ushiro ashi-garami where the attacker's hips are already aligned perpendicular to the opponent's trapped leg, creating favorable leverage for hyperextension attacks on the knee.\n\nThe technique becomes particularly viable when the opponent commits to heel hook defense by keeping their foot flexed and pulling their heel away, which simultaneously straightens their leg and creates the mechanical prerequisites for kneebar application. Rather than fighting for heel exposure against a skilled defender, the kneebar provides an alternative attack that uses their defensive posture against them. The reversed hip position in ushiro creates a slightly different finishing angle than standard ashi-garami kneebars, requiring specific adjustments to hip placement and leg control.\n\nStrategically, the kneebar from ushiro functions as a chain attack within the leg entanglement system, forcing opponents to defend multiple threat vectors simultaneously. Defenders who focus exclusively on heel hook prevention often neglect proper knee alignment, creating windows for kneebar entry. This dilemma-based approach maximizes offensive efficiency from positions that might otherwise become defensive stalemates when facing sophisticated heel hook defense.",
     "key_principles": [
       "Attack the kneebar when opponent straightens their leg during heel hook defense",
@@ -378,7 +378,7 @@
         }
       }
     ],
-    "safety_considerations": "The kneebar attacks the knee joint, which contains ligaments (ACL, PCL, MCL, LCL) and meniscus that can suffer serious injury from hyperextension. Unlike heel hooks where damage occurs rapidly, kneebars provide slightly more warning sensation, but training partners must still tap early and attackers must apply pressure progressively. Never crank kneebars explosively. In training, apply pressure slowly and release immediately upon tap. Partners should tap at the first sensation of joint stress rather than testing flexibility limits. Practitioners with previous knee injuries should inform training partners and consider limiting kneebar training. The technique should not be attempted on an unwilling or unaware partner. Ensure adequate warm-up before leg lock training to reduce injury risk.",
+    "safety_considerations": "The kneebar attacks the knee joint, which contains ligaments (ACL, PCL, MCL, LCL) and meniscus that can suffer serious injury from hyperextension. Training partners must tap early and attackers must apply pressure progressively. Never crank kneebars explosively. In training, apply pressure slowly and release immediately upon tap. Partners should tap at the first sensation of joint stress rather than testing flexibility limits. Practitioners with previous knee injuries should inform training partners and consider limiting kneebar training. The technique should not be attempted on an unwilling or unaware partner. Ensure adequate warm-up before leg lock training to reduce injury risk.",
     "clips": [
       {
         "id": "g3j7TZYoW14",
@@ -394,7 +394,7 @@
   },
   "defender": {
     "name": "Kneebar from Ushiro Defender",
-    "description": "How to defend against Kneebar from Ushiro in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Caught by the Kneebar from Ushiro, bend your leg as their hips pivot. Fight the ankle grip, turn toward them, then pull free or roll through to the top.",
     "overview": "Defending the kneebar from ushiro ashi-garami requires understanding how the attacker exploits your heel hook defense to transition into knee hyperextension. The most dangerous aspect of this attack is that it punishes the very defensive posture you adopt against heel hooks - straightening your leg and flexing your foot. Recognizing the transition early, before the attacker completes their hip pivot and establishes perpendicular alignment, is the single most important factor in successful defense.\n\nThe defender's primary strategic objective is to prevent the attacker from achieving the perpendicular hip position with proper knee pinch. Once the attacker's hips are fully rotated and their knees are squeezing above and below your knee joint, escape becomes significantly more difficult and dangerous. Early-phase defense focuses on disrupting the hip pivot through leg bending, hip rotation, and grip fighting. Late-phase defense shifts to emergency extraction and positional recovery before the hyperextension becomes critical.\n\nThe fundamental defensive dilemma is that protecting your heel from heel hook exposure often creates the straight leg alignment the kneebar requires. Skilled defenders learn to maintain heel protection while simultaneously managing knee alignment, using subtle knee bending and hip rotation to deny both attack angles. This dual awareness transforms kneebar defense from a reactive scramble into a proactive positional management system that prevents the attacker from ever establishing clean finishing mechanics.",
     "key_principles": [
       "Bend your knee immediately when you feel the attacker begin their hip pivot - a bent leg cannot be hyperextended",
@@ -532,12 +532,12 @@
       },
       {
         "question": "When should you consider tapping rather than continuing to defend the kneebar from ushiro?",
-        "answer": "Tap when the attacker has achieved full perpendicular alignment with knees pinched and is bridging with your ankle locked tight against their chest, especially if your knee is pointing toward the ceiling and you cannot rotate it inward. Also tap immediately if you feel any sharp pain, popping sensation, or significant pressure on the knee joint. Kneebars can cause serious ligament damage and the risk of injury is never worth prolonged resistance against a fully established position.",
-        "answer_line": "Tap at sharp pain, pop, or pressure",
+        "answer": "If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift, and do not wait for pain or a pop. The sign comes earlier: they are square to your leg with knees pinched, your ankle is locked tight against their chest, and your knee points toward the ceiling and will not turn inward. Kneebars can cause serious ligament damage and the risk of injury is never worth prolonged resistance against a fully established position.",
+        "answer_line": "Leg straight, it will not bend",
         "distractors": {
           "plausible": [
-            "Only once the knee is fully locked",
-            "The moment they catch your foot"
+            "At the first sharp pain",
+            "After one more pull on the leg"
           ],
           "trap": [
             "Tough it out and keep escaping"

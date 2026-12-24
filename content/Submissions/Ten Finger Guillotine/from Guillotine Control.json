@@ -1,6 +1,6 @@
 {
   "name": "Ten Finger Guillotine from Guillotine Control",
-  "description": "Master the Ten Finger Guillotine from Guillotine Control in BJJ. Setup, grip mechanics, finishing details, and defensive counters for this high-percentage choke.",
+  "description": "In the Ten Finger Guillotine from Guillotine Control, the head is already held. Check arm depth, pull their head to your chest and weave your fingers together.",
   "tags": [
     "bjj",
     "submission",
@@ -152,7 +152,7 @@
   ],
   "attacker": {
     "name": "Ten Finger Guillotine from Guillotine Control Attacker",
-    "description": "How to finish the Ten Finger Guillotine from Guillotine Control. Grip mechanics, finishing sequence, and counter-responses for this choke.",
+    "description": "The Ten Finger Guillotine from Guillotine Control laces all your fingers around the neck. Set the arm deep, keep your elbows in, shrug and arch your back.",
     "overview": "Attacking with the Ten Finger Guillotine from Guillotine Control requires a systematic approach that prioritizes grip depth and alignment before committing to the interlocked finger configuration. Because Guillotine Control is already established, the attacker's primary task shifts from catching the neck to optimizing the choking angle and sealing the finish. The interlaced ten finger grip creates a unified compression ring around the neck that is extremely resistant to hand fighting and peeling defenses. The attacker must coordinate upper body squeeze with lower body control—whether through closed guard, sprawl pressure, or hip positioning—to prevent the opponent from creating the space needed to posture out or extract their head. Timing the grip transition from initial guillotine control to the ten finger configuration is the critical skill that separates successful finishes from lost positions.",
     "key_principles": [
       "Establish maximum choking arm depth before transitioning to ten finger grip—the forearm blade must cross the centerline of the throat",
@@ -445,7 +445,7 @@
   },
   "defender": {
     "name": "Ten Finger Guillotine from Guillotine Control Defender",
-    "description": "How to defend and escape the Ten Finger Guillotine from Guillotine Control. Recognition cues, escape timing, and survival techniques.",
+    "description": "Defending the Ten Finger Guillotine from Guillotine Control, stop the second hand joining the first. If it does, turn your chin in and swim an arm inside.",
     "overview": "Defending the Ten Finger Guillotine from Guillotine Control requires early recognition and immediate action because the interlocked ten finger grip is exceptionally difficult to peel or strip once fully established. The defender's window for effective escape narrows rapidly as the attacker transitions from standard guillotine control to the ten finger configuration—this grip change is the critical moment where defensive intervention has the highest success rate. Once the fingers interlace and the squeeze engages, the defender's options shift from proactive escape to survival and damage mitigation. Understanding the sequential nature of this submission—depth establishment, grip transition, squeeze initiation—allows the defender to identify the optimal intervention point and execute the correct defensive response before the choke becomes inescapable.",
     "key_principles": [
       "Defend the grip transition before the fingers interlace—this is the highest-percentage window for escape",
@@ -484,8 +484,8 @@
         "risk": "Arm inside the guillotine can become trapped, but the arm-in position is generally less dangerous than clean no-arm guillotine"
       },
       {
-        "action": "Tap immediately if the choke locks in and you feel blood flow restriction",
-        "when_to_use": "When the ten finger grip is locked, squeeze is engaged, and you feel lightheadedness or tunnel vision beginning",
+        "action": "Tap immediately if the choke locks in and you cannot loosen it",
+        "when_to_use": "When the ten finger grip is locked and the squeeze is engaged; do not wait for lightheadedness or tunnel vision",
         "targets_outcome": "Guillotine Control/Top",
         "if_successful": "You avoid injury and unconsciousness",
         "risk": "No risk—this is the correct and safe response when the choke is fully locked"
@@ -547,7 +547,7 @@
       },
       {
         "question": "Ten Finger Guillotine: what is the safest way to tap?",
-        "answer": "Tap immediately using the clearest available signal—verbal tap (saying 'tap'), physical hand tap on the attacker's body or the mat, or foot tap on the mat. Use multiple signals simultaneously for clarity. Do not wait to see if you can escape once you feel blood flow restriction or lightheadedness beginning. The ten finger grip tightens rapidly and consciousness can be lost within 4-6 seconds of full carotid compression. Tap early in training—there is no benefit to risking unconsciousness.",
+        "answer": "Tap immediately using the clearest available signal—verbal tap (saying 'tap'), physical hand tap on the attacker's body or the mat, or foot tap on the mat. Use multiple signals simultaneously for clarity. Do not wait to see if you can escape once the squeeze is engaged, and do not wait for lightheadedness. The ten finger grip tightens rapidly and consciousness can be lost within 4-6 seconds of full carotid compression. Tap early in training—there is no benefit to risking unconsciousness.",
         "safety_critical": true,
         "answer_line": "Tap verbally, hand, and foot",
         "distractors": {
@@ -579,7 +579,7 @@
       },
       {
         "question": "What defensive options are available once the ten finger grip has already locked in?",
-        "answer": "Once locked, options are limited but include: turning your chin toward the choking arm to reduce direct throat exposure, swimming your near-side arm inside the grip to create a frame, driving forward to pass guard and change the choke angle, and circle-walking toward the choking arm side while posturing. If none of these work within 5-8 seconds and you feel the squeeze engaging, tap immediately rather than risking unconsciousness.",
+        "answer": "Once locked, options are limited but include: turning your chin toward the choking arm to reduce direct throat exposure, swimming your near-side arm inside the grip to create a frame, driving forward to pass guard and change the choke angle, and circle-walking toward the choking arm side while posturing. If you feel the squeeze engaging and none of these relieves it at once, tap immediately rather than risking unconsciousness.",
         "safety_critical": false,
         "answer_line": "Turn chin, frame, pass, circle",
         "distractors": {

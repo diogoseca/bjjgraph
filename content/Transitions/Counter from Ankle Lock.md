@@ -4,7 +4,7 @@
 
 ---
 title: "Counter from Ankle Lock | BJJ Technique | BJJ Graph"
-description: "Master the ankle lock counter in BJJ. Complete guide to neutralizing straight ankle lock control and passing to side control with boot defense and grip fighting."
+description: "Counter from Ankle Lock starts with boot defense and two hands on their grip, then drives forward over their legs so you can pass into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the ankle lock counter in BJJ. Complete guide to neutralizi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter from Ankle Lock",
-  "description": "Master the ankle lock counter in BJJ. Complete guide to neutralizing straight ankle lock control and passing to side control with boot defense and grip fighting.",
+  "description": "Counter from Ankle Lock starts with boot defense and two hands on their grip, then drives forward over their legs so you can pass into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the ankle lock counter in BJJ. Complete guide to neutralizi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter from Ankle Lock", "item": "https://bjjgraph.org/Transitions/Counter-from-Ankle-Lock" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the ankle lock counter in BJJ. Complete guide to neutralizi
   "@type": "DefinedTerm",
   "name": "Counter from Ankle Lock",
   "description": "The counter from ankle lock is a defensive escape from straight ankle lock control that nullifies the submission with boot defense and two-on-one grip stripping, then drives forward to pass the attacker's guard into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

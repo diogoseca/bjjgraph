@@ -4,7 +4,7 @@
 
 ---
 title: "Frame to Guard from Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the frame to guard escape from Kesa Gatame in BJJ. Complete guide covering frame placement, hip escape mechanics, and guard recovery techniques."
+description: "Frame to Guard from Kesa Gatame lays your far forearm across their jaw, frees the near arm and pushes out space to thread a knee shield inside."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the frame to guard escape from Kesa Gatame in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame to Guard from Kesa Gatame",
-  "description": "Master the frame to guard escape from Kesa Gatame in BJJ. Complete guide covering frame placement, hip escape mechanics, and guard recovery techniques.",
+  "description": "Frame to Guard from Kesa Gatame lays your far forearm across their jaw, frees the near arm and pushes out space to thread a knee shield inside.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the frame to guard escape from Kesa Gatame in BJJ. Complete
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame to Guard from Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Frame-to-Guard-from-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the frame to guard escape from Kesa Gatame in BJJ. Complete
   "@type": "DefinedTerm",
   "name": "Frame to Guard from Kesa Gatame",
   "description": "Frame to Guard from Kesa Gatame is a methodical scarf-hold escape where the bottom player builds forearm frames against the opponent's jaw and shoulder to create space, then hip escapes and inserts a knee shield to recover open or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

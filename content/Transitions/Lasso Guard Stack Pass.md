@@ -4,7 +4,7 @@
 
 ---
 title: "Lasso Guard Stack Pass | BJJ Technique | BJJ Graph"
-description: "Master the Lasso Guard Stack Pass in BJJ. Complete guide to neutralizing lasso control through stacking pressure, clearing the guard, and securing side control."
+description: "The Lasso Guard Stack Pass holds their free leg, then drives their hips over their shoulders. As the lasso gives, you walk around the head and clear the legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lasso Guard Stack Pass in BJJ. Complete guide to neutra
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lasso Guard Stack Pass",
-  "description": "Master the Lasso Guard Stack Pass in BJJ. Complete guide to neutralizing lasso control through stacking pressure, clearing the guard, and securing side control.",
+  "description": "The Lasso Guard Stack Pass holds their free leg, then drives their hips over their shoulders. As the lasso gives, you walk around the head and clear the legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lasso Guard Stack Pass in BJJ. Complete guide to neutra
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lasso Guard Stack Pass", "item": "https://bjjgraph.org/Transitions/Lasso-Guard-Stack-Pass" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Lasso Guard Stack Pass in BJJ. Complete guide to neutra
   "@type": "DefinedTerm",
   "name": "Lasso Guard Stack Pass",
   "description": "The Lasso Guard Stack Pass is a pressure-based gi guard pass that defeats lasso control by driving the bottom player's hips over their shoulders, collapsing the lasso's leverage so the passer can clear the legs and reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

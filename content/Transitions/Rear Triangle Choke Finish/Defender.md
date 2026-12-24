@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke Finish Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to survive and escape the Rear Triangle Choke Finish. Covers recognition cues, carotid protection, arm extraction mechanics, and systematic escape sequences for this dangerous back attack."
+description: "Caught as the Rear Triangle Choke Finish tightens, tuck your chin, grab the choking ankle and drag your trapped elbow along your ribs to free the arm."
 ---
 
 
@@ -83,7 +83,7 @@ description: "Learn to survive and escape the Rear Triangle Choke Finish. Covers
       "name": "How should you manage your breathing when caught in a tightening rear triangle choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Breathe through your nose using controlled diaphragmatic breathing rather than gasping through your mouth. Panic breathing accelerates oxygen depletion and reduces the mental clarity needed for escape execution. Exhale slowly and fully before inhaling to maximize oxygen exchange with each restricted breath cycle. Mental composure directly determines how long you can maintain consciousness and work your escape sequence effectively."
+        "text": "Breathe through your nose using controlled diaphragmatic breathing rather than gasping through your mouth. Panic breathing accelerates oxygen depletion and reduces the mental clarity needed for escape execution. Exhale slowly and fully before inhaling to maximize oxygen exchange with each restricted breath cycle. Calm keeps your escape precise; it does not hold off the choke: once the triangle is locked and you cannot relieve it, tap."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "Learn to survive and escape the Rear Triangle Choke Finish. Covers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke Finish Defender",
-  "description": "Learn to survive and escape the Rear Triangle Choke Finish. Covers recognition cues, carotid protection, arm extraction mechanics, and systematic escape sequences for this dangerous back attack.",
+  "description": "Caught as the Rear Triangle Choke Finish tightens, tuck your chin, grab the choking ankle and drag your trapped elbow along your ribs to free the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "Learn to survive and escape the Rear Triangle Choke Finish. Covers
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -302,8 +302,8 @@ Prevent the choke from finishing by maintaining chin protection, fighting the ch
 
 <p class="section-subtitle">How do you train defense against Rear Triangle Choke Finish?</p>
 
-**Phase 1: Recognition and Survival** - Identifying finishing attempts and maintaining consciousness under pressure
-Partner applies rear triangle at progressive tightness levels while you practice chin tuck, face positioning, and controlled breathing. Focus on recognizing the specific cues that indicate a finishing attempt versus positional maintenance. Build comfort under pressure before adding escape movements.
+**Phase 1: Recognition and Survival** - Identifying finishing attempts and staying calm under pressure
+Partner applies rear triangle at progressive tightness levels while you practice chin tuck, face positioning, and controlled breathing. Focus on recognizing the specific cues that indicate a finishing attempt versus positional maintenance. Tap as soon as the choke presses on both sides of your neck. Add the escape movements after that.
 
 **Phase 2: Arm Extraction Mechanics** - Developing the technical skill of extracting the trapped arm from the triangle
 Practice arm extraction techniques against progressive resistance: thread elbow to ribs, forearm across centerline, and shoulder rotation. Partner provides increasing resistance levels. Drill the extraction from multiple triangle tightness levels to build the sensitivity for when extraction is possible.

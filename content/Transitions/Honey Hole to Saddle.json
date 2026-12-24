@@ -1,7 +1,7 @@
 {
   "name": "Honey Hole to Saddle",
   "summary": "The Honey Hole to Saddle transition is an intra-system leg-entanglement upgrade where the attacker reconfigures hip angle, inside leg triangle, and perpendicular alignment to convert a loose inside-sankaku catch into the fully optimized Saddle finishing platform.",
-  "description": "Master the Honey Hole to Saddle transition in BJJ. Refine leg entanglement control through hip repositioning and alignment for optimal submission access.",
+  "description": "Honey Hole to Saddle tightens a loose leg catch. Grip their far leg or hip, drive your hips into the thigh, deepen the inside triangle and turn perpendicular.",
   "tags": [
     "leg-entanglement",
     "positional-transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Honey Hole to Saddle Attacker",
-    "description": "Complete guide to executing the Honey Hole to Saddle transition. Learn hip repositioning, leg triangle tightening, and perpendicular alignment optimization for dominant leg entanglement control.",
+    "description": "With Honey Hole to Saddle, you keep one control on at all times, push your hips in first and then adjust each leg in turn to finish square to their leg.",
     "overview": "Executing the Honey Hole to Saddle transition requires recognizing the gap between your current catch and optimal finishing position, then systematically closing that gap through controlled reconfiguration. The attacker must balance the need for positional improvement against the risk of creating escape windows during adjustment. Success depends on maintaining constant connection through at least one control point while adjusting others sequentially, ensuring the opponent never has a moment where both your hip pressure and leg triangle are simultaneously loosened. The transition rewards patience and mechanical precision over speed, with elite practitioners completing the reconfiguration in two to three seconds of deliberate movement rather than a single explosive adjustment.",
     "key_principles": [
       "Maintain at least one primary control point at all times during reconfiguration to prevent escape windows",
@@ -386,7 +386,7 @@
   },
   "defender": {
     "name": "Honey Hole to Saddle Defender",
-    "description": "Complete guide to defending the Honey Hole to Saddle transition. Learn recognition cues, escape timing, counter-entanglement strategies, and frame-based defense for leg entanglement survival.",
+    "description": "Against Honey Hole to Saddle, you act while their hips go light. Frame on their hip with your free leg, rotate toward them or move into 50-50 Guard.",
     "overview": "Defending the Honey Hole to Saddle transition requires recognizing the narrow window of vulnerability that opens when the attacker begins reconfiguring their control. While the defender is already in a dangerous position trapped in the Honey Hole, the attacker's transition attempt creates a brief moment where hip pressure decreases and leg control loosens as they adjust. This window represents the defender's best opportunity to either escape entirely or prevent the positional upgrade that would make submissions significantly harder to defend. The key defensive insight is that preventing the Saddle optimization keeps you in the relatively less dangerous Honey Hole where escape success rates are meaningfully higher than from the fully locked Saddle configuration. Defenders must balance the urgency of exploiting this window against the risk of accelerating their own submission by moving explosively at the wrong moment.",
     "key_principles": [
       "Recognize reconfiguration attempts early through tactile cues in hip pressure changes and leg adjustment movements",

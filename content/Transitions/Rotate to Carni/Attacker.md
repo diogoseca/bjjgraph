@@ -149,7 +149,7 @@ description: "Rotate to Carni (attacker): Use the guard and shoulder connection 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

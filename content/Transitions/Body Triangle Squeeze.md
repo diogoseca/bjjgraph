@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Squeeze | BJJ Technique | BJJ Graph"
-description: "Master the body triangle squeeze finish in BJJ. Detailed guide covering rib compression mechanics, breathing restriction tactics, and escape strategies."
+description: "The Body Triangle Squeeze turns your figure four into the finish. Press your hips into their back and tighten your legs gradually on the ribs and diaphragm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the body triangle squeeze finish in BJJ. Detailed guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Squeeze",
-  "description": "Master the body triangle squeeze finish in BJJ. Detailed guide covering rib compression mechanics, breathing restriction tactics, and escape strategies.",
+  "description": "The Body Triangle Squeeze turns your figure four into the finish. Press your hips into their back and tighten your legs gradually on the ribs and diaphragm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the body triangle squeeze finish in BJJ. Detailed guide cov
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Body Triangle Squeeze", "item": "https://bjjgraph.org/Transitions/Body-Triangle-Squeeze" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the body triangle squeeze finish in BJJ. Detailed guide cov
   "@type": "DefinedTerm",
   "name": "Body Triangle Squeeze",
   "description": "The Body Triangle Squeeze is a back-control compression finish that turns the figure-four leg lock into a submission, crushing the opponent's floating ribs and diaphragm to restrict breathing and force a tap from accumulated pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "Defend against the Elbow Escape from Mount by maintaining pressure
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Leg Entanglement | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from leg entanglement in BJJ. Complete guide to extracting legs, reguarding techniques, and defending against leg lock advancement."
+description: "Guard Recovery from Leg Entanglement starts by stripping their grip on your heel. Frame, push off the inside hook, clear the knee line and pull your leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from leg entanglement in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Leg Entanglement",
-  "description": "Master guard recovery from leg entanglement in BJJ. Complete guide to extracting legs, reguarding techniques, and defending against leg lock advancement.",
+  "description": "Guard Recovery from Leg Entanglement starts by stripping their grip on your heel. Frame, push off the inside hook, clear the knee line and pull your leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master guard recovery from leg entanglement in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Leg Entanglement", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Leg-Entanglement" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master guard recovery from leg entanglement in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Leg Entanglement",
   "description": "Guard Recovery from Leg Entanglement is the defensive transition where a trapped player neutralizes heel exposure, strips the opponent's hooks, and extracts their leg from an ashi garami configuration to re-establish half guard or open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

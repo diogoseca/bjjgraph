@@ -27,7 +27,7 @@ description: "Counter a worm-wrestling attempt with controlled forward engagemen
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Worm Wrestling Pressure Counter", "item": "https://bjjgraph.org/Transitions/Worm-Wrestling-Pressure-Counter" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Counter a worm-wrestling attempt with controlled forward engagemen
   "@type": "DefinedTerm",
   "name": "Worm Wrestling Pressure Counter",
   "description": "The worm-wrestling pressure counter closes distance as the bottom player leaves the worm wrap to come up, keeping the passer on top while the opponent may establish Demi Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

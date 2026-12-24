@@ -4,7 +4,7 @@
 
 ---
 title: "Baseball Bat Choke from Knee on Belly Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the Baseball Bat Choke from Knee on Belly. Learn grip insertion timing, spinning mechanics, and how to exploit KOB pressure reactions."
+description: "Baseball Bat Choke from Knee on Belly: while they fight your knee for air, feed the far collar, grip the near one and spin toward the far side."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the Baseball Bat Choke from Knee on B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Baseball Bat Choke from Knee on Belly Attacker",
-  "description": "Complete attacking guide for the Baseball Bat Choke from Knee on Belly. Learn grip insertion timing, spinning mechanics, and how to exploit KOB pressure reactions.",
+  "description": "Baseball Bat Choke from Knee on Belly: while they fight your knee for air, feed the far collar, grip the near one and spin toward the far side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Complete attacking guide for the Baseball Bat Choke from Knee on B
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Baseball Bat Choke from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke-from-Knee-on-Belly/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke/from-Knee-on-Belly/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Kimura to Back Take transition in BJJ. Learn to convert Kimura grip control into dominant back position with hooks and seat belt."
+description: "Kimura to Back Take turns their escape into your route. Lift the hand until they roll, follow with the grip, set both hooks and then take the seat belt."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura to Back Take transition in BJJ. Learn to convert
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura to Back Take",
-  "description": "Master the Kimura to Back Take transition in BJJ. Learn to convert Kimura grip control into dominant back position with hooks and seat belt.",
+  "description": "Kimura to Back Take turns their escape into your route. Lift the hand until they roll, follow with the grip, set both hooks and then take the seat belt.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kimura to Back Take transition in BJJ. Learn to convert
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura to Back Take", "item": "https://bjjgraph.org/Transitions/Kimura-to-Back-Take" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Kimura to Back Take transition in BJJ. Learn to convert
   "@type": "DefinedTerm",
   "name": "Kimura to Back Take",
   "description": "The Kimura to Back Take is a high-percentage BJJ transition that converts figure-four Kimura grip control into dominant back control by following the opponent's defensive roll and inserting hooks before securing the seat belt.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

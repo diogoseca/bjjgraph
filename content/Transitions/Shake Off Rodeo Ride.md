@@ -4,7 +4,7 @@
 
 ---
 title: "Shake Off Rodeo Ride | BJJ Technique | BJJ Graph"
-description: "Master the Shake Off Rodeo Ride escape in BJJ. Learn explosive base disruption mechanics to dislodge rider control and recover turtle position for guard recovery."
+description: "The Shake Off Rodeo Ride waits for light pressure, then pops your hips up and to the side from Turtle to shake the rider loose and rebuild your base."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Shake Off Rodeo Ride escape in BJJ. Learn explosive bas
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shake Off Rodeo Ride",
-  "description": "Master the Shake Off Rodeo Ride escape in BJJ. Learn explosive base disruption mechanics to dislodge rider control and recover turtle position for guard recovery.",
+  "description": "The Shake Off Rodeo Ride waits for light pressure, then pops your hips up and to the side from Turtle to shake the rider loose and rebuild your base.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Shake Off Rodeo Ride escape in BJJ. Learn explosive bas
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shake Off Rodeo Ride", "item": "https://bjjgraph.org/Transitions/Shake-Off-Rodeo-Ride" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Shake Off Rodeo Ride escape in BJJ. Learn explosive bas
   "@type": "DefinedTerm",
   "name": "Shake Off Rodeo Ride",
   "description": "The Shake Off Rodeo Ride is a low-commitment turtle escape where the bottom player generates an explosive upward-and-lateral hip pop to dislodge the rider's dynamic control and reset to a clean, neutral turtle position for guard recovery.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

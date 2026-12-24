@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Technical Mount | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from Technical Mount in BJJ. Complete guide with grip mechanics, finishing sequences, defensive counters, and training progressions."
+description: "The Americana from Technical Mount is the partner to the armbar when they tuck the elbow. Pin their wrist, thread a figure four and squeeze your elbows."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from Technical Mount in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Technical Mount",
-  "description": "Master the Americana shoulder lock from Technical Mount in BJJ. Complete guide with grip mechanics, finishing sequences, defensive counters, and training progressions.",
+  "description": "The Americana from Technical Mount is the partner to the armbar when they tuck the elbow. Pin their wrist, thread a figure four and squeeze your elbows.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Americana shoulder lock from Technical Mount in BJJ. Co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Technical Mount", "item": "https://bjjgraph.org/Submissions/Americana-from-Technical-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Technical Mount", "item": "https://bjjgraph.org/Submissions/Americana/from-Technical-Mount" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Americana shoulder lock from Technical Mount in BJJ. Co
   "@type": "DefinedTerm",
   "name": "Americana from Technical Mount",
   "description": "The Americana from Technical Mount is a figure-four shoulder lock that pins the opponent's bent near arm and forces external shoulder rotation, opening as the natural counterpart to the armbar when the defender tucks the elbow defensively.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

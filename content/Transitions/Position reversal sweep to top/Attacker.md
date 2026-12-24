@@ -4,7 +4,7 @@
 
 ---
 title: "Position reversal sweep to top Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Position reversal sweep to top in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Position reversal sweep to top starts under them in 50-50 Guard. Get your inside leg in place, break their hold on your heel, lift and rotate over them."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Position reversal sweep to top in BJJ. Attacking pe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Position reversal sweep to top Attacker",
-  "description": "How to execute Position reversal sweep to top in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Position reversal sweep to top starts under them in 50-50 Guard. Get your inside leg in place, break their hold on your heel, lift and rotate over them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Position reversal sweep to top in BJJ. Attacking pe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

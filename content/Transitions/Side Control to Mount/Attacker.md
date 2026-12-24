@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Side Control to Mount in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Side Control to Mount depends on timing. Hold their near arm, move your hips toward the head, lift the near knee over in a high arc and settle your weight."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Side Control to Mount in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Mount Attacker",
-  "description": "How to execute Side Control to Mount in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Side Control to Mount depends on timing. Hold their near arm, move your hips toward the head, lift the near knee over in a high arc and settle your weight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Side Control to Mount in BJJ. Attacking perspective
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

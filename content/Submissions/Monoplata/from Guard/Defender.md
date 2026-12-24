@@ -4,7 +4,7 @@
 
 ---
 title: "Monoplata from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Monoplata from Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Monoplata from Guard starts before their legs close. Pull your arm back and regain posture, or stack your weight on them with your elbow tight."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Monoplata from Guard in BJJ. Recognition, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Monoplata from Guard Defender",
-  "description": "How to defend against Monoplata from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Monoplata from Guard starts before their legs close. Pull your arm back and regain posture, or stack your weight on them with your elbow tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Monoplata from Guard in BJJ. Recognition, es
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Monoplata from Guard",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Guard/Defender"
     }
   ]
 }

@@ -155,19 +155,19 @@ description: "Execute the kneebar from inside ashi-garami with systematic hip po
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Inside Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Ashi-Garami/Attacker"
     }
   ]
 }

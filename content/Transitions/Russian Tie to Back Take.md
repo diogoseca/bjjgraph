@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Tie to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Russian Tie to Back Take in BJJ. Step-by-step execution from standing to back control with wrestling-based 2-on-1 grip and angular movement."
+description: "The Russian Tie to Back Take controls one of their arms with both hands and forehead pressure, then circles past their hip to reach the back from standing."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Russian Tie to Back Take in BJJ. Step-by-step execution
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Tie to Back Take",
-  "description": "Master the Russian Tie to Back Take in BJJ. Step-by-step execution from standing to back control with wrestling-based 2-on-1 grip and angular movement.",
+  "description": "The Russian Tie to Back Take controls one of their arms with both hands and forehead pressure, then circles past their hip to reach the back from standing.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Russian Tie to Back Take in BJJ. Step-by-step execution
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Russian Tie to Back Take", "item": "https://bjjgraph.org/Transitions/Russian-Tie-to-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Russian Tie to Back Take in BJJ. Step-by-step execution
   "@type": "DefinedTerm",
   "name": "Russian Tie to Back Take",
   "description": "The Russian Tie to Back Take is a wrestling-based standing technique where you control one of the opponent's arms with a 2-on-1 grip and forehead pressure, then circle laterally past their hip to take their back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

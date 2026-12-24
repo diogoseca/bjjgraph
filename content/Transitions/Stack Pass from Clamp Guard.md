@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass from Clamp Guard in BJJ. Learn to neutralize shin-on-bicep control through stacking pressure and systematic passing to side control."
+description: "The Stack Pass from Clamp Guard moves your head away from the trapped arm, folds their hips over their shoulders and walks you around to free the arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass from Clamp Guard in BJJ. Learn to neutralize
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Clamp Guard",
-  "description": "Master the Stack Pass from Clamp Guard in BJJ. Learn to neutralize shin-on-bicep control through stacking pressure and systematic passing to side control.",
+  "description": "The Stack Pass from Clamp Guard moves your head away from the trapped arm, folds their hips over their shoulders and walks you around to free the arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Stack Pass from Clamp Guard in BJJ. Learn to neutralize
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass from Clamp Guard", "item": "https://bjjgraph.org/Transitions/Stack-Pass-from-Clamp-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Stack Pass from Clamp Guard in BJJ. Learn to neutralize
   "@type": "DefinedTerm",
   "name": "Stack Pass from Clamp Guard",
   "description": "The Stack Pass from Clamp Guard is a pressure pass where the trapped-arm top player folds the opponent's hips over their shoulders, compressing the spine to neutralize shin-on-bicep control and clear to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Neck Crank from Twister Control | BJJ Submission | BJJ Graph"
-description: "Master the neck crank from Twister Control in BJJ. Learn cervical spine attack mechanics, safe application protocols, and progressive training methods."
+description: "The Neck Crank from Twister Control attacks a spine already twisted by your leg hold. Stay chest to back, clear their hands, take the head and pull slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the neck crank from Twister Control in BJJ. Learn cervical 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Neck Crank from Twister Control",
-  "description": "Master the neck crank from Twister Control in BJJ. Learn cervical spine attack mechanics, safe application protocols, and progressive training methods.",
+  "description": "The Neck Crank from Twister Control attacks a spine already twisted by your leg hold. Stay chest to back, clear their hands, take the head and pull slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the neck crank from Twister Control in BJJ. Learn cervical 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Neck Crank from Twister Control", "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Twister-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Neck Crank from Twister Control", "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Twister-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the neck crank from Twister Control in BJJ. Learn cervical 
   "@type": "DefinedTerm",
   "name": "Neck Crank from Twister Control",
   "description": "Neck Crank from Twister Control is a no-gi cervical spinal lock that exploits the Twister position's trapped leg and pre-rotated spine, using a chin strap, crossface, or behind-the-head grip to crank the neck for a tap or transition.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

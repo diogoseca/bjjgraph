@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Inside Ashi-Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the toe hold from Inside Ashi-Garami with proper figure-four grip mechanics, rotational pressure, and systematic training progressions."
+description: "The Toe Hold from Inside Ashi-Garami places your inside elbow against the foot to steer the twist. Lose the leg control and their hips move, so hold it tight."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the toe hold from Inside Ashi-Garami with proper f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Inside Ashi-Garami Attacker",
-  "description": "Learn to finish the toe hold from Inside Ashi-Garami with proper figure-four grip mechanics, rotational pressure, and systematic training progressions.",
+  "description": "The Toe Hold from Inside Ashi-Garami places your inside elbow against the foot to steer the twist. Lose the leg control and their hips move, so hold it tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the toe hold from Inside Ashi-Garami with proper f
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Inside Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Ashi-Garami/Attacker"
     }
   ]
 }

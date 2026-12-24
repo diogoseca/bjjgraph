@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape to Guard | BJJ Technique | BJJ Graph"
-description: "Learn the Elbow Escape to Guard from Buggy Choke defense in BJJ. Step-by-step technique for recovering open guard using elbow wedge mechanics and hip escape."
+description: "The Elbow Escape to Guard wedges your near elbow between your neck and their choking forearm, then shrimps diagonally away until a knee gets in for guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Elbow Escape to Guard from Buggy Choke defense in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape to Guard",
-  "description": "Learn the Elbow Escape to Guard from Buggy Choke defense in BJJ. Step-by-step technique for recovering open guard using elbow wedge mechanics and hip escape.",
+  "description": "The Elbow Escape to Guard wedges your near elbow between your neck and their choking forearm, then shrimps diagonally away until a knee gets in for guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Elbow Escape to Guard from Buggy Choke defense in BJJ. S
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Elbow Escape to Guard", "item": "https://bjjgraph.org/Transitions/Elbow-Escape-to-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the Elbow Escape to Guard from Buggy Choke defense in BJJ. S
   "@type": "DefinedTerm",
   "name": "Elbow Escape to Guard",
   "description": "The Elbow Escape to Guard is a defensive transition from the bottom of a Buggy Choke where you wedge your near elbow against the choking forearm and hip-escape diagonally to clear space and recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

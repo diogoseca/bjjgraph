@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Americana from Mount in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Stopping the Americana from Mount is about your wrist: keep your elbows on your ribs, strip the grip at the thumb side, or bridge toward the caught arm."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Americana from Mount in BJJ. Recognition, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Mount Defender",
-  "description": "How to defend against Americana from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Stopping the Americana from Mount is about your wrist: keep your elbows on your ribs, strip the grip at the thumb side, or bridge toward the caught arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Americana from Mount in BJJ. Recognition, es
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Mount/Defender"
     }
   ]
 }

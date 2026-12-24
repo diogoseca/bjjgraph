@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Footlock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Straight Footlock in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "In the Straight Footlock your knees pinch and the hips do the finishing, not the arms. Stop their hips from turning first and keep watching for a tap."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Straight Footlock in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Footlock Attacker",
-  "description": "How to execute Straight Footlock in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "In the Straight Footlock your knees pinch and the hips do the finishing, not the arms. Stop their hips from turning first and keep watching for a tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Straight Footlock in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

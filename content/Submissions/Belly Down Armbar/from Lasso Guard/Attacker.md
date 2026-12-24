@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Lasso Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the belly down armbar from lasso guard. Step-by-step execution, grip mechanics, rotation details, and counters for this high-control finish."
+description: "Threaten sweeps from Lasso Guard to make them commit weight, then hunt the Belly Down Armbar. The shin lasso already holds the arm apart for you."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to attack the belly down armbar from lasso guard. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Lasso Guard Attacker",
-  "description": "Learn to attack the belly down armbar from lasso guard. Step-by-step execution, grip mechanics, rotation details, and counters for this high-control finish.",
+  "description": "Threaten sweeps from Lasso Guard to make them commit weight, then hunt the Belly Down Armbar. The shin lasso already holds the arm apart for you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,19 +161,19 @@ description: "Learn to attack the belly down armbar from lasso guard. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Lasso Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Lasso-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Lasso-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Lasso-Guard/Attacker"
     }
   ]
 }

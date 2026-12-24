@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Closed Guard | BJJ Technique | BJJ Graph"
-description: "Master the knee slice pass from closed guard in BJJ. Complete guide covering guard opening, knee insertion, crossface pressure, and defense strategies."
+description: "Knee Slice from Closed Guard never pauses at open guard. As their ankles part, push down the near knee, cut yours over the thigh and take Half Guard top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the knee slice pass from closed guard in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Closed Guard",
-  "description": "Master the knee slice pass from closed guard in BJJ. Complete guide covering guard opening, knee insertion, crossface pressure, and defense strategies.",
+  "description": "Knee Slice from Closed Guard never pauses at open guard. As their ankles part, push down the near knee, cut yours over the thigh and take Half Guard top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the knee slice pass from closed guard in BJJ. Complete guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Closed Guard", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Closed-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the knee slice pass from closed guard in BJJ. Complete guid
   "@type": "DefinedTerm",
   "name": "Knee Slice from Closed Guard",
   "description": "Knee Slice from Closed Guard is a compound guard pass that chains the guard break directly into a diagonal knee-cut across the opponent's thigh, advancing to half guard top before they can recover an open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

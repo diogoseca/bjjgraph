@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Omoplata Control Bottom in BJJ. Complete guide covering shoulder control mechanics, sweep options, and submission paths from the bottom position."
+description: "Omoplata Control Bottom drives your hips toward the trapped shoulder. Stop them sitting back or standing, and use your free leg to block a forward roll."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Omoplata Control Bottom in BJJ. Complete guide covering sho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata Control Bottom",
-  "description": "Master Omoplata Control Bottom in BJJ. Complete guide covering shoulder control mechanics, sweep options, and submission paths from the bottom position.",
+  "description": "Omoplata Control Bottom drives your hips toward the trapped shoulder. Stop them sitting back or standing, and use your free leg to block a forward roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Omoplata Control Bottom in BJJ. Complete guide covering sho
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Omoplata-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Omoplata-Control/Bottom"
     }
   ]
 }
@@ -183,7 +183,7 @@ description: "Master Omoplata Control Bottom in BJJ. Complete guide covering sho
 
 <section id="overview" class="content-section">
 
-Omoplata Control Bottom represents the offensive application of this position where the bottom practitioner has secured the omoplata configuration while maintaining guard. This perspective offers exceptional attacking opportunities as you use your legs to trap and control the opponent's shoulder from the bottom position. The bottom position allows you to leverage your entire body weight and hip mobility to create rotational pressure on the opponent's shoulder joint while simultaneously threatening sweeps and transitions. From this position, you control the pace and direction of the engagement, forcing your opponent into defensive reactions that create openings for submission finishes, sweeps to dominant top positions, or transitions to back control. The key to success from the bottom perspective is understanding that the omoplata control creates a branching decision tree where each of the opponent's defensive options leads to a different high-percentage attack. Modern competition analysis shows that practitioners who maintain active hip movement and pressure from omoplata control bottom achieve positional advancement or submission approximately 80% of the time at advanced levels. The position requires excellent hip mobility, precise leg positioning, and the ability to read your opponent's weight distribution to capitalize on their defensive commitments. Understanding the biomechanics of shoulder rotation and the opponent's escape options allows you to stay one step ahead, transitioning seamlessly between finishing the shoulder lock, sweeping to mount or side control, or following to back control when they attempt to roll.
+Omoplata Control Bottom represents the offensive application of this position where the bottom practitioner has secured the omoplata configuration while maintaining guard. This perspective offers exceptional attacking opportunities as you use your legs to trap and control the opponent's shoulder from the bottom position. The bottom position allows you to leverage your entire body weight and hip mobility to create rotational pressure on the opponent's shoulder joint while simultaneously threatening sweeps and transitions. From this position, you control the pace and direction of the engagement, forcing your opponent into defensive reactions that create openings for submission finishes, sweeps to dominant top positions, or transitions to back control. The key to success from the bottom perspective is understanding that the omoplata control creates a branching decision tree where each of the opponent's defensive options leads to a different high-percentage attack. Active hip movement and pressure are what lead to positional advancement or submission. The position requires excellent hip mobility, precise leg positioning, and the ability to read your opponent's weight distribution to capitalize on their defensive commitments. Understanding the biomechanics of shoulder rotation and the opponent's escape options allows you to stay one step ahead, transitioning seamlessly between finishing the shoulder lock, sweeping to mount or side control, or following to back control when they attempt to roll.
 
 **Other side**: [[Positions/Omoplata Control/Top|Omoplata Control from the top]] · **Both sides**: [[Positions/Omoplata Control|Omoplata Control]]
 

@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the North-South Choke from Side Control. Recognition cues, prevention timing, escape techniques, and guard recovery strategies."
+description: "Defending the North-South Choke from Side Control means stopping their walk toward your head. Frame on their hips, shrimp away and keep your near arm tight."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Complete defensive guide against the North-South Choke from Side C
       "name": "North-South Choke: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot breathe or feel lightheadedness beginning. Do not wait to see if you can escape — blood chokes produce unconsciousness within 5-10 seconds. Use rapid hand taps on the opponent's body, verbal tap, or rapid foot taps on the mat. If your arms are trapped, use verbal submission loudly. The key is tapping before you feel yourself fading, as reaction time decreases as consciousness diminishes."
+        "text": "Tap immediately when you feel bilateral pressure on both sides of your neck. Do not wait to see if you can escape, or for lightheadedness to begin — blood chokes produce unconsciousness within 5-10 seconds. Use rapid hand taps on the opponent's body, verbal tap, or rapid foot taps on the mat. If your arms are trapped, use verbal submission loudly. The key is tapping before you feel yourself fading, as reaction time decreases as consciousness diminishes."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the North-South Choke from Side C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Side Control Defender",
-  "description": "Complete defensive guide against the North-South Choke from Side Control. Recognition cues, prevention timing, escape techniques, and guard recovery strategies.",
+  "description": "Defending the North-South Choke from Side Control means stopping their walk toward your head. Frame on their hips, shrimp away and keep your near arm tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Complete defensive guide against the North-South Choke from Side C
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Side Control",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Side-Control/Defender"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva to Inverted Guard | BJJ Technique | BJJ Graph"
-description: "Master the De La Riva to Inverted Guard entry in BJJ. Step-by-step inversion mechanics, berimbolo setups, neck safety, and counters for modern guard players."
+description: "De La Riva to Inverted Guard keeps the outside hook on their lead leg while you tuck your chin, pull on your grip and roll onto your shoulders below."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the De La Riva to Inverted Guard entry in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva to Inverted Guard",
-  "description": "Master the De La Riva to Inverted Guard entry in BJJ. Step-by-step inversion mechanics, berimbolo setups, neck safety, and counters for modern guard players.",
+  "description": "De La Riva to Inverted Guard keeps the outside hook on their lead leg while you tuck your chin, pull on your grip and roll onto your shoulders below.",
   "alternateName": ["DLR Inversion", "De La Riva Invert"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the De La Riva to Inverted Guard entry in BJJ. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "De La Riva to Inverted Guard", "item": "https://bjjgraph.org/Transitions/De-La-Riva-to-Inverted-Guard" }
   ]
 }
@@ -78,7 +78,7 @@ description: "Master the De La Riva to Inverted Guard entry in BJJ. Step-by-step
   "@type": "DefinedTerm",
   "name": "De La Riva to Inverted Guard",
   "description": "The De La Riva to Inverted Guard entry is a guard-retention transition in which the bottom player uses their De La Riva hook and deep collar or pant grip to rotate underneath the opponent onto their shoulders, arriving in Inverted Guard to set up berimbolos and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Rotation from Toe Hold Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Counter Rotation from Toe Hold. Step-by-step guide covering rotational mechanics, timing, and safe transition from toe hold danger into 50-50 Guard."
+description: "Counter Rotation from Toe Hold starts with you on the bottom: post on an elbow, turn your hips the way the foot is twisted and end in 50-50 Guard."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Learn to execute the Counter Rotation from Toe Hold. Step-by-step 
       "name": "With a deep toe hold building pressure, what decides between counter rotation and tapping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The determining factor is whether the submission has reached maximum locked torque. Counter rotation must be initiated before the toe hold is fully locked at peak pressure. If you feel the joint is at or near its rotational limit with significant pain and no room for movement, tap immediately. The technique requires anticipatory timing during the pressure build-up phase, not reactive movement through an already-locked submission."
+        "text": "The determining factor is whether the toe hold is already locked. Counter rotation must be initiated before the toe hold is fully locked at peak pressure. If it is locked, if the joint is near its rotational limit or if you have no room for movement, tap immediately; do not wait for pain. The technique requires anticipatory timing during the pressure build-up phase, not reactive movement through an already-locked submission."
       }
     },
     {
@@ -136,7 +136,7 @@ description: "Learn to execute the Counter Rotation from Toe Hold. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Rotation from Toe Hold Attacker",
-  "description": "Learn to execute the Counter Rotation from Toe Hold. Step-by-step guide covering rotational mechanics, timing, and safe transition from toe hold danger into 50-50 Guard.",
+  "description": "Counter Rotation from Toe Hold starts with you on the bottom: post on an elbow, turn your hips the way the foot is twisted and end in 50-50 Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the Counter Rotation from Toe Hold. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

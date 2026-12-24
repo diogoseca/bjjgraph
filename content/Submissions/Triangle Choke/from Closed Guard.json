@@ -1,6 +1,6 @@
 {
   "name": "Triangle Choke from Closed Guard",
-  "description": "Master triangle choke from closed guard in BJJ. Complete guide covering setup, angle creation, finishing mechanics, and defense with safety protocols.",
+  "description": "The Triangle Choke from Closed Guard traps their neck and one arm between your legs. Control posture, swing a leg up, lock, fix your angle and lift your hips.",
   "tags": [
     "bjj",
     "submission",
@@ -168,7 +168,7 @@
   ],
   "attacker": {
     "name": "from Closed Guard Attacker",
-    "description": "How to execute Triangle from Closed Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Triangle Choke from Closed Guard presses your thigh and their own shoulder into the neck. Break their posture, lock your legs and fix your angle.",
     "overview": "The Triangle Choke from Closed Guard is one of the most fundamental and highest-percentage submissions in Brazilian Jiu-Jitsu, representing the perfect marriage of control and finishing mechanics from the guard position. This blood choke uses your legs to create a triangular configuration around the opponent's neck and their own shoulder, compressing the carotid arteries and jugular veins to induce unconsciousness if not defended or escaped. The beauty of the triangle lies in its structural efficiency - once properly locked, the opponent's own posture and trapped arm work against them, making escape increasingly difficult as they tire.\n\nWhat makes the triangle from closed guard particularly powerful is its accessibility from the most fundamental guard position in BJJ. Unlike submissions that require specific grips or advanced positioning, the triangle can be attacked whenever the opponent posts a hand inside your guard or breaks their posture forward. This makes it an essential weapon for guard players at all levels, from white belts learning fundamental attacks to black belts using it as a high-percentage finishing option in competition. The triangle also serves as the gateway to an entire attack system, seamlessly connecting to armbars, omoplatas, and sweep options that create true dilemmas for the opponent.\n\nThe technical execution of the triangle from closed guard requires precise angle creation, hip mobility, and an understanding of how to break the opponent's defensive posture while maintaining control throughout the transition. Success depends not on strength or speed, but on proper positioning of the legs, correct angle relative to the opponent, and the ability to control their posture and arm placement. When executed with proper technique, the triangle becomes nearly unstoppable, which is why it remains a cornerstone submission across all levels of competition from local tournaments to the highest levels of professional grappling.",
     "key_principles": [
       "Dominant Angles - Your hips must be angled approximately 90 degrees to opponent's centerline, not directly underneath them, to create proper choking mechanics and prevent them from stacking you",
@@ -204,7 +204,7 @@
       {
         "step_number": 3,
         "action": "Lock the Triangle Configuration",
-        "description": "Bring your shin down in front of opponent's face while maintaining the high position on their shoulder. Your ankle should cross behind your opposite knee to create the triangle lock. The critical detail is that your knee (the choking leg) must be tight against the side of their neck - this creates the choking corner. Pull their trapped arm across their centerline if needed to ensure it's truly isolated inside the triangle. At this point, the triangle is structurally locked but not yet tight.",
+        "description": "Bring your shin down across the back of opponent's neck while maintaining the high position on their shoulder. Your ankle should cross behind your opposite knee to create the triangle lock. The critical detail is that your knee (the choking leg) must be tight against the side of their neck - this creates the choking corner. Pull their trapped arm across their centerline if needed to ensure it's truly isolated inside the triangle. At this point, the triangle is structurally locked but not yet tight.",
         "timing": "1-2 seconds"
       },
       {
@@ -531,7 +531,7 @@
   },
   "defender": {
     "name": "from Closed Guard Defender",
-    "description": "How to defend against Triangle from Closed Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Triangle Choke from Closed Guard means posture first: clasp your hands and stack them, or stand up and drive their hips down to the mat.",
     "overview": "Defending the triangle choke from closed guard is one of the most essential defensive skills in Brazilian Jiu-Jitsu, as the triangle is among the most common submissions attempted from bottom position. The defender's challenge is multi-layered: first recognizing the attack before the triangle locks, then neutralizing the choking mechanics if caught, and finally escaping to a safe position without exposing themselves to the armbar-omoplata chain that the attacker will use to punish poor defensive decisions. Understanding that the triangle becomes exponentially harder to escape once the attacker achieves proper angle, ankle lock, and posture break is critical - early recognition and immediate defensive action are far more effective than late-stage escape attempts.\n\nThe defensive framework against the triangle from closed guard operates on a timeline. Prevention is the highest-percentage defense - maintaining proper posture, keeping elbows tight, and never allowing one arm to be isolated inside the guard eliminates the triangle threat entirely. If the attacker begins setting up by controlling a wrist and opening their guard, the defender's window for posture recovery is narrow but still available. Once the leg swings over the shoulder, defensive options narrow to stacking, turning, and arm extraction. After the triangle is fully locked with proper angle, the defender faces a race against time before the blood choke takes effect, making composed technical defense essential over panicked escape attempts.\n\nSuccessful triangle defense requires understanding the attacker's mechanics in reverse. The defender must address the three pillars that make the triangle effective: angle (by squaring up), posture (by driving upward), and arm isolation (by extracting or repositioning the trapped arm). Each defensive action carries risk - posturing can feed the armbar, turning can open the omoplata, and stacking without technique can worsen the choke. This is why systematic defensive training that accounts for the attacker's follow-up options is essential for developing reliable triangle defense at the purple belt level and above.",
     "key_principles": [
       "Prevention over escape - maintain proper posture and tight elbows in closed guard to deny triangle setups entirely",
@@ -689,12 +689,12 @@
       },
       {
         "question": "Locked Triangle: which warning signs mean you must tap now?",
-        "answer": "Physical warning signs include: vision narrowing or darkening at the edges (tunnel vision), a feeling of pressure building in your head and face, hearing becoming muffled or distant, difficulty thinking clearly or processing defensive options, involuntary relaxation of your muscles despite wanting to resist, and a warm or tingling sensation in your face and ears from blood pooling. If you experience any of these signs, you must tap immediately rather than continuing escape attempts, as unconsciousness can follow within seconds. In training, there is no tactical benefit to pushing past these warning signs - tap, reset, and drill the defense from an earlier stage.",
+        "answer": "The first sign is the one to tap to: the triangle is locked, it presses on both sides of your neck and you cannot open it or regain posture. Do not wait for the later signs: vision narrowing or darkening at the edges (tunnel vision), hearing becoming muffled or distant, difficulty thinking clearly, muscles that relax despite wanting to resist, or a warm or tingling sensation in your face. They mean you are already late, as unconsciousness can follow within seconds. In training, there is no tactical benefit to pushing past these warning signs - tap, reset, and drill the defense from an earlier stage.",
         "safety_critical": true,
-        "answer_line": "Tunnel vision or muffled hearing",
+        "answer_line": "Both sides pressed, can't open it",
         "distractors": {
           "plausible": [
-            "Sharp pain in your neck",
+            "Nothing before your vision narrows",
             "Burning in your shoulders"
           ],
           "trap": [

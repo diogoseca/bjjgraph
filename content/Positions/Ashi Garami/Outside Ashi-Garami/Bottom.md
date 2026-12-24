@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Ashi-Garami Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Outside Ashi-Garami Bottom in BJJ. Complete guide covering leg entanglement control, heel hooks, and transitions with success rates by skill level."
+description: "Outside Ashi-Garami Bottom controls one leg from your back or side. Squeeze the figure-four with no space, angle your hips and stop their knee turning."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Master Outside Ashi-Garami Bottom in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Ashi-Garami Bottom",
-  "description": "Master Outside Ashi-Garami Bottom in BJJ. Complete guide covering leg entanglement control, heel hooks, and transitions with success rates by skill level.",
+  "description": "Outside Ashi-Garami Bottom controls one leg from your back or side. Squeeze the figure-four with no space, angle your hips and stop their knee turning.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -134,13 +134,13 @@ description: "Master Outside Ashi-Garami Bottom in BJJ. Complete guide covering 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Ashi-Garami Bottom",
-      "item": "https://bjjgraph.org/Positions/Outside-Ashi-Garami-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Outside-Ashi-Garami/Bottom"
     }
   ]
 }

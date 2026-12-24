@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Crush from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Arm Crush in BJJ. Attacking perspective with setup, execution, and finishing mechanics from side control."
+description: "The Arm Crush uses your weight to press their shoulder while it turns. Set a cross face, catch the tucked near arm and walk your hips toward their head."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Arm Crush in BJJ. Attacking perspective with setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Crush from Side Control Attacker",
-  "description": "How to execute Arm Crush in BJJ. Attacking perspective with setup, execution, and finishing mechanics from side control.",
+  "description": "The Arm Crush uses your weight to press their shoulder while it turns. Set a cross face, catch the tucked near arm and walk your hips toward their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Arm Crush in BJJ. Attacking perspective with setup,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Crush from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Arm-Crush-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Arm-Crush/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Arm-Crush-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Arm-Crush/from-Side-Control/Attacker"
     }
   ]
 }

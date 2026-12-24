@@ -4,7 +4,7 @@
 
 ---
 title: "Push Sweep from Feet on Hips Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the push sweep from feet on hips guard. Step-by-step guide covering timing, grip coordination, leg extension mechanics, and follow-up transitions to top position."
+description: "Push Sweep from Feet on Hips starts with your feet on their hip bones and a grip up top. Wait for them to lean in, then kick them off balance and rise."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the push sweep from feet on hips guard. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Push Sweep from Feet on Hips Attacker",
-  "description": "Learn to execute the push sweep from feet on hips guard. Step-by-step guide covering timing, grip coordination, leg extension mechanics, and follow-up transitions to top position.",
+  "description": "Push Sweep from Feet on Hips starts with your feet on their hip bones and a grip up top. Wait for them to lean in, then kick them off balance and rise.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the push sweep from feet on hips guard. Step-by-s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

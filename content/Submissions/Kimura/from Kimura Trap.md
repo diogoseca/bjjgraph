@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kimura Trap | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Kimura Trap in BJJ. Complete guide to finishing the shoulder lock from figure-four control with attacking and defensive strategies."
+description: "The Kimura from Kimura Trap is finished from underneath. Lock their near leg in half guard, come up on your elbow and paint their hand behind their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Kimura Trap in BJJ. Complete guide to finis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kimura Trap",
-  "description": "Master the Kimura from Kimura Trap in BJJ. Complete guide to finishing the shoulder lock from figure-four control with attacking and defensive strategies.",
+  "description": "The Kimura from Kimura Trap is finished from underneath. Lock their near leg in half guard, come up on your elbow and paint their hand behind their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Kimura Trap in BJJ. Complete guide to finis
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Kimura Trap", "item": "https://bjjgraph.org/Submissions/Kimura-from-Kimura-Trap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Kimura Trap", "item": "https://bjjgraph.org/Submissions/Kimura/from-Kimura-Trap" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Kimura from Kimura Trap in BJJ. Complete guide to finis
   "@type": "DefinedTerm",
   "name": "Kimura from Kimura Trap",
   "description": "The Kimura from Kimura Trap is a figure-four shoulder lock finished from underneath: the bottom player who owns the grip rotates the opponent's trapped arm behind their back, attacking the glenohumeral joint while the half guard entanglement denies the escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -224,7 +224,7 @@ Strategically, the Kimura from Kimura Trap creates compounding dilemmas: defendi
 
 - Create counter-movement through bridging toward the Kimura side to disrupt the attacker's angle and pressure
 
-- Tap immediately when you feel sharp shoulder pain or when your hand has been driven past your hip line and you cannot stop the rotation
+- Tap immediately when you cannot stop the rotation, at the latest when your hand is driven past your hip line; do not wait for shoulder pain
 
 - Never sacrifice neck exposure or back position while defending the Kimura—compound problems are worse than a single submission threat
 

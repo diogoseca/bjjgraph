@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock from Estima Lock Control | BJJ Submission | BJJ Graph"
-description: "Master the Estima Lock finish from Estima Lock control. Complete guide to foot lock mechanics, grip configuration, dorsiflexion pressure, and safe application."
+description: "The Estima Lock from Estima Lock Control finishes a held inverted footlock. Deepen your forearm on their foot, drive your hips in and bend the forefoot."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Estima Lock finish from Estima Lock control. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock from Estima Lock Control",
-  "description": "Master the Estima Lock finish from Estima Lock control. Complete guide to foot lock mechanics, grip configuration, dorsiflexion pressure, and safe application.",
+  "description": "The Estima Lock from Estima Lock Control finishes a held inverted footlock. Deepen your forearm on their foot, drive your hips in and bend the forefoot.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Estima Lock finish from Estima Lock control. Complete g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Estima Lock from Estima Lock Control", "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Estima-Lock-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Estima Lock from Estima Lock Control", "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Estima-Lock-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Estima Lock finish from Estima Lock control. Complete g
   "@type": "DefinedTerm",
   "name": "Estima Lock from Estima Lock Control",
   "description": "The Estima Lock from Estima Lock Control is the direct finishing sequence of an inverted footlock, applying progressive dorsiflexion pressure that drives the forefoot upward over the fulcrum through a consolidated figure-four grip and hip line once positional control is fully secured.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

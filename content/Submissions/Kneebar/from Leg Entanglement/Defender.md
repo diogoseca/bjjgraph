@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the kneebar from leg entanglement in BJJ. Recognition cues, escape techniques, and defensive strategies for ashi garami kneebar defense."
+description: "Caught in a Leg Entanglement, watch their hips swing off your foot toward the Kneebar. Bend the knee hard, grab your shin or sit up to strip the grip."
 ---
 
 
@@ -53,7 +53,7 @@ description: "How to defend the kneebar from leg entanglement in BJJ. Recognitio
       "name": "Why tap as soon as kneebar finishing pressure starts rather than trying a late escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Unlike chokes where unconsciousness provides a gradual warning, knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk into potential multi-ligament damage. From leg entanglement, the attacker already has strong positional control, making late escapes even less viable."
+        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk into potential multi-ligament damage. From leg entanglement, the attacker already has strong positional control, making late escapes even less viable."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "How to defend the kneebar from leg entanglement in BJJ. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Leg Entanglement Defender",
-  "description": "How to defend the kneebar from leg entanglement in BJJ. Recognition cues, escape techniques, and defensive strategies for ashi garami kneebar defense.",
+  "description": "Caught in a Leg Entanglement, watch their hips swing off your foot toward the Kneebar. Bend the knee hard, grab your shin or sit up to strip the grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend the kneebar from leg entanglement in BJJ. Recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Leg Entanglement",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Leg-Entanglement"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Leg-Entanglement/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Leg-Entanglement/Defender"
     }
   ]
 }
@@ -174,7 +174,7 @@ description: "How to defend the kneebar from leg entanglement in BJJ. Recognitio
 
 Defending the kneebar from leg entanglement requires recognizing the transition from standard ashi garami attacks to kneebar positioning before the attacker establishes critical control points. As the person caught in the entanglement, your primary advantage is the ability to bend your knee, control your heel position, and use your free leg to disrupt the attacker's perpendicular alignment. The most dangerous moment occurs when you straighten your leg to defend heel hooks, which inadvertently creates the extension the kneebar requires.
 
-Your defensive hierarchy prioritizes keeping the knee bent to deny the hyperextension angle, stripping heel control before the attacker locks the finishing grip, and using your free leg to push the attacker's hips away or establish defensive hooks that prevent them from achieving perpendicular positioning. If the attacker achieves full control with locked figure-four, tight heel grip, and begins hip extension, you must tap immediately rather than attempting a late escape. The knee joint has minimal tolerance for hyperextension, and the difference between a safe tap and catastrophic ligament damage can be less than one second of delayed response.
+Your defensive hierarchy prioritizes keeping the knee bent to deny the hyperextension angle, stripping heel control before the attacker locks the finishing grip, and using your free leg to push the attacker's hips away or establish defensive hooks that prevent them from achieving perpendicular positioning. If the attacker achieves full control with locked figure-four and tight heel grip and pulls your leg straight, you must tap immediately rather than attempting a late escape. The knee joint has minimal tolerance for hyperextension, and the difference between a safe tap and catastrophic ligament damage can be less than one second of delayed response.
 
 Critical safety awareness is paramount. Never attempt explosive rotational escapes once finishing pressure has begun, as adding torque to a hyperextended knee dramatically compounds injury risk by attacking the ACL in addition to the PCL already under stress.
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Sitting Guard Pull | BJJ Technique | BJJ Graph"
-description: "Learn the Sitting Guard Pull in BJJ. Step-by-step guide to safely transition from standing to seated open guard with grip control and active feet."
+description: "The Sitting Guard Pull takes your grips first, then lowers you under control onto your seat with bent knees and active feet, so you land in open guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Sitting Guard Pull in BJJ. Step-by-step guide to safely 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sitting Guard Pull",
-  "description": "Learn the Sitting Guard Pull in BJJ. Step-by-step guide to safely transition from standing to seated open guard with grip control and active feet.",
+  "description": "The Sitting Guard Pull takes your grips first, then lowers you under control onto your seat with bent knees and active feet, so you land in open guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Sitting Guard Pull in BJJ. Step-by-step guide to safely 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sitting Guard Pull", "item": "https://bjjgraph.org/Transitions/Sitting-Guard-Pull" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the Sitting Guard Pull in BJJ. Step-by-step guide to safely 
   "@type": "DefinedTerm",
   "name": "Sitting Guard Pull",
   "description": "The Sitting Guard Pull is a controlled transition from standing to seated open guard in which you secure grips first, then sit with active feet to reliably establish guard while minimizing the injury and passing risks of dynamic guard pulls.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

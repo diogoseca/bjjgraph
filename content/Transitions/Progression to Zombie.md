@@ -27,7 +27,7 @@ description: "Progression to Zombie starts the contested hand-clearing pummel fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Progression to Zombie", "item": "https://bjjgraph.org/Transitions/Progression-to-Zombie" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Progression to Zombie starts the contested hand-clearing pummel fr
   "@type": "DefinedTerm",
   "name": "Progression to Zombie",
   "description": "Progression to Zombie begins the hand-clearing pummel from Mission Control while arm isolation is still contested; completing the hand clearance and knee hug leads onward to New York.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

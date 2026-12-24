@@ -4,7 +4,7 @@
 
 ---
 title: "Peruvian Necktie from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the Peruvian Necktie from front headlock. Learn leg-over-head blood choke mechanics, grip details, and finishing techniques for competitive BJJ."
+description: "The Peruvian Necktie from Front Headlock needs your forearm deep across the throat first. Pin the far arm, step a leg over their neck and sit to the side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Peruvian Necktie from front headlock. Learn leg-over-he
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peruvian Necktie from Front Headlock",
-  "description": "Master the Peruvian Necktie from front headlock. Learn leg-over-head blood choke mechanics, grip details, and finishing techniques for competitive BJJ.",
+  "description": "The Peruvian Necktie from Front Headlock needs your forearm deep across the throat first. Pin the far arm, step a leg over their neck and sit to the side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Peruvian Necktie from front headlock. Learn leg-over-he
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Peruvian Necktie from Front Headlock", "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Peruvian Necktie from Front Headlock", "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie/from-Front-Headlock" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Peruvian Necktie from front headlock. Learn leg-over-he
   "@type": "DefinedTerm",
   "name": "Peruvian Necktie from Front Headlock",
   "description": "The Peruvian Necktie from front headlock is a bilateral blood choke where you lock a gable grip and drape a leg over the back of a bent-forward opponent's neck, driving their head into the choking forearm to seal both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

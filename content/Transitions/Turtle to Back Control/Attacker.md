@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Turtle to Back Control in BJJ. Attacking perspective with setup, execution steps, and counters for systematic back take."
+description: "Turtle to Back Control puts your chest on their back, then a seatbelt, then a knee at the near hip. Break their base and set the near hook before the far one."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Turtle to Back Control in BJJ. Attacking perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Back Control Attacker",
-  "description": "How to execute Turtle to Back Control in BJJ. Attacking perspective with setup, execution steps, and counters for systematic back take.",
+  "description": "Turtle to Back Control puts your chest on their back, then a seatbelt, then a knee at the near hip. Break their base and set the near hook before the far one.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Turtle to Back Control in BJJ. Attacking perspectiv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

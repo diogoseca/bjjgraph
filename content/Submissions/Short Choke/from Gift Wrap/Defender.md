@@ -121,19 +121,19 @@ description: "Defend the Short Choke from Gift Wrap position. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Gift-Wrap/Defender"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Gift-Wrap/Defender"
     }
   ]
 }

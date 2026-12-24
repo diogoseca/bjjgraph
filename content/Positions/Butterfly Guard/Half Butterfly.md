@@ -4,7 +4,7 @@
 
 ---
 title: "Half Butterfly | BJJ Position Guide | BJJ Graph"
-description: "Master Half Butterfly guard in BJJ. Hybrid position combining butterfly hooks with half guard control. Learn sweeps, transitions, and retention strategies with expert analysis."
+description: "Half Butterfly mixes two guards: one hook lifts the free thigh of the top player while your other leg holds the trapped leg. Sweeps start from that lift."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Half Butterfly guard in BJJ. Hybrid position combining butt
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Butterfly",
-  "description": "Master Half Butterfly guard in BJJ. Hybrid position combining butterfly hooks with half guard control. Learn sweeps, transitions, and retention strategies with expert analysis.",
+  "description": "Half Butterfly mixes two guards: one hook lifts the free thigh of the top player while your other leg holds the trapped leg. Sweeps start from that lift.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Half Butterfly guard in BJJ. Hybrid position combining butt
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Half Butterfly", "item": "https://bjjgraph.org/Positions/Half-Butterfly" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Half Butterfly", "item": "https://bjjgraph.org/Positions/Butterfly-Guard/Half-Butterfly" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Half Butterfly guard in BJJ. Hybrid position combining butt
   "@type": "DefinedTerm",
   "name": "Half Butterfly",
   "description": "Half Butterfly is a hybrid bottom guard where one butterfly hook elevates the opponent's free-side thigh while the other leg keeps half-guard control of the trapped leg, fusing butterfly's lifting sweeps with half guard's passing resistance.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

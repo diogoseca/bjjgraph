@@ -1,6 +1,6 @@
 {
   "name": "Gift Wrap Armbar from Gift Wrap",
-  "description": "Master the Gift Wrap Armbar in BJJ. Complete guide to attacking the isolated arm from gift wrap control with finishing mechanics, defenses, and safety.",
+  "description": "The Gift Wrap Armbar attacks their free arm while the other stays trapped across their body. Threaten a choke, take the wrist and swing your leg over.",
   "summary": "The Gift Wrap Armbar is a joint lock that hyperextends the opponent's free elbow from gift wrap back control, exploiting the trapped arm to strip away half their armbar defense for a high-percentage finish.",
   "tags": [
     "bjj",
@@ -154,7 +154,7 @@
   ],
   "attacker": {
     "name": "from Gift Wrap Attacker",
-    "description": "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation mechanics, transitional timing, finishing details, and submission chains from gift wrap control.",
+    "description": "The Gift Wrap Armbar asks you to hold their trapped arm while your hips move under the other elbow. Draw that wrist to your chest and extend the arm.",
     "overview": "The Gift Wrap Armbar from the attacker's perspective demands precise coordination between maintaining the gift wrap arm trap and executing the armbar finish on the isolated free arm. The key to success lies in transitioning your body position to create the armbar angle while never releasing the gift wrap control, ensuring the opponent cannot recover defensive capability during the submission attempt. The gift wrap eliminates the opponent's ability to use their trapped arm for hitchhiker escapes, hand clasping, or framing against the armbar, which dramatically reduces available defenses. This technique rewards patient positional control followed by decisive commitment to the finish once the arm is properly isolated and your legs are positioned to prevent escape. Understanding the interplay between choke threats and armbar setups from gift wrap creates an offensive system where defending one attack exposes vulnerability to the other.",
     "key_principles": [
       "Never release the gift wrap arm trap during the armbar transition—the trapped arm is what makes the finish high percentage",
@@ -604,7 +604,7 @@
   },
   "defender": {
     "name": "from Gift Wrap Defender",
-    "description": "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, escape timing, arm recovery techniques, and survival strategies against this dominant submission.",
+    "description": "Defending the Gift Wrap Armbar means keeping your free arm tight, elbow on ribs. Clasp your hands or grip your lapel, turn into them or bridge and hip away.",
     "overview": "Defending the Gift Wrap Armbar requires recognizing the attack early and addressing multiple layers of control simultaneously. The defender faces the compounded challenge of an already compromised position—one arm trapped in the gift wrap—combined with an active armbar attempt on the remaining free arm. Successful defense prioritizes preventing arm isolation over attempting to free the trapped arm, since losing the free arm to an armbar while already gift-wrapped leaves zero defensive options. Understanding the timing windows during the attacker's transition from gift wrap control to armbar position is critical, as defense becomes exponentially harder once the legs are positioned and hips are beneath the elbow. Early recognition and immediate defensive action during the transition phase offer the highest probability of survival.",
     "key_principles": [
       "Keep the free arm retracted tight to the body with elbow glued to the ribs to prevent wrist isolation",
@@ -721,13 +721,13 @@
       },
       {
         "question": "At what point should you tap to the Gift Wrap Armbar rather than continuing to resist?",
-        "answer": "Tap immediately when you feel the arm reaching full extension with the attacker's hips elevated beneath your elbow and your wrist secured at their chest. At this point, the mechanical advantage makes escape nearly impossible and continued resistance risks ligament damage. Also tap if you feel any sharp pain, popping, or instability in the elbow joint regardless of the submission stage. The gift wrap makes recovery after a failed armbar defense extremely difficult since you return to an already-compromised position with a potentially injured arm.",
+        "answer": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. Do not wait until the attacker's hips rise beneath your elbow: from there, the mechanical advantage makes escape nearly impossible and continued resistance risks ligament damage. Also tap if you feel any sharp pain, popping, or instability in the elbow joint regardless of the submission stage. The gift wrap makes recovery after a failed armbar defense extremely difficult since you return to an already-compromised position with a potentially injured arm.",
         "safety_critical": true,
-        "answer_line": "Full extension, hips under elbow",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
-            "When they first grab your wrist",
-            "Once your hands get broken apart"
+            "When the elbow starts to hurt",
+            "After one more escape attempt"
           ],
           "trap": [
             "Wait for a pop before tapping"

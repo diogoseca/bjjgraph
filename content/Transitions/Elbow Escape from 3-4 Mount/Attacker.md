@@ -161,7 +161,7 @@ description: "Execute the Elbow Escape from 3-4 Mount with proper hip mechanics,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

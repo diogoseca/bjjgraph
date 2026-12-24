@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Reverse Mount | BJJ Technique | BJJ Graph"
-description: "Learn to escape Reverse Mount in BJJ. Complete guide covering hip escape mechanics, half guard recovery, and critical defensive strategies against back takes."
+description: "Escape Reverse Mount starts by guarding your collar. You shrimp to build an angle, then bridge, turn your shoulders to face them and trap a leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to escape Reverse Mount in BJJ. Complete guide covering hip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Reverse Mount",
-  "description": "Learn to escape Reverse Mount in BJJ. Complete guide covering hip escape mechanics, half guard recovery, and critical defensive strategies against back takes.",
+  "description": "Escape Reverse Mount starts by guarding your collar. You shrimp to build an angle, then bridge, turn your shoulders to face them and trap a leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn to escape Reverse Mount in BJJ. Complete guide covering hip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Reverse Mount", "item": "https://bjjgraph.org/Transitions/Escape-Reverse-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn to escape Reverse Mount in BJJ. Complete guide covering hip 
   "@type": "DefinedTerm",
   "name": "Escape Reverse Mount",
   "description": "Escape Reverse Mount is a bottom-position guard recovery where you protect your neck, hip-escape to build an angle, then turn to face the opponent and trap a leg—recovering half guard out of the reverse-facing mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

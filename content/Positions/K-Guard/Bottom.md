@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master K-Guard Bottom in BJJ. Dynamic half guard variation with inverted hook retention, sweep mechanics, and back-take opportunities. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "K-Guard Bottom pulls the trapped leg across the center with an inverted butterfly hook. The base breaks, and sweeps, deep half or the back follow."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master K-Guard Bottom in BJJ. Dynamic half guard variation with in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard Bottom",
-  "description": "Master K-Guard Bottom in BJJ. Dynamic half guard variation with inverted hook retention, sweep mechanics, and back-take opportunities. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "K-Guard Bottom pulls the trapped leg across the center with an inverted butterfly hook. The base breaks, and sweeps, deep half or the back follow.",
   "alternateName": ["K Guard"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master K-Guard Bottom in BJJ. Dynamic half guard variation with in
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "K-Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/K-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/K-Guard/Bottom"
     }
   ]
 }

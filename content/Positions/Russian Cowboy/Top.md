@@ -140,13 +140,13 @@ description: "Offensive guide to mastering Russian Cowboy position. Learn contro
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Russian Cowboy Top",
-      "item": "https://bjjgraph.org/Positions/Russian-Cowboy-Top"
+      "item": "https://bjjgraph.org/Positions/Russian-Cowboy/Top"
     }
   ]
 }

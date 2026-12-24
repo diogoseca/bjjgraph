@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Saddle | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Saddle position in BJJ. Expert guide covering finishing mechanics, hip extension technique, and comprehensive safety protocols."
+description: "The Kneebar from Saddle lets go of the heel hook, sets their knee above your hip and locks a prayer grip at the ankle before your hips slowly extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Saddle position in BJJ. Expert guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Saddle",
-  "description": "Master the kneebar from Saddle position in BJJ. Expert guide covering finishing mechanics, hip extension technique, and comprehensive safety protocols.",
+  "description": "The Kneebar from Saddle lets go of the heel hook, sets their knee above your hip and locks a prayer grip at the ankle before your hips slowly extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from Saddle position in BJJ. Expert guide cover
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Saddle", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Saddle", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Saddle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the kneebar from Saddle position in BJJ. Expert guide cover
   "@type": "DefinedTerm",
   "name": "Kneebar from Saddle",
   "description": "The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips to break the joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -228,7 +228,7 @@ Safety awareness is paramount when training this technique. The combination of t
 
 - Use your free leg to frame on the opponent's hips and create rotational angles that disrupt their perpendicular Saddle alignment
 
-- Tap immediately if the opponent achieves full kneebar control with prayer grip and begins hip extension - late escapes risk catastrophic knee injury
+- Tap immediately if the opponent achieves full kneebar control with prayer grip and pulls your leg straight - late escapes risk catastrophic knee injury
 
 
 ### Recognition Cues

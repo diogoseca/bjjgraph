@@ -4,7 +4,7 @@
 
 ---
 title: "Spine Lock from Truck | BJJ Submission | BJJ Graph"
-description: "Master the Spine Lock submission in BJJ. Advanced spinal compression applied from the truck and twister control positions, targeting the lumbar vertebrae."
+description: "The Spine Lock from Truck keeps hold of one leg while your hips drive into the lower back. Upper body control stops them from turning out of the bend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spine Lock submission in BJJ. Advanced spinal compressi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spine Lock from Truck",
-  "description": "Master the Spine Lock submission in BJJ. Advanced spinal compression applied from the truck and twister control positions, targeting the lumbar vertebrae.",
+  "description": "The Spine Lock from Truck keeps hold of one leg while your hips drive into the lower back. Upper body control stops them from turning out of the bend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Spine Lock submission in BJJ. Advanced spinal compressi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Spine Lock from Truck", "item": "https://bjjgraph.org/Submissions/Spine-Lock-from-Truck" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Spine Lock from Truck", "item": "https://bjjgraph.org/Submissions/Spine-Lock/from-Truck" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master the Spine Lock submission in BJJ. Advanced spinal compressi
   "@type": "DefinedTerm",
   "name": "Spine Lock from Truck",
   "description": "The Spine Lock from Truck is an advanced no-gi spinal compression submission that drives hip pressure into the opponent's lumbar spine from the 10th Planet truck position, forcing hyperextension that compels a tap to avoid disc or vertebral injury.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

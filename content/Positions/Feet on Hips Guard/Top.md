@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master feet on hips guard top position in BJJ. Complete passing strategies, grip control, and pressure management with 60-75% pass success rates."
+description: "Feet on Hips Guard Top meets two feet that push you away. Take grips at the knees first, clear one frame at a time and keep the pressure forward."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master feet on hips guard top position in BJJ. Complete passing st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips Guard Top",
-  "description": "Master feet on hips guard top position in BJJ. Complete passing strategies, grip control, and pressure management with 60-75% pass success rates.",
+  "description": "Feet on Hips Guard Top meets two feet that push you away. Take grips at the knees first, clear one frame at a time and keep the pressure forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master feet on hips guard top position in BJJ. Complete passing st
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Feet on Hips Guard Top",
-      "item": "https://bjjgraph.org/Positions/Feet-on-Hips-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Feet-on-Hips-Guard/Top"
     }
   ]
 }

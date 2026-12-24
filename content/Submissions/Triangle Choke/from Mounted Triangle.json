@@ -1,7 +1,7 @@
 {
   "name": "Triangle Choke from Mounted Triangle",
   "summary": "Triangle Choke from Mounted Triangle is a top-position blood choke where the attacker, mounted with one leg over the opponent's shoulder and that arm trapped, squeezes a figure-four lock to compress both carotid arteries until the opponent taps.",
-  "description": "Master the triangle choke from mounted triangle position. Learn finishing mechanics, angle adjustments, and defensive counters for this high-percentage BJJ submission.",
+  "description": "With the Triangle Choke from Mounted Triangle, gravity helps you. Turn your hips across their neck, pull the head up and settle your weight through the lock.",
   "tags": [
     "bjj",
     "submission",
@@ -146,7 +146,7 @@
   ],
   "attacker": {
     "name": "Triangle Choke from Mounted Triangle Attacker",
-    "description": "Learn to finish the triangle choke from mounted triangle. Step-by-step execution, angle adjustments, and counters to common defenses for BJJ competition and training.",
+    "description": "The Triangle Choke from Mounted Triangle starts with a leg over their shoulder. Check that your ankle sits behind your knee, then pull their head in.",
     "overview": "Finishing the triangle choke from mounted triangle demands precise angle control, patient pressure application, and the ability to read defensive reactions. The top position provides gravity assistance and superior leverage compared to guard-based triangles, but the attacker must balance submission pressure with mount retention. Success requires methodical tightening of the triangle structure, proper head control to prevent posture recovery, and readiness to transition to armbar or back take when the defender commits to specific escape patterns.",
     "key_principles": [
       "Use gravity as your primary finishing tool by settling weight through the triangle structure rather than relying solely on leg squeeze",
@@ -610,7 +610,7 @@
       },
       {
         "question": "Mounted triangle, stuck: how do you manage breathing and energy?",
-        "answer": "Breathe deliberately through your nose in controlled rhythm — nasal breathing triggers parasympathetic response and prevents panic. Between escape attempts, maintain your defensive structure (chin tuck, bent trapped arm, frame) using skeletal alignment rather than muscular effort. Do not continuously push or squeeze; hold frames statically and save explosive effort for genuine escape windows. Accept that survival may require enduring discomfort for 15-30 seconds while waiting for the attacker to shift weight or adjust. One well-timed escape attempt is worth more than five desperate ones.",
+        "answer": "Breathe deliberately through your nose in controlled rhythm — nasal breathing triggers parasympathetic response and prevents panic. Between escape attempts, maintain your defensive structure (chin tuck, bent trapped arm, frame) using skeletal alignment rather than muscular effort. Do not continuously push or squeeze; hold frames statically and save explosive effort for genuine escape windows. Endure the weight and the discomfort, never the choke: once it presses on both sides of your neck and you cannot relieve it, tap. One well-timed escape attempt is worth more than five desperate ones.",
         "safety_critical": false,
         "answer_line": "Nasal breathing, static frames",
         "distractors": {
@@ -660,7 +660,7 @@
       {
         "phase": "Phase 4: Timed Survival and Escape",
         "focus": "Defense under pressure",
-        "description": "Start in fully locked mounted triangle with partner applying progressive finishing pressure. Goal is to survive 60 seconds and escape at least once. Gradually increase partner's resistance level across sessions from 70% to full competition intensity. Builds mental toughness and validates defensive technique against committed attackers."
+        "description": "Start in fully locked mounted triangle with partner applying progressive finishing pressure. Goal is to escape at least once in 60 seconds; tap as soon as the choke presses on both sides of your neck and you cannot relieve it, and start again. Gradually increase partner's resistance level across sessions from 70% to full competition intensity. Validates defensive technique against committed attackers."
       }
     ],
     "clips": [

@@ -4,7 +4,7 @@
 
 ---
 title: "Twister Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Twister in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Under the Twister Entry, clamp your knees and drive your hips away from their leg. If it gets in, straighten your near leg or sit through to half guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Twister in BJJ. Recognition cues, defensive 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister Entry Defender",
-  "description": "How to defend against Twister in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Under the Twister Entry, clamp your knees and drive your hips away from their leg. If it gets in, straighten your near leg or sit through to half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Twister in BJJ. Recognition cues, defensive 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

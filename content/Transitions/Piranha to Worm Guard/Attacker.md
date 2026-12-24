@@ -4,7 +4,7 @@
 
 ---
 title: "Piranha to Worm Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Piranha to Worm Guard transition as the attacking guard player. Step-by-step execution guide covering lapel re-routing mechanics, DLR hook placement, and grip management for converting Piranha Guard into Worm Guard."
+description: "Piranha to Worm Guard starts with a De La Riva hook on their lead leg. Hold the lapel tight with your inside hand and pull its tail around with the other."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Master the Piranha to Worm Guard transition as the attacking guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Piranha to Worm Guard Attacker",
-  "description": "Master the Piranha to Worm Guard transition as the attacking guard player. Step-by-step execution guide covering lapel re-routing mechanics, DLR hook placement, and grip management for converting Piranha Guard into Worm Guard.",
+  "description": "Piranha to Worm Guard starts with a De La Riva hook on their lead leg. Hold the lapel tight with your inside hand and pull its tail around with the other.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the Piranha to Worm Guard transition as the attacking guard
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

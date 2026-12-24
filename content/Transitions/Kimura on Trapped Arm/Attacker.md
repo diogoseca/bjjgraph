@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura on Trapped Arm Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kimura on Trapped Arm in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "From Gift Wrap, Kimura on Trapped Arm adds a figure four to an arm already turned toward the lock. Keep the wrap and shift your hips toward that arm to finish."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Kimura on Trapped Arm in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura on Trapped Arm Attacker",
-  "description": "How to execute Kimura on Trapped Arm in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "From Gift Wrap, Kimura on Trapped Arm adds a figure four to an arm already turned toward the lock. Keep the wrap and shift your hips toward that arm to finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Kimura on Trapped Arm in BJJ. Attacking perspective
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -140,13 +140,13 @@ description: "Navigate leg drag control from bottom position. Master defensive t
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Drag Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Leg-Drag-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Leg-Drag-Control/Bottom"
     }
   ]
 }

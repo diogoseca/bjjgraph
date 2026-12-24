@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control Escape | BJJ Technique | BJJ Graph"
-description: "Master New York Control Escape in BJJ. Systematic overhook extraction, posture recovery, and passing strategies against rubber guard control positions."
+description: "New York Control Escape frees your trapped arm before touching their leg. With the arm out, you push the leg off your shoulder and recover posture."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master New York Control Escape in BJJ. Systematic overhook extract
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control Escape",
-  "description": "Master New York Control Escape in BJJ. Systematic overhook extraction, posture recovery, and passing strategies against rubber guard control positions.",
+  "description": "New York Control Escape frees your trapped arm before touching their leg. With the arm out, you push the leg off your shoulder and recover posture.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master New York Control Escape in BJJ. Systematic overhook extract
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "New York Control Escape", "item": "https://bjjgraph.org/Transitions/New-York-Control-Escape" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master New York Control Escape in BJJ. Systematic overhook extract
   "@type": "DefinedTerm",
   "name": "New York Control Escape",
   "description": "The New York Control Escape is the top player's disciplined extraction from 10th Planet rubber guard New York Control: free the trapped overhook first, then clear the shoulder leg wrap to recover open guard top while defending triangle, omoplata, and gogoplata threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

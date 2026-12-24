@@ -1,7 +1,7 @@
 {
   "name": "Reverse Heel Hook Counter",
   "summary": "The Reverse Heel Hook Counter is a leg-lock counter-attack from Ushiro Ashi-Garami bottom that exploits an opponent's heel-hook commitment to enter inside ashi-garami on their attacking leg, converting defense into a submission race.",
-  "description": "Master the Reverse Heel Hook Counter from Ushiro Ashi-Garami. Counter-attack technique turning defensive leg entanglement into inside ashi-garami offense.",
+  "description": "The Reverse Heel Hook Counter waits for their legs to loosen as they regrip. Turn to their attacking leg, thread yours between their legs and take the heel.",
   "tags": [
     "bjj",
     "transition",
@@ -87,7 +87,7 @@
   ],
   "attacker": {
     "name": "Reverse Heel Hook Counter Attacker",
-    "description": "How to execute Reverse Heel Hook Counter in BJJ. Attacking perspective with setup, execution steps, and counters from ushiro ashi-garami.",
+    "description": "The Reverse Heel Hook Counter answers an attack on your heel from Ushiro Ashi-Garami. Keep it safe, turn into their leg and take Inside Ashi-Garami.",
     "overview": "The Reverse Heel Hook Counter transforms a compromised defensive position into offensive opportunity. Executed from ushiro ashi-garami bottom, you exploit your opponent's commitment to their heel hook finish by entering your own inside ashi-garami on their attacking leg. The key is recognizing the narrow timing window during their grip adjustment phase—when their hands release to reposition for a finishing grip, their legs momentarily lose defensive integrity.\n\nThis counter requires simultaneous management of two opposing priorities: protecting your own heel from the opponent's attack while establishing offensive entanglement on their leg. The technique rewards practitioners who have deep understanding of both inside ashi-garami mechanics and heel hook defense, as failure in either domain results in submission loss. Advanced practitioners develop the ability to maintain dorsiflexion on the trapped foot reflexively, freeing their cognitive attention for the offensive counter-entry.\n\nThe psychological dimension of this counter is significant. Opponents who have been caught by it become hesitant to fully commit to heel hook finishes from ushiro, creating longer defensive windows for standard escapes. This makes the counter valuable even when not directly executed—its mere presence in your game forces opponents to attack more cautiously from positions where commitment is essential for finishing.",
     "key_principles": [
       "Time the counter during opponent's grip adjustment phase when their legs are momentarily exposed",
@@ -393,7 +393,7 @@
   },
   "defender": {
     "name": "Reverse Heel Hook Counter Defender",
-    "description": "How to defend against Reverse Heel Hook Counter in BJJ. Recognition cues, defensive options, and strategies to maintain your heel hook attack.",
+    "description": "Your heel hook attack can be turned around by the Reverse Heel Hook Counter. Keep inside position, hide your heel, or finish before they entangle you.",
     "overview": "Defending against the Reverse Heel Hook Counter means you are the original attacker in ushiro ashi-garami who is now facing a counter-entanglement on your own leg. Your opponent, rather than simply escaping, has entered inside ashi-garami on your attacking leg during your grip adjustment phase. This creates a leg lock exchange scenario where your original attacking advantage is being contested.\n\nThe defender's primary challenge is managing two simultaneous demands: maintaining offensive pressure on the original heel hook while addressing the counter-entanglement threatening your own knee. Panicking and abandoning your attack entirely gives the opponent a free positional advantage, while ignoring their counter leads to a submission race you may lose. The optimal response depends on the depth of your original grip versus the quality of their counter-entry—whoever has deeper positional control typically wins the exchange.\n\nSuccessful defense requires early recognition of the counter attempt, ideally before inside position is fully established on your leg. The earlier you detect the counter, the more options remain available—from simply accelerating your finish to withdrawing and re-establishing position. Understanding the biomechanical tells that precede the counter (opponent's hip rotation toward your leg, free leg hooking your knee) allows proactive defensive responses rather than reactive scrambling.",
     "key_principles": [
       "Recognize counter-entry attempts during your grip adjustment phase before inside position is established on your leg",

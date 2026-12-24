@@ -4,7 +4,7 @@
 
 ---
 title: "Can Opener from Closed Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Can Opener in BJJ. Attacking perspective with setup, execution, and finishing mechanics for educational awareness."
+description: "The Can Opener is banned in most rule sets for the harm it can do to the neck. Inside Closed Guard, your forearms press as your elbows close in."
 ---
 
 
@@ -87,7 +87,7 @@ description: "How to execute Can Opener in BJJ. Attacking perspective with setup
       "name": "Can Opener on your neck: which signs mean injury is imminent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Unlike joint locks where pain increases gradually before structural failure, cervical injuries from the Can Opener often lack clear warning signs before catastrophic damage occurs. Indicators include sharp, shooting pain radiating down the arms or spine, sudden numbness or tingling in extremities, inability to resist the pressure despite muscular effort, and audible popping or grinding sounds from the neck. The critical danger is that serious disc herniation or vertebral damage can occur without these warning signs, making the technique inherently unpredictable. Practitioners must tap immediately at the first sign of discomfort rather than waiting for clear breaking point indicators."
+        "text": "Cervical injuries from the Can Opener often lack clear warning signs before catastrophic damage occurs. Indicators include sharp, shooting pain radiating down the arms or spine, sudden numbness or tingling in extremities, inability to resist the pressure despite muscular effort, and audible popping or grinding sounds from the neck. The critical danger is that serious disc herniation or vertebral damage can occur without these warning signs, making the technique inherently unpredictable. Practitioners must tap immediately at the first sign of discomfort rather than waiting for clear breaking point indicators."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Can Opener in BJJ. Attacking perspective with setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Can Opener from Closed Guard Attacker",
-  "description": "How to execute Can Opener in BJJ. Attacking perspective with setup, execution, and finishing mechanics for educational awareness.",
+  "description": "The Can Opener is banned in most rule sets for the harm it can do to the neck. Inside Closed Guard, your forearms press as your elbows close in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Can Opener in BJJ. Attacking perspective with setup
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Can Opener from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Can-Opener-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Can-Opener/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Can-Opener-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Can-Opener/from-Closed-Guard/Attacker"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura from Side Control in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Under a Side Control Kimura, glue your near elbow to your ribs. Hold your belt before the elbow lifts, or turn toward their legs to ease the shoulder."
 ---
 
 
@@ -67,7 +67,7 @@ description: "How to defend against Kimura from Side Control in BJJ. Recognition
       "name": "Kimura, you are caught: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap when you feel the combination of elbow elevation and rotational pressure beginning to stress the shoulder joint, particularly if your escape attempts have failed and the attacker has secured hip control with their knee. Warning signals include sharp pain in the anterior shoulder, the feeling of your arm being pushed past its natural range of motion, and the inability to prevent further rotation. Never try to tough it out once genuine shoulder stress is present - the joint can dislocate suddenly without gradual warning. In training, always err on the side of tapping early."
+        "text": "You should tap when you feel the combination of elbow elevation and rotational pressure beginning to stress the shoulder joint, particularly if your escape attempts have failed and the attacker has secured hip control with their knee. The signals are rotation you cannot stop and an arm that is being pushed toward the end of its range. Do not wait for sharp pain. Never try to tough it out once genuine shoulder stress is present - the joint can dislocate suddenly without gradual warning. In training, always err on the side of tapping early."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Kimura from Side Control in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Side Control Defender",
-  "description": "How to defend against Kimura from Side Control in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Under a Side Control Kimura, glue your near elbow to your ribs. Hold your belt before the elbow lifts, or turn toward their legs to ease the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Kimura from Side Control in BJJ. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Side-Control/Defender"
     }
   ]
 }
@@ -354,10 +354,10 @@ Prevent the figure-four grip from being established through persistent hand figh
 - **Consequence**: Once elevation begins with a secured grip and hip control, escape options are extremely limited and the submission is nearly inevitable without emergency measures
 - **Correction**: Defend at the earliest possible stage. React to the first recognition cue (opponent reaching for your arm) rather than waiting until the grip is locked. Early-stage defense is 5-10 times more effective than late-stage defense.
 
-### 5. Panicking and tapping prematurely when the grip is secured but no actual pressure has been applied
+### 5. Panicking and exploding against the grip once the figure-four is secured
 
-- **Consequence**: Giving up the submission without the attacker needing to finish, losing the round or match when legitimate escape options were still available
-- **Correction**: Recognize the difference between grip establishment and actual finishing pressure. The grip alone does not cause injury - you have time to defend as long as your elbow has not been elevated and rotated. Stay calm and execute your defensive sequence.
+- **Consequence**: Panicked, explosive movement wastes energy and gives the attacker the reactions they want, while legitimate escape options were still available
+- **Correction**: Stay calm: keep your elbow glued to your ribs, clasp your hands and turn into the attacker. Once your elbow is lifted or you cannot stop the rotation, tap. An early tap is never an error.
 
 
 

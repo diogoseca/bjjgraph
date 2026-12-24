@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel to Lasso Guard | BJJ Technique | BJJ Graph"
-description: "Master the Lapel to Lasso Transition in BJJ. Convert lapel guard to lasso control when grips are stripped. Complete guide with attacker and defender perspectives."
+description: "Lapel to Lasso Guard is for a lapel hold that is failing. You keep the sleeve grip, turn your hips and bring your shin across their arm to form the lasso."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel to Lasso Transition in BJJ. Convert lapel guard t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel to Lasso Guard",
-  "description": "Master the Lapel to Lasso Transition in BJJ. Convert lapel guard to lasso control when grips are stripped. Complete guide with attacker and defender perspectives.",
+  "description": "Lapel to Lasso Guard is for a lapel hold that is failing. You keep the sleeve grip, turn your hips and bring your shin across their arm to form the lasso.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lapel to Lasso Transition in BJJ. Convert lapel guard t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel to Lasso Guard", "item": "https://bjjgraph.org/Transitions/Lapel-to-Lasso-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Lapel to Lasso Transition in BJJ. Convert lapel guard t
   "@type": "DefinedTerm",
   "name": "Lapel to Lasso Guard",
   "description": "Lapel to Lasso Guard is a gi guard-retention transition where the bottom player abandons a failing lapel configuration and threads a shin across the opponent's arm—keeping the sleeve grip—to establish lasso control instead of being passed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

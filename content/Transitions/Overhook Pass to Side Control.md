@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Pass to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Overhook Pass to Side Control in BJJ. Complete guide to converting whizzer grip into dominant side position through systematic pressure passing."
+description: "The Overhook Pass to Side Control keeps your armpit sealed on their arm. Flatten them with your hips, walk toward their head and clear the legs to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Overhook Pass to Side Control in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Pass to Side Control",
-  "description": "Master the Overhook Pass to Side Control in BJJ. Complete guide to converting whizzer grip into dominant side position through systematic pressure passing.",
+  "description": "The Overhook Pass to Side Control keeps your armpit sealed on their arm. Flatten them with your hips, walk toward their head and clear the legs to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Overhook Pass to Side Control in BJJ. Complete guide to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Pass to Side Control", "item": "https://bjjgraph.org/Transitions/Overhook-Pass-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Overhook Pass to Side Control in BJJ. Complete guide to
   "@type": "DefinedTerm",
   "name": "Overhook Pass to Side Control",
   "description": "Overhook Pass to Side Control is a pressure-passing transition that exploits the whizzer grip to trap and elevate the opponent's arm, flatten them, walk the hips around their guard, and settle into dominant perpendicular side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete attacking guide with setup requirements, step-by-step execution, and counter management."
+description: "For the Inversion Escape, you are caught in the Honey Hole. Go as the inside triangle forms, turning your hips toward your trapped leg without holding back."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape Attacker",
-  "description": "How to execute Inversion Escape from Honey Hole in BJJ. Complete attacking guide with setup requirements, step-by-step execution, and counter management.",
+  "description": "For the Inversion Escape, you are caught in the Honey Hole. Go as the inside triangle forms, turning your hips toward your trapped leg without holding back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Standing Guard Top position in BJJ. Complete guide covering passing strategies, pressure application, and transitions with 65% pass success rate for advanced players."
+description: "Standing Guard Top passes an open guard from your feet. Keep the chin up and the shoulders back, and use the Toreando Pass or the Leg Drag Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Standing Guard Top position in BJJ. Complete guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Guard Top",
-  "description": "Master Standing Guard Top position in BJJ. Complete guide covering passing strategies, pressure application, and transitions with 65% pass success rate for advanced players.",
+  "description": "Standing Guard Top passes an open guard from your feet. Keep the chin up and the shoulders back, and use the Toreando Pass or the Leg Drag Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Standing Guard Top position in BJJ. Complete guide covering
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Standing Guard Top",
-      "item": "https://bjjgraph.org/Positions/Standing-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Standing-Guard/Top"
     }
   ]
 }

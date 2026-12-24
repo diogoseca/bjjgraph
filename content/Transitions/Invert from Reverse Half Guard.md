@@ -4,7 +4,7 @@
 
 ---
 title: "Invert from Reverse Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the inversion escape from reverse half guard bottom. Complete guide covering granby roll mechanics, timing, guard recovery, and defensive awareness."
+description: "Invert from Reverse Half Guard granby rolls you away from the passer. Frame on their hip, free the hook, go over your near shoulder and face them again."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the inversion escape from reverse half guard bottom. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invert from Reverse Half Guard",
-  "description": "Master the inversion escape from reverse half guard bottom. Complete guide covering granby roll mechanics, timing, guard recovery, and defensive awareness.",
+  "description": "Invert from Reverse Half Guard granby rolls you away from the passer. Frame on their hip, free the hook, go over your near shoulder and face them again.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the inversion escape from reverse half guard bottom. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Invert from Reverse Half Guard", "item": "https://bjjgraph.org/Transitions/Invert-from-Reverse-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the inversion escape from reverse half guard bottom. Comple
   "@type": "DefinedTerm",
   "name": "Invert from Reverse Half Guard",
   "description": "Invert from Reverse Half Guard is a rotational guard recovery in which the bottom player granby-rolls under and away from the passer, turning the compromised reverse orientation into momentum that re-establishes open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

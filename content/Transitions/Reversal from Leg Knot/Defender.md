@@ -129,7 +129,7 @@ description: "Defend the Reversal from Leg Knot as the top player. Maintain base
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

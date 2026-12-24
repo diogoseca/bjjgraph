@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to 3-4 Mount | BJJ Technique | BJJ Graph"
-description: "Master the Transition to 3-4 Mount from standard mount. Learn asymmetric leg repositioning, weight shifting mechanics, and setup conditions for this BJJ mount variation."
+description: "Mount to 3-4 Mount loads your weight on one knee, then slides the other leg out and plants that foot outside their body, opening ways to S Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to 3-4 Mount from standard mount. Learn asym
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to 3-4 Mount",
-  "description": "Master the Transition to 3-4 Mount from standard mount. Learn asymmetric leg repositioning, weight shifting mechanics, and setup conditions for this BJJ mount variation.",
+  "description": "Mount to 3-4 Mount loads your weight on one knee, then slides the other leg out and plants that foot outside their body, opening ways to S Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Transition to 3-4 Mount from standard mount. Learn asym
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount to 3-4 Mount", "item": "https://bjjgraph.org/Transitions/Mount-to-3-4-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Transition to 3-4 Mount from standard mount. Learn asym
   "@type": "DefinedTerm",
   "name": "Mount to 3-4 Mount",
   "description": "Mount to 3-4 Mount is a positional adjustment from standard mount where the top player extracts one leg and posts the foot outside the opponent's body, trading symmetric stability for faster entries to S-mount, armbars, and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

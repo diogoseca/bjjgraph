@@ -1,7 +1,7 @@
 {
   "name": "Reverse Mount",
   "slug": "reverse-mount",
-  "description": "Master Reverse Mount position in BJJ. Strategic guide covering transitional control mechanics, conversion to mount and back control, with complete perspective analysis.",
+  "description": "Reverse Mount seats you on the opponent's torso, facing their feet. It gives up head control and sight, so move on soon or take a brief submission chance.",
   "disambiguations": [
     {
       "name": "Mount",
@@ -60,7 +60,7 @@
   ],
   "top": {
     "name": "Reverse Mount Top",
-    "description": "Master Reverse Mount position in BJJ. Learn transitional control mechanics, conversions to mount and back control with strategic positioning.",
+    "description": "Reverse Mount Top asks you to balance through your core while facing away from their head. Sit your weight on the chest to stop the bridge, then move on.",
     "tags": [
       "bjj",
       "position",
@@ -421,7 +421,7 @@
   },
   "bottom": {
     "name": "Reverse Mount Bottom",
-    "description": "Master defensive strategies from Reverse Mount Bottom. Learn systematic escapes, re-guards, and survival tactics from this critical defensive position.",
+    "description": "Reverse Mount Bottom is a survival spot. Tuck your chin, keep your elbows tight, make space with hip escapes and never let them flatten you out completely.",
     "tags": [
       "bjj",
       "position",

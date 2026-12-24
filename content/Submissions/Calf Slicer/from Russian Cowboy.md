@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Russian Cowboy | BJJ Submission | BJJ Graph"
-description: "Master the calf slicer from Russian Cowboy in BJJ. Complete guide to setup, execution, and defense of this powerful compression lock from back control."
+description: "The Calf Slicer from Russian Cowboy works from single-hook back control. Drive the hooking shin deeper behind their knee, catch the foot and fold the leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the calf slicer from Russian Cowboy in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Russian Cowboy",
-  "description": "Master the calf slicer from Russian Cowboy in BJJ. Complete guide to setup, execution, and defense of this powerful compression lock from back control.",
+  "description": "The Calf Slicer from Russian Cowboy works from single-hook back control. Drive the hooking shin deeper behind their knee, catch the foot and fold the leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the calf slicer from Russian Cowboy in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Russian-Cowboy" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Russian-Cowboy" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the calf slicer from Russian Cowboy in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Russian Cowboy",
   "description": "The Calf Slicer from Russian Cowboy is a leg-compression submission where the attacker wedges their shin behind the opponent's bent knee from single-hook back control and folds the lower leg over it, crushing the calf against the shin bone.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

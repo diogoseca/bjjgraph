@@ -1,6 +1,6 @@
 {
   "name": "Kimura from Gift Wrap",
-  "description": "Master the Kimura from Gift Wrap in BJJ. Complete guide to transitioning the trapped arm into a high-percentage shoulder lock with step-by-step finishing details.",
+  "description": "The Kimura from Gift Wrap uses an arm that is already trapped. Shift your hips to that side, hold the wrist with your free hand and swap to a figure four.",
   "tags": [
     "bjj",
     "submission",
@@ -139,7 +139,7 @@
   ],
   "attacker": {
     "name": "Kimura from Gift Wrap Attacker",
-    "description": "Learn to attack with the Kimura from Gift Wrap. Step-by-step guide covering grip transitions, finishing mechanics, and counter responses for BJJ practitioners.",
+    "description": "With the Kimura from Gift Wrap, you skip much of the grip fight. Slide your threading arm out of their armpit, lock a figure four and rotate the trapped arm.",
     "overview": "Attacking the Kimura from Gift Wrap leverages the inherent arm isolation that the Gift Wrap position provides. The trapped arm is already pulled across the opponent's body in a compromised position, which eliminates the initial grip fighting phase that makes the standard Kimura difficult to secure. The primary technical challenge is transitioning from the Gift Wrap threading grip to the figure-four Kimura grip without creating enough space for arm recovery. Once the figure-four is established on the trapped arm, the finish follows standard Kimura mechanics but with the significant advantage of reduced defensive capability from the opponent, whose free arm must handle both neck defense and submission defense simultaneously.",
     "key_principles": [
       "Maintain back control fundamentals throughout the grip transition from Gift Wrap to figure-four",
@@ -541,9 +541,9 @@
       },
       {
         "question": "When should you tap to the Kimura from Gift Wrap to prevent injury?",
-        "answer": "Tap as soon as you feel rotational pressure on your shoulder that exceeds your comfortable range of motion and your defensive anchors are failing. The shoulder joint transitions rapidly from discomfort to injury under Kimura rotation, with very little warning before damage occurs. Never wait to see if you can escape once significant rotation has begun. Use any available tap signal.",
+        "answer": "Tap as soon as you feel rotational pressure on your shoulder that you cannot stop. The shoulder joint transitions rapidly from discomfort to injury under Kimura rotation, with very little warning before damage occurs. Never wait to see if you can escape once significant rotation has begun. Use any available tap signal.",
         "safety_critical": true,
-        "answer_line": "Tap once rotation exceeds range",
+        "answer_line": "Tap once you can't stop rotation",
         "distractors": {
           "plausible": [
             "Tap only when pain is sharp",

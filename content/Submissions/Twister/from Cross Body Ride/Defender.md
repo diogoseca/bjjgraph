@@ -129,19 +129,19 @@ description: "Defend against the Twister from Cross Body Ride with recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Twister from Cross Body Ride",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Cross-Body-Ride"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Cross-Body-Ride"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Cross-Body-Ride/Defender"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Cross-Body-Ride/Defender"
     }
   ]
 }

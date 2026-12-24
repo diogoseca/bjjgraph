@@ -4,7 +4,7 @@
 
 ---
 title: "North-South to Kimura | BJJ Technique | BJJ Graph"
-description: "Master North-South to Kimura transition in BJJ. Step-by-step arm isolation and figure-four grip control from dominant top position to Kimura Trap."
+description: "North-South to Kimura takes the near arm from your pin. You pull the wrist across their body, lock a figure four grip and move into the Kimura Trap."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master North-South to Kimura transition in BJJ. Step-by-step arm i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South to Kimura",
-  "description": "Master North-South to Kimura transition in BJJ. Step-by-step arm isolation and figure-four grip control from dominant top position to Kimura Trap.",
+  "description": "North-South to Kimura takes the near arm from your pin. You pull the wrist across their body, lock a figure four grip and move into the Kimura Trap.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master North-South to Kimura transition in BJJ. Step-by-step arm i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "North-South to Kimura", "item": "https://bjjgraph.org/Transitions/North-South-to-Kimura" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master North-South to Kimura transition in BJJ. Step-by-step arm i
   "@type": "DefinedTerm",
   "name": "North-South to Kimura",
   "description": "North-South to Kimura is a top-control submission setup that isolates the opponent's near-side arm from the North-South pin and locks a figure-four grip to advance into the Kimura Trap, threatening a high-percentage shoulder lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

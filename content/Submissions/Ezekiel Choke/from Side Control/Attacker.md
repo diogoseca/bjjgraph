@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Ezekiel Choke from side control top. Step-by-step crossface sleeve grip setup, finishing mechanics, and strategies for handling defensive counters."
+description: "An Ezekiel Choke from Side Control uses your crossface arm, already beside their neck. Thread the sleeve behind it and drop your chest into the choke."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to attack with the Ezekiel Choke from side control top. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Side Control Attacker",
-  "description": "Learn to attack with the Ezekiel Choke from side control top. Step-by-step crossface sleeve grip setup, finishing mechanics, and strategies for handling defensive counters.",
+  "description": "An Ezekiel Choke from Side Control uses your crossface arm, already beside their neck. Thread the sleeve behind it and drop your chest into the choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,19 +161,19 @@ description: "Learn to attack with the Ezekiel Choke from side control top. Step
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ezekiel Choke from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Side-Control/Attacker"
     }
   ]
 }

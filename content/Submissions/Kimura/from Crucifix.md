@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Crucifix in BJJ. Learn how bilateral arm isolation creates devastating shoulder lock opportunities with expert finishing mechanics."
+description: "The Kimura from Crucifix works because their other arm is caught in your leg triangle and cannot help. Lock the free arm, pin its elbow to your ribs and turn."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Crucifix in BJJ. Learn how bilateral arm is
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Crucifix",
-  "description": "Master the Kimura from Crucifix in BJJ. Learn how bilateral arm isolation creates devastating shoulder lock opportunities with expert finishing mechanics.",
+  "description": "The Kimura from Crucifix works because their other arm is caught in your leg triangle and cannot help. Lock the free arm, pin its elbow to your ribs and turn.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Crucifix in BJJ. Learn how bilateral arm is
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Crucifix", "item": "https://bjjgraph.org/Submissions/Kimura-from-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Crucifix", "item": "https://bjjgraph.org/Submissions/Kimura/from-Crucifix" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Kimura from Crucifix in BJJ. Learn how bilateral arm is
   "@type": "DefinedTerm",
   "name": "Kimura from Crucifix",
   "description": "The Kimura from Crucifix is a figure-four shoulder lock applied from the crucifix position, where bilateral arm isolation removes the defender's standard two-handed Kimura defense, making it one of grappling's highest-percentage shoulder finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

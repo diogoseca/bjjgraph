@@ -79,7 +79,7 @@ description: "Flow rolling is cooperative sparring that keeps movement continuou
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Flow Rolling", "item": "https://bjjgraph.org/Principles/Flow-Rolling"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Flow rolling is cooperative sparring that keeps movement continuou
   "@type": "DefinedTerm",
   "name": "Flow Rolling",
   "description": "Flow rolling is cooperative sparring where partners keep a manageable pace and allow transitions so both can explore movement and technique.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

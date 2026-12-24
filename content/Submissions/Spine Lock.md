@@ -4,7 +4,7 @@
 
 ---
 title: "Spine Lock | BJJ Submission Family | BJJ Graph"
-description: "Master the Spine Lock submission in BJJ. Learn advanced spinal compression techniques from truck and twister control positions targeting the lumbar spine."
+description: "The Spine Lock is a family of submissions from the Truck and Twister positions. It bends or twists the whole spine rather than one joint until they tap."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spine Lock submission in BJJ. Learn advanced spinal com
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Spine Lock",
-  "description": "Master the Spine Lock submission in BJJ. Learn advanced spinal compression techniques from truck and twister control positions targeting the lumbar spine.",
+  "description": "The Spine Lock is a family of submissions from the Truck and Twister positions. It bends or twists the whole spine rather than one joint until they tap.",
   "alternateName": ["Spinal Lock"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Spine Lock submission in BJJ. Learn advanced spinal com
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Spine Lock", "item": "https://bjjgraph.org/Submissions/Spine-Lock" }
   ]
 }
@@ -78,7 +78,7 @@ description: "Master the Spine Lock submission in BJJ. Learn advanced spinal com
   "@type": "DefinedTerm",
   "name": "Spine Lock",
   "description": "The Spine Lock is a compression submission family from the 10th Planet truck and twister positions that bends or torques the opponent's spine beyond its safe range, forcing a tap through whole-column pressure rather than isolating a single joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

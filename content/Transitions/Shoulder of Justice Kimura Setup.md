@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder of Justice Kimura Setup | BJJ Technique | BJJ Graph"
-description: "Master the Kimura setup from Shoulder of Justice in BJJ. Learn how shoulder pressure forces arm exposure for high-percentage Kimura Trap entries."
+description: "The Shoulder of Justice Kimura Setup presses their jaw until the near arm lifts away, then threads your arm under it for a figure-four grip from the top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura setup from Shoulder of Justice in BJJ. Learn how
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder of Justice Kimura Setup",
-  "description": "Master the Kimura setup from Shoulder of Justice in BJJ. Learn how shoulder pressure forces arm exposure for high-percentage Kimura Trap entries.",
+  "description": "The Shoulder of Justice Kimura Setup presses their jaw until the near arm lifts away, then threads your arm under it for a figure-four grip from the top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kimura setup from Shoulder of Justice in BJJ. Learn how
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shoulder of Justice Kimura Setup", "item": "https://bjjgraph.org/Transitions/Shoulder-of-Justice-Kimura-Setup" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Kimura setup from Shoulder of Justice in BJJ. Learn how
   "@type": "DefinedTerm",
   "name": "Shoulder of Justice Kimura Setup",
   "description": "The Shoulder of Justice Kimura Setup is a top-side-control transition that weaponizes crushing shoulder-to-jaw pressure to bait the opponent's near arm into extending, then threads a figure-four grip to capture Kimura Trap control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

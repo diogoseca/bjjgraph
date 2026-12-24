@@ -77,7 +77,7 @@ description: "Defend the toe hold from kneebar control in BJJ. Recognition cues,
       "name": "Why is the toe hold considered more dangerous than many other submissions in terms of injury risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The toe hold attacks small ligaments and joints in the ankle and foot that can fail suddenly and catastrophically with minimal warning sensation. Unlike chokes which produce gradual unconsciousness, or armbars which create progressive elbow pressure, ankle ligaments can tear instantly once their structural threshold is exceeded. The rotational force vector distributes across multiple small structures simultaneously, meaning damage can be severe and affect multiple ligaments in a single failure event."
+        "text": "The toe hold attacks small ligaments and joints in the ankle and foot that can fail suddenly and catastrophically with minimal warning sensation. Ankle ligaments can tear instantly once their structural threshold is exceeded. The rotational force vector distributes across multiple small structures simultaneously, meaning damage can be severe and affect multiple ligaments in a single failure event."
       }
     },
     {
@@ -123,19 +123,19 @@ description: "Defend the toe hold from kneebar control in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Kneebar Control",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Kneebar-Control"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Kneebar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Kneebar-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Kneebar-Control/Defender"
     }
   ]
 }
@@ -226,7 +226,7 @@ Defending the toe hold from kneebar control demands early recognition of the gri
 - Never allow the figure-four to close fully - once the figure-four locks around the ankle, the toe hold becomes exponentially harder to defend
 - Straightening the leg strips the toe hold but re-exposes the kneebar - this trade must be deliberate, not reflexive
 - Hip rotation toward the attacker relieves rotational pressure on the ankle and creates space to begin leg extraction
-- Tap early when caught - toe holds cause sudden ligament failure with minimal warning compared to chokes or straight joint locks
+- Tap early when caught - toe holds cause sudden ligament failure with minimal warning
 
 
 </section>

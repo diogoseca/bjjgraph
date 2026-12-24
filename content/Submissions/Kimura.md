@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura | BJJ Submission Family | BJJ Graph"
-description: "Master the Kimura shoulder lock in BJJ. Complete guide covering grip mechanics, finishing technique, defensive escapes, and applications from multiple positions."
+description: "The Kimura locks their arm with a figure four and turns it behind their back to attack the shoulder. It works as a finish or as a grip to control them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock in BJJ. Complete guide covering gr
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Kimura",
-  "description": "Master the Kimura shoulder lock in BJJ. Complete guide covering grip mechanics, finishing technique, defensive escapes, and applications from multiple positions.",
+  "description": "The Kimura locks their arm with a figure four and turns it behind their back to attack the shoulder. It works as a finish or as a grip to control them.",
   "alternateName": ["Gyaku Ude Garami", "Double Wristlock"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Kimura shoulder lock in BJJ. Complete guide covering gr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura", "item": "https://bjjgraph.org/Submissions/Kimura" }
   ]
 }
@@ -89,7 +89,7 @@ description: "Master the Kimura shoulder lock in BJJ. Complete guide covering gr
   "@type": "DefinedTerm",
   "name": "Kimura",
   "description": "The Kimura is a figure-four shoulder lock that rotates the opponent's arm behind their back to attack the rotator cuff and shoulder capsule, usable as both a finish and a controlling grip from nearly every position in grappling.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -161,7 +161,7 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

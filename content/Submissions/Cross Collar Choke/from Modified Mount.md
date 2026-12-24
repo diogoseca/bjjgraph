@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Modified Mount | BJJ Submission | BJJ Graph"
-description: "Master the Cross Collar Choke from Modified Mount. Learn grip placement, weight distribution, and finishing mechanics unique to this asymmetric mount variation."
+description: "From Modified Mount, the Cross Collar Choke leans on your posted leg while both hands work. Feed the collar with each hand and expand your chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Cross Collar Choke from Modified Mount. Learn grip plac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Modified Mount",
-  "description": "Master the Cross Collar Choke from Modified Mount. Learn grip placement, weight distribution, and finishing mechanics unique to this asymmetric mount variation.",
+  "description": "From Modified Mount, the Cross Collar Choke leans on your posted leg while both hands work. Feed the collar with each hand and expand your chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Cross Collar Choke from Modified Mount. Learn grip plac
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Modified Mount", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Modified-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Modified Mount", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Modified-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Cross Collar Choke from Modified Mount. Learn grip plac
   "@type": "DefinedTerm",
   "name": "Cross Collar Choke from Modified Mount",
   "description": "The Cross Collar Choke from Modified Mount is a gi blood choke in which the attacker uses Modified Mount's posted-leg stability to feed both hands deep into opposing collars, crossing the forearms to compress both carotid arteries simultaneously.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

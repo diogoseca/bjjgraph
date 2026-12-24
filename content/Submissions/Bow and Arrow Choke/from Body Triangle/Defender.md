@@ -131,19 +131,19 @@ description: "Defend and escape the bow and arrow choke from body triangle. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Body Triangle",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Body-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Body-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Body-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Body-Triangle/Defender"
     }
   ]
 }

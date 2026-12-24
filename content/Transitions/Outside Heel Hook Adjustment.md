@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook Adjustment | BJJ Technique | BJJ Graph"
-description: "Master the Outside Heel Hook Adjustment from Ushiro Ashi-Garami. Grip changes, hip repositioning, and finishing mechanics for advanced leg lock systems."
+description: "The Outside Heel Hook Adjustment restores the finish once they invert and leave you in Ushiro Ashi-Garami. Pinch your knees, catch the heel and turn your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Outside Heel Hook Adjustment from Ushiro Ashi-Garami. G
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook Adjustment",
-  "description": "Master the Outside Heel Hook Adjustment from Ushiro Ashi-Garami. Grip changes, hip repositioning, and finishing mechanics for advanced leg lock systems.",
+  "description": "The Outside Heel Hook Adjustment restores the finish once they invert and leave you in Ushiro Ashi-Garami. Pinch your knees, catch the heel and turn your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Outside Heel Hook Adjustment from Ushiro Ashi-Garami. G
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook Adjustment", "item": "https://bjjgraph.org/Transitions/Outside-Heel-Hook-Adjustment" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Outside Heel Hook Adjustment from Ushiro Ashi-Garami. G
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook Adjustment",
   "description": "The Outside Heel Hook Adjustment is a grip-and-hip repositioning sequence from Ushiro Ashi-Garami that restores effective outside heel hook finishing leverage after an opponent inverts their hips to escape standard ashi-garami.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Consolidate Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Consolidate Mount in BJJ. Attacking perspective with setup, execution steps, and counters for securing dominant mount."
+description: "Consolidate Mount turns a new Mount into a secure one for you on top: drop your weight, swim your arms inside their frames and trap one of their arms."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Consolidate Mount in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Consolidate Mount Attacker",
-  "description": "How to execute Consolidate Mount in BJJ. Attacking perspective with setup, execution steps, and counters for securing dominant mount.",
+  "description": "Consolidate Mount turns a new Mount into a secure one for you on top: drop your weight, swim your arms inside their frames and trap one of their arms.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Consolidate Mount in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

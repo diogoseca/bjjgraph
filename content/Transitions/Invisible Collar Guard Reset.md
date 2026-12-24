@@ -27,7 +27,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Invisible Collar Guard Reset", "item": "https://bjjgraph.org/Transitions/Invisible-Collar-Guard-Reset" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
   "@type": "DefinedTerm",
   "name": "Invisible Collar Guard Reset",
   "description": "The Invisible Collar holder unloads the neck, opens the high-leg clinch, and restores a facing bottom guard with inside frames before selecting another attack.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

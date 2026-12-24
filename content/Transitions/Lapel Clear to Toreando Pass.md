@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Clear to Toreando Pass | BJJ Technique | BJJ Graph"
-description: "Master the Lapel Clear to Toreando Pass. Strip lapel grips and execute bullfighter pass to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Lapel Clear to Toreando Pass starts in Lapel Guard. Unwind the lapel all the way first, then set the toreando grips and pass to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lapel Clear to Toreando Pass. Strip lapel grips and exe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Clear to Toreando Pass",
-  "description": "Master the Lapel Clear to Toreando Pass. Strip lapel grips and execute bullfighter pass to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Lapel Clear to Toreando Pass starts in Lapel Guard. Unwind the lapel all the way first, then set the toreando grips and pass to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lapel Clear to Toreando Pass. Strip lapel grips and exe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Clear to Toreando Pass", "item": "https://bjjgraph.org/Transitions/Lapel-Clear-to-Toreando-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Lapel Clear to Toreando Pass. Strip lapel grips and exe
   "@type": "DefinedTerm",
   "name": "Lapel Clear to Toreando Pass",
   "description": "The Lapel Clear to Toreando Pass is a gi guard-pass in which the top player strips the opponent's lapel grips and unwinds the trapped fabric, then immediately executes a bullfighter-style toreando to drive the legs aside and reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

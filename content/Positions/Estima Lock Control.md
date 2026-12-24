@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock Control | BJJ Position Guide | BJJ Graph"
-description: "Master Estima Lock position in BJJ. Strategic guide covering inverted footlock mechanics, control from top and bottom perspectives, and submission chains with complete technical analysis."
+description: "Estima Lock Control is an inverted footlock hold that twists the foot with the heel high, attacking the ankle and Achilles tendon through rotation."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Estima Lock position in BJJ. Strategic guide covering inver
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock Control",
-  "description": "Master Estima Lock position in BJJ. Strategic guide covering inverted footlock mechanics, control from top and bottom perspectives, and submission chains with complete technical analysis.",
+  "description": "Estima Lock Control is an inverted footlock hold that twists the foot with the heel high, attacking the ankle and Achilles tendon through rotation.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Estima Lock position in BJJ. Strategic guide covering inver
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Estima Lock Control", "item": "https://bjjgraph.org/Positions/Estima-Lock-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Estima Lock position in BJJ. Strategic guide covering inver
   "@type": "DefinedTerm",
   "name": "Estima Lock Control",
   "description": "Estima Lock Control is an inverted footlock entanglement in which one grappler traps and twists the opponent's foot heel-high, attacking the ankle joint and Achilles tendon through rotational rather than straight-line pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -173,7 +173,7 @@ From the top attacking perspective, the position offers significant control adva
 
 - ❌ **Waiting too long to tap when lock is fully secured and deepening**
   - Consequence: Risk of serious ankle, Achilles tendon, or foot ligament injury that can require months of recovery and impact training consistency
-  - ✅ Correction: Recognize point of no return based on pain level and mechanical completion—tap early and preserve joint health for long-term training
+  - ✅ Correction: Recognize the point of no return by the lock, not by pain: once it is closed and you cannot counter-rotate, tap early and preserve joint health for long-term training
 
 - ❌ **Focusing only on the trapped leg while neglecting upper body positioning**
   - Consequence: Allows opponent to flatten bottom player completely, eliminating hip mobility and making all escapes significantly more difficult or impossible

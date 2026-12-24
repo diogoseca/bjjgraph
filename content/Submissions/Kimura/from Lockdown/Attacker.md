@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Lockdown Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Kimura from Lockdown half guard. Step-by-step guide covering grip setup, lockdown coordination, and finishing mechanics for this shoulder lock."
+description: "For the Kimura from Lockdown, extend your legs to pull their posture down, then take the overhook. Extend again as you turn the wrist toward their back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the Kimura from Lockdown half guard. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Lockdown Attacker",
-  "description": "Learn to attack the Kimura from Lockdown half guard. Step-by-step guide covering grip setup, lockdown coordination, and finishing mechanics for this shoulder lock.",
+  "description": "For the Kimura from Lockdown, extend your legs to pull their posture down, then take the overhook. Extend again as you turn the wrist toward their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the Kimura from Lockdown half guard. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Lockdown",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lockdown"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lockdown"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lockdown/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lockdown/Attacker"
     }
   ]
 }

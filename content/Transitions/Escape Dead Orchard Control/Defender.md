@@ -113,7 +113,7 @@ description: "Recognize Escape Dead Orchard Control and interrupt its required c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
