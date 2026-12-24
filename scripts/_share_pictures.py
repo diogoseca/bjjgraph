@@ -29,6 +29,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+from _slug import quartz_page_path
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://bjjgraph.org"
 RELEASE, PREFIX = "share-pictures", "share-pictures-"
@@ -187,7 +189,7 @@ def addresses(wire):
 
 def pages(place, position):
     """The pages that show a place, relative to the built site. A position's own page opens on its Top, as it does in the app."""
-    at = place.replace("%", "-percent")
+    at = quartz_page_path(place)
     if not position:
         return [f"{at}.html", f"{at}/index.html", f"{at}/Attacker.html", f"{at}/Defender.html"]
     return [f"{at}.html"] if at.endswith("/Bottom") else [f"{at}.html", f"{at}/index.html", f"{at}/Top.html"]

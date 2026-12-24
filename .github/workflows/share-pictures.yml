@@ -115,4 +115,4 @@ jobs:
       - name: Say that a new deploy is needed
         run: |
           echo "::notice title=Share pictures::New pictures are in the store. The site shows them after the next deploy."
-          echo "**A new deploy is needed.** \`$ARCHIVE\` is in the store; the site shows its pictures after the next deploy of dev, and of production after the next promotion." >> "$GITHUB_STEP_SUMMARY"
+          echo "**A new deploy is needed.** $ARCHIVE is in the store; the site shows its pictures after the next deploy of dev, and of production after the next promotion." >> "$GITHUB_STEP_SUMMARY"
