@@ -66,6 +66,8 @@ const controls = [
     [['try{this._reader?.anchor(location.hash)}catch{}', ';']], 'the section named in the address has it'],
   // SHELL (v1.425.0): the outline a page shows until its app can draw, and the map that takes over from it. (By hand, in the served
   // prescript.js: the rule kept without data-variant, the picture hung from the middle, no reduced motion, no spa-preserve; each red in "the outline".)
+  ['open-late-choices-push', 'opening-once.spec.ts', "a submission's own page, phone READ: choices that come while the article is being read",
+    [['this._reader&&(this._reader.gridW=0),', '']], 'READ: px the line stood off its place'],
   ['outline-not-handed-on', 'opening-once.spec.ts', 'the outline, the front page, phone',
     [[',m<1&&!this._reducedMotion()){t.lineCap', ',!1){t.lineCap']], 'as bright'],
   ['outline-covered-by-the-app', 'opening-once.spec.ts', 'the outline, the front page, phone',
@@ -100,6 +102,8 @@ const controls = [
     [['&&!Q.some(Be=>Ce>Be.l&&Ce<Be.r&&Ae>Be.t&&Ae<Be.b)&&', '&&']], 'pixels of a light on a name'],
   ['lights-while-travelling', 'map-lights.spec.ts', '390x691: while a move travels',
     [['B===this.focusIdx&&!this.activeMove&&', 'B===this.focusIdx&&']], 'a light or an arrowhead while the move travels'],
+  ['map-number-press-goes-on', 'edge-line.spec.ts', '1280x800: a number pressed',   // (in neural.js: the rows below aim at the marks' own file)
+    [['if(this._updateHover(_,1))f=0;else if(f>=0){', 'this._updateHover(_,1);if(f>=0){']], 'the press did nothing else'],
   // EDGE1 (v1.426.0): the dots out of sight, one line of marks along every edge of the map. (What needs no browser: those in the
   // header of tests/edge_line.test.mjs.) THE `edge-*` ROWS AIM AT edge-line.js, the late file: NEURAL_MUTANT_APP names it, and
   // NEURAL_MUTANT_ONLY is '^edge-'.
@@ -776,6 +780,8 @@ const controls = [
     [['b&&k.detail&&[this._landEl', 'b&&[this._landEl']], 'Enter on a card then plays it'],
   ['fault2-take-up-not-asked', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a double click on Answer for Points',
     [['return this._handHeld()||this._landTapGuard("land")', 'return this._handHeld()']], 'the question is still open, the page and the address as they were'],
+  ['fault2-close-not-guarded', 'card-faults-2.spec.ts', "G2, 1440x900, mouse the card's own X waits as the map does",
+    [['!this._landTapGuard("land")&&!this._landFold()&&this.setLayer("card",!1,"x")', '!this._landFold()&&this.setLayer("card",!1,"x")']], 'the question is still open, the page and the address as they were'],
   ['fault2-held-press-not-asked', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a press begun inside the guard',
     [['return this._handHeld()||this._landTapGuard("land")', 'return this._handHeld()']], 'the question is still open, the page and the address as they were'],
   ['fault2-hand-waits-too', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse only the map waits',
