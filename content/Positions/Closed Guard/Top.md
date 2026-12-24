@@ -4,7 +4,7 @@
 
 ---
 title: "Closed Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master closed guard top with defensive posture strategies, systematic guard opening techniques, and high-percentage passing. Complete BJJ positional guide."
+description: "Closed Guard Top has you held inside their crossed legs. Keep your spine straight and knees spread, control their grips and open the guard with patience."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master closed guard top with defensive posture strategies, systema
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Closed Guard Top",
-  "description": "Master closed guard top with defensive posture strategies, systematic guard opening techniques, and high-percentage passing. Complete BJJ positional guide.",
+  "description": "Closed Guard Top has you held inside their crossed legs. Keep your spine straight and knees spread, control their grips and open the guard with patience.",
   "alternateName": ["Full Guard", "Guarda Fechada"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master closed guard top with defensive posture strategies, systema
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Closed Guard Top",
-      "item": "https://bjjgraph.org/Positions/Closed-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Closed-Guard/Top"
     }
   ]
 }

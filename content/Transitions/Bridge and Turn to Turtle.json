@@ -1,6 +1,6 @@
 {
   "name": "Bridge and Turn to Turtle",
-  "description": "Master the Bridge and Turn to Turtle escape from North-South. Step-by-step execution with timing cues and defensive counters for both perspectives.",
+  "description": "Bridge and Turn to Turtle answers North-South. Bridge as their weight shifts, turn toward them onto hands and knees, and keep moving from the turtle.",
   "tags": [
     "bjj",
     "transition",
@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Bridge and Turn to Turtle Attacker",
-    "description": "How to execute Bridge and Turn to Turtle escape from North-South in BJJ. Attacker perspective with setup, execution steps, timing cues, and counter responses.",
+    "description": "In Bridge and Turn to Turtle, you set your feet flat, bridge toward their knees and roll in to all fours. Drop your hips, tuck your chin and move on.",
     "overview": "The Bridge and Turn to Turtle is executed by the bottom player escaping North-South control. As the attacker (person performing the technique), your goal is to convert the crushing chest pressure of North-South into a defensible turtle position through explosive bridging combined with a committed rotational turn toward your opponent. The technique succeeds through precise timing rather than pure strength—executing during the opponent's weight shifts when they transition, attack submissions, or adjust their base creates the optimal window.\n\nThe mechanical foundation relies on an angled bridge that displaces the top player's weight distribution, followed by a full-commitment turn toward them that protects your back from hook insertion. This directional choice is counterintuitive but critical: turning toward the opponent keeps your back shielded by proximity, while turning away exposes it completely. The entire sequence must be executed as one continuous motion—any hesitation allows the top player to re-consolidate their weight and nullify the escape attempt.\n\nAdvanced practitioners develop exceptional sensitivity to weight distribution changes, allowing them to identify micro-windows that less experienced grapplers miss entirely. The bridge itself need not be maximally powerful when the timing is precise; a moderate bridge during a genuine weight shift creates more displacement than an explosive bridge against settled weight.",
     "key_principles": [
       "Time the bridge to coincide with opponent's weight shifts during transitions or submission attempts",
@@ -396,7 +396,7 @@
   },
   "defender": {
     "name": "Bridge and Turn to Turtle Defender",
-    "description": "How to defend against Bridge and Turn to Turtle from North-South top. Recognition cues, weight management, and counter-strategies to maintain control or take the back.",
+    "description": "On top in North-South, meet Bridge and Turn to Turtle by sprawling your hips back and pressing down, following the turn to their back or trapping an arm.",
     "overview": "As the defender (North-South top player), your role is to prevent the bottom player from converting your dominant pin into a turtle position through their bridge-and-turn escape. This requires maintaining heavy, well-distributed chest pressure while reading the tactile cues that signal an imminent escape attempt. The bridge-and-turn is the most common North-South escape at all levels, so developing reliable counters is essential for anyone who uses North-South as part of their passing or control game.\n\nYour defensive strategy operates on two levels: prevention through proper weight distribution and base management, and reaction through following the turn to take the back or re-establishing control. The best defense is proactive—keeping your weight forward over their chest, controlling their arms to eliminate the turning assist, and avoiding the weight shifts that create timing windows. When prevention fails, your ability to follow their turn and immediately establish back control with hooks converts their escape attempt into a worse position for them.\n\nUnderstanding the biomechanics of the escape allows you to anticipate and counter it. The bottom player needs planted feet, a free arm, and a weight shift to execute the bridge. Denying any one of these prerequisites significantly reduces their escape probability. Experienced top players learn to bait escape attempts by creating false weight shifts, then immediately punishing the bridge with base adjustments and back control transitions.",
     "key_principles": [
       "Maintain constant forward chest pressure distributed across opponent's upper body to deny breathing space and bridge power",

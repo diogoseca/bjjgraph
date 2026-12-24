@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from 3-4 Mount | BJJ Submission | BJJ Graph"
-description: "Master the cross collar choke from 3-4 mount in BJJ. Complete guide covering grip mechanics, finishing details, and defensive counters for gi grapplers."
+description: "The Cross Collar Choke from 3-4 Mount uses your posted leg as a stable base. Set the far collar grip, force the jaw aside and add your second hand."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the cross collar choke from 3-4 mount in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from 3-4 Mount",
-  "description": "Master the cross collar choke from 3-4 mount in BJJ. Complete guide covering grip mechanics, finishing details, and defensive counters for gi grapplers.",
+  "description": "The Cross Collar Choke from 3-4 Mount uses your posted leg as a stable base. Set the far collar grip, force the jaw aside and add your second hand.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the cross collar choke from 3-4 mount in BJJ. Complete guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from 3-4 Mount", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-3-4-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from 3-4 Mount", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-3-4-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the cross collar choke from 3-4 mount in BJJ. Complete guid
   "@type": "DefinedTerm",
   "name": "Cross Collar Choke from 3-4 Mount",
   "description": "The cross collar choke from 3-4 mount is a gi blood choke where the asymmetric mount's posted-leg base lets the attacker commit both hands to deep cross-collar grips, compressing both carotid arteries to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -107,7 +107,7 @@ The cross collar choke from 3-4 mount exploits the asymmetric weight distributio
 
 Strategically, this submission functions as a high-pressure finishing tool within the 3-4 mount attack chain. The choke creates a powerful dilemma for the bottom player: defending the collar grips exposes the arms to Americana and armbar attacks, while protecting the arms leaves the neck vulnerable. Advanced practitioners set up the cross collar choke as the primary threat to open secondary submissions, making it central to the 3-4 mount submission system. The gi collar serves as a natural choking mechanism, with the cross-grip configuration compressing both carotid arteries simultaneously for a blood choke finish.
 
-The 3-4 mount also allows the attacker to use their posted leg to drive forward pressure during the finishing sequence, amplifying the choking force while maintaining balance. This makes the choke particularly dangerous against opponents who rely on bridging as their primary mount escape, since the bridge actually tightens the collar across the neck when grips are already established. Competition footage consistently shows this as a high-percentage finish at the purple belt level and above.
+The 3-4 mount also allows the attacker to use their posted leg to drive forward pressure during the finishing sequence, amplifying the choking force while maintaining balance. This makes the choke particularly dangerous against opponents who rely on bridging as their primary mount escape, since the bridge actually tightens the collar across the neck when grips are already established. It is a strong finish at the purple belt level and above.
 
 **Starting Position**: [[Positions/Mount/3-4 Mount]] · **From**: [[Positions/Mount/3-4 Mount]] (Top)
 

@@ -1174,6 +1174,8 @@ test("gi changed to no-gi in mid-session, a place owing only moves no-gi does no
       end: document.querySelectorAll("[data-session-complete]").length, sent: (window as W).__sent.filter((x: string) => x === "neural_session_completed").length }
   }, BAR)
   const step = async (sel: string, what: string) => { await press(page, `${BAR} ${sel}`, what, false); await page.waitForTimeout(80) }
+  // a grade's walk to the next card is over when that card is open, or the end card stands; 0.7 s and it leads nowhere (v1.424.7: that was the pause after every grade)
+  const walked = async (from: string) => { for (const t0 = Date.now(); Date.now() - t0 < 700; await page.waitForTimeout(50)) { const s = await now(); if (s.end || (s.open && s.at !== from)) return } }
   // the session is under way and keeps its plan; the place's moves, where the day begins with them, are passed: still owed, and none is open
   for (let n = 0; n < 4 && (await now()).cz; n++) await step(".mn", "›")
   await step(".mn", "›")
@@ -1188,10 +1190,10 @@ test("gi changed to no-gi in mid-session, a place owing only moves no-gi does no
     // no card is open, and none comes: the list is the page, as it is once the last card is answered; the end card stands on it, or the day never ends
     if (!at.open) { await page.waitForTimeout(1500); if ((await now()).open) continue; break }
     if (!at.answered) {
-      if (at.cz) { await step("[data-cz-show]", "Show"); await page.waitForTimeout(700); await step(".mn", "› after Show"); await page.waitForTimeout(700); continue }
+      if (at.cz) { await step("[data-cz-show]", "Show"); await step(".mn", "› after Show"); await walked(at.at); continue }
       const g = (await mini(page)).graded
       await step("[data-mini-reveal]", "Show"); await step("[data-mini-got]", "Got it")
-      await expect.poll(async () => (await mini(page)).graded, { message: "premise: the grade took" }).toBeGreaterThan(g); await page.waitForTimeout(700)
+      await expect.poll(async () => (await mini(page)).graded, { message: "premise: the grade took" }).toBeGreaterThan(g); await walked(at.at)
       continue
     }
     if (!at.lit) { if (back) break; back = true }

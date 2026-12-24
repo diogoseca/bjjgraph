@@ -39,7 +39,7 @@ description: "Defend and escape the belly down armbar from mounted crucifix. Rec
     {
       "@type": "HowToStep",
       "name": "Hand clasping to delay extension",
-      "text": "As a last resort when belly down is already established—clasp your hands together or grab your own lapel to prevent arm straightening If successful: Buys time for a training partner or referee to intervene, or for the attacker to make a positional error you can exploit",
+      "text": "As a last resort while the belly down is closing and your arm is still bent—clasp your hands together or grab your own lapel to prevent arm straightening; once it is established and you cannot free the arm, tap If successful: Buys time for the attacker to make a positional error you can exploit",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend and escape the belly down armbar from mounted crucifix. Rec
       "name": "What defensive options are available against the belly down armbar from mounted crucifix?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The highest-percentage defense is elbow retraction during the rotation transition, when the attacker's leg control momentarily loosens. Turning into the attacker during mid-rotation can disrupt the prone angle and create a scramble. Explosive bridging during the hip slide phase can topple the off-balance attacker. As a last resort, clasping hands together once belly down delays the extension but will not escape it. The critical principle is that all effective defenses happen during the transition—once the belly down position is established with full extension control, options are nearly exhausted."
+        "text": "The highest-percentage defense is elbow retraction during the rotation transition, when the attacker's leg control momentarily loosens. Turning into the attacker during mid-rotation can disrupt the prone angle and create a scramble. Explosive bridging during the hip slide phase can topple the off-balance attacker. Clasping your hands together once belly down only delays the extension: if you cannot free the arm at once, tap. The critical principle is that all effective defenses happen during the transition—once the belly down position is established with full extension control, options are nearly exhausted."
       }
     },
     {
@@ -121,19 +121,19 @@ description: "Defend and escape the belly down armbar from mounted crucifix. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Crucifix/Defender"
     }
   ]
 }
@@ -260,9 +260,9 @@ Defending the belly down armbar from mounted crucifix requires recognizing the a
 
 ### 4. Hand clasping to delay extension
 
-- **When to use**: As a last resort when belly down is already established—clasp your hands together or grab your own lapel to prevent arm straightening
+- **When to use**: As a last resort while the belly down is closing and your arm is still bent—clasp your hands together or grab your own lapel to prevent arm straightening; once it is established and you cannot free the arm, tap
 - **Targets**: [[Positions/Mount/Mounted Crucifix]]
-- **If successful**: Buys time for a training partner or referee to intervene, or for the attacker to make a positional error you can exploit
+- **If successful**: Buys time for the attacker to make a positional error you can exploit
 - **Risk**: The attacker's hip drive will eventually overcome your grip strength—this only delays, it does not escape
 
 

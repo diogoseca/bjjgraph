@@ -27,7 +27,7 @@ description: "The top player escapes Dead Orchard by protecting both captured ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Dead Orchard Control", "item": "https://bjjgraph.org/Transitions/Escape-Dead-Orchard-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The top player escapes Dead Orchard by protecting both captured ar
   "@type": "DefinedTerm",
   "name": "Escape Dead Orchard Control",
   "description": "The top player escapes Dead Orchard by protecting both captured arms, opening the high leg triangle, and freeing the shoulder line before recovering posture.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

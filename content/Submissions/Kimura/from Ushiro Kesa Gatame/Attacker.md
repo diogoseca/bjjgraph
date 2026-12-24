@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Ushiro Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the Kimura from Ushiro Kesa Gatame covering grip transitions, finishing mechanics, and counter-responses."
+description: "From Ushiro Kesa Gatame, your Kimura needs little grip fighting. Stay chest down, clamp with the armpit and thread your far hand under the triceps."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Complete attacking guide for the Kimura from Ushiro Kesa Gatame co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Ushiro Kesa Gatame Attacker",
-  "description": "Complete attacking guide for the Kimura from Ushiro Kesa Gatame covering grip transitions, finishing mechanics, and counter-responses.",
+  "description": "From Ushiro Kesa Gatame, your Kimura needs little grip fighting. Stay chest down, clamp with the armpit and thread your far hand under the triceps.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Complete attacking guide for the Kimura from Ushiro Kesa Gatame co
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Ushiro Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Ushiro-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Ushiro-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Ushiro-Kesa-Gatame/Attacker"
     }
   ]
 }

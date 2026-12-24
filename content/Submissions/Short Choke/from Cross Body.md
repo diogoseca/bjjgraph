@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Cross Body | BJJ Submission | BJJ Graph"
-description: "Master the Short Choke from Cross Body Ride in BJJ. Complete guide covering forearm choke mechanics, finishing pressure, and defensive strategies with safety protocols."
+description: "The Short Choke from Cross Body slides your far forearm under a turtled opponent's chin. Control their head first, lock your hands and drive your weight down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Short Choke from Cross Body Ride in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Cross Body",
-  "description": "Master the Short Choke from Cross Body Ride in BJJ. Complete guide covering forearm choke mechanics, finishing pressure, and defensive strategies with safety protocols.",
+  "description": "The Short Choke from Cross Body slides your far forearm under a turtled opponent\u0027s chin. Control their head first, lock your hands and drive your weight down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Short Choke from Cross Body Ride in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Cross Body", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Cross-Body" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Cross Body", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Cross-Body" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master the Short Choke from Cross Body Ride in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Short Choke from Cross Body",
   "description": "The Short Choke from Cross Body is a no-gi blood choke that threads the attacker's forearm under a turtled opponent's chin from the cross body ride, compressing both carotid arteries with driving chest-to-back pressure to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

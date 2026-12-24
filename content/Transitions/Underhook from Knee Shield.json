@@ -1,7 +1,7 @@
 {
   "name": "Underhook from Knee Shield",
   "summary": "The Underhook from Knee Shield is a half guard transition where the bottom player trades the knee shield frame for a deep underhook and drives forward to elevate into the Dogfight position, unlocking sweeps and back takes.",
-  "description": "Master the Underhook from Knee Shield in BJJ. Essential half guard transition to Dogfight with setup details, timing windows, and grip fighting strategy.",
+  "description": "Underhook from Knee Shield provokes their forward push, then drops the shield as your arm swims under and drives you up to your knees in Dogfight.",
   "tags": [
     "bjj",
     "transition",
@@ -121,7 +121,7 @@
   ],
   "attacker": {
     "name": "Underhook from Knee Shield Attacker",
-    "description": "Master the attacking mechanics of the Underhook from Knee Shield. Learn precise timing, grip sequences, and the fluid knee shield removal to underhook motion that unlocks the Dogfight position.",
+    "description": "Underhook from Knee Shield times your swim to their weight coming in. Reach for the far shoulder blade, rise to your knees and post your outside leg.",
     "overview": "As the attacker executing the Underhook from Knee Shield, your objective is to convert the defensive security of the knee shield into offensive momentum by establishing a deep underhook and elevating to the Dogfight position. This transition requires reading the opponent's weight distribution and grip commitments to identify the optimal window for removing your knee shield frame and swimming your near-side arm under their armpit. The entire movement must flow as a single coordinated action—removing the shield, swimming the underhook, and driving to your knees happen as one beat, not three. Hesitation at any point allows the top player to drive a crossface or whizzer that collapses the attempt and flattens you into a worse position than where you started.",
     "key_principles": [
       "Time the underhook attempt to coincide with the opponent's forward weight shift or grip adjustment, never against a settled and balanced opponent",
@@ -398,7 +398,7 @@
   },
   "defender": {
     "name": "Underhook from Knee Shield Defender",
-    "description": "Master defending the Underhook from Knee Shield in BJJ. Learn recognition cues, crossface timing, whizzer mechanics, and proactive controls that deny the underhook entry entirely.",
+    "description": "Stop the Underhook from Knee Shield by pinning their near arm before it swims in. If it gets through, whizzer it or crossface them before they rise.",
     "overview": "As the defender (top player) against the Underhook from Knee Shield, your objective is to either prevent the underhook from being established or counter it immediately before the bottom player can elevate to Dogfight. The knee shield removal creates a momentary vulnerability that you must exploit—when the bottom player drops their primary defensive frame to swim for the underhook, they are briefly exposed to crossface pressure and flattening that can convert their offensive attempt into a worse defensive position. The most effective defense is proactive prevention through sustained crossface pressure and near-side arm control that makes the underhook path physically impossible, rather than reactive countering after the underhook is partially established. Recognizing the pre-movement cues that signal an incoming underhook attempt gives you the critical split-second advantage needed to shut down the transition before it develops momentum.",
     "key_principles": [
       "Maintain constant crossface pressure with shoulder driving into opponent's jaw, making it structurally impossible to turn in for the underhook",

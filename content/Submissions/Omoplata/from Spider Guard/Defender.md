@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Spider Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Omoplata from Spider Guard. Recognition cues, prevention strategies, escape techniques, and recovery methods for BJJ."
+description: "Defending the Omoplata from Spider Guard starts when one arm is pulled harder than the other. Posture, keep your elbows in and strip the grip on your sleeve."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Learn to defend and escape the Omoplata from Spider Guard. Recogni
       "name": "When should you tap to the omoplata rather than continuing to fight the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if you feel sharp pain in the shoulder, if you feel a grinding or popping sensation in the joint, if your torso is completely flattened and the attacker has full hip control with no remaining escape options, or if the attacker begins applying finishing pressure and you cannot initiate any escape within 2-3 seconds. The shoulder joint can sustain permanent damage before you fully register the severity of the pressure. When in doubt, tap early - the position can be restarted in training but a damaged shoulder cannot."
+        "text": "Tap immediately if you feel pressure on the shoulder joint that you cannot relieve, if your torso is completely flattened and the attacker has full hip control, or if the attacker begins applying finishing pressure and you cannot start an escape at once. Sharp pain, grinding or popping in the joint means you are late: tap. The shoulder joint can sustain permanent damage before you fully register the severity of the pressure. When in doubt, tap early - the position can be restarted in training but a damaged shoulder cannot."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Learn to defend and escape the Omoplata from Spider Guard. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Spider Guard Defender",
-  "description": "Learn to defend and escape the Omoplata from Spider Guard. Recognition cues, prevention strategies, escape techniques, and recovery methods for BJJ.",
+  "description": "Defending the Omoplata from Spider Guard starts when one arm is pulled harder than the other. Posture, keep your elbows in and strip the grip on your sleeve.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Learn to defend and escape the Omoplata from Spider Guard. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Spider Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Spider-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Spider-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Spider-Guard/Defender"
     }
   ]
 }

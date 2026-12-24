@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Back Take from Ashi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Set up the Back Take from Ashi by reaching your inside arm to their upper body first. Unhook your inside leg, circle behind and add the second hook."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Back Take from Ashi in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Ashi Attacker",
-  "description": "How to execute Back Take from Ashi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Set up the Back Take from Ashi by reaching your inside arm to their upper body first. Unhook your inside leg, circle behind and add the second hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Back Take from Ashi in BJJ. Attacking perspective w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

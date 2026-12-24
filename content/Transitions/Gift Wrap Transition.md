@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Transition | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap Transition from High Mount in BJJ. Arm isolation technique to Gift Wrap control with systematic setup and execution strategies."
+description: "The Gift Wrap Transition picks an exposed arm from High Mount, threads your arm under their armpit and drags that wrist across to the other shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap Transition from High Mount in BJJ. Arm isolation 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Transition",
-  "description": "Master Gift Wrap Transition from High Mount in BJJ. Arm isolation technique to Gift Wrap control with systematic setup and execution strategies.",
+  "description": "The Gift Wrap Transition picks an exposed arm from High Mount, threads your arm under their armpit and drags that wrist across to the other shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Gift Wrap Transition from High Mount in BJJ. Arm isolation 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap Transition", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-Transition" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Gift Wrap Transition from High Mount in BJJ. Arm isolation 
   "@type": "DefinedTerm",
   "name": "Gift Wrap Transition",
   "description": "The Gift Wrap Transition is a High Mount arm-isolation technique where the top player threads an arm under the opponent's armpit and pins it high across their chest, stripping away half their defensive capability en route to back takes and chokes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X Entry | BJJ Technique | BJJ Graph"
-description: "Master Single Leg X Entry in BJJ. Step-by-step execution from seated guard to Single Leg X-Guard with sweeps and leg lock entries. Complete technical guide."
+description: "A Single Leg X Entry catches their standing leg from Seated Guard. You grip the ankle, hook behind the knee and frame on the hip as you lift yours."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Single Leg X Entry in BJJ. Step-by-step execution from seat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X Entry",
-  "description": "Master Single Leg X Entry in BJJ. Step-by-step execution from seated guard to Single Leg X-Guard with sweeps and leg lock entries. Complete technical guide.",
+  "description": "A Single Leg X Entry catches their standing leg from Seated Guard. You grip the ankle, hook behind the knee and frame on the hip as you lift yours.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Single Leg X Entry in BJJ. Step-by-step execution from seat
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg X Entry", "item": "https://bjjgraph.org/Transitions/Single-Leg-X-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Single Leg X Entry in BJJ. Step-by-step execution from seat
   "@type": "DefinedTerm",
   "name": "Single Leg X Entry",
   "description": "Single Leg X Entry is a guard transition from seated guard where the bottom player traps a standing opponent's leg with an inside hook and hip frame to reach Single Leg X-Guard, opening immediate sweep and leg-lock threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Ashi Entry | BJJ Technique | BJJ Graph"
-description: "Learn Counter Ashi Entry in BJJ. Establish your own leg entanglement from defensive position. Complete guide with execution steps and counters."
+description: "Counter Ashi Entry answers Ashi Garami on your leg. Keep weight on the caught leg, thread your free leg between theirs and take Outside Ashi."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Counter Ashi Entry in BJJ. Establish your own leg entangleme
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Ashi Entry",
-  "description": "Learn Counter Ashi Entry in BJJ. Establish your own leg entanglement from defensive position. Complete guide with execution steps and counters.",
+  "description": "Counter Ashi Entry answers Ashi Garami on your leg. Keep weight on the caught leg, thread your free leg between theirs and take Outside Ashi.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Counter Ashi Entry in BJJ. Establish your own leg entangleme
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Ashi Entry", "item": "https://bjjgraph.org/Transitions/Counter-Ashi-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Counter Ashi Entry in BJJ. Establish your own leg entangleme
   "@type": "DefinedTerm",
   "name": "Counter Ashi Entry",
   "description": "Counter Ashi Entry is a counter-offensive leg-lock technique where, while an opponent holds your leg in Ashi Garami, you thread your own free leg into a reciprocal entanglement to seize positional advantage in the resulting bilateral exchange.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

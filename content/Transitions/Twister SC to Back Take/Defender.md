@@ -129,7 +129,7 @@ description: "Defend and counter the Twister Side Control to Back Take. Recogniz
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

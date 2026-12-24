@@ -1,7 +1,7 @@
 {
   "name": "Loop Choke from Closed Guard",
   "summary": "The Loop Choke from Closed Guard is a gi blood choke where the bottom player feeds a deep cross-collar grip, secures head control, then turns underneath to wrap the collar into a self-tightening loop around both carotid arteries.",
-  "description": "Master the Loop Choke from Closed Guard in BJJ. Step-by-step guide covering collar grip setup, turning mechanics, and finishing this blood choke from guard bottom.",
+  "description": "The Loop Choke from Closed Guard feeds a deep cross collar as the top player postures to open your legs. You hip out and turn under to tighten the loop.",
   "tags": [
     "bjj",
     "submission",
@@ -142,7 +142,7 @@
   ],
   "attacker": {
     "name": "from Closed Guard Attacker",
-    "description": "How to execute the Loop Choke from Closed Guard in BJJ. Attacking perspective with collar grip setup, turning mechanics, and finishing details from bottom position.",
+    "description": "The Loop Choke from Closed Guard needs their posture broken first. Feed four fingers past the throat, control the head, open your guard and rotate under.",
     "overview": "The Loop Choke from Closed Guard is a deceptive and highly effective blood choke executed by the bottom player using the opponent's own collar as a strangling mechanism. From closed guard, the attacker breaks the top player's posture, feeds a deep cross-collar grip past the trachea, and secures head control before opening the guard and turning to create the choking loop. The rotational mechanics generate a self-tightening collar wrap around both carotid arteries that becomes progressively harder to escape as the opponent resists. This technique is particularly dangerous because it attacks from a position where the top player typically feels safe, exploiting the moment they focus on guard opening rather than collar defense. The loop choke integrates seamlessly into a closed guard attack system: sweep threats create collar exposure, collar threats create sweep openings, and the opponent faces a cascading series of dilemmas with no safe resting point.",
     "key_principles": [
       "Break the opponent's posture before attempting the collar grip to create insertion space and limit their defensive options",
@@ -497,7 +497,7 @@
   },
   "defender": {
     "name": "from Closed Guard Defender",
-    "description": "How to defend the Loop Choke from Closed Guard in BJJ. Recognition cues, grip defense, and escape strategies for the top player caught in closed guard.",
+    "description": "Defending the Loop Choke from Closed Guard means keeping upright in their guard. Protect your collar, strip the cross grip early and stop them turning under.",
     "overview": "Defending the Loop Choke from Closed Guard requires early recognition and disciplined collar defense from the top player, because once the deep collar grip is established and the turning motion begins, escape becomes extremely difficult. The defender faces a compounding challenge: they must maintain posture and work toward opening the guard while simultaneously preventing the bottom player from inserting a deep cross-collar grip. Every moment spent with broken posture gives the attacker another opportunity to feed the collar grip deeper. The turning motion that creates the loop happens quickly, and once the collar begins wrapping around the neck, the self-tightening nature of the choke means that resistance accelerates the compression rather than alleviating it.\n\nThe key to survival lies in prevention during the grip-setting phase rather than escape once the choke is locked. Defenders must prioritize maintaining upright posture, actively fighting any hand that reaches toward their collar, and keeping their chin tucked to block grip insertion. When the collar grip is established despite these defenses, the defender's window narrows to stripping the grip before the guard opens and the turn begins. If the turn is already initiated, the defender must drive their weight forward to prevent the rotation from completing, or posture explosively upward to create space and strip the collar grip from a position of structural strength.",
     "key_principles": [
       "Maintain upright posture in closed guard as the primary defense - a postured opponent is nearly impossible to collar grip deeply",
@@ -605,13 +605,13 @@
       },
       {
         "question": "Loop Choke, defending: at what point must you tap?",
-        "answer": "You should tap immediately when you feel bilateral compression on both carotid arteries with the collar loop fully closed and the opponent's turning motion complete. Once the loop is locked with proper depth and the rotation has wrapped the collar circumferentially around your neck, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the loop choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early.",
+        "answer": "You should tap immediately when the collar closes on both carotid arteries and you cannot relieve it. Do not wait until the opponent's turning motion is complete. Once the loop is locked with proper depth and the rotation has wrapped the collar circumferentially around your neck, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the loop choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early.",
         "safety_critical": true,
         "answer_line": "Tap once both carotids compress",
         "distractors": {
           "plausible": [
-            "Tap the second grips lock on",
-            "Tap if just one artery seals"
+            "Tap when your vision dims",
+            "Tap after one more posture attempt"
           ],
           "trap": [
             "Bridge hard to escape first"

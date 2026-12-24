@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Spider Sweep in BJJ. Recognition cues, base adjustments, and grip-breaking strategies to prevent being swept from top against Spider Guard."
+description: "Stopping a Spider Sweep starts when their hips shift to angle. Post a hand toward the sweep, strip the near sleeve grip or bend your knees and widen."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Spider Sweep in BJJ. Recognition cues, base ad
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Sweep Defender",
-  "description": "Learn to defend the Spider Sweep in BJJ. Recognition cues, base adjustments, and grip-breaking strategies to prevent being swept from top against Spider Guard.",
+  "description": "Stopping a Spider Sweep starts when their hips shift to angle. Post a hand toward the sweep, strip the near sleeve grip or bend your knees and widen.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend the Spider Sweep in BJJ. Recognition cues, base ad
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Technical Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the offensive mechanics of transitioning from mount to technical mount. Learn to read opponent reactions, time the leg post, and create immediate submission threats."
+description: "Mount to Technical Mount begins when they turn or hip escape. Keep your chest on their back, shift to the near knee and swing your far leg out to post."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the offensive mechanics of transitioning from mount to tech
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Technical Mount Attacker",
-  "description": "Master the offensive mechanics of transitioning from mount to technical mount. Learn to read opponent reactions, time the leg post, and create immediate submission threats.",
+  "description": "Mount to Technical Mount begins when they turn or hip escape. Keep your chest on their back, shift to the near knee and swing your far leg out to post.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the offensive mechanics of transitioning from mount to tech
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

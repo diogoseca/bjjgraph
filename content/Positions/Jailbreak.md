@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak | BJJ Position Guide | BJJ Graph"
-description: "Master the Jailbreak position in BJJ. Advanced half guard escape system with 60% success rate covering defensive mechanics, offensive opportunities, and complete perspective analysis."
+description: "The Jailbreak is a moment in half guard, not a place to stay. The bottom player breaks out with commitment, and the top player tries to pass first."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Jailbreak position in BJJ. Advanced half guard escape s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak",
-  "description": "Master the Jailbreak position in BJJ. Advanced half guard escape system with 60% success rate covering defensive mechanics, offensive opportunities, and complete perspective analysis.",
+  "description": "The Jailbreak is a moment in half guard, not a place to stay. The bottom player breaks out with commitment, and the top player tries to pass first.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Jailbreak position in BJJ. Advanced half guard escape s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Jailbreak", "item": "https://bjjgraph.org/Positions/Jailbreak" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Jailbreak position in BJJ. Advanced half guard escape s
   "@type": "DefinedTerm",
   "name": "Jailbreak",
   "description": "The Jailbreak is a dynamic half guard junction where the bottom player explosively inverts off an underhook to escape crushing pressure while the top player navigates extended leg frames to finish the pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

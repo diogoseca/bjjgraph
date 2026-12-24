@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Position Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Old School Position Sweep from half guard lockdown. Expert guide to sweep mechanics, timing, counters, and drilling progressions for BJJ athletes."
+description: "The Old School Position Sweep is done from your side with Lockdown, underhook and head wrap. Stretch their trapped leg, drive in a circle and roll up to Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Old School Position Sweep from half guard lockdown. Exp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Position Sweep",
-  "description": "Master the Old School Position Sweep from half guard lockdown. Expert guide to sweep mechanics, timing, counters, and drilling progressions for BJJ athletes.",
+  "description": "The Old School Position Sweep is done from your side with Lockdown, underhook and head wrap. Stretch their trapped leg, drive in a circle and roll up to Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Old School Position Sweep from half guard lockdown. Exp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Old School Position Sweep", "item": "https://bjjgraph.org/Transitions/Old-School-Position-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Old School Position Sweep from half guard lockdown. Exp
   "@type": "DefinedTerm",
   "name": "Old School Position Sweep",
   "description": "The Old School Position Sweep is the 10th Planet half guard's signature reversal, where the bottom player chains lockdown leg control, a deep underhook, and head control to rotate the opponent over and land directly in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

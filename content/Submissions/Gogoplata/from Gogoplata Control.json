@@ -1,7 +1,7 @@
 {
   "name": "Gogoplata from Gogoplata Control",
   "summary": "The Gogoplata is an advanced shin choke—most associated with the 10th Planet rubber guard—in which the attacker drives the blade of the shin across the opponent's throat while pulling the head forward to compress the trachea.",
-  "description": "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.",
+  "description": "The Gogoplata from Gogoplata Control starts with a high guard and broken posture. The shin goes across the throat and both hands pull the head.",
   "tags": [
     "bjj",
     "submission",
@@ -187,7 +187,7 @@
   ],
   "attacker": {
     "name": "Gogoplata Attacker",
-    "description": "How to execute Gogoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "A Gogoplata from Gogoplata Control needs flexible hips to bring your shin under their chin. Pull the head forward so the shin presses the windpipe.",
     "overview": "The Gogoplata is an advanced submission technique that utilizes the shin bone to create a choke by pressing against the opponent's trachea while simultaneously pulling their head forward. This highly technical submission is most commonly associated with the rubber guard system and requires exceptional flexibility, precise positioning, and excellent timing. The Gogoplata is executed primarily from rubber guard positions, though variations exist from mount and other control positions.\n\nWhat makes the Gogoplata particularly effective is its unexpected nature and the difficulty opponents face in defending once the position is established. Unlike traditional chokes that rely on arm or collar grips, the Gogoplata uses the shin bone as the primary choking mechanism, making it extremely difficult to grip-fight or hand-fight out of the submission. The technique's success heavily depends on the practitioner's ability to maintain high guard control, break the opponent's posture, and possess the hip flexibility necessary to bring the shin across the throat.\n\nWhile the Gogoplata has a reputation as a low-percentage submission due to its technical complexity and flexibility requirements, when executed by practitioners with the proper physical attributes and technical understanding, it becomes a powerful addition to the submission arsenal. The technique has been successfully used in high-level competition by flexibility-focused grapplers. The Gogoplata represents the evolution of submission grappling beyond traditional techniques, showcasing how creativity and physical attributes can be leveraged to create finishing opportunities from seemingly neutral positions.",
     "key_principles": [
       "High guard control must be established before attempting the shin placement across the throat",
@@ -340,7 +340,7 @@
     "flashcards": [
       {
         "question": "Why is the gogoplata considered one of the most dangerous submissions to practice in training?",
-        "answer": "The gogoplata directly compresses the trachea (windpipe) with the hard shin bone, which can cause serious injury much more quickly than blood chokes that target the carotid arteries. The trachea is a delicate structure, and rapid or excessive pressure can cause tracheal collapse, crushing, or permanent damage. Unlike blood chokes that cause unconsciousness gradually, tracheal damage happens quickly and can be irreversible. This is why extremely slow application (5-7 seconds minimum) and immediate release upon tap are absolutely critical. Training partners must have complete trust and experience before practicing this technique.",
+        "answer": "The gogoplata directly compresses the trachea (windpipe) with the hard shin bone, which can cause serious injury much more quickly than blood chokes that target the carotid arteries. The trachea is a delicate structure, and rapid or excessive pressure can cause tracheal collapse, crushing, or permanent damage. Tracheal damage happens quickly and can be irreversible. This is why extremely slow application (5-7 seconds minimum) and immediate release upon tap are absolutely critical. Training partners must have complete trust and experience before practicing this technique.",
         "safety_critical": true,
         "answer_line": "Shin crushes trachea directly",
         "distractors": {
@@ -541,7 +541,7 @@
   },
   "defender": {
     "name": "Gogoplata Defender",
-    "description": "How to defend against Gogoplata in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "When a Gogoplata from Gogoplata Control threatens, get your posture back before the shin crosses. Turn your chin to their knee or drive your hips back.",
     "overview": "Defending the gogoplata requires immediate recognition and decisive action, as the submission targets the trachea and can cause serious injury if fully locked. The defender's primary challenge is that the gogoplata is typically set up from rubber guard or high guard positions where posture is already compromised, meaning defense must begin well before the shin crosses the throat. Once the attacker achieves proper shin placement with head control locked in, defensive options narrow dramatically and the risk of injury increases significantly.\n\nThe most effective gogoplata defense operates on a timeline: early recognition when the attacker begins threading their leg provides the highest-percentage escape window, while late-stage defense against a fully locked position requires careful execution to avoid tracheal damage. Understanding the mechanical requirements of the gogoplata - broken posture, shin across throat, head pulled forward - reveals that disrupting any single element can prevent the finish. The defender must prioritize posture recovery above all else, as maintaining any degree of upright positioning makes it physically impossible for the attacker to complete the shin placement and generate sufficient choking pressure.",
     "key_principles": [
       "Posture recovery is the single most important defensive priority - if you can maintain upright posture, the gogoplata cannot be completed regardless of the attacker's flexibility or control",
@@ -666,7 +666,7 @@
       },
       {
         "question": "Gogoplata defense: when must you act with full urgency, and how?",
-        "answer": "Maximum defensive urgency should engage the instant you feel a hard bony surface (the shin) making contact with the front of your throat while your posture is broken. At this point, you have seconds before the attacker secures full head control and the choke becomes extremely dangerous. Your immediate response should be to tuck your chin, turn your head toward the attacker's knee, and explosively drive your hips backward while simultaneously fighting their grip on your head with both hands. If these actions do not create immediate space within 2-3 seconds, you should tap rather than continuing to fight a locked tracheal choke.",
+        "answer": "Maximum defensive urgency should engage the instant you feel a hard bony surface (the shin) making contact with the front of your throat while your posture is broken. At this point, you have seconds before the attacker secures full head control and the choke becomes extremely dangerous. Your immediate response should be to tuck your chin, turn your head toward the attacker's knee, and explosively drive your hips backward while simultaneously fighting their grip on your head with both hands. If these actions do not create space at once, you should tap rather than continuing to fight a locked tracheal choke.",
         "safety_critical": true,
         "answer_line": "Shin hits throat: tuck chin, turn",
         "distractors": {

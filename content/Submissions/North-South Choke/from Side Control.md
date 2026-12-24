@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the North-South Choke from Side Control in BJJ. Learn the transition, grip mechanics, shoulder pressure, and finishing details for this high-percentage blood choke."
+description: "The North-South Choke from Side Control clears their near arm, slides your crossface arm under the neck and tightens as you walk round toward their head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Choke from Side Control in BJJ. Learn the t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Side Control",
-  "description": "Master the North-South Choke from Side Control in BJJ. Learn the transition, grip mechanics, shoulder pressure, and finishing details for this high-percentage blood choke.",
+  "description": "The North-South Choke from Side Control clears their near arm, slides your crossface arm under the neck and tightens as you walk round toward their head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the North-South Choke from Side Control in BJJ. Learn the t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Side Control", "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Side Control", "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the North-South Choke from Side Control in BJJ. Learn the t
   "@type": "DefinedTerm",
   "name": "North-South Choke from Side Control",
   "description": "The North-South Choke from Side Control is a blood choke that threads the choking arm under the opponent's near-side neck during the transition toward north-south, occluding both carotid arteries with the bicep and the attacker's shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

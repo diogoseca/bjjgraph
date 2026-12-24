@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Counter via Roll | BJJ Technique | BJJ Graph"
-description: "Master the Kimura Counter via Roll in BJJ. Defensive rolling technique from Kimura Trap bottom to re-establish closed guard when opponent escapes the grip."
+description: "When your grip is failing, Kimura Counter via Roll turns it into a roll from the bottom, swinging your legs round their waist to close your guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura Counter via Roll in BJJ. Defensive rolling techn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Counter via Roll",
-  "description": "Master the Kimura Counter via Roll in BJJ. Defensive rolling technique from Kimura Trap bottom to re-establish closed guard when opponent escapes the grip.",
+  "description": "When your grip is failing, Kimura Counter via Roll turns it into a roll from the bottom, swinging your legs round their waist to close your guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kimura Counter via Roll in BJJ. Defensive rolling techn
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura Counter via Roll", "item": "https://bjjgraph.org/Transitions/Kimura-Counter-via-Roll" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Kimura Counter via Roll in BJJ. Defensive rolling techn
   "@type": "DefinedTerm",
   "name": "Kimura Counter via Roll",
   "description": "The Kimura Counter via Roll is a defensive transition from Kimura Trap bottom where the bottom player redirects a failing Kimura grip into a rolling motion, recovering closed guard before the top player can extract their arm and pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -121,7 +121,7 @@ description: "Defend against the bridge escape from Kesa Gatame. Learn to recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

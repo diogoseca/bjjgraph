@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Escape | BJJ Technique | BJJ Graph"
-description: "Master Leg Extraction Escape from Gogoplata Control in BJJ. Complete guide to systematic head extraction, hip control, and Half Guard recovery at 58% success."
+description: "The Leg Extraction Escape leaves Gogoplata Control. Push the hips down, move the foot from behind your head and slide the head out sideways to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Extraction Escape from Gogoplata Control in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Escape",
-  "description": "Master Leg Extraction Escape from Gogoplata Control in BJJ. Complete guide to systematic head extraction, hip control, and Half Guard recovery at 58% success.",
+  "description": "The Leg Extraction Escape leaves Gogoplata Control. Push the hips down, move the foot from behind your head and slide the head out sideways to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Leg Extraction Escape from Gogoplata Control in BJJ. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction Escape", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Leg Extraction Escape from Gogoplata Control in BJJ. Comple
   "@type": "DefinedTerm",
   "name": "Leg Extraction Escape",
   "description": "The Leg Extraction Escape is a systematic defense against Gogoplata Control where the trapped top player neutralizes the foot-behind-head anchor, drives the hips down, and slides the head laterally free to recover Half Guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -149,7 +149,7 @@ description: "The bottom Chill Dog holder closes the second high leg after neck 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

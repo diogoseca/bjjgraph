@@ -1,6 +1,6 @@
 {
   "name": "Snap Down to Front Headlock",
-  "description": "Master the Snap Down to Front Headlock in BJJ. Complete guide covering clinch entries, execution mechanics, and front headlock control transitions.",
+  "description": "Snap Down to Front Headlock starts in the Clinch. You take the back of their head and a second grip, draw their weight forward and pull the head down hard.",
   "tags": [
     "bjj",
     "technique",
@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "Snap Down to Front Headlock Attacker",
-    "description": "How to execute Snap Down to Front Headlock in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Snap Down to Front Headlock takes the back of the head and a second control, loads their weight forward and drags them down below your chest.",
     "overview": "The Snap Down to Front Headlock from the attacker's perspective is a high-percentage clinch technique that converts standing grip fighting into dominant top control. The attacker exploits the opponent's postural weaknesses through explosive downward force, coordinated hip drive, and precise grip transitions to collapse the defender's base and secure front headlock position. Mastery of this technique requires understanding the interplay between loading the opponent's weight forward, executing the snap at the optimal moment, and immediately transitioning to established control grips before the defender can recover.\n\nThe attacker's strategic advantage lies in dictating the pace and direction of the engagement. By threatening the snap down, the attacker forces the defender into a reactive posture that opens additional takedown entries. This makes the snap down not just an isolated technique but a force multiplier within a complete standing game, creating offensive dilemmas where defending one threat exposes another.",
     "key_principles": [
       "Control opponent's head and posture before initiating downward force - never snap without established grip",
@@ -433,7 +433,7 @@
   },
   "defender": {
     "name": "Snap Down to Front Headlock Defender",
-    "description": "How to defend against Snap Down to Front Headlock in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the Snap Down to Front Headlock starts with posture. Straighten up and strip the hand behind your head, shoot on their legs, or circle and pummel.",
     "overview": "Defending the snap down to front headlock requires early recognition, strong postural control, and decisive counter-movements to prevent an opponent from collapsing your base and establishing dominant head control. The defender's primary challenge is that the snap exploits natural reactions to clinch pressure - if you push forward, you load your weight for the snap; if you pull back, you create distance that can be chased. Successful defense operates on two timelines: pre-snap prevention through posture maintenance and grip denial, and post-snap recovery through immediate positional escapes before the attacker consolidates front headlock control.\n\nThe key defensive principle is that the snap down becomes exponentially harder to defend once the attacker has achieved the initial postural break. Therefore, the most effective defense is prevention through proper head position, active hand fighting, and awareness of when you are being loaded for the snap. When prevention fails and the snap lands, the defender must immediately activate escape protocols focused on recovering posture, circling away from the attacker's control side, or converting the scramble into a neutral position before submissions become available.",
     "key_principles": [
       "Maintain strong posture with chin level and head up - a bent-over posture invites the snap and makes recovery difficult",

@@ -1,6 +1,6 @@
 {
   "name": "Counter Rotation from Toe Hold",
-  "description": "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutralize ankle torque by rotating with the submission pressure, transitioning into 50-50 Guard.",
+  "description": "Counter Rotation from Toe Hold spins with the pressure on your ankle, removing the torque. Your free leg hooks in and you finish in 50-50 Guard.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Counter Rotation from Toe Hold Attacker",
-    "description": "Learn to execute the Counter Rotation from Toe Hold. Step-by-step guide covering rotational mechanics, timing, and safe transition from toe hold danger into 50-50 Guard.",
+    "description": "Counter Rotation from Toe Hold starts with you on the bottom: post on an elbow, turn your hips the way the foot is twisted and end in 50-50 Guard.",
     "overview": "As the attacker executing this transition, you are the practitioner caught in Toe Hold Control Bottom who initiates a full body rotation in the direction of the submission pressure to neutralize the ankle torque. Your objective is to convert a defensive crisis into a neutral 50-50 Guard position where you have equal opportunity. Success depends on recognizing the correct moment to rotate, maintaining connection with your opponent's legs throughout the movement, and establishing 50-50 hooks before the opponent can disengage or deepen their entanglement. The counter rotation is not simply spinning away from danger but a deliberate repositioning that uses the opponent's own force vector to facilitate your escape.",
     "key_principles": [
       "Rotate with the force rather than against it, eliminating the rotational differential between your foot and body to neutralize ankle torque immediately",
@@ -274,7 +274,7 @@
       },
       {
         "question": "With a deep toe hold building pressure, what decides between counter rotation and tapping?",
-        "answer": "The determining factor is whether the submission has reached maximum locked torque. Counter rotation must be initiated before the toe hold is fully locked at peak pressure. If you feel the joint is at or near its rotational limit with significant pain and no room for movement, tap immediately. The technique requires anticipatory timing during the pressure build-up phase, not reactive movement through an already-locked submission.",
+        "answer": "The determining factor is whether the toe hold is already locked. Counter rotation must be initiated before the toe hold is fully locked at peak pressure. If it is locked, if the joint is near its rotational limit or if you have no room for movement, tap immediately; do not wait for pain. The technique requires anticipatory timing during the pressure build-up phase, not reactive movement through an already-locked submission.",
         "answer_line": "Counter before the lock maxes out",
         "distractors": {
           "plausible": [

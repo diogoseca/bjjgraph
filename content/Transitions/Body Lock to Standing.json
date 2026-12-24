@@ -1,6 +1,6 @@
 {
   "name": "Body Lock to Standing",
-  "description": "Master the Body Lock to Standing transition in BJJ. Complete guide to disengaging body lock control and resetting to neutral standing with proper timing.",
+  "description": "Body Lock to Standing is a deliberate reset. You swap the locked grip for frames on their hips, then push off in one burst back to neutral standing.",
   "summary": "Body Lock to Standing is a tactical reset in which the top player in a body lock clinch deliberately swaps their locked grip for hip frames and pushes off to disengage cleanly back to neutral standing.",
   "tags": [
     "bjj",
@@ -100,7 +100,7 @@
   ],
   "attacker": {
     "name": "Body Lock to Standing Attacker",
-    "description": "Learn to execute the Body Lock to Standing transition. Tactical guide for disengaging body lock control and resetting to neutral standing position safely and effectively.",
+    "description": "Body Lock to Standing gives up control on purpose. Move your palms to their hips, sink your stance and shove away with locked elbows, hands up after.",
     "overview": "From the attacker's perspective, the Body Lock to Standing transition is a calculated tactical decision to release dominant clinch control and return to neutral standing. This transition is rarely the first choice because body lock provides such significant offensive advantages, but it becomes the correct tactical option when all primary attacks have been defended and continued holding wastes energy or risks stalling penalties. The key technical challenge is executing the separation without exposing yourself to counter-attacks during the brief window when you have released your grip but have not yet established distance. Mastering this transition gives you the freedom to commit fully to body lock attacks knowing you have a safe exit strategy when they fail, and allows you to re-enter from a completely new angle.",
     "key_principles": [
       "Maintain chest connection until the exact moment of explosive separation to prevent premature counter-attacks during the transition",
@@ -358,7 +358,7 @@
   },
   "defender": {
     "name": "Body Lock to Standing Defender",
-    "description": "Learn to defend and capitalize on the Body Lock to Standing transition. Recognition cues, counter-attack timing, and strategies for when opponent releases body lock control.",
+    "description": "Against Body Lock to Standing, attack while the grip opens. Shoot for their legs, catch a clinch of your own or take strong standing grips as they push off.",
     "overview": "From the defender's perspective, the opponent's decision to release body lock control represents both a positional improvement and a counter-attack opportunity. While returning to neutral standing is inherently better than remaining trapped in body lock bottom, the real value lies in capitalizing on the brief transition window when the opponent has abandoned their grip control but has not yet created safe distance. This window, lasting less than one second, provides an opportunity for takedowns, re-clinching on favorable terms, or guard pulls that can reverse the positional dynamic entirely. Understanding the recognition cues and training automatic counter-attack responses transforms this moment from passive relief into an active offensive advantage that can shift match momentum decisively in your favor.",
     "key_principles": [
       "Recognize the disengagement cues early to prepare counter-attacks before the opponent completes the separation and resets",

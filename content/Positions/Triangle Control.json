@@ -1,12 +1,12 @@
 {
   "name": "Triangle Control",
   "slug": "triangle-control",
-  "description": "Master Triangle Control in BJJ. Dominant submission platform with 75% finish rate at advanced levels. Complete guide to setup, control, and submission chains.",
+  "description": "Triangle Control locks the legs around the neck and one arm. Knees together and the head pulled down keep the choke close, with the armbar and omoplata next.",
   "summary": "Triangle Control is a guard-based submission position where one leg traps the opponent's neck and the other locks over it in a figure-four, isolating one arm to compress the carotids and anchor a chain of chokes, armbars, and omoplatas.",
   "variant_uniqueness": "Submission threat trades positional safety",
   "overview": "Triangle Control represents one of the most powerful submission positions in Brazilian Jiu-Jitsu, where the practitioner has locked their legs around the opponent's neck and one arm, creating an imminent choking threat while simultaneously establishing a control platform for multiple submission chains. This position exemplifies the fundamental principle of using the body's strongest muscles—the legs and hips—against the opponent's most vulnerable structure—the neck. The triangle configuration creates a mechanical advantage where the practitioner compresses the carotid arteries while trapping one of the opponent's arms across their own neck, amplifying the choking pressure through their own trapped limb.\n\nFrom a strategic perspective, triangle control functions as both a high-percentage submission and a dynamic hub position for launching multiple attacks. The position offers exceptional control over the opponent's upper body while simultaneously threatening the choke, armbar transitions, omoplata variations, and back takes. Advanced practitioners understand that the triangle itself is often a forcing mechanism—creating defensive reactions that open pathways to other submissions. The position's power lies in its ability to control distance, limit the opponent's defensive options, and create a submission chain that becomes increasingly difficult to escape as time progresses.\n\nThe biomechanics of triangle control favor the attacking practitioner significantly, as the leg muscles are substantially stronger than the neck and arm muscles the opponent must use to defend. Proper angle adjustment and hip positioning are critical—the practitioner must angle their body approximately 30-45 degrees relative to the opponent's centerline to maximize choking pressure while minimizing the opponent's ability to posture or stack. This position is most commonly reached from closed guard, spider guard, or various open guard positions when the opponent's posture is broken and one arm is isolated. Understanding triangle control from both offensive and defensive perspectives is essential for all practitioners, as it remains one of the most frequently attempted submissions in both training and competition environments across all skill levels and weight classes.\n\nThe triangle choke has evolved significantly since its popularization in competitive BJJ. Modern practitioners have refined the position's mechanics through systematic study of angle geometry, hip elevation principles, and submission chain sequencing. The position connects directly to the broader guard attack system, functioning as a centerpiece technique around which entire offensive guard games are constructed. The rear triangle variation extends these principles to back control scenarios, demonstrating the versatility of the triangular leg configuration across multiple positional contexts.",
   "key_principles": [
-    "Maintain tight triangle lock with ankles crossed behind opponent's neck, squeezing knees together to compress carotid arteries while using full leg engagement rather than just ankle pressure",
+    "Maintain tight triangle lock, one shin across the back of opponent's neck and its ankle behind the other knee, squeezing knees together to compress carotid arteries while using full leg engagement rather than just ankle pressure",
     "Create and maintain perpendicular angle (30-45 degrees off centerline) with choking leg's knee directed toward trapped shoulder to optimize arterial compression geometry",
     "Pull opponent's head down and forward constantly using grips on back of head, neck, or sleeve to prevent posture recovery and maintain choking pressure throughout the sequence",
     "Control the trapped arm by pulling it across opponent's neck to amplify choking pressure, using the opponent's own limb as a lever that contributes to the submission mechanics",
@@ -213,7 +213,7 @@
       },
       {
         "error": "Holding breath or creating tension in neck and shoulders due to panic response",
-        "consequence": "Accelerates fatigue, reduces problem-solving ability, and makes the choke feel tighter than it may actually be, leading to premature tapping",
+        "consequence": "Accelerates fatigue, and reduces problem-solving ability",
         "correction": "Practice controlled breathing even under pressure, relax shoulders while maintaining active defensive frames, and trust systematic escape progressions"
       },
       {
@@ -311,7 +311,7 @@
       "average_time": "15-45 seconds before escape or submission"
     },
     "name": "Triangle Control Top",
-    "description": "Master Triangle Control defense from top in BJJ. Learn escape techniques, posture recovery, and submission defense when caught in opponent's triangle choke.",
+    "description": "Triangle Control Top means you are caught. Keep calm, tuck your chin, hold the trapped elbow tight, work your posture upright and steer their hips.",
     "tags": [
       "bjj triangle defense techniques",
       "triangle choke escape methods",
@@ -359,12 +359,12 @@
     "prerequisites": [
       "Successful isolation of one of opponent's arms inside guard position using arm drag, overhook, or collar sleeve control",
       "Breaking of opponent's posture to bring their head and shoulders forward, eliminating vertical base",
-      "Initial triangle lock with legs secured around neck and shoulder, with ankle crossed behind opponent's neck",
+      "Initial triangle lock with legs secured around neck and shoulder, with one shin across the back of opponent's neck and its ankle behind the other knee",
       "Hip angle adjustment to create proper choking geometry at 30-45 degrees off centerline",
       "Control of opponent's head or posture through grips to prevent escape attempts and maintain pressure"
     ],
     "key_principles": [
-      "Maintain tight triangle lock with ankles crossed behind opponent's neck, squeezing knees together to compress carotid arteries using full leg engagement",
+      "Maintain tight triangle lock, one shin across the back of opponent's neck and its ankle behind the other knee, squeezing knees together to compress carotid arteries using full leg engagement",
       "Keep hips angled 30-45 degrees off centerline with choking leg's knee directed toward trapped shoulder for optimal compression geometry",
       "Pull opponent's head down and forward constantly to prevent posture recovery and maintain choking pressure throughout the attack sequence",
       "Control the angle by adjusting hip position—too straight reduces choking pressure, proper perpendicular angle maximizes arterial compression",
@@ -503,7 +503,7 @@
       {
         "error": "Crossing legs too low on opponent's back instead of high behind the neck",
         "consequence": "Reduces choking pressure significantly and allows opponent to posture up and begin escape sequences",
-        "correction": "Lock triangle as high as possible behind opponent's neck, pulling their head down while crossing ankles tightly"
+        "correction": "Lock triangle as high as possible behind opponent's neck, pulling their head down while tucking the ankle tight behind the other knee"
       },
       {
         "error": "Maintaining body position parallel to opponent instead of angling off to the side",
@@ -615,7 +615,7 @@
       "average_time": "30-90 seconds"
     },
     "name": "Triangle Control Bottom",
-    "description": "Master Triangle Control Bottom in BJJ. Dominant submission control with 75% advanced finish rate. Complete guide to attacks, transitions, and submissions.",
+    "description": "Triangle Control Bottom is the attacker's side: ankles crossed behind the neck, knees squeezed. If the choke stalls, go to the armbar, the omoplata or the back.",
     "tags": [
       "bjj triangle control techniques",
       "bottom position submission attacks",

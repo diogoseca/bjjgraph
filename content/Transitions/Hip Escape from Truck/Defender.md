@@ -121,7 +121,7 @@ description: "Counter the hip escape from truck as the top player. Maintain truc
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

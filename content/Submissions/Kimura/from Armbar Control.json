@@ -1,6 +1,6 @@
 {
   "name": "Kimura from Armbar Control",
-  "description": "Master the Kimura shoulder lock from Armbar Control in BJJ. Learn figure-four grip transitions, finishing mechanics, and high-percentage chain attacks.",
+  "description": "The Kimura from Armbar Control answers a bent arm. Keep your legs on them, thread a figure four, pull the elbow to your chest and rotate the forearm inward.",
   "summary": "The Kimura from Armbar Control is a shoulder-lock chain attack where the top player, facing an opponent who bends their arm to defend the armbar, secures a figure-four grip and internally rotates the trapped forearm, driving the wrist toward the lower back to threaten the shoulder.",
   "tags": [
     "bjj",
@@ -148,7 +148,7 @@
   ],
   "attacker": {
     "name": "from Armbar Control Attacker",
-    "description": "Learn to attack with the Kimura from Armbar Control. Step-by-step guide covering grip transitions, figure-four setup, and rotational finishing details.",
+    "description": "Switching to a Kimura from Armbar Control, keep hip contact and lock the figure four before you give up other holds. Shift your hips toward their head.",
     "overview": "Attacking with the Kimura from Armbar Control requires recognizing the precise moment your opponent bends their arm to defend the standard armbar and immediately transitioning to a figure-four grip. This chain attack exploits the fundamental dilemma of armbar control: the opponent must either keep their arm straight and risk the armbar, or bend it and expose themselves to the kimura. The attacker leverages their existing positional advantage of hip proximity, leg control, and arm isolation to switch seamlessly between extension and rotation-based attacks. Mastery of this transition transforms every armbar attempt into a dual-threat attack system that forces the opponent to choose between two submissions.",
     "key_principles": [
       "Recognize the bent-arm defense as a kimura opportunity rather than viewing it as a failed armbar attempt",
@@ -558,8 +558,8 @@
         "answer_line": "Tap at comfortable rotation limit",
         "distractors": {
           "plausible": [
-            "Tap once the figure-four is locked",
-            "Tap when your elbow gets pinned"
+            "Tap when you hear a pop",
+            "Tap after one more bridge attempt"
           ],
           "trap": [
             "Wait for sharp pain, then tap"

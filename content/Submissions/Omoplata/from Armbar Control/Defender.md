@@ -61,7 +61,7 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
       "name": "Omoplata defense: when do you tap to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel your shoulder being forced into internal rotation beyond your comfortable range and you cannot execute any remaining escape option. If the attacker has seated position with hip control established and your shoulder is rotating despite your defensive efforts, the mechanical advantage has shifted irreversibly. Tap before you feel sharp pain or a popping sensation — the shoulder joint can suffer permanent damage quickly once the rotational threshold is exceeded. Never hesitate to tap early in training."
+        "text": "Tap immediately when you feel your shoulder being forced toward the end of your comfortable range and you cannot stop it. If the attacker has seated position with hip control established and your shoulder is rotating despite your defensive efforts, the mechanical advantage has shifted irreversibly. Tap before you feel sharp pain or a popping sensation — the shoulder joint can suffer permanent damage quickly once the rotational threshold is exceeded. Never hesitate to tap early in training."
       }
     },
     {
@@ -123,19 +123,19 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Armbar Control",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Armbar-Control"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Armbar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Armbar-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Armbar-Control/Defender"
     }
   ]
 }

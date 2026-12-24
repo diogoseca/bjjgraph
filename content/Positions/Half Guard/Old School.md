@@ -4,7 +4,7 @@
 
 ---
 title: "Old School | BJJ Position Guide | BJJ Graph"
-description: "Master Old School position in BJJ half guard. Strategic guide covering lockdown control, sweep mechanics, and defensive counters with complete perspective analysis."
+description: "Old School is a half guard that joins the lockdown with a deep underhook and head control. It threatens the Old School Sweep to mount and the Electric Chair."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Old School position in BJJ half guard. Strategic guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School",
-  "description": "Master Old School position in BJJ half guard. Strategic guide covering lockdown control, sweep mechanics, and defensive counters with complete perspective analysis.",
+  "description": "Old School is a half guard that joins the lockdown with a deep underhook and head control. It threatens the Old School Sweep to mount and the Electric Chair.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Old School position in BJJ half guard. Strategic guide cove
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Old School", "item": "https://bjjgraph.org/Positions/Old-School" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Old School", "item": "https://bjjgraph.org/Positions/Half-Guard/Old-School" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Old School position in BJJ half guard. Strategic guide cove
   "@type": "DefinedTerm",
   "name": "Old School",
   "description": "Old School is a 10th Planet half guard variant where the bottom player combines lockdown leg control, a deep underhook, and head control to threaten the signature Old School Sweep to mount and the Electric Chair submission, while the top player counters with whizzer and crossface pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

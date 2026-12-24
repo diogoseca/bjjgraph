@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In from Ushiro Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Turn In escape from Ushiro Kesa Gatame. Master the framing, bridge timing, hip rotation, and knee insertion mechanics for reliable half guard recovery."
+description: "Turn In from Ushiro Kesa Gatame plants your far foot and bridges to lift their weight. Rotate into them, thread your near knee across and chase the underhook."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Turn In escape from Ushiro Kesa Ga
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In from Ushiro Kesa Gatame Attacker",
-  "description": "Complete guide to executing the Turn In escape from Ushiro Kesa Gatame. Master the framing, bridge timing, hip rotation, and knee insertion mechanics for reliable half guard recovery.",
+  "description": "Turn In from Ushiro Kesa Gatame plants your far foot and bridges to lift their weight. Rotate into them, thread your near knee across and chase the underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Turn In escape from Ushiro Kesa Ga
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

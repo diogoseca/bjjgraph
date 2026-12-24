@@ -1,7 +1,7 @@
 {
   "name": "X-Guard",
   "slug": "x-guard",
-  "description": "Master X-Guard in BJJ with comprehensive analysis covering sweeps, entries, and guard retention from both perspectives. Advanced position for all levels.",
+  "description": "X-Guard places both of your legs in an X around one leg of a standing opponent. Without that post their balance goes, opening sweeps and leg locks.",
   "aliases": [
     "X Guard"
   ],
@@ -53,7 +53,7 @@
   ],
   "top": {
     "name": "X-Guard Top",
-    "description": "Master X-Guard Top in BJJ. Comprehensive guide for passing X-Guard with pressure-based techniques, leg entanglement counters, and systematic hook removal.",
+    "description": "X-Guard Top is a passing job with one of your legs held by two. Stay low, manage their sleeve grips and remove the hooks before you try to get past.",
     "tags": [
       "bjj position x-guard top",
       "guard passing x-guard defense",
@@ -354,7 +354,7 @@
   },
   "bottom": {
     "name": "X-Guard Bottom",
-    "description": "Master X-Guard Bottom in BJJ. Complete guide covering sweeps, entries, and guard retention. Powerful off-balancing position with 70% advanced sweep rate.",
+    "description": "X-Guard Bottom puts your legs in an X around one leg, with the inside hook deep behind the knee. The base goes, and a sweep or a leg lock entry follows from it.",
     "tags": [
       "bjj position x-guard bottom",
       "x-guard sweeps technique",

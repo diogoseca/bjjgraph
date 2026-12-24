@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Break from Z-Lock | BJJ Technique | BJJ Graph"
-description: "Master the Lockdown Break from Z-Lock Half Guard. Systematic leg extraction to neutralize lockdown control and restore standard half guard passing options."
+description: "Lockdown Break from Z-Lock starts with a crossface and heavy hips. You remove their butterfly hook, straighten your leg slowly and strip the ankle hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lockdown Break from Z-Lock Half Guard. Systematic leg e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Break from Z-Lock",
-  "description": "Master the Lockdown Break from Z-Lock Half Guard. Systematic leg extraction to neutralize lockdown control and restore standard half guard passing options.",
+  "description": "Lockdown Break from Z-Lock starts with a crossface and heavy hips. You remove their butterfly hook, straighten your leg slowly and strip the ankle hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lockdown Break from Z-Lock Half Guard. Systematic leg e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown Break from Z-Lock", "item": "https://bjjgraph.org/Transitions/Lockdown-Break-from-Z-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Lockdown Break from Z-Lock Half Guard. Systematic leg e
   "@type": "DefinedTerm",
   "name": "Lockdown Break from Z-Lock",
   "description": "The Lockdown Break from Z-Lock is a top-player half guard transition that neutralizes the butterfly hook, strips the lockdown ankle hook, and extracts the trapped leg to restore standard Half Guard top passing control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

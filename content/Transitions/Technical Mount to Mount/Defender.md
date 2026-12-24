@@ -137,7 +137,7 @@ description: "Defend against Technical Mount to Mount consolidation in BJJ. Lear
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

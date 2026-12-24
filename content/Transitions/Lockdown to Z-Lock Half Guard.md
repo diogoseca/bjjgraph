@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown to Z-Lock Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Transition to Z-Lock Half Guard from Lockdown top in BJJ. Convert a trapped lockdown position into dominant Z-Lock control with systematic leg reconfiguration."
+description: "Lockdown to Z-Lock Half Guard is for the player on top. Circle your trapped knee inward until the Lockdown breaks, then drive that knee across their hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Transition to Z-Lock Half Guard from Lockdown top in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown to Z-Lock Half Guard",
-  "description": "Master the Transition to Z-Lock Half Guard from Lockdown top in BJJ. Convert a trapped lockdown position into dominant Z-Lock control with systematic leg reconfiguration.",
+  "description": "Lockdown to Z-Lock Half Guard is for the player on top. Circle your trapped knee inward until the Lockdown breaks, then drive that knee across their hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Transition to Z-Lock Half Guard from Lockdown top in BJ
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown to Z-Lock Half Guard", "item": "https://bjjgraph.org/Transitions/Lockdown-to-Z-Lock-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Transition to Z-Lock Half Guard from Lockdown top in BJ
   "@type": "DefinedTerm",
   "name": "Lockdown to Z-Lock Half Guard",
   "description": "Lockdown to Z-Lock Half Guard is a top-side leg reconfiguration that escapes the 10th Planet lockdown by circling the trapped knee inward and driving it across the opponent's hip to establish dominant Z-Lock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

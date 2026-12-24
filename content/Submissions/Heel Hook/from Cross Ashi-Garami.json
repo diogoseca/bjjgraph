@@ -1,7 +1,7 @@
 {
   "name": "Heel Hook from Cross Ashi-Garami",
   "summary": "The heel hook from Cross Ashi-Garami is a rotational leg lock that twists the trapped heel to torque the knee ligaments, using the crossed-leg wedge to immobilize the opponent's hip and prevent counter-rotation.",
-  "description": "Master the heel hook from Cross Ashi-Garami with expert finishing mechanics, safety protocols, and defensive strategies for this high-percentage leg lock.",
+  "description": "The Heel Hook from Cross Ashi-Garami uses crossed legs as a wedge on their hip. Strip the hands guarding the heel, cup it and turn your body to twist the knee.",
   "tags": [
     "bjj",
     "submission",
@@ -146,7 +146,7 @@
   ],
   "attacker": {
     "name": "from Cross Ashi-Garami Attacker",
-    "description": "Learn to attack with the heel hook from Cross Ashi-Garami. Step-by-step execution, grip mechanics, counter responses, and training progressions for leg locks.",
+    "description": "With the Heel Hook from Cross Ashi-Garami, first check your inside hook behind their hip. Keep their toes pinned as you turn your hips away to finish.",
     "overview": "Attacking the heel hook from Cross Ashi-Garami requires precise control of the opponent's hip rotation and lower leg alignment before applying rotational force. The crossed leg wedge provides the foundation for finishing mechanics, but the attacker must establish proper heel exposure, grip configuration, and body angle to convert positional control into a tap. Success depends on maintaining constant tension through the leg entanglement while systematically breaking down the defender's grip fighting and frame maintenance. The attacker chains between heel hook, ankle lock, and toe hold threats to overwhelm defensive responses and create finishing opportunities.",
     "key_principles": [
       "Maintain the cross configuration integrity throughout the finishing sequence by keeping the outside leg firmly crossed at shin level and inside hook anchored behind the hip",
@@ -396,7 +396,7 @@
       },
       {
         "question": "What is the correct application speed for heel hooks in training and why is this critical?",
-        "answer": "In training, rotational force must be applied over a minimum of 5-7 seconds from initial pressure to maximum engagement, with pauses at each increment to allow your partner to assess and tap. This is critical because heel hooks damage knee ligaments before significant pain is felt by the defender. Unlike joint locks where increasing pain provides a warning signal, heel hook damage can occur catastrophically and suddenly. Slow application gives both partners time to assess the position safely.",
+        "answer": "In training, rotational force must be applied over a minimum of 5-7 seconds from initial pressure to maximum engagement, with pauses at each increment to allow your partner to assess and tap. This is critical because heel hooks damage knee ligaments before significant pain is felt by the defender. Heel hook damage can occur catastrophically and suddenly. Slow application gives both partners time to assess the position safely.",
         "safety_critical": true,
         "answer_line": "Slow, 5-7 sec, pausing to check",
         "distractors": {

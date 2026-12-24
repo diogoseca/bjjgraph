@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Backside 50-50 | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Backside 50-50 in BJJ. Complete guide to opportunistic leg lock finishing from disadvantaged entanglement with expert breakdowns."
+description: "The Heel Hook from Backside 50-50 is a counter from underneath. When the top player commits to a pass or back control, you take the heel and twist the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Backside 50-50 in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Backside 50-50",
-  "description": "Master the heel hook from Backside 50-50 in BJJ. Complete guide to opportunistic leg lock finishing from disadvantaged entanglement with expert breakdowns.",
+  "description": "The Heel Hook from Backside 50-50 is a counter from underneath. When the top player commits to a pass or back control, you take the heel and twist the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from Backside 50-50 in BJJ. Complete guide to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Backside-50-50" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the heel hook from Backside 50-50 in BJJ. Complete guide to
   "@type": "DefinedTerm",
   "name": "Heel Hook from Backside 50-50",
   "description": "The heel hook from Backside 50-50 is an opportunistic inside heel hook attacked from the disadvantaged bottom of the entanglement, exploiting moments when the top player commits to passing or back control to rotationally break the knee.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -118,7 +118,7 @@ The heel hook from Backside 50-50 bottom represents one of the most tactically s
 
 The mechanics of this heel hook rely on the same fundamental rotational breaking principles as any heel hook finish, but the execution demands heightened awareness of positional vulnerability. Because you are attacking from the bottom, every second spent committing hands to the heel is a second your frames and back defense are compromised. This creates a high-stakes timing puzzle where attacking too early means insufficient heel exposure and attacking too late means the top player has already advanced past your leg entanglement.
 
-Competition analysis reveals that this attack succeeds most often as a counter-attack rather than a proactive offense. When the top player shifts weight to pursue back control or commits to their own leg attack, their heel becomes momentarily accessible and their defensive posture toward their own legs weakens. The attempt probability is low but the finish rate is meaningful when conditions align, making it a critical deterrent that prevents top players from attacking with impunity. Recognizing these windows and executing with precision separates the opportunistic finisher from the practitioner who simply absorbs pressure from bottom.
+This attack works best as a counter-attack rather than a proactive offense. When the top player shifts weight to pursue back control or commits to their own leg attack, their heel becomes momentarily accessible and their defensive posture toward their own legs weakens. The attempt probability is low but the finish rate is meaningful when conditions align, making it a critical deterrent that prevents top players from attacking with impunity. Recognizing these windows and executing with precision separates the opportunistic finisher from the practitioner who simply absorbs pressure from bottom.
 
 **Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] · **From**: [[Positions/Ashi Garami/Backside 50-50]] (Bottom)
 

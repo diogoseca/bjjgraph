@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Bow and Arrow Choke Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "In the Bow and Arrow Choke Setup, keep their arm wrapped while your free hand digs deep in the collar, then turn your hips out and catch the far leg."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Bow and Arrow Choke Setup in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke Setup Attacker",
-  "description": "How to execute Bow and Arrow Choke Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "In the Bow and Arrow Choke Setup, keep their arm wrapped while your free hand digs deep in the collar, then turn your hips out and catch the far leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Bow and Arrow Choke Setup in BJJ. Attacking perspec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

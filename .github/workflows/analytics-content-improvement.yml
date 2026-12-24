@@ -143,7 +143,7 @@ jobs:
                - Systems: follow docs/Content.md and templates/Systems.json; no filler quotas, invented drills, metrics, timelines, credentials or verification dates. Preserve graph membership and canonical products. Use only actually inspected primary evidence; otherwise flag for review.
                - Improve flashcards (clear, specific, practical Q&A pairs); every new question is 70 characters
                  or fewer (ci-validate's question-length ratchet fails a new playable question over 70)
-               - Ensure success rates: beginner <= intermediate <= advanced
+               - Never write a success rate by belt or level, or any rate in a sentence
                - In the JSON SOURCE (not the generated .md), set a top-level
                  `bot_metadata` object with `last_improved` = "${{ steps.model.outputs.today }}"
                  (today) and `last_improved_by: "analytics-bot"`. The schema allows it; it
@@ -326,7 +326,7 @@ jobs:
           - [ ] Content improvements are accurate BJJ knowledge
           - [ ] [[Wikilinks]] resolve correctly
           - [ ] JSON validates successfully
-          - [ ] Success rates properly ordered (beginner ≤ intermediate ≤ advanced)
+          - [ ] No success rate by belt or level, and none written into a sentence
           - [ ] No dev artifacts (TODO, FIXME, etc.)
 
           ---

@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Lock Half Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Z-Lock Half Guard Bottom in BJJ. Advanced lockdown variation with unique leg configuration creating powerful sweeping mechanics. 45% sweep success for intermediates."
+description: "Z-Lock Half Guard Bottom pulls both ways: the lockdown drags the ankle while the butterfly hook lifts. Together they tip the opponent over."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Z-Lock Half Guard Bottom in BJJ. Advanced lockdown variatio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Lock Half Guard Bottom",
-  "description": "Master Z-Lock Half Guard Bottom in BJJ. Advanced lockdown variation with unique leg configuration creating powerful sweeping mechanics. 45% sweep success for intermediates.",
+  "description": "Z-Lock Half Guard Bottom pulls both ways: the lockdown drags the ankle while the butterfly hook lifts. Together they tip the opponent over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Z-Lock Half Guard Bottom in BJJ. Advanced lockdown variatio
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Z-Lock Half Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Z-Lock-Half-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Z-Lock-Half-Guard/Bottom"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "Demi Guard Elevation Sweep in gi BJJ: learn the starting controls,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Demi Guard Elevation Sweep", "item": "https://bjjgraph.org/Transitions/Demi-Guard-Elevation-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Demi Guard Elevation Sweep in gi BJJ: learn the starting controls,
   "@type": "DefinedTerm",
   "name": "Demi Guard Elevation Sweep",
   "description": "The Demi Guard elevation sweep uses the gi lapel-and-foot connection to lift a forward-pressing passer off balance and come on top while freeing the fabric for stabilization.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

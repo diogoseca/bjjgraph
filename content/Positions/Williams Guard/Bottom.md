@@ -4,7 +4,7 @@
 
 ---
 title: "Williams Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Williams Guard Bottom in BJJ. Innovative shoulder lock guard with unique control mechanics. Learn sweeps, submissions, and transitions from this creative position."
+description: "Williams Guard Bottom keeps pressure on the shoulder lock and angles your hips away from their free arm. When they defend, sweep or switch to another lock."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Williams Guard Bottom in BJJ. Innovative shoulder lock guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Williams Guard Bottom",
-  "description": "Master Williams Guard Bottom in BJJ. Innovative shoulder lock guard with unique control mechanics. Learn sweeps, submissions, and transitions from this creative position.",
+  "description": "Williams Guard Bottom keeps pressure on the shoulder lock and angles your hips away from their free arm. When they defend, sweep or switch to another lock.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Williams Guard Bottom in BJJ. Innovative shoulder lock guar
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Williams Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Williams-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Williams-Guard/Bottom"
     }
   ]
 }

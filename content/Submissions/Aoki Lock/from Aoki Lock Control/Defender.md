@@ -137,19 +137,19 @@ description: "Aoki Lock from Aoki Lock Control (defender): Treat an outward-turn
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Aoki Lock from Aoki Lock Control",
-      "item": "https://bjjgraph.org/Submissions/Aoki-Lock-from-Aoki-Lock-Control"
+      "item": "https://bjjgraph.org/Submissions/Aoki-Lock/from-Aoki-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Aoki-Lock-from-Aoki-Lock-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Aoki-Lock/from-Aoki-Lock-Control/Defender"
     }
   ]
 }

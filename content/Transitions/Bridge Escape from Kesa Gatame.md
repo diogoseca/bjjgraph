@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from Kesa Gatame in BJJ. Complete guide to hip mechanics, timing, and half guard recovery from the scarf hold position."
+description: "Bridge Escape from Kesa Gatame controls their posting arm, bridges toward your trapped arm side and slides a knee in to close Half Guard around them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from Kesa Gatame in BJJ. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Kesa Gatame",
-  "description": "Master the bridge escape from Kesa Gatame in BJJ. Complete guide to hip mechanics, timing, and half guard recovery from the scarf hold position.",
+  "description": "Bridge Escape from Kesa Gatame controls their posting arm, bridges toward your trapped arm side and slides a knee in to close Half Guard around them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the bridge escape from Kesa Gatame in BJJ. Complete guide t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge Escape from Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the bridge escape from Kesa Gatame in BJJ. Complete guide t
   "@type": "DefinedTerm",
   "name": "Bridge Escape from Kesa Gatame",
   "description": "The Bridge Escape from Kesa Gatame is a base-attack scarf-hold escape where the bottom player controls the opponent's posting arm and bridges explosively at a 45-degree angle into their weak base line, displacing their weight to insert a knee and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

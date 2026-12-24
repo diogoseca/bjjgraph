@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Pass | BJJ Technique | BJJ Graph"
-description: "Master the Leg Extraction Pass from leg entanglements. Step-by-step guide to freeing your trapped leg, clearing hooks, and advancing to half guard top."
+description: "The Leg Extraction Pass frees your leg from their entanglement. Clear the heel grip, drive your chest forward, put your trapped knee to the mat and pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Leg Extraction Pass from leg entanglements. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Pass",
-  "description": "Master the Leg Extraction Pass from leg entanglements. Step-by-step guide to freeing your trapped leg, clearing hooks, and advancing to half guard top.",
+  "description": "The Leg Extraction Pass frees your leg from their entanglement. Clear the heel grip, drive your chest forward, put your trapped knee to the mat and pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Leg Extraction Pass from leg entanglements. Step-by-ste
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction Pass", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Leg Extraction Pass from leg entanglements. Step-by-ste
   "@type": "DefinedTerm",
   "name": "Leg Extraction Pass",
   "description": "The Leg Extraction Pass frees the top player's leg from an opponent's leg entanglement by neutralizing the heel grip and driving the knee to the mat to strip hooks, then advancing directly to half guard or side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

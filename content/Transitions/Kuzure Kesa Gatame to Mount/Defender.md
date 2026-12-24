@@ -129,7 +129,7 @@ description: "Defend the Modified Kesa Gatame to Mount transition. Learn recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

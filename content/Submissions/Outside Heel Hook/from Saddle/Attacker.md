@@ -155,19 +155,19 @@ description: "Step-by-step guide to attacking the outside heel hook from saddle,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Saddle/Attacker"
     }
   ]
 }

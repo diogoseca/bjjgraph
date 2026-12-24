@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for finishing the Americana shoulder lock from Kesa Gatame. Figure-four mechanics, grip transitions, and finishing sequences."
+description: "The Americana from Kesa Gatame changes your grips without giving up chest pressure. Put their wrist on the mat before your arm lets go of their head."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete attacking guide for finishing the Americana shoulder lock
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Kesa Gatame Attacker",
-  "description": "Complete attacking guide for finishing the Americana shoulder lock from Kesa Gatame. Figure-four mechanics, grip transitions, and finishing sequences.",
+  "description": "The Americana from Kesa Gatame changes your grips without giving up chest pressure. Put their wrist on the mat before your arm lets go of their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,19 +161,19 @@ description: "Complete attacking guide for finishing the Americana shoulder lock
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kesa-Gatame/Attacker"
     }
   ]
 }

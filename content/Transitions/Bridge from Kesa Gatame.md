@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the bridge-and-roll reversal from scarf hold in BJJ. Step-by-step guide to arm trapping, leg hooking, and explosive bridging for a full kesa gatame reversal."
+description: "The Bridge from Kesa Gatame traps the arm around your head, hooks their near leg and rolls them over their shoulder, ending with you in top position."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge-and-roll reversal from scarf hold in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Kesa Gatame",
-  "description": "Master the bridge-and-roll reversal from scarf hold in BJJ. Step-by-step guide to arm trapping, leg hooking, and explosive bridging for a full kesa gatame reversal.",
+  "description": "The Bridge from Kesa Gatame traps the arm around your head, hooks their near leg and rolls them over their shoulder, ending with you in top position.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the bridge-and-roll reversal from scarf hold in BJJ. Step-b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge from Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Bridge-from-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the bridge-and-roll reversal from scarf hold in BJJ. Step-b
   "@type": "DefinedTerm",
   "name": "Bridge from Kesa Gatame",
   "description": "The Bridge from Kesa Gatame is a bottom-player reversal that traps the opponent's head-wrapping arm, hooks their near leg, and explodes into a 45-degree bridge to roll them over their shoulder into closed guard on top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

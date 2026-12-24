@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to maintain side control against escape attempts in BJJ. Recognition cues, retention strategies, and counters to common escape mechanics."
+description: "A Side Control Escape builds in stages against you on top. Crush the frames with your crossface, step over to Mount or switch to Knee on Belly as they move."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to maintain side control against escape attempts in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control Escape Defender",
-  "description": "How to maintain side control against escape attempts in BJJ. Recognition cues, retention strategies, and counters to common escape mechanics.",
+  "description": "A Side Control Escape builds in stages against you on top. Crush the frames with your crossface, step over to Mount or switch to Knee on Belly as they move.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to maintain side control against escape attempts in BJJ. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

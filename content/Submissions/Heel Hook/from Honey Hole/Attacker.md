@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Honey Hole Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the heel hook from Honey Hole with precise grip mechanics, rotational breaking details, and systematic control-to-submission progressions."
+description: "The Heel Hook from Honey Hole blocks their escape spin with the inside leg triangle. Hold the far leg, wrap four fingers round the heel and bridge to finish."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to finish the heel hook from Honey Hole with precise grip me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Honey Hole Attacker",
-  "description": "Learn to finish the heel hook from Honey Hole with precise grip mechanics, rotational breaking details, and systematic control-to-submission progressions.",
+  "description": "The Heel Hook from Honey Hole blocks their escape spin with the inside leg triangle. Hold the far leg, wrap four fingers round the heel and bridge to finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the heel hook from Honey Hole with precise grip me
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Honey-Hole/Attacker"
     }
   ]
 }

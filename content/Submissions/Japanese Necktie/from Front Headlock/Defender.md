@@ -4,7 +4,7 @@
 
 ---
 title: "Japanese Necktie from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Japanese Necktie in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Japanese Necktie from Front Headlock starts with your elbows tight. If your arm is caught, pull it out and turn in before they angle off."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Japanese Necktie in BJJ. Recognition, escape
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Japanese Necktie from Front Headlock Defender",
-  "description": "How to defend against Japanese Necktie in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Japanese Necktie from Front Headlock starts with your elbows tight. If your arm is caught, pull it out and turn in before they angle off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Japanese Necktie in BJJ. Recognition, escape
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Japanese Necktie from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Japanese-Necktie-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Japanese-Necktie/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Japanese-Necktie-from-Front-Headlock/Defender"
+      "item": "https://bjjgraph.org/Submissions/Japanese-Necktie/from-Front-Headlock/Defender"
     }
   ]
 }

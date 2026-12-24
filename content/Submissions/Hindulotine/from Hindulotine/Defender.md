@@ -129,19 +129,19 @@ description: "Hindulotine from Hindulotine (defender): An elbow passing over the
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Hindulotine from Hindulotine",
-      "item": "https://bjjgraph.org/Submissions/Hindulotine-from-Hindulotine"
+      "item": "https://bjjgraph.org/Submissions/Hindulotine/from-Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Hindulotine-from-Hindulotine/Defender"
+      "item": "https://bjjgraph.org/Submissions/Hindulotine/from-Hindulotine/Defender"
     }
   ]
 }

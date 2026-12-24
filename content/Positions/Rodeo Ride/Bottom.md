@@ -140,13 +140,13 @@ description: "Defend Rodeo Ride position in BJJ. Learn escape fundamentals, guar
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rodeo Ride Bottom",
-      "item": "https://bjjgraph.org/Positions/Rodeo-Ride-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rodeo-Ride/Bottom"
     }
   ]
 }

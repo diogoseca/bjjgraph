@@ -4,7 +4,7 @@
 
 ---
 title: "Mir Lock | BJJ Submission Family | BJJ Graph"
-description: "Master the Mir Lock shoulder submission in BJJ. Complete guide with safety protocols, setup from top control, execution, and defensive strategies for all levels."
+description: "The Mir Lock is a shoulder lock on a straightened arm, applied from on top. Body weight drives the joint backward and outward once one arm is isolated."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mir Lock shoulder submission in BJJ. Complete guide wit
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Mir Lock",
-  "description": "Master the Mir Lock shoulder submission in BJJ. Complete guide with safety protocols, setup from top control, execution, and defensive strategies for all levels.",
+  "description": "The Mir Lock is a shoulder lock on a straightened arm, applied from on top. Body weight drives the joint backward and outward once one arm is isolated.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Mir Lock shoulder submission in BJJ. Complete guide wit
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Mir Lock", "item": "https://bjjgraph.org/Submissions/Mir-Lock" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Mir Lock shoulder submission in BJJ. Complete guide wit
   "@type": "DefinedTerm",
   "name": "Mir Lock",
   "description": "The Mir Lock is a straight-arm shoulder lock applied from top control that drives an isolated arm into shoulder hyperextension and external rotation using body weight, named after Frank Mir's UFC 48 finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

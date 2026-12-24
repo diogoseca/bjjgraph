@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Cross Ashi | BJJ Technique | BJJ Graph"
-description: "Master Leg Extraction from Cross Ashi-Garami in BJJ. Systematic escape clearing crossed hooks, stripping heel grips, and recovering open guard safely."
+description: "Leg Extraction from Cross Ashi starts by straightening your trapped leg. Strip the heel grip, push down their crossing leg, clear the hook and pull free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Leg Extraction from Cross Ashi-Garami in BJJ. Systematic es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Cross Ashi",
-  "description": "Master Leg Extraction from Cross Ashi-Garami in BJJ. Systematic escape clearing crossed hooks, stripping heel grips, and recovering open guard safely.",
+  "description": "Leg Extraction from Cross Ashi starts by straightening your trapped leg. Strip the heel grip, push down their crossing leg, clear the hook and pull free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Leg Extraction from Cross Ashi-Garami in BJJ. Systematic es
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction from Cross Ashi", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Cross-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Leg Extraction from Cross Ashi-Garami in BJJ. Systematic es
   "@type": "DefinedTerm",
   "name": "Leg Extraction from Cross Ashi",
   "description": "Leg Extraction from Cross Ashi is a bottom escape that defeats cross ashi-garami by clearing the opponent's outside leg cross to collapse the wedge, stripping the heel grip, then withdrawing the trapped leg to recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

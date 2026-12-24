@@ -161,7 +161,7 @@ description: "Execute arm recovery from crucifix in BJJ. Step-by-step guide cove
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

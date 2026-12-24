@@ -1,6 +1,6 @@
 {
   "name": "Backstep from De La Riva",
-  "description": "Master the backstep from De La Riva Guard. Learn to clear the DLR hook through rotational passing, neutralize guard retention, and establish headquarters.",
+  "description": "The Backstep from De La Riva answers their hook by stepping that leg back wide and turning your hips. Peel the ankle grip first and end in Headquarters.",
   "tags": [
     "guard-passing",
     "de-la-riva",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Backstep from De La Riva Attacker",
-    "description": "Complete guide to executing the backstep from De La Riva Guard. Master the rotational pass to clear the DLR hook, neutralize guard retention, and establish headquarters position for follow-up passes.",
+    "description": "On the Backstep from De La Riva, grip both of their legs, free your ankle, then swing the hooked leg behind you, plant it and press forward right away.",
     "overview": "The attacker in the backstep from De La Riva is the top player attempting to pass the DLR guard through rotational displacement. Your primary objective is to step your hooked leg backward in a committed arc, rotate your hips to disengage the DLR hook, and immediately establish a dominant passing position before the guard player can re-establish control. The technique requires precise sequencing: grip establishment, ankle grip disruption, explosive backstep, and immediate consolidation. Unlike linear passes that fight through the guard's control axis, the backstep circumvents it entirely by changing the angle of engagement. Success depends on full commitment to the rotation, proper grip management during the step, and immediate forward pressure once the hook clears. Half-measures result in the worst possible scenario: rotational exposure without hook clearance, leaving you vulnerable to back takes.",
     "key_principles": [
       "Commit fully to the backstep rotation once initiated. A half-committed backstep exposes your back without clearing the hook, creating the worst possible risk-reward scenario.",
@@ -399,7 +399,7 @@
   },
   "defender": {
     "name": "Backstep from De La Riva Defender",
-    "description": "Complete guide to defending the backstep from your De La Riva Guard. Learn to recognize backstep timing, maintain hook control, transition to RDLR, and capitalize on rotational exposure for back takes.",
+    "description": "As the Backstep from De La Riva pulls at your hook, chase it with your hips, switch to Reverse De La Riva or invert underneath and climb to their back.",
     "overview": "As the defender in the backstep from De La Riva scenario, you are the DLR guard player whose hook and grip system is being challenged by a rotational passing attempt. Your primary objective is to maintain your guard structure and ideally capitalize on the passer's rotational exposure to improve your position. The backstep creates a specific vulnerability window where the passer's back is momentarily accessible, but exploiting this window requires anticipation and preparation rather than reaction after the fact. Your defensive strategy operates on three tiers: first, prevent the backstep from succeeding by maintaining hook tension and grip anchors; second, if the hook is clearing, transition immediately to Reverse De La Riva to maintain guard; third, if the rotation creates sufficient exposure, invert or chase with your hips to take the back. Understanding which tier to engage depends on reading the passer's commitment level and your current grip configuration.",
     "key_principles": [
       "Maintain constant tension on your DLR hook by actively pulling your knee toward your chest and driving your foot into the back of their knee, making the hook resistant to rotational clearing.",

@@ -4,7 +4,7 @@
 
 ---
 title: "Position reversal sweep to top Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Position reversal sweep to top in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "On top in 50-50 Guard, stop the Position reversal sweep to top by holding inside position, keeping your hips heavy and posting a hand where they turn."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Position reversal sweep to top in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Position reversal sweep to top Defender",
-  "description": "How to defend against Position reversal sweep to top in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "On top in 50-50 Guard, stop the Position reversal sweep to top by holding inside position, keeping your hips heavy and posting a hand where they turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Position reversal sweep to top in BJJ. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

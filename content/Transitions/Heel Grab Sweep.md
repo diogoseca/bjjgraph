@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Grab Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Heel Grab Sweep from Single Leg X Guard. Complete technical breakdown covering setup, timing, execution, and defensive strategies."
+description: "With the Heel Grab Sweep you cup their heel in both hands from Single Leg X-Guard, extend your legs, pull the heel and follow them down to come on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Heel Grab Sweep from Single Leg X Guard. Complete techn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Grab Sweep",
-  "description": "Master the Heel Grab Sweep from Single Leg X Guard. Complete technical breakdown covering setup, timing, execution, and defensive strategies.",
+  "description": "With the Heel Grab Sweep you cup their heel in both hands from Single Leg X-Guard, extend your legs, pull the heel and follow them down to come on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Heel Grab Sweep from Single Leg X Guard. Complete techn
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Heel Grab Sweep", "item": "https://bjjgraph.org/Transitions/Heel-Grab-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Heel Grab Sweep from Single Leg X Guard. Complete techn
   "@type": "DefinedTerm",
   "name": "Heel Grab Sweep",
   "description": "The Heel Grab Sweep is an off-balancing sweep from Single Leg X-Guard where the bottom player cups the opponent's trapped heel with both hands and scissors their legs to topple a standing opponent backward into a Side Control finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -204,7 +204,7 @@ This sweep is applicable in both gi and no-gi contexts, though the grip variatio
 
 - **Sit your hips down and back quickly to nullify the sweeping mechanics, dropping your center of gravity below the point where their leg extension can generate sufficient elevation** - When: When you feel the opponent begin the explosive leg extension and realize the sweep is being initiated
 
-- **Step your free leg wide and back diagonally opposite the sweeping direction, establishing a wide triangular base that resists the off-balancing forces** - When: When you recognize the opponent creating a diagonal sweeping angle with their hip shift
+- **Step your free leg wide and back on the side you are being swept toward, establishing a wide triangular base that resists the off-balancing forces** - When: When you recognize the opponent creating a diagonal sweeping angle with their hip shift
 
 
 </section>

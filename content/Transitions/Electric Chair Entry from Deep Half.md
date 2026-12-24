@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair Entry from Deep Half | BJJ Technique | BJJ Graph"
-description: "Master the Electric Chair entry from Deep Half Guard in BJJ. Lockdown mechanics, hip extension timing, and sweep-submission chains for advanced grapplers."
+description: "The Electric Chair Entry from Deep Half adds a lockdown to your underhook. You pull their far ankle and stretch your legs to split their base apart."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Electric Chair entry from Deep Half Guard in BJJ. Lockd
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair Entry from Deep Half",
-  "description": "Master the Electric Chair entry from Deep Half Guard in BJJ. Lockdown mechanics, hip extension timing, and sweep-submission chains for advanced grapplers.",
+  "description": "The Electric Chair Entry from Deep Half adds a lockdown to your underhook. You pull their far ankle and stretch your legs to split their base apart.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Electric Chair entry from Deep Half Guard in BJJ. Lockd
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Electric Chair Entry from Deep Half", "item": "https://bjjgraph.org/Transitions/Electric-Chair-Entry-from-Deep-Half" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Electric Chair entry from Deep Half Guard in BJJ. Lockd
   "@type": "DefinedTerm",
   "name": "Electric Chair Entry from Deep Half",
   "description": "The Electric Chair Entry from Deep Half is a bottom-game transition that layers the lockdown onto an existing deep-half underhook, trapping the opponent's near leg to split their base and create a simultaneous sweep-and-submission threat from the Electric Chair.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

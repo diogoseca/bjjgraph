@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock Finish Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Ankle Lock Finish in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Ankle Lock Finish, strip their grip before the forearm reaches your Achilles. Flex your foot, turn your hips toward them and bend your knee."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Ankle Lock Finish in BJJ. Recognition cues, 
       "name": "Ankle Lock defense: when do you commit to turtle over grip fighting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Commit to turtle when the attacker's grip is too deep to strip within 2-3 seconds, when their breaking pressure is beginning to generate pain or discomfort, or when their figure-four leg control loosens during their grip adjustment giving you an extraction window. The key indicator is when continuing to fight the grip in place has become higher risk than accepting brief back exposure in turtle."
+        "text": "Commit to turtle when the attacker's grip is too deep to strip at once but the breaking pressure has not started, or when their figure-four leg control loosens during their grip adjustment giving you an extraction window. The key indicator is when continuing to fight the grip in place has become higher risk than accepting brief back exposure in turtle. Once the pressure is on and you cannot relieve it, tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Ankle Lock Finish in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock Finish Defender",
-  "description": "How to defend against Ankle Lock Finish in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Ankle Lock Finish, strip their grip before the forearm reaches your Achilles. Flex your foot, turn your hips toward them and bend your knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Ankle Lock Finish in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

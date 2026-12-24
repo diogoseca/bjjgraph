@@ -161,19 +161,19 @@ description: "Execute the Americana shoulder lock from 3-4 Mount. Setup grips, f
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from 3-4 Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-3-4-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-3-4-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-3-4-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-3-4-Mount/Attacker"
     }
   ]
 }

@@ -27,8 +27,8 @@ description: "Hindulotine from Hindu Control joins the hands after the arm loops
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Hindulotine from Hindulotine", "item": "https://bjjgraph.org/Submissions/Hindulotine-from-Hindulotine" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Hindulotine from Hindulotine", "item": "https://bjjgraph.org/Submissions/Hindulotine/from-Hindulotine" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "Hindulotine from Hindu Control joins the hands after the arm loops
   "@type": "DefinedTerm",
   "name": "Hindulotine from Hindulotine",
   "description": "The Hindulotine is a leg-in guillotine from Hindu Control, using an arm loop over the raised rubber-guard foot and around the shoulder to close a neck enclosure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame Arm Crush | BJJ Submission Family | BJJ Graph"
-description: "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering execution, defense, and safety for this powerful compression lock from scarf hold position."
+description: "The Kesa Gatame Arm Crush needs no grip on the jacket. From scarf hold, their near arm lies across your body and your hip and ribs press into the elbow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering e
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Kesa Gatame Arm Crush",
-  "description": "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering execution, defense, and safety for this powerful compression lock from scarf hold position.",
+  "description": "The Kesa Gatame Arm Crush needs no grip on the jacket. From scarf hold, their near arm lies across your body and your hip and ribs press into the elbow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Kesa Gatame Arm Crush", "item": "https://bjjgraph.org/Submissions/Kesa-Gatame-Arm-Crush" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering e
   "@type": "DefinedTerm",
   "name": "Kesa Gatame Arm Crush",
   "description": "The Kesa Gatame Arm Crush is a grip-independent compression submission from scarf hold that pins the opponent's near arm across the attacker's torso and drives the hip and ribcage into the elbow as a fulcrum to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

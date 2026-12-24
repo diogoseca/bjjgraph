@@ -129,19 +129,19 @@ description: "Cross Collar Choke from Invisible Collar (defender): Fight collar 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Invisible Collar",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Invisible-Collar"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Invisible-Collar"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Invisible-Collar/Defender"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Invisible-Collar/Defender"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to Collar Sleeve Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the grip sequencing, timing, and foot placement needed to establish collar sleeve guard from open guard bottom. Complete attacking guide for building this guard structure."
+description: "Open Guard to Collar Sleeve Guard starts with your feet on their hips or thighs. Grip the cross collar, pull them off line and catch the sleeve they post."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the grip sequencing, timing, and foot placement needed to e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to Collar Sleeve Guard Attacker",
-  "description": "Master the grip sequencing, timing, and foot placement needed to establish collar sleeve guard from open guard bottom. Complete attacking guide for building this guard structure.",
+  "description": "Open Guard to Collar Sleeve Guard starts with your feet on their hips or thighs. Grip the cross collar, pull them off line and catch the sleeve they post.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the grip sequencing, timing, and foot placement needed to e
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

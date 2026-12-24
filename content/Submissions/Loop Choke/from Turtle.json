@@ -1,6 +1,6 @@
 {
   "name": "Loop Choke from Turtle",
-  "description": "Master the loop choke from turtle in BJJ. Learn cross-collar grip mechanics, rolling finishes, and defensive counters for this high-percentage gi submission.",
+  "description": "The Loop Choke from Turtle feeds a deep cross collar grip into their far lapel. Control their head, then roll forward to tighten the loop around the neck.",
   "summary": "The loop choke from turtle is a high-percentage gi blood choke where the attacker feeds a deep cross-collar grip into a turtled opponent's far lapel and rolls forward, cinching a self-tightening collar loop around both carotid arteries.",
   "tags": [
     "bjj",
@@ -152,7 +152,7 @@
   ],
   "attacker": {
     "name": "Loop Choke from Turtle Attacker",
-    "description": "How to execute the Loop Choke from Turtle in BJJ. Attacking perspective with cross-collar grip setup, rolling finish mechanics, and turtle-specific strategies.",
+    "description": "The Loop Choke from Turtle sets the grip before any roll. Hold their head with your free hand, move to the grip side and roll forward with the collar taut.",
     "overview": "The loop choke from turtle leverages the attacker's positional advantage over a turtled opponent to establish a devastating collar choke using a rolling finish. From turtle top, the attacker positions in front of or to the side of the turtled opponent, threading a deep cross-collar grip into the far lapel while controlling the head. The choke's power comes from the rolling motion that converts the attacker's body rotation into collar tension around both carotid arteries simultaneously. Unlike static collar chokes, the rolling loop choke creates a self-tightening mechanism where the opponent's resistance to the roll actually increases the choking pressure. The technique demands precise grip timing before committing to the roll, excellent head control to prevent the defender from pulling away, and a fluid rolling motion that maintains collar tension throughout the rotation. This submission is particularly effective because the turtle position already compromises the defender's ability to frame, making the collar grip entry easier than from most other positions. The attacker must read the defender's base structure and weight distribution to choose between a forward roll over the opponent or a sprawl-based finish from the side.",
     "key_principles": [
       "Establish the deep cross-collar grip before committing to any rolling motion - grip depth determines choke effectiveness",
@@ -515,7 +515,7 @@
   },
   "defender": {
     "name": "Loop Choke from Turtle Defender",
-    "description": "How to defend the Loop Choke from Turtle in BJJ. Recognition cues, collar defense, grip stripping, and escape strategies for the turtled practitioner.",
+    "description": "Defending the Loop Choke from Turtle starts with your chin on your chest and your near hand on the collar. As they commit to the roll, sit out the other way.",
     "overview": "Defending the loop choke from turtle requires immediate recognition and proactive collar defense, because once the deep grip is established and the rolling motion begins, escape becomes nearly impossible. The turtled defender faces a fundamental dilemma: their hands are needed to maintain the four-point base that prevents flattening and back takes, but those same hands must also defend the collar from grip insertion. Every moment spent fighting collar grips weakens the turtle base, potentially exposing the defender to alternative attacks. The key to survival is early intervention during the grip-setting phase rather than attempting to escape once the roll has begun. Defenders must prioritize collar protection by tucking the chin deeply and using the near-side hand to block collar openings, while maintaining enough base integrity to prevent being flattened or taken to the back. When prevention fails and the attacker begins the rolling motion, the defender's options narrow to rolling with the motion to prevent the loop from cinching, sitting out to create a scramble, or turning into the attacker to collapse the angle needed for the choke. Understanding which escape to choose depends on reading the attacker's commitment and angle of attack in the critical split-second before the roll completes.",
     "key_principles": [
       "Prevent the deep collar grip from being established - once four fingers are past the trachea, the choke is halfway complete regardless of what else happens",

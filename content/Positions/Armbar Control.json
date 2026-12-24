@@ -1,17 +1,17 @@
 {
   "name": "Armbar Control",
   "slug": "armbar-control",
-  "description": "Master armbar control in BJJ from both offensive and defensive perspectives. Complete strategic guide covering submission mechanics, defense strategies, and position-specific tactics.",
+  "description": "Armbar Control pins one extended arm with the legs, hips and grips, threatening the elbow. The top player attacks it, the bottom player survives and escapes.",
   "variant_uniqueness": "Limb isolation through multi-point control",
   "summary": "Armbar Control is a submission control position where one player isolates and pins an opponent's extended arm with their legs, hips, and grips to threaten elbow hyperextension, attacked from the top role and survived or escaped from the bottom role.",
-  "overview": "Armbar Control represents one of Brazilian Jiu-Jitsu's most fundamental submission control positions, accessible from both offensive (top) and defensive (bottom) perspectives. The position centers on isolating and controlling a single arm through a combination of leg control, hip positioning, and grip management. From the top position, the practitioner uses their entire body to attack a single joint, creating overwhelming mechanical advantage. From the bottom position, the defender must employ systematic defensive principles to prevent hyperextension and create escape opportunities.\n\nThe armbar's effectiveness stems from its ability to control multiple points simultaneously while concentrating force on the vulnerable elbow joint. The top player controls the opponent's head and torso with their legs while both hands isolate the arm, creating a multi-point control system that severely limits defensive options. The bottom player, conversely, must understand the same mechanics in reverse - identifying and systematically removing the conditions necessary for the finish.\n\nThis position appears across all levels of competition and training, making proficiency from both perspectives essential for complete grappling development. The top perspective requires understanding leverage mechanics, hip positioning, and submission chains. The bottom perspective demands calm decision-making under pressure, technical precision in defensive movements, and recognition of escape timing windows.\n\nFrom the top, the practitioner's body functions as a unified machine where the legs act as clamps controlling the opponent's torso and head, the hips serve as a fulcrum positioned against the shoulder, and the hands direct the finishing vector by pulling the wrist toward the chest. Every component must work in concert: if the legs lose control, the opponent sits up; if the hips drift from the shoulder, leverage disappears; if the hands lose the wrist, the arm retracts. This interconnected control system is what makes the armbar both powerful when executed correctly and vulnerable to systematic defense when any single element is compromised.\n\nFrom the bottom, survival depends on understanding the same five-point control system and methodically removing each element. The defender who bends the arm, rotates the thumb upward, controls the leg across the face, stacks the hips, and creates angles has addressed every finishing requirement simultaneously. This is not a position where a single defensive action suffices - the defender must layer multiple defensive principles to create genuine escape opportunities. The urgency of escape is real: armbar control is inherently time-limited for the bottom player because the top player can make incremental adjustments that progressively close escape windows.",
+  "overview": "Armbar Control represents one of Brazilian Jiu-Jitsu's most fundamental submission control positions, accessible from both offensive (top) and defensive (bottom) perspectives. The position centers on isolating and controlling a single arm through a combination of leg control, hip positioning, and grip management. From the top position, the practitioner uses their entire body to attack a single joint, creating overwhelming mechanical advantage. From the bottom position, the defender must employ systematic defensive principles to prevent hyperextension and create escape opportunities.\n\nThe armbar's effectiveness stems from its ability to control multiple points simultaneously while concentrating force on the vulnerable elbow joint. The top player controls the opponent's head and torso with their legs while both hands isolate the arm, creating a multi-point control system that severely limits defensive options. The bottom player, conversely, must understand the same mechanics in reverse - identifying and systematically removing the conditions necessary for the finish.\n\nThis position appears across all levels of competition and training, making proficiency from both perspectives essential for complete grappling development. The top perspective requires understanding leverage mechanics, hip positioning, and submission chains. The bottom perspective demands calm decision-making under pressure, technical precision in defensive movements, and recognition of escape timing windows.\n\nFrom the top, the practitioner's body functions as a unified machine where the legs act as clamps controlling the opponent's torso and head, the hips serve as a fulcrum positioned against the shoulder, and the hands direct the finishing vector by pulling the wrist toward the chest. Every component must work in concert: if the legs lose control, the opponent sits up; if the hips drift from the shoulder, leverage disappears; if the hands lose the wrist, the arm retracts. This interconnected control system is what makes the armbar both powerful when executed correctly and vulnerable to systematic defense when any single element is compromised.\n\nFrom the bottom, survival depends on understanding the same five-point control system and methodically removing each element. The defender who bends the arm, clasps the hands, controls the leg across the face, stacks the hips, and creates angles has addressed every finishing requirement simultaneously. This is not a position where a single defensive action suffices - the defender must layer multiple defensive principles to create genuine escape opportunities. The urgency of escape is real: armbar control is inherently time-limited for the bottom player because the top player can make incremental adjustments that progressively close escape windows.",
   "key_principles": [
     "Armbar control is fundamentally about limb isolation through multi-point body control",
     "Hip positioning relative to shoulder determines leverage efficiency for both attack and defense",
     "Top player must establish control before committing to finish - rushing creates escape opportunities",
     "Bottom player must prevent full arm extension as primary survival mechanism",
     "Submission chains from armbar (triangle, omoplata, kimura) create defensive dilemmas",
-    "Thumb-up arm orientation strengthens defensive structure and ensures safe offensive application",
+    "A thumb that points up puts the elbow in its weakest line: the attacker seeks it, the defender keeps the elbow bent instead",
     "Position sustainability depends on leg control preventing opponent's postural recovery"
   ],
   "related_positions": [
@@ -54,7 +54,7 @@
   ],
   "top": {
     "name": "Armbar Control Top",
-    "description": "Master armbar control from top position in BJJ. Learn arm isolation, finishing mechanics, and defensive counters for high-percentage submission setups.",
+    "description": "Armbar Control Top means you hold their arm isolated with your legs, hips and grips. Stay close to the shoulder with your knees pinched and finish the arm.",
     "tags": [
       "bjj",
       "position",
@@ -479,7 +479,7 @@
   },
   "bottom": {
     "name": "Armbar Control Bottom",
-    "description": "Master defensive armbar control from bottom position in BJJ. Learn escape mechanics, defense strategies, and survival tactics from submission control.",
+    "description": "Armbar Control Bottom means your arm is under attack. Keep it bent, pull your own wrist to your chest with the free hand, stay calm and stack their hips.",
     "tags": [
       "bjj",
       "position",
@@ -513,7 +513,7 @@
     ],
     "key_principles": [
       "Keep attacked arm bent at all costs - prevent full extension of the elbow joint through constant flexion pressure",
-      "Thumb position toward ceiling - rotate arm so thumb points upward to strengthen elbow joint structure against hyperextension",
+      "Hands connected - clasp your hands or grip your own wrist to hold the bend; a thumb turned to the ceiling does not protect the elbow",
       "Create connection between arm and body - use free hand to grip attacked arm's wrist and pull toward torso",
       "Stack opponent's hips - drive hips forward and upward to create pressure on opponent's lower back and compromise their finishing angle",
       "Control opponent's leg with free hand - grip the leg across your face to prevent them from dropping back for the finish",
@@ -589,14 +589,14 @@
         "correction": "Keep elbow bent at 90 degrees or more, pull wrist toward shoulder with free hand to maintain flexion"
       },
       {
-        "error": "Turning thumb downward toward the mat",
-        "consequence": "Weakens elbow joint structure making it more vulnerable to hyperextension and increasing injury risk",
-        "correction": "Rotate forearm so thumb points toward ceiling, creating stronger anatomical position for the elbow joint"
+        "error": "Trusting a thumb turned to the ceiling to protect the elbow",
+        "consequence": "With the thumb up the elbow lies in the line of the attacker's hips, where it is most vulnerable to hyperextension",
+        "correction": "Keep the elbow bent and the hands connected; turn the thumb toward your own head only when you turn your whole body in the hitchhiker escape"
       },
       {
         "error": "Panicking and using explosive muscular effort without technique",
         "consequence": "Depletes energy rapidly, increases injury risk, and often results in tighter opponent control",
-        "correction": "Stay calm, focus on systematic defensive steps: bend arm, thumb up, connect to body, then escape"
+        "correction": "Stay calm, focus on systematic defensive steps: bend arm, connect to body, then escape"
       },
       {
         "error": "Ignoring opponent's leg across the face",
@@ -617,12 +617,12 @@
     "training_drills": [
       {
         "name": "Progressive Armbar Escape Drill",
-        "description": "Partner applies armbar with increasing pressure levels (25%, 50%, 75%, 90%) while defender practices escape sequence. Start with arm bent, thumb up, connect hands, then execute chosen escape. Reset and repeat 5 times per pressure level. Focus on maintaining calm breathing and systematic technique application.",
+        "description": "Partner applies armbar with increasing pressure levels (25%, 50%, 75%, 90%) while defender practices escape sequence. Start with arm bent, connect hands, then execute chosen escape. Reset and repeat 5 times per pressure level. Focus on maintaining calm breathing and systematic technique application.",
         "duration": "3 rounds of 5 minutes"
       },
       {
         "name": "Armbar Defense Reaction Drill",
-        "description": "Start in various positions (mount bottom, closed guard bottom, side control bottom). Partner suddenly attacks armbar. Defender must immediately apply defensive principles: bend arm, thumb to ceiling, connect hands, control leg. Partner provides feedback on reaction speed and technical accuracy. Perform 10-15 repetitions per starting position.",
+        "description": "Start in various positions (mount bottom, closed guard bottom, side control bottom). Partner suddenly attacks armbar. Defender must immediately apply defensive principles: bend arm, connect hands, control leg. Partner provides feedback on reaction speed and technical accuracy. Perform 10-15 repetitions per starting position.",
         "duration": "4 rounds of 4 minutes"
       },
       {
@@ -743,8 +743,8 @@
     "flashcards": [
       {
         "question": "Armbar Control, bottom: what is your first defensive move?",
-        "answer": "Immediately bend your trapped elbow and rotate your forearm so your thumb points toward the ceiling. This creates the strongest anatomical position for your elbow joint and prevents the opponent from achieving the extension angle needed to finish. Simultaneously, use your free hand to grip your trapped wrist and pull it toward your chest to reinforce the bent position.",
-        "answer_line": "Bend elbow, thumb up, grip wrist",
+        "answer": "Immediately bend your trapped elbow. A bent arm prevents the opponent from achieving the extension angle needed to finish. Simultaneously, use your free hand to grip your trapped wrist and pull it toward your chest to reinforce the bent position.",
+        "answer_line": "Bend elbow, grip your own wrist",
         "distractors": {
           "plausible": [
             "Pull trapped arm straight back",
@@ -831,12 +831,12 @@
       },
       {
         "question": "Armbar defense: what tells you it's time to tap?",
-        "answer": "Tap when your arm reaches full extension against your resistance and you feel pressure on the elbow joint itself. If your arm is straightening despite your defensive efforts and their hips are tight to your shoulder, the mechanical advantage has shifted irreversibly. Tap before you feel a pop or sharp pain - the goal is to train another day. There is no shame in tapping to a well-executed submission.",
-        "answer_line": "Tap at elbow pressure, arm straight",
+        "answer": "Tap when your arm is pulled straight and you cannot bend it again at once; do not wait for pressure on the elbow joint itself. If your arm is straightening despite your defensive efforts and their hips are tight to your shoulder, the mechanical advantage has shifted irreversibly. Tap before you feel a pop or sharp pain - the goal is to train another day. There is no shame in tapping to a well-executed submission.",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
-            "Tap as soon as the arm is grabbed",
-            "Tap when their legs cross your chest"
+            "Tap only once the elbow hurts",
+            "Tap after one more bridge attempt"
           ],
           "trap": [
             "Keep fighting, try to power out"

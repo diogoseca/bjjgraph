@@ -1,6 +1,6 @@
 {
   "name": "Recovery from Failed Sweep",
-  "description": "Master the recovery from a failed sweep in BJJ. Convert unsuccessful sweep attempts into standing position recovery using momentum and timing.",
+  "description": "Recovery from Failed Sweep turns a stuffed attempt into a scramble. Keep one grip, move your hips sideways to the sweep, post a hand and come up to your knees.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Recovery from Failed Sweep Attacker",
-    "description": "Learn to convert failed sweep attempts into productive scrambles from open guard bottom in BJJ. Master the timing, grip retention, and hip mechanics needed to fight for top position after a sweep is defended.",
+    "description": "Recovery from Failed Sweep is for Open Guard attacks that get stuffed. Keep hold of them, post near your hip, grab an underhook and drive to your knees.",
     "overview": "As the attacker in the scramble from failed sweep, you are the guard player who initiated a sweep attempt from open guard bottom that was defended or partially stuffed by your opponent. Rather than accepting the failed sweep and resettling into guard, your objective is to immediately redirect your momentum and body position to create a competitive scramble where you can fight for top position. This requires a rapid mental and physical shift from supine guard-playing mechanics to explosive wrestling-based scrambling, using whatever grips, momentum, and positional advantages remain from the original sweep attempt. The attacker holds the initiative because the opponent is still reacting to the sweep defense, creating a brief window where their base and awareness are compromised.",
     "key_principles": [
       "Never accept a failed sweep as terminal - every stuffed sweep is an opportunity to scramble if you respond within the first 1-2 seconds",
@@ -383,7 +383,7 @@
   },
   "defender": {
     "name": "Recovery from Failed Sweep Defender",
-    "description": "Learn to defend against scramble attempts after stuffing sweeps in BJJ. Maintain top position through sprawl pressure, crossface control, and capitalize on exposed scramble entries to advance past guard.",
+    "description": "You have stuffed their sweep, and now Recovery from Failed Sweep is coming. Crossface at once with heavy hips, sprawl, or backstep into a knee slice.",
     "overview": "As the defender against the scramble from failed sweep, you are the top player who has successfully defended an initial sweep attempt and must now prevent the opponent from converting that failed sweep into a productive scramble. Your primary objective is to maintain your established top position advantage and prevent the bottom player from building up to their knees or establishing a competitive scramble. The defender holds a structural advantage because the attacker must transition from a supine position to a competitive base, providing multiple windows to apply pressure, re-establish control, or advance past the guard entirely. The critical defensive moment occurs in the first 1-2 seconds after the sweep fails, when the bottom player begins redirecting their momentum. Your response speed and decisiveness in this window determine whether you maintain top position, advance to a better one, or concede a scramble.",
     "key_principles": [
       "Heavy hips and immediate forward pressure prevent the opponent from building up after a failed sweep attempt",

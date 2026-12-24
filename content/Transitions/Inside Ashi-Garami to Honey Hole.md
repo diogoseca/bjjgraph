@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami to Honey Hole | BJJ Technique | BJJ Graph"
-description: "Master the Inside Ashi-Garami to Honey Hole transition in BJJ. Threading inside leg to saddle position for dominant heel hook control and finishing."
+description: "From Inside Ashi-Garami to Honey Hole, lift your hips, unhook your outside leg, feed it between their legs and close a triangle on the far side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inside Ashi-Garami to Honey Hole transition in BJJ. Thr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami to Honey Hole",
-  "description": "Master the Inside Ashi-Garami to Honey Hole transition in BJJ. Threading inside leg to saddle position for dominant heel hook control and finishing.",
+  "description": "From Inside Ashi-Garami to Honey Hole, lift your hips, unhook your outside leg, feed it between their legs and close a triangle on the far side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Inside Ashi-Garami to Honey Hole transition in BJJ. Thr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Ashi-Garami to Honey Hole", "item": "https://bjjgraph.org/Transitions/Inside-Ashi-Garami-to-Honey-Hole" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Inside Ashi-Garami to Honey Hole transition in BJJ. Thr
   "@type": "DefinedTerm",
   "name": "Inside Ashi-Garami to Honey Hole",
   "description": "The Inside Ashi-Garami to Honey Hole transition threads the outside leg through the opponent's legs to form an inside-leg triangle, converting a foundational ashi-garami into the dominant saddle for high-percentage heel hook control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

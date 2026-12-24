@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Heel Hook Counter | BJJ Technique | BJJ Graph"
-description: "Master the Reverse Heel Hook Counter from Ushiro Ashi-Garami. Counter-attack technique turning defensive leg entanglement into inside ashi-garami offense."
+description: "The Reverse Heel Hook Counter waits for their legs to loosen as they regrip. Turn to their attacking leg, thread yours between their legs and take the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse Heel Hook Counter from Ushiro Ashi-Garami. Coun
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Heel Hook Counter",
-  "description": "Master the Reverse Heel Hook Counter from Ushiro Ashi-Garami. Counter-attack technique turning defensive leg entanglement into inside ashi-garami offense.",
+  "description": "The Reverse Heel Hook Counter waits for their legs to loosen as they regrip. Turn to their attacking leg, thread yours between their legs and take the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Reverse Heel Hook Counter from Ushiro Ashi-Garami. Coun
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse Heel Hook Counter", "item": "https://bjjgraph.org/Transitions/Reverse-Heel-Hook-Counter" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Reverse Heel Hook Counter from Ushiro Ashi-Garami. Coun
   "@type": "DefinedTerm",
   "name": "Reverse Heel Hook Counter",
   "description": "The Reverse Heel Hook Counter is a leg-lock counter-attack from Ushiro Ashi-Garami bottom that exploits an opponent's heel-hook commitment to enter inside ashi-garami on their attacking leg, converting defense into a submission race.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

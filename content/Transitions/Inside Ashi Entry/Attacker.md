@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Inside Ashi Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "For Inside Ashi Entry, you take their near leg with both hands from Open Guard and pull it in as you thread your leg, then pull their heel to your chest."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Inside Ashi Entry in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi Entry Attacker",
-  "description": "How to execute Inside Ashi Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "For Inside Ashi Entry, you take their near leg with both hands from Open Guard and pull it in as you thread your leg, then pull their heel to your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Inside Ashi Entry in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

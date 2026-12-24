@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Shin-to-Shin Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against Shin-to-Shin Guard passing attempts. Recognition cues, guard retention strategies, and transition timing to counter passes and maintain guard integrity."
+description: "Against Pass Shin-to-Shin Guard, keep your shin pushing and change its angle. As they clear it, shoot under for Single Leg X or catch Half Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete defensive guide against Shin-to-Shin Guard passing attemp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Shin-to-Shin Guard Defender",
-  "description": "Complete defensive guide against Shin-to-Shin Guard passing attempts. Recognition cues, guard retention strategies, and transition timing to counter passes and maintain guard integrity.",
+  "description": "Against Pass Shin-to-Shin Guard, keep your shin pushing and change its angle. As they clear it, shoot under for Single Leg X or catch Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete defensive guide against Shin-to-Shin Guard passing attemp
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

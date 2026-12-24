@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep from Pocket Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for the Underhook Sweep from Pocket Half Guard. Covers setup, come-up mechanics, underhook leverage, timing, and chain attacks when the sweep is defended."
+description: "The Underhook Sweep from Pocket Half needs a deep grip across their back. Shrimp slightly, rise to elbow and hand, then thrust your hips and drive over."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete attacking guide for the Underhook Sweep from Pocket Half 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep from Pocket Half Attacker",
-  "description": "Complete attacking guide for the Underhook Sweep from Pocket Half Guard. Covers setup, come-up mechanics, underhook leverage, timing, and chain attacks when the sweep is defended.",
+  "description": "The Underhook Sweep from Pocket Half needs a deep grip across their back. Shrimp slightly, rise to elbow and hand, then thrust your hips and drive over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete attacking guide for the Underhook Sweep from Pocket Half 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

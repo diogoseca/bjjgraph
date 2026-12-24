@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Distance Creation | BJJ Technique | BJJ Graph"
-description: "Learn Frame and Distance Creation defense from ankle lock control. Step-by-step escape mechanics to Open Guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Frame and Distance Creation answers Straight Ankle Lock Control. Frame with bone, not muscle, push the distance open, then turn the leg out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Frame and Distance Creation defense from ankle lock control.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Distance Creation",
-  "description": "Learn Frame and Distance Creation defense from ankle lock control. Step-by-step escape mechanics to Open Guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Frame and Distance Creation answers Straight Ankle Lock Control. Frame with bone, not muscle, push the distance open, then turn the leg out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Frame and Distance Creation defense from ankle lock control.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Distance Creation", "item": "https://bjjgraph.org/Transitions/Frame-and-Distance-Creation" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Frame and Distance Creation defense from ankle lock control.
   "@type": "DefinedTerm",
   "name": "Frame and Distance Creation",
   "description": "Frame and Distance Creation is a defensive escape from straight ankle lock control where the trapped player plants structural frames on the attacker's upper body to break proximity, loosen the grips, and extract the foot back to open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

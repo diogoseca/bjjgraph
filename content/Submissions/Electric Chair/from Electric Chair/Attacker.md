@@ -161,19 +161,19 @@ description: "Execute the Electric Chair from lockdown half guard. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Electric Chair from Electric Chair",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Electric-Chair"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Electric-Chair"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Electric-Chair/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Electric-Chair/Attacker"
     }
   ]
 }

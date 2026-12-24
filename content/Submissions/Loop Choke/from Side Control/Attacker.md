@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Loop Choke from Side Control in BJJ. Attacking perspective with crossface-to-collar setup, sprawl finishing mechanics, and submission chains."
+description: "The Loop Choke from Side Control builds on heavy chest pressure. Feed your crossface hand into the far collar, take the near lapel and sprawl your hips out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Loop Choke from Side Control in BJJ. Attacking 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Side Control Attacker",
-  "description": "How to execute the Loop Choke from Side Control in BJJ. Attacking perspective with crossface-to-collar setup, sprawl finishing mechanics, and submission chains.",
+  "description": "The Loop Choke from Side Control builds on heavy chest pressure. Feed your crossface hand into the far collar, take the near lapel and sprawl your hips out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute the Loop Choke from Side Control in BJJ. Attacking 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Side-Control/Attacker"
     }
   ]
 }

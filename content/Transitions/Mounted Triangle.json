@@ -1,7 +1,7 @@
 {
   "name": "Mounted Triangle",
   "summary": "The Mounted Triangle is a mount-attack transition in which you isolate the opponent's head and one arm from Modified Mount, then swing a leg over to lock a figure-four triangle, fusing top control with an immediate strangle and armbar threat.",
-  "description": "Master Mounted Triangle from Modified Mount. Step-by-step entry from mount to triangle control with arm isolation, angle cutting, and finishing mechanics.",
+  "description": "The Mounted Triangle starts in Modified Mount. You isolate one arm, angle your hips toward it, swing your posted leg over their head and lock a figure four.",
   "tags": [
     "bjj",
     "transition",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Mounted Triangle Attacker",
-    "description": "How to execute Mounted Triangle in BJJ. Attacking perspective with setup from Modified Mount, execution steps, and counter management.",
+    "description": "The Mounted Triangle swings your posted leg over their head from Modified Mount. Isolate an arm first, close a figure four and hug that arm to your chest.",
     "overview": "The Mounted Triangle represents one of the most dominant submission setups in Brazilian Jiu-Jitsu, combining the positional dominance of mount with the strangling power of the triangle choke. This transition begins from Modified Mount where the asymmetric positioning naturally facilitates leg insertion around the opponent's head and arm. Unlike the triangle from closed guard, the Mounted Triangle benefits from gravitational pressure and superior control, making defensive responses significantly more difficult for the bottom practitioner. The technique emerges organically when opponents use frames against mount attacks—their arms naturally create the space and isolation needed for triangle entry. Strategic application involves recognizing when the opponent's defensive frames create a head-and-arm configuration that can be captured. The mounted position allows you to use your weight to maintain the triangle while adjusting the angle, something impossible from bottom triangle positions. Modern competitive grappling has seen increased use of this technique as practitioners have developed entries that flow seamlessly from armbar and americana attempts. When the opponent defends upper body submissions by bringing their elbows tight, they often expose the neck for triangle entry. The Mounted Triangle also serves as an excellent positional anchor—even if the submission fails, you typically maintain a controlling position rather than risking reversal.",
     "key_principles": [
       "Isolate head and one arm before attempting leg entry to ensure proper triangle configuration",
@@ -100,7 +100,7 @@
       "Maintain heavy chest-to-chest pressure throughout transition to prevent opponent escaping during leg swing",
       "Control the trapped arm at the wrist or elbow to prevent hitchhiker escape and posturing",
       "Cut the angle by walking your hips perpendicular to opponent's body for maximum choking pressure",
-      "Lock the triangle high on the neck with the blade of your calf across the carotid arteries",
+      "Lock the triangle high on the neck with your calf across the back of it and your thigh tight against the side",
       "Use your free leg to post for base adjustments and to prevent rolling escapes"
     ],
     "setup_requirements": [
@@ -125,7 +125,7 @@
       {
         "step_number": 3,
         "action": "Insert the choking leg",
-        "description": "Swing your posted leg over opponent's head, keeping the knee bent and driving the back of your knee across the side of their neck. The blade of your calf should land directly on their carotid artery on the far side of their neck."
+        "description": "Swing your posted leg over opponent's head, keeping the knee bent and driving the back of your knee across the side of their neck. Your calf should come to rest behind their neck, with your thigh tight against the side of it."
       },
       {
         "step_number": 4,
@@ -270,7 +270,7 @@
       },
       {
         "question": "Mounted Triangle, locked: what angle do you make to their body?",
-        "answer": "Your body should form approximately a 90-degree angle perpendicular to their body for maximum choking efficiency. This angle positions the blade of your calf directly across the carotid arteries while their trapped shoulder compresses the opposite side. Remaining square reduces leverage by spreading pressure across the throat rather than focusing on the arteries.",
+        "answer": "Your body should form approximately a 90-degree angle perpendicular to their body for maximum choking efficiency. This angle presses your thigh against one side of their neck while their trapped shoulder compresses the opposite side. Remaining square reduces leverage by spreading pressure across the throat rather than focusing on the arteries.",
         "answer_line": "Cut a 90-degree perpendicular angle",
         "distractors": {
           "plausible": [
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Mounted Triangle Defender",
-    "description": "How to defend against Mounted Triangle in BJJ. Recognition cues, defensive options, and escape strategies from bottom position.",
+    "description": "Defending the Mounted Triangle starts before your arm is isolated: elbows tight and hands close. If the leg lifts, bridge toward the side it comes from.",
     "overview": "Defending the Mounted Triangle requires calm technical execution under extreme pressure, as you face both the positional disadvantage of being mounted and the immediate submission threat of the triangle choke. The defender's primary challenge is managing two simultaneous dangers: the triangle strangle targeting the carotid arteries and the armbar threat on the trapped limb. Unlike defending a triangle from guard where you can posture and stack, the mounted variation pins you under the attacker's weight with gravity working against you. Successful defense begins before the triangle locks—recognizing the setup during the arm isolation phase gives you the highest-percentage window for prevention. Once the triangle is locked, defense shifts to systematic dismantling through posture management, arm protection, and timed bridging that exploits the inherent instability the attacker creates by committing legs to the triangle configuration rather than maintaining standard mount base. The key mental framework is understanding that the attacker sacrificed mount stability for submission access, and your defensive strategy must exploit that trade-off through patient, technically precise responses rather than panicked explosive movements.",
     "key_principles": [
       "Prevent arm isolation before it happens by keeping elbows tight to your body and hands connected near your neck or collar",
@@ -464,7 +464,7 @@
       },
       {
         "error": "Failing to tuck chin immediately when recognizing the triangle setup",
-        "consequence": "Allows the attacker's calf to slide directly across both carotid arteries with optimal angle, dramatically accelerating the choke and reducing your available defense time",
+        "consequence": "Allows the attacker's leg to settle deep behind your neck with optimal angle, dramatically accelerating the choke and reducing your available defense time",
         "correction": "The instant you feel a leg crossing your neck, drive your chin down aggressively toward your chest and turn your head toward the trapped arm side. This reduces the choking angle and buys critical seconds."
       },
       {

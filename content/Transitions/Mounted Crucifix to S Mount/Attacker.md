@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix to S Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Mounted Crucifix to S Mount in BJJ. Attacking perspective with setup, execution steps, and counters for arm isolation advancement."
+description: "Go from Mounted Crucifix to S Mount by turning your hips and moving a leg across their neck and chest, while their trapped arm stays isolated throughout."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Mounted Crucifix to S Mount in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix to S Mount Attacker",
-  "description": "How to execute Mounted Crucifix to S Mount in BJJ. Attacking perspective with setup, execution steps, and counters for arm isolation advancement.",
+  "description": "Go from Mounted Crucifix to S Mount by turning your hips and moving a leg across their neck and chest, while their trapped arm stays isolated throughout.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Mounted Crucifix to S Mount in BJJ. Attacking persp
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,6 +1,6 @@
 {
   "name": "Pull Guard from Ground",
-  "description": "Master pulling guard from ground position in BJJ. Complete guide covering grip strategy, hip mechanics, and timing for seated and grounded guard pull entries.",
+  "description": "Pull Guard from Ground is for when you are already sitting or kneeling. Take collar and sleeve, pull them forward, bridge and lock your legs behind their back.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Pull Guard from Ground Attacker",
-    "description": "Master executing guard pulls from ground position in BJJ. Step-by-step guide covering grip setup, hip mechanics, timing windows, and immediate closed guard consolidation.",
+    "description": "Pull Guard from Ground turns a seated or kneeling start into Closed Guard. Grip the collar, add a second hold, pull as they step and bridge your hips up.",
     "overview": "As the attacker executing Pull Guard from Ground, your objective is to transition from a seated or partially grounded position into a fully locked closed guard around your opponent's waist. This requires establishing dominant grips before committing your hips, timing the pull to coincide with your opponent's forward weight distribution, and generating sufficient hip elevation from a low base to wrap and lock your legs. The technique demands coordination between your upper body pull and lower body wrap, creating a unified motion that closes distance and establishes guard simultaneously. Success depends on grip quality, timing precision, and the ability to immediately consolidate closed guard with posture-breaking pressure once the legs are locked.",
     "key_principles": [
       "Establish dominant grips before committing hips to the pull motion, ensuring connection that prevents opponent from disengaging during the transition",
@@ -567,7 +567,7 @@
   },
   "defender": {
     "name": "Pull Guard from Ground Defender",
-    "description": "Learn to defend and counter ground guard pulls in BJJ. Recognition cues, sprawl timing, frame placement, and strategies for maintaining top position or forcing open guard.",
+    "description": "On top, you stop Pull Guard from Ground by breaking their grips and keeping your hips back. Sprawl, post a straight arm on the hips or circle sideways.",
     "overview": "As the defender against Pull Guard from Ground, you are the top player whose opponent is attempting to pull you into their closed guard from a seated or grounded position. Your primary objective is to prevent guard closure by maintaining distance, denying grips, and using sprawling or framing mechanics to keep your hips away from their wrapping legs. Successful defense keeps you in a standing or passing position rather than being trapped inside closed guard where your opponent has significant offensive advantages. Reading the early indicators of the pull attempt and reacting before full commitment is critical, as defending becomes exponentially harder once the opponent has established deep grips and begun the hip bridge motion. Your secondary objective when prevention fails is to ensure you end up in open guard top rather than closed guard, maintaining your passing options.",
     "key_principles": [
       "Deny grips proactively through active hand fighting, breaking collar and sleeve grips before they solidify into pulling connections",

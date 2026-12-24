@@ -61,7 +61,7 @@ description: "Defend and escape the kneebar from inside ashi-garami with early r
       "name": "Kneebar, fully locked: what is the safest way to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately using the clearest available signal. Physical hand tap on the attacker's body or the mat is the most reliable signal. Verbal tap by saying 'tap' clearly is the fastest signal when your hands are occupied. If hands and voice are compromised, tap with your free foot on the mat or attacker. The critical point is to tap before the attacker reaches full hip extension, as knee ligament damage can occur rapidly once the hyperextension threshold is crossed. Never delay tapping to attempt a last-second escape from a fully locked position."
+        "text": "Tap immediately using the clearest available signal. Physical hand tap on the attacker's body or the mat is the most reliable signal. Verbal tap by saying 'tap' clearly is the fastest signal when your hands are occupied. If hands and voice are compromised, tap with your free foot on the mat or attacker. The critical point is to tap before the hips extend at all, as knee ligament damage can occur rapidly once the hyperextension threshold is crossed. Never delay tapping to attempt a last-second escape from a fully locked position."
       }
     },
     {
@@ -69,7 +69,7 @@ description: "Defend and escape the kneebar from inside ashi-garami with early r
       "name": "Kneebar from Inside Ashi-Garami: which defense fits each stage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the early transition phase when the attacker is shifting grips and beginning to pivot, boot extraction is the highest-percentage defense with low risk. During the mid-transition when hips are moving but not fully engaged, knee retraction combined with active bending denies the extension. Once hips are partially over the knee, inward knee rotation can misalign the hyperextension angle but risks exposing the heel. Once the kneebar is fully locked with hips engaged, legs clamped, and extension beginning, the only safe response is to tap immediately."
+        "text": "During the early transition phase when the attacker is shifting grips and beginning to pivot, boot extraction is the highest-percentage defense with low risk. During the mid-transition when hips are moving but not fully engaged, knee retraction combined with active bending denies the extension. Once hips are partially over the knee, inward knee rotation can misalign the hyperextension angle but risks exposing the heel. Once the kneebar is fully locked with hips engaged, legs clamped and your foot secured, the only safe response is to tap immediately."
       }
     },
     {
@@ -115,19 +115,19 @@ description: "Defend and escape the kneebar from inside ashi-garami with early r
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Inside Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Ashi-Garami/Defender"
     }
   ]
 }
@@ -310,7 +310,7 @@ Rotate knee inward and hip escape simultaneously to create enough angle to extra
 ### 4. Ignoring the tap threshold and continuing to fight a fully locked kneebar
 
 - **Consequence**: Catastrophic knee injury including PCL tear, MCL damage, meniscus tears, and potential joint capsule damage requiring surgical intervention and 6-12 months of recovery
-- **Correction**: Recognize the point of no return: if the attacker's hips are engaged, legs clamped, foot secured, and hip extension has begun, tap immediately. No training round is worth a torn knee ligament. Develop clear personal thresholds for when to tap versus when to continue escaping.
+- **Correction**: Recognize the point of no return: if the attacker's hips are engaged, your leg is clamped and your foot is secured, tap at once. Do not wait for the hips to extend. No training round is worth a torn knee ligament. Develop clear personal thresholds for when to tap versus when to continue escaping.
 
 
 

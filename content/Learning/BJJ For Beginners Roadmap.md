@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "beginner", "fundamentals", "practice"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Your first useful steps in BJJ", "item": "https://bjjgraph.org/Learning/BJJ-For-Beginners-Roadmap"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "beginner", "fundamentals", "practice"]
   "@type": "DefinedTerm",
   "name": "Your first useful steps in BJJ",
   "description": "Begin by recognizing your position, learning a useful action from it, and practicing that action with a partner who can help you understand the result.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

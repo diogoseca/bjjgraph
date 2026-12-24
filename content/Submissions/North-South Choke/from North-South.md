@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from North-South | BJJ Submission | BJJ Graph"
-description: "Master the North-South Choke from North-South in BJJ. Expert guide to grip mechanics, shoulder pressure, and finishing details for this powerful blood choke."
+description: "The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the North-South Choke from North-South in BJJ. Expert guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from North-South",
-  "description": "Master the North-South Choke from North-South in BJJ. Expert guide to grip mechanics, shoulder pressure, and finishing details for this powerful blood choke.",
+  "description": "The North-South Choke from North-South feeds your near arm palm up under their neck. Drive the shoulder into one side, lock your hands and drop your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the North-South Choke from North-South in BJJ. Expert guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "North-South Choke from North-South", "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-North-South" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "North-South Choke from North-South", "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-North-South" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the North-South Choke from North-South in BJJ. Expert guide
   "@type": "DefinedTerm",
   "name": "North-South Choke from North-South",
   "description": "The North-South Choke from North-South is a bilateral blood choke applied from the top pin, threading one arm under the opponent's neck while driving the shoulder into the near carotid to compress both arteries and force a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

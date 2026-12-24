@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Guard Pull | BJJ Technique | BJJ Graph"
-description: "Master the standing guard pull in BJJ. Complete guide covering grip setup, pull timing, landing mechanics, and establishing open guard from standing engagement."
+description: "The Standing Guard Pull grips first, breaks their posture forward and sits you to a hip with your lead foot between their legs, ending in open guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the standing guard pull in BJJ. Complete guide covering gri
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Guard Pull",
-  "description": "Master the standing guard pull in BJJ. Complete guide covering grip setup, pull timing, landing mechanics, and establishing open guard from standing engagement.",
+  "description": "The Standing Guard Pull grips first, breaks their posture forward and sits you to a hip with your lead foot between their legs, ending in open guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the standing guard pull in BJJ. Complete guide covering gri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Guard Pull", "item": "https://bjjgraph.org/Transitions/Standing-Guard-Pull" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the standing guard pull in BJJ. Complete guide covering gri
   "@type": "DefinedTerm",
   "name": "Standing Guard Pull",
   "description": "The Standing Guard Pull is a foundational BJJ transition where a guard-oriented player establishes grips, breaks the opponent's posture, and deliberately sits to the mat to enter open guard rather than contesting a takedown.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

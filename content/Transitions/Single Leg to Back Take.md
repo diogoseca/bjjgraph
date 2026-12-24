@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg to Back Take | BJJ Technique | BJJ Graph"
-description: "Learn the Single Leg to Back Take in BJJ. Convert a defended single leg into dominant back control by exploiting your opponent's defensive turn."
+description: "The Single Leg to Back Take waits for them to turn away from your takedown. You release the leg, put in a hook at once and climb on for the seat belt."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Single Leg to Back Take in BJJ. Convert a defended singl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg to Back Take",
-  "description": "Learn the Single Leg to Back Take in BJJ. Convert a defended single leg into dominant back control by exploiting your opponent\u0027s defensive turn.",
+  "description": "The Single Leg to Back Take waits for them to turn away from your takedown. You release the leg, put in a hook at once and climb on for the seat belt.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Single Leg to Back Take in BJJ. Convert a defended singl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg to Back Take", "item": "https://bjjgraph.org/Transitions/Single-Leg-to-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the Single Leg to Back Take in BJJ. Convert a defended singl
   "@type": "DefinedTerm",
   "name": "Single Leg to Back Take",
   "description": "The Single Leg to Back Take is a chain-wrestling transition that converts a defended single leg into back control by exploiting the opponent's defensive turn-away, releasing the leg to climb onto their back the instant they rotate to escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

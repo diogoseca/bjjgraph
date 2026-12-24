@@ -4,7 +4,7 @@
 
 ---
 title: "Scissor Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Scissor Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Scissor Sweep turns you sideways under them. Pull them forward, drive one shin at their hips, chop with the other leg and rise with your grips into Mount."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Scissor Sweep in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scissor Sweep Attacker",
-  "description": "How to execute Scissor Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Scissor Sweep turns you sideways under them. Pull them forward, drive one shin at their hips, chop with the other leg and rise with your grips into Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Scissor Sweep in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

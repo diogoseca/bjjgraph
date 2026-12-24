@@ -4,7 +4,7 @@
 
 ---
 title: "Pocket Half Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Pocket Half Guard Bottom in BJJ. Deep underhook half guard variant with excellent sweeping and back-taking. Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "Pocket Half Guard Bottom is built on a deep underhook and hips tight to the opponent. Keep that depth for the Old School Sweep or the back."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Pocket Half Guard Bottom in BJJ. Deep underhook half guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pocket Half Guard Bottom",
-  "description": "Master Pocket Half Guard Bottom in BJJ. Deep underhook half guard variant with excellent sweeping and back-taking. Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "Pocket Half Guard Bottom is built on a deep underhook and hips tight to the opponent. Keep that depth for the Old School Sweep or the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Pocket Half Guard Bottom in BJJ. Deep underhook half guard 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Pocket Half Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Pocket-Half-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Pocket-Half-Guard/Bottom"
     }
   ]
 }

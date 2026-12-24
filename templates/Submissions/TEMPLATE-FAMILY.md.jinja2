@@ -33,8 +33,8 @@ description: "{{ description }}"
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": {{ name | tojson }}, "item": {{ ("https://bjjgraph.org/Submissions/" ~ (name | replace(" ", "-"))) | tojson }} }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": {{ name | tojson }}, "item": {{ content_path | page_url | tojson }} }
   ]
 }
 </script>
@@ -81,7 +81,7 @@ description: "{{ description }}"
   "@type": "DefinedTerm",
   "name": {{ name | jsonstr }},
   "description": {{ summary | jsonstr }},
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 {% endif %}

@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Opening Sequence | BJJ Technique | BJJ Graph"
-description: "Master guard opening in BJJ. Systematic approaches to opening closed guard using posture, grips, and leverage for high-percentage passing entries. Essential fundamental."
+description: "The Guard Opening Sequence sets your posture, strips their grips and takes your own, then builds distance until their ankles unlock and you can pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard opening in BJJ. Systematic approaches to opening clos
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Opening Sequence",
-  "description": "Master guard opening in BJJ. Systematic approaches to opening closed guard using posture, grips, and leverage for high-percentage passing entries. Essential fundamental.",
+  "description": "The Guard Opening Sequence sets your posture, strips their grips and takes your own, then builds distance until their ankles unlock and you can pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master guard opening in BJJ. Systematic approaches to opening clos
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Opening Sequence", "item": "https://bjjgraph.org/Transitions/Guard-Opening-Sequence" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master guard opening in BJJ. Systematic approaches to opening clos
   "@type": "DefinedTerm",
   "name": "Guard Opening Sequence",
   "description": "Guard Opening Sequence is the top player's systematic method of breaking a locked closed guard, chaining posture, grip fighting, distance creation, and leverage-based pressure to force the guard open and enter a passing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

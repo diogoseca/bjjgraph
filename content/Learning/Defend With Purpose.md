@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "defense", "escapes", "frames", "positional-improvemen
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Give your defense a next step", "item": "https://bjjgraph.org/Learning/Defend-With-Purpose"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "strategy", "defense", "escapes", "frames", "positional-improvemen
   "@type": "DefinedTerm",
   "name": "Give your defense a next step",
   "description": "Useful defense addresses the immediate threat and gives you a reachable next step toward more space, a guard, or a reversal.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

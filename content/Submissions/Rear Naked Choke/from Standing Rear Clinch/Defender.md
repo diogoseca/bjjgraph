@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Standing Rear Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defensive strategies against the Standing RNC from Rear Clinch. Learn recognition cues, grip fighting defense, systematic escapes, and survival techniques for standing chokes."
+description: "Defending the Rear Naked Choke from Standing Rear Clinch means fighting the choking wrist before the figure four closes and keeping a base against the drag."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Master defensive strategies against the Standing RNC from Rear Cli
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Standing Rear Clinch Defender",
-  "description": "Master defensive strategies against the Standing RNC from Rear Clinch. Learn recognition cues, grip fighting defense, systematic escapes, and survival techniques for standing chokes.",
+  "description": "Defending the Rear Naked Choke from Standing Rear Clinch means fighting the choking wrist before the figure four closes and keeping a base against the drag.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "Master defensive strategies against the Standing RNC from Rear Cli
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Standing Rear Clinch",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Standing-Rear-Clinch"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Standing-Rear-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Standing-Rear-Clinch/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Standing-Rear-Clinch/Defender"
     }
   ]
 }

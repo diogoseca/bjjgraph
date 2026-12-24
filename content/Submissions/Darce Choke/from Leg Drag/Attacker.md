@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Leg Drag Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master the Darce choke attack from leg drag control. Step-by-step guide to threading, locking, and finishing this high-percentage arm-triangle choke during guard passing sequences."
+description: "For the Darce Choke from Leg Drag, your crossface makes them turn in. Thread under their neck, trap the near arm and drop the leg control to angle off."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Darce choke attack from leg drag control. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Leg Drag Attacker",
-  "description": "Master the Darce choke attack from leg drag control. Step-by-step guide to threading, locking, and finishing this high-percentage arm-triangle choke during guard passing sequences.",
+  "description": "For the Darce Choke from Leg Drag, your crossface makes them turn in. Thread under their neck, trap the near arm and drop the leg control to angle off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Master the Darce choke attack from leg drag control. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Leg Drag",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Leg-Drag"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Leg-Drag"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Leg-Drag/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Leg-Drag/Attacker"
     }
   ]
 }

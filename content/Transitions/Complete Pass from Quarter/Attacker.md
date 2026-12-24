@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Pass from Quarter Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master completing the guard pass from quarter guard top position. Step-by-step guide covering crossface maintenance, leg extraction mechanics, and side control consolidation for finishing the pass decisively."
+description: "The Complete Pass from Quarter is for you on top: push out any knee shield left, add chest pressure and circle the trapped leg back without delay."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master completing the guard pass from quarter guard top position. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Pass from Quarter Attacker",
-  "description": "Master completing the guard pass from quarter guard top position. Step-by-step guide covering crossface maintenance, leg extraction mechanics, and side control consolidation for finishing the pass decisively.",
+  "description": "The Complete Pass from Quarter is for you on top: push out any knee shield left, add chest pressure and circle the trapped leg back without delay.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master completing the guard pass from quarter guard top position. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

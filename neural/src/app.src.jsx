@@ -337,6 +337,8 @@ const NG_CAM_OPEN_CSS = "@property --ng-open-o{syntax:'<number>';inherits:false;
   // the index was not faded at all, and either still takes the wheel, which pauses the game as reading (v1.280.3, STAR1: a
   // round's end board held so under its verdict); hidden, the map takes it
   + "[data-ng-open=faint] :is(.ng-reader,.ng-reader-toc){visibility:hidden}"
+  // ...and the hand's own ✕, the wrap's child beside the hand: it stands once the board does, where it stood first, alone (v1.425.0)
+  + "[data-ng-open] [data-hand-close]{visibility:hidden!important}"
   // ...but the line that says the first article is loading (opacity 0, `load` in reader.src.js) stays in a screen reader's reach
   + "[data-ng-open=faint] .ng-reader-article>p{visibility:visible;pointer-events:none}"
   + "[data-ng-open=release] :is(.ng-reader," + NG_CAM_OPEN_ROWS + "){transition:opacity .2s ease,translate .2s ease}"
@@ -1671,7 +1673,8 @@ class Component extends DCLogic {
         // card plays through the reader's activateOption (beginPlay), so an intent gate left only the keyboard dead
         // there: the plain digit is the owner's play (v1.218.1; submission-choices' triangle defender).
         const opt = this._optList[this.optionKeyIndex(e)];
-        if (opt && !this._reader?.interacting) { e.preventDefault(); const oc = (this._optionCards || []).find((c) => c.opt === opt); this.activateOption(opt, this._optPick, oc && oc.card, undefined, true); }
+        // Nor within half a second after the hand sorted itself: the digits moved with the cards (`_handTakes`).
+        if (opt && !this._reader?.interacting && this._handTakes(e)) { e.preventDefault(); const oc = (this._optionCards || []).find((c) => c.opt === opt); this.activateOption(opt, this._optPick, oc && oc.card, undefined, true); }
       }
     };
     this._on(window, "keydown", this._onKey);
@@ -1990,7 +1993,9 @@ class Component extends DCLogic {
     // critical path. _ensureSystems() is called from those read sites, and warmed at idle only
     // AFTER the first hand is dealt (see the options_dealt path): an idle callback fires long
     // before a hand exists, so warming here would have put all 324KB back on the boot bill.
-    if (this.loaderRef.current) this.loaderRef.current.style.display = "none";
+    // ...and the box takes its ground, which was the page's until now (the outline of the map, source/quartz/opening.inline.ts): the first
+    // frame, asked for below, is drawn before the next paint, and a map whose frames fail does not leave the outline standing under the app
+    if (this.loaderRef.current) this.loaderRef.current.style.display = "none", this.wrapRef.current.style.background = "#1a1a2e";
     this._csStep("app_ready"); // graph ingested, loader down: the first frame the user can see
     // durability: the pagehide/visibility flush that keeps a belt win from being lost to a quick
     // reload is armed in _csArmHide(), called from _csInit() at the TOP of boot — registering it
@@ -8723,7 +8728,7 @@ class Component extends DCLogic {
    * Pinned by e2e/journeys/card-faults.spec.ts (F6), tests/press_hold.test.mjs (the rule, and no stamp).
    */
   _barTakes(s, e) { return !this._held(s?.dock?.lastChild, e); }
-  _held(el, e) { const at = e?.timeStamp, by = el?._by; return performance.now() - el?._at < 400 || !!(at && by) && Math.abs(at - by) < 400; }
+  _held(el, e, ms = 400) { const at = e?.timeStamp, by = el?._by; return performance.now() - el?._at < ms || !!(at && by) && Math.abs(at - by) < ms; }
   _drawn(el) { el._at = performance.now(); el._by = window.event?.timeStamp; }
   /** A LIST DRAWN AGAIN UNDER THE PRESS THAT FINISHED IT (v1.416.3; the reader of PR #580): its new cards, or its end card, take the
    *  place of the card, and on a phone "Go through every card" came to stand where › was, so a quick second tap took it. Nothing of the
@@ -18284,6 +18289,24 @@ class Component extends DCLogic {
     if (act) press.setAttribute("data-act", act); else press.removeAttribute("data-act");
     if (act === "retry") press.setAttribute("aria-label", "Retry win chances"); else press.removeAttribute("aria-label");
   }
+  /**
+   * MAY A PRESS PLAY A CARD OF THE HAND (v1.424.8; found by pressing today's app)? Not one that begins within half a second after the
+   * hand sorted itself. The cards change places at once, 2.6 to 3.1 s after the deal on a GitHub runner, about when a player has read
+   * the hand and reaches for a card, and the press played whatever had come to lie under it: at Standing, top, the pointer on Deashi
+   * Harai, Ankle Pick was played. A wrong card costs the roll, a dropped press one more press. The hold is the practice bar's own
+   * (`_held`, `_drawn`), a tenth longer: a hand is read anew, a bar is not. ONE ANSWER for a mouse, a finger, a pen, Enter on a card
+   * and a digit. A POINTER IS ASKED WHERE IT GOES DOWN, not where it is let go: down in the hold and up after it plays nothing.
+   * Not held: a button already down when the win chances land (it touched the hand, so the hand stays as it is), a sort that moved
+   * no card, the player's own "Sort by win chance", the title's controls (they stay in place), a press on the map. The hold sits on
+   * the row, which is new with every hand. Pinned by e2e/journeys/press-after-sort.spec.ts and tests/press_hold.test.mjs.
+   */
+  _handTakes(e) { return !this._held(this._optionCards?.[0]?.card.parentElement, e, 500); }
+  _handSorted(row) {
+    let late;
+    row.addEventListener("pointerdown", (e) => { late = !this._handTakes(e); }, true);
+    row.addEventListener("click", (e) => { if (e.detail ? late : !this._handTakes(e)) e.stopPropagation(); }, true);
+    this._drawn(row);
+  }
   sortChoiceValues(auto = false) {
     // An explicit player action is a safe reorder boundary, and so is the ONE automatic sort when
     // values arrive on an untouched hand (paintChoiceValues). Keep the exact opt objects/pick
@@ -18295,6 +18318,7 @@ class Component extends DCLogic {
     const order = runtime.ngChoiceValueOrder([...byId.keys()], this._choiceValues?.snapshot());
     const sorted = order.map(id => byId.get(id));
     if (sorted.length !== this._optList.length || sorted.some(c => !c)) return;
+    if (auto && sorted.some((c, i) => c.opt !== this._optList[i])) this._handSorted(sorted[0].card.parentElement);
     this._optList = sorted.map(c => c.opt);
     sorted.forEach((c, i) => {
       c.num = i + 1;
@@ -24919,6 +24943,15 @@ class Component extends DCLogic {
     Object.assign(this.camTarget, this.cam);
     this._cm = null; // adopt the hand's pose at rest on the next deliberate camera move
   }
+  /** The dots of the outline every page shows until its app can draw (v1.425.0): the map's best-connected places, [x, y] on the ground,
+   *  where `draw` puts a pair seen from afar. `draw` puts them under the map while it fades in, so nothing changes hands on the screen.
+   *  An alias of a submission has no orb in any ruleset, so no dot; a place that needs a gi has one always, for the page cannot know the ruleset.
+   *  The page's copy is a file, static/opening/outline.svg, made and checked from this by tests/opening_outline.test.mjs. */
+  _mapOutline() { return this.nodes.filter((n) => n.rep && n.siteDeg > 9 && !n.cal?.stateAlias).map((n) => [n.x, n.z ? n.y + n.z * n.h : n.y]); }
+  /** The map comes up in 1.3 s, and the page's outline leaves under it: by the clock, `s` being what the frame lasted, where all else that
+   *  moves counts 0.05 s of a frame at most. At 5 frames a second the fade took 5.2 s so, the zoom 2.4 (it counts up to 0.25, below), and the
+   *  outline's dots stood as pale discs over a map come close (v1.425.0). */
+  _mapComesUp(s) { if (this.alpha < 1) this.alpha = Math.min(1, this.alpha + Math.max(0, Math.min(0.25, s)) / 1.3); }
   /** The directed arrival's PANE-FREE pose {x, y, w} for this frame (see NG_CAM_OPEN_*),
    *  or null once it has landed. Closed-form in `now`, so the frame pump and a live 144 Hz screen
    *  draw the same curve; `_camStep` only records it. Everything the board and the heading need
@@ -24934,8 +24967,10 @@ class Component extends DCLogic {
     if (op.landed) return null;
     // A STALL IS NOT SKIPPED: the reader and the article are built on the main thread while the map flies (measured on a place's own page:
     // 1.4 s without a frame, and the zoom was over before its place was named). What a frame lasts beyond 0.25 s moves the clock on
-    const lost = op.restart ? 0 : t - (op.at ?? t) - 0.25; op.at = t;
-    if (lost > 0 && op.land) { op.pick += lost; op.t0 += lost; op.land += lost; if (this._arriveLabelT) this._arriveLabelT += lost; }
+    // ...and less while the map is only coming up over the page's outline of it (v1.425.0): the second frame came 0.33 s after the first
+    // (the graph read in, the reader asked for), and the map stepped 14 % closer on it, away from the outline
+    const lost = op.restart ? 0 : t - (op.at ?? t) - Math.min(0.25, 0.02 + (op.at - op.t0) / 1.3); op.at = t;
+    if (lost > 0) { op.t0 += lost; if (op.land) { op.pick += lost; op.land += lost; if (this._arriveLabelT) this._arriveLabelT += lost; } }
     // the whole map comes slowly closer about its centre until there is a place; then one zoom of NG_CAM_OPEN_LAND, from that speed
     const Lp = op.L0 - NG_CAM_OPEN_V0 * (op.L0 - lstar) / NG_CAM_OPEN_LAND * ((op.pick ?? t) - op.t0);
     if (op.pick == null) return { x: this.gcx, y: this.gcy, w: Math.exp(Lp) };
@@ -25794,7 +25829,7 @@ class Component extends DCLogic {
     {
       {
         this.now = nowSec;
-        let dt = this.now - this.lastT; this.lastT = this.now;
+        let dt = this.now - this.lastT; this.lastT = this.now; const lasted = dt;
         if (dt > 0.05) dt = 0.05; else if (dt < 0) dt = 0;   // (the first frame after a wake can start a hair before the wake's stamp)
         this._mdt = dt;
         const el = this.wrapRef.current;
@@ -25807,7 +25842,7 @@ class Component extends DCLogic {
           this.camTarget = { cx: this.cam.cx, cy: this.cam.cy, vw: vw0 };
         }
         if (this.startTime == null) this.startTime = this.now; // start intro clock once sized
-        if (this.alpha < 1) this.alpha = Math.min(1, this.alpha + dt / 1.3);
+        this._mapComesUp(lasted);
         if (this.alpha < 1 || !this.introDone && !this._legalHold) this._live("intro");   // the fade in, and the intro's clock to its hand-over
         if (this.now < (this._cssT || 0)) this._live("css");   // a card's box moving under a CSS transition (`startLoop`)
         let gdt = this.paused ? 0 : dt;
@@ -26733,6 +26768,13 @@ class Component extends DCLogic {
     if (this._shake) { const sa = this.now - this._shake.t0; if (sa < 0.22) { shk = Math.sin(sa * 80) * 5 * (1 - sa / 0.22); this._live("shake"); } else this._shake = null; }
     const ox = W / 2 - this.cam.cx * scale + shk, oy = H / 2 - this.cam.cy * scale + shk;
     ctx.setTransform(scale * dpr, 0, 0, scale * dpr, ox * dpr, oy * dpr);
+
+    // the outline the page showed until now, leaving as the map comes up (`_mapOutline`; its width, colour and strength are the file's)
+    if (A < 1 && !this._reducedMotion()) {
+      ctx.lineCap = "round"; ctx.lineWidth = 18; ctx.strokeStyle = "rgba(178,192,232," + 0.5 * (1 - A) + ")"; ctx.beginPath();
+      for (const [x, y] of this._mapOutline()) { ctx.moveTo(x, y); ctx.lineTo(x, y); }
+      ctx.stroke(); ctx.lineCap = "butt";
+    }
 
     // grid
     const halfW = this.cam.vw / 2, halfH = (H / scale) / 2;

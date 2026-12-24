@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Kuzure Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to maintain Kuzure Kesa Gatame against bridge escape attempts. Master base adjustments, weight distribution, and counter-transitions to shut down explosive escapes."
+description: "Stop the Bridge Escape from Kuzure Kesa Gatame by watching their feet. Drop your hips and chest as they bridge, step over to Mount or tighten on the arm."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Learn to maintain Kuzure Kesa Gatame against bridge escape attempt
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Kuzure Kesa Gatame Defender",
-  "description": "Learn to maintain Kuzure Kesa Gatame against bridge escape attempts. Master base adjustments, weight distribution, and counter-transitions to shut down explosive escapes.",
+  "description": "Stop the Bridge Escape from Kuzure Kesa Gatame by watching their feet. Drop your hips and chest as they bridge, step over to Mount or tighten on the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "Learn to maintain Kuzure Kesa Gatame against bridge escape attempt
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

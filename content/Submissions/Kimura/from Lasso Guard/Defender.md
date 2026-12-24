@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Lasso Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defense guide for the Kimura from Lasso Guard. Learn early recognition cues, arm protection mechanics, escape paths, and safe recovery strategies."
+description: "Playing Lasso Guard, your free arm is the Kimura target. Keep that elbow on your hip, and if they take the wrist, pull back and grip your own lapel."
 ---
 
 
@@ -39,7 +39,7 @@ description: "Complete defense guide for the Kimura from Lasso Guard. Learn earl
     {
       "@type": "HowToStep",
       "name": "Roll with the Kimura rotation toward the attacker to relieve pressure and create a scramble situation",
-      "text": "Last resort when rotation has begun and the submission is approaching the finishing range If successful: The roll disrupts the attacker's base and may create a scramble opportunity or transition to a less dangerous position",
+      "text": "Last resort at the first rotation; if the roll does not relieve the shoulder at once, tap If successful: The roll disrupts the attacker's base and may create a scramble opportunity or transition to a less dangerous position",
       "position": 4
     }
   ],
@@ -104,7 +104,7 @@ description: "Complete defense guide for the Kimura from Lasso Guard. Learn earl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Lasso Guard Defender",
-  "description": "Complete defense guide for the Kimura from Lasso Guard. Learn early recognition cues, arm protection mechanics, escape paths, and safe recovery strategies.",
+  "description": "Playing Lasso Guard, your free arm is the Kimura target. Keep that elbow on your hip, and if they take the wrist, pull back and grip your own lapel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Complete defense guide for the Kimura from Lasso Guard. Learn earl
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Lasso Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard/Defender"
     }
   ]
 }
@@ -268,7 +268,7 @@ Defending against the Kimura from Lasso Guard requires understanding the specifi
 
 ### 4. Roll with the Kimura rotation toward the attacker to relieve pressure and create a scramble situation
 
-- **When to use**: Last resort when rotation has begun and the submission is approaching the finishing range
+- **When to use**: Last resort at the first rotation; if the roll does not relieve the shoulder at once, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: The roll disrupts the attacker's base and may create a scramble opportunity or transition to a less dangerous position
 - **Risk**: If the attacker follows the roll while maintaining the grip, you may end up in a worse position with the Kimura still locked from mount or side control

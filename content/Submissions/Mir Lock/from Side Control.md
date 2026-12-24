@@ -4,7 +4,7 @@
 
 ---
 title: "Mir Lock from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Mir Lock shoulder submission in BJJ. Complete guide with safety protocols, setup from top control, execution, and defensive strategies for all levels."
+description: "The Mir Lock from Side Control starts like an Americana but straightens the arm. Catch it as they frame, lift the elbow and drive your weight into the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mir Lock shoulder submission in BJJ. Complete guide wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mir Lock from Side Control",
-  "description": "Master the Mir Lock shoulder submission in BJJ. Complete guide with safety protocols, setup from top control, execution, and defensive strategies for all levels.",
+  "description": "The Mir Lock from Side Control starts like an Americana but straightens the arm. Catch it as they frame, lift the elbow and drive your weight into the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Mir Lock shoulder submission in BJJ. Complete guide wit
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Mir Lock from Side Control", "item": "https://bjjgraph.org/Submissions/Mir-Lock-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Mir Lock from Side Control", "item": "https://bjjgraph.org/Submissions/Mir-Lock/from-Side-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Mir Lock shoulder submission in BJJ. Complete guide wit
   "@type": "DefinedTerm",
   "name": "Mir Lock from Side Control",
   "description": "The Mir Lock from Side Control is a straight-arm shoulder lock that hyperextends and externally rotates the glenohumeral joint, applied from top side control by isolating the opponent's near arm and driving body weight through the trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Maintenance Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to escape and survive the Truck position in BJJ. Systematic defense against boot pressure, leg entanglement, and submission threats with proven escape mechanics."
+description: "Under Truck Maintenance, guard your neck, then clear the boot from your hip. Only then turn your hips and pull the trapped leg out as the lock loosens."
 ---
 
 
@@ -72,10 +72,10 @@ description: "Learn to escape and survive the Truck position in BJJ. Systematic 
     },
     {
       "@type": "Question",
-      "name": "Your trapped leg is being extended and you feel calf slicer pressure building—what do you do?",
+      "name": "You feel calf slicer pressure building on your trapped leg—what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately bend your knee as sharply as possible to reduce compression on the joint while simultaneously rotating your hip toward the trapped leg to reduce the extension angle. If you can create enough slack, attempt extraction. If compression pressure becomes significant and escape is not viable, tap immediately. The calf slicer can cause serious knee ligament damage with very little warning before the injury threshold is crossed."
+        "text": "Stretching the leg is only their way in: the slicer itself folds your knee over their shin. So straighten the trapped leg at once, with steady force and not with a jerk: a straight leg cannot be compressed. Tuck your chin and keep your far arm tight, because the straight leg opens the way to the twister. If you cannot straighten it, or the pressure builds and you cannot relieve it, tap immediately. The calf slicer can cause serious knee ligament damage with very little warning before the injury threshold is crossed."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Learn to escape and survive the Truck position in BJJ. Systematic 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Maintenance Defender",
-  "description": "Learn to escape and survive the Truck position in BJJ. Systematic defense against boot pressure, leg entanglement, and submission threats with proven escape mechanics.",
+  "description": "Under Truck Maintenance, guard your neck, then clear the boot from your hip. Only then turn your hips and pull the trapped leg out as the lock loosens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to escape and survive the Truck position in BJJ. Systematic 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -248,7 +248,7 @@ Defending against truck maintenance requires a systematic approach to dismantlin
 
 - Protect the neck immediately with chin tucked and hands ready to defend twister grips and choke attempts before addressing anything else
 - Address boot pressure before leg entanglement because the boot enables all other control and its removal weakens the entire system
-- Keep the trapped leg actively bent to prevent calf slicer extension and maintain viable extraction options throughout the escape sequence
+- When they threaten the calf slicer, straighten the trapped leg at once and guard your neck: the slicer needs a bent knee
 - Use hip movement and bridging to create micro-spaces that accumulate into exploitable escape opportunities over multiple attempts
 - Maintain calm controlled breathing under pressure to preserve energy for explosive escape when a genuine window opens
 - Time major escape attempts for moments when the attacker shifts weight or commits to submission setups that weaken their maintenance posture

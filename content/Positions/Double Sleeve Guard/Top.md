@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Double Sleeve Guard Top in BJJ. Complete guide covering passing strategies, grips, and transitions. Systematic passing with 65% success rate."
+description: "Double Sleeve Guard Top has both sleeves held and two feet in the way. Stay upright, break the sleeve grips and circle to an angle before you pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Double Sleeve Guard Top in BJJ. Complete guide covering pas
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve Guard Top",
-  "description": "Master Double Sleeve Guard Top in BJJ. Complete guide covering passing strategies, grips, and transitions. Systematic passing with 65% success rate.",
+  "description": "Double Sleeve Guard Top has both sleeves held and two feet in the way. Stay upright, break the sleeve grips and circle to an angle before you pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Double Sleeve Guard Top in BJJ. Complete guide covering pas
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Double Sleeve Guard Top",
-      "item": "https://bjjgraph.org/Positions/Double-Sleeve-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Double-Sleeve-Guard/Top"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Spider Guard in BJJ. Strategic guide covering sleeve control, bicep hooks, sweeps, and submissions from bottom with passing strategies from top."
+description: "Spider Guard is a gi open guard with both sleeves gripped and feet braced on the opponent's biceps. Legs against arms control distance and break posture."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Spider Guard in BJJ. Strategic guide covering sleeve contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard",
-  "description": "Master Spider Guard in BJJ. Strategic guide covering sleeve control, bicep hooks, sweeps, and submissions from bottom with passing strategies from top.",
+  "description": "Spider Guard is a gi open guard with both sleeves gripped and feet braced on the opponent\u0027s biceps. Legs against arms control distance and break posture.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Spider Guard in BJJ. Strategic guide covering sleeve contro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Spider Guard", "item": "https://bjjgraph.org/Positions/Spider-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Spider Guard in BJJ. Strategic guide covering sleeve contro
   "@type": "DefinedTerm",
   "name": "Spider Guard",
   "description": "Spider Guard is a gi-based open guard where the bottom player grips both sleeves and braces their feet against the opponent's biceps, using leg-against-arm leverage to manage distance, break posture, and launch sweeps and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

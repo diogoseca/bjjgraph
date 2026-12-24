@@ -129,19 +129,19 @@ description: "Defend against the Rear Naked Choke from Rodeo Ride. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Rodeo",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rodeo"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rodeo"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rodeo/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rodeo/Defender"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Restore Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Restore Back Control in BJJ. Continue escape sequence when opponent attempts to re-establish back control."
+description: "When they try to Restore Back Control, keep your escape moving. Break chest contact with your hips, turn to the underhook side or kick the new hook off."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Restore Back Control in BJJ. Continue escape
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Restore Back Control Defender",
-  "description": "How to defend against Restore Back Control in BJJ. Continue escape sequence when opponent attempts to re-establish back control.",
+  "description": "When they try to Restore Back Control, keep your escape moving. Break chest contact with your hips, turn to the underhook side or kick the new hook off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "How to defend against Restore Back Control in BJJ. Continue escape
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

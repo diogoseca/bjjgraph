@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion from Headquarters | BJJ Technique | BJJ Graph"
-description: "Master the Inversion from Headquarters in BJJ. Complete guide to inverting under passing pressure to recover De La Riva Guard with technical detail."
+description: "Inversion from Headquarters uses a granby roll under the passer to slip a De La Riva hook in on the way through, then adds the ankle grip and tension."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Inversion from Headquarters in BJJ. Complete guide to i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion from Headquarters",
-  "description": "Master the Inversion from Headquarters in BJJ. Complete guide to inverting under passing pressure to recover De La Riva Guard with technical detail.",
+  "description": "Inversion from Headquarters uses a granby roll under the passer to slip a De La Riva hook in on the way through, then adds the ankle grip and tension.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Inversion from Headquarters in BJJ. Complete guide to i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inversion from Headquarters", "item": "https://bjjgraph.org/Transitions/Inversion-from-Headquarters" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Inversion from Headquarters in BJJ. Complete guide to i
   "@type": "DefinedTerm",
   "name": "Inversion from Headquarters",
   "description": "Inversion from Headquarters is a bottom-player guard recovery in which the trapped grappler executes a granby-style shoulder roll underneath the passer's base, threading a leg through to establish De La Riva Guard from the dominant headquarters control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

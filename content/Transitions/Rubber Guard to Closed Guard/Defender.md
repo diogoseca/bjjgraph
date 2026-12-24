@@ -121,7 +121,7 @@ description: "Defend against the Rubber Guard to Closed Guard transition from th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

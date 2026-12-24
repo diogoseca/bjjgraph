@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Reverse Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defensive strategies against the armbar from reverse mount. Learn recognition cues, grip defense, escape mechanics, and reguarding techniques to survive and counter this submission setup."
+description: "Defending the Armbar from Reverse Mount, you cannot see them, so react to any wrist grip. Clasp your hands, pull the arm in, or bridge toward the pivot."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defensive strategies against the armbar from reverse mount.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Reverse Mount Defender",
-  "description": "Master defensive strategies against the armbar from reverse mount. Learn recognition cues, grip defense, escape mechanics, and reguarding techniques to survive and counter this submission setup.",
+  "description": "Defending the Armbar from Reverse Mount, you cannot see them, so react to any wrist grip. Clasp your hands, pull the arm in, or bridge toward the pivot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Master defensive strategies against the armbar from reverse mount.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

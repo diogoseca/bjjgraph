@@ -134,13 +134,13 @@ description: "Defend Rubber Guard from top with systematic escape protocols. Lea
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rubber Guard Top",
-      "item": "https://bjjgraph.org/Positions/Rubber-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Top"
     }
   ]
 }

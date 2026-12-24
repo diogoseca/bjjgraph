@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Saddle | BJJ Submission | BJJ Graph"
-description: "Learn the calf slicer from saddle position with step-by-step finishing mechanics, defensive escapes, and critical safety protocols for leg lock practitioners."
+description: "From Saddle, the Calf Slicer attacks as they turn the knee in to hide the heel. Both hands pull their foot over your shin while your hips press forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the calf slicer from saddle position with step-by-step finis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Saddle",
-  "description": "Learn the calf slicer from saddle position with step-by-step finishing mechanics, defensive escapes, and critical safety protocols for leg lock practitioners.",
+  "description": "From Saddle, the Calf Slicer attacks as they turn the knee in to hide the heel. Both hands pull their foot over your shin while your hips press forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the calf slicer from saddle position with step-by-step finis
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Saddle", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Saddle", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Saddle" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Learn the calf slicer from saddle position with step-by-step finis
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Saddle",
   "description": "The Calf Slicer from Saddle is a compression submission that folds the opponent's lower leg over your shin behind the knee to crush the calf, using the saddle's hip pressure to trap the leg and chain with heel hook threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

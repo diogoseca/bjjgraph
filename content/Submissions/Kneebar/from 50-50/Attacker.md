@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from 50-50 Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "For a Kneebar from 50-50, trap their foot under your armpit, squeeze your legs on the thigh and grip their belt or far leg before your hips extend."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from 50-50 Attacker",
-  "description": "How to execute Kneebar from 50-50 in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "For a Kneebar from 50-50, trap their foot under your armpit, squeeze your legs on the thigh and grip their belt or far leg before your hips extend.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from 50-50",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-50-50"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-50-50/Attacker"
     }
   ]
 }

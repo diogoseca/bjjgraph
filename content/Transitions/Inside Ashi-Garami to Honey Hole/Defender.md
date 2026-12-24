@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami to Honey Hole Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Inside Ashi-Garami to Honey Hole in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping Inside Ashi-Garami to Honey Hole: block the threading leg early with your free leg, turn your hips away or beat them into 50-50 Guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Inside Ashi-Garami to Honey Hole in BJJ. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami to Honey Hole Defender",
-  "description": "How to defend against Inside Ashi-Garami to Honey Hole in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping Inside Ashi-Garami to Honey Hole: block the threading leg early with your free leg, turn your hips away or beat them into 50-50 Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Inside Ashi-Garami to Honey Hole in BJJ. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

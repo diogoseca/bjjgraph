@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Mount | BJJ Technique | BJJ Graph"
-description: "Master the fundamental transition from side control to mount in BJJ. Step-by-step execution, timing, pressure control. Success: Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "From Side Control to Mount: keep your shoulder heavy all the way, isolate the near arm and step the near leg over the body once the angle is there."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the fundamental transition from side control to mount in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Mount",
-  "description": "Master the fundamental transition from side control to mount in BJJ. Step-by-step execution, timing, pressure control. Success: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "From Side Control to Mount: keep your shoulder heavy all the way, isolate the near arm and step the near leg over the body once the angle is there.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the fundamental transition from side control to mount in BJ
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to Mount", "item": "https://bjjgraph.org/Transitions/Side-Control-to-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the fundamental transition from side control to mount in BJ
   "@type": "DefinedTerm",
   "name": "Side Control to Mount",
   "description": "Side Control to Mount is a fundamental top transition in which you isolate the near-side arm and step your near leg over a pinned opponent's body to advance from the perpendicular side control pin into the higher-scoring mount position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

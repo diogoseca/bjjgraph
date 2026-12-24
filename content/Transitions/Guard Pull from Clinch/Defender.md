@@ -129,7 +129,7 @@ description: "Defend the guard pull from clinch in BJJ. Recognition cues, sprawl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

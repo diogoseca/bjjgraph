@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Loop Choke from Mount in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Loop Choke from Mount begins before their hand slides past your throat. Tuck your chin, take their wrist with both hands and strip the grip."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Loop Choke from Mount in BJJ. Recognition, e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Mount Defender",
-  "description": "How to defend against Loop Choke from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Loop Choke from Mount begins before their hand slides past your throat. Tuck your chin, take their wrist with both hands and strip the grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Loop Choke from Mount in BJJ. Recognition, e
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Mount",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Mount/Defender"
     }
   ]
 }

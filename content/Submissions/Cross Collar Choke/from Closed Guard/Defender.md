@@ -67,7 +67,7 @@ description: "Defend the cross collar choke from closed guard with early grip re
       "name": "Closed Guard, caught in a cross collar choke: when and how do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral pressure on the sides of your neck that restricts blood flow, indicated by a sensation of tightening or lightheadedness. Use a clear physical tap on your opponent's body, arm, or the mat with your hand, or verbally say 'tap' loudly. Blood chokes can cause unconsciousness in as few as 8-12 seconds under full pressure, so do not attempt to wait out the choke hoping it will loosen. If your hands are trapped, tap with your feet on the mat or on your opponent. Tapping early prevents unnecessary risk of unconsciousness and associated complications. There is no shame in tapping to a well-executed technique."
+        "text": "Tap immediately when you feel the collar tighten on both sides of your neck and you cannot loosen it. Do not wait for lightheadedness. Use a clear physical tap on your opponent's body, arm, or the mat with your hand, or verbally say 'tap' loudly. Blood chokes can cause unconsciousness in as few as 8-12 seconds under full pressure, so do not attempt to wait out the choke hoping it will loosen. If your hands are trapped, tap with your feet on the mat or on your opponent. Tapping early prevents unnecessary risk of unconsciousness and associated complications. There is no shame in tapping to a well-executed technique."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend the cross collar choke from closed guard with early grip re
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Closed-Guard/Defender"
     }
   ]
 }

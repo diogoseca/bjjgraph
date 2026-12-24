@@ -669,7 +669,7 @@ artifact it intends to publish.
 - Deploy workflows invoke build steps explicitly rather than calling root `npm run build`.
   Add a new emitted artifact to both workflows as well as the local command.
 - [e2e-full.yml](../.github/workflows/e2e-full.yml) builds one site and runs the complete core
-  suite in five shards on PRs targeting `main` or `dev`, on its weekly schedule, and manually.
+  suite in ten shards on PRs targeting `main` or `dev`, on its weekly schedule, and manually.
 - [ci-validate.yml](../.github/workflows/ci-validate.yml) provides path-filtered PR checks and
   checks on pushes to `dev`. It regenerates Neural data for data-dependent checks but does not
   build the complete Quartz site. Its checks are not interchangeable with deployment checks.

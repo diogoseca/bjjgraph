@@ -4,7 +4,7 @@
 
 ---
 title: "Consolidate Mount | BJJ Technique | BJJ Graph"
-description: "Master mount consolidation in BJJ. Learn to secure dominant position with systematic pressure, frame elimination, and high mount advancement techniques."
+description: "Consolidate Mount secures a fresh mount. Drop your weight, grapevine their legs and beat their frames before walking your knees up into High Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master mount consolidation in BJJ. Learn to secure dominant positi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Consolidate Mount",
-  "description": "Master mount consolidation in BJJ. Learn to secure dominant position with systematic pressure, frame elimination, and high mount advancement techniques.",
+  "description": "Consolidate Mount secures a fresh mount. Drop your weight, grapevine their legs and beat their frames before walking your knees up into High Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master mount consolidation in BJJ. Learn to secure dominant positi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Consolidate Mount", "item": "https://bjjgraph.org/Transitions/Consolidate-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master mount consolidation in BJJ. Learn to secure dominant positi
   "@type": "DefinedTerm",
   "name": "Consolidate Mount",
   "description": "Consolidate Mount is the positional transition where the top player secures a freshly-achieved mount by dropping weight, inserting grapevines, and clearing frames before climbing knees toward the armpits, converting a fragile pin into a dominant attacking platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -89,7 +89,7 @@ Consolidate Mount is the critical transition between achieving mount position an
 
 By patiently consolidating first, you create a stable attacking platform while simultaneously draining your opponent's defensive resources. The sequence follows a strict progression: drop weight to pin hips, insert grapevines to neutralize lower body movement, systematically swim inside frames, isolate arms, and then incrementally walk knees toward the armpits. Each phase builds on the previous, and skipping steps invariably leads to lost position.
 
-This methodical approach transforms a fleeting positional achievement into a suffocating dominant position where submissions become inevitable rather than hopeful. Competition data consistently shows that practitioners who spend 5-10 seconds consolidating before attacking have dramatically higher submission rates from mount than those who immediately hunt for finishes.
+This methodical approach transforms a fleeting positional achievement into a suffocating dominant position where submissions become inevitable rather than hopeful. Spend 5-10 seconds consolidating before attacking rather than immediately hunting for finishes.
 
 **From Position**: [[Positions/Mount]] (Top)
 **Success Rate**: 58%

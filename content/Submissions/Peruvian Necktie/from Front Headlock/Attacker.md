@@ -4,7 +4,7 @@
 
 ---
 title: "Peruvian Necktie from Front Headlock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Peruvian Necktie from front headlock. Step-by-step execution, grip mechanics, counters, and finishing details for BJJ."
+description: "The Peruvian Necktie from Front Headlock locks a gable grip under the neck, steps a leg over the back of the head and sits through to tighten the choke."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Peruvian Necktie from front headlock. Ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Peruvian Necktie from Front Headlock Attacker",
-  "description": "Learn to attack with the Peruvian Necktie from front headlock. Step-by-step execution, grip mechanics, counters, and finishing details for BJJ.",
+  "description": "The Peruvian Necktie from Front Headlock locks a gable grip under the neck, steps a leg over the back of the head and sits through to tighten the choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Peruvian Necktie from front headlock. Ste
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Peruvian Necktie from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie-from-Front-Headlock/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie/from-Front-Headlock/Attacker"
     }
   ]
 }
@@ -259,7 +259,7 @@ Attacking with the Peruvian Necktie from front headlock requires precise grip po
 - Opponent's posture broken with their head driven below their shoulder line, preventing them from standing or posturing out
 - Far arm or shoulder controlled to prevent the opponent from rolling away, posting, or creating distance
 - Stable base with at least one foot posted wide, providing the platform needed to throw the leg over without losing balance
-- Opponent's near arm positioned where it will be trapped against their own neck once the gable grip is locked
+- Opponent's far arm positioned where it will be trapped against their own neck once the gable grip is locked
 
 
 </section>

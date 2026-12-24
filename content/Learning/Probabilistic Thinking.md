@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "strategy", "probabilistic-thinking"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Choose with the downside in mind", "item": "https://bjjgraph.org/Learning/Probabilistic-Thinking"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "strategy", "probabilistic-thinking"]
   "@type": "DefinedTerm",
   "name": "Choose with the downside in mind",
   "description": "A good choice weighs the opening you can see, the likely response, and what happens if the attempt fails.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

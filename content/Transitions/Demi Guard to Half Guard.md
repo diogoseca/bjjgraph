@@ -27,7 +27,7 @@ description: "Demi Guard to Half Guard in gi BJJ: learn the starting controls, m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Demi Guard to Half Guard", "item": "https://bjjgraph.org/Transitions/Demi-Guard-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Demi Guard to Half Guard in gi BJJ: learn the starting controls, m
   "@type": "DefinedTerm",
   "name": "Demi Guard to Half Guard",
   "description": "Demi Guard to Half Guard replaces a failing gi lapel-and-foot connection with a conventional one-leg trap while the bottom player keeps frames against the passer.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

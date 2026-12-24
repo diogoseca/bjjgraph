@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Control Maintenance Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to maintaining top kneebar control in BJJ. Covers grip retention, hip adjustments, pressure cycling, and transition decision-making against active escape attempts."
+description: "Kneebar Control Maintenance is the work of keeping a kneebar. Alternate short bursts of pressure with settling your grips and watch which way they turn."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to maintaining top kneebar control in BJJ. Covers g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Control Maintenance Attacker",
-  "description": "Complete guide to maintaining top kneebar control in BJJ. Covers grip retention, hip adjustments, pressure cycling, and transition decision-making against active escape attempts.",
+  "description": "Kneebar Control Maintenance is the work of keeping a kneebar. Alternate short bursts of pressure with settling your grips and watch which way they turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to maintaining top kneebar control in BJJ. Covers g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -262,7 +262,7 @@ As the attacker maintaining kneebar control from top, your objective is to prese
 - **Opponent forcefully rotates hips to extract knee from the pressure angle, turning their body perpendicular to your control** (Effectiveness: High) - Your Response: Follow their rotation by adjusting your hip angle to match their movement. If they rotate away, consider transitioning to saddle entry. If they rotate toward you, tighten the near-side leg hook and drive weight forward to suppress the turn. → Leads to [[Positions/Half Guard]]
 - **Opponent explosively bridges while simultaneously pulling their leg toward their body using both hands** (Effectiveness: Medium) - Your Response: Widen your base immediately by posting with your free hand and spreading your knees. Ride the bridge by staying heavy and low rather than fighting it. Once the bridge subsides, immediately re-consolidate grip and hip position before they can chain another escape attempt. → Leads to [[Positions/Kneebar Control]]
 - **Opponent uses their free leg to push against your hip, creating linear distance to slide their trapped knee out of the control zone** (Effectiveness: High) - Your Response: Pin their pushing leg with your base-side arm or trap it under your knee. If distance is created, follow forward with your hips rather than reaching with your arms. If they create too much distance, transition to passing their recovering guard rather than chasing a deteriorating kneebar. → Leads to [[Positions/Open Guard]]
-- **Opponent straightens the trapped leg completely and uses flexibility to point the toes, eliminating the bend needed for hyperextension** (Effectiveness: Medium) - Your Response: Redirect attack from kneebar extension to straight ankle lock or toe hold by adjusting grip position from knee area to foot and ankle. Their straight leg actually makes ankle attacks more accessible while their knee defense removes the kneebar threat. → Leads to [[Positions/Kneebar Control]]
+- **Opponent straightens the trapped leg completely and points the toes to pull the foot out** (Effectiveness: Medium) - Your Response: Stay on the knee: a straight leg is what the kneebar needs. Close every gap between your hips and the knee and hold the lower leg tight to your chest. If the leg still slips, take the foot for a straight ankle lock or toe hold. → Leads to [[Positions/Kneebar Control]]
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Far Side Armbar from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Far Side Armbar in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Against the Far Side Armbar from Side Control, keep your elbows to your torso. If they take your wrist, clasp your hands and turn toward them."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
       "name": "Far Side Armbar: when should you tap instead of defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel hyperextension pressure on your elbow that you cannot relieve through positional adjustment. If your arm is fully extended, the attacker's hips are driving upward, and your grip fighting has failed, continuing to resist risks ligament tears or elbow dislocation. The elbow joint has very little tolerance for hyperextension beyond its natural range. In training, tap early and tap often; the cost of tapping is a reset, while the cost of a torn ligament is months of recovery. Never let ego override joint safety."
+        "text": "You should tap immediately when your arm is pulled straight and you cannot bend it again at once; do not wait for pressure on your elbow. If your arm is fully extended, the attacker's hips are driving upward, and your grip fighting has failed, continuing to resist risks ligament tears or elbow dislocation. The elbow joint has very little tolerance for hyperextension beyond its natural range. In training, tap early and tap often; the cost of tapping is a reset, while the cost of a torn ligament is months of recovery. Never let ego override joint safety."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Far Side Armbar from Side Control Defender",
-  "description": "How to defend against Far Side Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Against the Far Side Armbar from Side Control, keep your elbows to your torso. If they take your wrist, clasp your hands and turn toward them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Far Side Armbar from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar/from-Side-Control/Defender"
     }
   ]
 }

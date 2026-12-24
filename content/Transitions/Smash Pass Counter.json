@@ -1,7 +1,7 @@
 {
   "name": "Smash Pass Counter",
   "summary": "Smash Pass Counter is a pressure-based guard pass from the top of Ringworm Guard in which you collapse forward into the lapel wrap, strip the grip, and extract the trapped leg to advance into Side Control.",
-  "description": "Master Smash Pass Counter from Ringworm Guard Top. Extract leg from lapel wrap and drive to Side Control with pressure-based passing technique.",
+  "description": "The Smash Pass Counter drops your weight into Ringworm Guard. You crossface, strip their grip on the lapel tail and pull your leg free to pass.",
   "tags": [
     "bjj",
     "transition",
@@ -87,7 +87,7 @@
   ],
   "attacker": {
     "name": "Smash Pass Counter Attacker",
-    "description": "How to execute Smash Pass Counter in BJJ. Attacking perspective with setup, execution steps, and counters for passing Ringworm Guard.",
+    "description": "The Smash Pass Counter has you fall into the lapel wrap, turn their head by crossface, peel their grip from the lapel tail and pull out your leg.",
     "overview": "The Smash Pass Counter is a pressure-based response to Ringworm Guard that prioritizes extracting the trapped leg from the lapel configuration while simultaneously driving forward with heavy shoulder and hip pressure. Unlike standing extraction methods that create distance, this approach uses proximity and weight to nullify the guard player's leverage while systematically breaking down their lapel control.\n\nThis technique is particularly effective against guard players who rely heavily on the lapel wrap tension to generate sweeping momentum. By collapsing into the guard rather than pulling away, you remove the space necessary for effective sweeps and back takes. The smash pass counter converts the opponent's guard into a cramped, defensive position where their mobility is severely compromised.\n\nStrategically, this pass represents the aggressive response to Ringworm Guard and works best when the opponent has already committed to the lapel wrap but hasn't yet established secondary controls on your upper body. The timing window is narrow - attempt this too early and the guard isn't established enough to pass, too late and the opponent has too many control points for smash passing to succeed.",
     "key_principles": [
       "Collapse forward into the guard rather than pulling away, removing the space the bottom player needs for sweeps and transitions",
@@ -366,7 +366,7 @@
   },
   "defender": {
     "name": "Smash Pass Counter Defender",
-    "description": "How to defend against Smash Pass Counter in BJJ. Recognition cues, defensive options, and escape strategies from bottom Ringworm Guard.",
+    "description": "From Ringworm Guard, meet the Smash Pass Counter early. Lift your hips as they commit, turn in for the back or swap the lapel grip for a collar grip.",
     "overview": "Defending against the Smash Pass Counter requires the Ringworm Guard player to recognize the passer's collapse early and respond with immediate hip elevation, secondary grip establishment, and angle creation before the crossface and forward pressure neutralize offensive options. The defender's advantage lies in the lapel wrap itself, which restricts the passer's mobility and creates predictable movement patterns that can be exploited with proper timing.\n\nThe critical defensive window occurs during the passer's transition from upright posture to collapsed position. During this brief phase, the passer's base is temporarily compromised as they shift weight forward, creating vulnerability to sweeps, back takes, and guard transitions. Once the crossface is established and the passer settles their weight, defensive options narrow significantly, making early recognition and immediate reaction essential for successful defense.\n\nThe defender must balance between maintaining the lapel wrap tension that provides control and using their free limbs to create angles and secondary attacks. Over-commitment to the lapel grip at the expense of upper body defense allows the passer to establish crossface unopposed, while abandoning the grip prematurely surrenders the positional advantage that makes Ringworm Guard effective. The optimal defensive approach chains multiple responses together, using initial sweep threats to force the passer to address their base before transitioning to back-taking or guard recovery sequences.",
     "key_principles": [
       "Recognize the collapse early by monitoring the passer's shoulder angle and weight shift, reacting before crossface is established",

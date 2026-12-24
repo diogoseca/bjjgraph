@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Kneebar Control | BJJ Submission | BJJ Graph"
-description: "Learn the heel hook from kneebar control in BJJ. Complete guide covering grip transition mechanics, finishing details, defensive counters, and safety protocols."
+description: "The Heel Hook from Kneebar Control is for when they bend the knee against your kneebar. Thread your near arm under the ankle, take the heel and turn slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the heel hook from kneebar control in BJJ. Complete guide co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Kneebar Control",
-  "description": "Learn the heel hook from kneebar control in BJJ. Complete guide covering grip transition mechanics, finishing details, defensive counters, and safety protocols.",
+  "description": "The Heel Hook from Kneebar Control is for when they bend the knee against your kneebar. Thread your near arm under the ankle, take the heel and turn slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the heel hook from kneebar control in BJJ. Complete guide co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Kneebar Control", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Kneebar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Kneebar Control", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Kneebar-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Learn the heel hook from kneebar control in BJJ. Complete guide co
   "@type": "DefinedTerm",
   "name": "Heel Hook from Kneebar Control",
   "description": "The Heel Hook from Kneebar Control is a leg-lock transition that converts a defended kneebar into a rotational heel hook, attacking the knee's ACL, MCL, and LCL once the defender bends their knee to escape the straight-line extension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

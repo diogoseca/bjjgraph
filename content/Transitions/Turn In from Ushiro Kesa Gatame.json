@@ -1,7 +1,7 @@
 {
   "name": "Turn In from Ushiro Kesa Gatame",
   "summary": "Turn In from Ushiro Kesa Gatame-Gatame is a bottom escape that bridges to unweight the pin, then rotates the hips toward the top player to thread a knee inside and recover half guard instead of shrimping away.",
-  "description": "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mechanics, framing sequences, and half guard recovery techniques to escape this crushing pin.",
+  "description": "Instead of shrimping away, Turn In from Ushiro Kesa Gatame bridges and rotates toward the top player, slips a knee inside and clamps their leg.",
   "tags": [
     "bjj",
     "transition",
@@ -115,7 +115,7 @@
   ],
   "attacker": {
     "name": "Turn In from Ushiro Kesa Gatame Attacker",
-    "description": "Complete guide to executing the Turn In escape from Ushiro Kesa Gatame. Master the framing, bridge timing, hip rotation, and knee insertion mechanics for reliable half guard recovery.",
+    "description": "Turn In from Ushiro Kesa Gatame plants your far foot and bridges to lift their weight. Rotate into them, thread your near knee across and chase the underhook.",
     "overview": "As the attacker executing the Turn In, your objective is to rotate your body toward the top player, close the distance that allows their chest pressure to be effective, and thread a knee between your bodies to establish half guard. This escape exploits the fundamental weakness of the reverse orientation: the top player's control is strongest when you remain flat and perpendicular, but weakens significantly when you rotate to face them. The turn-in converts crushing vertical pressure into manageable lateral contact, and the knee insertion creates an irreversible structural barrier that prevents re-flattening. Success depends on proper bridge timing, committed hip rotation, and immediate knee shield establishment upon creating space.",
     "key_principles": [
       "Bridge first to create space, then rotate - never try to turn under full weight without first lifting the opponent momentarily",
@@ -373,7 +373,7 @@
   },
   "defender": {
     "name": "Turn In from Ushiro Kesa Gatame Defender",
-    "description": "Learn to prevent and counter the Turn In escape from Ushiro Kesa Gatame. Recognition cues, weight adjustment strategies, and transitions to mount when the bottom player attempts to turn in.",
+    "description": "To stop Turn In from Ushiro Kesa Gatame, keep your hips low on their ribs and control their far arm. If they rotate, drive forward or step over to mount.",
     "overview": "As the defender (top player maintaining Ushiro Kesa Gatame), your goal is to prevent the bottom player from successfully rotating toward you and inserting a knee shield. The Turn In is one of the most common escape attempts from this pin, and your ability to recognize and counter it determines how long you can maintain the controlling position. The key defensive principle is maintaining hip pressure that prevents the initial bridge from creating rotation space, while having contingency transitions ready when the escape attempt begins. Skilled top players use the bottom player's turn-in attempt as a trigger for transitioning to mount, converting the escape attempt into a worse outcome for the bottom player.",
     "key_principles": [
       "Maintain low hip pressure on the near-side ribs to prevent the bridge that initiates the turn-in sequence",

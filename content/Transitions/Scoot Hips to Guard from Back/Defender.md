@@ -121,7 +121,7 @@ description: "Counter the hip scoot escape from back control. Learn to maintain 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

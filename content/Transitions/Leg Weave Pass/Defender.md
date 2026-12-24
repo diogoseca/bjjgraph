@@ -129,7 +129,7 @@ description: "Leg Weave Pass (defender): The passer's arm connecting your legs i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

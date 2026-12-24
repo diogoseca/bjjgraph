@@ -79,7 +79,7 @@ description: "Cranks load the neck or spine through bending or twisting; recogni
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Cranks", "item": "https://bjjgraph.org/Principles/Cranks"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Cranks load the neck or spine through bending or twisting; recogni
   "@type": "DefinedTerm",
   "name": "Cranks",
   "description": "Cranks apply bending, twisting, or compressive force to the neck or spine, including when a choke attempt turns into head pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 
@@ -250,7 +250,7 @@ A trapped body and a turning head can create a crank even without a named crank 
 ## Prerequisites
 **Spinal Force Vector Recognition**: The ability to identify when a technique is applying rotational, lateral, or compressive force to the spine versus the blood vessels or airway. This awareness is critical for both attackers who need to understand what they are applying and defenders who need to recognize when their spine is at risk. Different cranks use different force vectors: the twister uses lateral rotation, the can opener uses cervical flexion, and neck cranks from back control use axial rotation.
 
-**Controlled Application Speed**: The discipline to apply crank techniques slowly and progressively in all training contexts, never using explosive force. Unlike armbars where a moderate squeeze gives the defender time to tap, cranks can cause structural damage at relatively low force levels if applied suddenly. The attacker must control the speed of application regardless of competitive intensity.
+**Controlled Application Speed**: The discipline to apply crank techniques slowly and progressively in all training contexts, never using explosive force. Cranks can cause structural damage at relatively low force levels if applied suddenly. The attacker must control the speed of application regardless of competitive intensity.
 
 **Defensive Tap Timing**: Recognizing spinal compression or rotation early and tapping before structural damage occurs. This is a trainable skill that requires understanding what crank pressure feels like and overcoming the ego-driven instinct to fight through pain. Experienced practitioners tap immediately to cranks because they understand that cervical injuries can be career-ending.
 

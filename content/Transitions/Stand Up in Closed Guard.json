@@ -1,6 +1,6 @@
 {
   "name": "Stand Up in Closed Guard",
-  "description": "Master the stand up in closed guard in BJJ. Complete guide to standing guard breaks with proper mechanics, balance, and transitions to high-percentage passing.",
+  "description": "Stand Up in Closed Guard rebuilds your posture, plants your hands on their hips and rises one foot at a time until their crossed ankles come apart.",
   "summary": "Stand Up in Closed Guard is a top-player guard break in which the trapped passer rises to their feet and uses hip extension and gravity to force the bottom player's crossed ankles apart, opening a path to pass.",
   "tags": [
     "bjj",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Stand Up in Closed Guard Attacker",
-    "description": "Master the standing guard break from closed guard top. Step-by-step mechanics for standing in base, breaking ankle lock, and transitioning to high-percentage passing positions.",
+    "description": "A Stand Up in Closed Guard begins with posture and hands on their hips. Plant a foot, rise, stagger your stance and push your hips in until their ankles part.",
     "overview": "As the attacker executing the stand up in closed guard, your objective is to transition from a kneeling position inside your opponent's closed guard to a controlled standing position that uses gravity to break their ankle lock. This is fundamentally a positional escape followed by a guard opening—you are converting a defensively disadvantaged kneeling position into an offensively advantaged standing position. Success requires a methodical sequence: secure posture, establish hand position, stand with controlled balance, apply guard-breaking pressure, then immediately transition to passing. The most common mistake is rushing the stand-up without first recovering posture and breaking dangerous grips, which exposes you to sweeps and submissions during the vulnerable transition phase. Patience in the setup creates explosiveness in the execution.",
     "key_principles": [
       "Recover full posture before attempting to stand—standing from broken posture invites sweeps and submissions during the transition",

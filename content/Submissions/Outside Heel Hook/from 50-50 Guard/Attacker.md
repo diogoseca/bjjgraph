@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from 50-50 Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the outside heel hook from 50-50 guard. Step-by-step execution covering heel exposure, grip mechanics, and safe rotational finishing."
+description: "The Outside Heel Hook from 50-50 Guard depends on showing the heel first. Strip one hand with both of yours, turn the foot and set your hips at a right angle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the outside heel hook from 50-50 guard. Step-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from 50-50 Guard Attacker",
-  "description": "Learn to attack with the outside heel hook from 50-50 guard. Step-by-step execution covering heel exposure, grip mechanics, and safe rotational finishing.",
+  "description": "The Outside Heel Hook from 50-50 Guard depends on showing the heel first. Strip one hand with both of yours, turn the foot and set your hips at a right angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the outside heel hook from 50-50 guard. Step-
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from 50-50 Guard",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-50-50-Guard"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-50-50-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-50-50-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-50-50-Guard/Attacker"
     }
   ]
 }

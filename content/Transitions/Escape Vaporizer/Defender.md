@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Vaporizer Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against and capitalize on the Escape Vaporizer in BJJ. Guide to recognizing lockdown release, preventing guard recovery, and advancing position during transition."
+description: "You were caught in the Vaporizer and they are unhooking. Against Escape Vaporizer, drive in chest to chest, block their feet from your hips or knee slice."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend against and capitalize on the Escape Vaporizer in 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Vaporizer Defender",
-  "description": "Learn to defend against and capitalize on the Escape Vaporizer in BJJ. Guide to recognizing lockdown release, preventing guard recovery, and advancing position during transition.",
+  "description": "You were caught in the Vaporizer and they are unhooking. Against Escape Vaporizer, drive in chest to chest, block their feet from your hips or knee slice.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to defend against and capitalize on the Escape Vaporizer in 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

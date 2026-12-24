@@ -1,7 +1,7 @@
 {
   "name": "Guard Recovery from Hindulotine",
   "summary": "Guard Recovery from Hindulotine is a defensive transition where the bottom player abandons a stalled Hindulotine choke, realigns their angled hips, and rebuilds an active open guard before the opponent exploits the exposed flank to pass.",
-  "description": "Master guard recovery from Hindulotine in BJJ. Guide to hip realignment, grip conversion, and open guard reestablishment after a failed choke.",
+  "description": "Guard Recovery from Hindulotine turns a stalled choke into an overhook or collar grip while you square your angled hips and bring your legs back in.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Guard Recovery from Hindulotine Attacker",
-    "description": "Learn to recover guard from Hindulotine as the bottom player in BJJ. Complete guide covering hip realignment, grip conversion, and open guard reestablishment after a failed rotational guillotine.",
+    "description": "Guard Recovery from Hindulotine must fix your turned hips. Block with a leg, keep an overhook or collar grip, square up and bring the far leg back in.",
     "overview": "As the bottom player abandoning Hindulotine control, your primary challenge is the angular hip displacement that the Hindulotine position creates. Unlike a standard guillotine recovery where your hips are relatively square, the Hindulotine's rotational mechanics leave your hips turned at an angle with your body partially exposed on one side. Before you can establish a functional open guard, you must first realign your hips to face the opponent while simultaneously converting your choking grips into defensive frames. The recovery sequence is more complex than standard guillotine recovery because you are managing hip rotation, grip transition, and leg repositioning simultaneously, with the opponent positioned at an angle that favors their passing to your exposed back side.",
     "key_principles": [
       "Prioritize hip realignment before attempting guard recomposition - the angled hip position from the Hindulotine leaves your back exposed to passing and back takes",

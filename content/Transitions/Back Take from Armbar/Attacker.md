@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Armbar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the back take from armbar control in BJJ. Step-by-step guide covering grip transitions, hook threading, and timing for converting armbar defense into dominant back control."
+description: "The Back Take from Armbar gives up a well defended arm. Change your wrist grip, lift the leg off their face and slide a hook in as they roll toward you."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Armbar Attacker",
-  "description": "Learn to execute the back take from armbar control in BJJ. Step-by-step guide covering grip transitions, hook threading, and timing for converting armbar defense into dominant back control.",
+  "description": "The Back Take from Armbar gives up a well defended arm. Change your wrist grip, lift the leg off their face and slide a hook in as they roll toward you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

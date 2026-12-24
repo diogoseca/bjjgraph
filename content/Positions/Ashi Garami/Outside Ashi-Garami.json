@@ -1,7 +1,7 @@
 {
   "name": "Outside Ashi-Garami",
   "slug": "outside-ashi-garami",
-  "description": "Master Outside Ashi-Garami position in BJJ. Strategic guide covering leg entanglement control, heel hooks, transitions, and systematic escapes with complete perspective analysis.",
+  "description": "Outside Ashi-Garami traps a leg in a figure-four from the outside angle. It isolates the limb for heel hooks and ankle locks, or a move to deeper control.",
   "variant_uniqueness": "Outside leg angle enables direct heel hooks",
   "summary": "Outside Ashi-Garami is a leg entanglement that traps an opponent's leg in a figure-four from the outside angle, isolating the limb for heel hooks and ankle locks while serving as a gateway to more dominant entanglements.",
   "overview": "Outside Ashi-Garami is a foundational leg entanglement position in modern Brazilian Jiu-Jitsu where the practitioner controls their opponent's leg from the outside angle, creating opportunities for heel hooks, ankle locks, and transitions to more dominant leg entanglements. This position serves as the gateway to advanced leg lock systems and represents a critical skill set for no-gi and submission-only competition.\n\nThe position is characterized by a figure-4 leg configuration where the attacking practitioner's outside leg crosses over the opponent's thigh while their inside leg triangles underneath the opponent's knee, creating a locked clamp that isolates and controls the limb. The attacking practitioner maintains a perpendicular or diagonal body angle (45-90 degrees) to maximize leverage for submissions and control.\n\nOutside Ashi-Garami exists as both an offensive attacking position (bottom perspective) and a defensive survival position (top perspective). From bottom, practitioners threaten outside heel hooks, straight ankle locks, and transitions to more dominant positions like saddle and inside ashi. From top, practitioners must work systematic escapes to prevent submissions while extracting their trapped leg and recovering advantageous position. Understanding both perspectives is essential for modern no-gi competition where leg entanglements have become increasingly prevalent and sophisticated.",
@@ -54,7 +54,7 @@
   ],
   "top": {
     "name": "Outside Ashi-Garami Top",
-    "description": "Master Outside Ashi-Garami Top defense in BJJ. Complete guide covering leg extraction, counter leg locks, and escape strategies with systematic defensive frameworks.",
+    "description": "Outside Ashi-Garami Top has one of your legs caught while you stay higher. Hide your heel, keep your knee pointing forward and frame on their hips to get out.",
     "tags": [
       "bjj",
       "position",
@@ -451,7 +451,7 @@
   },
   "bottom": {
     "name": "Outside Ashi-Garami Bottom",
-    "description": "Master Outside Ashi-Garami Bottom in BJJ. Complete guide covering leg entanglement control, heel hooks, and transitions with success rates by skill level.",
+    "description": "Outside Ashi-Garami Bottom controls one leg from your back or side. Squeeze the figure-four with no space, angle your hips and stop their knee turning.",
     "tags": [
       "bjj",
       "position",

@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Guillotine Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the guillotine choke from guillotine control. Recognition cues, escape mechanics, and survival strategies."
+description: "Stuck in the Guillotine Choke from Guillotine Control, tuck your chin and fight the clasp with both hands. Posting on their hips can help free your head."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Complete defensive guide against the guillotine choke from guillot
       "name": "When should you tap to a guillotine choke rather than continuing to fight the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if you feel lightheadedness, vision changes (tunneling or darkening), inability to create any defensive movement or progress, or if the choke has been locked for more than 3-4 seconds with full compression and you have no viable escape path remaining. In training, always err on the side of tapping early—there is no training scenario that justifies risking unconsciousness or injury. The 'tough it out' mentality with chokes leads to preventable injuries."
+        "text": "Tap immediately once the choke is locked and you cannot loosen it at once. Do not wait for lightheadedness or vision changes (tunneling or darkening): these mean you are already late. In training, always err on the side of tapping early—there is no training scenario that justifies risking unconsciousness or injury. The 'tough it out' mentality with chokes leads to preventable injuries."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the guillotine choke from guillot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Guillotine Control Defender",
-  "description": "Complete defensive guide against the guillotine choke from guillotine control. Recognition cues, escape mechanics, and survival strategies.",
+  "description": "Stuck in the Guillotine Choke from Guillotine Control, tuck your chin and fight the clasp with both hands. Posting on their hips can help free your head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Complete defensive guide against the guillotine choke from guillot
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Guillotine Control",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Guillotine-Control"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Guillotine-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Guillotine-Control/Defender"
     }
   ]
 }
@@ -238,7 +238,7 @@ The most critical defensive principle is that prevention is vastly easier than e
 - Feeling of compression on one or both sides of your neck as the opponent clasps hands behind your head
 - Your posture being pulled downward with head driven toward opponent's chest or hip
 - Opponent's chest tightening against the back of your head, creating a sealed compression chamber
-- Difficulty breathing or sudden lightheadedness indicating blood flow restriction has begun
+- Difficulty breathing or sudden lightheadedness: you are already late and must tap immediately
 
 
 </section>
@@ -356,7 +356,7 @@ Pass the guard while the opponent maintains the guillotine from bottom, forcing 
 ### 4. Failing to recognize the point of no return and not tapping in time
 
 - **Consequence**: Loss of consciousness, potential brain injury from prolonged blood restriction, and possible tracheal damage from sustained compression
-- **Correction**: If you feel lightheaded, vision narrows, or you cannot create any defensive progress after 3-4 seconds of effort, tap immediately. Your safety is more important than any training round or competition match.
+- **Correction**: If the choke is locked and you cannot loosen it at once, tap immediately; do not wait until you feel lightheaded or your vision narrows. Your safety is more important than any training round or competition match.
 
 ### 5. Holding the guillotine from bottom guard while the opponent passes to side control
 

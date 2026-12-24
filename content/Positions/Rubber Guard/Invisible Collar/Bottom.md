@@ -128,13 +128,13 @@ description: "Invisible Collar bottom perspective: Keep the elbow separated from
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Invisible Collar Bottom",
-      "item": "https://bjjgraph.org/Positions/Invisible-Collar-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Invisible-Collar/Bottom"
     }
   ]
 }

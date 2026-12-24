@@ -1,6 +1,6 @@
 {
   "name": "Elbow Escape from Flattened Half",
-  "description": "Master the elbow escape from flattened half guard in BJJ. Systematic frame insertion and hip movement technique to recover active half guard under pressure.",
+  "description": "The Elbow Escape from Flattened Half wedges your bottom elbow between your hip and their body, then adds small hip escapes and frames to get off your back.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Elbow Escape from Flattened Half Attacker",
-    "description": "Learn to execute the elbow escape from flattened half guard. Systematic frame insertion technique for recovering active half guard position under heavy top pressure in BJJ.",
+    "description": "The Elbow Escape from Flattened Half starts with a small turn onto your side and a fight for the underhook. Wedge your elbow, shrimp and fill each gap.",
     "overview": "Executing the elbow escape from flattened half guard demands patience, precision, and the discipline to commit to incremental gains rather than explosive attempts. As the bottom player, you are operating under significant physical and psychological pressure with restricted breathing, limited visibility from the crossface, and severely compromised mobility. Your success depends on understanding the specific sequence of elbow placement, hip escape, and frame consolidation that progressively rebuilds the space your opponent has collapsed. The technique rewards practitioners who can remain calm under duress and execute methodical movement patterns while their opponent applies sustained forward pressure. Each repetition of the wedge-escape-consolidate cycle compounds your positional gains until functional half guard is restored.",
     "key_principles": [
       "Use your elbow as a structural wedge rather than a push - skeletal alignment resists pressure more efficiently than muscular effort and can be maintained indefinitely",
@@ -378,7 +378,7 @@
   },
   "defender": {
     "name": "Elbow Escape from Flattened Half Defender",
-    "description": "Learn to prevent and counter the elbow escape from flattened half guard. Pressure maintenance techniques and passing strategies to capitalize when opponent attempts frame recovery.",
+    "description": "Passing on top, you meet the Elbow Escape from Flattened Half by driving your hips into the wedge, keeping the crossface or slicing your knee as they move.",
     "overview": "As the top player defending against the elbow escape from flattened half guard, your objective is to maintain the positional advantage you have earned through successful pressure application while advancing toward completing the guard pass. The elbow escape threatens to undo your pressure passing work by systematically recovering the frames and hip mobility that you collapsed to achieve the flattened position. Your defensive strategy centers on recognizing escape attempts early through tactile cues, maintaining dynamic pressure that follows your opponent's movement rather than remaining static, and converting their escape attempts into passing opportunities by capitalizing on the space and angles their movements create. The best defense is often a timely offense, using their escape motion to complete your pass.",
     "key_principles": [
       "Maintain dynamic forward pressure that follows opponent's hip escape movements rather than remaining static in one fixed position",

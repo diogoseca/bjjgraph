@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Double Jump Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the Sweep from Double Jump in BJJ. Learn recognition cues, base recovery techniques, and counter-passing strategies to neutralize explosive sweeps from bottom Double Jump position."
+description: "Facing the Sweep from Double Jump, guard your posting arm. Pull the elbow tight, sprawl your hips back or crossface them while you free your legs."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Master defending the Sweep from Double Jump in BJJ. Learn recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Double Jump Defender",
-  "description": "Master defending the Sweep from Double Jump in BJJ. Learn recognition cues, base recovery techniques, and counter-passing strategies to neutralize explosive sweeps from bottom Double Jump position.",
+  "description": "Facing the Sweep from Double Jump, guard your posting arm. Pull the elbow tight, sprawl your hips back or crossface them while you free your legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Master defending the Sweep from Double Jump in BJJ. Learn recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

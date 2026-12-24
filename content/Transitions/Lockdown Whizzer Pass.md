@@ -4,7 +4,7 @@
 
 ---
 title: "Lockdown Whizzer Pass | BJJ Technique | BJJ Graph"
-description: "Master the Lockdown Whizzer Pass in BJJ. Use overhook control to counter the lockdown underhook, flatten your opponent, and complete the pass to side control."
+description: "The Lockdown Whizzer Pass lets the bottom player take the underhook, then traps it with an overhook. Flatten them, free your leg and settle in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Lockdown Whizzer Pass in BJJ. Use overhook control to c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lockdown Whizzer Pass",
-  "description": "Master the Lockdown Whizzer Pass in BJJ. Use overhook control to counter the lockdown underhook, flatten your opponent, and complete the pass to side control.",
+  "description": "The Lockdown Whizzer Pass lets the bottom player take the underhook, then traps it with an overhook. Flatten them, free your leg and settle in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Lockdown Whizzer Pass in BJJ. Use overhook control to c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown Whizzer Pass", "item": "https://bjjgraph.org/Transitions/Lockdown-Whizzer-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Lockdown Whizzer Pass in BJJ. Use overhook control to c
   "@type": "DefinedTerm",
   "name": "Lockdown Whizzer Pass",
   "description": "The Lockdown Whizzer Pass is a half guard pass where the top player accepts the bottom player's underhook, counters it with an overhook (whizzer), drives shoulder pressure to flatten them, and frees the trapped leg to complete the pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

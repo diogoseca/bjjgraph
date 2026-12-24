@@ -4,7 +4,7 @@
 
 ---
 title: "Monoplata from Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Monoplata from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Monoplata from Guard traps one arm between your legs. Swing your near leg over it, bring the far leg under, sit at a right angle and squeeze slowly."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Monoplata from Guard in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Monoplata from Guard Attacker",
-  "description": "How to execute Monoplata from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Monoplata from Guard traps one arm between your legs. Swing your near leg over it, bring the far leg under, sit at a right angle and squeeze slowly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Monoplata from Guard in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Monoplata from Guard",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Guard/Attacker"
     }
   ]
 }

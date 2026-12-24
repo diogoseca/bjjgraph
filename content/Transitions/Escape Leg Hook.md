@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Leg Hook | BJJ Technique | BJJ Graph"
-description: "Master the Escape Leg Hook in BJJ. Systematic hip escape and frame techniques to free your trapped leg from hook control and recover standard half guard position."
+description: "Escape Leg Hook frees your leg when a passer has hooked it. Frame on their neck, read how it is wrapped, then shrimp in small steps back to Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape Leg Hook in BJJ. Systematic hip escape and frame
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Leg Hook",
-  "description": "Master the Escape Leg Hook in BJJ. Systematic hip escape and frame techniques to free your trapped leg from hook control and recover standard half guard position.",
+  "description": "Escape Leg Hook frees your leg when a passer has hooked it. Frame on their neck, read how it is wrapped, then shrimp in small steps back to Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Escape Leg Hook in BJJ. Systematic hip escape and frame
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Leg Hook", "item": "https://bjjgraph.org/Transitions/Escape-Leg-Hook" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Escape Leg Hook in BJJ. Systematic hip escape and frame
   "@type": "DefinedTerm",
   "name": "Escape Leg Hook",
   "description": "Escape Leg Hook is a methodical guard-recovery sequence from leg-hook bottom that chains defensive frames, incremental hip escapes, and controlled leg extraction to free the trapped leg and restore standard half guard before the top player completes the pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

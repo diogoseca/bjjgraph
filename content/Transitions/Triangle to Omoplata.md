@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Omoplata | BJJ Technique | BJJ Graph"
-description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed triangle chokes into omoplata shoulder locks using opponent's defensive reactions as entry."
+description: "Against a stacking defense, Triangle to Omoplata controls the wrist, unlocks your legs and swings one over their back to attack the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Omoplata",
-  "description": "Learn the Triangle to Omoplata transition in BJJ. Convert failed triangle chokes into omoplata shoulder locks using opponent\u0027s defensive reactions as entry.",
+  "description": "Against a stacking defense, Triangle to Omoplata controls the wrist, unlocks your legs and swings one over their back to attack the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle to Omoplata", "item": "https://bjjgraph.org/Transitions/Triangle-to-Omoplata" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the Triangle to Omoplata transition in BJJ. Convert failed t
   "@type": "DefinedTerm",
   "name": "Triangle to Omoplata",
   "description": "Triangle to Omoplata is a guard submission chain that converts a defended triangle choke into an omoplata shoulder lock, exploiting the opponent's forward-driving stack defense to swing a leg over their back and isolate the trapped arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

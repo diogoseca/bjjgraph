@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Entry to Opponent's Leg Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Counter Entry to Opponent's Leg in BJJ. Recognition cues, defensive options, and escape strategies for preventing 50-50 counter-entry."
+description: "When they try Counter Entry to Opponent's Leg against your ankle lock, keep your far leg tucked and your leg triangle tight, or finish before they enter."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Counter Entry to Opponent's Leg in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Entry to Opponent's Leg Defender",
-  "description": "How to defend against Counter Entry to Opponent's Leg in BJJ. Recognition cues, defensive options, and escape strategies for preventing 50-50 counter-entry.",
+  "description": "When they try Counter Entry to Opponent's Leg against your ankle lock, keep your far leg tucked and your leg triangle tight, or finish before they enter.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "How to defend against Counter Entry to Opponent's Leg in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

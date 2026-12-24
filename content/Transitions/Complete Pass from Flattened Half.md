@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Pass from Flattened Half | BJJ Technique | BJJ Graph"
-description: "Master the complete guard pass from flattened half guard to side control. Step-by-step leg extraction, pressure maintenance, and pass completion techniques."
+description: "The Complete Pass from Flattened Half ends in Side Control. Keep chest pressure and the crossface, block the far hip and cut your trapped knee across."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the complete guard pass from flattened half guard to side c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Pass from Flattened Half",
-  "description": "Master the complete guard pass from flattened half guard to side control. Step-by-step leg extraction, pressure maintenance, and pass completion techniques.",
+  "description": "The Complete Pass from Flattened Half ends in Side Control. Keep chest pressure and the crossface, block the far hip and cut your trapped knee across.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the complete guard pass from flattened half guard to side c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Complete Pass from Flattened Half", "item": "https://bjjgraph.org/Transitions/Complete-Pass-from-Flattened-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the complete guard pass from flattened half guard to side c
   "@type": "DefinedTerm",
   "name": "Complete Pass from Flattened Half",
   "description": "Complete Pass from Flattened Half is the final phase of pressure passing in which the top player extracts their trapped leg from a flattened half guard and consolidates side control while preserving the crossface and chest pressure already established.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

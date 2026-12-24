@@ -4,7 +4,7 @@
 
 ---
 title: "Balloon Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Balloon Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, timing, setups, and defensive counters for all levels."
+description: "The Balloon Sweep pulls them in by the collar, sets an inside butterfly hook and drives your hips up. As they tip over your center, you follow into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Balloon Sweep from Closed Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Balloon Sweep",
-  "description": "Master the Balloon Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, timing, setups, and defensive counters for all levels.",
+  "description": "The Balloon Sweep pulls them in by the collar, sets an inside butterfly hook and drives your hips up. As they tip over your center, you follow into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Balloon Sweep from Closed Guard in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Balloon Sweep", "item": "https://bjjgraph.org/Transitions/Balloon-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Balloon Sweep from Closed Guard in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Balloon Sweep",
   "description": "The Balloon Sweep is a closed guard sweep that explosively extends the hips and lifts with a butterfly hook while pulling the collar, vertically displacing a forward-postured opponent and rotating them over to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

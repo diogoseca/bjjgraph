@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Z-Guard Top in BJJ. Complete guide covering passing strategies, pressure tactics, and transitions. Offensive passing position with systematic breakdown techniques."
+description: "Z-Guard Top presses into the knee shield with low hips and a wide base. Deny the deep underhook and collapse the frame by working the angle of the shin."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Z-Guard Top in BJJ. Complete guide covering passing strateg
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Guard Top",
-  "description": "Master Z-Guard Top in BJJ. Complete guide covering passing strategies, pressure tactics, and transitions. Offensive passing position with systematic breakdown techniques.",
+  "description": "Z-Guard Top presses into the knee shield with low hips and a wide base. Deny the deep underhook and collapse the frame by working the angle of the shin.",
   "alternateName": ["Z Guard"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master Z-Guard Top in BJJ. Complete guide covering passing strateg
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Z-Guard Top",
-      "item": "https://bjjgraph.org/Positions/Z-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Z-Guard/Top"
     }
   ]
 }

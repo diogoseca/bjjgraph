@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Mission Control | BJJ Submission | BJJ Graph"
-description: "Learn the belly down armbar finish from Mission Control in BJJ. Master rubber guard arm isolation, prone finishing mechanics, and essential safety protocols."
+description: "The Belly Down Armbar from Mission Control begins with your leg high across them in rubber guard. Take the wrist, swing over the head and roll prone."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the belly down armbar finish from Mission Control in BJJ. Ma
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Mission Control",
-  "description": "Learn the belly down armbar finish from Mission Control in BJJ. Master rubber guard arm isolation, prone finishing mechanics, and essential safety protocols.",
+  "description": "The Belly Down Armbar from Mission Control begins with your leg high across them in rubber guard. Take the wrist, swing over the head and roll prone.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the belly down armbar finish from Mission Control in BJJ. Ma
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mission Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mission-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mission Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mission-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Learn the belly down armbar finish from Mission Control in BJJ. Ma
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Mission Control",
   "description": "The belly down armbar from Mission Control is a rubber guard arm-lock finish where the bottom player isolates the opponent's arm via high-guard shoulder control, then rotates belly-down to hyperextend the elbow against their hip line.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

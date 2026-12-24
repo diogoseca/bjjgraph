@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Ringworm Guard Bottom in BJJ. Advanced lapel guard with powerful sweeps and back takes. Beginner 35%, Intermediate 50%, Advanced 65% sweep success rates."
+description: "Ringworm Guard Bottom wraps the lapel around the opponent's leg, a step on from Worm Guard. With the wrap tight, that leg cannot get away."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Ringworm Guard Bottom in BJJ. Advanced lapel guard with pow
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm Guard Bottom",
-  "description": "Master Ringworm Guard Bottom in BJJ. Advanced lapel guard with powerful sweeps and back takes. Beginner 35%, Intermediate 50%, Advanced 65% sweep success rates.",
+  "description": "Ringworm Guard Bottom wraps the lapel around the opponent's leg, a step on from Worm Guard. With the wrap tight, that leg cannot get away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Ringworm Guard Bottom in BJJ. Advanced lapel guard with pow
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ringworm Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Ringworm-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ringworm-Guard/Bottom"
     }
   ]
 }

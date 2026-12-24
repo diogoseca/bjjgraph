@@ -1,6 +1,6 @@
 {
   "name": "Leg Drag Counter to Half Guard",
-  "description": "Master the leg drag counter to half guard escape. Step-by-step defense from leg drag bottom to half guard with timing, frames, and leg threading.",
+  "description": "The Leg Drag Counter to Half Guard starts with frames on the passer. You shrimp away, pull your trapped knee back and thread your outside leg through.",
   "tags": [
     "bjj",
     "transition",
@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Leg Drag Counter to Half Guard Attacker",
-    "description": "How to execute Leg Drag Counter to Half Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Leg Drag Counter to Half Guard protects your back first. Time the hip escape to their shifting weight, then lock your legs and fight for an underhook.",
     "overview": "The Leg Drag Counter to Half Guard is an essential defensive technique that allows the bottom player to recover a fighting position from one of the most compromised guard passing scenarios in modern BJJ. When caught in leg drag control, your options are limited—your crossed leg restricts hip mobility, your back is threatened, and traditional guard retention fails. This counter specifically targets the opponent's leg control to recapture half guard, transforming a defensive crisis into a workable position.\n\nThe technique exploits the transitional nature of leg drag control. While the passer maintains significant pressure, they must eventually adjust grips or shift weight to consolidate to side control or pursue the back take. These micro-adjustments create windows where their leg control weakens. By timing your hip movement to these moments and aggressively securing an underhook or knee position, you can thread your outside leg around their near leg and lock in a half guard configuration that stops their passing momentum.\n\nStrategically, this counter represents the middle path between complete guard recovery and accepting an inferior position. Rather than fighting for closed guard (often impossible from leg drag bottom) or conceding to turtle (giving up initiative), recovering half guard maintains your offensive potential while immediately neutralizing the back take threat. From half guard, you have sweeps, back takes, and leg lock entries available—making this counter a crucial bridge technique in any comprehensive guard retention system.",
     "key_principles": [
       "Time your escape attempt to the opponent's weight shifts or grip adjustments",
@@ -361,7 +361,7 @@
   },
   "defender": {
     "name": "Leg Drag Counter to Half Guard Defender",
-    "description": "How to defend against Leg Drag Counter to Half Guard in BJJ. Recognition cues, defensive options, and strategies to maintain leg drag control.",
+    "description": "Stopping the Leg Drag Counter to Half Guard as the passer: press your hips in and keep the dragged leg tight, or move on to Side Control or the back.",
     "overview": "As the top player maintaining leg drag control, your opponent will inevitably attempt to recover half guard by threading their outside leg around yours. Understanding the mechanics of this counter allows you to shut it down before the escape gains momentum. The defender perspective here means you are the passer—the person who established leg drag control and must now prevent the bottom player from recapturing your leg into half guard. Your primary tools are hip pressure, grip retention on the dragged leg, and the ability to advance to a consolidated position before the escape window opens.\n\nThe critical defensive principle is that leg drag control is inherently transitional. If you stall, you create the very weight shifts and grip adjustments that the bottom player exploits. Your defense against this counter is not passive retention of leg drag—it is active advancement toward side control, mount, or back take before the bottom player can establish frames and begin the escape sequence. Recognizing the early signs of the counter (hip escape motion, frame placement at your shoulder, circular knee withdrawal) allows you to preempt the escape with increased pressure or immediate position advancement.",
     "key_principles": [
       "Maintain constant hip pressure on the bottom player to eliminate the space needed for hip escaping and leg threading",

@@ -1,6 +1,6 @@
 {
   "name": "Butterfly Guard to Half Butterfly",
-  "description": "Master the Transition to Half Butterfly in BJJ. Clear one butterfly hook to reach a dominant passing position with systematic pressure and hook neutralization.",
+  "description": "Going from Butterfly Guard to Half Butterfly, you drive your knee to the mat inside one of their hooks and swim the leg past, leaving only one hook.",
   "summary": "Butterfly Guard to Half Butterfly is a guard-passing transition in which the top player neutralizes and clears one of the bottom player's two butterfly hooks, reaching a dominant half-butterfly top position from which higher-percentage passes open up.",
   "tags": [
     "bjj",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Butterfly Guard to Half Butterfly Attacker",
-    "description": "How to execute the Transition to Half Butterfly in BJJ. Systematic hook clearing to convert butterfly guard into a favorable passing position.",
+    "description": "Butterfly Guard to Half Butterfly picks on the weaker hook. Take a crossface or collar grip, load that side, lower your knee and slide your leg through.",
     "overview": "As the attacker executing this transition, your objective is to systematically dismantle the bottom player's butterfly guard by clearing one hook while maintaining upper body control. This converts the position from a dangerous, sweep-heavy guard into an asymmetric configuration where your passing options multiply. The key insight is that you are not trying to pass the guard in one motion. You are removing one layer of the bottom player's defense, creating a position where subsequent passing techniques have dramatically higher success rates. Patience and pressure discipline are more important than speed. Establish your controls, identify the weaker hook, and execute the clearing sequence with deliberate precision.",
     "key_principles": [
       "Establish upper body control before attempting to clear any hook, as uncontrolled clearing invites sweeps",
@@ -385,7 +385,7 @@
   },
   "defender": {
     "name": "Butterfly Guard to Half Butterfly Defender",
-    "description": "How to defend against the Transition to Half Butterfly in BJJ. Maintain butterfly guard hooks and prevent the passer from reaching half butterfly.",
+    "description": "Defend your hooks in Butterfly Guard to Half Butterfly. Sweep where their weight goes, scoot back to replace the hook or frame and slip it in again.",
     "overview": "As the defender in this scenario, you are the bottom player in butterfly guard attempting to prevent the top player from clearing one of your hooks. Your butterfly guard is at its most powerful with both hooks engaged, and losing one hook dramatically reduces your sweeping capability while giving the passer a significant positional advantage. Defense centers on maintaining active hook pressure, disrupting the passer's upper body control that enables the clearing sequence, and having immediate counter-attacks ready when the passer commits weight to one side. Your goal is either to retain full butterfly guard or capitalize on the passer's commitment to the clearing sequence by executing sweeps in the direction of their weight shift.",
     "key_principles": [
       "Maintain active upward pressure through both hooks at all times, never allowing hooks to become passive anchors",

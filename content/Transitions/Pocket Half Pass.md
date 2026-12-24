@@ -4,7 +4,7 @@
 
 ---
 title: "Pocket Half Pass | BJJ Technique | BJJ Graph"
-description: "Master the Pocket Half Pass in BJJ. Complete guide to passing from pocket half guard using underhook pressure, leg extraction, and systematic side control advancement."
+description: "The Pocket Half Pass finishes what a deep underhook and chest pressure began. Free your trapped leg with a knee slice or windshield wiper into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Pocket Half Pass in BJJ. Complete guide to passing from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pocket Half Pass",
-  "description": "Master the Pocket Half Pass in BJJ. Complete guide to passing from pocket half guard using underhook pressure, leg extraction, and systematic side control advancement.",
+  "description": "The Pocket Half Pass finishes what a deep underhook and chest pressure began. Free your trapped leg with a knee slice or windshield wiper into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Pocket Half Pass in BJJ. Complete guide to passing from
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pocket Half Pass", "item": "https://bjjgraph.org/Transitions/Pocket-Half-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Pocket Half Pass in BJJ. Complete guide to passing from
   "@type": "DefinedTerm",
   "name": "Pocket Half Pass",
   "description": "The Pocket Half Pass is the leg-extraction finish that converts a flattened, deep-underhook pocket half guard top position into side control by isolating and clearing the trapped leg while preserving underhook and crossface pressure throughout.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -87,7 +87,7 @@ description: "Master the Pocket Half Pass in BJJ. Complete guide to passing from
 
 Within pressure-passing systems, the Pocket Half Pass occupies the decisive final phase where positional dominance is converted into a completed pass. The passer arrives at this moment having already secured a deep underhook and established flattening pressure against the bottom player from pocket half guard top, and the technique now hinges on extracting the trapped leg without surrendering any of that hard-won control. The defining characteristic is the coordinated use of underhook pulling pressure, crossface control, and methodical trapped leg extraction that prevents the bottom player from recovering guard or executing sweeps during the transition.
 
-Strategically, the Pocket Half Pass addresses the most common stalling point in half guard passing: the final leg extraction. Many practitioners can achieve underhook control and flattening from half guard top, but fail to complete the pass because they rush the leg extraction without maintaining sufficient upper body control. The Pocket Half Pass solves this by establishing a systematic progression where each phase builds on the previous one - flattening the opponent completely, isolating the trapped leg, extracting it through controlled knee movement, and consolidating into side control without leaving space for recovery. Competition data shows that practitioners who master this systematic approach achieve significantly higher pass completion rates than those who rely on explosive or scramble-based passing from this position.
+Strategically, the Pocket Half Pass addresses the most common stalling point in half guard passing: the final leg extraction. Many practitioners can achieve underhook control and flattening from half guard top, but fail to complete the pass because they rush the leg extraction without maintaining sufficient upper body control. The Pocket Half Pass solves this by establishing a systematic progression where each phase builds on the previous one - flattening the opponent completely, isolating the trapped leg, extracting it through controlled knee movement, and consolidating into side control without leaving space for recovery. This systematic approach is more reliable than explosive or scramble-based passing from this position.
 
 The technique draws from fundamental pressure-passing principles while requiring specific adaptations for the pocket half guard configuration. The deep underhook provides superior upper body control compared to standard half guard top, but the bottom player's tight leg entanglement creates additional extraction challenges. Success depends on patient progression through each phase, recognizing that the underhook advantage means the bottom player's only viable defense is preventing leg extraction - which the passer can overcome through systematic weight distribution and controlled hip movement rather than explosive force.
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back | BJJ Submission | BJJ Graph"
-description: "Master the Armbar from Back Control in BJJ. Complete safety guide with setup, execution, and finish. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%."
+description: "The Armbar from Back starts with a rear naked choke threat. When the hand comes up to defend, isolate that arm and move your legs around it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from Back Control in BJJ. Complete safety guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back",
-  "description": "Master the Armbar from Back Control in BJJ. Complete safety guide with setup, execution, and finish. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%.",
+  "description": "The Armbar from Back starts with a rear naked choke threat. When the hand comes up to defend, isolate that arm and move your legs around it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Armbar from Back Control in BJJ. Complete safety guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Back", "item": "https://bjjgraph.org/Submissions/Armbar-from-Back" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Back", "item": "https://bjjgraph.org/Submissions/Armbar/from-Back" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Armbar from Back Control in BJJ. Complete safety guide 
   "@type": "DefinedTerm",
   "name": "Armbar from Back",
   "description": "The Armbar from Back is a joint lock attacked from back control: when the opponent defends the choke and exposes an arm, the attacker isolates it, swings a leg over the head, and extends the hips to hyperextend the elbow.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

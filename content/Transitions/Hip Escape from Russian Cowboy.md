@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Russian Cowboy | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from Russian Cowboy in BJJ. Learn systematic escape mechanics, frame creation, and half guard recovery from single-hook back control."
+description: "Hip Escape from Russian Cowboy attacks the lone hook. Hold the hooking ankle, turn your hips to their free leg side, shrimp out and trap a leg in Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from Russian Cowboy in BJJ. Learn systematic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Russian Cowboy",
-  "description": "Master the hip escape from Russian Cowboy in BJJ. Learn systematic escape mechanics, frame creation, and half guard recovery from single-hook back control.",
+  "description": "Hip Escape from Russian Cowboy attacks the lone hook. Hold the hooking ankle, turn your hips to their free leg side, shrimp out and trap a leg in Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the hip escape from Russian Cowboy in BJJ. Learn systematic
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape from Russian Cowboy", "item": "https://bjjgraph.org/Transitions/Hip-Escape-from-Russian-Cowboy" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the hip escape from Russian Cowboy in BJJ. Learn systematic
   "@type": "DefinedTerm",
   "name": "Hip Escape from Russian Cowboy",
   "description": "The Hip Escape from Russian Cowboy is a defensive escape where the bottom player frames, controls the hooking ankle, and shrimps toward the opponent's free-leg side to clear the single hook and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

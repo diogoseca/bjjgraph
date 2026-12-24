@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Ushiro Kesa Gatame to Side Control transition in BJJ. Complete guide covering rotation mechanics, pressure maintenance, and grip transitions for top control."
+description: "Ushiro Kesa Gatame to Side Control pivots on your chest, stepping the far leg toward their head, then adds a crossface and a block at the hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ushiro Kesa Gatame to Side Control transition in BJJ. C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame to Side Control",
-  "description": "Master the Ushiro Kesa Gatame to Side Control transition in BJJ. Complete guide covering rotation mechanics, pressure maintenance, and grip transitions for top control.",
+  "description": "Ushiro Kesa Gatame to Side Control pivots on your chest, stepping the far leg toward their head, then adds a crossface and a block at the hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Ushiro Kesa Gatame to Side Control transition in BJJ. C
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ushiro Kesa Gatame to Side Control", "item": "https://bjjgraph.org/Transitions/Ushiro-Kesa-Gatame-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Ushiro Kesa Gatame to Side Control transition in BJJ. C
   "@type": "DefinedTerm",
   "name": "Ushiro Kesa Gatame to Side Control",
   "description": "Ushiro Kesa Gatame to Side Control is a top-control transition in which the pinning player rotates from the reverse scarf-hold orientation into standard perpendicular side control, trading the reverse pin's arm isolation for side control's broader submission and mount-advancement options.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

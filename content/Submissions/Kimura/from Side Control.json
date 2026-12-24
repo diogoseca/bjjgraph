@@ -1,7 +1,7 @@
 {
   "name": "Kimura from Side Control",
   "summary": "The Kimura from Side Control is a figure-four shoulder lock from the dominant side-control pin, isolating the opponent's near arm and combining elbow elevation with rotation of the forearm behind the back to torque the shoulder and force the tap.",
-  "description": "Master the Kimura from Side Control in BJJ. Comprehensive guide covering setup, execution, and safety protocols. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.",
+  "description": "The Kimura from Side Control goes for the near arm under chest pressure. Lock the figure-four, lift the elbow and turn the arm behind the back.",
   "tags": [
     "bjj",
     "submission",
@@ -164,7 +164,7 @@
   ],
   "attacker": {
     "name": "Kimura from Side Control Attacker",
-    "description": "How to execute Kimura from Side Control in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "For a Side Control Kimura, reach under the near arm, set your knee by their hip and raise the elbow. Walk toward their head if the finish needs it.",
     "overview": "The Kimura from Side Control is one of the most fundamental and high-percentage shoulder locks in Brazilian Jiu-Jitsu, offering exceptional control and finishing potential from a dominant top position. This submission targets the shoulder joint through figure-four grip mechanics, creating rotational and elevational stress that forces the tap. From side control, the attacker has superior positioning, weight distribution, and multiple angles to establish the lock while the opponent's mobility is severely restricted. The technique's versatility allows for seamless transitions to other submissions, back takes, or positional advancements if the opponent defends. The Kimura grip itself becomes a powerful control mechanism, enabling the top player to manipulate the opponent's posture, break their defensive frames, and create submission opportunities even when the finish isn't immediately available. This makes it an essential tool for maintaining offensive pressure from side control while constantly threatening the finish.",
     "key_principles": [
       "Establish dominant side control with chest pressure before attacking the arm",
@@ -535,7 +535,7 @@
   },
   "defender": {
     "name": "Kimura from Side Control Defender",
-    "description": "How to defend against Kimura from Side Control in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Under a Side Control Kimura, glue your near elbow to your ribs. Hold your belt before the elbow lifts, or turn toward their legs to ease the shoulder.",
     "overview": "Defending the Kimura from Side Control requires immediate recognition and proactive countermeasures, as the submission can be secured rapidly once the figure-four grip is established. The bottom player faces a compounding problem: the dominant side control position already restricts movement, and the Kimura grip adds a direct joint attack on top of positional disadvantage. Successful defense demands understanding the sequential stages of the attack, because each stage has different defensive priorities and escape windows. Early-stage defense focuses on preventing arm isolation and grip establishment through elbow connection and hand fighting. Mid-stage defense involves breaking the figure-four grip or preventing elevation through body positioning and grip defense. Late-stage defense requires emergency measures including turning into the attacker, rolling with the submission, or tapping before injury occurs. The defender must internalize that passive resistance leads to submission - active defense with systematic grip fighting and body movement is essential. The Kimura defense is also deeply connected to side control escape fundamentals, as many successful defenses transition directly into guard recovery or positional reversals.",
     "key_principles": [
       "Keep your near elbow glued to your ribcage to prevent arm isolation - the submission cannot begin without separating your elbow from your body",
@@ -619,9 +619,9 @@
         "correction": "Defend at the earliest possible stage. React to the first recognition cue (opponent reaching for your arm) rather than waiting until the grip is locked. Early-stage defense is 5-10 times more effective than late-stage defense."
       },
       {
-        "error": "Panicking and tapping prematurely when the grip is secured but no actual pressure has been applied",
-        "consequence": "Giving up the submission without the attacker needing to finish, losing the round or match when legitimate escape options were still available",
-        "correction": "Recognize the difference between grip establishment and actual finishing pressure. The grip alone does not cause injury - you have time to defend as long as your elbow has not been elevated and rotated. Stay calm and execute your defensive sequence."
+        "error": "Panicking and exploding against the grip once the figure-four is secured",
+        "consequence": "Panicked, explosive movement wastes energy and gives the attacker the reactions they want, while legitimate escape options were still available",
+        "correction": "Stay calm: keep your elbow glued to your ribs, clasp your hands and turn into the attacker. Once your elbow is lifted or you cannot stop the rotation, tap. An early tap is never an error."
       }
     ],
     "flashcards": [
@@ -643,7 +643,7 @@
       },
       {
         "question": "Kimura, you are caught: when should you tap?",
-        "answer": "You should tap when you feel the combination of elbow elevation and rotational pressure beginning to stress the shoulder joint, particularly if your escape attempts have failed and the attacker has secured hip control with their knee. Warning signals include sharp pain in the anterior shoulder, the feeling of your arm being pushed past its natural range of motion, and the inability to prevent further rotation. Never try to tough it out once genuine shoulder stress is present - the joint can dislocate suddenly without gradual warning. In training, always err on the side of tapping early.",
+        "answer": "You should tap when you feel the combination of elbow elevation and rotational pressure beginning to stress the shoulder joint, particularly if your escape attempts have failed and the attacker has secured hip control with their knee. The signals are rotation you cannot stop and an arm that is being pushed toward the end of its range. Do not wait for sharp pain. Never try to tough it out once genuine shoulder stress is present - the joint can dislocate suddenly without gradual warning. In training, always err on the side of tapping early.",
         "safety_critical": true,
         "answer_line": "Tap at first shoulder stress",
         "distractors": {

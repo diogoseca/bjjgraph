@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back with Legs | BJJ Submission | BJJ Graph"
-description: "Master Armbar from Back with Legs in BJJ. Complete guide with safety protocols, setup from back control, and finishing mechanics. Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Armbar from Back with Legs starts in Back Control. A leg goes over the face while your hips turn, and your legs stop the opponent from rolling out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Armbar from Back with Legs in BJJ. Complete guide with safe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back with Legs",
-  "description": "Master Armbar from Back with Legs in BJJ. Complete guide with safety protocols, setup from back control, and finishing mechanics. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Armbar from Back with Legs starts in Back Control. A leg goes over the face while your hips turn, and your legs stop the opponent from rolling out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Armbar from Back with Legs in BJJ. Complete guide with safe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Back with Legs", "item": "https://bjjgraph.org/Submissions/Armbar-from-Back-with-Legs" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Back with Legs", "item": "https://bjjgraph.org/Submissions/Armbar/from-Back-with-Legs" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master Armbar from Back with Legs in BJJ. Complete guide with safe
   "@type": "DefinedTerm",
   "name": "Armbar from Back with Legs",
   "description": "The Armbar from Back with Legs is a back-control arm lock where the attacker swings one leg over the opponent's head to trap the upper body between the thighs, hyperextending the isolated elbow across the hips without surrendering back position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

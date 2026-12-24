@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against 50-50 Pass in BJJ. Recognition cues, defensive options, and strategies to retain guard or counter from 50-50."
+description: "Defending the 50-50 Pass means keeping the tangle. Sit up into their shoulder pressure, follow their hips with yours and attack the heel as they extract."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against 50-50 Pass in BJJ. Recognition cues, defensi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Pass Defender",
-  "description": "How to defend against 50-50 Pass in BJJ. Recognition cues, defensive options, and strategies to retain guard or counter from 50-50.",
+  "description": "Defending the 50-50 Pass means keeping the tangle. Sit up into their shoulder pressure, follow their hips with yours and attack the heel as they extract.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against 50-50 Pass in BJJ. Recognition cues, defensi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

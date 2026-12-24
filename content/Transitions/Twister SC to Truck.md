@@ -4,7 +4,7 @@
 
 ---
 title: "Twister SC to Truck | BJJ Technique | BJJ Graph"
-description: "Master the Twister Side Control to Truck transition. Learn to deepen leg entanglement and achieve dominant truck position for twister and calf slicer attacks."
+description: "Twister SC to Truck deepens the leg hook you hold. Set a boot on their hip, pivot on it to get behind them and triangle your legs into a figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister Side Control to Truck transition. Learn to deep
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister SC to Truck",
-  "description": "Master the Twister Side Control to Truck transition. Learn to deepen leg entanglement and achieve dominant truck position for twister and calf slicer attacks.",
+  "description": "Twister SC to Truck deepens the leg hook you hold. Set a boot on their hip, pivot on it to get behind them and triangle your legs into a figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Twister Side Control to Truck transition. Learn to deep
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Twister SC to Truck", "item": "https://bjjgraph.org/Transitions/Twister-SC-to-Truck" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Twister Side Control to Truck transition. Learn to deep
   "@type": "DefinedTerm",
   "name": "Twister SC to Truck",
   "description": "Twister SC to Truck is a 10th Planet positional advancement that deepens the Twister Side Control leg hook into a full figure-four entanglement and rotates perpendicular behind the opponent, unlocking the truck's calf slicer, banana split, and back-attack arsenal.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

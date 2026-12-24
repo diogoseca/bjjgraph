@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount to Technical Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master attacking mechanics for the 3-4 Mount to Technical Mount transition. Complete guide covering arm isolation, leg repositioning, timing reads, and submission chain setups from this critical mount advancement."
+description: "The 3-4 Mount to Technical Mount tucks your other leg in as a hook while the posted knee advances. You settle your hips tight against their shoulder."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master attacking mechanics for the 3-4 Mount to Technical Mount tr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount to Technical Mount Attacker",
-  "description": "Master attacking mechanics for the 3-4 Mount to Technical Mount transition. Complete guide covering arm isolation, leg repositioning, timing reads, and submission chain setups from this critical mount advancement.",
+  "description": "The 3-4 Mount to Technical Mount tucks your other leg in as a hook while the posted knee advances. You settle your hips tight against their shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master attacking mechanics for the 3-4 Mount to Technical Mount tr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

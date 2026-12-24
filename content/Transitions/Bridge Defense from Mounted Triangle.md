@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Defense from Mounted Triangle | BJJ Technique | BJJ Graph"
-description: "Master bridge defense from mounted triangle in BJJ. Explosive escape using bridge mechanics to disrupt triangle configuration and recover to safer position."
+description: "Bridge Defense from Mounted Triangle times an angled bridge at their weak side. As the lock loosens you free your arm, back under Mount or into Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master bridge defense from mounted triangle in BJJ. Explosive esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Defense from Mounted Triangle",
-  "description": "Master bridge defense from mounted triangle in BJJ. Explosive escape using bridge mechanics to disrupt triangle configuration and recover to safer position.",
+  "description": "Bridge Defense from Mounted Triangle times an angled bridge at their weak side. As the lock loosens you free your arm, back under Mount or into Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master bridge defense from mounted triangle in BJJ. Explosive esca
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge Defense from Mounted Triangle", "item": "https://bjjgraph.org/Transitions/Bridge-Defense-from-Mounted-Triangle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master bridge defense from mounted triangle in BJJ. Explosive esca
   "@type": "DefinedTerm",
   "name": "Bridge Defense from Mounted Triangle",
   "description": "Bridge Defense from Mounted Triangle is a bottom escape that uses an explosively timed angled bridge into the attacker's weak base to disrupt the triangle lock, extract the trapped arm, and recover toward mount bottom or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

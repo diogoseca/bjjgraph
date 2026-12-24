@@ -1,7 +1,7 @@
 {
   "name": "Short Choke from Cross Body",
   "summary": "The Short Choke from Cross Body is a no-gi blood choke that threads the attacker's forearm under a turtled opponent's chin from the cross body ride, compressing both carotid arteries with driving chest-to-back pressure to force the tap.",
-  "description": "Master the Short Choke from Cross Body Ride in BJJ. Complete guide covering forearm choke mechanics, finishing pressure, and defensive strategies with safety protocols.",
+  "description": "The Short Choke from Cross Body slides your far forearm under a turtled opponent's chin. Control their head first, lock your hands and drive your weight down.",
   "tags": [
     "bjj",
     "submission",
@@ -146,7 +146,7 @@
   ],
   "attacker": {
     "name": "Short Choke from Cross Body Attacker",
-    "description": "Master attacking the Short Choke from Cross Body Ride. Step-by-step forearm choke execution, grip fighting strategies, common counters, and progressive training methods for finishing from the cross body position.",
+    "description": "The Short Choke from Cross Body begins from a ride across their back. Cup the head with your near arm and inch the far forearm under, past their grips.",
     "overview": "Executing the Short Choke from Cross Body requires precise arm threading under the opponent's chin, optimal weight distribution through perpendicular chest-to-back contact, and systematic grip fighting to clear the opponent's defensive hands from the neck. The attacker must maintain heavy cross body pressure throughout the entire submission sequence, using their perpendicular angle to drive the choking forearm into the carotid arteries. Success depends on patience in establishing the choking grip and progressive incremental pressure application rather than relying on explosive force that can be resisted or escaped. The cross body angle provides a unique mechanical advantage where your entire body weight amplifies the forearm compression, making this choke effective even when fatigued or against physically stronger opponents.",
     "key_principles": [
       "Maintain perpendicular chest-to-back pressure throughout the entire choke sequence to maximize body weight transfer into the forearm",
@@ -449,7 +449,7 @@
   },
   "defender": {
     "name": "Short Choke from Cross Body Defender",
-    "description": "Master defending the Short Choke from Cross Body Ride. Recognition cues, grip fighting defense, escape paths, and systematic survival strategies against this high-percentage blood choke.",
+    "description": "Defending the Short Choke from Cross Body, tuck your chin, put both hands on the choking arm and keep your hips moving. Recover half guard or turn into them.",
     "overview": "Defending the Short Choke from Cross Body requires immediate recognition of the choking arm threading under the chin and aggressive two-on-one hand fighting to prevent grip consolidation. The defender must protect the neck as the absolute primary objective while simultaneously working to create space and disrupt the attacker's cross body pressure angle. Understanding the progression from initial arm threading to locked choking position is critical for identifying the shrinking defensive window before the grip becomes inescapable. Once the grip locks behind the neck, defensive options narrow dramatically to tapping, so all defensive effort must be front-loaded into the early stages of the choke setup when the attacker's control is still developing and the forearm position can still be disrupted.",
     "key_principles": [
       "Protect the neck immediately by tucking chin to chest and bringing both hands to the neck area at the first sign of choking arm movement",
@@ -597,7 +597,7 @@
         "answer_line": "Immediately when grip locks in",
         "distractors": {
           "plausible": [
-            "Once your chin gets forced up",
+            "Once your vision starts to narrow",
             "After you try one escape first"
           ],
           "trap": [

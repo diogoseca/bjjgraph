@@ -85,7 +85,7 @@ description: "Defend against the calf slicer from 50-50 Guard with recognition c
       "name": "At what point should you abandon escape attempts and tap to the calf slicer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap when the figure-four lock is fully consolidated around your bent knee, the attacker has secure foot control, hip extension is generating increasing compression against your calf, and your escape attempts over the last three to five seconds have not created measurable progress toward disassembling the lock or extracting your leg. The calf slicer can cause muscle tears and Achilles damage before pain fully registers, so the threshold for tapping should be lower than for joint locks where onset is more gradual."
+        "text": "Tap when the figure-four lock is fully consolidated around your bent knee, the attacker has secure foot control and you cannot loosen the lock or free your leg at once. Do not wait for the compression to build. The calf slicer can cause muscle tears and Achilles damage before pain fully registers, so tap early."
       }
     }
   ]
@@ -123,19 +123,19 @@ description: "Defend against the calf slicer from 50-50 Guard with recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from 50-50 Guard",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-50-50-Guard"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-50-50-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-50-50-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-50-50-Guard/Defender"
     }
   ]
 }

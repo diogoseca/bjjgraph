@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Flattened Half Guard | BJJ Technique | BJJ Graph"
-description: "Learn how to flatten your opponent from half guard top in BJJ. Master crossface pressure, frame destruction, and weight distribution to neutralize bottom defense."
+description: "With Half Guard to Flattened Half Guard you crossface, deny their underhook and walk your hips forward until the knee shield folds and your chest is down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn how to flatten your opponent from half guard top in BJJ. Mas
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Flattened Half Guard",
-  "description": "Learn how to flatten your opponent from half guard top in BJJ. Master crossface pressure, frame destruction, and weight distribution to neutralize bottom defense.",
+  "description": "With Half Guard to Flattened Half Guard you crossface, deny their underhook and walk your hips forward until the knee shield folds and your chest is down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn how to flatten your opponent from half guard top in BJJ. Mas
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Flattened Half Guard", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Flattened-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn how to flatten your opponent from half guard top in BJJ. Mas
   "@type": "DefinedTerm",
   "name": "Half Guard to Flattened Half Guard",
   "description": "Half Guard to Flattened Half Guard is a top-side pressure transition that uses crossface control, underhook denial, and progressive hip pressure to collapse the bottom player's frames and pin them chest-to-chest with the leg still trapped.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

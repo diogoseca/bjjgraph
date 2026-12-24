@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle to Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Turtle to Back Control transition in BJJ. Essential back take from turtle with seatbelt control, hook insertion, and systematic breakdown."
+description: "Turtle to Back Control starts with your chest on their upper back and a seatbelt. Your knee blocks the near hip while you pull them and add the hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Turtle to Back Control transition in BJJ. Essential bac
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle to Back Control",
-  "description": "Master the Turtle to Back Control transition in BJJ. Essential back take from turtle with seatbelt control, hook insertion, and systematic breakdown.",
+  "description": "Turtle to Back Control starts with your chest on their upper back and a seatbelt. Your knee blocks the near hip while you pull them and add the hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Turtle to Back Control transition in BJJ. Essential bac
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Back Control", "item": "https://bjjgraph.org/Transitions/Turtle-to-Back-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Turtle to Back Control transition in BJJ. Essential bac
   "@type": "DefinedTerm",
   "name": "Turtle to Back Control",
   "description": "Turtle to Back Control is a top-turtle back take where the attacker secures a seatbelt grip and blocks the near hip before sequentially inserting hooks, converting an opponent's defensive turtle into the dominant back position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Setup from De La Riva Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Triangle Setup from De La Riva Guard. Step-by-step guide covering arm isolation, posture breaking, and triangle lock mechanics from DLR bottom position."
+description: "Triangle Setup from De La Riva keeps the hook holding them in range while you isolate an arm. Once your legs lock, angle out and pull the head down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Triangle Setup from De La Riva Guard. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Setup from De La Riva Attacker",
-  "description": "Learn to execute the Triangle Setup from De La Riva Guard. Step-by-step guide covering arm isolation, posture breaking, and triangle lock mechanics from DLR bottom position.",
+  "description": "Triangle Setup from De La Riva keeps the hook holding them in range while you isolate an arm. Once your legs lock, angle out and pull the head down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Triangle Setup from De La Riva Guard. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

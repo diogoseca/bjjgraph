@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep from Half | BJJ Technique | BJJ Graph"
-description: "Master the Underhook Sweep from Half Guard in BJJ. Step-by-step execution from Half Guard Bottom to top position with systematic counters and chains."
+description: "The Underhook Sweep from Half Guard shifts your hips out, grips their far hip and bridges onto your shoulder before driving the underhook arm up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Underhook Sweep from Half Guard in BJJ. Step-by-step ex
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep from Half",
-  "description": "Master the Underhook Sweep from Half Guard in BJJ. Step-by-step execution from Half Guard Bottom to top position with systematic counters and chains.",
+  "description": "The Underhook Sweep from Half Guard shifts your hips out, grips their far hip and bridges onto your shoulder before driving the underhook arm up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Underhook Sweep from Half Guard in BJJ. Step-by-step ex
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook Sweep from Half", "item": "https://bjjgraph.org/Transitions/Underhook-Sweep-from-Half" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Underhook Sweep from Half Guard in BJJ. Step-by-step ex
   "@type": "DefinedTerm",
   "name": "Underhook Sweep from Half",
   "description": "The Underhook Sweep from Half Guard is a high-percentage bottom-game reversal in which the bottom player uses a deep underhook on the trapped-leg side, creates an angle, and bridges to off-balance the top player and come up into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

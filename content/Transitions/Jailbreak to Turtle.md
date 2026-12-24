@@ -4,7 +4,7 @@
 
 ---
 title: "Jailbreak to Turtle | BJJ Technique | BJJ Graph"
-description: "Master the Jailbreak to Turtle escape in BJJ. Step-by-step inversion mechanics from half guard bottom to turtle with counters and chain options."
+description: "Jailbreak to Turtle rolls out of a tight half guard. Take a deep underhook, tuck your chin, push off your free leg and granby over onto your knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Jailbreak to Turtle escape in BJJ. Step-by-step inversi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jailbreak to Turtle",
-  "description": "Master the Jailbreak to Turtle escape in BJJ. Step-by-step inversion mechanics from half guard bottom to turtle with counters and chain options.",
+  "description": "Jailbreak to Turtle rolls out of a tight half guard. Take a deep underhook, tuck your chin, push off your free leg and granby over onto your knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Jailbreak to Turtle escape in BJJ. Step-by-step inversi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Jailbreak to Turtle", "item": "https://bjjgraph.org/Transitions/Jailbreak-to-Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Jailbreak to Turtle escape in BJJ. Step-by-step inversi
   "@type": "DefinedTerm",
   "name": "Jailbreak to Turtle",
   "description": "Jailbreak to Turtle is a 10th Planet half guard bottom escape where the bottom player explosively inverts off a deep underhook, converting the passer's forward pressure into rotational momentum to roll through to turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

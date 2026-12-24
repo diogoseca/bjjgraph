@@ -67,6 +67,28 @@ export const controls = [
     [['||this.wrapRef?.current?.dataset?.ngOpen==="faint"||', '||']], 'nothing is graded and nothing is stored'],
   ['open-focus-not-asked-again', 'opening-once.spec.ts', 'its article in before the board',
     [['try{this._reader?.anchor(location.hash)}catch{}', ';']], 'the section named in the address has it'],
+  ['open-hand-x-alone', 'opening-once.spec.ts', "a place.s own page, computer the hand, the film",
+    [['[data-ng-open] [data-hand-close]{visibility:hidden!important}', '']], 'WITH IT'],
+  // SHELL (v1.425.0): the outline a page shows until its app can draw, and the map that takes over from it. (By hand, in the served
+  // prescript.js: the rule kept without data-variant, the picture hung from the middle, no reduced motion, no spa-preserve; each red in "the outline".)
+  ['outline-not-handed-on', 'opening-once.spec.ts', 'the outline, the front page, phone',
+    [[',m<1&&!this._reducedMotion()){t.lineCap', ',!1){t.lineCap']], 'as bright'],
+  ['outline-covered-by-the-app', 'opening-once.spec.ts', 'the outline, the front page, phone',
+    [['style="position:fixed;inset:0;overflow:hidden;font-family:', 'style="position:fixed;inset:0;background:#1a1a2e;overflow:hidden;font-family:']], 'without covering them'],
+  ['outline-late-frame-jumps', 'opening-once.spec.ts', "the outline, a place.s own page, computer",
+    [['Math.min(.25,.02+(t.at-t.t0)/1.3)', '.25']], 'no dot takes a step'],
+  ['outline-fades-by-frames', 'opening-once.spec.ts', "a place.s own page, phone, 5 frames a second",
+    [['Math.max(0,Math.min(.25,t))/1.3', 'Math.max(0,Math.min(.05,t))/1.3']], 'BY THE CLOCK'],
+  ['outline-says-words', 'opening-once.spec.ts', 'the outline, the front page, phone',
+    [['opacity:0;pointer-events:none;">Loading the graph', 'pointer-events:none;">Loading the graph']], 'QUIET'],
+  ['outline-words-at-once', 'opening-once.spec.ts', 'CALM: reduced motion: the page.s colour alone',
+    [], 'WORDS: not at once', [['animation:ngSaid 0s 1s forwards', 'animation:ngSaid 0s 0s forwards']]],
+  ['outline-no-words-in-high-contrast', 'opening-once.spec.ts', 'high contrast: the outline is faint',
+    [], 'after a second they stand', [['(prefers-reduced-motion:reduce),(forced-colors:active){.ng-loading', '(prefers-reduced-motion:reduce){.ng-loading']]],
+  ['outline-in-reduced-motion', 'opening-once.spec.ts', 'CALM: reduced motion: the page.s colour alone',
+    [[',m<1&&!this._reducedMotion()){t.lineCap', ',m<1){t.lineCap']], 'the app draws no outline either'],
+  ['outline-under-a-failed-map', 'opening-once.spec.ts', 'LEAVES: a map whose frames fail',
+    [[',this.wrapRef.current.style.background="#1a1a2e"', '']], 'nothing of the outline'],
   // MAPL1 (v1.417.0): the lights that show direction, on their own layer over the map. (What needs no browser: the 25 in the header
   // of tests/map_lights.test.mjs.)
   ['lights-layer-a-control', 'map-lights.spec.ts', 'the names stand',
@@ -256,7 +278,7 @@ export const controls = [
   // REAL BREAK inherited from bfdfad39d: a reading arrival has intent=true and a live hand. Restoring that
   // gate leaves plain digits dead although the same card plays by mouse (H138 video-cards cross).
   ['reading-intent-blocks-digit', 'submission-choices.spec.ts', 'triangle defender',
-    [['if(d&&!this._reader?.interacting)', 'if(d&&!this._reader?.intent&&!this._reader?.interacting)']],
+    [['if(d&&!this._reader?.interacting&&', 'if(d&&!this._reader?.intent&&!this._reader?.interacting&&']],
     '...and the chosen escape stays on the table'],
   // U109 b (owner, 2026-11-09): the no-video card's ask is the Feedback form about the shown move, reported as a video.
   ['film-suggest-unwired', 'film-suggest.spec.ts', 'about that move at 1440',
@@ -676,17 +698,17 @@ export const controls = [
     [['!this._session.list&&this._barTakes(this._session,a)&&this._masterStep(', '!this._session.list&&this._masterStep(']],
     '→ and ⏎ inside the hold wrote nothing'],
   ['fault-hold-reads-the-clock', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse Show, then a second pointer press 131 ms on',
-    [['||!!(s&&i)&&Math.abs(s-i)<400', '']], 'the second press, made in the hold, wrote nothing'],
+    [['||!!(i&&n)&&Math.abs(i-n)<s', '']], 'the second press, made in the hold, wrote nothing'],
   ['fault-key-hold-reads-the-clock', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse Show, then a second key press 131 ms on',
-    [['||!!(s&&i)&&Math.abs(s-i)<400', '']], 'the second press, made in the hold, wrote nothing'],
+    [['||!!(i&&n)&&Math.abs(i-n)<s', '']], 'the second press, made in the hold, wrote nothing'],
   ['fault-hold-clock-ahead', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse a bar drawn by an event whose clock',
-    [['Math.abs(s-i)<400', 's-i<400']], 'a press after the hold acts, whatever clock drew the bar'],
+    [['Math.abs(i-n)<s', 'i-n<s']], 'a press after the hold acts, whatever clock drew the bar'],
   ['fault-hold-too-long', 'card-faults.spec.ts', "F6, 1440x900, mouse two quick presses on a recall card's Show .its right",
-    [['performance.now()-t?._at<400', 'performance.now()-t?._at<4e3']], 'a press after the hold acts, once'],
+    [['performance.now()-t?._at<s', 'performance.now()-t?._at<4e3']], 'a press after the hold acts, once'],
   ['fault-hold-too-long-keys', 'card-faults.spec.ts', 'F6, 1440x900, mouse the keys keep the same hold',
-    [['let s=e?.timeStamp,i=t?._by;return performance.now()-t?._at<400||', 'let s=e?.timeStamp,i=t?._by;return performance.now()-t?._at<(e?.key==="Enter"?4e3:400)||']], '⏎ after the hold shows it'],   // (⏎'s alone: Space's own hold stays, or "Try again" is what it drops)
+    [['let i=e?.timeStamp,n=t?._by;return performance.now()-t?._at<s||', 'let i=e?.timeStamp,n=t?._by;return performance.now()-t?._at<(e?.key==="Enter"?4e3:s)||']], '⏎ after the hold shows it'],   // (⏎'s alone: Space's own hold stays, or "Try again" is what it drops)
   ['fault-late-press-dropped', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse Show, then a second pointer press 520 ms on',
-    [['Math.abs(s-i)<400', 'Math.abs(s-i)<4e3']], 'a press made after the hold acts, once'],
+    [['Math.abs(i-n)<s', 'Math.abs(i-n)<4e3']], 'a press made after the hold acts, once'],
   ['fault-key-measured-when-gone', 'card-faults.spec.ts', "F5: once the legend's key is gone",
     [['o||n.toggleAttribute("data-away",!this._mapAlone())', 'n.toggleAttribute("data-away",!this._mapAlone())']], 'the key gone: nothing is measured for it'],
   // FAULTS-2 (v1.416.3), one row at least per claim of card-faults-2.spec.ts, and G3's in card-faults.spec.ts
@@ -845,6 +867,37 @@ export const controls = [
     [['padding:16px 8px;margin:-16px -8px;', 'padding:16px 8px;margin:-16px 0;']], 'nothing drawn moves for it'],
   ['form-link-area-greedy', 'list-door.spec.ts', '10\\. the sign-in form.*1280x800',
     [['padding:16px 8px;margin:-16px -8px;', 'padding:40px 8px 16px;margin:-40px -8px -16px;position:relative;']], 'every other control keeps its own'],
+  // THE HALF SECOND AFTER THE HAND SORTED ITSELF (v1.424.8, `_handTakes`)
+  ['press-sort-no-hold', 'press-after-sort.spec.ts', 'a mouse 0.4 s after the sort a press plays nothing',
+    [['_optionCards?.[0]?.card.parentElement,t,500)', '_optionCards?.[0]?.card.parentElement,t,0)']], 'lies now, plays neither'],
+  ['press-sort-no-hold-tap', 'press-after-sort.spec.ts', 'a finger 0.4 s after the sort a tap plays nothing',
+    [['_optionCards?.[0]?.card.parentElement,t,500)', '_optionCards?.[0]?.card.parentElement,t,0)']], 'lies now, plays neither'],
+  ['press-sort-asked-at-release', 'press-after-sort.spec.ts', 'a mouse 0.4 s after the sort a press plays nothing',
+    [['(s.detail?e:!this._handTakes(s))&&s.stopPropagation()', '!this._handTakes(s)&&s.stopPropagation()']], 'lies now, plays neither'],
+  ['press-sort-digit-not-asked', 'press-after-sort.spec.ts', 'a mouse a digit or Enter 0.4 s after the sort plays nothing',
+    [['?.interacting&&this._handTakes(o)){', '?.interacting){']], 'it plays neither'],
+  ['press-sort-enter-not-asked', 'press-after-sort.spec.ts', 'a mouse a digit or Enter 0.4 s after the sort plays nothing',
+    [['(s.detail?e:!this._handTakes(s))&&s.stopPropagation()', 's.detail&&e&&s.stopPropagation()']], 'nor does Enter on the card that stands there'],
+  ['press-sort-clock-not-started', 'press-after-sort.spec.ts', 'a finger 0.4 s after the sort a tap plays nothing',
+    [['!this._handTakes(s))&&s.stopPropagation()},!0),this._drawn(t)}', '!this._handTakes(s))&&s.stopPropagation()},!0)}']], 'the sort began a hold'],
+  // THE WAITS OF v1.424.7: the journeys that no longer stand still for a file they forbid (dsl.ts, boot()), and restart-notice's polls, which
+  // move the game's clock without a pause between two looks. One row for each claim such a wait stands before.
+  ['wait-intro-goes-on-after-esc', 'esc-leaves-roll.spec.ts', '1440x900 Esc at the intro, before the start is picked',
+    [['_bareMap(){this.introDone=!0,', '_bareMap(){']], 'no centre text'],
+  ['wait-intro-goes-on-after-a-press', 'esc-leaves-roll.spec.ts', '390x631 a press on the bare map at the intro, before the start is picked',
+    [['_bareMap(){this.introDone=!0,', '_bareMap(){']], 'no centre text'],
+  ['wait-first-deal-ends-the-session', 'early-presses.spec.ts', 'mouse 1440x900 Master the game opened before the first roll is dealt',
+    [['this._staged!=null||this.startRoll(e,!0)', 'this._staged!=null||this.startRoll(e)']], 'Master the game is still open after the first roll is dealt'],
+  ['wait-unweighted-draw-spends-the-opening', 'coldstart-late-payload.spec.ts', 'a slow link does not latch the newcomer',
+    [['S?"1":"owed"', '"1"']], 'a draw that could not be weighted must not spend the first impression'],
+  ['wait-owed-opening-forgotten', 'coldstart-late-payload.spec.ts', 'the first progress save does not spend',
+    [['this._firstImpressionOwed()||!this._returningVisitor()', '!this._returningVisitor()']], 'the opening they were owed is finally given'],
+  ['wait-restart-never-comes', 'restart-notice.spec.ts', "1440x900 mouse the round's notice is its own",
+    [['this.after(.8,()=>{this.endZoom=!1,this.startRoll()})', 'this.after(.8,()=>{this.endZoom=!1})']], 'the new roll starts'],
+  ['wait-clock-never-given-back', 'restart-notice.spec.ts', "1440x900 mouse, the clock held during the round's end with the drawer open while the verdict is up",
+    [['t?this.pauseTimers():this.resumeTimers(),this.endZoom', 't&&this.pauseTimers(),this.endZoom']], "the round's own restart lands"],
+  ['wait-held-board-stays-away', 'restart-notice.spec.ts', "390x631 touch, the clock held during the round's end the drawer opened while the verdict is up",
+    [['this.endZoom&&this._endBoard(!t))}resetRoll(', '0)}resetRoll(']], 'the article is back'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).

@@ -1,7 +1,7 @@
 {
   "name": "Toe Hold to Ashi Garami",
   "summary": "Toe Hold to Ashi Garami is a leg-lock transition where the attacker abandons a defended toe hold figure-four grip and repositions into inside ashi-garami, preserving leg control while opening straight ankle locks, heel hooks, and kneebars.",
-  "description": "Master Toe Hold to Ashi Garami in BJJ. Complete guide to transitioning from toe hold control into inside ashi-garami for expanded leg lock attack chains.",
+  "description": "Toe Hold to Ashi Garami lets go of a defended toe hold and moves into Inside Ashi-Garami. Clamp with your legs, hook behind the knee and grip the heel.",
   "tags": [
     "transition",
     "leg-locks",
@@ -507,12 +507,12 @@
       },
       {
         "question": "You cannot free your heel as they change grips: what is your secondary defense?",
-        "answer": "If heel extraction fails, immediately shift focus to preventing the inside leg from crossing your hip by framing with your forearm against their knee and hip escaping to create distance. Simultaneously rotate your trapped knee inward to limit heel exposure and begin counter-entangling with your free leg. If the transition completes fully, accept the new position and implement inside ashi-garami bottom defense rather than continuing to fight the transition after it has already succeeded. Energy conservation for the new defensive challenge is critical.",
+        "answer": "If heel extraction fails, immediately shift focus to preventing the inside leg from crossing your hip by framing with your forearm against their knee and hip escaping to create distance. Simultaneously rotate your trapped knee inward to limit heel exposure and begin counter-entangling with your free leg. If the transition completes fully, accept the new position and implement inside ashi-garami bottom defense rather than continuing to fight the transition after it has already succeeded. If they close a grip on your heel and you cannot free it at once, tap.",
         "answer_line": "Block inside leg, rotate knee in",
         "distractors": {
           "plausible": [
             "Keep pulling to free the heel",
-            "Give up and tap immediately"
+            "Turn away and face the mat"
           ],
           "trap": [
             "Straighten leg to create space"

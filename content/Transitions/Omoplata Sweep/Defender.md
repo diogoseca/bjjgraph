@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Omoplata Sweep in BJJ. Recognition cues, defensive options, posture recovery, and escape strategies from the top position."
+description: "Defending the Omoplata Sweep starts with calm, since your reaction powers it. Keep your posture, bend the trapped arm and pull it out before they set up."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend the Omoplata Sweep in BJJ. Recognition cues, defensi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata Sweep Defender",
-  "description": "How to defend the Omoplata Sweep in BJJ. Recognition cues, defensive options, posture recovery, and escape strategies from the top position.",
+  "description": "Defending the Omoplata Sweep starts with calm, since your reaction powers it. Keep your posture, bend the trapped arm and pull it out before they set up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend the Omoplata Sweep in BJJ. Recognition cues, defensi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

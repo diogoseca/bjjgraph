@@ -4,7 +4,7 @@
 
 ---
 title: "Smash Pocket Half | BJJ Technique | BJJ Graph"
-description: "Master the Smash Pocket Half pass in BJJ. Pressure-based technique to neutralize the deep underhook pocket half guard and flatten the opponent for passing."
+description: "The Smash Pocket Half collapses their hip frame before removing the underhook, then pins the near shoulder to leave them in Flattened Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Smash Pocket Half pass in BJJ. Pressure-based technique
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash Pocket Half",
-  "description": "Master the Smash Pocket Half pass in BJJ. Pressure-based technique to neutralize the deep underhook pocket half guard and flatten the opponent for passing.",
+  "description": "The Smash Pocket Half collapses their hip frame before removing the underhook, then pins the near shoulder to leave them in Flattened Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Smash Pocket Half pass in BJJ. Pressure-based technique
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash Pocket Half", "item": "https://bjjgraph.org/Transitions/Smash-Pocket-Half" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Smash Pocket Half pass in BJJ. Pressure-based technique
   "@type": "DefinedTerm",
   "name": "Smash Pocket Half",
   "description": "The Smash Pocket Half is a pressure-passing technique from Pocket Half Guard Top that progressively collapses the bottom player's deep underhook and hip-frame pocket, flattening them into Flattened Half Guard where conventional passes open up.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

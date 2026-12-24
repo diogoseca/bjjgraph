@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Shoulder of Justice | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Shoulder of Justice in BJJ. Complete guide covering shoulder lock mechanics, grip sequences, finishing details, and escape strategies."
+description: "The Kimura from Shoulder of Justice waits for them to push your shoulder off their jaw. Catch that wrist, pin it by the hip, lock the figure four and turn."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Shoulder of Justice in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Shoulder of Justice",
-  "description": "Master the Kimura from Shoulder of Justice in BJJ. Complete guide covering shoulder lock mechanics, grip sequences, finishing details, and escape strategies.",
+  "description": "The Kimura from Shoulder of Justice waits for them to push your shoulder off their jaw. Catch that wrist, pin it by the hip, lock the figure four and turn.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Shoulder of Justice in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Shoulder of Justice", "item": "https://bjjgraph.org/Submissions/Kimura-from-Shoulder-of-Justice" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Shoulder of Justice", "item": "https://bjjgraph.org/Submissions/Kimura/from-Shoulder-of-Justice" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Kimura from Shoulder of Justice in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Kimura from Shoulder of Justice",
   "description": "The Kimura from Shoulder of Justice is a figure-four shoulder lock attacked from high-pressure side control when crushing jaw pressure provokes the opponent to extend their near arm, exposing it to forced internal rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

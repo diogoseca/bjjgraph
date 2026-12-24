@@ -155,7 +155,7 @@ description: "Execute the Frame from Shoulder of Justice as the bottom player. S
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

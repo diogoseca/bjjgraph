@@ -1,7 +1,7 @@
 {
   "name": "Rear Naked Choke from Rodeo",
   "summary": "Rear Naked Choke from Rodeo is a strangle finished from the Rodeo Ride turtle-attack position, where the top player threads a forearm under the chin to compress both carotid arteries while riding the opponent's back without hooks.",
-  "description": "Master the Rear Naked Choke from Rodeo Ride in BJJ. Complete guide covering finishing mechanics, control strategies, and defensive escapes from this turtle attack position.",
+  "description": "The Rear Naked Choke from Rodeo works on a turtled opponent without hooks, so balance matters. Ride chest to back, hold the near arm and reach under the chin.",
   "tags": [
     "bjj",
     "submission",
@@ -161,7 +161,7 @@
   ],
   "attacker": {
     "name": "Rear Naked Choke from Rodeo Attacker",
-    "description": "Learn to finish the Rear Naked Choke from Rodeo Ride. Step-by-step guide covering grip mechanics, control maintenance, and high-percentage finishing sequences from turtle top position.",
+    "description": "The Rear Naked Choke from Rodeo keeps your lopsided ride while you finish. Press your hips in, slide the choking arm under the chin and lock behind the head.",
     "overview": "Executing the Rear Naked Choke from Rodeo Ride requires integrating positional control with finishing mechanics in a dynamic, transitional context. Unlike the standard RNC from established back control where hooks and seat belt provide a stable platform, this variation demands that you maintain the asymmetric Rodeo Ride control while threading the choking arm and completing the strangle. The key challenge is timing your choke entry to coincide with moments when your positional control is strongest—typically after you have compromised the opponent's base through pressure cycling and secured near-arm control. Success depends on your ability to maintain chest-to-back pressure throughout the entire finishing sequence, using hip weight and leg positioning to prevent escape rather than relying on hooks you do not have. Advanced practitioners treat the choke entry as part of a broader attacking sequence where the threat of back takes, calf slicers, and crucifix entries forces the opponent into defensive dilemmas that expose the neck.",
     "key_principles": [
       "Maintain chest-to-back pressure throughout the entire choking sequence to prevent the opponent from creating escape space or changing angle",
@@ -341,7 +341,7 @@
       },
       {
         "question": "Why must near-arm control be established before initiating the choke entry from Rodeo Ride?",
-        "answer": "The near arm is the opponent's most effective defensive tool from turtle bottom. A free near arm allows the opponent to post on the mat creating frames that generate space, reach back to fight your choking hand with two-on-one grips, and create the structural foundation for standing escapes or rolls. Removing near-arm control before attacking the neck eliminates these defensive options simultaneously, leaving the opponent with far fewer tools to prevent the choke from being established. Statistically, choke completion rates from Rodeo Ride more than double when near-arm control is secured first.",
+        "answer": "The near arm is the opponent's most effective defensive tool from turtle bottom. A free near arm allows the opponent to post on the mat creating frames that generate space, reach back to fight your choking hand with two-on-one grips, and create the structural foundation for standing escapes or rolls. Taking control of the near arm before attacking the neck removes these defensive options at once, leaving the opponent with far fewer tools to prevent the choke from being established.",
         "answer_line": "Removes their main defense tool",
         "distractors": {
           "plausible": [

@@ -1,7 +1,7 @@
 {
   "name": "North-South Choke from Side Control",
   "summary": "The North-South Choke from Side Control is a blood choke that threads the choking arm under the opponent's near-side neck during the transition toward north-south, occluding both carotid arteries with the bicep and the attacker's shoulder.",
-  "description": "Master the North-South Choke from Side Control in BJJ. Learn the transition, grip mechanics, shoulder pressure, and finishing details for this high-percentage blood choke.",
+  "description": "The North-South Choke from Side Control clears their near arm, slides your crossface arm under the neck and tightens as you walk round toward their head.",
   "tags": [
     "bjj",
     "submission",
@@ -138,7 +138,7 @@
   ],
   "attacker": {
     "name": "from Side Control Attacker",
-    "description": "Complete attacking guide for the North-South Choke from Side Control. Step-by-step transition, grip threading, shoulder pressure, and finishing mechanics.",
+    "description": "The North-South Choke from Side Control doubles as a move to North-South. Thread your arm deep under the neck first, then walk round with your chest heavy.",
     "overview": "Attacking with the North-South Choke from Side Control requires mastering a seamless transition that doubles as a submission entry. The attacker begins in standard side control with a strong crossface and near-side underhook or hip block, then initiates a controlled walk toward north-south while threading the choking arm underneath the opponent's neck. The critical skill is maintaining constant chest pressure throughout the transition so the opponent cannot create space or insert defensive frames. The finish relies on bilateral carotid compression — the choking arm handles one side while the shoulder and body weight handle the other — making it one of the tightest blood chokes available from top position. Timing the arm thread with the body rotation is what separates successful attempts from those that stall in a loose north-south position.",
     "key_principles": [
       "Maintain constant chest-to-chest pressure throughout the entire transition from side control to the choking position, never allowing space for the opponent to insert frames",
@@ -453,7 +453,7 @@
   },
   "defender": {
     "name": "from Side Control Defender",
-    "description": "Complete defensive guide against the North-South Choke from Side Control. Recognition cues, prevention timing, escape techniques, and guard recovery strategies.",
+    "description": "Defending the North-South Choke from Side Control means stopping their walk toward your head. Frame on their hips, shrimp away and keep your near arm tight.",
     "overview": "Defending against the North-South Choke from Side Control requires early recognition and proactive prevention rather than reactive escaping. Once the choking arm is threaded deep and the attacker's body weight has settled into the north-south angle, escape becomes extremely difficult — the bilateral carotid compression engages quickly and the sprawled position eliminates leverage for bridging or shrimping. The primary defensive window occurs during the transition phase, before the arm thread is complete and while the attacker is still walking their body from side control toward north-south. At this stage, the defender can insert frames, turn into the attacker, or create enough space to recover guard. Understanding the warning signs — the crossface deepening, the body starting to rotate, the near-side arm being cleared — gives the defender critical seconds to mount a defense before the choke becomes inescapable.",
     "key_principles": [
       "Defend early during the transition phase rather than waiting until the choke is locked — the window for escape closes rapidly once the arm is threaded",
@@ -556,7 +556,7 @@
       },
       {
         "question": "North-South Choke: when should you tap?",
-        "answer": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot breathe or feel lightheadedness beginning. Do not wait to see if you can escape — blood chokes produce unconsciousness within 5-10 seconds. Use rapid hand taps on the opponent's body, verbal tap, or rapid foot taps on the mat. If your arms are trapped, use verbal submission loudly. The key is tapping before you feel yourself fading, as reaction time decreases as consciousness diminishes.",
+        "answer": "Tap immediately when you feel bilateral pressure on both sides of your neck. Do not wait to see if you can escape, or for lightheadedness to begin — blood chokes produce unconsciousness within 5-10 seconds. Use rapid hand taps on the opponent's body, verbal tap, or rapid foot taps on the mat. If your arms are trapped, use verbal submission loudly. The key is tapping before you feel yourself fading, as reaction time decreases as consciousness diminishes.",
         "safety_critical": true,
         "answer_line": "Tap at first bilateral pressure",
         "distractors": {

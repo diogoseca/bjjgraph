@@ -4,7 +4,7 @@
 
 ---
 title: "Complete Triangle Escape | BJJ Technique | BJJ Graph"
-description: "Master the complete triangle escape in BJJ. Step-by-step guide to posture recovery, stacking mechanics, and arm extraction for reliable triangle defense."
+description: "The Complete Triangle Escape stacks forward and circles toward your trapped arm side until there is space to rotate the arm out and pull your head clear."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the complete triangle escape in BJJ. Step-by-step guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Complete Triangle Escape",
-  "description": "Master the complete triangle escape in BJJ. Step-by-step guide to posture recovery, stacking mechanics, and arm extraction for reliable triangle defense.",
+  "description": "The Complete Triangle Escape stacks forward and circles toward your trapped arm side until there is space to rotate the arm out and pull your head clear.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the complete triangle escape in BJJ. Step-by-step guide to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Complete Triangle Escape", "item": "https://bjjgraph.org/Transitions/Complete-Triangle-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the complete triangle escape in BJJ. Step-by-step guide to 
   "@type": "DefinedTerm",
   "name": "Complete Triangle Escape",
   "description": "The Complete Triangle Escape is the finishing sequence of triangle defense in which the trapped grappler stacks forward, circles toward the trapped-arm side, and rotates the arm free to break the lock and settle into closed guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

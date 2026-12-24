@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Leg Hook Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Counter Leg Hook from bottom position. Strip the hook, create frames, and escape to turtle or recover half guard against passing pressure."
+description: "The Counter Leg Hook starts under Leg Hook: as they commit to the pass, strip the hook with your free leg and escape at right angles to their pressure."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Counter Leg Hook from bottom position. Strip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Leg Hook Attacker",
-  "description": "Learn to execute the Counter Leg Hook from bottom position. Strip the hook, create frames, and escape to turtle or recover half guard against passing pressure.",
+  "description": "The Counter Leg Hook starts under Leg Hook: as they commit to the pass, strip the hook with your free leg and escape at right angles to their pressure.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Counter Leg Hook from bottom position. Strip 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

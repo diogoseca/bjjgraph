@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Escape from SLX | BJJ Technique | BJJ Graph"
-description: "Master the Standing Escape from Single Leg X-Guard. Learn proper base mechanics, hook clearing sequences, and leg extraction to safely return to standing."
+description: "A Standing Escape from SLX plants your free foot, breaks their grips and clears the hip hook before the ankle wrap, so your leg can step back and out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing Escape from Single Leg X-Guard. Learn proper b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Escape from SLX",
-  "description": "Master the Standing Escape from Single Leg X-Guard. Learn proper base mechanics, hook clearing sequences, and leg extraction to safely return to standing.",
+  "description": "A Standing Escape from SLX plants your free foot, breaks their grips and clears the hip hook before the ankle wrap, so your leg can step back and out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Standing Escape from Single Leg X-Guard. Learn proper b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Escape from SLX", "item": "https://bjjgraph.org/Transitions/Standing-Escape-from-SLX" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Standing Escape from Single Leg X-Guard. Learn proper b
   "@type": "DefinedTerm",
   "name": "Standing Escape from SLX",
   "description": "The Standing Escape from SLX is a defensive disengagement in which the top player, trapped in Single Leg X-Guard, systematically clears the opponent's hooks and extracts the trapped leg to return to neutral standing instead of passing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Posture from Anaconda Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Frame and Posture escape from Anaconda Control. Systematic framing techniques and posture recovery for transitioning from anaconda bottom to front headlock defense."
+description: "Frame and Posture from Anaconda begins with your chin tucked. Frame their shoulder, not the choking arm, shift your hips away and slide your head out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Frame and Posture escape from Anaconda Contro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Posture from Anaconda Attacker",
-  "description": "Learn to execute the Frame and Posture escape from Anaconda Control. Systematic framing techniques and posture recovery for transitioning from anaconda bottom to front headlock defense.",
+  "description": "Frame and Posture from Anaconda begins with your chin tucked. Frame their shoulder, not the choking arm, shift your hips away and slide your head out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Frame and Posture escape from Anaconda Contro
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -341,7 +341,7 @@ Positional sparring from anaconda control bottom with opponent working to finish
 
 <p class="section-subtitle">What are the safety concerns for Frame and Posture from Anaconda?</p>
 
-Frame and Posture from Anaconda involves defending against an active blood choke that can cause unconsciousness within seconds when fully locked. Always tap immediately if you experience lightheadedness, tunnel vision, or loss of cognitive clarity during the escape attempt. In training, start drilling from loosely established anaconda positions and progressively increase tightness across sessions. Partners holding anaconda control must release immediately upon any tap signal and monitor for signs of distress including facial color changes and loss of muscular tension. Never attempt to power through a fully consolidated anaconda choke to practice this escape—the technique is most effective and safest to drill from early-stage anaconda control before the choke reaches maximum compression depth.
+Frame and Posture from Anaconda involves defending against an active blood choke that can cause unconsciousness within seconds when fully locked. Always tap as soon as the choke is locked and your frames do not relieve it. Lightheadedness, tunnel vision, or loss of cognitive clarity mean you are already late. In training, start drilling from loosely established anaconda positions and progressively increase tightness across sessions. Partners holding anaconda control must release immediately upon any tap signal and monitor for signs of distress including facial color changes and loss of muscular tension. Never attempt to power through a fully consolidated anaconda choke to practice this escape—the technique is most effective and safest to drill from early-stage anaconda control before the choke reaches maximum compression depth.
 
 </section>
 

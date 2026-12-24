@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle | BJJ Technique | BJJ Graph"
-description: "Master Mounted Triangle from Modified Mount. Step-by-step entry from mount to triangle control with arm isolation, angle cutting, and finishing mechanics."
+description: "The Mounted Triangle starts in Modified Mount. You isolate one arm, angle your hips toward it, swing your posted leg over their head and lock a figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mounted Triangle from Modified Mount. Step-by-step entry fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle",
-  "description": "Master Mounted Triangle from Modified Mount. Step-by-step entry from mount to triangle control with arm isolation, angle cutting, and finishing mechanics.",
+  "description": "The Mounted Triangle starts in Modified Mount. You isolate one arm, angle your hips toward it, swing your posted leg over their head and lock a figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Mounted Triangle from Modified Mount. Step-by-step entry fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mounted Triangle", "item": "https://bjjgraph.org/Transitions/Mounted-Triangle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Mounted Triangle from Modified Mount. Step-by-step entry fr
   "@type": "DefinedTerm",
   "name": "Mounted Triangle",
   "description": "The Mounted Triangle is a mount-attack transition in which you isolate the opponent's head and one arm from Modified Mount, then swing a leg over to lock a figure-four triangle, fusing top control with an immediate strangle and armbar threat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -160,7 +160,7 @@ The Mounted Triangle also serves as an excellent positional anchor—even if the
 
 - Cut the angle by walking your hips perpendicular to opponent's body for maximum choking pressure
 
-- Lock the triangle high on the neck with the blade of your calf across the carotid arteries
+- Lock the triangle high on the neck with your calf across the back of it and your thigh tight against the side
 
 - Use your free leg to post for base adjustments and to prevent rolling escapes
 

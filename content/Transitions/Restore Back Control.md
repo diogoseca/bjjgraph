@@ -4,7 +4,7 @@
 
 ---
 title: "Restore Back Control | BJJ Technique | BJJ Graph"
-description: "Master Restore Back Control in BJJ. Re-establish hooks and seat belt when opponent partially escapes back control through hook re-insertion, grip recovery, and hip adjustment."
+description: "Restore Back Control wins the position back while they escape. Glue your chest to their back, follow their hips and put the bottom hook in before the top one."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Restore Back Control in BJJ. Re-establish hooks and seat be
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Restore Back Control",
-  "description": "Master Restore Back Control in BJJ. Re-establish hooks and seat belt when opponent partially escapes back control through hook re-insertion, grip recovery, and hip adjustment.",
+  "description": "Restore Back Control wins the position back while they escape. Glue your chest to their back, follow their hips and put the bottom hook in before the top one.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Restore Back Control in BJJ. Re-establish hooks and seat be
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Restore Back Control", "item": "https://bjjgraph.org/Transitions/Restore-Back-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Restore Back Control in BJJ. Re-establish hooks and seat be
   "@type": "DefinedTerm",
   "name": "Restore Back Control",
   "description": "Restore Back Control is the recovery transition where an attacker re-establishes full back control—re-inserting hooks, recovering grips, and tightening chest connection—after an opponent partially escapes by clearing a hook or stripping the seat belt.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

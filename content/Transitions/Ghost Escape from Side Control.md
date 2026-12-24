@@ -4,7 +4,7 @@
 
 ---
 title: "Ghost Escape from Side Control | BJJ Technique | BJJ Graph"
-description: "Learn the Ghost Escape from Side Control in BJJ. Expert guide covering turning mechanics, knee threading, and direct guard recovery techniques for all levels."
+description: "The Ghost Escape from Side Control turns your hips away with the crossface and threads your near knee during the turn, so you land in open guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Ghost Escape from Side Control in BJJ. Expert guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ghost Escape from Side Control",
-  "description": "Learn the Ghost Escape from Side Control in BJJ. Expert guide covering turning mechanics, knee threading, and direct guard recovery techniques for all levels.",
+  "description": "The Ghost Escape from Side Control turns your hips away with the crossface and threads your near knee during the turn, so you land in open guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Ghost Escape from Side Control in BJJ. Expert guide cove
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ghost Escape from Side Control", "item": "https://bjjgraph.org/Transitions/Ghost-Escape-from-Side-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn the Ghost Escape from Side Control in BJJ. Expert guide cove
   "@type": "DefinedTerm",
   "name": "Ghost Escape from Side Control",
   "description": "The Ghost Escape from Side Control is a turn-away escape where the bottom player rotates with the crossface and threads the near knee through during the turn to recover directly to open guard, bypassing turtle exposure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

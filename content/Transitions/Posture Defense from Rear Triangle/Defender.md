@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Defense from Rear Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to maintain rear triangle control when opponent attempts posture defense. Counter-techniques, re-tightening methods, and transition options to prevent escape."
+description: "When they use Posture Defense from Rear Triangle, squeeze your knees, pull their head forward and angle toward the trapped arm before they sit up."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to maintain rear triangle control when opponent attempts pos
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Defense from Rear Triangle Defender",
-  "description": "Learn to maintain rear triangle control when opponent attempts posture defense. Counter-techniques, re-tightening methods, and transition options to prevent escape.",
+  "description": "When they use Posture Defense from Rear Triangle, squeeze your knees, pull their head forward and angle toward the trapped arm before they sit up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to maintain rear triangle control when opponent attempts pos
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

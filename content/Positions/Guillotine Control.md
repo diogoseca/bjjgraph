@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Control | BJJ Position Guide | BJJ Graph"
-description: "Master Guillotine Control position in BJJ. Complete strategic guide covering setup mechanics, grip variations, and finishing paths from both bottom and top perspectives."
+description: "Guillotine Control is a front headlock attack that wraps the neck and clasps the hands. The choke threat is instant, so the trapped player must defend the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Guillotine Control position in BJJ. Complete strategic guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Control",
-  "description": "Master Guillotine Control position in BJJ. Complete strategic guide covering setup mechanics, grip variations, and finishing paths from both bottom and top perspectives.",
+  "description": "Guillotine Control is a front headlock attack that wraps the neck and clasps the hands. The choke threat is instant, so the trapped player must defend the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Guillotine Control position in BJJ. Complete strategic guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Control", "item": "https://bjjgraph.org/Positions/Guillotine-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Guillotine Control position in BJJ. Complete strategic guid
   "@type": "DefinedTerm",
   "name": "Guillotine Control",
   "description": "Guillotine Control is a front-headlock attacking position where one player encircles the opponent's neck and clasps the hands to threaten an immediate choke, forcing the trapped opponent to defend their neck and their position at once.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

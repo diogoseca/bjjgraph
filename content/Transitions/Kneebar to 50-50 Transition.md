@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar to 50-50 Transition | BJJ Technique | BJJ Graph"
-description: "Master the kneebar to 50-50 transition in BJJ. Learn to flow from defended kneebar control into 50-50 guard for heel hooks and leg attack chains."
+description: "The Kneebar to 50-50 Transition answers a bent knee that stops your finish. You thread your legs into 50-50 Guard before letting the kneebar arm grips go."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar to 50-50 transition in BJJ. Learn to flow from 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar to 50-50 Transition",
-  "description": "Master the kneebar to 50-50 transition in BJJ. Learn to flow from defended kneebar control into 50-50 guard for heel hooks and leg attack chains.",
+  "description": "The Kneebar to 50-50 Transition answers a bent knee that stops your finish. You thread your legs into 50-50 Guard before letting the kneebar arm grips go.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the kneebar to 50-50 transition in BJJ. Learn to flow from 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar to 50-50 Transition", "item": "https://bjjgraph.org/Transitions/Kneebar-to-50-50-Transition" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the kneebar to 50-50 transition in BJJ. Learn to flow from 
   "@type": "DefinedTerm",
   "name": "Kneebar to 50-50 Transition",
   "description": "The Kneebar to 50-50 Transition is a leg-lock conversion in which a top-position kneebar attacker, facing a strong bent-knee defense, threads into a symmetrical 50-50 entanglement to open fresh heel hook, calf slicer, and back-take attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

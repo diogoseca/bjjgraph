@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker's approach to transitioning from Kesa Gatame to Side Control. Step-by-step grip changes, hip rotation mechanics, and pressure maintenance for seamless positional advancement."
+description: "Kesa Gatame to Side Control swaps the scarf hold angle for chest to chest contact. Settle the pin, start the crossface and only then free the trapped arm."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Master the attacker's approach to transitioning from Kesa Gatame t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Side Control Attacker",
-  "description": "Master the attacker's approach to transitioning from Kesa Gatame to Side Control. Step-by-step grip changes, hip rotation mechanics, and pressure maintenance for seamless positional advancement.",
+  "description": "Kesa Gatame to Side Control swaps the scarf hold angle for chest to chest contact. Settle the pin, start the crossface and only then free the trapped arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Master the attacker's approach to transitioning from Kesa Gatame t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

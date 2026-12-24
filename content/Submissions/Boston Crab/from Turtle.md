@@ -4,7 +4,7 @@
 
 ---
 title: "Boston Crab from Turtle | BJJ Submission | BJJ Graph"
-description: "Master Boston Crab submission in BJJ. Complete guide covering setup, execution, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%."
+description: "The Boston Crab from Turtle controls both legs from behind. Step over the body, turn around and sit back slowly, because the lower spine takes the load."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Boston Crab submission in BJJ. Complete guide covering setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boston Crab from Turtle",
-  "description": "Master Boston Crab submission in BJJ. Complete guide covering setup, execution, safety protocols. Success rates: Beginner 20%, Intermediate 35%, Advanced 50%.",
+  "description": "The Boston Crab from Turtle controls both legs from behind. Step over the body, turn around and sit back slowly, because the lower spine takes the load.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Boston Crab submission in BJJ. Complete guide covering setu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Boston Crab from Turtle", "item": "https://bjjgraph.org/Submissions/Boston-Crab-from-Turtle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Boston Crab from Turtle", "item": "https://bjjgraph.org/Submissions/Boston-Crab/from-Turtle" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Boston Crab submission in BJJ. Complete guide covering setu
   "@type": "DefinedTerm",
   "name": "Boston Crab from Turtle",
   "description": "The Boston Crab from Turtle is a spinal-compression submission where the attacker captures both of a turtled opponent's ankles, steps over the body, and sits back to hyperextend their lumbar spine into a forced backward arch.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
