@@ -15,7 +15,7 @@
 //   fixture supplies the Supabase config, or they stub PostHog after boot), so v1.263.3 moved them to S with reasons
 //   that say what they check, and dropped "the affiliate stamp" from D: no row reads a stamped link, which the static
 //   deploy gates (check_affiliate_surface.py --built, check_systems_payload.py) check instead.
-// Every other journey still runs, unchanged, in e2e-full.yml's five core shards: on every PR into dev and main, and
+// Every other journey still runs, unchanged, in e2e-full.yml's core shards: on every PR into dev and main, and
 // since this change on every push to dev (one concurrency group, so a burst of merges costs one run). A promotion
 // to production takes only a commit whose push-run e2e-full is green (CLAUDE.md, Shipping).
 //
@@ -335,7 +335,8 @@ export const tripwireExit = (time, count) => (time.level === "error" || !count.o
 //   no parents             fails closed, and says why it usually happens: a SHALLOW checkout (deploy.yaml checks out
 //                          with fetch-depth: 0, which is what lets the rule see a merge's parents); an octopus merge
 //                          fails closed too: no promotion shape this repo makes.
-// Which runs count: event push (dev's merges) or workflow_dispatch (the way to get one by hand), conclusion success.
+// Which runs count: event push (dev's merges) or workflow_dispatch (the way to get one by hand), conclusion success, and
+// WHOLE: every group of the suite in it, green (v1.424.7, evaluateGroups below).
 // A pull_request run tested a merge ref, not this commit, so it never counts. ONE RUN PER BURST, deliberately: dev's
 // push-runs share a concurrency group with cancel-in-progress, so a commit followed by another merge before its run
 // finishes keeps a CANCELLED run. The rule then takes the newest dev commit with a green run, and the failure message
@@ -347,6 +348,43 @@ const COUNTED_EVENTS = ["push", "workflow_dispatch"];
 // A CHOICE: twenty weeks of keepalive commits with no promotion in between; past that the rule fails closed rather
 // than walk an unbounded history (a promotion resets it).
 const KEEPALIVE_WALK = 20;
+
+// THE GROUPS OF A FULL RUN (v1.424.7). GitHub calls a run green when every job IT HAS ended green or was skipped. A matrix that lost a
+// number, or a group that never started, leaves a part of the suite unrun in a green run, so a run vouches only when its jobs are the
+// whole of it: the build, the generated suite, and every group its groups' own names speak of ("E2E shard 3/10": ten), each there once
+// and green. The number is read from the names, never kept here, so a run cut into five and one cut into ten are each judged by their own.
+const GROUP = /^E2E shard (\d+)\/(\d+)$/;
+const BESIDE = ["Build tested site", "Generated suite (e2e:gen vs its ledger)"];
+export function evaluateGroups(jobs) {
+  const all = jobs || [], groups = all.map((j) => GROUP.exec(j.name)).filter(Boolean);
+  if (!groups.length) return { ok: false, message: `no group of the core suite among its ${all.length} job(s)` };
+  const totals = [...new Set(groups.map((m) => Number(m[2])))];
+  if (totals.length !== 1) return { ok: false, message: `its groups speak of different cuts (${totals.join(" and ")})` };
+  const wrong = [];
+  for (const name of [...BESIDE, ...Array.from({ length: totals[0] }, (_, i) => `E2E shard ${i + 1}/${totals[0]}`)]) {
+    const mine = all.filter((j) => j.name === name);
+    if (mine.length === 0) wrong.push(`${name} is missing`);
+    else if (mine.length > 1) wrong.push(`${name} is there ${mine.length} times`);
+    else if (mine[0].status !== "completed" || mine[0].conclusion !== "success") wrong.push(`${name} ended ${mine[0].conclusion || mine[0].status}`);
+  }
+  return wrong.length ? { ok: false, message: wrong.join("; ") } : { ok: true, message: `all ${totals[0]} groups` };
+}
+
+/** Each run that could vouch, with the jobs of its latest attempt (every page of them). `api(path)` answers a path under /actions. */
+export async function withJobs(runs, api) {
+  const out = [];
+  for (const r of runs) {
+    if (!(COUNTED_EVENTS.includes(r.event) && r.status === "completed" && r.conclusion === "success")) { out.push(r); continue; }
+    const jobs = [];
+    for (let page = 1; ; page++) {
+      const got = (await api(`runs/${r.id}/jobs?per_page=100&page=${page}`)).jobs || [];
+      jobs.push(...got);
+      if (got.length < 100) break;
+    }
+    out.push({ ...r, jobs });
+  }
+  return out;
+}
 
 const recipe = (sha) => {
   const short = sha.slice(0, 9);
@@ -364,10 +402,11 @@ const recipe = (sha) => {
 export function evaluatePromotion(runs, sha) {
   const mine = (runs || []).filter((r) => r.head_sha === sha);
   const counted = mine.filter((r) => COUNTED_EVENTS.includes(r.event));
-  const green = counted.filter((r) => r.status === "completed" && r.conclusion === "success");
-  const list = mine.map((r) => `run ${r.id} (${r.event}, ${r.status === "completed" ? r.conclusion : r.status})`).join("; ") || "none";
+  const judged = new Map(counted.filter((r) => r.status === "completed" && r.conclusion === "success").map((r) => [r, evaluateGroups(r.jobs)]));
+  const green = [...judged].filter(([, g]) => g.ok);
+  const list = mine.map((r) => `run ${r.id} (${r.event}, ${r.status === "completed" ? r.conclusion : r.status}${judged.has(r) && !judged.get(r).ok ? `, but not whole: ${judged.get(r).message}` : ""})`).join("; ") || "none";
   const short = sha.slice(0, 9);
-  if (green.length) return { ok: true, runs: list, message: `${short} passed the full suite: ${green.map((r) => `run ${r.id} (${r.event})`).join(", ")}` };
+  if (green.length) return { ok: true, runs: list, message: `${short} passed the full suite: ${green.map(([r, g]) => `run ${r.id} (${r.event}, ${g.message})`).join(", ")}` };
   return { ok: false, runs: list, message:
     `no e2e-full run on ${short} concluded success (runs found: ${list}); production would ship a tree the full suite never passed. ` +
     `Promote the newest dev commit whose push-run of e2e-full is green: a burst of merges keeps one run, for its newest tip, and ` +
@@ -456,15 +495,17 @@ export function gitAccess(root) {
 
 async function e2eFullRuns(sha) {
   const { GITHUB_API_URL = "https://api.github.com", GITHUB_REPOSITORY = "diogoseca/bjjgraph", GH_TOKEN } = process.env;
-  const url = `${GITHUB_API_URL}/repos/${GITHUB_REPOSITORY}/actions/workflows/e2e-full.yml/runs?head_sha=${sha}&per_page=100`;
-  for (let attempt = 1; ; attempt++) {
-    try {
-      const res = await fetch(url, { headers: { Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", ...(GH_TOKEN ? { Authorization: `Bearer ${GH_TOKEN}` } : {}) } });
-      if (res.ok) return (await res.json()).workflow_runs || [];
-      if (attempt >= 3) throw new Error(`the runs API answered ${res.status}`);
-    } catch (e) { if (attempt >= 3) throw e; }
-    await new Promise((r) => setTimeout(r, 5000));
-  }
+  const api = async (path) => {
+    for (let attempt = 1; ; attempt++) {
+      try {
+        const res = await fetch(`${GITHUB_API_URL}/repos/${GITHUB_REPOSITORY}/actions/${path}`, { headers: { Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", ...(GH_TOKEN ? { Authorization: `Bearer ${GH_TOKEN}` } : {}) } });
+        if (res.ok) return await res.json();
+        if (attempt >= 3) throw new Error(`the runs API answered ${res.status}`);
+      } catch (e) { if (attempt >= 3) throw e; }
+      await new Promise((r) => setTimeout(r, 5000));
+    }
+  };
+  return withJobs((await api(`workflows/e2e-full.yml/runs?head_sha=${sha}&per_page=100`)).workflow_runs || [], api);
 }
 
 async function promotion(root, args) {

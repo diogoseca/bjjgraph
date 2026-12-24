@@ -642,7 +642,11 @@ export class Journey {
     // under becomes the ONLY ordering) means boot() leaves no in-flight progress write behind.
     // Bounded and swallowed: the `noCurriculum` journeys 404 on purpose and a missing payload
     // must never hang a boot.
-    if (!opts.noCurriculum) {
+    // A FILE THIS BOOT FORBIDS IS NOT WAITED FOR (v1.424.7): under a `never` rule it cannot land, so the wait ran to its limit, 15 s
+    // in each of the nine tests that hold curriculum.json back, 135 s of every full run. What the wait is for holds without it: a
+    // request that is never answered starts no pass. A file that is only late (`afterSim`, `afterMs`) is waited for as before.
+    // Pinned by harness-contract.spec.ts ("a boot does not wait for the file it forbids").
+    if (!opts.noCurriculum && !this.ruleFor("http://localhost/static/neural/curriculum.json")?.rule.never) {
       await this.page
         .waitForFunction(() => !!(window as W).__neural?.curriculum, undefined, {
           timeout: 15_000,

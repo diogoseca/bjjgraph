@@ -84,6 +84,12 @@
 // `npm install`; `npm ci` without the flag; the root install removed; `npm run --ignore-scripts test:curated`;
 // `npm config set ignore-scripts true` in a run; `echo ignore-scripts=true >> .npmrc` in a run; NPM_CONFIG_IGNORE_SCRIPTS
 // as a job env (also killed by "COUNT cannot be switched off unseen"); the source install moved after Build Quartz.
+//
+// v1.424.7, THE GROUPS OF A RUN, each applied alone and killed at the two PROMOTION tests about them or at "nothing narrows": a missing
+// group stepped over; the groups not asked for a green run; their number counted from what is there and not read from the names; a skipped
+// group taken for a green one; a group there twice; two different cuts in one run; the build and the generated suite not asked; only the
+// first page of jobs read; the jobs of every run asked for. In e2e-full.yml: the matrix without its last number, or one inside; the name
+// or the command with another number; nine weights; a weight of zero; fail-fast on.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
@@ -93,7 +99,7 @@ import { tmpdir } from "node:os";
 import {
   ROOT, BUDGET, MANIFEST, check, scanSites, checkStatic, checkBudget, checkListed, flattenListing,
   evaluateTripwire, parseGateLog, lineLiterals, loadJson, flattenResults, checkRan, RESULTS,
-  judgePromotion, evaluatePromotion, TESTED_ONLY_DIFF, ran, COUNT, evaluateCount, tripwireExit, gitAccess, tripwireJudge, tripwire,
+  judgePromotion, evaluatePromotion, evaluateGroups, withJobs, TESTED_ONLY_DIFF, ran, COUNT, evaluateCount, tripwireExit, gitAccess, tripwireJudge, tripwire,
 } from "../scripts/deploy_gate.mjs";
 
 const budget = loadJson(ROOT, BUDGET);
@@ -231,7 +237,11 @@ function graph(commits, runs = {}) {
 const sha = (c) => c.repeat(40);
 const T = { "app.js": "v1", ".github/keepalive.txt": "dev" };
 const KEEP = { ...T, ".github/keepalive.txt": "main, week 2" };
-const GREEN = [{ event: "push", conclusion: "success" }];
+// (v1.424.7: a run vouches by its groups too, so a whole run carries the jobs GitHub lists for one)
+const jobsOf = (n) => [{ name: "Build tested site" }, { name: "Generated suite (e2e:gen vs its ledger)" }, ...Array.from({ length: n }, (_, i) => ({ name: `E2E shard ${i + 1}/${n}` }))]
+  .map((j) => ({ status: "completed", conclusion: "success", ...j }));
+const WHOLE = { jobs: jobsOf(3) };
+const GREEN = [{ event: "push", conclusion: "success", ...WHOLE }];
 
 test("PROMOTION: a head with its own green run passes on it first; only then the second parent and the tree check", async () => {
   // dev's tip D is a PR merge (parents: dev's previous tip P and the PR head R); R has only a pull_request run
@@ -248,7 +258,7 @@ test("PROMOTION: a head with its own green run passes on it first; only then the
   assert.equal(v.ok, true, "a --no-ff promotion with no run of its own falls back to its dev parent");
   assert.equal(v.tested, sha("d"), "...the second parent");
   // the order matters: a merge with its OWN green run passes even when its second parent has none
-  v = await judgePromotion({ head: sha("m"), ...graph(promo, { [sha("m")]: [{ event: "workflow_dispatch", conclusion: "success" }] }) });
+  v = await judgePromotion({ head: sha("m"), ...graph(promo, { [sha("m")]: [{ event: "workflow_dispatch", conclusion: "success", ...WHOLE }] }) });
   assert.equal(v.tested, sha("m"), "the pushed commit's own green run is looked at before its second parent");
   // a fast-forward onto a dev tip WITHOUT a green run falls back to the PR head, which has only a pull_request run: fails
   v = await judgePromotion({ head: sha("d"), ...graph(base, prRun) });
@@ -317,7 +327,7 @@ test("PROMOTION on real git: a replace ref cannot pose a real change as keepaliv
     const X = r.commit([B], { [K]: "k1", "app.js": "v2\n" }); // the real commit: a keepalive edit AND app.js
     const Y = r.commit([B], { [K]: "k1" });                     // a keepalive-only look-alike
     r.replace(X, Y); // refs/replace/<X> -> Y: git, unless told otherwise, now reads Y's tree wherever X is named
-    const runs = async (sha) => (sha === B ? [{ id: 1, head_sha: B, event: "push", status: "completed", conclusion: "success" }] : []);
+    const runs = async (sha) => (sha === B ? [{ id: 1, head_sha: B, event: "push", status: "completed", conclusion: "success", ...WHOLE }] : []);
     const v = await judgePromotion({ head: X, ...gitAccess(r.dir), runsOf: runs });
     assert.equal(v.ok, false, "with GIT_NO_REPLACE_OBJECTS=1 the rule reads X's real tree, so its app.js change stops the walk");
     assert.match(v.message, /single-parent commit that changes more than/, "...at X itself, not past it");
@@ -329,7 +339,7 @@ test("PROMOTION on real git: no listing trick lets the keepalive walk step over 
   try {
     const K = ".github/keepalive.txt";
     const B = r.commit([], { [K]: "k0", "content/terms.md": "the terms page\n", "a.txt": "a\n" });
-    const runs = async (sha) => (sha === B ? [{ id: 1, head_sha: B, event: "push", status: "completed", conclusion: "success" }] : []);
+    const runs = async (sha) => (sha === B ? [{ id: 1, head_sha: B, event: "push", status: "completed", conclusion: "success", ...WHOLE }] : []);
     const judge = (head) => judgePromotion({ head, ...gitAccess(r.dir), runsOf: runs });
     // the control: a keepalive-only commit on B passes on B's own run
     assert.equal((await judge(r.commit([B], { [K]: "k1" }))).tested, B, "control: a keepalive-only commit is stepped over to B, which vouches");
@@ -344,7 +354,7 @@ test("PROMOTION on real git: no listing trick lets the keepalive walk step over 
     writeFileSync(join(r.dir, ".gitmodules"), '[submodule "sub"]\n\tpath = sub\n\turl = ./sub\n\tignore = all\n');
     const S1 = r.commit([B], { ".gitmodules": '[submodule "sub"]\n\tpath = sub\n\turl = ./sub\n\tignore = all\n', sub: { gitlink: B } });
     const S2 = r.commit([S1], { [K]: "k2", sub: { gitlink: R1 } });
-    const subRuns = async (sha) => (sha === S1 ? [{ id: 2, head_sha: S1, event: "push", status: "completed", conclusion: "success" }] : []);
+    const subRuns = async (sha) => (sha === S1 ? [{ id: 2, head_sha: S1, event: "push", status: "completed", conclusion: "success", ...WHOLE }] : []);
     v = await judgePromotion({ head: S2, ...gitAccess(r.dir), runsOf: subRuns });
     assert.equal(v.ok, false, "a submodule bump beside a keepalive edit is a real change, even under ignore = all");
     // a name that starts with a newline and then reads as the keepalive path: one raw entry, never a keepalive line
@@ -406,7 +416,7 @@ test("PROMOTION choices: the walk stops at twenty keepalive commits, and schedul
   const v = await judgePromotion({ head: at(21), ...graph(commits, { [sha("d")]: GREEN }) });
   assert.ok(!v.ok && /more than 20 keepalive-only or empty commits/.test(v.message), "the twenty-first fails closed: a choice, written at KEEPALIVE_WALK");
   const D = sha("d");
-  assert.equal(evaluatePromotion([{ id: 9, head_sha: D, event: "schedule", status: "completed", conclusion: "success" }], D).ok, false, "a green schedule run does not vouch: a choice, written at COUNTED_EVENTS");
+  assert.equal(evaluatePromotion([{ id: 9, head_sha: D, event: "schedule", status: "completed", conclusion: "success", ...WHOLE }], D).ok, false, "a green schedule run does not vouch: a choice, written at COUNTED_EVENTS");
 });
 
 test("TRIPWIRE judgment: it reads the count file from the tree, so neither the call site nor a constant can skip it", () => {
@@ -447,7 +457,7 @@ test("PROMOTION: an empty commit is stepped over by its tree hash, never by an e
   try {
     const B = r.commit([], { ".github/keepalive.txt": "k0", "a.txt": "a\n" });
     const E = r.commit([B], {});
-    v = await judgePromotion({ head: E, ...gitAccess(r.dir), runsOf: async (s) => (s === B ? [{ id: 1, head_sha: B, event: "push", status: "completed", conclusion: "success" }] : []) });
+    v = await judgePromotion({ head: E, ...gitAccess(r.dir), runsOf: async (s) => (s === B ? [{ id: 1, head_sha: B, event: "push", status: "completed", conclusion: "success", ...WHOLE }] : []) });
     assert.deepEqual([v.ok, v.tested], [true, B], "a real empty commit is stepped over to the commit that vouches");
   } finally { r.done(); }
 });
@@ -463,7 +473,7 @@ test("PROMOTION: no parents names the checkout depth, an octopus fails closed", 
 
 test("PROMOTION: only a green push or dispatch run of e2e-full on that commit vouches for it", () => {
   const D = "c".repeat(40);
-  const run = (id, event, conclusion, status = "completed", head_sha = D) => ({ id, event, conclusion, status, head_sha });
+  const run = (id, event, conclusion, status = "completed", head_sha = D) => ({ id, event, conclusion, status, head_sha, ...WHOLE });
   assert.equal(evaluatePromotion([run(1, "push", "success")], D).ok, true, "a green push-run");
   const cancelled = evaluatePromotion([run(2, "push", "cancelled")], D);
   assert.equal(cancelled.ok, false, "a cancelled run (a burst of merges) does not vouch");
@@ -475,6 +485,44 @@ test("PROMOTION: only a green push or dispatch run of e2e-full on that commit vo
   assert.equal(evaluatePromotion([run(5, "pull_request", "success")], D).ok, false, "a PR run tested a merge ref, not this commit");
   assert.equal(evaluatePromotion([run(6, "push", null, "in_progress")], D).ok, false, "a run still going vouches for nothing yet");
   assert.equal(evaluatePromotion([run(7, "push", "success", "completed", "e".repeat(40))], D).ok, false, "another commit's green run");
+});
+
+// v1.424.7: GitHub calls a run green when every job IT HAS is green or skipped, so a matrix that lost a number, or a group that was
+// skipped, is green with a part of the suite never run. The groups say themselves how many they are ("E2E shard 3/10").
+test("PROMOTION: a green run vouches only with every group it names, each green once: a missing group is never taken for a green one", () => {
+  const D = "c".repeat(40), run = (jobs) => evaluatePromotion([{ id: 8, head_sha: D, event: "push", status: "completed", conclusion: "success", jobs }], D);
+  for (const n of [5, 10]) assert.equal(run(jobsOf(n)).ok, true, `a whole run of ${n} groups vouches, whatever their number is today`);
+  assert.match(run(jobsOf(10)).message, /all 10 groups/, "...and says how many it counted");
+  for (let i = 1; i <= 10; i++) {
+    const v = run(jobsOf(10).filter((j) => j.name !== `E2E shard ${i}/10`));
+    assert.equal(v.ok, false, `group ${i} of 10 missing: the run does not vouch, though GitHub calls it green`);
+    assert.match(v.message, new RegExp(`E2E shard ${i}/10 is missing`), "...and the message names it");
+  }
+  const but = (name, over) => jobsOf(10).map((j) => (j.name === name ? { ...j, ...over } : j));
+  for (const conclusion of ["skipped", "cancelled", "failure", null]) assert.equal(run(but("E2E shard 7/10", { conclusion })).ok, false, `a group that ended ${conclusion} is not a green one`);
+  assert.equal(run([...jobsOf(10), jobsOf(10)[4]]).ok, false, "a group listed twice is not two");
+  assert.equal(run([...jobsOf(10), ...jobsOf(5).slice(2)]).ok, false, "groups of two different cuts are not one suite");
+  assert.match(run(jobsOf(10).slice(0, 2)).message, /no group/, "a run with no group at all");
+  for (const name of ["Build tested site", "Generated suite (e2e:gen vs its ledger)"]) assert.match(run(jobsOf(10).filter((j) => j.name !== name)).message, /is missing/, `"${name}" belongs to the whole too`);
+  for (const jobs of [undefined, null, []]) assert.equal(run(jobs).ok, false, "a run whose jobs cannot be read fails closed");
+  // a second run, whole, vouches beside one that is not
+  assert.equal(evaluatePromotion([{ id: 8, head_sha: D, event: "push", status: "completed", conclusion: "success", jobs: [] }, { id: 9, head_sha: D, event: "push", status: "completed", conclusion: "success", ...WHOLE }], D).ok, true);
+  // the names are the workflow's own: its matrix, written out as GitHub does, is a whole run, and one number short it is not
+  const t = workflow("e2e-full.yml").jobs, named = (shards) => [t.build, t.gen].map((j) => j.name).concat(shards.map((i) => t.test.name.replace("${{ matrix.shard }}", i))).map((name) => ({ name, status: "completed", conclusion: "success" }));
+  const shards = t.test.strategy.matrix.shard;
+  assert.equal(evaluateGroups(named(shards)).ok, true, "e2e-full's own groups are read as a whole run");
+  for (const i of shards) assert.equal(evaluateGroups(named(shards.filter((x) => x !== i))).ok, false, `e2e-full without its group ${i} is not`);
+});
+
+test("PROMOTION: the jobs of every run that could vouch are asked for, all pages of them, and an answer that fails is no pass", async () => {
+  const D = "c".repeat(40), asked = [], run = (id, event, conclusion) => ({ id, event, conclusion, status: "completed", head_sha: D });
+  const api = (jobs, ok = true) => async (path) => { asked.push(path); if (!ok) throw new Error("the runs API answered 502"); const page = Number(/&page=(\d+)/.exec(path)[1]); return { total_count: jobs.length, jobs: jobs.slice((page - 1) * 100, page * 100) }; };
+  let runs = await withJobs([run(1, "push", "success"), run(2, "pull_request", "success"), run(3, "push", "failure")], api(jobsOf(10)));
+  assert.deepEqual(asked, ["runs/1/jobs?per_page=100&page=1"], "only a run that could vouch is asked for its jobs");
+  assert.equal(evaluatePromotion(runs, D).ok, true);
+  runs = await withJobs([run(1, "push", "success")], api(jobsOf(120)));
+  assert.equal(runs[0].jobs.length, 122, "more than one page of jobs is read to its end");
+  await assert.rejects(withJobs([run(1, "push", "success")], api([], false)), /answered 502/, "...and an answer that fails stops the rule, which then fails closed");
 });
 
 test("COUNT: ran leaves what it counted; the tripwire fails when the count is missing or is not the ledger", () => {
@@ -801,9 +849,13 @@ test("e2e-full: nothing narrows the push-run: no path filter, no job condition b
   assert.equal(wf.jobs.build.outputs?.site, "${{ steps.upload-site.outcome }}", "the output the shards wait on is the tested site's upload");
   assert.equal(upload?.if, "${{ !cancelled() && steps.site-build.outcome == 'success' }}");
   assert.equal(upload?.with?.["if-no-files-found"], "error", "nothing packaged fails the upload, so outputs.site is not success and the shards skip (GATE7)");
-  const shard = wf.jobs.test.steps.filter((s) => /npm test -- --shard=\$\{\{ matrix\.shard \}\}\/5/.test(s.run || ""));
+  const shard = wf.jobs.test.steps.filter((s) => /npm test/.test(s.run || ""));
   const gen = wf.jobs.gen.steps.filter((s) => /npm run e2e:gen/.test(s.run || ""));
-  assert.equal(shard.length, 1, "each shard runs its fifth of the core suite");
+  assert.equal(shard.length, 1, "each group runs its part of the core suite, once");
+  // ONE NUMBER, FOUR PLACES (v1.424.7): the parts the suite is cut into, the groups there are, their names (which the promotion rule
+  // counts) and the weights. A group missing from the matrix leaves its part of the suite unrun in a run GitHub calls green.
+  const parts = Number(/^npm test -- --shard=\$\{\{ matrix\.shard \}\}\/(\d+)$/.exec(shard[0].run)?.[1]);
+  assert.ok(parts >= 2, `the suite is cut into a number of parts (${shard[0].run})`);
   assert.equal(gen.length, 1, "gen runs the generated suite");
   assert.ok(![...shard, ...gen].some((s) => "if" in s || s["continue-on-error"]), "the suite commands themselves are unconditional and blocking");
   const ALLOWED = { "steps.pw-cache.outputs.cache-hit != 'true'": "Install Chromium", "steps.pw-cache.outputs.cache-hit == 'true'": "Install Chromium OS deps (cache hit)", "failure()": "Upload failure artifacts" };
@@ -814,7 +866,9 @@ test("e2e-full: nothing narrows the push-run: no path filter, no job condition b
     if ("if" in st) assert.equal(ALLOWED[st.if], st.name, `${j}: "${st.name || st.uses}" carries the condition ${st.if}, which could skip it on a push`);
   }
   assert.ok(pinned >= 20, `positive coverage: every step of test and gen was read (${pinned})`);
-  assert.deepEqual(wf.jobs.test.strategy?.matrix?.shard, [1, 2, 3, 4, 5], "all five shards");
-  assert.equal(wf.jobs.test.name, "E2E shard ${{ matrix.shard }}/5", "and each names itself by the same count");
-  assert.match(shard[0].env?.PWTEST_SHARD_WEIGHTS || "", /^[1-9]\d*(:[1-9]\d*){4}$/, "one weight a shard, none of them zero (tests/artifacts/_shard_weights.py)");
+  assert.deepEqual(wf.jobs.test.strategy?.matrix, { shard: Array.from({ length: parts }, (_, i) => i + 1) }, `every part of ${parts} has its group, and no group is left out or added by hand`);
+  assert.equal(wf.jobs.test.strategy["fail-fast"], false, "a red group does not cut the others short");
+  assert.equal(wf.jobs.test.name, `E2E shard \${{ matrix.shard }}/${parts}`, "and each names itself by the same count");
+  const weights = String(shard[0].env?.PWTEST_SHARD_WEIGHTS || "").split(":");
+  assert.ok(weights.length === parts && weights.every((w) => /^[1-9]\d*$/.test(w)), `one weight a group, none of them zero (${weights.length} for ${parts}; tests/artifacts/_shard_weights.py)`);
 });
