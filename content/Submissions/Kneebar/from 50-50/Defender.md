@@ -75,7 +75,7 @@ description: "Escaping a Kneebar from 50-50, keep your foot out of their armpit 
       "name": "At what point should you tap rather than continue defending the kneebar in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the attacker's hip bone positioned directly across your knee joint and they begin extending their hips with your foot secured in their armpit. Once all five control points are established (foot capture, hip alignment, leg entanglement, upper body control, and hip extension), escape probability drops below 10% and continuing to resist risks severe ligament damage. In training, tapping at the point of no escape is the correct decision—it preserves your knees for decades of training ahead."
+        "text": "Tap immediately when you feel the attacker's hip bone positioned directly across your knee joint with your foot secured in their armpit. Do not wait for their hips to extend: the knee can be damaged within seconds, and resisting any longer risks severe ligament damage. In training, tapping at the point of no escape is the correct decision—it preserves your knees for decades of training ahead."
       }
     },
     {
@@ -193,7 +193,7 @@ Defending the kneebar from 50-50 Guard requires immediate recognition and system
 
 The symmetrical nature of 50-50 provides a critical defensive advantage that other kneebar positions do not—you have access to the attacker's legs for counter-attacks. This creates a mutual threat dynamic where your counter-attack on their knee or heel forces them to choose between finishing their submission and defending their own leg. Understanding this offensive-defensive duality is essential for surviving kneebar attempts from 50-50.
 
-Successful defense depends on early recognition and proactive response. Once the attacker has established all five control points (foot in armpit, hip across knee, leg entanglement locked, upper body control, and hip extension initiated), escape becomes extremely difficult and the safest response is tapping immediately. Your window for effective defense exists before the attacker completes their setup, making recognition cues and early intervention the foundation of your survival strategy.
+Successful defense depends on early recognition and proactive response. Once the attacker has your foot in the armpit, the hip across your knee and the legs locked, escape becomes extremely difficult, and the safest response is to tap at once, before the hips extend. Your window for effective defense exists before the attacker completes their setup, making recognition cues and early intervention the foundation of your survival strategy.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
@@ -355,7 +355,7 @@ Counter-attack opponent's exposed leg during their kneebar attempt, forcing them
 ### 4. Refusing to tap when the kneebar is fully locked with hip across knee and progressive pressure applied
 
 - **Consequence**: ACL/PCL rupture requiring 9-12 months recovery and reconstructive surgery—the kneebar can cause permanent damage within seconds of the point of no return
-- **Correction**: Tap immediately when you feel the attacker's hip is across your knee joint and they begin extending. In training, there is no shame in tapping early—the goal is to learn, not to prove toughness. Recognize the point of no escape and protect your career.
+- **Correction**: Tap at once when the attacker's hip is across your knee and your foot is locked. Do not wait for them to extend. In training, there is no shame in tapping early—the goal is to learn, not to prove toughness. Recognize the point of no escape and protect your career.
 
 
 
