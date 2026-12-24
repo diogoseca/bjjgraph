@@ -1325,6 +1325,7 @@ class Component extends DCLogic {
     // and a clean cancel (no attempt, no belt) in startRoll and `_leaveRollForReference`, and since CAP1 in rollFromPosition
     // (any other caller) and `_bareMap` (the close).
     this._decision = null; this._optPick = null; this._optList = null;
+    this._pendingIntent = null;   // the aim of a move cut short: the next journey's first line in Last rolls named it (v1.425.4)
     this._defendSub = null; this._panicKey = null; this._stagedDefense = null;
     this._sweep = null; this._hitStop = null; this._shake = null;
     this.killVignette(false);
@@ -4216,7 +4217,8 @@ class Component extends DCLogic {
     //   · `_lastHomeRollLen`: RUN, the History tab's scroll bookkeeping for when the session ends.
     //   · `deckReady`, `applyDeckVisibility()`: SKIPPED. The panel is shown already; applying again would close a list
     //     picker the player has open and repaint the session's card.
-    const kept = !!first && this._sessionShown();
+    //   · A UNIT'S QUIZ (`_checkpoint`, v1.425.4) keeps its card in that very slot, as a study does: it is left whole.
+    const kept = !!first && this._studyShown();
     const decks = (this.flashcards && this.flashcards.decks) || {};
     const entryFor = (node) => {
       const info = this.deckKeyFor(node);
@@ -4231,7 +4233,7 @@ class Component extends DCLogic {
     } else {
       firstEntry = entryFor(this.nodes[posIdx]);
     }
-    if (!(kept && this._studyOpen)) {
+    if (!(kept && (this._studyOpen || this._checkpoint))) {
       this.drillEntries = [firstEntry];
       const priorPosKey = this._posKey;
       this._posKey = this.drillEntries[0].info.key;
@@ -6992,7 +6994,7 @@ class Component extends DCLogic {
   // on the cog, the badge or a word of the last line (`_footPress`, `_lastPress`: a click whose `detail` is 0), and every close
   // hands focus to it once. A mouse or a finger leaves it null, so no focus ring lands on the badge after a tap (SIDE-R3 N3).
   // The badge's menu did this for itself until v1.409.0 (`_acctOpener`). sidebar.spec.ts presses both ways (mutant foot-focus).
-  closeModal() { this._modalGeneration = (this._modalGeneration || 0) + 1; if (this._settingsRowRO) this._settingsRowRO.disconnect(); const m = this.modalRef.current; if (m) m.style.display = "none"; if (this._legal) this._legalClosed(); this._modalBack?.focus({ preventScroll: true }); this._modalBack = null; }
+  closeModal() { this._modalGeneration = (this._modalGeneration || 0) + 1; if (this._settingsRowRO) this._settingsRowRO.disconnect(); const m = this.modalRef.current; if (m) m.style.display = "none"; if (this._legal) this._legalClosed(); this._modalBack?.focus({ preventScroll: true }); this._modalBack = null; this._seatGone(); }
   // Esc seam (v1.95.1): close the topmost deliberate screen and report. Pause state is
   // deliberately NOT touched here — if the pane (or the user's hand) froze the clock,
   // dismissing a modal ABOVE it must not resume anything (the backdrop-click path keeps
@@ -8261,6 +8263,8 @@ class Component extends DCLogic {
   // `_readArticle` shut the panel when the page was asked for, so a session shown when the seat lands is younger than
   // the request, and the newer choice stands.
   _sessionShown() { return !!(this.deckShown && this._session); }
+  /** the same for a unit's quiz, which is no session (`_checkpoint`): what a roll's start and its first landing leave alone */
+  _studyShown() { return !!(this.deckShown && (this._session || this._checkpoint)); }
   /**
    * THE FOCUSED INLINE DECK — SCOPED TO THE SURFACE THAT IS ACTUALLY SHOWING (v1.175.0).
    *
@@ -11404,6 +11408,7 @@ class Component extends DCLogic {
   }
   setGiMode(m) {
     if (m !== "gi" && m !== "nogi") return;
+    const moved = m !== this._hydrateGiMode();
     // THE BELT SURVIVES THE FLIP (v1.211.0): five units change size between rulesets, so the rule
     // can answer lower in the other one. Persist what this ruleset shows BEFORE leaving it, and
     // what the new one shows after — `held` is the max of both, never lowered by either.
@@ -11455,6 +11460,47 @@ class Component extends DCLogic {
     this._paintKnown();
     const list = this.explorerListRef.current;
     if (list && list.style.display !== "none") this.renderExplorer();
+    if (moved) { this._giMoved = true; this._dealAgain(); }
+  }
+  /** A HAND OF THE PLAYER'S OWN IS ON THE TABLE: not a move under way, not the escapes of a finish already begun. */
+  _ownHand() { return !!(this._optList && this._optList.length && this._decision && this._defendSub == null && this._stagedDefense == null); }
+  /** THE RULESET CHANGED UNDER A HAND (v1.425.4): the gi cards stayed on the table, and some lead to a place no-gi does not have,
+   *  where the player held nothing. The same seat and the same player are dealt again, every card the ruleset has there; the question
+   *  on the card, its clock, the count and the log stay as they are. A hand is all the cards of its place, nothing is drawn, so there
+   *  and back is the same hand. A move under way is left alone: its landing deals. A seat the ruleset does not have keeps its cards
+   *  until Settings is closed (`_seatGone`): pressed back before that, nothing has happened. tests/ruleset_switch.test.mjs. */
+  _dealAgain() {
+    if (!this._ownHand() || !this.rsAllowsIdx(this.currentPos)) return;
+    const opts = this.optionsFor(this.currentPos); if (!opts.length) return;
+    // what `clearOptions` puts away of a hand, and no more: the clip playing on a card, a glide of the tray, the cards themselves
+    this._closeChoiceWatch(false); this._trayStop(); this._optionCards = [];
+    const el = this.optionsRef.current; if (el) el.scrollLeft = 0;
+    this._decision.pick = this._layHand(opts); this._decision.opts = opts;
+  }
+  /** SETTINGS CLOSES ON A SEAT THE NEW RULESET DOES NOT HAVE (v1.425.4; `closeModal`): the roll cannot go on there, so a new one
+   *  begins, exactly as a new roll begun by hand (a belt test is cancelled, no attempt, `startRoll`). A place opened and not yet
+   *  played, a page being read, keeps its board: no roll is under way there, and its first card's landing is checked as any other.
+   *  ASKED ONCE, at the first close after a switch: every window closes here, one on the way into Practice too (`openPlanSession`), and
+   *  a page kept and played since would have lost its roll, and the practice with it, at the next one. */
+  _seatGone() {
+    if (!this._giMoved) return;
+    this._giMoved = false;
+    if (!this._ownHand() || this.rsAllowsIdx(this.currentPos)) return;
+    if (this._staged === this.currentPos && !this._played && this.paused) return;
+    this._leaveGoneSeat();
+  }
+  /** The new roll is not the player's press, so what the drawer shows stays, a practice or a unit's quiz (`startRoll`); and the clock that
+   *  reading had stopped goes on, as after New roll (`resetRoll`): under an open drawer when the drawer closes, by its own latch. */
+  _leaveGoneSeat() {
+    const n = this.nodes[this.currentPos], test = !!this._beltTest;
+    this.startRoll(undefined, true);
+    if (this.paused) { if (this.deckShown) this._paneAutoPaused = true; else this.setPaused(false); }
+    this._sayNotHere(n, test);
+  }
+  /** the one sentence for a place this ruleset does not have; `test`: a belt test ended with it */
+  _sayNotHere(n, test) {
+    this.fx("seat_refused_ruleset", { node: n.id, frame: this._giMode || "gi" });
+    this.setEvent(this.displayName ? this.displayName(n) : n.t, "is gi-only — " + (test ? "the belt test is over and does not count" : "you are training no-gi"), "muted");
   }
   giAllows(n) {
     // THE ONE RULESET PREDICATE. A node's `cal.avail.{gi,nogi}` is REACHABILITY-CLOSED at build
@@ -22006,10 +22052,7 @@ class Component extends DCLogic {
     // removed. Auto-switching the ruleset instead would be the other honest answer and is the
     // owner's call — it writes a persisted setting off someone else's link.
     if (nodeIdx != null && nodeIdx >= 0 && this.nodes && this.nodes[nodeIdx] && !this.rsAllowsIdx(nodeIdx)) {
-      const n = this.nodes[nodeIdx];
-      this.fx("seat_refused_ruleset", { node: n.id, frame: this._giMode || "gi" });
-      this.setEvent(this.displayName ? this.displayName(n) : n.t,
-        "is gi-only — you are training no-gi", "muted");
+      this._sayNotHere(this.nodes[nodeIdx]);
       return false;   // the board keeps the roll it has; a URL arrival never reaches here (NONE
                       // above) and every other caller is acting on an already-live board.
     }
@@ -22777,7 +22820,8 @@ class Component extends DCLogic {
       if (restart.off != null && !this._reducedMotion()) { opening.art = restart.art; opening.artOff = restart.off; opening.artPrev = restart.art.style.translate; }
     }
     this._beltTest = null; // a fresh normal roll is never a belt test (manual reset = clean cancel, no attempt burned)
-    this._cancelCheckpoint(); // and never a stale checkpoint quiz
+    const kept = !!keepShownSession && this._studyShown();   // EARLY1; the quiz in the open drawer too (v1.425.4)
+    if (!kept) this._cancelCheckpoint(); // and never a stale checkpoint quiz
     this._combo = 0; this._landPending = false; this._updateComboChip(); // momentum is per-MATCH: a new roll starts cold
     this.track("neural_roll_started", {});
     // the roll that just ended becomes a PAST roll here — archive, clear, repaint (_closeRoll)
@@ -22786,7 +22830,7 @@ class Component extends DCLogic {
     this._noticesBack();   // ...and its held notice shows (ESC2, `_bareMap`)
     this._lastActor = null;
     this._startSpot = null; // the crack a weak-spots opening is about, for the toast below
-    if (!(keepShownSession && this._sessionShown())) { this._sessionNodes = null; this._session = null; this._inSession = false; }   // EARLY1
+    if (!kept) { this._sessionNodes = null; this._session = null; this._inSession = false; }
     this.moveCount = 0; this.maxMoves = 9 + ((this.rng("max-moves") * 4) | 0);
     this.playerRole = this.rng("role") < 0.5 ? "top" : "bottom"; // you start either side
     this._studyRoll = this.get("difficulty", "normal") === "off";   // OFF1: a study (see rollFromPosition); `_beltTest` was cleared above
@@ -23010,6 +23054,8 @@ class Component extends DCLogic {
         this._stagedDefense = sub.idx;
       } else this.currentPos = sub.idx;
     }
+    // the ruleset changed while the move ran, and the place it lands in is not in the new one (`_dealAgain`): a new roll, and it says so
+    if (this._stagedDefense == null && !this.rsAllowsIdx(this.currentPos)) { this._leaveGoneSeat(); return; }
     this._flushLandSkipDebt(); // a new arrival settles the previous landing's deferred verdict
     this._prefetchLandDeck(this.currentPos); // idempotent; covers outcome landings' render window
     this._qMod = 0; // a new arrival forgives the last exchange's wrong answer
@@ -23156,14 +23202,7 @@ class Component extends DCLogic {
     // live, untimed. A landing that asks nothing has no clock at all. The v1.123.0 Hick's-law
     // knee died with the hand clock — the window is one flat `decisionSec` per question.
     this._decisionDsec = this.get("decisionSec", 9);
-    const el = this.optionsRef.current; if (el) el.innerHTML = "";
-    let picked = false;
-    const pick = (opt) => { if (picked || opt.threat) return; picked = true; const card = this.executionCard(opt); this._optPick = null; this._optList = null; this._decision = null; this.clearTimers(); this.clearOptions(); this.setPaused(false); this.enterAttempt(opt, card); };
-    this.renderChoiceGroups(el, opts, this._studyRoll ? [] : this.opponentThreats(this.currentPos), pick, this._decisionDsec, false);   // OFF1: a study has no threats
-    if (el) el.style.pointerEvents = "auto";
-    this._syncHandLayer();               // the hand LAYER (v1.171.0): dealt either way, shown by preference
-    this._optPick = pick; this._optList = opts;
-    this._highlightStagedCard(); // a dormant choice keeps its static accent, without moving the tray
+    const pick = this._layHand(opts), el = this.optionsRef.current;
     // the landing's decision CONTEXT — pick/opts for the hand, plus the QUESTION window's timer
     // fields, disarmed until a question mounts (_armLandClock). gdt-driven, so pauses freeze it.
     this._decision = { remaining: null, total: null, warned: 0, pick: pick, opts: opts };
@@ -23174,6 +23213,21 @@ class Component extends DCLogic {
     if (stTech && first) this.renderLandCard(stTech, "attempt", null);
     else this.renderLandCard(pos, "land", null); // identity → film → ONE question, above the hand
     this._sayArrivalIfPending(); // the shared-link sentence, now that there is a screen to read it on
+  }
+
+  /** THE HAND IS LAID ON THE TABLE: the cards drawn, their one press, the layer. A landing does it (`enterLand`), and a change of the
+   *  ruleset under a hand does it again (`_dealAgain`). Returns the press. */
+  _layHand(opts) {
+    this.optionIdxs = opts.map((o) => o.idx);
+    const el = this.optionsRef.current; if (el) el.innerHTML = "";
+    let picked = false;
+    const pick = (opt) => { if (picked || opt.threat) return; picked = true; const card = this.executionCard(opt); this._optPick = null; this._optList = null; this._decision = null; this.clearTimers(); this.clearOptions(); this.setPaused(false); this.enterAttempt(opt, card); };
+    this.renderChoiceGroups(el, opts, this._studyRoll ? [] : this.opponentThreats(this.currentPos), pick, this._decisionDsec, false);   // OFF1: a study has no threats
+    if (el) el.style.pointerEvents = this._traySup ? "none" : "auto";   // under a film the cards wait (`_suppressTray`)
+    this._syncHandLayer();               // the hand LAYER (v1.171.0): dealt either way, shown by preference
+    this._optPick = pick; this._optList = opts;
+    this._highlightStagedCard(); // a dormant choice keeps its static accent, without moving the tray
+    return pick;
   }
 
   decisionRemaining() { return this._decision ? Math.max(0, this._decision.remaining / 1000) : 0; }
@@ -24486,7 +24540,7 @@ class Component extends DCLogic {
    *  moves with their own table here. Moved as it was; nothing in it changed. */
   _oppOptions() {
     // gather the opponent's adjacent options, split into finishes vs positional counters
-    const subs = []; let trans = []; const seen = new Set();
+    let subs = [], trans = []; const held = [], seen = new Set();
     const rsOk = this._rulesetMask();
     // a move with its OWN table here (v1.214.0) is played and aimed by that table; every other move
     // keeps exactly the node and the landing it always had
@@ -24500,7 +24554,7 @@ class Component extends DCLogic {
       // about the EXCHANGE, not about your hand); availability is not a role question.
       if (!rsOk[k]) continue;
       // STRICT during a belt test: the opponent only goes for finishes in the belt's vocabulary
-      if (n.ty === "submissions") { if (this._beltPoolAllows(n)) subs.push(k); }
+      if (n.ty === "submissions") { held.push(k); if (this._beltPoolAllows(n)) subs.push(k); }
       else trans.push(k);
     }
     if (this._beltTest) {
@@ -24508,6 +24562,10 @@ class Component extends DCLogic {
       const pt = trans.filter((k) => this._beltPoolAllows(this.nodes[k]));
       if (pt.length) trans = pt;
     }
+    // THE POOL NEVER LEAVES THEM WITHOUT A MOVE (v1.425.4): finishes alone, none of them in the belt's pool, and the test ended on
+    // the spot, on points. There they play what they hold. The seats, per belt and ruleset: tests/opp_finish_chance.test.mjs; the
+    // planner's copy: `opponent` in mdp-adapter.src.js.
+    if (!subs.length && !trans.length) subs = held;
     return { subs, trans, ownAt };
   }
   /** THE CHANCE THE OPPONENT GOES FOR A FINISH at the player's seat (`opponentDefend` draws `opp-finish` against it).
