@@ -149,7 +149,7 @@ description: "Crackhead Control to Mission Control (attacker): Maintain the orig
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

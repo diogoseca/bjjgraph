@@ -4,7 +4,7 @@
 
 ---
 title: "Snap Down to Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Snap Down to Front Headlock in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Snap Down to Front Headlock starts with posture. Straighten up and strip the hand behind your head, shoot on their legs, or circle and pummel."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Snap Down to Front Headlock in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Snap Down to Front Headlock Defender",
-  "description": "How to defend against Snap Down to Front Headlock in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Snap Down to Front Headlock starts with posture. Straighten up and strip the hand behind your head, shoot on their legs, or circle and pummel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Snap Down to Front Headlock in BJJ. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

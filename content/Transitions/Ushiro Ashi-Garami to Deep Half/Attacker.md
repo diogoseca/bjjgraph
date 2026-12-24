@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Ashi-Garami to Deep Half Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Ushiro Ashi-Garami to Deep Half in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Ushiro Ashi-Garami to Deep Half starts inverted. Push their inside knee away, turn your hips down to slide under them, free your leg and set the deep hooks."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Ushiro Ashi-Garami to Deep Half in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Ashi-Garami to Deep Half Attacker",
-  "description": "How to execute Ushiro Ashi-Garami to Deep Half in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Ushiro Ashi-Garami to Deep Half starts inverted. Push their inside knee away, turn your hips down to slide under them, free your leg and set the deep hooks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Ushiro Ashi-Garami to Deep Half in BJJ. Attacking p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

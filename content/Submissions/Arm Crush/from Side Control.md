@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Crush from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechanics, setup from side control, and safe application for training and competition."
+description: "From Side Control, the Arm Crush pins their near arm against their own ribs. Wedge your far arm under the elbow, drive your chest down and twist the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Crush from Side Control",
-  "description": "Master the Arm Crush submission in BJJ. Learn shoulder lock mechanics, setup from side control, and safe application for training and competition.",
+  "description": "From Side Control, the Arm Crush pins their near arm against their own ribs. Wedge your far arm under the elbow, drive your chest down and twist the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechan
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Crush from Side Control", "item": "https://bjjgraph.org/Submissions/Arm-Crush-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Crush from Side Control", "item": "https://bjjgraph.org/Submissions/Arm-Crush/from-Side-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechan
   "@type": "DefinedTerm",
   "name": "Arm Crush from Side Control",
   "description": "The Arm Crush from Side Control is a shoulder-lock submission that pins the opponent's near arm against their own ribcage, then drives chest weight through a figure-four grip to compress and rotate the shoulder joint until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

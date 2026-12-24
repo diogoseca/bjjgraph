@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Footlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Straight Footlock in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Straight Footlock, turn your hip out if they are already extending. Earlier, curl your toes to your shin and turn your knee inward."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Straight Footlock in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Footlock Defender",
-  "description": "How to defend against Straight Footlock in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Straight Footlock, turn your hip out if they are already extending. Earlier, curl your toes to your shin and turn your knee inward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Straight Footlock in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Entry | BJJ Technique | BJJ Graph"
-description: "Master the 50-50 Entry from inverted guards. Step-by-step leg threading mechanics to secure 50-50 position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The 50-50 Entry starts in Inverted Guard. Your outside leg goes behind the opponent's knee before you roll, and the wrap closes in 50-50 Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the 50-50 Entry from inverted guards. Step-by-step leg thre
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Entry",
-  "description": "Master the 50-50 Entry from inverted guards. Step-by-step leg threading mechanics to secure 50-50 position. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The 50-50 Entry starts in Inverted Guard. Your outside leg goes behind the opponent\u0027s knee before you roll, and the wrap closes in 50-50 Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the 50-50 Entry from inverted guards. Step-by-step leg thre
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "50-50 Entry", "item": "https://bjjgraph.org/Transitions/50-50-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the 50-50 Entry from inverted guards. Step-by-step leg thre
   "@type": "DefinedTerm",
   "name": "50-50 Entry",
   "description": "The 50-50 Entry is a leg-entanglement transition from inverted or open guard in which you thread your legs around the opponent's single leg while rolling or inverting, locking up the symmetrical 50-50 Guard and its heel-hook attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Head Extraction to Posture Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Head Extraction to Posture in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Head Extraction to Posture frees you from a gogoplata. Set both hands on their hips, drive your hips forward, loosen the foot and slide your head out."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Head Extraction to Posture in BJJ. Attacking perspe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Head Extraction to Posture Attacker",
-  "description": "How to execute Head Extraction to Posture in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Head Extraction to Posture frees you from a gogoplata. Set both hands on their hips, drive your hips forward, loosen the foot and slide your head out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Head Extraction to Posture in BJJ. Attacking perspe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -330,7 +330,7 @@ Full resistance training starting from gogoplata control. Partner attempts to fi
 
 <p class="section-subtitle">What are the safety concerns for Head Extraction to Posture?</p>
 
-Head Extraction to Posture involves escaping a choke that restricts airway and blood flow, requiring careful attention to safety. Always tap early if the choke is fully locked and you cannot create breathing space within a few seconds. Training partners should apply gradual pressure and immediately release when you tap. During drilling, communicate clearly about pressure levels. Avoid explosive movements that could cause neck strain or cervical injury. If you feel lightheaded or experience vision changes, tap immediately rather than continuing escape attempts. When drilling the emergency tuck-and-roll variant, ensure adequate mat space and communicate with your partner to prevent collision injuries.
+Head Extraction to Posture involves escaping a choke that restricts airway and blood flow, requiring careful attention to safety. Always tap early if the choke is fully locked and you cannot relieve it at once. Training partners should apply gradual pressure and immediately release when you tap. During drilling, communicate clearly about pressure levels. Avoid explosive movements that could cause neck strain or cervical injury. Lightheadedness or vision changes mean you are already late: tap immediately. When drilling the emergency tuck-and-roll variant, ensure adequate mat space and communicate with your partner to prevent collision injuries.
 
 </section>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Gift Wrap Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to survive and escape the Rear Naked Choke from Gift Wrap. Learn to protect the neck with one hand, recover the trapped arm, and escape to guard."
+description: "Held in Gift Wrap, protect your neck from the Rear Naked Choke first and free the trapped arm second. Keep your chin tucked, stay on your side and hip escape."
 ---
 
 
@@ -90,7 +90,7 @@ description: "How to survive and escape the Rear Naked Choke from Gift Wrap. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Gift Wrap Defender",
-  "description": "How to survive and escape the Rear Naked Choke from Gift Wrap. Learn to protect the neck with one hand, recover the trapped arm, and escape to guard.",
+  "description": "Held in Gift Wrap, protect your neck from the Rear Naked Choke first and free the trapped arm second. Keep your chin tucked, stay on your side and hip escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,19 +115,19 @@ description: "How to survive and escape the Rear Naked Choke from Gift Wrap. Lea
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Gift-Wrap/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Gift-Wrap/Defender"
     }
   ]
 }

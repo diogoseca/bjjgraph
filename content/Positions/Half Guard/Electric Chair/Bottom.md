@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Electric Chair Bottom in BJJ. Complete lockdown attack guide with sweeps, submissions, and transitions. High-percentage sweep system with 62% advancement rate."
+description: "Electric Chair Bottom keeps the lockdown tight, reaches a deep underhook across the back and pulls the near ankle in. It threatens a sweep and a finish."
 ---
 
 
@@ -109,7 +109,7 @@ description: "Master Electric Chair Bottom in BJJ. Complete lockdown attack guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair Bottom",
-  "description": "Master Electric Chair Bottom in BJJ. Complete lockdown attack guide with sweeps, submissions, and transitions. High-percentage sweep system with 62% advancement rate.",
+  "description": "Electric Chair Bottom keeps the lockdown tight, reaches a deep underhook across the back and pulls the near ankle in. It threatens a sweep and a finish.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -134,13 +134,13 @@ description: "Master Electric Chair Bottom in BJJ. Complete lockdown attack guid
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Electric Chair Bottom",
-      "item": "https://bjjgraph.org/Positions/Electric-Chair-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Electric-Chair/Bottom"
     }
   ]
 }

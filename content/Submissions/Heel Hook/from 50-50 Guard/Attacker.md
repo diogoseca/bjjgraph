@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from 50-50 Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the heel hook from 50-50 Guard. Step-by-step execution, grip mechanics, submission chains, and counter strategies for this advanced leg lock."
+description: "For the Heel Hook from 50-50 Guard, you first win inside position in an even tangle. Strip their hands, take a deep heel cup and turn with your whole body."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the heel hook from 50-50 Guard. Step-by-step execu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from 50-50 Guard Attacker",
-  "description": "Learn to attack the heel hook from 50-50 Guard. Step-by-step execution, grip mechanics, submission chains, and counter strategies for this advanced leg lock.",
+  "description": "For the Heel Hook from 50-50 Guard, you first win inside position in an even tangle. Strip their hands, take a deep heel cup and turn with your whole body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the heel hook from 50-50 Guard. Step-by-step execu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from 50-50 Guard",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-50-50-Guard"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-50-50-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-50-50-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-50-50-Guard/Attacker"
     }
   ]
 }

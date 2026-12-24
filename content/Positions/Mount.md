@@ -4,7 +4,7 @@
 
 ---
 title: "Mount | BJJ Position Guide | BJJ Graph"
-description: "Master the Mount position in BJJ. Complete guide to control, submission chains, escape systems, and mount variations for top and bottom practitioners."
+description: "Mount means sitting astride an opponent who lies on their back. Keep the hips heavy and hands light, settle control first, then give each defense a new attack."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mount position in BJJ. Complete guide to control, submi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount",
-  "description": "Master the Mount position in BJJ. Complete guide to control, submission chains, escape systems, and mount variations for top and bottom practitioners.",
+  "description": "Mount means sitting astride an opponent who lies on their back. Keep the hips heavy and hands light, settle control first, then give each defense a new attack.",
   "alternateName": ["Full Mount", "Tate Shiho Gatame"],
   "disambiguatingDescription": "Often confused with Reverse Mount \u2014 Reverse Mount faces away from your opponent, not toward them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
@@ -29,7 +29,7 @@ description: "Master the Mount position in BJJ. Complete guide to control, submi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Mount", "item": "https://bjjgraph.org/Positions/Mount" }
   ]
 }
@@ -68,7 +68,7 @@ description: "Master the Mount position in BJJ. Complete guide to control, submi
   "@type": "DefinedTerm",
   "name": "Mount",
   "description": "Mount is the dominant top position where you straddle a supine opponent's midsection, worth 4 IBJJF points and prized as jiu-jitsu's best balance of stifling control and high-percentage submission access.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -99,7 +99,7 @@ The position's mechanical effectiveness derives from the top practitioner's abil
 
 From bottom Mount, the position represents the most urgent defensive crisis in the positional hierarchy, demanding systematic escape knowledge, composure under extreme duress, and precise technical execution. Effective mount defense follows a strict hierarchy: prevent further advancement first, establish frames to create incremental space, then execute hip-based escapes to recover guard. The escape methodology prioritizes energy-efficient movement patterns over explosive strength, recognizing that the bottom player cannot win an attrition battle from this position.
 
-Understanding Mount from both perspectives is essential for complete grappling development. The position sits at the intersection of positional control and submission finishing ability, rewarding practitioners who combine patience with systematic pressure on top and technical precision with composure on the bottom. Competition data consistently shows that mount is among the highest-converting positions to submission finish, making proficiency from both roles a non-negotiable requirement for serious competitors.
+Understanding Mount from both perspectives is essential for complete grappling development. The position sits at the intersection of positional control and submission finishing ability, rewarding practitioners who combine patience with systematic pressure on top and technical precision with composure on the bottom. Mount is among the strongest positions to finish a submission from, making proficiency from both roles a non-negotiable requirement for serious competitors.
 
 </section>
 

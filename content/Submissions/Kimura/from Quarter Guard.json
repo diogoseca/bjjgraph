@@ -1,7 +1,7 @@
 {
   "name": "Kimura from Quarter Guard",
   "summary": "The Kimura from Quarter Guard is a figure-four shoulder lock applied from the dominant top passing position, attacking the bottom player's near arm with forced internal rotation as their underhook or framing attempts expose the wrist.",
-  "description": "Master the Kimura shoulder lock from Quarter Guard top. Expert guide covering figure-four grip attacks, finishing mechanics, counters, and training drills for BJJ.",
+  "description": "The Kimura from Quarter Guard comes when your pass is nearly done. Keep the crossface, take the wrist with your far hand and pin their elbow to your hip.",
   "tags": [
     "bjj",
     "submission",
@@ -147,7 +147,7 @@
   ],
   "attacker": {
     "name": "Kimura from Quarter Guard Attacker",
-    "description": "Learn to attack with the Kimura from Quarter Guard top position. Step-by-step execution guide covering grip mechanics, finishing details, counter responses, and progressive training methods.",
+    "description": "On top of Quarter Guard, your Kimura waits for their underhook or frame. Catch the wrist first, slide the crossface arm under and turn your hips.",
     "overview": "Attacking the Kimura from Quarter Guard requires integrating submission mechanics with passing pressure. The top player must recognize the moment when the bottom player's arm becomes vulnerable—typically during underhook attempts or framing sequences—and transition smoothly from pass-focused pressure to figure-four grip control. The key advantage of this position is that your weight distribution and crossface already restrict the defender's escape options, allowing you to focus on wrist isolation and rotational finishing mechanics rather than fighting for positional control. The quarter guard creates a natural funnel where the bottom player's defensive arm movements expose the exact angles needed for kimura entry, making this one of the highest-percentage submission setups available during guard passing sequences.",
     "key_principles": [
       "Control the wrist before committing to the figure-four—premature grip attempts telegraph your intention and allow preemptive defense",
@@ -581,12 +581,12 @@
       },
       {
         "question": "At what point should you tap to the Kimura from Quarter Guard to prevent injury?",
-        "answer": "Tap immediately when you feel the shoulder rotation passing the point where you can actively resist or reverse the submission. Specific indicators include sharp or increasing pain in the shoulder joint, inability to prevent further rotation despite maximum effort, and feeling your shoulder forced past its comfortable range of motion. In training, tap early—the shoulder is vulnerable to injuries requiring months of recovery and potentially surgery. Never wait to test your limits once significant rotation has begun.",
+        "answer": "Tap immediately when you feel the shoulder rotation passing the point where you can actively resist or reverse the submission. The signs are that you cannot prevent further rotation, or that your shoulder is being forced toward the end of its range. Do not wait for pain: the damage often comes first. In training, tap early—the shoulder is vulnerable to injuries requiring months of recovery and potentially surgery. Never wait to test your limits once significant rotation has begun.",
         "safety_critical": true,
-        "answer_line": "Tap early, at first shoulder pain",
+        "answer_line": "Tap once you can't stop the rotation",
         "distractors": {
           "plausible": [
-            "Only after your escape fails",
+            "After one more escape attempt",
             "Once rotation is nearly maxed"
           ],
           "trap": [

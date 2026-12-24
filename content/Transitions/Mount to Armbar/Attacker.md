@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Armbar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Mount to Armbar in BJJ. Attacking perspective with setup, execution steps, counters, and submission chains from mount."
+description: "Mount to Armbar starts high on their chest. When they push, you isolate one arm, post your free hand, pivot toward their head and slide your leg over."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Mount to Armbar in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Armbar Attacker",
-  "description": "How to execute Mount to Armbar in BJJ. Attacking perspective with setup, execution steps, counters, and submission chains from mount.",
+  "description": "Mount to Armbar starts high on their chest. When they push, you isolate one arm, post your free hand, pivot toward their head and slide your leg over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Mount to Armbar in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

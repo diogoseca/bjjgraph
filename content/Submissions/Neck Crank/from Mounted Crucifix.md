@@ -4,7 +4,7 @@
 
 ---
 title: "Neck Crank from Mounted Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cervical spine compression finish using arm-trapped control for high-percentage taps."
+description: "The Neck Crank from Mounted Crucifix uses your free hands while your legs hold both their arms. Cup the skull and chin, pin your elbows and bend the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cerv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Neck Crank from Mounted Crucifix",
-  "description": "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cervical spine compression finish using arm-trapped control for high-percentage taps.",
+  "description": "The Neck Crank from Mounted Crucifix uses your free hands while your legs hold both their arms. Cup the skull and chin, pin your elbows and bend the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cerv
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Neck Crank from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Mounted-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Neck Crank from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Mounted-Crucifix" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cerv
   "@type": "DefinedTerm",
   "name": "Neck Crank from Mounted Crucifix",
   "description": "The Neck Crank from Mounted Crucifix is a cervical-spine compression finish applied from mount with both of the opponent's arms leg-trapped, freeing the attacker's hands to crank the head against a pinned, frame-less torso.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

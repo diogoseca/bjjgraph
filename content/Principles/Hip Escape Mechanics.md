@@ -79,7 +79,7 @@ description: "Use frames and coordinated hip movement to make space under a pin 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Hip Escape Mechanics", "item": "https://bjjgraph.org/Principles/Hip-Escape-Mechanics"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Use frames and coordinated hip movement to make space under a pin 
   "@type": "DefinedTerm",
   "name": "Hip Escape Mechanics",
   "description": "Hip escape mechanics coordinate frames, hip movement, and turning onto your side to create space for guard recovery beneath an opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 
@@ -344,7 +344,7 @@ Start in half guard with light pressure. The top partner follows the first hip m
 - Consistently creates 3-4 inches of space per escape against resistant opponent
 - Maintains frame integrity throughout majority of escape sequence with only minor collapses
 - Recognizes and exploits basic weight shift opportunities for initiating escapes
-- Successfully recovers guard 60-70% of the time after creating adequate space
+- Usually recovers guard after creating adequate space
 - Persists through 5-7 escape attempts before considering alternative strategies
 
 
@@ -353,7 +353,7 @@ Start in half guard with light pressure. The top partner follows the first hip m
 - Frames remain structurally sound under heavy pressure throughout entire escape sequence
 - Consistently times escapes to coincide with opponent's transitional moments and weight shifts
 - Seamlessly transitions from escape mechanics to guard recovery without hesitation or wasted movement
-- Escapes successfully from inferior positions 75-85% of the time against similarly skilled opponents
+- Escapes from inferior positions against similarly skilled opponents
 - Executes 10+ incremental escapes with consistent technical quality when facing stubborn pressure
 
 

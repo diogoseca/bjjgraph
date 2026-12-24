@@ -4,7 +4,7 @@
 
 ---
 title: "Counter-entangle to 50-50 Guard | BJJ Technique | BJJ Graph"
-description: "Learn Counter-entangle to 50-50 Guard in BJJ. Defensive leg reversal from Leg Knot to symmetric 50-50 position. Complete execution and defense guide."
+description: "Counter-entangle to 50-50 Guard escapes a Leg Knot. Wait for their hip frame to loosen, weave your free leg through theirs and lock your ankles."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Counter-entangle to 50-50 Guard in BJJ. Defensive leg revers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter-entangle to 50-50 Guard",
-  "description": "Learn Counter-entangle to 50-50 Guard in BJJ. Defensive leg reversal from Leg Knot to symmetric 50-50 position. Complete execution and defense guide.",
+  "description": "Counter-entangle to 50-50 Guard escapes a Leg Knot. Wait for their hip frame to loosen, weave your free leg through theirs and lock your ankles.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Counter-entangle to 50-50 Guard in BJJ. Defensive leg revers
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter-entangle to 50-50 Guard", "item": "https://bjjgraph.org/Transitions/Counter-entangle-to-50-50-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Counter-entangle to 50-50 Guard in BJJ. Defensive leg revers
   "@type": "DefinedTerm",
   "name": "Counter-entangle to 50-50 Guard",
   "description": "Counter-entangle to 50-50 Guard is a defensive leg reversal from Leg Knot Bottom in which you thread your free leg through your opponent's legs to reach the symmetric 50-50 position, neutralizing their dominant entanglement and equalizing leg-lock threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

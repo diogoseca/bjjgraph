@@ -1,6 +1,6 @@
 {
   "name": "Belly Down Armbar from Knee on Belly",
-  "description": "Master the belly down armbar finish from knee on belly in BJJ. Complete guide covering setup, execution, defensive strategies, and essential safety protocols.",
+  "description": "From Knee on Belly, the Belly Down Armbar takes the arm that pushes your knee. Catch the wrist, step over their head, sit down and roll onto your front.",
   "tags": [
     "bjj",
     "submission",
@@ -135,7 +135,7 @@
   ],
   "attacker": {
     "name": "from Knee on Belly Attacker",
-    "description": "Learn to execute the belly down armbar finish from knee on belly. Step-by-step attacking guide with arm isolation, rotation mechanics, and finishing details.",
+    "description": "Knee on Belly makes them push to breathe, and that arm starts your Belly Down Armbar. Two hands on the wrist, then keep pulling through every step.",
     "overview": "Attacking with the belly down armbar finish from knee on belly leverages the immense diaphragm pressure of the position to force arm exposure. The bottom player must push against the knee to breathe, creating the arm isolation opportunity that initiates the entire submission sequence. The elevated starting position of knee on belly provides natural clearance for the step-over transition, and the existing pin keeps the defender flat and reactive. The attacker must balance maintaining enough knee pressure to force reactions while being ready to transition instantly when the arm becomes available. The belly down rotation is the critical phase — performed correctly, it eliminates all standard armbar escapes and creates a finishing position with overwhelming mechanical advantage.",
     "key_principles": [
       "Use knee pressure to force defensive arm extension before attempting the isolation",
@@ -463,7 +463,7 @@
       }
     ],
     "escape_paths": [
-      "Hitchhiker escape — rotate your trapped arm by turning your thumb toward the ceiling and walking your body in the direction your fingers point, creating rotational force that misaligns the elbow from the hyperextension plane",
+      "Hitchhiker escape — rotate your trapped arm by turning your thumb toward your own head and turning your body in the direction your thumb points, creating rotational force that misaligns the elbow from the hyperextension plane",
       "Bridge and roll during transition — time a strong bridge toward the attacker as they lower their hips for the armbar position, using the momentum to roll them over your body and extract your arm before the belly-down rotation begins"
     ],
     "favorable_outcomes": [
@@ -557,13 +557,13 @@
       },
       {
         "question": "What is the hitchhiker escape and when can it be applied against the belly down armbar?",
-        "answer": "The hitchhiker escape involves rotating your trapped arm so your thumb points toward the ceiling while walking your body in the direction your fingers point. This rotational movement misaligns your elbow from the hyperextension plane and can create enough space to extract the arm. However, against a properly executed belly-down armbar, this escape has very low success because the prone position and bilateral knee squeeze prevent the rotational movement needed. It is most effective before the belly-down rotation completes.",
+        "answer": "The hitchhiker escape involves rotating your trapped arm so your thumb points toward your own head while turning your body in the direction your thumb points. This rotational movement misaligns your elbow from the hyperextension plane and can create enough space to extract the arm. However, against a properly executed belly-down armbar, this escape has very low success because the prone position and bilateral knee squeeze prevent the rotational movement needed. It is most effective before the belly-down rotation completes.",
         "safety_critical": false,
-        "answer_line": "Thumb up, before rotation locks",
+        "answer_line": "Thumb to your head, before it locks",
         "distractors": {
           "plausible": [
             "Works best once fully belly-down",
-            "Rotate thumb down and pull"
+            "Pull the arm straight back"
           ],
           "trap": [
             "Always reliable once elbow captured"

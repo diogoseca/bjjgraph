@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Clamp Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Triangle from Clamp Guard. Recognition cues, prevention strategies, and escape sequences for when caught in the transition from clamp to triangle."
+description: "Facing the Triangle from Clamp Guard, posture up with your chin tucked before their leg crosses your shoulder. Your free hand can push that leg down."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the Triangle from Clamp Guard. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Clamp Guard Defender",
-  "description": "Complete defensive guide against the Triangle from Clamp Guard. Recognition cues, prevention strategies, and escape sequences for when caught in the transition from clamp to triangle.",
+  "description": "Facing the Triangle from Clamp Guard, posture up with your chin tucked before their leg crosses your shoulder. Your free hand can push that leg down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete defensive guide against the Triangle from Clamp Guard. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Honey Hole to Saddle | BJJ Technique | BJJ Graph"
-description: "Master the Honey Hole to Saddle transition in BJJ. Refine leg entanglement control through hip repositioning and alignment for optimal submission access."
+description: "Honey Hole to Saddle tightens a loose leg catch. Grip their far leg or hip, drive your hips into the thigh, deepen the inside triangle and turn perpendicular."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Honey Hole to Saddle transition in BJJ. Refine leg enta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Honey Hole to Saddle",
-  "description": "Master the Honey Hole to Saddle transition in BJJ. Refine leg entanglement control through hip repositioning and alignment for optimal submission access.",
+  "description": "Honey Hole to Saddle tightens a loose leg catch. Grip their far leg or hip, drive your hips into the thigh, deepen the inside triangle and turn perpendicular.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Honey Hole to Saddle transition in BJJ. Refine leg enta
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Honey Hole to Saddle", "item": "https://bjjgraph.org/Transitions/Honey-Hole-to-Saddle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Honey Hole to Saddle transition in BJJ. Refine leg enta
   "@type": "DefinedTerm",
   "name": "Honey Hole to Saddle",
   "description": "The Honey Hole to Saddle transition is an intra-system leg-entanglement upgrade where the attacker reconfigures hip angle, inside leg triangle, and perpendicular alignment to convert a loose inside-sankaku catch into the fully optimized Saddle finishing platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

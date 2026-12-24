@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Escape Mounted Triangle | BJJ Technique | BJJ Graph"
-description: "Master the frame and escape from mounted triangle in BJJ. Essential defensive technique combining framing, bridging, and hip movement to recover half guard."
+description: "You escape a Mounted Triangle by framing on their hip and thigh and shrimping toward your trapped arm, which opens the triangle so you can recover a guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the frame and escape from mounted triangle in BJJ. Essentia
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Escape Mounted Triangle",
-  "description": "Master the frame and escape from mounted triangle in BJJ. Essential defensive technique combining framing, bridging, and hip movement to recover half guard.",
+  "description": "You escape a Mounted Triangle by framing on their hip and thigh and shrimping toward your trapped arm, which opens the triangle so you can recover a guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the frame and escape from mounted triangle in BJJ. Essentia
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Escape Mounted Triangle", "item": "https://bjjgraph.org/Transitions/Frame-and-Escape-Mounted-Triangle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the frame and escape from mounted triangle in BJJ. Essentia
   "@type": "DefinedTerm",
   "name": "Frame and Escape Mounted Triangle",
   "description": "Frame and Escape Mounted Triangle is a bottom-position defense that uses structural forearm frames against the opponent's hip and thigh combined with directional hip escapes toward the trapped arm to open the triangle angle and recover half or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

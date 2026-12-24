@@ -27,7 +27,7 @@ description: "Escape back control using the hip scoot to recover half guard in B
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Scoot Hips to Guard from Back", "item": "https://bjjgraph.org/Transitions/Scoot-Hips-to-Guard-from-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Escape back control using the hip scoot to recover half guard in B
   "@type": "DefinedTerm",
   "name": "Scoot Hips to Guard from Back",
   "description": "Scoot Hips to Guard from Back is a back-control escape where the bottom player slides their hips below the opponent's hooks to clear them, then turns into the attacker to recover half guard from the sport's worst position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

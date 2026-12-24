@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Position Entry Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Truck Position Entry in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Truck Position Entry, stay standing on a wide base or drop to turtle on your own terms, hips flat. Push the threading shin away with your hands."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Truck Position Entry in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Position Entry Defender",
-  "description": "How to defend against Truck Position Entry in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Truck Position Entry, stay standing on a wide base or drop to turtle on your own terms, hips flat. Push the threading shin away with your hands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Truck Position Entry in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

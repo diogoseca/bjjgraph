@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test"
-import { journey, recordDiff } from "../dsl"
+import { handTakes, heldReward, journey, recordDiff } from "../dsl"
 
 /**
  * P0 — THE PANE LAW.
@@ -164,7 +164,7 @@ test("a click on the map closes the pane on desktop; a drag, the drawer, the art
   await j.land("Mount Top")
   await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
   await j.readerLayoutSettled()
-  const reward = await page.evaluate(() => { const b = document.querySelector("[data-reward-close]"), r = b?.getBoundingClientRect(); return r && r.width ? [r.left + r.width / 2, r.top + r.height / 2] as [number, number] : null })
+  const reward = await heldReward(page)
   if (reward) { await page.mouse.click(...reward); await j.advance(600); await j.readerLayoutSettled() }
   await j.clickByMouse(".ng-logo", "the drawer icon")
   expect(await shown(page), "premise: the drawer is open").toBe(true)
@@ -345,6 +345,7 @@ for (const road of ["a press on its card", "its digit"]) {
     await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
     if (road === "its digit") {
       await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
+      await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
       await page.keyboard.press("1")
     } else await j.clickByMouse(`[data-tech="${card!.tech}"] .ng-choice-title-button`, "the hand's first card, beside the open drawer")
     await j.advance(300)
@@ -392,6 +393,7 @@ test.describe("a window of a phone's width, by mouse and keyboard (600x800)", ()
     await j.clickByMouse(".ng-explorer-close", "shut the drawer")
     expect(await pane(page), "shutting the drawer resumes the roll it held").toMatchObject({ drawer: false, paused: false, latch: false })
     await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
+    await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     await page.keyboard.press("1")
     await j.nextHand()
     expect((await pane(page)).moves, "with the drawer shut the digit plays its card, as ever").toBe(1)
@@ -412,7 +414,7 @@ test("the same move stores the same whichever road plays it beside the open draw
     await j.advance(1500)
     const card = await firstCard(page)
     await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
-    if (road === "digit") { await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur()); await page.keyboard.press("1") }
+    if (road === "digit") { await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur()); await handTakes(page); await page.keyboard.press("1") }
     else await j.clickByMouse(`[data-tech="${card!.tech}"] .ng-choice-title-button`, "the hand's first card")
     await j.advance(300)
     await j.clickByMouse(".ng-explorer-close", "shut the drawer")

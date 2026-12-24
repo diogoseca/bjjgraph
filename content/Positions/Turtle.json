@@ -1,7 +1,7 @@
 {
   "name": "Turtle",
   "slug": "turtle",
-  "description": "Master turtle position in BJJ. Strategic guide covering defensive escapes, guard recovery, and back defense with complete bottom and top perspective analysis.",
+  "description": "The turtle is a kneeling shape on hands and knees with a rounded back. One player guards against submissions and seeks guard; the other hunts the back.",
   "variant_uniqueness": "Four-point base trades back exposure for defense",
   "summary": "The turtle is a transitional BJJ position where a practitioner kneels on hands and knees with a rounded back, trading rear exposure for submission protection while the bottom hunts guard recovery and the top hunts the back take.",
   "overview": "Turtle position is a transitional defensive posture in Brazilian Jiu-Jitsu where the practitioner is on hands and knees with their back exposed to the opponent. While traditionally viewed as a weak position in wrestling due to back exposure, modern BJJ has transformed the turtle into a dynamic guard recovery platform and attacking position. The turtle serves as a critical juncture between being passed and recovering guard, offering numerous defensive options, sweep opportunities, and even submission threats from both perspectives. From the bottom, the key lies in maintaining a tight defensive structure while actively working to improve position rather than remaining static. From the top, the position offers multiple attacking pathways including back takes, front headlock submissions, and crucifix entries. The position requires excellent awareness of back defense, understanding of weight distribution, and precise timing to execute rolls, stand-ups, and guard recoveries or attacks depending on which perspective you occupy. Success in turtle position from either angle demands constant movement, grip fighting excellence, and the ability to read opponent's weight distribution and intentions in real-time.",
@@ -275,7 +275,7 @@
       "average_time": "15-45 seconds before transition to dominant position"
     },
     "name": "Turtle Top",
-    "description": "Master Turtle Top position in BJJ. Offensive position with multiple attacking options. Learn back takes, chokes, and submissions with 60-75% advancement rate at advanced level.",
+    "description": "Turtle Top attacks an opponent on hands and knees. Get your grips before they move, then take the back, a front headlock or flatten them out.",
     "tags": [
       "bjj",
       "position",
@@ -807,7 +807,7 @@
       "average_time": "10-30 seconds before transition to another position"
     },
     "name": "Turtle Bottom",
-    "description": "Master Turtle Bottom position in BJJ. Defensive position with guard recovery focus. Learn escapes, sweeps, and back defense with 45-60% recovery rate at advanced level.",
+    "description": "Turtle Bottom is on hands and knees with the elbows tight to the knees, so no underhook gets in. Leave by Granby Roll to Guard or stand up.",
     "tags": [
       "bjj",
       "position",

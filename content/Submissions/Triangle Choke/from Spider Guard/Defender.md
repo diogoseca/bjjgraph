@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Spider Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle from Spider Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Triangle Choke from Spider Guard means never giving up both arms. Recover posture and strip grips, or stack pass through to Side Control."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Triangle from Spider Guard in BJJ. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Spider Guard Defender",
-  "description": "How to defend against Triangle from Spider Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Triangle Choke from Spider Guard means never giving up both arms. Recover posture and strip grips, or stack pass through to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Triangle from Spider Guard in BJJ. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Spider Guard",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Spider-Guard"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Spider-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Spider-Guard/Defender"
     }
   ]
 }

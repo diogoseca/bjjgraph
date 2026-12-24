@@ -30,7 +30,11 @@ WHAT IT CHECKS, and why each one is fatal rather than reported:
      made silently.
   3. NO DEAD ENDS. No surviving position may lose every exit. A roll that lands somewhere with an
      empty hand is stuck, and it is the one consequence that would make exclusion unshippable.
-  4. COVERAGE FLOORS. An empty walk, an all-true table and a table nobody joined all print what a
+  4. EVERY LANDING IS THERE. Whatever a move that a frame reaches lands in, with a share in that frame, must be
+     in that frame too: a position, a finish, or `game-over`. A move that is dealt and ends in an absent finish
+     gives whoever lands it no cards, and the roll begins again. Counted, landings in a finish apart (they are
+     few, and the ones the walk once skipped). A destination nothing knows fails as well.
+  5. COVERAGE FLOORS. An empty walk, an all-true table and a table nobody joined all print what a
      clean run prints (CLAUDE.md 6.6, 17 recorded instances).
 
 NON-KILLS, recorded so nobody reads this as covering more than it does:
@@ -65,6 +69,8 @@ FRAMES = ("gi", "nogi")
 MIN_POSITIONS = 250          # position role-nodes in graph.json
 MIN_TECHNIQUES = 1200        # technique hubs
 MIN_EXCLUDED_NOGI = 60       # the corpus authored ruleset zeros; finding none means the walk broke
+MIN_LANDINGS = 3000          # landings read per frame, of moves that frame reaches
+MIN_FINISH_LANDINGS = 10     # of these, the ones in a finish
 
 
 def role_nodes(graph):
@@ -186,6 +192,82 @@ def selftest_listing_walk():
     return fail
 
 
+def _landing_walk_fixture(share):
+    """Standing deals a setup that lands in a finish NO position lists; the finish's miss lands in a mat guard no
+    other edge reaches. The mat guard deals the setup with a table of its OWN, which lands in a second finish.
+    `share` is the per-frame cell of both landings."""
+    g = _origin_walk_fixture("standing-position")
+    g["positions"]["standing-position/top"]["transitions"].append(
+        {"technique": "setup", "target": "setup", "isSubmission": False,
+         "attemptProbabilityByRuleset": {"gi": 10, "nogi": 10}})
+    g["positions"]["mat-guard/top"] = {"hub": "mat-guard", "role": "top", "transitions": [
+        {"technique": "setup", "target": "setup", "isSubmission": False, "dealHere": True, "ownTable": True,
+         "attemptProbabilityByRuleset": {"gi": 100, "nogi": 100}, "successRate": 50,
+         "successRateByRuleset": {"gi": 50, "nogi": 50}, "outcomes": [
+             {"to": "own-finish", "result": "success", "probability": 50, "probabilityByRuleset": share},
+             {"to": "mat-guard/top", "result": "failure", "probability": 50}]}]}
+    def tech(slug, origin, cells):
+        return {"hub": slug, "role": "attacker", "fromPositionId": origin, "fromRole": "top", "successRate": 50,
+                "successRateByRuleset": {"gi": 50, "nogi": 50}, "outcomes": cells}
+    g["transitions"]["setup/attacker"] = tech("setup", "standing-position", [
+        {"to": "the-finish", "result": "success", "probability": 50, "probabilityByRuleset": share},
+        {"to": "standing-position/top", "result": "failure", "probability": 50}])
+    g["submissions"]["the-finish/attacker"] = tech("the-finish", "mat-guard", [
+        {"to": "game-over", "result": "success", "probability": 50},
+        {"to": "mat-guard/top", "result": "failure", "probability": 50}])
+    g["submissions"]["own-finish/attacker"] = tech("own-finish", "mat-guard", [
+        {"to": "game-over", "result": "success", "probability": 100}])
+    return g
+
+
+def selftest_landing_walk():
+    """THE WALK FOLLOWS A MOVE INTO THE FINISH IT LANDS IN, and on from there, in the frame that gives the cell a
+    share. MUTANTS: a walk that follows landings in positions alone reaches neither the finish nor the guard its miss
+    leads to; one that skips them in a listing's own table never reaches the second finish; one that does not read
+    the frame's share reaches both in no-gi. Returns a list of failures."""
+    fail = []
+    g = _landing_walk_fixture({"gi": 50, "nogi": None})
+    gi, nogi = frame_reachable(g, "gi"), frame_reachable(g, "nogi")
+    if "the-finish" not in gi["techniques"] or "mat-guard/top" not in gi["positions"]:
+        fail.append("landing walk fixture: a dealt move lands in a finish, and the walk reaches neither that finish "
+                    "nor where its miss leads")
+    if "own-finish" not in gi["techniques"]:
+        fail.append("landing walk fixture: a listing's own table lands in a finish the walk does not reach")
+    if "setup" not in nogi["techniques"]:
+        fail.append("landing walk fixture: the setup itself is not reached; the fixture proves nothing")
+    if "the-finish" in nogi["techniques"] or "mat-guard/top" in nogi["positions"]:
+        fail.append("landing walk fixture: a landing without a share in no-gi was followed there")
+    print(f"  landing walk fixture            : {4 - len(fail)}/4 controls hold")
+    return fail
+
+
+def absent_landings(graph, walk, fr):
+    """(landings read, of them in a finish, the ones that lead to a place this frame does not reach, the unknown):
+    the table of every move this frame reaches, and every listing's own table where it is attempted."""
+    positions, finishes = graph["positions"], {n["hub"] for n in graph["submissions"].values() if n.get("role") == "attacker"}
+    read, ends, absent, unknown = 0, 0, [], []
+    tables = [(n["name"], n) for s in ("transitions", "submissions") for n in graph[s].values()
+              if n.get("role") == "attacker" and n["hub"] in walk["techniques"]]
+    tables += [(f"{t['technique']} at {key}", t) for key in walk["positions"] for t in positions[key].get("transitions") or []
+               if t.get("ownTable") and (t.get("attemptProbabilityByRuleset") or {}).get(fr)]
+    for name, table in tables:
+        for o in table.get("outcomes") or []:
+            to, share = o.get("to") or "", (o.get("probabilityByRuleset") or {}).get(fr, o.get("probability"))
+            if to == "game-over" or not share:
+                continue
+            read += 1
+            if to in finishes:
+                ends += 1
+                if to not in walk["techniques"]:
+                    absent.append(f"{name} -> {to}")
+            elif positions.get(to, {}).get("role") in ("top", "bottom"):
+                if to not in walk["positions"]:
+                    absent.append(f"{name} -> {to}")
+            else:
+                unknown.append(f"{name} -> {to!r}")
+    return read, ends, absent, unknown
+
+
 def main():
     ap = argparse.ArgumentParser(description="Gate the per-ruleset exclusion layer and write its ledger.")
     ap.add_argument("--graph", default=str(GRAPH))
@@ -205,7 +287,7 @@ def main():
                   {"positions": set(positions),
                    "techniques": set(hubs)}) for fr in FRAMES}
     print("[validate_ruleset_availability] per-ruleset exclusion")
-    fail = selftest_origin_walk() + selftest_listing_walk()
+    fail = selftest_origin_walk() + selftest_listing_walk() + selftest_landing_walk()
     print(f"  position role-nodes walked      : {len(positions)}")
     print(f"  technique hubs walked           : {len(hubs)}")
     if len(positions) < MIN_POSITIONS or len(hubs) < MIN_TECHNIQUES:
@@ -261,6 +343,19 @@ def main():
         if dead:
             fail.append(f"{fr}: {len(dead)} surviving position(s) have NO exit left — a roll landing "
                         f"there is stuck. {dead[:6]}")
+
+    # ── 4: every landing of a move this frame reaches ───────────────────────────────────────
+    for fr in FRAMES:
+        read, ends, absent, unknown = absent_landings(graph, walk[fr], fr)
+        print(f"  {fr:<5} landings read             : {read}, {ends} of them in a finish; "
+              f"{len(absent)} absent, {len(unknown)} unknown")
+        if read < MIN_LANDINGS or ends < MIN_FINISH_LANDINGS:
+            fail.append(f"{fr}: only {read} landings read, {ends} in a finish — the check matched next to nothing")
+        if absent:
+            fail.append(f"{fr}: {len(absent)} landing(s) of a move this ruleset deals lead to a place it does not "
+                        f"have. Whoever lands there holds no cards. {absent[:6]}")
+        if unknown:
+            fail.append(f"{fr}: {len(unknown)} landing(s) name nothing in the graph. {unknown[:6]}")
 
     # ── 1: wire parity ──────────────────────────────────────────────────────────────────────
     wire_path = Path(a.wire)

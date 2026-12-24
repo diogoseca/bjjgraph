@@ -4,7 +4,7 @@
 
 ---
 title: "Break Overhook Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacker guide for Break Overhook Guard. Learn systematic grip stripping, posture establishment, and elbow circulation to neutralize overhook control from guard top position."
+description: "To Break Overhook Guard, spread your knees, catch the overhooking wrist, push your hips forward to stand your spine up and circle the elbow free."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacker guide for Break Overhook Guard. Learn systematic
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Break Overhook Guard Attacker",
-  "description": "Complete attacker guide for Break Overhook Guard. Learn systematic grip stripping, posture establishment, and elbow circulation to neutralize overhook control from guard top position.",
+  "description": "To Break Overhook Guard, spread your knees, catch the overhooking wrist, push your hips forward to stand your spine up and circle the elbow free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacker guide for Break Overhook Guard. Learn systematic
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

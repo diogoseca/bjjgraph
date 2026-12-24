@@ -161,7 +161,7 @@ description: "Execute the body triangle escape to half guard. Step-by-step clear
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

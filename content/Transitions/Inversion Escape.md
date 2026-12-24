@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape | BJJ Technique | BJJ Graph"
-description: "Master Inversion Escape from Honey Hole in BJJ. Step-by-step technique for escaping leg entanglements using explosive rotational movement and hip mechanics."
+description: "The Inversion Escape answers the Honey Hole early. Post your free foot, drive off it and roll over your shoulder to draw your heel out before they grip it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Inversion Escape from Honey Hole in BJJ. Step-by-step techn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape",
-  "description": "Master Inversion Escape from Honey Hole in BJJ. Step-by-step technique for escaping leg entanglements using explosive rotational movement and hip mechanics.",
+  "description": "The Inversion Escape answers the Honey Hole early. Post your free foot, drive off it and roll over your shoulder to draw your heel out before they grip it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Inversion Escape from Honey Hole in BJJ. Step-by-step techn
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inversion Escape", "item": "https://bjjgraph.org/Transitions/Inversion-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Inversion Escape from Honey Hole in BJJ. Step-by-step techn
   "@type": "DefinedTerm",
   "name": "Inversion Escape",
   "description": "The Inversion Escape is a defensive technique for escaping the Honey Hole (inside sankaku) in which the trapped player explosively inverts over the shoulder to change their leg's angle and extract it before the opponent secures a heel hook grip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

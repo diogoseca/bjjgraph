@@ -122,13 +122,13 @@ description: "Leg Weave bottom perspective: The passer's arm connecting your leg
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Weave Bottom",
-      "item": "https://bjjgraph.org/Positions/Leg-Weave-Bottom"
+      "item": "https://bjjgraph.org/Positions/Leg-Weave/Bottom"
     }
   ]
 }

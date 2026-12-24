@@ -156,7 +156,7 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard: trap the p
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

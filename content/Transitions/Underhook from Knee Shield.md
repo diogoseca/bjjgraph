@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook from Knee Shield | BJJ Technique | BJJ Graph"
-description: "Master the Underhook from Knee Shield in BJJ. Essential half guard transition to Dogfight with setup details, timing windows, and grip fighting strategy."
+description: "Underhook from Knee Shield provokes their forward push, then drops the shield as your arm swims under and drives you up to your knees in Dogfight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Underhook from Knee Shield in BJJ. Essential half guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook from Knee Shield",
-  "description": "Master the Underhook from Knee Shield in BJJ. Essential half guard transition to Dogfight with setup details, timing windows, and grip fighting strategy.",
+  "description": "Underhook from Knee Shield provokes their forward push, then drops the shield as your arm swims under and drives you up to your knees in Dogfight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Underhook from Knee Shield in BJJ. Essential half guard
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook from Knee Shield", "item": "https://bjjgraph.org/Transitions/Underhook-from-Knee-Shield" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Underhook from Knee Shield in BJJ. Essential half guard
   "@type": "DefinedTerm",
   "name": "Underhook from Knee Shield",
   "description": "The Underhook from Knee Shield is a half guard transition where the bottom player trades the knee shield frame for a deep underhook and drives forward to elevate into the Dogfight position, unlocking sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

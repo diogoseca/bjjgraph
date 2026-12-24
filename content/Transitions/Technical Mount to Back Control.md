@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Mount to Back Control | BJJ Technique | BJJ Graph"
-description: "Master the Technical Mount to Back Control transition in BJJ. Step-by-step guide covering back takes, hook insertion, seatbelt control, and defensive counters."
+description: "Technical Mount to Back Control follows them as they turn away from the armbar. Your posted leg becomes a hook, then you add a seatbelt and the other hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Technical Mount to Back Control transition in BJJ. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Mount to Back Control",
-  "description": "Master the Technical Mount to Back Control transition in BJJ. Step-by-step guide covering back takes, hook insertion, seatbelt control, and defensive counters.",
+  "description": "Technical Mount to Back Control follows them as they turn away from the armbar. Your posted leg becomes a hook, then you add a seatbelt and the other hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Technical Mount to Back Control transition in BJJ. Step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Technical Mount to Back Control", "item": "https://bjjgraph.org/Transitions/Technical-Mount-to-Back-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Technical Mount to Back Control transition in BJJ. Step
   "@type": "DefinedTerm",
   "name": "Technical Mount to Back Control",
   "description": "Technical Mount to Back Control is a high-percentage positional advance where the top player follows the opponent's defensive turn away from the armbar threat, converting the stepped-leg configuration into back hooks and a seatbelt grip to secure full back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

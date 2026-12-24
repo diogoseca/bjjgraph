@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Hook Recovery | BJJ Technique | BJJ Graph"
-description: "Learn Butterfly Hook Recovery from Double Unders bottom. Step-by-step guard recovery technique. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Butterfly Hook Recovery answers Double Unders. Frame and hip escape until there is room between the bodies, then bend the inside knee and hook in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Butterfly Hook Recovery from Double Unders bottom. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Hook Recovery",
-  "description": "Learn Butterfly Hook Recovery from Double Unders bottom. Step-by-step guard recovery technique. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Butterfly Hook Recovery answers Double Unders. Frame and hip escape until there is room between the bodies, then bend the inside knee and hook in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Butterfly Hook Recovery from Double Unders bottom. Step-by-s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Hook Recovery", "item": "https://bjjgraph.org/Transitions/Butterfly-Hook-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Butterfly Hook Recovery from Double Unders bottom. Step-by-s
   "@type": "DefinedTerm",
   "name": "Butterfly Hook Recovery",
   "description": "Butterfly Hook Recovery is a defensive guard-recovery transition where the bottom player under Double Unders frames, hip-escapes, and threads a butterfly hook between the bodies to convert a crushing pressure pass back into an offensive Butterfly Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

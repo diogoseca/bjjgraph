@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Guard Elevation Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Inverted Guard Elevation Sweep in BJJ. Attacking perspective with setup, execution steps, and counters from Inverted Guard."
+description: "For the Inverted Guard Elevation Sweep, you turn upside down from seated or open guard and wait for their weight to commit before your hips rise."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Inverted Guard Elevation Sweep in BJJ. Attacking pe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Guard Elevation Sweep Attacker",
-  "description": "How to execute Inverted Guard Elevation Sweep in BJJ. Attacking perspective with setup, execution steps, and counters from Inverted Guard.",
+  "description": "For the Inverted Guard Elevation Sweep, you turn upside down from seated or open guard and wait for their weight to commit before your hips rise.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Inverted Guard Elevation Sweep in BJJ. Attacking pe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

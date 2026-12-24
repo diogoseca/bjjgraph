@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Double Unders Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for guard recovery from double unders. Complete guide to frame creation, hip escape mechanics, and systematic leg extraction techniques for recovering guard against pressure passing."
+description: "Guard Recovery from Double Unders breaks the stack from the bottom. Frame on their jaw and shoulders, shrimp to the side and free one leg, then the other."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for guard recovery from double und
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Double Unders Attacker",
-  "description": "Master the attacker perspective for guard recovery from double unders. Complete guide to frame creation, hip escape mechanics, and systematic leg extraction techniques for recovering guard against pressure passing.",
+  "description": "Guard Recovery from Double Unders breaks the stack from the bottom. Frame on their jaw and shoulders, shrimp to the side and free one leg, then the other.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacker perspective for guard recovery from double und
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

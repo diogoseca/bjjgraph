@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle Flatten to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Turtle Flatten to Side Control in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Under Turtle Flatten to Side Control, keep a compact turtle that never sits still. As the drive starts, roll away, sit through or post your far hand and stand."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Turtle Flatten to Side Control in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle Flatten to Side Control Defender",
-  "description": "How to defend against Turtle Flatten to Side Control in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Under Turtle Flatten to Side Control, keep a compact turtle that never sits still. As the drive starts, roll away, sit through or post your far hand and stand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Turtle Flatten to Side Control in BJJ. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

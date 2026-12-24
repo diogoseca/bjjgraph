@@ -4,7 +4,7 @@
 
 ---
 title: "Outside to Ushiro Ashi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Outside to Ushiro Ashi-Garami transition. Master following opponent inversion, maintaining leg control, and establishing reversed entanglement."
+description: "Outside to Ushiro Ashi follows their hips as they invert. Squeeze the figure four, turn with them and move your outside leg across their knee line."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Outside to Ushiro Ashi-Garami transition. Mas
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside to Ushiro Ashi Attacker",
-  "description": "Learn to execute the Outside to Ushiro Ashi-Garami transition. Master following opponent inversion, maintaining leg control, and establishing reversed entanglement.",
+  "description": "Outside to Ushiro Ashi follows their hips as they invert. Squeeze the figure four, turn with them and move your outside leg across their knee line.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Outside to Ushiro Ashi-Garami transition. Mas
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

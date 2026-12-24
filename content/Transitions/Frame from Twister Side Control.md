@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Twister Side Control | BJJ Technique | BJJ Graph"
-description: "Master the frame escape from twister side control. Complete guide to systematic framing, hip movement, and half guard recovery with step-by-step execution."
+description: "Frame from Twister Side Control grips your own leg to stop the spine twist, frames on their shoulder and hip, then works the trapped leg loose."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the frame escape from twister side control. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Twister Side Control",
-  "description": "Master the frame escape from twister side control. Complete guide to systematic framing, hip movement, and half guard recovery with step-by-step execution.",
+  "description": "Frame from Twister Side Control grips your own leg to stop the spine twist, frames on their shoulder and hip, then works the trapped leg loose.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the frame escape from twister side control. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame from Twister Side Control", "item": "https://bjjgraph.org/Transitions/Frame-from-Twister-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the frame escape from twister side control. Complete guide 
   "@type": "DefinedTerm",
   "name": "Frame from Twister Side Control",
   "description": "Frame from Twister Side Control is a bottom-player escape that builds structural shoulder and hip frames to create separation, dismantle the leg entanglement, and systematically recover half guard against 10th Planet twister attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

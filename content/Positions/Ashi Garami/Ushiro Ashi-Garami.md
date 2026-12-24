@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Ashi-Garami | BJJ Position Guide | BJJ Graph"
-description: "Master Ushiro Ashi-Garami (reverse leg entanglement). Complete technical guide covering defensive counters, attack sequences, and transition paths."
+description: "Ushiro Ashi-Garami is a reversed leg entanglement. It appears when an opponent turns upside down to leave ashi-garami, which changes heel hooks and escapes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Ushiro Ashi-Garami (reverse leg entanglement). Complete tec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Ashi-Garami",
-  "description": "Master Ushiro Ashi-Garami (reverse leg entanglement). Complete technical guide covering defensive counters, attack sequences, and transition paths.",
+  "description": "Ushiro Ashi-Garami is a reversed leg entanglement. It appears when an opponent turns upside down to leave ashi-garami, which changes heel hooks and escapes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Ushiro Ashi-Garami (reverse leg entanglement). Complete tec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Positions/Ushiro-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Positions/Ashi-Garami/Ushiro-Ashi-Garami" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Ushiro Ashi-Garami (reverse leg entanglement). Complete tec
   "@type": "DefinedTerm",
   "name": "Ushiro Ashi-Garami",
   "description": "Ushiro Ashi-Garami is a reversed leg entanglement that arises when an opponent inverts to escape standard ashi-garami, leaving the leg trapped in a flipped figure-four that reshapes heel hook attacks and escape paths.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

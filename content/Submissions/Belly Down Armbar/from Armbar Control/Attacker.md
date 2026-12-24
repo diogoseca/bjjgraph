@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Armbar Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the belly down armbar finish from armbar control. Prone finishing mechanics, grip transitions, and defeating common defenses."
+description: "When the armbar stalls, the Belly Down Armbar rolls you prone over the arm. Keep both hands on the wrist and put the elbow against your hip crease."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the belly down armbar finish from armbar cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Armbar Control Attacker",
-  "description": "Learn to attack with the belly down armbar finish from armbar control. Prone finishing mechanics, grip transitions, and defeating common defenses.",
+  "description": "When the armbar stalls, the Belly Down Armbar rolls you prone over the arm. Keep both hands on the wrist and put the elbow against your hip crease.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the belly down armbar finish from armbar cont
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Armbar Control",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Armbar-Control"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Armbar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Armbar-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Armbar-Control/Attacker"
     }
   ]
 }

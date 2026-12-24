@@ -155,7 +155,7 @@ description: "Execute the Z-Guard sweep as the bottom player. Step-by-step guide
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

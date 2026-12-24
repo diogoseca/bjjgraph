@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Kneebar from Backside 50-50 in BJJ. Attacking perspective with setup requirements, step-by-step execution, and counter responses."
+description: "The Kneebar from Backside 50-50 pins their hip first. Lock your legs round the upper thigh, set your hip as the fulcrum and pull the ankle to your chest."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the Kneebar from Backside 50-50 in BJJ. Attacking p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar Attacker",
-  "description": "How to execute the Kneebar from Backside 50-50 in BJJ. Attacking perspective with setup requirements, step-by-step execution, and counter responses.",
+  "description": "The Kneebar from Backside 50-50 pins their hip first. Lock your legs round the upper thigh, set your hip as the fulcrum and pull the ankle to your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute the Kneebar from Backside 50-50 in BJJ. Attacking p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

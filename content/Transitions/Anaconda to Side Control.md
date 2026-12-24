@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda to Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Anaconda to Side Control transition in BJJ. Learn gator roll mechanics, grip maintenance, and finishing details to secure dominant side control."
+description: "When the choke stalls, Anaconda to Side Control keeps the grip and rolls. Walk toward your choking arm, step over the back and land chest across them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Anaconda to Side Control transition in BJJ. Learn gator
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda to Side Control",
-  "description": "Master the Anaconda to Side Control transition in BJJ. Learn gator roll mechanics, grip maintenance, and finishing details to secure dominant side control.",
+  "description": "When the choke stalls, Anaconda to Side Control keeps the grip and rolls. Walk toward your choking arm, step over the back and land chest across them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Anaconda to Side Control transition in BJJ. Learn gator
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda to Side Control", "item": "https://bjjgraph.org/Transitions/Anaconda-to-Side-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Anaconda to Side Control transition in BJJ. Learn gator
   "@type": "DefinedTerm",
   "name": "Anaconda to Side Control",
   "description": "Anaconda to Side Control is a positional advancement that converts the anaconda front-headlock grip into a dominant side-control pin via a committed gator roll, often arriving with the choke even tighter than before.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

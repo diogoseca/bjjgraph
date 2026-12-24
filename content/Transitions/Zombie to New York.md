@@ -27,7 +27,7 @@ description: "The bottom Zombie player completes the contested hand-clearing act
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Zombie to New York", "item": "https://bjjgraph.org/Transitions/Zombie-to-New-York" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The bottom Zombie player completes the contested hand-clearing act
   "@type": "DefinedTerm",
   "name": "Zombie to New York",
   "description": "The bottom Zombie player completes the contested hand-clearing action, places the hand on the mat, and establishes the knee hug that defines completed New York control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

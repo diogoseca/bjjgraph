@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Omoplata Sweep from closed guard in BJJ. Step-by-step execution combining shoulder lock threat with sweeping mechanics to reach mount."
+description: "The Omoplata Sweep from Closed Guard threatens the shoulder lock first. When they commit to defending it, you use that motion to roll them and take Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Omoplata Sweep from closed guard in BJJ. Step-by-step e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata Sweep",
-  "description": "Master the Omoplata Sweep from closed guard in BJJ. Step-by-step execution combining shoulder lock threat with sweeping mechanics to reach mount.",
+  "description": "The Omoplata Sweep from Closed Guard threatens the shoulder lock first. When they commit to defending it, you use that motion to roll them and take Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Omoplata Sweep from closed guard in BJJ. Step-by-step e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Omoplata Sweep", "item": "https://bjjgraph.org/Transitions/Omoplata-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Omoplata Sweep from closed guard in BJJ. Step-by-step e
   "@type": "DefinedTerm",
   "name": "Omoplata Sweep",
   "description": "The Omoplata Sweep is a closed-guard reversal that weaponizes the omoplata shoulder-lock threat, redirecting the opponent's defensive reaction into a forward roll that delivers the bottom player to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

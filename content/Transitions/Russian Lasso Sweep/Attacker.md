@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Lasso Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete attacking guide for the Russian Lasso Sweep. Master grip sequences, hip mechanics, and rotational timing to execute this high-percentage sweep from Russian Leg Lasso guard into dominant side control."
+description: "The Russian Lasso Sweep needs the deep lasso, a far collar grip and a sleeve. Break their posture, lift your hips and pull sideways as your other leg pushes."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the Russian Lasso Sweep. Master grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Lasso Sweep Attacker",
-  "description": "Complete attacking guide for the Russian Lasso Sweep. Master grip sequences, hip mechanics, and rotational timing to execute this high-percentage sweep from Russian Leg Lasso guard into dominant side control.",
+  "description": "The Russian Lasso Sweep needs the deep lasso, a far collar grip and a sleeve. Break their posture, lift your hips and pull sideways as your other leg pushes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete attacking guide for the Russian Lasso Sweep. Master grip 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

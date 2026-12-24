@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Reverse Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the backstep from back control to reverse half guard top. Learn timing, leg placement, and pressure maintenance for this critical positional conversion."
+description: "In Back Control to Reverse Half Guard, you stop fighting for lost hooks. Hold their upper body, shift your weight, backstep and finish with a crossface."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the backstep from back control to reverse half gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Reverse Half Guard Attacker",
-  "description": "Master executing the backstep from back control to reverse half guard top. Learn timing, leg placement, and pressure maintenance for this critical positional conversion.",
+  "description": "In Back Control to Reverse Half Guard, you stop fighting for lost hooks. Hold their upper body, shift your weight, backstep and finish with a crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master executing the backstep from back control to reverse half gu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

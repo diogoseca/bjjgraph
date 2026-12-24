@@ -79,7 +79,7 @@ description: "Clamps use paired limbs to hold an opponent between them, limiting
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Clamps", "item": "https://bjjgraph.org/Principles/Clamps"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Clamps use paired limbs to hold an opponent between them, limiting
   "@type": "DefinedTerm",
   "name": "Clamps",
   "description": "A clamp uses two limbs or body surfaces to hold an opponent between them, limiting the space available for movement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

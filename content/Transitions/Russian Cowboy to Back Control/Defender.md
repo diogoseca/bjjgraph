@@ -129,7 +129,7 @@ description: "Defensive guide against the Russian Cowboy to Back Control transit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

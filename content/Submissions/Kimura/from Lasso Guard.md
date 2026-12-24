@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Lasso Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura shoulder lock from Lasso Guard top position. Learn setup mechanics, figure-four grip details, finishing sequences, and defensive counters."
+description: "The Kimura from Lasso Guard is the top player's answer to the free hand. Flatten them, thread a figure four on the arm outside the lasso and turn it back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura shoulder lock from Lasso Guard top position. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Lasso Guard",
-  "description": "Master the Kimura shoulder lock from Lasso Guard top position. Learn setup mechanics, figure-four grip details, finishing sequences, and defensive counters.",
+  "description": "The Kimura from Lasso Guard is the top player\u0027s answer to the free hand. Flatten them, thread a figure four on the arm outside the lasso and turn it back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura shoulder lock from Lasso Guard top position. Lea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Lasso Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Lasso Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Kimura shoulder lock from Lasso Guard top position. Lea
   "@type": "DefinedTerm",
   "name": "Kimura from Lasso Guard",
   "description": "The Kimura from Lasso Guard is a figure-four shoulder lock the top player applies to the bottom player's exposed non-lasso arm, using internal rotation to attack the shoulder while simultaneously threatening to clear the lasso and pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

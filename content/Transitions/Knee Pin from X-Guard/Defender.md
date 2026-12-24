@@ -129,7 +129,7 @@ description: "Defend the Knee Pin from X-Guard as the bottom player. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Backside 50-50 | BJJ Position Guide | BJJ Graph"
-description: "Master Backside 50-50 in BJJ. Strategic guide covering leg entanglement mechanics, dual-perspective control, and transitions to dominance with complete analysis."
+description: "Backside 50-50 is a turned-away leg entanglement. The attacker lies on a hip behind the trapped leg with an inside foot across the stomach, exposing the heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Backside 50-50 in BJJ. Strategic guide covering leg entangl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backside 50-50",
-  "description": "Master Backside 50-50 in BJJ. Strategic guide covering leg entanglement mechanics, dual-perspective control, and transitions to dominance with complete analysis.",
+  "description": "Backside 50-50 is a turned-away leg entanglement. The attacker lies on a hip behind the trapped leg with an inside foot across the stomach, exposing the heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Backside 50-50 in BJJ. Strategic guide covering leg entangl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Backside 50-50", "item": "https://bjjgraph.org/Positions/Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Backside 50-50", "item": "https://bjjgraph.org/Positions/Ashi-Garami/Backside-50-50" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master Backside 50-50 in BJJ. Strategic guide covering leg entangl
   "@type": "DefinedTerm",
   "name": "Backside 50-50",
   "description": "Backside 50-50 is a leg entanglement in which one player turns away while the attacker lies on a hip behind the trapped leg, using an inside foot across the stomach and knee-line control to expose the heel.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -1,7 +1,7 @@
 {
   "name": "Knee on Belly",
   "summary": "The Knee on Belly transition advances from Side Control by driving one knee across the opponent's torso into the solar plexus while posting the other leg wide, scoring points and creating concentrated pressure that opens submissions and positional advances.",
-  "description": "Master the Knee on Belly transition in BJJ. Learn proper knee placement, grips, and balance from Side Control to create pressure and submissions.",
+  "description": "Knee on Belly is reached from Side Control by driving your near knee across their torso and planting your far foot wide, your weight going through the knee.",
   "tags": [
     "bjj",
     "transition",
@@ -94,7 +94,7 @@
   ],
   "attacker": {
     "name": "Knee on Belly Attacker",
-    "description": "How to execute Knee on Belly in BJJ. Attacking perspective with setup, execution steps, and counters from Side Control.",
+    "description": "The Knee on Belly transition lifts your chest off them for a moment. Keep a grip, raise your hips, place the near knee and stay ready to adjust.",
     "overview": "Executing the Knee on Belly transition from Side Control requires precise coordination of hip elevation, knee placement, and grip management during a brief window where your chest lifts off the opponent. The attacker must commit to the movement decisively while maintaining at least one control point throughout the transition. The concentrated pressure through the knee into the solar plexus creates immediate respiratory distress that forces predictable defensive reactions, each of which opens predetermined submission or positional advancement pathways.\n\nThe transition's value extends beyond the points scored. Knee on Belly serves as an offensive accelerator that transforms a controlled Side Control into an active hunting position. The mobility advantage over static pins allows you to follow the opponent's escape attempts, chain submissions across multiple angles, and maintain offensive momentum that prevents methodical defense. Mastery requires developing automatic responses to each common defensive reaction so the position becomes a flowing attack system rather than a static hold.",
     "key_principles": [
       "Drive weight through the knee into the solar plexus or lower rib area for maximum pressure effect",
@@ -413,11 +413,11 @@
   },
   "defender": {
     "name": "Knee on Belly Defender",
-    "description": "How to defend against Knee on Belly in BJJ. Recognition cues, defensive options, and escape strategies from the bottom position.",
+    "description": "Caught under Knee on Belly, keep your elbows tight and turn to face them. Frame on the knee and shrimp, or bridge toward the foot they have posted.",
     "overview": "Defending Knee on Belly requires immediate, disciplined action against one of the most uncomfortable positions in Brazilian Jiu-Jitsu. The concentrated pressure through the opponent's knee into your solar plexus creates respiratory distress that triggers panic responses - the exact reactions the top player is waiting to exploit. Effective defense begins with managing your breathing and mental state, then systematically applying frames and hip movement to escape rather than pushing the knee with extended arms, which opens submission opportunities for the attacker.\n\nThe defender's primary objective is to remove the knee from the torso through controlled lateral hip movement while maintaining defensive frames that prevent submissions. Every defensive action carries risk: pushing the knee exposes armbars, turning away exposes the back, bridging creates mount opportunities. The skilled defender must choose which risk to accept while minimizing exposure through tight elbows, protected neck, and systematic escape sequences that chain together when initial attempts are blocked. Speed of response is critical because every second under the pressure compounds the physical and psychological disadvantage.",
     "key_principles": [
       "Create immediate frames on the opponent's knee and hip rather than pushing with extended arms that expose submission entries",
-      "Turn to the side facing away from the knee to reduce pressure surface area and enable hip escape mechanics",
+      "Turn to your side, facing the opponent, to reduce pressure surface area and enable hip escape mechanics",
       "Maintain tight elbows throughout all defensive actions to prevent armbar and Kimura attacks on extended limbs",
       "Time escape attempts with the opponent's grip changes or transition attempts when their base is momentarily compromised",
       "Use controlled breathing through the nose to manage respiratory distress rather than panicking under pressure",
@@ -478,7 +478,7 @@
       {
         "error": "Lying completely flat on your back without turning to the side or creating any defensive structure",
         "consequence": "Maximum surface area exposed to pressure makes breathing extremely difficult. Flat positioning eliminates hip mobility needed for escape and allows the opponent to settle their full weight without resistance.",
-        "correction": "Immediately turn to your side facing away from the knee pressure. This reduces the pressure surface area, enables hip escape mechanics, and creates the angle needed to insert a knee shield for guard recovery."
+        "correction": "Immediately turn to your side, facing the opponent. This reduces the pressure surface area, enables hip escape mechanics, and creates the angle needed to insert a knee shield for guard recovery."
       },
       {
         "error": "Panicking and making explosive, uncontrolled movements without a specific escape plan",
@@ -499,7 +499,7 @@
     "flashcards": [
       {
         "question": "Knee on Belly, they just got it: what do you do first?",
-        "answer": "Immediately create frames using your near elbow against the opponent's knee and your far hand on their hip. Do not push with extended arms. Simultaneously begin turning to your side facing away from the knee to reduce pressure surface area and enable hip escape mechanics. Speed of initial response is critical because the opponent is waiting for panicked reactions to exploit.",
+        "answer": "Immediately create frames using your near elbow against the opponent's knee and your far hand on their hip. Do not push with extended arms. Simultaneously begin turning to your side, facing the opponent, to reduce pressure surface area and enable hip escape mechanics. Speed of initial response is critical because the opponent is waiting for panicked reactions to exploit.",
         "answer_line": "Frame with elbow, turn to side",
         "distractors": {
           "plausible": [

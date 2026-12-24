@@ -4,7 +4,7 @@
 
 ---
 title: "Boston Crab from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Boston Crab in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Stopping the Boston Crab is about your legs. Stay compact in Turtle, pull your knees to your chest, roll as they step over or kick one foot free."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Boston Crab in BJJ. Recognition, escape path
       "name": "When should you tap to a Boston Crab in training, and why is early tapping critical here?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap as soon as you feel legitimate lower back pressure that you cannot reduce through active defensive movement such as knee retraction or rolling. Early tapping is critical because spinal compression submissions have a uniquely narrow margin between discomfort and structural damage compared to joint locks. With an armbar, you feel progressive pain that builds toward a break. With spinal compression, disc herniation can occur without the dramatic pain signal that precedes joint failure. Additionally, the damage may not be immediately apparent - you might feel only moderate discomfort during the submission but develop significant symptoms hours or days later. Training is never worth a spinal injury."
+        "text": "You should tap as soon as you feel legitimate lower back pressure that you cannot reduce through active defensive movement such as knee retraction or rolling. Early tapping is critical because there is very little margin between discomfort and structural damage: disc herniation can occur without any dramatic pain signal. Additionally, the damage may not be immediately apparent - you might feel only moderate discomfort during the submission but develop significant symptoms hours or days later. Training is never worth a spinal injury."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Boston Crab in BJJ. Recognition, escape path
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boston Crab from Turtle Defender",
-  "description": "How to defend against Boston Crab in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Stopping the Boston Crab is about your legs. Stay compact in Turtle, pull your knees to your chest, roll as they step over or kick one foot free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Boston Crab in BJJ. Recognition, escape path
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Boston Crab from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Boston-Crab-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Boston-Crab/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Boston-Crab-from-Turtle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Boston-Crab/from-Turtle/Defender"
     }
   ]
 }
@@ -294,7 +294,7 @@ Time a rolling escape during the step-over transition when attacker's balance is
 
 ### 4. Failing to tap early when spinal pressure is felt
 
-- **Consequence**: Unlike joint locks where there is a distinct breaking point, spinal compression has a narrow window between discomfort and structural damage. Waiting too long to tap risks disc herniation or muscle tears that may not be immediately apparent.
+- **Consequence**: Spinal compression has a narrow window between discomfort and structural damage. Waiting too long to tap risks disc herniation or muscle tears that may not be immediately apparent.
 - **Correction**: Tap as soon as you feel legitimate lower back pressure that you cannot reduce through defensive movement. There is no ego benefit to absorbing spinal compression. In training, tap early and reset. In competition, tap when defense has failed rather than risking long-term spinal injury.
 
 

@@ -1,7 +1,7 @@
 {
   "name": "Cross Collar Choke from High Mount",
   "summary": "The Cross Collar Choke from High Mount is a gi blood choke in which deep crossed collar grips and a scissoring wrist action compress both carotid arteries simultaneously, finishing from the bridge-proof, knees-to-armpits platform of high mount.",
-  "description": "Master the Cross Collar Choke from High Mount in BJJ. Complete guide to grip placement, finishing mechanics, defense strategies, and safety protocols.",
+  "description": "From High Mount, the Cross Collar Choke starts with your knees walked up to their armpits. Set one deep collar grip, then the other, and pull elbows apart.",
   "tags": [
     "bjj",
     "submission",
@@ -151,7 +151,7 @@
   ],
   "attacker": {
     "name": "Cross Collar Choke from High Mount Attacker",
-    "description": "Master attacking the Cross Collar Choke from High Mount. Step-by-step grip placement, finishing mechanics, chain attacks, and pressure strategies for this high-percentage gi submission.",
+    "description": "A Cross Collar Choke from High Mount puts your hands at their collar. Keep your chest forward and turn your wrist blades into the sides of their neck.",
     "overview": "Attacking the Cross Collar Choke from High Mount demands patience in grip establishment, precise wrist alignment for the finish, and the ability to chain the choke threat with armbar attacks to create an unsolvable defensive dilemma. The elevated knee position of high mount places your hands at optimal collar height, reducing the distance your hands must travel to establish deep grips. Unlike attempting this choke from standard mount, the high mount platform eliminates the opponent's ability to bridge effectively, providing a stable attacking base from which to work your grip sequence methodically. The key to consistent success is understanding that the first grip establishes control while the second grip finishes the choke—rushing the second grip before securing the first is the most common cause of failure.",
     "key_principles": [
       "Establish the first collar grip deep before attempting the second—shallow grips cannot finish the choke",
@@ -592,8 +592,8 @@
         "answer_line": "Both grips deep, elbows pulling down",
         "distractors": {
           "plausible": [
-            "As soon as the collar tightens",
-            "When you can't strip one lapel"
+            "After one more bridge attempt",
+            "When you can't breathe at all"
           ],
           "trap": [
             "After vision starts to gray out"

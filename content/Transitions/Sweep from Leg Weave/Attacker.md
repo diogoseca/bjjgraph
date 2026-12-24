@@ -149,7 +149,7 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

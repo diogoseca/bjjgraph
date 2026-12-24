@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the North-South Choke from Kesa Gatame. Step-by-step finishing mechanics, grip details, rotation timing, and counter responses."
+description: "The North-South Choke from Kesa Gatame turns your headlock arm into the choking arm, so there is no new grip to fight for. Rotate with your chest on them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the North-South Choke from Kesa Gatame. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Kesa Gatame Attacker",
-  "description": "How to execute the North-South Choke from Kesa Gatame. Step-by-step finishing mechanics, grip details, rotation timing, and counter responses.",
+  "description": "The North-South Choke from Kesa Gatame turns your headlock arm into the choking arm, so there is no new grip to fight for. Rotate with your chest on them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute the North-South Choke from Kesa Gatame. Step-by-ste
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Kesa-Gatame/Attacker"
     }
   ]
 }

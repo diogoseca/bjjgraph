@@ -1,7 +1,7 @@
 {
   "name": "Toe Hold from Leg Entanglement",
   "summary": "The toe hold from leg entanglement is a rotational ankle lock that uses a figure-four grip across the ball of the foot to twist the toes inward toward the opponent's midline, attacking the ankle ligaments and midfoot from any ashi garami variant.",
-  "description": "Master the toe hold from leg entanglement positions in BJJ. Expert guide to figure-four grip mechanics, rotational finishing, and safe training protocols.",
+  "description": "The Toe Hold from Leg Entanglement needs no open heel, so it works from nearly any tangle. Cup the foot, pull your elbows in and turn your torso.",
   "tags": [
     "bjj",
     "submission",
@@ -163,7 +163,7 @@
   ],
   "attacker": {
     "name": "Toe Hold from Leg Entanglement Attacker",
-    "description": "Learn to attack with the toe hold from leg entanglement. Step-by-step figure-four grip setup, rotational finishing mechanics, and chain attacks for BJJ competition.",
+    "description": "The Toe Hold from Leg Entanglement starts with your near hand cupping the foot. Thread the far arm under, bring your hips flush to the ankle and rotate.",
     "overview": "Attacking with the toe hold from leg entanglement requires precise figure-four grip placement and controlled rotational pressure generated through the entire body rather than isolated arm strength. Success depends on maintaining tight hip proximity to the captured ankle, securing the grip configuration before the opponent can strip your hands, and applying gradual rotational force that compounds over time as the ankle ligaments reach their elastic limit. The toe hold is most effective as part of a systematic chain where it forces reactions that open higher-percentage finishes like heel hooks and kneebars, but it remains a potent primary finisher when applied with proper mechanics and patience.",
     "key_principles": [
       "Secure the figure-four grip across the ball of the foot and multiple toes before initiating any rotational pressure",
@@ -391,7 +391,7 @@
       },
       {
         "question": "What are the key safety rules for applying the toe hold in training versus competition?",
-        "answer": "In training, the toe hold must be applied with extreme gradual pressure over 5-7 seconds minimum because the rotational mechanism can damage ankle ligaments, the midfoot Lisfranc joint, and even the knee before the defender feels significant pain. Unlike chokes where discomfort provides warning, toe hold damage can accumulate without proportional pain feedback. Always allow the defender clear access to tap with both hands and their free foot. In competition, controlled escalation remains important but the pace can increase. Never apply sudden rotational force in any context. Release by unwinding the rotation before opening the grip to prevent rebound injury.",
+        "answer": "In training, the toe hold must be applied with extreme gradual pressure over 5-7 seconds minimum because the rotational mechanism can damage ankle ligaments, the midfoot Lisfranc joint, and even the knee before the defender feels significant pain. Toe hold damage can accumulate without proportional pain feedback. Always allow the defender clear access to tap with both hands and their free foot. In competition, controlled escalation remains important but the pace can increase. Never apply sudden rotational force in any context. Release by unwinding the rotation before opening the grip to prevent rebound injury.",
         "safety_critical": true,
         "answer_line": "Apply slow, allow easy tap access",
         "distractors": {

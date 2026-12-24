@@ -1,7 +1,7 @@
 {
   "name": "Calf Slicer from Truck",
   "summary": "The Calf Slicer from Truck is a 10th Planet leg compression submission that wedges your shin across the opponent's trapped calf and folds their heel toward their hamstring, crushing the gastrocnemius for the tap.",
-  "description": "Master the Calf Slicer from Truck in BJJ. Complete guide with safety protocols, setup, execution from the 10th Planet system. Success: Beginner 30%, Intermediate 50%, Advanced 70%.",
+  "description": "The Calf Slicer from Truck puts your shin behind the calf and folds the leg over it. Secure the Truck first, then control the heel and press slowly.",
   "tags": [
     "bjj",
     "submission",
@@ -163,7 +163,7 @@
   ],
   "attacker": {
     "name": "Calf Slicer from Truck Attacker",
-    "description": "How to execute Calf Slicer from Truck in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Calf Slicer from Truck crushes the calf and strains the knee. Draw their heel toward their own hamstring, building the force over several seconds.",
     "overview": "The Calf Slicer from Truck is a high-level compression submission that targets the calf muscle and knee joint simultaneously. Popularized by the 10th Planet system, this technique capitalizes on the unique control offered by the Truck position - where you control your opponent's back while they're turned away, with their legs trapped. The submission works by wedging your shin bone across the back of your opponent's calf while pulling their heel toward their hamstring, creating intense pressure on both the gastrocnemius muscle and the knee ligaments. Unlike traditional joint locks that rely purely on skeletal manipulation, the calf slicer combines muscular compression with joint stress, making it particularly effective against opponents with flexible joints but less conditioned legs. The Truck position provides exceptional control for this finish because your opponent is already compromised - their hips are twisted, their base is broken, and your body weight pins them face-down. This submission requires precise technical execution and carries significant injury risk if applied carelessly, making it essential to master the positional control before attempting the finish. The calf slicer represents the convergence of 10th Planet's innovative approach to leg attacks and traditional compression submissions, offering a powerful finishing option from one of modern no-gi grappling's most dominant positions.",
     "key_principles": [
       "**Truck Control First** - Establish dominant position with their back controlled and hips twisted before attempting submission",
@@ -520,14 +520,14 @@
   },
   "defender": {
     "name": "Calf Slicer from Truck Defender",
-    "description": "How to defend against Calf Slicer from Truck in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Caught in the Truck, straighten your leg to take the squeeze out of the Calf Slicer. Then clear the foot on your hip or roll into them to undo the twist.",
     "overview": "Defending the calf slicer from truck requires addressing two simultaneous problems: the positional disadvantage of being in the truck (hips twisted, back exposed, base broken) and the immediate compression threat to your calf and knee. The defender must recognize the submission threat early - ideally before the attacker's shin is fully wedged behind the calf - because once the compression angle is established with heel control, escape options diminish rapidly. The primary defensive strategy centers on preventing the attacker from folding your heel to your hamstring by straightening your trapped leg, but this must be executed with awareness that leg straightening opens you to the Twister and Banana Split. Successful defense therefore requires a systematic approach: protect the leg from full compression first, then address the truck position itself by working to clear the boot pressure and restore hip alignment. The defender who panics and focuses solely on one threat will find themselves caught by the complementary attack in the truck system's dilemma framework. Early recognition and calm, sequential problem-solving are the hallmarks of effective calf slicer defense from this position.",
     "key_principles": [
       "**Recognize Early** - Identify the shin insertion behind your calf before compression is applied; defense is ten times easier before the wedge is set than after",
       "**Straighten With Purpose** - Extend your trapped leg to relieve compression, but immediately address the Twister threat this creates by protecting your neck and far arm",
       "**Address Boot Pressure** - The attacker's boot (foot on your hip) is the engine of the truck position; clearing it destabilizes their entire control structure",
       "**Don't Panic Pull** - Yanking your leg explosively to escape can cause self-injury if the shin wedge is locked in; use controlled, progressive leg extension",
-      "**Protect Your Knee** - If you feel sharp knee pain rather than calf compression, tap immediately; knee ligament damage has far worse consequences than calf bruising",
+      "**Protect Your Knee** - Tap when the shin is wedged deep and you cannot start to straighten the leg. If your knee already hurts, you are late: knee ligament damage has far worse consequences than calf bruising",
       "**Create Sequential Escapes** - Address the submission threat first (leg extension), then the position (boot clearing, hip realignment), then recover guard"
     ],
     "recognition_cues": [
@@ -559,8 +559,8 @@
         "risk": "Reaching for the boot with your hand temporarily reduces your ability to defend upper body attacks and may expose your neck if attacker transitions to choke"
       },
       {
-        "action": "Tap early when compression reaches dangerous threshold",
-        "when_to_use": "When you feel sharp knee pain, when the compression is fully locked with heel pinned to hamstring and shin wedge deep, or when you cannot initiate any defensive movement",
+        "action": "Tap early, once the slicer is locked",
+        "when_to_use": "When the shin is wedged deep with your heel pinned to your hamstring, or when you cannot start to straighten the leg; do not wait for knee pain",
         "targets_outcome": "game-over",
         "if_successful": "Prevents injury to calf muscle, knee ligaments, and avoids compartment syndrome risk",
         "risk": "No physical risk - the only cost is the positional reset; this is always the correct choice when escape is no longer mechanically viable"
@@ -641,9 +641,9 @@
       },
       {
         "question": "When should you tap to a calf slicer instead of defending, and why tap early on compressions?",
-        "answer": "Tap immediately when: you feel sharp knee pain (indicating ligament stress rather than muscle compression), when your heel is fully pinned to your hamstring with the shin wedge deep and you cannot initiate any leg extension, or when you feel numbness or unusual tightness in the calf that suggests vascular compromise. Early tapping is especially important for compression submissions because tissue damage can occur before pain becomes unbearable. Unlike chokes where you lose consciousness as a natural failsafe, or joint locks where pain escalates clearly before the break, calf slicers can tear muscle fibers at compression levels that some practitioners can tolerate through pain. Compartment syndrome can also develop from sustained compression without obvious external trauma. The cost of tapping early is a positional reset; the cost of tapping late can be weeks or months of rehabilitation.",
+        "answer": "Tap immediately when the shin is wedged deep, your heel is pinned to your hamstring and you cannot initiate any leg extension. If you already feel sharp knee pain or numbness in the calf, you are late: tap at once. Early tapping is especially important for compression submissions because tissue damage can occur before pain becomes unbearable. Calf slicers can tear muscle fibers at compression levels that some practitioners can tolerate through pain. Compartment syndrome can also develop from sustained compression without obvious external trauma. The cost of tapping early is a positional reset; the cost of tapping late can be weeks or months of rehabilitation.",
         "safety_critical": true,
-        "answer_line": "Tap at sharp knee pain, numbness",
+        "answer_line": "Shin wedged, leg won't straighten",
         "distractors": {
           "plausible": [
             "Tap only if the knee pops",

@@ -79,7 +79,7 @@ description: "Elbow-knee connection protects the space beside your torso; recove
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Elbow-Knee Connection", "item": "https://bjjgraph.org/Principles/Elbow-Knee-Connection"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Elbow-knee connection protects the space beside your torso; recove
   "@type": "DefinedTerm",
   "name": "Elbow-Knee Connection",
   "description": "Elbow-knee connection keeps the inside space beside your torso defended, helping you retain guard and prevent limb isolation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

@@ -121,7 +121,7 @@ description: "Defend against the Bodylock Pass from Seated Guard with recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

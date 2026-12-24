@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Standing Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kimura from Standing in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "A Standing Kimura can start from a collar tie or clinch. Keep a wide staggered base, raise their elbow and go to the ground with control of the arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Kimura from Standing in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Standing Attacker",
-  "description": "How to execute Kimura from Standing in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "A Standing Kimura can start from a collar tie or clinch. Keep a wide staggered base, raise their elbow and go to the ground with control of the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Kimura from Standing in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Standing",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Standing"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Standing"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Standing/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Standing/Attacker"
     }
   ]
 }

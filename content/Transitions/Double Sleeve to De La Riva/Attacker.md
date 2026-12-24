@@ -155,7 +155,7 @@ description: "Execute the Double Sleeve to De La Riva Guard transition. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

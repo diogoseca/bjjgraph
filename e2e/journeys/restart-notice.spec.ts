@@ -151,7 +151,7 @@ async function landed(page: Page, j: J) {
   await j.land("Mount Top")
   await expect(page.locator(READY)).toBeVisible({ timeout: 15000 })
   await j.advance(600); await j.readerLayoutSettled(); await j.advance(100)
-  if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]", "dismiss the earned patch"); await j.advance(300) }
+  if (await j.dismissReward("dismiss the earned patch")) await j.advance(300)
   await page.evaluate(() => document.body.getBoundingClientRect().top)
 }
 const sim = (page: Page) => page.evaluate(() => (window as W).__neural.now * 1000)
@@ -199,6 +199,11 @@ const barePoint = (page: Page) => page.evaluate(() => {
   } finally { a._hover = was }
   return null
 })
+// A POLL THAT MOVES THE GAME'S CLOCK ITSELF WAITS FOR NOTHING BETWEEN TWO LOOKS (v1.424.7). Playwright's own pauses grow to a second, so a
+// new roll 7 s of game clock away took 14 s of the wall clock to come, in every test below that waits for one. The limit is unchanged.
+// A NEW LIST FOR EVERY POLL (v1.425.1): Playwright empties the one it is given, so one shared list paused 50 ms in the first poll of a process
+// and a full second in every later one. Held by tests/playwright_intervals.test.mjs.
+const pumped = () => [50]
 const framed = (page: Page, idx: number) => page.evaluate((idx) => {
   const a = (window as W).__neural, n = a.nodes[idx], s = a.W / a.cam.vw, LY = a._LY || ((n: W) => n.y)
   return { focus: a.focusIdx, r: n.r * s, x: a.W / 2 + (n.x - a.cam.cx) * s, y: a.H / 2 + (LY(n) - a.cam.cy) * s, W: a.W, H: a.H }
@@ -273,8 +278,8 @@ for (const v of VIEWS) test.describe(v.name, () => {
     expect(backAt! - op!.pick, `fully back ${Math.round(backAt! - op!.pick)} ms after the new roll started: by the end of the rise (1.6 s)`).toBeLessThanOrEqual(1700)
     expect((await articleOf(page)).scroll, "back at the scroll position it had when the round ended").toBe(before.scroll)
     // the new roll lands: the reader is shown again, where it was
-    await expect.poll(async () => { await j.advance(500); return (await state(page)).landed }, { timeout: 30000, message: "the new roll lands" }).toBe(true)
-    await expect.poll(async () => { await j.advance(200); return (await articleOf(page)).vis }, { timeout: 15000, message: "the article is shown again" }).toBe("visible")
+    await expect.poll(async () => { await j.advance(500); return (await state(page)).landed }, { timeout: 30000, intervals: pumped(), message: "the new roll lands" }).toBe(true)
+    await expect.poll(async () => { await j.advance(200); return (await articleOf(page)).vis }, { timeout: 15000, intervals: pumped(), message: "the article is shown again" }).toBe("visible")
     expect((await state(page)).board, "the board's styling is over").toBe(null)
     expect((await articleOf(page)).scroll, "the reader's scroll position is the one it had when the round ended").toBe(before.scroll)
   })
@@ -394,8 +399,8 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     expect((await state(page)).paused, "closing the drawer gives the clock back").toBe(false)
     expect((await articleOf(page)).vis, "the timer runs again: the board is away").toBe("hidden")
     expect((await noticeOnTop(page)).under, "the verdict's points are its own").toEqual([])
-    await expect.poll(async () => { await j.advance(500); const s = await state(page); return s.landed && s.rolls >= 2 }, { timeout: 30000, message: "the new roll lands" }).toBe(true)
-    await expect.poll(async () => { await j.advance(200); return (await articleOf(page)).vis }, { message: "the article is back with the new roll" }).toBe("visible")
+    await expect.poll(async () => { await j.advance(500); const s = await state(page); return s.landed && s.rolls >= 2 }, { timeout: 30000, intervals: pumped(), message: "the new roll lands" }).toBe(true)
+    await expect.poll(async () => { await j.advance(200); return (await articleOf(page)).vis }, { intervals: pumped(), message: "the article is back with the new roll" }).toBe("visible")
   })
 
   // PR #513's M2 (the orchestrator's ruling, 7 Dec 2026: during a live roll "the first press on the map, bare OR on a place, only
@@ -422,7 +427,7 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     expect({ drawer: here.drawer, stands: here.stands, focus: here.focus === hit.idx, rolls: s.rolls }, `the press closes the drawer and stages nothing (${hit.t} not staged)`)
       .toEqual({ drawer: false, stands: seat, focus: false, rolls: s0.rolls })
     expect({ verdict: s.verdict, paused: s.paused }, "the verdict stays, the clock given back").toEqual({ verdict: true, paused: false })
-    await expect.poll(async () => { await j.advance(500); const q = await state(page); return q.landed && q.rolls === s0.rolls + 1 }, { timeout: 30000, message: "the round's own restart lands" }).toBe(true)
+    await expect.poll(async () => { await j.advance(500); const q = await state(page); return q.landed && q.rolls === s0.rolls + 1 }, { timeout: 30000, intervals: pumped(), message: "the round's own restart lands" }).toBe(true)
   })
 
   test("with the drawer open while the countdown is up, the first press on a place beside it only closes the drawer: the countdown goes on to its new roll", async ({ page }) => {
@@ -446,7 +451,7 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     expect({ drawer: here.drawer, stands: here.stands, focus: here.focus === hit.idx, rolls: s.rolls }, `the press closes the drawer and stages nothing (${hit.t} not staged)`)
       .toEqual({ drawer: false, stands: seat, focus: false, rolls: s0.rolls })
     expect({ countdown: s.countdown, paused: s.paused }, "the countdown line stays, the clock given back").toEqual({ countdown: true, paused: false })
-    await expect.poll(async () => { await j.advance(500); const q = await state(page); return q.landed && q.rolls === s0.rolls + 1 }, { timeout: 30000, message: "the countdown goes on to its new roll" }).toBe(true)
+    await expect.poll(async () => { await j.advance(500); const q = await state(page); return q.landed && q.rolls === s0.rolls + 1 }, { timeout: 30000, intervals: pumped(), message: "the countdown goes on to its new roll" }).toBe(true)
   })
 
   // THE ROADS THAT STILL STAGE, for `clearTimers`' end-screen lines (M2 at the foot). A board staged by its URL holds its clock
@@ -458,7 +463,7 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     await j.boot("/Positions/Mount/Top")
     await expect(page.locator(READY)).toBeVisible({ timeout: 15000 })
     await j.advance(6500); await j.readerLayoutSettled(); await j.advance(100)
-    if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]", "dismiss the earned patch"); await j.advance(300) }
+    if (await j.dismissReward("dismiss the earned patch")) await j.advance(300)
     expect(await page.evaluate(() => { const a = (window as W).__neural; return { paused: !!a.paused, played: !!a._played } }), "premise: the staged board holds its clock, no move yet").toEqual({ paused: true, played: false })
     const t0 = await endRound(page)
     await at(j, page, t0, 700)
@@ -545,7 +550,7 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     await j.boot("/Positions/Mount/Top")
     await expect(page.locator(READY)).toBeVisible({ timeout: 15000 })
     await j.advance(6500); await j.readerLayoutSettled(); await j.advance(100)
-    if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]", "dismiss the earned patch"); await j.advance(300) }
+    if (await j.dismissReward("dismiss the earned patch")) await j.advance(300)
     expect(await page.evaluate(() => (window as W).__neural.paused), "the staged board holds the clock").toBe(true)
     await page.evaluate(() => (window as W).__neural.endRound("win", "Armbar"))
     const artTop0 = await page.evaluate(() => Math.round((window as W).__neural._reader.articleEl.getBoundingClientRect().top))
@@ -593,8 +598,8 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
       await at(j, page, t0, ms)
       expect((await noticeOnTop(page)).under, `+${ms} ms: the notice's points are its own`).toEqual([])
     }
-    await expect.poll(async () => { await j.advance(500); const s = await state(page); return s.landed && s.rolls >= 2 }, { timeout: 30000, message: "the new roll lands" }).toBe(true)
-    await expect.poll(async () => { await j.advance(200); return (await articleOf(page)).vis }, { message: "the article is back with the new roll" }).toBe("visible")
+    await expect.poll(async () => { await j.advance(500); const s = await state(page); return s.landed && s.rolls >= 2 }, { timeout: 30000, intervals: pumped(), message: "the new roll lands" }).toBe(true)
+    await expect.poll(async () => { await j.advance(200); return (await articleOf(page)).vis }, { intervals: pumped(), message: "the article is back with the new roll" }).toBe("visible")
   })
 })
 

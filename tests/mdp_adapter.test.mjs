@@ -194,6 +194,19 @@ test('actual source replay agrees with calibrated success/miss routing and the b
   assert.ok(belt.adapter);
 });
 
+// The planner's copy of `_oppOptions` (app.src.jsx; the seats: tests/opp_finish_chance.test.mjs): a pool that leaves nothing gives
+// way to what the opponent holds, and no other pool does.
+test('a belt pool that leaves the opponent nothing gives way to what they hold (v1.425.4)',()=>{
+  const turn=(names,subsOnly=true)=>{const x=setup({subsOnly,snapshot:{phase:'opponent'},state:names&&{challenge:{pointsWin:.7,names}}});return x.adapter.enumerate(x.snapshot,x.request).actions[0].branches;};
+  const free=turn(null).map(b=>[b.next.nodeId,p(b),b.events]);
+  assert.equal(free.length,1);assert.ok(free[0][2].includes('opponent-submission'),'premise: their one move is a finish');
+  assert.deepEqual(turn(['submission']).map(b=>[b.next.nodeId,p(b),b.events]),free,'in the pool: as always');
+  const outside=turn(['another move']);
+  assert.ok(!outside.some(b=>b.terminal),'outside it: the test goes on');
+  assert.deepEqual(outside.map(b=>[b.next.nodeId,p(b),b.events]),free,'they play the finish they hold');
+  assert.equal(turn(['another move'],false)[0].subtype,'challenge-reset-loss','nothing held, nothing to play: the test ends as before');
+});
+
 test('invalid clocks fail before expansion and user auto-restart bypasses belt classifier',()=>{
   const {adapter,request,snapshot,graph,profile}=setup();
   for(const moveCount of [undefined,NaN,-1,.5,Infinity,Number.MAX_SAFE_INTEGER+1]) {

@@ -4,7 +4,7 @@
 
 ---
 title: "Reversal from Triangle Escape | BJJ Technique | BJJ Graph"
-description: "Master the reversal from triangle escape position in BJJ. Learn stacking mechanics and lateral passing to convert triangle defense into dominant side control."
+description: "The Reversal from Triangle Escape turns stacking into a pass. Hold their far hip, circle toward your trapped arm and go past the legs when the arm comes free."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the reversal from triangle escape position in BJJ. Learn st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reversal from Triangle Escape",
-  "description": "Master the reversal from triangle escape position in BJJ. Learn stacking mechanics and lateral passing to convert triangle defense into dominant side control.",
+  "description": "The Reversal from Triangle Escape turns stacking into a pass. Hold their far hip, circle toward your trapped arm and go past the legs when the arm comes free.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the reversal from triangle escape position in BJJ. Learn st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reversal from Triangle Escape", "item": "https://bjjgraph.org/Transitions/Reversal-from-Triangle-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the reversal from triangle escape position in BJJ. Learn st
   "@type": "DefinedTerm",
   "name": "Reversal from Triangle Escape",
   "description": "The Reversal from Triangle Escape is a transition where the grappler defending a triangle choke redirects stacking pressure into a lateral guard pass, clearing the legs to land directly in side control instead of returning to neutral.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

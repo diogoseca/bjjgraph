@@ -4,7 +4,7 @@
 
 ---
 title: "Jumping Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Jumping Guard in BJJ. Attacking perspective with setup requirements, step-by-step execution, common counters, and training progressions."
+description: "With Jumping Guard, you take a collar grip, sink your hips, push off both feet and wrap your legs around their torso, then pull their upper body down to you."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Jumping Guard in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Jumping Guard Attacker",
-  "description": "How to execute Jumping Guard in BJJ. Attacking perspective with setup requirements, step-by-step execution, common counters, and training progressions.",
+  "description": "With Jumping Guard, you take a collar grip, sink your hips, push off both feet and wrap your legs around their torso, then pull their upper body down to you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Jumping Guard in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag to Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Arm Drag to Back in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the Arm Drag to Back from Butterfly Guard, pull your elbow to your hip. A whizzer with forward weight, or turning in to square up, stops them."
 ---
 
 
@@ -96,7 +96,7 @@ description: "How to defend against Arm Drag to Back in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag to Back Defender",
-  "description": "How to defend against Arm Drag to Back in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the Arm Drag to Back from Butterfly Guard, pull your elbow to your hip. A whizzer with forward weight, or turning in to square up, stops them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "How to defend against Arm Drag to Back in BJJ. Recognition cues, d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion from Headquarters Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Inversion from Headquarters as the bottom player. Covers shoulder roll mechanics, timing windows, DLR hook threading, and recovery sequences against systematic guard passing pressure."
+description: "For Inversion from Headquarters, you frame on the passer, angle your hips, tuck your chin and roll over your shoulder while their weight is shifting."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Inversion from Headquarters as the
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion from Headquarters Attacker",
-  "description": "Complete guide to executing the Inversion from Headquarters as the bottom player. Covers shoulder roll mechanics, timing windows, DLR hook threading, and recovery sequences against systematic guard passing pressure.",
+  "description": "For Inversion from Headquarters, you frame on the passer, angle your hips, tuck your chin and roll over your shoulder while their weight is shifting.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Inversion from Headquarters as the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

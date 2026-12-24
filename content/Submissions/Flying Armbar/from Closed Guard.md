@@ -4,7 +4,7 @@
 
 ---
 title: "Flying Armbar from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Master the Flying Armbar technique in BJJ. High-risk aerial submission targeting elbow joint with dynamic entry. Complete guide with safety protocols and defense."
+description: "The Flying Armbar from Closed Guard attacks a standing opponent. Control sleeve and wrist, swing your hips up and thread a leg over as you turn in the air."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Flying Armbar technique in BJJ. High-risk aerial submis
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flying Armbar from Closed Guard",
-  "description": "Master the Flying Armbar technique in BJJ. High-risk aerial submission targeting elbow joint with dynamic entry. Complete guide with safety protocols and defense.",
+  "description": "The Flying Armbar from Closed Guard attacks a standing opponent. Control sleeve and wrist, swing your hips up and thread a leg over as you turn in the air.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Flying Armbar technique in BJJ. High-risk aerial submis
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Flying Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Flying Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Flying Armbar technique in BJJ. High-risk aerial submis
   "@type": "DefinedTerm",
   "name": "Flying Armbar from Closed Guard",
   "description": "Flying Armbar from Closed Guard is a high-risk aerial submission where you trap the standing opponent's arm, swing your hips upward, and rotate into an armbar mid-flight to hyperextend their elbow as you land.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -292,7 +292,7 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 
 - Stack and drive forward: Once the attacker has landed, drive your weight forward onto their chest and shoulders while keeping your trapped arm bent. Walk your feet toward their head to increase stacking pressure. As they compress, extract your elbow by pulling it toward your own hip while maintaining forward pressure.
 
-- Hitchhiker escape: If the attacker has secured a strong armbar position, rotate your body by turning your thumb toward the ceiling and rolling over your trapped shoulder toward the attacker's legs. This rotation relieves the hyperextension pressure and allows you to extract your arm as you come to a kneeling position on the far side.
+- Hitchhiker escape: If the attacker has secured a strong armbar position, rotate your body by turning your thumb toward your own head and rolling over your trapped shoulder toward the attacker's legs. This rotation relieves the hyperextension pressure and allows you to extract your arm as you come to a kneeling position on the far side.
 
 - Turn and stack to guard: Rotate your body 90 degrees toward the attacker while clasping your hands together. Drive your weight forward to stack them, then use the stacking pressure to free your elbow and drive it to the mat beside their hip. Once your arm clears their hip line, immediately pass to side control or re-establish guard top position.
 

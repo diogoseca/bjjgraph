@@ -155,7 +155,7 @@ description: "Execute the leg drag pass from De La Riva Guard. Step-by-step grip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

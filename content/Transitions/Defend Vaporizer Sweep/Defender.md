@@ -4,7 +4,7 @@
 
 ---
 title: "Defend Vaporizer Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to complete Vaporizer sweeps against defensive opponents. Adapt sweep strategy, chain attacks, and exploit defensive reactions to maintain offensive pressure from Vaporizer bottom."
+description: "When Defend Vaporizer Sweep shuts down your first attempt, you switch: to the Electric Chair if they widen, or to a rolling back take if they drive forward."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Learn to complete Vaporizer sweeps against defensive opponents. Ad
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Defend Vaporizer Sweep Defender",
-  "description": "Learn to complete Vaporizer sweeps against defensive opponents. Adapt sweep strategy, chain attacks, and exploit defensive reactions to maintain offensive pressure from Vaporizer bottom.",
+  "description": "When Defend Vaporizer Sweep shuts down your first attempt, you switch: to the Electric Chair if they widen, or to a rolling back take if they drive forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -113,7 +113,7 @@ description: "Learn to complete Vaporizer sweeps against defensive opponents. Ad
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,6 +1,6 @@
 {
   "name": "Baseball Bat Choke from Knee on Belly",
-  "description": "Master the Baseball Bat Choke from Knee on Belly in BJJ. Learn gi collar grip mechanics, spinning finish details, and pressure-based setups unique to KOB.",
+  "description": "The Baseball Bat Choke from Knee on Belly grips both sides of their collar, one palm up and one down. Clamp your elbows and spin around to the far side.",
   "tags": [
     "bjj",
     "submission",
@@ -126,7 +126,7 @@
   ],
   "attacker": {
     "name": "from Knee on Belly Attacker",
-    "description": "Complete attacking guide for the Baseball Bat Choke from Knee on Belly. Learn grip insertion timing, spinning mechanics, and how to exploit KOB pressure reactions.",
+    "description": "Baseball Bat Choke from Knee on Belly: while they fight your knee for air, feed the far collar, grip the near one and spin toward the far side.",
     "overview": "Attacking with the Baseball Bat Choke from Knee on Belly exploits the unique pressure dynamics of KOB to create collar grip openings that do not exist from other positions. The crushing knee pressure forces the opponent to address their breathing with their hands, momentarily abandoning collar defense. The attacker threads the first grip deep into the far collar while maintaining knee pressure, then secures the second grip on the near collar before executing a controlled spin to the opposite side. The spin generates rotational tightening through the collar fabric that closes both carotid arteries. Mastery requires reading the opponent's defensive priority — are they defending the knee or the collar — and attacking whichever they abandon. The position rewards patience in grip establishment and decisiveness in the spinning finish.",
     "key_principles": [
       "Use knee pressure as a grip-opening tool — the opponent cannot defend both the knee and the collar simultaneously",
@@ -448,7 +448,7 @@
   },
   "defender": {
     "name": "from Knee on Belly Defender",
-    "description": "Complete defensive guide against the Baseball Bat Choke from Knee on Belly. Learn early recognition, grip prevention, and escape strategies before the spin.",
+    "description": "Against the Baseball Bat Choke, the first collar grip matters most. Strip it with both hands, sit up into them or escape your hips as the knee lifts.",
     "overview": "Defending the Baseball Bat Choke from Knee on Belly requires recognizing the threat before the attacker completes their grip configuration. The choke becomes extremely difficult to escape once both collar grips are deep and the spin has initiated, so the defense is overwhelmingly about early intervention. The defender faces a compounding dilemma: addressing the knee pressure opens collar defense, but protecting the collar means enduring crushing diaphragm compression. Successful defense requires intelligent prioritization — when you recognize the baseball bat grip attempt, collar defense must take absolute priority over knee pressure relief, even at the cost of uncomfortable pressure. The key defensive windows are during the first grip insertion, during the second grip insertion, and during the transition moment when the attacker lifts their knee to initiate the spin. Each window has specific defensive actions that can prevent or interrupt the choke. Once the spin is complete and the attacker is chest-to-mat on the far side with deep grips, the choke is essentially locked — tap immediately to prevent injury.",
     "key_principles": [
       "Collar defense takes priority over knee pressure relief when you recognize baseball bat grip attempts",
@@ -600,13 +600,13 @@
       },
       {
         "question": "Baseball Bat Choke, defending: when do you stop escaping and tap?",
-        "answer": "You should tap immediately once both collar grips are deep (knuckles behind neck) and the attacker has completed the spin with their chest on the mat. At this stage, the torsional force through the collar is locked by the attacker's body position and gravity — no amount of grip fighting or bridging will release it. Continuing to fight past this point risks losing consciousness within 5-8 seconds. Training the discipline to tap at this recognition point is essential for long-term safety and allows you to reset and work on earlier defensive timing.",
+        "answer": "You should tap immediately once both collar grips are deep (knuckles behind neck) and the attacker begins the spin. Do not wait until their chest is on the mat: at that stage, the torsional force through the collar is locked by the attacker's body position and gravity — no amount of grip fighting or bridging will release it. Continuing to fight past this point risks losing consciousness within 5-8 seconds. Training the discipline to tap at this recognition point is essential for long-term safety and allows you to reset and work on earlier defensive timing.",
         "safety_critical": true,
-        "answer_line": "Deep grips plus chest-to-mat spin",
+        "answer_line": "Both grips deep, the spin begins",
         "distractors": {
           "plausible": [
-            "Once knee pressure increases",
-            "When first grip is secured"
+            "Once your vision narrows",
+            "After one last try to strip it"
           ],
           "trap": [
             "Keep bridging till you slip out"

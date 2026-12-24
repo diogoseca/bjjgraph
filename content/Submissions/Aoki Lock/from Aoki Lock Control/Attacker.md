@@ -149,19 +149,19 @@ description: "Aoki Lock from Aoki Lock Control (attacker): Identify the turned-o
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Aoki Lock from Aoki Lock Control",
-      "item": "https://bjjgraph.org/Submissions/Aoki-Lock-from-Aoki-Lock-Control"
+      "item": "https://bjjgraph.org/Submissions/Aoki-Lock/from-Aoki-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Aoki-Lock-from-Aoki-Lock-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Aoki-Lock/from-Aoki-Lock-Control/Attacker"
     }
   ]
 }

@@ -107,7 +107,7 @@ description: "Recognize and respond to Demi Guard Elevation Sweep while protecti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

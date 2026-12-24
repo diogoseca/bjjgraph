@@ -79,7 +79,7 @@ description: "Frames use supported limb positions to hold space against pressure
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Frames", "item": "https://bjjgraph.org/Principles/Frames"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Frames use supported limb positions to hold space against pressure
   "@type": "DefinedTerm",
   "name": "Frames",
   "description": "A frame is a supported limb position that holds space against the opponent’s pressure so you can move or defend.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

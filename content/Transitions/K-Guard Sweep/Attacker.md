@@ -4,7 +4,7 @@
 
 ---
 title: "K-Guard Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the K-Guard Sweep in BJJ. Step-by-step guide covering hook coordination, timing, common counters, and progressive training for the inverted hook sweep."
+description: "For the K-Guard Sweep, you tension both hooks, take an underhook or other upper body grip and wait for them to press forward before you pull and lift."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the K-Guard Sweep in BJJ. Step-by-step guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "K-Guard Sweep Attacker",
-  "description": "Master executing the K-Guard Sweep in BJJ. Step-by-step guide covering hook coordination, timing, common counters, and progressive training for the inverted hook sweep.",
+  "description": "For the K-Guard Sweep, you tension both hooks, take an underhook or other upper body grip and wait for them to press forward before you pull and lift.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master executing the K-Guard Sweep in BJJ. Step-by-step guide cove
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

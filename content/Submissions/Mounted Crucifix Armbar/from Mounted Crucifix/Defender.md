@@ -75,7 +75,7 @@ description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand 
       "name": "When should you tap to a Mounted Crucifix Armbar, and why does that differ from a standard armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap the instant you feel the arm reach full extension against the attacker's hips with their legs locked around the arm. The tap decision differs from standard armbar because: (1) your normal armbar escape techniques (hitchhiker, stack, turn) are unavailable due to crucifix arm traps, (2) the attacker needs less force to finish because your defensive resistance is mechanically compromised, and (3) your ability to tap physically may be limited since your primary hand is trapped—be prepared to use verbal tap or foot tap immediately. There is no ego-worthy reason to fight a fully locked armbar from mounted crucifix."
+        "text": "Tap the instant your arm is pulled straight and you cannot bend it again at once, with the attacker's legs locked around it. The tap decision differs from standard armbar because: (1) your normal armbar escape techniques (hitchhiker, stack, turn) are unavailable due to crucifix arm traps, (2) the attacker needs less force to finish because your defensive resistance is mechanically compromised, and (3) your ability to tap physically may be limited since your primary hand is trapped—be prepared to use verbal tap or foot tap immediately. There is no ego-worthy reason to fight a fully locked armbar from mounted crucifix."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mounted Crucifix Armbar from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar-from-Mounted-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar/from-Mounted-Crucifix/Defender"
     }
   ]
 }

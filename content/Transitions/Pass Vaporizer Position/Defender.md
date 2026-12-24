@@ -4,7 +4,7 @@
 
 ---
 title: "Pass Vaporizer Position Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Vaporizer pass in BJJ. Learn to maintain lockdown control, counter extraction attempts, and capitalize on pass failures with sweeps and transitions."
+description: "Defending Pass Vaporizer Position means keeping the lockdown and underhook. Stretch the trapped leg, win the underhook back and sweep as their weight shifts."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete guide to defending the Vaporizer pass in BJJ. Learn to ma
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass Vaporizer Position Defender",
-  "description": "Complete guide to defending the Vaporizer pass in BJJ. Learn to maintain lockdown control, counter extraction attempts, and capitalize on pass failures with sweeps and transitions.",
+  "description": "Defending Pass Vaporizer Position means keeping the lockdown and underhook. Stretch the trapped leg, win the underhook back and sweep as their weight shifts.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete guide to defending the Vaporizer pass in BJJ. Learn to ma
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

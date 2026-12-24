@@ -4,7 +4,7 @@
 
 ---
 title: "Ushiro Kesa Gatame to North-South | BJJ Technique | BJJ Graph"
-description: "Master the Ushiro Kesa Gatame to North-South transition in BJJ. Complete guide to rotation mechanics, pressure maintenance, and counters for pin advancement."
+description: "Ushiro Kesa Gatame to North-South walks your feet around their head, keeping your chest heavy on them and switching your arm control halfway through."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ushiro Kesa Gatame to North-South transition in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ushiro Kesa Gatame to North-South",
-  "description": "Master the Ushiro Kesa Gatame to North-South transition in BJJ. Complete guide to rotation mechanics, pressure maintenance, and counters for pin advancement.",
+  "description": "Ushiro Kesa Gatame to North-South walks your feet around their head, keeping your chest heavy on them and switching your arm control halfway through.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Ushiro Kesa Gatame to North-South transition in BJJ. Co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ushiro Kesa Gatame to North-South", "item": "https://bjjgraph.org/Transitions/Ushiro-Kesa-Gatame-to-North-South" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Ushiro Kesa Gatame to North-South transition in BJJ. Co
   "@type": "DefinedTerm",
   "name": "Ushiro Kesa Gatame to North-South",
   "description": "Ushiro Kesa Gatame to North-South is a pin-advancement transition where the top player rotates from reverse scarf hold toward the opponent's head into north-south, maintaining unbroken chest pressure to open new submissions while disrupting escape timing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

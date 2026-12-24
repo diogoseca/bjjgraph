@@ -135,10 +135,11 @@ jobs:
         run: npm run validate:build-shape
 
       # SITEMAP1 (v1.393.1): the gate both deploys run (scripts/check_sitemap_dates.py), here too so a PR's own CI
-      # build, from the same full-history checkout, proves its <lastmod> dates before anything ships, and (v1.412.0) that
+      # build, from the same full-history checkout, proves its <lastmod> dates before anything ships, each against its
+      # own source's in Git (v1.425.1), and (v1.412.0) that
       # the sitemap index names every file and the files add up to sitemap.xml.
       # Guarded by scripts/check_build_chains.py (pr_build_gates): exactly once, after site-build, under this `if`.
-      - name: Sitemap dates spread over days, none after the built commit (gate)
+      - name: Sitemap dates are their sources' own, none after the built commit (gate)
         if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
         run: npm run validate:sitemap-dates
 
@@ -164,6 +165,12 @@ jobs:
       - name: Deploy gate ledger matches the gate's own selection
         if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
         run: node scripts/deploy_gate.mjs check --listed
+
+      # A row of the browser controls (tests/artifacts/neural_app_mutants.mjs) names its journey by title. No gate runs the rows, so
+      # one whose journey has gone or changed its name would run nothing and say nothing; it goes red here (v1.424.3).
+      - name: Every browser control still has its journey
+        if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
+        run: node tests/artifacts/neural_app_mutants.mjs --listed
 
       # THE KEYLESS HALF OF THE ANALYTICS CONTRACT, AND THE ONLY PLACE ON A PR IT CAN RUN.
       # `validate:analytics` grades the built site against the key its build ran with, and every
@@ -217,7 +224,7 @@ jobs:
           if-no-files-found: error
 
   test:
-    name: E2E shard ${{ matrix.shard }}/5
+    name: E2E shard ${{ matrix.shard }}/10
     needs: build
     # whenever the site built and uploaded, even if a post-build gate is red (the build job's comment)
     if: ${{ !cancelled() && needs.build.outputs.site == 'success' }}
@@ -225,7 +232,7 @@ jobs:
     # History, at 25; the limit today and its reason are at the end of this comment.
     # Ceiling lowered 45 -> 25 so a hung shard fails in under half an hour instead of
     # parking a runner for three quarters of one. 4 shards was the measured optimum then
-    # (N=4 ~13.6 min wall vs N=2 ~21.3 min); five since v1.416.4, at the end of this comment.
+    # (N=4 ~13.6 min wall vs N=2 ~21.3 min); ten since v1.424.7, at the end of this comment.
     #
     # Why 25 and not 15: the only green full-suite run in CI history (31238865387, main,
     # 2026-08-08) had shards at 12m38s / 19m34s / 24m01s / 19m32s, so a 15-minute ceiling
@@ -262,11 +269,18 @@ jobs:
     # Playwright browsers" below). A run that needs more than 45 is a fault to look at, not a limit to raise. Cut by COUNT
     # of tests, the third fifth still took 36m24s, 32m and 41m30s (runs 51292089361, 51300879866, 51301246705): since
     # v1.420.0 the parts are cut by measured time, at the suite's own step below.
+    #
+    # v1.424.7: TEN SHARDS, the limit unchanged. On six runs of 24 Dec 2026 (51590685742 to 51611127659) the longest of five took
+    # 33 to 42 minutes and a red came at minute 40. The same measured seconds cut into ten: 18 minutes for the longest at the median,
+    # for about 6 machine minutes more (each shard's own setup, 1.2). Twelve would save 3 more, and lose them again when two pull
+    # requests come together: 20 machines run at once for the whole repository. THE NUMBER STANDS IN FOUR PLACES HERE (the name, the
+    # matrix, the command, the weights) and tests/deploy_gate.test.mjs holds them to one; a promotion counts the shards of the run it
+    # trusts by their names (scripts/deploy_gate.mjs, evaluateGroups), since GitHub calls a run without one of them green.
     timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -359,14 +373,15 @@ jobs:
         run: mkdir -p ~/.cache/apt-debs && cp -u /var/cache/apt/archives/*.deb ~/.cache/apt-debs/ || echo "::warning::apt kept no packages"
 
       # THE CUTS BETWEEN THE PARTS (v1.420.0): about how many tests each part takes, from the median time of every spec file over
-      # five runs. `python3 tests/artifacts/_shard_weights.py 51301246705 51303689174 51300879866 51292089361 51219554043`
-      # gives these figures and says when to measure again. They only move the cuts in Playwright's one fixed order of files,
+      # six runs (51611127659 51603943146 51601576710 51597468098 51595507414 51590685742, the files v1.424.7 made quicker at their new
+      # times). `python3 tests/artifacts/_shard_weights.py <run ids>` gives such figures
+      # and says when to measure again. They only move the cuts in Playwright's one fixed order of files,
       # so every test is in exactly one part whatever they are; a Playwright that no longer read them would cut evenly by
       # count again, and a number of them other than the parts' is refused (its filterForShard).
       - name: Run complete E2E shard
         env:
-          PWTEST_SHARD_WEIGHTS: "596:575:358:477:803"
-        run: npm test -- --shard=${{ matrix.shard }}/5
+          PWTEST_SHARD_WEIGHTS: "268:349:220:364:286:141:267:287:305:419"
+        run: npm test -- --shard=${{ matrix.shard }}/10
 
       - name: Upload failure artifacts
         if: failure()
@@ -380,7 +395,7 @@ jobs:
 
   # THE GENERATED SUITE, ON EVERY PR (v1.215.1). `e2e:gen` (e2e/gen, ~100 journeys) went 13 → 40
   # red while no PR ran it: v1.176.0 alone broke 18 of its specs and the PR that shipped it was
-  # green. It now runs here, beside the five shards, on the SAME build artifact, and its verdict is
+  # green. It now runs here, beside the core shards, on the SAME build artifact, and its verdict is
   # the ledger's: e2e/gen-ledger-reporter.ts fails on any red e2e/gen/ledger.json does not name as
   # `known-red`, and on a named one that passes (stale row). A red here is fixed in the PR that
   # caused it, or named in the ledger with a reason and an owner — never silently tolerated.

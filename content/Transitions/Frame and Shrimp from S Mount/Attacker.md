@@ -161,7 +161,7 @@ description: "Execute the Frame and Shrimp escape from S Mount bottom. Master fr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

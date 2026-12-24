@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair Transition | BJJ Technique | BJJ Graph"
-description: "Master Electric Chair Transition from Lockdown. Step-by-step elevation to Electric Chair control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "The Electric Chair Transition starts in Lockdown. Keep it tight all the way, dig a deep underhook, hold the near ankle and lift with your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Electric Chair Transition from Lockdown. Step-by-step eleva
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair Transition",
-  "description": "Master Electric Chair Transition from Lockdown. Step-by-step elevation to Electric Chair control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Electric Chair Transition starts in Lockdown. Keep it tight all the way, dig a deep underhook, hold the near ankle and lift with your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Electric Chair Transition from Lockdown. Step-by-step eleva
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Electric Chair Transition", "item": "https://bjjgraph.org/Transitions/Electric-Chair-Transition" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master Electric Chair Transition from Lockdown. Step-by-step eleva
   "@type": "DefinedTerm",
   "name": "Electric Chair Transition",
   "description": "The Electric Chair Transition is the 10th Planet sequence that converts lockdown half-guard control into the Electric Chair attacking position, using hip extension and a deep underhook to elevate the opponent's trapped leg and threaten a simultaneous sweep and submission.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

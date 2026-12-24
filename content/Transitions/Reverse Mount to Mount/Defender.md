@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount to Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and counter the reverse mount to standard mount rotation. Recognize the transition window and exploit the attacker's compromised weight distribution."
+description: "Reverse Mount to Mount leaves a gap mid spin. From below, slide in a knee shield, bridge at the halfway point or hip away from the direction they turn."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend and counter the reverse mount to standard mount ro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount to Mount Defender",
-  "description": "Learn to defend and counter the reverse mount to standard mount rotation. Recognize the transition window and exploit the attacker's compromised weight distribution.",
+  "description": "Reverse Mount to Mount leaves a gap mid spin. From below, slide in a knee shield, bridge at the halfway point or hip away from the direction they turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend and counter the reverse mount to standard mount ro
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

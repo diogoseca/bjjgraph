@@ -113,7 +113,7 @@ description: "Recognize Leg Weave Escape to Half Guard and interrupt its require
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

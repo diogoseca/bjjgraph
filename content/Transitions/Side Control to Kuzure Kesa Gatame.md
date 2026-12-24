@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Kuzure Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the side control to Kuzure Kesa Gatame transition in BJJ. Step-by-step guide to arm isolation, hip shift, and establishing the modified scarf hold pin."
+description: "Side Control to Kuzure Kesa Gatame scoops their near arm across their own body, clamps it under your armpit and angles your hips toward their head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the side control to Kuzure Kesa Gatame transition in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Kuzure Kesa Gatame",
-  "description": "Master the side control to Kuzure Kesa Gatame transition in BJJ. Step-by-step guide to arm isolation, hip shift, and establishing the modified scarf hold pin.",
+  "description": "Side Control to Kuzure Kesa Gatame scoops their near arm across their own body, clamps it under your armpit and angles your hips toward their head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the side control to Kuzure Kesa Gatame transition in BJJ. S
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Side-Control-to-Kuzure-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the side control to Kuzure Kesa Gatame transition in BJJ. S
   "@type": "DefinedTerm",
   "name": "Side Control to Kuzure Kesa Gatame",
   "description": "Side Control to Kuzure Kesa Gatame is a top-game positional transition where the player shifts from chest-to-chest side control into the modified scarf hold by isolating and trapping the opponent's near arm across their own torso for crushing control and immediate armlock threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

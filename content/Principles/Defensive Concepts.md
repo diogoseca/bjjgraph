@@ -79,7 +79,7 @@ description: "Defensive concepts help you rank threats, protect vulnerable areas
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Defensive Concepts", "item": "https://bjjgraph.org/Principles/Defensive-Concepts"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Defensive concepts help you rank threats, protect vulnerable areas
   "@type": "DefinedTerm",
   "name": "Defensive Concepts",
   "description": "Defensive concepts are the priorities that help you address immediate threats, rebuild structure, and work toward a safer position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

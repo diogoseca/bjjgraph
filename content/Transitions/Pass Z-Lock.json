@@ -1,6 +1,6 @@
 {
   "name": "Pass Z-Lock",
-  "description": "Master passing Z-Lock Half Guard in BJJ. Systematic approach to neutralizing lockdown mechanics, freeing the trapped leg, and advancing to side control.",
+  "description": "Pass Z-Lock sets the crossface and shoulder pressure first. You extend the trapped knee, strip the lockdown, then the butterfly hook, and cut your knee through.",
   "tags": [
     "bjj",
     "transition",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Pass Z-Lock Attacker",
-    "description": "Complete guide to passing Z-Lock Half Guard from the top position. Step-by-step breakdown of lockdown neutralization, leg extraction, and side control consolidation with counters to common defenses.",
+    "description": "Pass Z-Lock takes the two hooks one at a time. Block their far hip, drive your trapped knee forward to ease the lockdown, then slice it across their thigh.",
     "overview": "As the passer, your objective is to systematically dismantle the bottom player's Z-Lock configuration while maintaining constant pressure that prevents them from re-establishing defensive structures or launching sweep attacks. The Z-Lock is a dual-threat system combining lockdown control with butterfly hook mechanics, so your passing approach must address both elements in sequence rather than attempting to force through both simultaneously. Success requires establishing dominant upper body control first, then progressively stripping the leg configuration before completing the pass to side control. The key mental framework is patience through pressure: make the position increasingly uncomfortable for the bottom player until the Z-Lock becomes unsustainable, then capitalize on the openings that appear as they attempt to adjust.",
     "key_principles": [
       "Establish crossface and shoulder pressure before attempting any leg extraction to prevent the bottom player from using upper body movement to re-establish the Z-Lock",
@@ -366,7 +366,7 @@
   },
   "defender": {
     "name": "Pass Z-Lock Defender",
-    "description": "Complete guide to defending against Z-Lock Half Guard passing attempts. Recognition cues, retention strategies, counter-sweeps, and guard recovery options to maintain your half guard position.",
+    "description": "When they try to Pass Z-Lock, stay on your side and fight for the underhook. Set the hooks again when stripped, or lift with the butterfly hook to sweep.",
     "overview": "As the defender in Z-Lock Half Guard, your primary objectives are retaining the Z-Lock configuration, preventing the passer from establishing dominant upper body control, and converting their passing attempts into sweep or back take opportunities. The Z-Lock's dual-leg system provides multiple defensive layers, but each layer requires active maintenance. Passive defense where you simply hold the lockdown will eventually fail against a methodical passer. Instead, you must constantly threaten offensive actions that force the passer to address your attacks rather than systematically dismantling your guard. Your defensive hierarchy prioritizes maintaining the underhook and hip angle first, retaining the Z-Lock configuration second, and recovering to alternative guard positions third. When the Z-Lock is compromised, immediate transition to deep half, knee shield, or standard half guard prevents the passer from capitalizing on the broken configuration.",
     "key_principles": [
       "Maintain constant underhook fighting to prevent the passer from establishing dominant crossface that enables their passing sequence",

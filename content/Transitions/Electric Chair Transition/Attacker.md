@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair Transition Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Electric Chair Transition in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Electric Chair Transition lengthens your Lockdown into a lift. With a deep underhook across their back and their near ankle held, extend your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Electric Chair Transition in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair Transition Attacker",
-  "description": "How to execute Electric Chair Transition in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Electric Chair Transition lengthens your Lockdown into a lift. With a deep underhook across their back and their near ankle held, extend your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Electric Chair Transition in BJJ. Attacking perspec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

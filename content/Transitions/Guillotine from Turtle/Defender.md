@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Guillotine from Turtle in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Turtle leaves your neck open to the Guillotine from Turtle. Tuck your chin, pull their choking wrist with both hands, or sit through or roll to guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Guillotine from Turtle in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine from Turtle Defender",
-  "description": "How to defend against Guillotine from Turtle in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Turtle leaves your neck open to the Guillotine from Turtle. Tuck your chin, pull their choking wrist with both hands, or sit through or roll to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Guillotine from Turtle in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

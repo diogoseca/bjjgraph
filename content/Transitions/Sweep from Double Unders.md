@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Double Unders | BJJ Technique | BJJ Graph"
-description: "Master the Sweep from Double Unders in BJJ. Learn to use your opponent's stacking pressure against them with overhead and hip-based counter-sweeps to reverse."
+description: "With their arms under both your legs, the Sweep from Double Unders grips belt or pants and uses their forward drive to tip them, then you come up on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Sweep from Double Unders in BJJ. Learn to use your oppo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Double Unders",
-  "description": "Master the Sweep from Double Unders in BJJ. Learn to use your opponent\u0027s stacking pressure against them with overhead and hip-based counter-sweeps to reverse.",
+  "description": "With their arms under both your legs, the Sweep from Double Unders grips belt or pants and uses their forward drive to tip them, then you come up on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Sweep from Double Unders in BJJ. Learn to use your oppo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Double Unders", "item": "https://bjjgraph.org/Transitions/Sweep-from-Double-Unders" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Sweep from Double Unders in BJJ. Learn to use your oppo
   "@type": "DefinedTerm",
   "name": "Sweep from Double Unders",
   "description": "The Sweep from Double Unders is a bottom-player counter-reversal that harnesses the passer's committed forward stacking pressure through overhead, lateral-bridge, or leg-hook mechanics to dump them and come up into Side Control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

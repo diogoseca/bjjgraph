@@ -155,19 +155,19 @@ description: "Attack the Kimura from High Mount with precise figure-four grip me
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-High-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-High-Mount/Attacker"
     }
   ]
 }

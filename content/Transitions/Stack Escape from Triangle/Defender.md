@@ -123,7 +123,7 @@ description: "Defend against the Stack Escape from Triangle in BJJ. Learn to mai
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

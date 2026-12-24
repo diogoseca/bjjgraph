@@ -4,7 +4,7 @@
 
 ---
 title: "Upa Escape | BJJ Technique | BJJ Graph"
-description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. Complete guide to trapping, bridging mechanics, and reversal timing for all skill levels."
+description: "The Upa Escape answers Mount: when their weight shifts, block the arm and foot on that side so they cannot post, then drive your hips up and over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Upa Escape",
-  "description": "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. Complete guide to trapping, bridging mechanics, and reversal timing for all skill levels.",
+  "description": "The Upa Escape answers Mount: when their weight shifts, block the arm and foot on that side so they cannot post, then drive your hips up and over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Upa Escape", "item": "https://bjjgraph.org/Transitions/Upa-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. 
   "@type": "DefinedTerm",
   "name": "Upa Escape",
   "description": "The Upa Escape, also called the bridge and roll, is the highest-percentage escape from bottom mount, reversing the opponent by trapping their same-side arm and leg and bridging explosively over the trapped shoulder into top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Elevation Sweep to Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Elevation Sweep to Mount in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Standing in Reverse X-Guard, you defeat the Elevation Sweep to Mount by dropping your hips into a wide base or stepping your trapped leg back out."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Elevation Sweep to Mount in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elevation Sweep to Mount Defender",
-  "description": "How to defend against Elevation Sweep to Mount in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Standing in Reverse X-Guard, you defeat the Elevation Sweep to Mount by dropping your hips into a wide base or stepping your trapped leg back out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Elevation Sweep to Mount in BJJ. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Rotation Escape from Electric Chair Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the hip rotation escape from Electric Chair. Step-by-step bail-out technique from failed lockdown attack to turtle recovery with defensive transition mechanics."
+description: "Hip Rotation Escape from Electric Chair starts with a deep underhook. Let go of their ankle, open the lockdown and turn hard until both knees touch the mat."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the hip rotation escape from Electric 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Rotation Escape from Electric Chair Attacker",
-  "description": "Complete guide to executing the hip rotation escape from Electric Chair. Step-by-step bail-out technique from failed lockdown attack to turtle recovery with defensive transition mechanics.",
+  "description": "Hip Rotation Escape from Electric Chair starts with a deep underhook. Let go of their ankle, open the lockdown and turn hard until both knees touch the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the hip rotation escape from Electric 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

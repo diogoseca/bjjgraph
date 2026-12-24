@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Crucifix Transition in BJJ. Recognition cues, defensive options, and escape strategies from standing back control."
+description: "Defending the Crucifix Transition, keep your elbows close as you grip fight. If an arm is redirected, clamp it to your ribs or drop to your knees."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Crucifix Transition in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Transition Defender",
-  "description": "How to defend against Crucifix Transition in BJJ. Recognition cues, defensive options, and escape strategies from standing back control.",
+  "description": "Defending the Crucifix Transition, keep your elbows close as you grip fight. If an arm is redirected, clamp it to your ribs or drop to your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Crucifix Transition in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

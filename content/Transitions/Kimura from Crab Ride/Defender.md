@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Crab Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Kimura from Crab Ride in BJJ. Recognition cues, arm retraction techniques, grip fighting strategies, and escape pathways to prevent kimura isolation."
+description: "Turtled under a Crab Ride, stop the Kimura from Crab Ride by pulling your far elbow into your ribs, clasping your hands or turning into the attacker."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to defend the Kimura from Crab Ride in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Crab Ride Defender",
-  "description": "Learn to defend the Kimura from Crab Ride in BJJ. Recognition cues, arm retraction techniques, grip fighting strategies, and escape pathways to prevent kimura isolation.",
+  "description": "Turtled under a Crab Ride, stop the Kimura from Crab Ride by pulling your far elbow into your ribs, clasping your hands or turning into the attacker.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "Learn to defend the Kimura from Crab Ride in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

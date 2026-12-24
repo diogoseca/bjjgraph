@@ -1,7 +1,7 @@
 {
   "name": "Kimura from Half Guard",
   "summary": "The Kimura from Half Guard is a figure-four shoulder lock attacked from bottom half guard that rotates the opponent's arm behind their back, creating a trilemma between submission, sweep, and back take.",
-  "description": "Master the Kimura from Half Guard in BJJ. Complete guide with safety protocols, setup from underhook battle, finishing mechanics. Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Kimura from Half Guard grows out of the underhook fight on the bottom. Take the wrist, lock the figure-four and walk your shoulders to an angle.",
   "tags": [
     "bjj",
     "submission",
@@ -185,7 +185,7 @@
   ],
   "attacker": {
     "name": "from Half Guard Attacker",
-    "description": "How to execute Kimura from Half Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "From bottom Half Guard, your Kimura can finish, sweep or take the back. Keep hips joined so they cannot roll out, and pick by how they defend.",
     "overview": "The **Kimura from Half Guard** is one of the most versatile shoulder locks in Brazilian Jiu-Jitsu, applicable from both top and bottom positions. From bottom half guard, the Kimura serves as a powerful sweep, back take, and submission threat that capitalizes on the opponent's commitment to passing. The technique exploits the natural underhook battle that occurs in half guard, transforming defensive frames into offensive attack chains. The submission targets the shoulder joint through a figure-four grip configuration, creating rotational pressure on the glenohumeral joint and surrounding connective tissue. What makes this variation particularly effective is its capacity to create dilemmas: opponents must choose between defending the submission, preventing the sweep, or stopping the back take. This multi-threat system exemplifies modern half guard strategy, where single techniques branch into complete attacking sequences based on defensive reactions.",
     "key_principles": [
       "**Control before submission** - Establish figure-four grip and positional control before applying rotational pressure",
@@ -696,7 +696,7 @@
   },
   "defender": {
     "name": "from Half Guard Defender",
-    "description": "How to defend against Kimura from Half Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Kimura from Half Guard starts with your elbow tight to your ribs. Peel their grip off your wrist, crossface them flat or grab your own thigh.",
     "overview": "Defending the **Kimura from Half Guard** requires early recognition, disciplined arm positioning, and systematic grip defense before the figure-four is fully locked. The Kimura from half guard is particularly dangerous because the attacker can branch into sweeps and back takes if you defend the submission incorrectly, creating a trilemma that punishes reactive defense. As the top player in half guard, you must understand that the underhook battle is the gateway to the Kimura - every time the bottom player secures wrist control on your posting arm, the Kimura sequence has begun. Successful defense starts before the figure-four is completed by maintaining strong elbow discipline, keeping your arm tight to your body, and denying the angle change that creates finishing leverage. Once the figure-four is locked, your defensive options narrow significantly, making early intervention critical. The defender must also understand which escapes lead to favorable positions versus those that expose the back or create sweep opportunities for the attacker.",
     "key_principles": [
       "**Elbow discipline** - Keep your elbow tight to your ribs and never let it extend away from your body when in half guard top",
@@ -832,7 +832,7 @@
       },
       {
         "question": "Kimura, rotation starting, you can't break the grip: what do you do?",
-        "answer": "If rotation has started and grip breaks have failed, you must tap immediately if you feel sharp pain or sense the joint reaching its limit. In a training context, tap early rather than risking a rotator cuff tear or shoulder dislocation. If there is still room before damage, turn your body to face the attacker (rotating toward them, not away) while pulling your elbow aggressively toward your hip. This can create momentary slack. However, never attempt to endure rotation past the pain point - the shoulder joint can suffer permanent damage within fractions of a second once the rotational limit is reached.",
+        "answer": "If rotation has started, grip breaks have failed and you cannot stop it, tap immediately; do not wait for sharp pain. In a training context, tap early rather than risking a rotator cuff tear or shoulder dislocation. Only while you can still stop the rotation, turn your body to face the attacker (rotating toward them, not away) while pulling your elbow aggressively toward your hip. This can create momentary slack. However, never attempt to endure the rotation - the shoulder joint can suffer permanent damage within fractions of a second once the rotational limit is reached.",
         "safety_critical": true,
         "answer_line": "Tap early, don't fight rotation",
         "distractors": {

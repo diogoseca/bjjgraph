@@ -4,7 +4,7 @@
 
 ---
 title: "Double Jump | BJJ Position Guide | BJJ Graph"
-description: "Master Double Jump position in BJJ. Dynamic half guard control technique with explosive entry mechanics and systematic passing options. Complete guide covering both perspectives."
+description: "Double Jump means two things: from bottom, shooting both legs under into deep half guard; from top, hooking a turtle with both legs to threaten the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Double Jump position in BJJ. Dynamic half guard control tec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Jump",
-  "description": "Master Double Jump position in BJJ. Dynamic half guard control technique with explosive entry mechanics and systematic passing options. Complete guide covering both perspectives.",
+  "description": "Double Jump means two things: from bottom, shooting both legs under into deep half guard; from top, hooking a turtle with both legs to threaten the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Double Jump position in BJJ. Dynamic half guard control tec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Double Jump", "item": "https://bjjgraph.org/Positions/Double-Jump" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Double Jump position in BJJ. Dynamic half guard control tec
   "@type": "DefinedTerm",
   "name": "Double Jump",
   "description": "Double Jump is a dual-context BJJ position: an explosive bottom entry shooting both legs under the opponent into deep half guard, and a top turtle attack using bilateral leg hooks to force back-take dilemmas.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

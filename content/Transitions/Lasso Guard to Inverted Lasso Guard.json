@@ -1,7 +1,7 @@
 {
   "name": "Lasso Guard to Inverted Lasso Guard",
   "summary": "Lasso Guard to Inverted Lasso Guard is a transition where the bottom player rolls backward onto their shoulders while retaining the lasso hook and sleeve grip, converting horizontal control into rotational angles for berimbolos and overhead sweeps.",
-  "description": "Master the transition to inverted lasso guard in BJJ. Learn inversion mechanics, grip retention, timing cues, and how to chain berimbolo entries from lasso.",
+  "description": "Lasso Guard to Inverted Lasso Guard rolls you back onto your shoulders. You keep the lasso hook and sleeve grip tight and lift your hips once inverted.",
   "tags": [
     "lasso guard",
     "inverted guard",
@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Lasso Guard to Inverted Lasso Guard Attacker",
-    "description": "How to execute the transition to inverted lasso guard. Step-by-step inversion mechanics, grip retention, timing, and training methods for lasso inversion.",
+    "description": "Lasso Guard to Inverted Lasso Guard: roll diagonally over your shoulder blade toward the lasso side, using their forward pressure, then send in your free leg.",
     "overview": "Executing the transition to inverted lasso guard requires coordinating grip retention, hip movement, and momentum generation into a single fluid motion. The attacker (bottom player) must maintain the structural integrity of their lasso hook throughout a backwards roll that fundamentally changes the angle of engagement. This is not a strength-based movement but a timing and mechanics-based technique where the opponent's own pressure and reactions provide the energy needed for the inversion. The critical skill is learning to roll without losing tension on the lasso or sleeve grip, which demands specific body coordination that only develops through deliberate practice.",
     "key_principles": [
       "Maintain continuous lasso hook tension throughout the entire inversion - any momentary slack allows arm extraction and destroys the transition",
@@ -368,7 +368,7 @@
   },
   "defender": {
     "name": "Lasso Guard to Inverted Lasso Guard Defender",
-    "description": "How to defend the transition to inverted lasso guard. Recognition cues, counter-timing, grip breaks, and pressure strategies to prevent lasso inversion.",
+    "description": "When they invert from Lasso Guard to Inverted Lasso Guard, drive your hips onto their chest early, or yank your sleeve free while the roll strains it.",
     "overview": "Defending the transition to inverted lasso guard requires early recognition and decisive action within a narrow timing window. As the top player caught in lasso guard, your primary vulnerability is the moment the bottom player initiates the backwards roll that converts their horizontal control into rotational momentum. Once the inversion completes and they establish an elevated hip position on their shoulders, your defensive options narrow dramatically and you face berimbolo, overhead sweep, and submission threats from multiple angles. The key defensive principle is disrupting the inversion during the transition rather than trying to counter the fully established inverted position. This means developing pattern recognition for the hip movement and weight shift that precede the roll, then applying the appropriate counter within 1-2 seconds of recognition.",
     "key_principles": [
       "Recognize inversion initiation cues immediately - the defensive window closes within 1-2 seconds of the bottom player beginning their backwards roll",

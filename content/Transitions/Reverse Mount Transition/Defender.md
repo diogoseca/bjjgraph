@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Reverse Mount Transition in BJJ. Recognition cues, defensive options, and escape strategies from North-South bottom."
+description: "Stopping the Reverse Mount Transition is a matter of timing. As they leave North-South, bridge, frame on their hips or knee your way into half guard."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against the Reverse Mount Transition in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount Transition Defender",
-  "description": "How to defend against the Reverse Mount Transition in BJJ. Recognition cues, defensive options, and escape strategies from North-South bottom.",
+  "description": "Stopping the Reverse Mount Transition is a matter of timing. As they leave North-South, bridge, frame on their hips or knee your way into half guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against the Reverse Mount Transition in BJJ. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

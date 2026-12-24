@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Guillotine Setup in BJJ. Attacking perspective with setup, execution steps, and counters from front headlock to guillotine control."
+description: "The Guillotine Setup turns front headlock control into Guillotine Control. Thread your arm deep under the chin, clasp hands, step to an angle and pin the head."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Guillotine Setup in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Setup Attacker",
-  "description": "How to execute Guillotine Setup in BJJ. Attacking perspective with setup, execution steps, and counters from front headlock to guillotine control.",
+  "description": "The Guillotine Setup turns front headlock control into Guillotine Control. Thread your arm deep under the chin, clasp hands, step to an angle and pin the head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Guillotine Setup in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

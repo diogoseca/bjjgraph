@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Drag Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Arm Drag Sweep in BJJ. Attacking perspective with setup, execution steps, counters, and chain attacks from closed guard."
+description: "The Arm Drag Sweep has two endings from the bottom. Grip the wrist, reach around their arm and pull it across, then come up to Back Control or Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Arm Drag Sweep in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Drag Sweep Attacker",
-  "description": "How to execute the Arm Drag Sweep in BJJ. Attacking perspective with setup, execution steps, counters, and chain attacks from closed guard.",
+  "description": "The Arm Drag Sweep has two endings from the bottom. Grip the wrist, reach around their arm and pull it across, then come up to Back Control or Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the Arm Drag Sweep in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

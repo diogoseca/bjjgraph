@@ -374,8 +374,8 @@ calmly. Only an in-roll opponent catch enables the vignette and defensive questi
 `optionsFor` deals **every legal move** — origin-filtered (or a `deal_here` listing, wire `alsoFrom`) and role-filtered, uncapped — ranked by
 EDGE, then sorted ONCE by Win chance (§4). The order is otherwise **frozen at deal time**: `ord` and `ordOdds` are stamped once, and `_cmpDealt`
 compares only stamped values (EDGE desc → odds desc → attempt% desc → name asc, unvalued last and
-never as 0). A study grade must move the printed numbers and must never re-sort a tray the
-player is already reaching into.
+never as 0). A grade moves the numbers, never the order of a tray in reach. A ruleset switched in Settings
+deals the hand again; a place it lacks: a new roll on close.
 
 Choice cards show a direct title, approved video, immediate chance and Win chance; the shortcut
 sits inside the same category shape used on the map. A threat card's colour is your win chance.
@@ -494,15 +494,16 @@ deferred worker (`game-model.worker.js`; mechanics under `static/neural/mdp/`) o
 seats, gi/no-gi, move counter, momentum, sharpness, question penalty, belt verdict, `opponentDefend`. Objective `max-win/min-loss/min-nontermination`. Practice moves odds and forward
 value through ONE module (`knowledge-profile.src.js`), so a correct answer moves the numbers.
 
-- **Card**: equal score columns under small labels **Move % / Works % / Submit % / Escape %** and
-  **Win %**, with whole-number values and no repeated percent sign. Certified intervals and honest
-  endpoint qualifiers stay intact. A stale value reads “52…” and is announced “…, updating”. A
-  submission entry prints **Works**, the follow-up finish chance, never the certain step's
+- **Card**: equal score columns under **Move % / Works % / Submit % / Escape %** and
+  **Win %**, whole numbers, no percent sign. Certified intervals and
+  endpoint qualifiers stay. A stale value reads “52…” and is announced “…, updating”. A
+  submission entry prints **Works**, the follow-up finish chance, never the step's
   100%. The best card is **Suggested** (certified) or **Recommended** (exact).
-  The tooltip keeps the engine's decomposition
+  The tooltip keeps the decomposition
   `P(lands)·[win | lands] + P(misses)·[win | misses]`; a non-reconciling split is dropped.
-- **Order**: dealt by EDGE, **sorted once** by Win chance when every card has one unless touched
-  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. Then
+- **Order**: dealt by EDGE, **sorted once** by Win chance when all have one unless touched
+  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. They slide
+  0.25 s (`_slideCards`); no press plays for 0.5 s (`_handTakes`). Then
   "Sorted by win chance", or that sort offered.
 - **Threat cards**: YOUR win chance if the opponent tries that move now (threat probes,
   `threatIds`; on your submission, their escapes), most dangerous first. Defending: V(s).
@@ -657,18 +658,20 @@ Horizontally it parks the node at ~44% of the width on desktop, because a name r
 *from* its node; on a phone it centres the **orb + label block**, with `NG_LABEL_LEFT_MIN` as a floor
 on the drawn silhouette.
 
-**The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one log-width zoom, 2.4 s
-from the pick, touching down at rest. **The first opening turns about its place** (v1.422.0; "/" and a place's own
-page): the whole map glides once, unlit, until the place stands where it will end (0.9 s); then it lights with its name and
-only the distance changes. **Its board comes once**: hand, film and article fade in together where they stand, when the
+**Until the app can draw, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots where its first frame
+draws them; words: only reduced motion, high contrast.
+**The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one zoom, 2.4 s from the
+pick, landing at rest. **The first opening turns about its place** ("/" and a place's own page): the whole
+map glides once, unlit, until the place stands where it will end (0.9 s); then it lights with its name and only the
+distance changes. **Its board comes once**: hand, film and article fade in together where they stand, when the
 reader has placed them; an article later than 0.8 s leaves its room empty, wordless; under reduced motion nothing flies.
-**A restart** (S2 · Z2) breathes out while the old board fades, its article held; the named node holds until the reader section
-mounts, then rises into the band over 0.8 s, the board riding a fixed distance below; **the name is one text**
+**A restart** breathes out while the old board fades, its article held; the named node holds until the reader section
+mounts, then rises into the band over 0.8 s with its board; **the name is one text**
 (`_arriveName`) carried from the heading's place to the orbs; under reduced motion it snaps twice. The board's state is on the
-app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`), its two values stamped (not inherited) on the parts that read them, so adoption
-restyles a row at once; below 10% opacity the rows are hidden, so take no tap, and the Win chance is asked again the frame
-they show. A pan, pinch or drag takes the camera at once, until the next move, navigation or roll; a pause or a lease ends the
-flight without taking it. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and `tests/camera_opening.test.mjs`.
+app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`); below 10% opacity the rows are hidden, so take no tap; the Win chance is
+asked again as they show. A pan, pinch or drag takes the camera at once, until the next move, navigation or roll; a pause
+or a lease ends the flight without taking it. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and
+`tests/camera_opening.test.mjs`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The
@@ -686,11 +689,10 @@ drawn inside a node at any zoom; zoom changes how many nodes you can see, never 
 ## 7. The pane
 
 One pane, anchored left, 360px: **the drawer**, opened by one
-drawer icon with no label (an amber dot while reviews are owed). It is ONE list, in the owner's
-order: Search, **Explore** (an expandable list: Positions, Transitions, Submissions, Systems,
+icon with no label (an amber dot while reviews are owed). ONE list: Search, **Explore** (an expandable list: Positions, Transitions, Submissions, Systems,
 Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (drawn at once, belt later): the goal
 slab (Master the game's door, with days to the next step) over the **badge**
-(not on a short phone, card up), a belted avatar (the map's, black's numbered), a cog (Settings); the badge opens
+(not on a short phone, card up), a belted avatar (the map's and an account's tab icon's, black's numbered), a cog (Settings); the badge opens
 Account; under: Feedback, Terms, Privacy, Contact, GitHub. A guest's: Create account. A card or a settled hover is the map's one look (`_lookAt`).
 Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game
@@ -772,31 +774,30 @@ submission. A bare CATEGORY HUB — `/Positions`,
 `/Transitions`, `/Submissions`, `/Systems`, `/Principles`, `/Learning` — is the same law one level
 up (v1.169.0): the arrival opens the pane on Explore with that ONE section expanded, written
 through the same persisted `exploreOpenSections` map a header click uses (neighbours keep their
-folds), and starts nothing. The deferred sections render expanded when their payload lands,
-because the map is written before their first render asks.
+folds), and starts nothing. Deferred sections land expanded: the map is written before their first
+render.
 
-**Path and Practice belt sections** (v1.248.0, U76; U163 c, v1.270.0). Every section is open:
-the belt only shows. In Practice, earlier belts
+**Path and Practice belt sections** (v1.248.0, U76; U163 c, v1.270.0). Every section is open. In Practice, earlier belts
 sit behind “Show earlier belts” at the end. The worn belt drives default
 opening and Path arrival; lesson progress still drives the next-lesson highlight. All material
-remains available through reference, lists and gameplay, and all due reviews remain eligible.
+stays available through reference, lists and gameplay, and due reviews stay eligible.
 Path keeps its original corridor temporarily as the owner's UI reference (U86).
 
 **Inline deck keys.** Session queues and corridor lessons share `_miniReg`: `←/→`
 pages, `↑/↓` walks techniques (corridor lesson order, skipping folded belts), `Space` flips,
 and `⏎` grades *Got it* and advances. Opening a lesson focuses its deck box (`tabindex="-1"`),
-which owns neither activation key; Tab-then-Space on a lesson row still works. Evidence repaints
-rebuild the registry and reopen the same deck/card. `_miniDeck` advances before grading, so a
-grade-triggered repaint shows the next card.
+which owns neither activation key; Tab-then-Space on a row still works. A practice card the page
+opens by itself takes the focus only from where the press left it (`_ownFocus`). Evidence repaints
+rebuild the registry and reopen the same deck/card. `_miniDeck` advances before grading: a
+grade's repaint shows the next card.
 
 **Every ▶ asks, and the seat is the player's** (v1.197.0). `confirmPlayFrom` — behind an Explore or list row's ▶, the option
 sheet's "Play from here" and a Last-rolls ▶ — offers both seats with the derived one preselected,
-so an untouched Start plays what it always did: Attacker / Defender for a technique (Defender is the
-other side of the same origin position, and the sheet says so), Top / Bottom for a position. The
+so an untouched Start plays what it always did: Attacker / Defender for a technique (Defender: the
+other side of the same origin position, as the sheet says), Top / Bottom for a position. The
 title names only the place ("Roll from Half Guard?"); the seat is the "Play as" control plus the
 body's side word. Start passes an explicit role and `_seatMember` seats you on the orb that plays
-it, so the URL (`…/Bottom`) re-seats you on reload. Esc closes the sheet alone, and keys pressed
-inside it stay there. A graph tap
+it, so the URL (`…/Bottom`) re-seats you on reload. Esc closes the sheet alone, and its keys stay in it. A graph tap
 needs no sheet: the pair's two orbs are the seat choice.
 
 **Last rolls** — a roll's places, in memory: per row ▶ (stage a roll there, side as played, clock
@@ -853,19 +854,21 @@ measured, adding about a day per on-time answer as a card ages (`tests/schedule_
 **Practice is one session.**
 It asks what is due first, position by position, worth most first (`practice-queue.src.js`), at most 6 a visit;
 the 3 due longest come every session (replanned when the live set lands: `_practiceGuard`).
-New cards come only when nothing due in this ruleset is left (a hidden one waits in “Everything owed, oldest first”):
+New cards come when nothing due in this ruleset is left (a hidden one waits in “Everything owed, oldest first”):
 win-chance gain from standing plus half their share of the game; within a tenth, one met in a roll first.
+A day of new cards waits, its frame empty, for the first price (3 s at most); a card shown is never
+replaced (`_practiceValueLanded`).
 A place's moves come first, as a cloze (L2; not on “Multiple choice”). The default goal is 20 (`dailyGoal`); it counts distinct graded questions and
-asked moves, mistakes included, once a day. Show earns nothing. With no game yet: today's order, reviews first, said. “Keep practising” deals the next round,
-past the goal too; “More new cards” and a Path lesson add new ones at a press. A shared
+asked moves, mistakes included, once a day. Show earns nothing. With no game yet: today's order, reviews first. “Keep practising” deals the next round,
+past the goal too; “More new cards” and a Path lesson add new ones. A shared
 question is one obligation.
 
 Master the game: a card over the dimmed sidebar, `aria-busy` till its first ask; Show, then › grades;
 a miss waits for ›; a redrawn bar takes no press for 400 ms (`_barTakes`).
 ← → page; no list till goal. Dimmed part, slab fold.
 “Session details & queue” keeps reviewed counts, blocked debt, day notices, reasons, comparison controls
-and loading/retry states. Planner arrival appends even after a reveal or grade; it never replaces
-an engaged card or an in-flight press. Opening asks for the planner. Comparison
+and loading/retry states. Planner arrival appends even after a reveal or grade, never under a
+press. Opening asks for the planner. Comparison
 stays deliberate (Open study plan, Refresh plan). Back restores the originating view;
 Close/Esc keep the pane's pause owner.
 
@@ -877,13 +880,13 @@ once by node ordinal, per ruleset, with both technique seats in each `t` entry. 
 
 **Game Knowledge is a percentage and decides no belt** (v1.211.0, owner). Its bands (white .20 ·
 blue .40 · purple .60 · brown .70 · black .80; MC caps a card at 2/3, so recognition tops out at
-0.667) were the knowledge belt and gated recall in play and the Recall Mode lock while this line
-said "nothing is gated by the score". They now decide nothing; the grandfather reads them once.
+0.667) were the knowledge belt and gated recall in play and the Recall Mode lock. They now decide
+nothing; the grandfather reads them once.
 
 **The belt you wear** (`wornBelt()`; rule and merge in `belt.src.js`). Everyone starts in white;
 you wear the belt AFTER the last belt, in an unbroken run from white, whose units are all proven
 (live lessons done + checkpoint); clearing black leaves you black, four stripes. Stripes are the
-worn belt's proven units, 0–4; the capstone stays an optional patch. Readers, all of them: the tab
+worn belt's proven units, 0–4; the capstone is an optional patch. Readers, all of them: the tab
 belt, the Recall Mode patch at black, the email's "Next belt" line (`dayLog[day].b`, read
 by `workers/digest`) and, through `belts.held`, the kept carry-over fact (`_recallCarryLive`).
 It opens nothing (U163 c).
@@ -891,7 +894,7 @@ It opens nothing (U163 c).
 **It never falls.** `belts.held` (v2 blob) is a high-water mark that `_syncBelt` raises at every
 evidence seam (`_publishKnowledge`, a checkpoint pass, curriculum and manifest arrival, both sides
 of a ruleset flip), so a gi ↔ no-gi flip, a failed card, a curriculum edit or a stale device lower
-nothing; a belt below the held one counts as proven. It merges as **MAX by rank**
+nothing; a belt below it counts as proven. It merges as **MAX by rank**
 (`ngMergeHeldBelt` in `_mergeProgressFields`, whose `belts` assign keeps only local keys), never as
 a settings key. **The grandfather** (`belts.gf`, once): `held` = max(the old tab colour, its
 all-done case read as black; the band; the rule), both rulesets, marked once the manifest is

@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the belly down armbar from side control. Step-by-step guide covering arm isolation, rotation mechanics, and prone finishing technique from top."
+description: "Your crossface and underhook set up the Belly Down Armbar from Side Control. Commit only once the arm is isolated, and pin their face as you step over."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack the belly down armbar from side control. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Side Control Attacker",
-  "description": "Learn to attack the belly down armbar from side control. Step-by-step guide covering arm isolation, rotation mechanics, and prone finishing technique from top.",
+  "description": "Your crossface and underhook set up the Belly Down Armbar from Side Control. Commit only once the arm is isolated, and pin their face as you step over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the belly down armbar from side control. Step-by-s
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Side-Control/Attacker"
     }
   ]
 }

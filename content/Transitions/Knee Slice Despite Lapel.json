@@ -1,7 +1,7 @@
 {
   "name": "Knee Slice Despite Lapel",
   "summary": "Knee Slice Despite Lapel is a gi guard pass that completes a knee cut through worm, squid, or hybrid lapel configurations by partially clearing the fabric, then slicing tangent to the remaining restriction rather than fighting straight through it.",
-  "description": "Master the Knee Slice Despite Lapel pass in BJJ. Complete guide to cutting through lapel guard configurations with precise angles and timing.",
+  "description": "Knee Slice Despite Lapel passes a lapel guard without stripping it all. Loosen the fabric just enough, crossface and cut your knee across the thigh.",
   "tags": [
     "bjj",
     "guard-passing",
@@ -94,7 +94,7 @@
   ],
   "attacker": {
     "name": "Knee Slice Despite Lapel Attacker",
-    "description": "How to execute Knee Slice Despite Lapel in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Knee Slice Despite Lapel works through worm, squid or hybrid lapels. Read which way the cloth restricts you, then slice to Side Control or Knee on Belly.",
     "overview": "The Knee Slice Despite Lapel represents a specialized passing technique designed to complete the knee slice pass even when the opponent has established lapel guard configurations. Unlike standard knee slice mechanics that rely on unobstructed hip-to-hip contact, this variation addresses the unique barrier created by lapel fabric wrapped around your leg or torso.\n\nThe technique operates on the principle that lapel configurations create directional restrictions rather than complete immobility. By identifying the specific direction the lapel barrier blocks and moving perpendicular or tangent to that restriction, the passer can complete the slice while the opponent's lapel grip becomes ineffective. This requires precise reading of how the fabric is configured—worm guard restrictions differ significantly from squid guard restrictions.\n\nStrategically, this pass is most effective when combined with systematic lapel clearing sequences. Rather than fighting directly against the lapel barrier, you partially clear the obstruction, initiate the knee slice during the transition window, and complete the pass before the opponent can re-establish their configuration. The timing window is narrow, making this a technically demanding but highly effective solution for gi competition where lapel guards are prevalent.",
     "key_principles": [
       "Identify the specific direction the lapel configuration restricts before initiating the slice",
@@ -414,7 +414,7 @@
   },
   "defender": {
     "name": "Knee Slice Despite Lapel Defender",
-    "description": "How to defend against Knee Slice Despite Lapel in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the Knee Slice Despite Lapel, keep tension in the lapel. Rewrap it round the slicing leg, sit up toward the back or insert a knee shield.",
     "overview": "Defending the Knee Slice Despite Lapel requires the bottom player to understand that their lapel configuration—while powerful—is not an impenetrable wall. The passer will attempt to partially clear the lapel obstruction and slice through the remaining gap at an angle that circumvents the directional restriction. Your defense centers on maintaining the integrity of the lapel configuration, reconfiguring when partially cleared, and capitalizing on the passer's commitment to the slice to create back take or sweep opportunities.\n\nThe critical defensive window occurs between the passer's partial lapel clear and their slice initiation. If you can reconfigure the lapel during this gap, the pass fails. If you cannot reconfigure, your secondary defense shifts to sitting up aggressively to threaten back takes, framing to prevent hip advancement, or inserting a knee shield to force half guard recovery. Understanding which defensive layer applies at each moment—lapel maintenance, reconfiguration, positional defense, or guard recovery—determines whether you retain your guard or concede the pass.",
     "key_principles": [
       "Maintain lapel configuration tension at all times—a slack lapel is a cleared lapel waiting to happen",

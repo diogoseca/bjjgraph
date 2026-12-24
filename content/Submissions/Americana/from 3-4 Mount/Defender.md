@@ -129,19 +129,19 @@ description: "Defend the Americana from 3-4 Mount in BJJ. Recognition cues, grip
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from 3-4 Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-3-4-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-3-4-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-3-4-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-3-4-Mount/Defender"
     }
   ]
 }

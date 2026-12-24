@@ -1,6 +1,6 @@
 {
   "name": "Short Choke from Back Control",
-  "description": "Master the Short Choke from Back Control in BJJ. Learn cross-collar grip mechanics, finishing sequences, and defensive counters for this tight gi blood choke.",
+  "description": "The Short Choke from Back Control starts with a Rear Naked Choke threat that draws hands up. You set one collar grip deep, add the other and open your chest.",
   "tags": [
     "bjj",
     "submission",
@@ -140,7 +140,7 @@
   ],
   "attacker": {
     "name": "Short Choke from Back Control Attacker",
-    "description": "Learn to attack the Short Choke from Back Control. Step-by-step cross-collar grip setup, finishing mechanics, and counter responses for this gi blood choke.",
+    "description": "The Short Choke from Back Control sets two cross collar grips close behind the neck. Take the first from over the shoulder, the second with your underhook hand.",
     "overview": "Attacking with the Short Choke from Back Control requires methodical grip establishment before committing to the finish. The key transition point is moving from seatbelt control to cross-collar grips without losing positional dominance. Your over-the-shoulder hand initiates by feeding deep into the far-side collar, establishing the primary choking grip. Once this grip achieves sufficient depth past the centerline of the neck, the second hand releases the seatbelt to grab the near-side collar, completing the choking configuration. The finish comes from chest expansion and elbow retraction rather than arm squeezing, using your entire upper body structure to tighten the collar around both carotid arteries simultaneously. Patience in grip establishment is the single most important factor separating successful finishes from failed attempts that cost you positional control.",
     "key_principles": [
       "Establish first collar grip to full depth past the neck centerline before transitioning the second hand",
@@ -468,7 +468,7 @@
   },
   "defender": {
     "name": "Short Choke from Back Control Defender",
-    "description": "Learn to defend and escape the Short Choke from Back Control in BJJ. Recognition cues, grip stripping techniques, and escape sequences for this gi blood choke.",
+    "description": "Defending the Short Choke from Back Control is about their first grip. As they reach, use two hands on the entering one, shrug and turn to the choking side.",
     "overview": "Defending the Short Choke from Back Control demands early recognition and immediate hand fighting to prevent collar grip establishment. The most critical defensive window occurs during the transition from seatbelt to collar grip, when the attacker temporarily reduces upper body control to reach for the collar. Your primary defense targets the entering hand before it achieves depth in the far-side collar, using two-on-one grip control to strip or block the insertion. Once both collar grips are set with proper depth past the neck centerline, defensive options narrow dramatically and tapping becomes the safest response. Systematic two-on-one grip stripping combined with chin protection and active escape attempts creates the foundation for survival against this tight gi choke. Understanding the attacker's grip sequence allows you to time defensive interventions at the moments of greatest vulnerability in their setup.",
     "key_principles": [
       "Defend collar grip insertion before it achieves depth past the neck centerline, as early intervention is exponentially more effective than late defense",

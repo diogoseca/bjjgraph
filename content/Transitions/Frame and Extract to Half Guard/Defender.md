@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Extract to Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Frame and Extract to Half Guard in BJJ. Recognition cues, defensive options, and retention strategies from Inside Sankaku top."
+description: "Against Frame and Extract to Half Guard you hold Inside Sankaku. Push your hips forward, strip their forearms and attack the inside heel if it shows."
 ---
 
 
@@ -98,7 +98,7 @@ description: "How to defend against Frame and Extract to Half Guard in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Extract to Half Guard Defender",
-  "description": "How to defend against Frame and Extract to Half Guard in BJJ. Recognition cues, defensive options, and retention strategies from Inside Sankaku top.",
+  "description": "Against Frame and Extract to Half Guard you hold Inside Sankaku. Push your hips forward, strip their forearms and attack the inside heel if it shows.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "How to defend against Frame and Extract to Half Guard in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -124,7 +124,7 @@ description: "Defend the Wrist Lock (mão de vaca): recognize the flexion attack
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

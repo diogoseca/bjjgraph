@@ -121,7 +121,7 @@ description: "Counter the frame and escape from mounted triangle. Techniques for
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

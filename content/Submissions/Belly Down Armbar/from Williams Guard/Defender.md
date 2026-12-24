@@ -123,19 +123,19 @@ description: "Defend the belly down armbar from Williams Guard. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Williams Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Williams-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Williams-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Williams-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Williams-Guard/Defender"
     }
   ]
 }

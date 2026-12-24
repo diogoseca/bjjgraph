@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Twister Control | BJJ Submission | BJJ Graph"
-description: "Master the calf slicer from twister control in BJJ. Learn setup mechanics, finishing details, and safety protocols for this advanced compression submission."
+description: "The Calf Slicer from Twister Control slides your shin behind the knee while the entanglement holds them. Grip the foot or ankle and slowly fold the leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the calf slicer from twister control in BJJ. Learn setup me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Twister Control",
-  "description": "Master the calf slicer from twister control in BJJ. Learn setup mechanics, finishing details, and safety protocols for this advanced compression submission.",
+  "description": "The Calf Slicer from Twister Control slides your shin behind the knee while the entanglement holds them. Grip the foot or ankle and slowly fold the leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the calf slicer from twister control in BJJ. Learn setup me
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Twister Control", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Twister-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Twister Control", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Twister-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the calf slicer from twister control in BJJ. Learn setup me
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Twister Control",
   "description": "The calf slicer from twister control is a 10th Planet compression submission that wedges the attacker's shin behind the opponent's knee and folds the lower leg, crushing the calf against the bone while the twister entanglement prevents them from straightening to relieve the pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

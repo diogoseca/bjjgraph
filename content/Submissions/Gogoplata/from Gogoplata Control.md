@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata from Gogoplata Control | BJJ Submission | BJJ Graph"
-description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%."
+description: "The Gogoplata from Gogoplata Control starts with a high guard and broken posture. The shin goes across the throat and both hands pull the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata from Gogoplata Control",
-  "description": "Master the Gogoplata shin choke in BJJ. Complete guide with safety protocols, rubber guard setup, and execution steps. Success rates: Beginner 15%, Intermediate 30%, Advanced 50%.",
+  "description": "The Gogoplata from Gogoplata Control starts with a high guard and broken posture. The shin goes across the throat and both hands pull the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Gogoplata from Gogoplata Control", "item": "https://bjjgraph.org/Submissions/Gogoplata-from-Gogoplata-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Gogoplata from Gogoplata Control", "item": "https://bjjgraph.org/Submissions/Gogoplata/from-Gogoplata-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Gogoplata shin choke in BJJ. Complete guide with safety
   "@type": "DefinedTerm",
   "name": "Gogoplata from Gogoplata Control",
   "description": "The Gogoplata is an advanced shin choke—most associated with the 10th Planet rubber guard—in which the attacker drives the blade of the shin across the opponent's throat while pulling the head forward to compress the trachea.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

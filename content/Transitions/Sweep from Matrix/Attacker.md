@@ -155,7 +155,7 @@ description: "Execute the Sweep from Matrix in BJJ. Technical guide to hip eleva
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

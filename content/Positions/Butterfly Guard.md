@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Butterfly Guard in BJJ. Dynamic open guard with powerful sweeps, back takes, and leg entanglement entries. Beginner 50%, Intermediate 65%, Advanced 80%."
+description: "Butterfly Guard is an open guard played seated, with both hooks inside the opponent's legs. The hooks lift, and sweeps, back takes and leg entries follow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Butterfly Guard in BJJ. Dynamic open guard with powerful sw
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard",
-  "description": "Master Butterfly Guard in BJJ. Dynamic open guard with powerful sweeps, back takes, and leg entanglement entries. Beginner 50%, Intermediate 65%, Advanced 80%.",
+  "description": "Butterfly Guard is an open guard played seated, with both hooks inside the opponent\u0027s legs. The hooks lift, and sweeps, back takes and leg entries follow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Butterfly Guard in BJJ. Dynamic open guard with powerful sw
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Guard", "item": "https://bjjgraph.org/Positions/Butterfly-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Butterfly Guard in BJJ. Dynamic open guard with powerful sw
   "@type": "DefinedTerm",
   "name": "Butterfly Guard",
   "description": "Butterfly Guard is a dynamic open guard where the seated bottom player inserts both feet as active elevation hooks inside the opponent's thighs, generating leverage for explosive sweeps, back takes, and leg-entanglement entries while threatening constant off-balancing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

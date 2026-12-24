@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Clamp Guard | BJJ Technique | BJJ Graph"
-description: "Master the armbar from clamp guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into high-percentage armbar control position."
+description: "The Armbar from Clamp Guard keeps the wrist while you break posture and angle your hips. The free leg swings over the head and both knees pinch together."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the armbar from clamp guard in BJJ. Complete guide to conve
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Clamp Guard",
-  "description": "Master the armbar from clamp guard in BJJ. Complete guide to converting shin-on-bicep arm isolation into high-percentage armbar control position.",
+  "description": "The Armbar from Clamp Guard keeps the wrist while you break posture and angle your hips. The free leg swings over the head and both knees pinch together.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the armbar from clamp guard in BJJ. Complete guide to conve
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar from Clamp Guard", "item": "https://bjjgraph.org/Transitions/Armbar-from-Clamp-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the armbar from clamp guard in BJJ. Complete guide to conve
   "@type": "DefinedTerm",
   "name": "Armbar from Clamp Guard",
   "description": "Armbar from Clamp Guard converts the shin-on-bicep arm isolation of clamp guard into a finishing armbar by swinging the free leg over the opponent's head while retaining wrist control, yielding one of the highest-percentage open-guard submission entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

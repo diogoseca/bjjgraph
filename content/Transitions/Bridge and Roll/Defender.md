@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge and Roll Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and counter the Bridge and Roll escape from mount in BJJ. Recognition cues, base maintenance, and counter-attack strategies."
+description: "Beat the Bridge and Roll from Mount by keeping one arm ready to post. Base your hand wide, pull the caught arm free or grapevine their legs."
 ---
 
 
@@ -97,7 +97,7 @@ description: "How to defend and counter the Bridge and Roll escape from mount in
       "name": "Mount, you feel them load a bridge: how do you shift your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When you sense the bridge loading (feet planting, core tensing, hips shifting), immediately drive your hips forward and downward into their solar plexus, increasing the weight they must lift. Simultaneously shift your center of gravity slightly toward the direction you anticipate the bridge by leaning your chest forward and angling your shoulders. Keep your head positioned over or slightly past your hips on the anticipated bridge side. Avoid shifting weight backward as this effectively reduces the load on their bridge. The goal is to make yourself as structurally heavy as possible in the direction of their roll while maintaining your posting arm free on the opposite side. Think of it as loading the spring in the opposite direction—the more weight they must move at the start, the less likely they can generate sufficient momentum to complete the reversal."
+        "text": "When you sense the bridge loading (feet planting, core tensing, hips shifting), immediately drive your hips forward and downward into their solar plexus, increasing the weight they must lift. Simultaneously shift your center of gravity slightly toward the direction you anticipate the bridge by leaning your chest forward and angling your shoulders. Keep your head positioned over or slightly past your hips on the anticipated bridge side. Avoid shifting weight backward as this effectively reduces the load on their bridge. The goal is to make yourself as structurally heavy as possible in the direction of their roll while keeping your posting arm free on that same side. Think of it as loading the spring in the opposite direction—the more weight they must move at the start, the less likely they can generate sufficient momentum to complete the reversal."
       }
     }
   ]
@@ -110,7 +110,7 @@ description: "How to defend and counter the Bridge and Roll escape from mount in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge and Roll Defender",
-  "description": "How to defend and counter the Bridge and Roll escape from mount in BJJ. Recognition cues, base maintenance, and counter-attack strategies.",
+  "description": "Beat the Bridge and Roll from Mount by keeping one arm ready to post. Base your hand wide, pull the caught arm free or grapevine their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -135,7 +135,7 @@ description: "How to defend and counter the Bridge and Roll escape from mount in
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

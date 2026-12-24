@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice Despite Lapel Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Knee Slice Despite Lapel in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Knee Slice Despite Lapel works through worm, squid or hybrid lapels. Read which way the cloth restricts you, then slice to Side Control or Knee on Belly."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Knee Slice Despite Lapel in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice Despite Lapel Attacker",
-  "description": "How to execute Knee Slice Despite Lapel in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Knee Slice Despite Lapel works through worm, squid or hybrid lapels. Read which way the cloth restricts you, then slice to Side Control or Knee on Belly.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Knee Slice Despite Lapel in BJJ. Attacking perspect
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

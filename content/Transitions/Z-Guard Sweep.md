@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Guard Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Z-Guard Sweep in BJJ. Step-by-step guide to using knee shield leverage and frame control to sweep opponents from half guard to side control."
+description: "The Z-Guard Sweep holds their far collar or sleeve, loads the knee shield and pushes with it as you pull, so a forward leaning opponent tips over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Z-Guard Sweep in BJJ. Step-by-step guide to using knee 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Guard Sweep",
-  "description": "Master the Z-Guard Sweep in BJJ. Step-by-step guide to using knee shield leverage and frame control to sweep opponents from half guard to side control.",
+  "description": "The Z-Guard Sweep holds their far collar or sleeve, loads the knee shield and pushes with it as you pull, so a forward leaning opponent tips over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Z-Guard Sweep in BJJ. Step-by-step guide to using knee 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Z-Guard Sweep", "item": "https://bjjgraph.org/Transitions/Z-Guard-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Z-Guard Sweep in BJJ. Step-by-step guide to using knee 
   "@type": "DefinedTerm",
   "name": "Z-Guard Sweep",
   "description": "The Z-Guard Sweep is a half guard reversal in which the bottom player uses the elevated knee shield as a lever, paired with far-side collar or sleeve control, to topple a pressuring opponent into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

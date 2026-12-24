@@ -1,6 +1,6 @@
 {
   "name": "Single Leg X Sweep",
-  "description": "Master the Single Leg X Sweep in BJJ. Complete guide to executing and defending sweeps from Single Leg X-Guard to top position with expert analysis.",
+  "description": "The Single Leg X Sweep lifts their trapped leg while your top leg extends into the hip, so they fall and you come up after them to a standing finish.",
   "summary": "The Single Leg X Sweep is a high-percentage off-balancing sweep from Single Leg X-Guard where the bottom player elevates the opponent's trapped leg and extends the top hook into their hip to topple them and come up on top.",
   "tags": [
     "bjj",
@@ -88,7 +88,7 @@
   ],
   "attacker": {
     "name": "Single Leg X Sweep Attacker",
-    "description": "How to execute Single Leg X Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "With the Single Leg X Sweep you break their posture, lift the trapped leg with your bottom leg and rotate, then follow them down and come up on top.",
     "overview": "The Single Leg X Sweep is a fundamental sweeping technique from the Single Leg X Guard position that creates powerful off-balancing mechanics through elevation and extension. This sweep capitalizes on the opponent's isolated leg while using your entire body as a lever system to destabilize and invert their base. The technique is particularly effective because it combines upper body control (typically a sleeve or collar grip) with lower body mechanics (the X-frame created by your legs) to create a two-directional force that opponents find difficult to counter.\n\nUnlike traditional sweeps that rely primarily on hip movement or timing, the Single Leg X Sweep uses biomechanical advantage through leg extension and elevation. Your bottom leg hooks behind the opponent's knee while your top leg extends across their hip or lower abdomen, creating an X-configuration that allows you to control their posture and balance simultaneously. This positioning gives you multiple sweep variations depending on the opponent's reaction and weight distribution.\n\nThe Single Leg X Sweep is a cornerstone technique in modern leg entanglement systems and connects seamlessly to various offensive sequences including back takes, other leg attacks, and transitional positions. Its high success rate across skill levels makes it an essential technique for any guard player, particularly those who favor open guard systems and leg-based guards. The sweep's effectiveness comes from its ability to work against standing or kneeling opponents and its natural progression into dominant positions or submission opportunities.",
     "key_principles": [
       "Maintain constant tension on the captured leg through active leg frames",
@@ -436,7 +436,7 @@
   },
   "defender": {
     "name": "Single Leg X Sweep Defender",
-    "description": "How to defend against Single Leg X Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Facing a Single Leg X Sweep, keep low on a wide free leg. Clear the hook behind your knee, then step back and circle, crossface or post a hand.",
     "overview": "Defending the Single Leg X Sweep requires understanding the biomechanical principles that make this sweep effective and systematically dismantling them before the sweeper can generate momentum. As the person caught in Single Leg X Guard, your primary objective is to neutralize the two-directional force created by the bottom player's X-frame configuration. This means addressing both the elevation threat from their bottom hook and the extension pressure from their top leg while maintaining your base and posture. Effective defense begins with early recognition and proactive grip fighting to deny the upper body control that amplifies the sweep.\n\nThe defender's strategic framework centers on base management, hook neutralization, and counterattack timing. Unlike defending against traditional sweeps where you can simply post a hand or widen your base, defending the Single Leg X Sweep demands systematic removal of the hooks that create the lever system. The bottom hook behind your knee is the primary threat, as it provides the elevation that makes all sweep variations possible. Addressing this hook first while maintaining upper body posture gives you the strongest defensive foundation. Experienced defenders also recognize that every defensive action creates offensive opportunity, as the sweeper must commit their body to the sweep motion, potentially exposing themselves to passing sequences or counter leg attacks.",
     "key_principles": [
       "Maintain low center of gravity with wide base on your free leg to resist off-balancing forces in any direction",
@@ -569,7 +569,7 @@
       },
       {
         "question": "Single Leg X Sweep is beating your defense: what do you do?",
-        "answer": "When the sweep is gaining momentum, immediately widen your base by stepping your free leg as far as possible in the direction opposite the sweep, post your near hand firmly on the mat for structural support, and lower your hips as much as possible to reduce the leverage advantage. If these measures are insufficient, consider tactically sitting to guard rather than being swept completely, which allows you to recover guard position on your terms rather than conceding the full sweep and top position.",
+        "answer": "When the sweep is gaining momentum, immediately widen your base by stepping your free leg as far as possible in the direction of the sweep, post your near hand firmly on the mat for structural support, and lower your hips as much as possible to reduce the leverage advantage. If these measures are insufficient, consider tactically sitting to guard rather than being swept completely, which allows you to recover guard position on your terms rather than conceding the full sweep and top position.",
         "answer_line": "Widen base, post, sit to guard",
         "distractors": {
           "plausible": [

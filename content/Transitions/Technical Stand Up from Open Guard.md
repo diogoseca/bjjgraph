@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up from Open Guard | BJJ Technique | BJJ Graph"
-description: "Master the Technical Stand Up from Open Guard in BJJ. Complete guide covering proper base mechanics, timing, and defensive frames for safely returning to standing."
+description: "The Technical Stand Up from Open Guard frames with your feet on their hips or knees, then posts a hand behind you, lifts your hips and swings a leg back under."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Technical Stand Up from Open Guard in BJJ. Complete gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up from Open Guard",
-  "description": "Master the Technical Stand Up from Open Guard in BJJ. Complete guide covering proper base mechanics, timing, and defensive frames for safely returning to standing.",
+  "description": "The Technical Stand Up from Open Guard frames with your feet on their hips or knees, then posts a hand behind you, lifts your hips and swings a leg back under.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Technical Stand Up from Open Guard in BJJ. Complete gui
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Technical Stand Up from Open Guard", "item": "https://bjjgraph.org/Transitions/Technical-Stand-Up-from-Open-Guard" }
   ]
 }
@@ -65,8 +65,8 @@ description: "Master the Technical Stand Up from Open Guard in BJJ. Complete gui
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Technical Stand Up from Open Guard",
-  "description": "The Technical Stand Up from Open Guard is a defensive reset in which the bottom player posts a hand and same-side foot into a tripod base, then rises to their feet behind leg frames that block the opponent from re-engaging.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "The Technical Stand Up from Open Guard is a defensive reset in which the bottom player posts a hand and the opposite foot into a tripod base, then rises to their feet behind leg frames that block the opponent from re-engaging.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -83,7 +83,7 @@ description: "Master the Technical Stand Up from Open Guard in BJJ. Complete gui
 
 <section id="overview" class="content-section">
 
-**The Technical Stand Up from Open Guard is a defensive reset in which the bottom player posts a hand and same-side foot into a tripod base, then rises to their feet behind leg frames that block the opponent from re-engaging.**
+**The Technical Stand Up from Open Guard is a defensive reset in which the bottom player posts a hand and the opposite foot into a tripod base, then rises to their feet behind leg frames that block the opponent from re-engaging.**
 
 The Technical Stand Up from Open Guard is one of the most fundamental yet underutilized transitions in Brazilian Jiu-Jitsu, allowing the bottom player to safely return to standing from a seated or supine open guard position. Unlike simply scrambling to the feet, the technical stand up employs a specific biomechanical sequence of posting, hip elevation, and defensive framing that maintains protection against passes and takedowns throughout the entire standing motion. This technique is essential for any practitioner who wants to control where the fight takes place, whether in competition or self-defense contexts.
 
@@ -136,7 +136,7 @@ The technique demands precise timing and awareness of your opponent's distance a
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute technique | Prevent or counter |
-| **Key Principles** | Post the hand behind your hip on the same side as your base ... | Recognize the stand-up attempt early by reading the posting ... |
+| **Key Principles** | Post the hand behind your hip on the side opposite your base... | Recognize the stand-up attempt early by reading the posting ... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -150,7 +150,7 @@ The technique demands precise timing and awareness of your opponent's distance a
 ### Key Principles
 
 
-- Post the hand behind your hip on the same side as your base foot, creating a strong tripod structure before any upward movement begins
+- Post the hand behind your hip on the side opposite your base foot, creating a strong tripod structure before any upward movement begins
 
 - Maintain at least one defensive frame controlling your opponent's distance throughout the entire standing sequence, using foot on hip or stiff-arm
 
@@ -170,7 +170,7 @@ The technique demands precise timing and awareness of your opponent's distance a
 
 - **Post Hand Behind Hip**: Place your posting hand flat on the mat directly behind your same-side hip with fingers pointing awa...
 
-- **Set Base Foot**: Bring your same-side foot matching the posting hand flat to the mat with your knee bent at approxima...
+- **Set Base Foot**: Bring the foot opposite your posting hand flat to the mat with your knee bent at approximately ninet...
 
 - **Elevate Hips**: Drive your hips up and forward by pushing through your posted hand and base foot simultaneously. You...
 
@@ -253,7 +253,7 @@ The technique demands precise timing and awareness of your opponent's distance a
 ## Variations
 
 
-**Wrestling-Style Technical Stand Up**: Posts the hand and foot on the same side simultaneously, using a tripod base with the opposite foot forward as a kickstand. Emphasizes explosive hip drive and rapid weight transfer to the feet. More explosive than the standard version but requires greater athleticism. (When to use: When you need to stand quickly and explosively, particularly against opponents who react slowly to your initial movement or when you have created significant distance with your frames)
+**Wrestling-Style Technical Stand Up**: Posts one hand and the opposite foot at the same time as a tripod base, with the other leg forward as a shield. Emphasizes explosive hip drive and rapid weight transfer to the feet. More explosive than the standard version but requires greater athleticism. (When to use: When you need to stand quickly and explosively, particularly against opponents who react slowly to your initial movement or when you have created significant distance with your frames)
 
 
 **Collar Grip Technical Stand Up**: Maintains a cross collar grip with the non-posting hand throughout the standing sequence. The collar grip prevents the opponent from shooting freely and creates a frame that controls distance during the transition. Can transition directly to snap-down or throw entries once standing. (When to use: In gi competition when you can maintain a strong collar grip, especially against opponents who are likely to shoot a takedown as you stand. The grip provides continuous control throughout the transition.)

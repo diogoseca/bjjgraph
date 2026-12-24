@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Russian Cowboy Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the Twister Finish in BJJ. Recognition cues, defensive options, and escape strategies from Russian Cowboy."
+description: "Defending the Twister from Russian Cowboy, grip your own leg to block their free leg. Turn into them early and keep your shoulders in line with your hips."
 ---
 
 
@@ -83,7 +83,7 @@ description: "How to defend against the Twister Finish in BJJ. Recognition cues,
       "name": "At what point in the Twister sequence should you prioritize tapping over continued escape attempts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately at the first sensation of thoracic tightness or spinal rotation once both the figure-four hip anchor and the head-shoulder controls are established. Unlike joint locks where you can feel gradual pressure building in a single articulation, spinal compression distributes across multiple vertebrae and can transition from uncomfortable to injurious with very little warning. If you feel your upper body being rotated against immobilized hips and your escape attempts are not breaking either control point, tap without hesitation. Continuing to resist a locked Twister risks herniated discs, vertebral fractures, and permanent neurological damage."
+        "text": "You should tap immediately at the first sensation of thoracic tightness or spinal rotation once both the figure-four hip anchor and the head-shoulder controls are established. Spinal compression distributes across multiple vertebrae and can transition from uncomfortable to injurious with very little warning. If you feel your upper body being rotated against immobilized hips and your escape attempts are not breaking either control point, tap without hesitation. Continuing to resist a locked Twister risks herniated discs, vertebral fractures, and permanent neurological damage."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against the Twister Finish in BJJ. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Russian Cowboy Defender",
-  "description": "How to defend against the Twister Finish in BJJ. Recognition cues, defensive options, and escape strategies from Russian Cowboy.",
+  "description": "Defending the Twister from Russian Cowboy, grip your own leg to block their free leg. Turn into them early and keep your shoulders in line with your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against the Twister Finish in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Twister from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Russian-Cowboy/Defender"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Russian-Cowboy/Defender"
     }
   ]
 }
@@ -193,7 +193,7 @@ Defending the Twister Finish from Russian Cowboy requires understanding that thi
 
 The primary defensive strategy centers on preventing the figure-four leg lock from completing, since this is the foundation of the entire submission. Without the hip anchor, no amount of upper body rotation creates meaningful spinal compression. The defender must aggressively grip their own leg, use hip movement to prevent the free leg from threading across their body, and maintain spinal alignment to deny the rotation angle. If the figure-four does lock in, the defensive focus shifts immediately to preventing head and shoulder control and creating enough hip mobility to extract the trapped leg before the rotational forces become dangerous.
 
-Critically, the Twister is a submission where tapping early is not optional but mandatory for safety. Unlike joint locks where the defender may feel gradual pressure building in a single joint, spinal compression distributes across multiple vertebrae and can reach injury threshold with little warning. Defenders must develop the discipline to tap at the first sensation of thoracic tightness or rotational pressure rather than attempting to fight through the submission. Training the defensive recognition and response sequence is essential for any practitioner whose training partners use the 10th Planet system or Twister-based attacks.
+Critically, the Twister is a submission where tapping early is not optional but mandatory for safety. Spinal compression distributes across multiple vertebrae and can reach injury threshold with little warning. Defenders must develop the discipline to tap at the first sensation of thoracic tightness or rotational pressure rather than attempting to fight through the submission. Training the defensive recognition and response sequence is essential for any practitioner whose training partners use the 10th Planet system or Twister-based attacks.
 
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Top)
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Setup from Double Sleeve | BJJ Technique | BJJ Graph"
-description: "Master the armbar setup from double sleeve guard in BJJ. Complete guide to sleeve control, hip rotation mechanics, and high-percentage submission entries."
+description: "The Armbar Setup from Double Sleeve puts a foot on the bicep and pulls that sleeve across your body. Then you pivot your hips and bring a leg over the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the armbar setup from double sleeve guard in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Setup from Double Sleeve",
-  "description": "Master the armbar setup from double sleeve guard in BJJ. Complete guide to sleeve control, hip rotation mechanics, and high-percentage submission entries.",
+  "description": "The Armbar Setup from Double Sleeve puts a foot on the bicep and pulls that sleeve across your body. Then you pivot your hips and bring a leg over the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the armbar setup from double sleeve guard in BJJ. Complete 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar Setup from Double Sleeve", "item": "https://bjjgraph.org/Transitions/Armbar-Setup-from-Double-Sleeve" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the armbar setup from double sleeve guard in BJJ. Complete 
   "@type": "DefinedTerm",
   "name": "Armbar Setup from Double Sleeve",
   "description": "Armbar Setup from Double Sleeve is a gi guard attack where the bottom player uses bilateral sleeve grips and a foot-on-bicep frame to isolate one arm, break posture, and pivot the hips into armbar control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

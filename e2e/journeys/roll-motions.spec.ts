@@ -1,8 +1,8 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 
 /**
- * THREE MOTIONS OF A ROLL (v1.426.0), in a real browser: a press works during each of them as it does at rest, and nothing of them is
+ * THREE MOTIONS OF A ROLL (v1.427.0), in a real browser: a press works during each of them as it does at rest, and nothing of them is
  * left on the map when the board is taken away. What each frame draws, and under reduced motion, is tests/roll_motions.test.mjs.
  *
  * MUTANTS (by hand, on the served bundle): a hand that refuses a press while the lights travel → "one press, one move"; the player's
@@ -22,6 +22,7 @@ const at = (page: Page) => page.evaluate(() => {
 const handStands = async (j: ReturnType<typeof journey>, page: Page) => {
   await j.openingBoardIn()
   await expect(page.locator("[data-choice-value-status]").first(), "premise: the hand has sorted itself").toHaveText("Sorted by win chance", { timeout: 30_000 })
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
 }
 
 /** His arrows as the last frame drew them, each as a part of the way between its two orbs; `legs`: how many his turn has. */

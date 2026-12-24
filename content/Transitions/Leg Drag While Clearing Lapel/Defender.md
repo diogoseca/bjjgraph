@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag While Clearing Lapel Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag While Clearing Lapel in BJJ. Recognition cues, defensive options, and escape strategies for lapel guard players."
+description: "Against Leg Drag While Clearing Lapel, frame on their shoulder and shrimp toward the drag, grip the lapel again or invert to get your legs between you."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Drag While Clearing Lapel in BJJ. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag While Clearing Lapel Defender",
-  "description": "How to defend against Leg Drag While Clearing Lapel in BJJ. Recognition cues, defensive options, and escape strategies for lapel guard players.",
+  "description": "Against Leg Drag While Clearing Lapel, frame on their shoulder and shrimp toward the drag, grip the lapel again or invert to get your legs between you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Leg Drag While Clearing Lapel in BJJ. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

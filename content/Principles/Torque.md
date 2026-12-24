@@ -79,7 +79,7 @@ description: "Use controlled contact, body rotation, and lever position to redir
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Torque", "item": "https://bjjgraph.org/Principles/Torque"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Use controlled contact, body rotation, and lever position to redir
   "@type": "DefinedTerm",
   "name": "Torque",
   "description": "Torque is the turning effect of a force applied away from an axis, shaped by the force’s direction and distance from that axis.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

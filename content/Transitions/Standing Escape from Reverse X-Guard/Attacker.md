@@ -161,7 +161,7 @@ description: "Execute the Standing Escape from Reverse X-Guard as the top player
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

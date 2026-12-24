@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Butterfly Guard Bottom in BJJ. Dynamic open guard with explosive sweeps, back takes, and X-Guard entries. Beginner 50%, Intermediate 65%, Advanced 80%."
+description: "Butterfly Guard Bottom sits upright with the hooks deep under the thighs. From there come the Butterfly Sweep, the Arm Drag to Back and the way into X-Guard."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Butterfly Guard Bottom in BJJ. Dynamic open guard with expl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard Bottom",
-  "description": "Master Butterfly Guard Bottom in BJJ. Dynamic open guard with explosive sweeps, back takes, and X-Guard entries. Beginner 50%, Intermediate 65%, Advanced 80%.",
+  "description": "Butterfly Guard Bottom sits upright with the hooks deep under the thighs. From there come the Butterfly Sweep, the Arm Drag to Back and the way into X-Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Butterfly Guard Bottom in BJJ. Dynamic open guard with expl
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Butterfly Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Butterfly-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Butterfly-Guard/Bottom"
     }
   ]
 }

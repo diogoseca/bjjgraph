@@ -122,10 +122,10 @@
    "snippet": "this._idIndex.get(",
    "reason": "The 'Shared with you' block is someone else's class, authored in THEIR ruleset — the one surface where hiding rows would misrepresent what was sent. Rows stay; the ▶ is guarded at `rollFromPosition` and the drill queue at `openListSession`."
   },
-  "neural/src/app.src.jsx::_openSharedListFromUrl::this._idIndex.get(": {
-   "fn": "_openSharedListFromUrl",
+  "neural/src/app.src.jsx::_classOf::this._idIndex?.get(": {
+   "fn": "_classOf",
    "file": "neural/src/app.src.jsx",
-   "snippet": "this._idIndex.get(",
+   "snippet": "this._idIndex?.get(",
    "reason": "The DECODE must stay whole or a /l/<code> arrival silently drops members and the recipient's saved copy differs from the sender's. Filtering happens where the list is used, not where it is read."
   },
   "neural/src/app.src.jsx::_ensureAliases::this._idIndex.get(": {
@@ -163,6 +163,12 @@
    "file": "neural/src/app.src.jsx",
    "snippet": "for (const n of this.nodes",
    "reason": "A RESET, not a surface: nothing is shown or offered by it. Leaving a roll (Esc, or a press on the map: ESC2) puts every node's light back to -99, as `ingest` leaves a node no light has touched, so no highlight survives the close. Filtered by the mask, it would leave the light on any node the mask hides now but did not when it was lit (a ruleset switch mid-roll): the very trace the close exists to take away. Pinned by e2e/journeys/esc-leaves-roll.spec.ts (mutant K2, the loop dropped: red at Esc at your turn and at the verdict)."
+  },
+  "neural/src/app.src.jsx::_mapOutline::this.nodes.filter(": {
+   "fn": "_mapOutline",
+   "file": "neural/src/app.src.jsx",
+   "snippet": "this.nodes.filter(",
+   "reason": "A PICTURE THAT CHANGES HANDS, not a surface: nothing in it can be pressed, read or counted, and it is gone once the map has come up. These are the dots of static/opening/outline.svg, which a page shows before any script knows the ruleset, one file for every reader; the app draws the same dots under its first frames so the picture leaves without a step. Filtered by the mask, the app would drop the places that need a gi (12 of 175) in one frame for a no-gi player, while the page still showed them. What is drawn in NO ruleset (a submission's alias, stateAlias) has no dot. Pinned by tests/opening_outline.test.mjs: in the gi every dot is a place the mask allows, in no-gi all but those few."
   }
  }
 }

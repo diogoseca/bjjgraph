@@ -4,7 +4,7 @@
 
 ---
 title: "Seat Belt Peel Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the Seat Belt Peel Escape execution from back control bottom. Learn systematic two-on-one grip breaking mechanics to separate the seat belt and recover half guard."
+description: "With the Seat Belt Peel Escape, you guard your neck first, then use two hands on one. Trap the arm you peel off and clear the hooks with your hips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the Seat Belt Peel Escape execution from back control botto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Seat Belt Peel Escape Attacker",
-  "description": "Master the Seat Belt Peel Escape execution from back control bottom. Learn systematic two-on-one grip breaking mechanics to separate the seat belt and recover half guard.",
+  "description": "With the Seat Belt Peel Escape, you guard your neck first, then use two hands on one. Trap the arm you peel off and clear the hooks with your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the Seat Belt Peel Escape execution from back control botto
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

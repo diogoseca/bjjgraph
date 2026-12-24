@@ -27,7 +27,7 @@ description: "Posture recovery from Crackhead Control opens the two-leg high cli
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Recovery to Closed Guard", "item": "https://bjjgraph.org/Transitions/Posture-Recovery-to-Closed-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Posture recovery from Crackhead Control opens the two-leg high cli
   "@type": "DefinedTerm",
   "name": "Posture Recovery to Closed Guard",
   "description": "Posture recovery from Crackhead Control opens the two-leg high clinch before the top player rebuilds upright posture inside the remaining guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

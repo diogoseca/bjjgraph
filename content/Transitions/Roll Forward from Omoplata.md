@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Forward from Omoplata | BJJ Technique | BJJ Graph"
-description: "Master the Roll Forward from Omoplata in BJJ. Complete guide covering sweep mechanics, timing, and execution to convert omoplata control into side control."
+description: "Roll Forward from Omoplata rides the pressure already on their shoulder. Read their base and free arm, shift your hips toward that shoulder, then roll over it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll Forward from Omoplata in BJJ. Complete guide cover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Forward from Omoplata",
-  "description": "Master the Roll Forward from Omoplata in BJJ. Complete guide covering sweep mechanics, timing, and execution to convert omoplata control into side control.",
+  "description": "Roll Forward from Omoplata rides the pressure already on their shoulder. Read their base and free arm, shift your hips toward that shoulder, then roll over it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Roll Forward from Omoplata in BJJ. Complete guide cover
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll Forward from Omoplata", "item": "https://bjjgraph.org/Transitions/Roll-Forward-from-Omoplata" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Roll Forward from Omoplata in BJJ. Complete guide cover
   "@type": "DefinedTerm",
   "name": "Roll Forward from Omoplata",
   "description": "The Roll Forward from Omoplata is a sweep that converts bottom omoplata control into top side control by driving the hips forward and rolling over the opponent's trapped shoulder, using a belt or hip grip to steer the landing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

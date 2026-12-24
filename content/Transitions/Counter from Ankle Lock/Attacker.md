@@ -155,7 +155,7 @@ description: "Execute the ankle lock counter with expert technique. Step-by-step
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

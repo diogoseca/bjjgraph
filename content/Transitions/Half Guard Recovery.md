@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Recovery | BJJ Technique | BJJ Graph"
-description: "Master Half Guard Recovery from leg drag bottom. Step-by-step defense to recover knee shield position with precise timing and frame mechanics."
+description: "Half Guard Recovery rebuilds your guard from under Leg Drag Control. Frame, wait for their passing motion, shrimp toward them and insert a knee shield."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Half Guard Recovery from leg drag bottom. Step-by-step defe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Recovery",
-  "description": "Master Half Guard Recovery from leg drag bottom. Step-by-step defense to recover knee shield position with precise timing and frame mechanics.",
+  "description": "Half Guard Recovery rebuilds your guard from under Leg Drag Control. Frame, wait for their passing motion, shrimp toward them and insert a knee shield.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Half Guard Recovery from leg drag bottom. Step-by-step defe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard Recovery", "item": "https://bjjgraph.org/Transitions/Half-Guard-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Half Guard Recovery from leg drag bottom. Step-by-step defe
   "@type": "DefinedTerm",
   "name": "Half Guard Recovery",
   "description": "Half Guard Recovery is a defensive transition from leg drag bottom where the trapped player builds frames, times the passer's movement, and inserts a knee shield to rebuild half guard before the pass consolidates.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

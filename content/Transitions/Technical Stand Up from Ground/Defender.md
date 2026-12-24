@@ -121,7 +121,7 @@ description: "Defend against the Technical Stand Up from Ground in BJJ. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

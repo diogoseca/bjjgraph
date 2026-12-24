@@ -129,7 +129,7 @@ description: "Crackhead Control to New York (defender): Keep a useful forearm be
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

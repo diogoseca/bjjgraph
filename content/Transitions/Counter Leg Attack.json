@@ -1,6 +1,6 @@
 {
   "name": "Counter Leg Attack",
-  "description": "Learn Counter Leg Attack from Inside Sankaku Bottom. Turn defense into offense by attacking opponent's free leg to reach 50-50 Guard or Ashi Garami.",
+  "description": "The Counter Leg Attack from Inside Sankaku hides your trapped heel and threads your free leg around their spare one, into 50-50 Guard or Ashi Garami.",
   "tags": [
     "bjj",
     "transition",
@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Counter Leg Attack Attacker",
-    "description": "How to execute Counter Leg Attack in BJJ. Attacking perspective with setup, execution steps, and counters from Inside Sankaku Bottom.",
+    "description": "The Counter Leg Attack starts at the bottom of Inside Sankaku: press your heel to your own hip, shift toward their free leg and thread yours around it.",
     "overview": "The Counter Leg Attack from Inside Sankaku Bottom represents one of the most sophisticated defensive-offensive transitions in modern leg lock systems. When trapped in the dangerous Inside Sankaku (Honey Hole) position, rather than purely defending the heel hook threat, the bottom player can neutralize the positional disadvantage by entering their own leg entanglement on the opponent's free leg. This strategy transforms a defensive situation into a mutual exchange where both practitioners have submission threats, often resulting in a 50-50 position or creating enough chaos to facilitate escape.\n\nThe technique requires precise timing and understanding of when the opponent's focus shifts to the submission finish, creating windows where their free leg becomes accessible. By threading your legs around their non-entangled leg while simultaneously protecting your trapped heel, you create a dilemma: they must address your counter-attack or risk having their own leg compromised. This forces them to choose between abandoning their superior position or engaging in mutual leg lock exchanges where positional advantage is neutralized.\n\nStrategically, the Counter Leg Attack should be viewed as a last-resort option when standard escapes have failed or when you possess superior leg lock finishing ability compared to your opponent. The transition to 50-50 Guard equalizes the position, while successful entry to your own Ashi Garami can actually reverse the positional hierarchy. Understanding the timing windows, proper leg threading mechanics, and heel protection throughout the counter-attack sequence is essential for success.",
     "key_principles": [
       "Maintain heel protection on your trapped leg throughout the entire counter-attack sequence to prevent submission during transition",
@@ -332,7 +332,7 @@
         "distractors": {
           "plausible": [
             "Tap only after you feel pain",
-            "Tap the moment legs entangle"
+            "Tap once the counter has failed"
           ],
           "trap": [
             "Spin out once the heel is caught"
@@ -393,7 +393,7 @@
   },
   "defender": {
     "name": "Counter Leg Attack Defender",
-    "description": "How to defend against Counter Leg Attack in BJJ. Recognition cues, defensive options, and strategies to maintain Inside Sankaku control.",
+    "description": "Facing the Counter Leg Attack from your Inside Sankaku, pull your free leg in close, hold your hips heavy or take Saddle on the leg they thread.",
     "overview": "As the defender against the Counter Leg Attack, you are the top player in Inside Sankaku who has established a dominant leg entanglement. Your opponent is attempting to neutralize your positional advantage by threading their free leg around your non-entangled leg, seeking to create mutual 50-50 entanglement or establish their own Ashi Garami. Your primary objective is to prevent this counter-entry while maintaining your Inside Sankaku control and advancing toward your heel hook finish. The counter-attack typically occurs when you shift focus from positional control to submission grips, creating windows where your free leg becomes vulnerable to the opponent's threading attempts.\n\nDefending this counter requires balancing two competing priorities: maintaining offensive pressure toward the heel hook finish and protecting your free leg from being entangled. The most effective defense is awareness - recognizing the counter-attack attempt early and addressing it before the opponent completes the leg thread. Once they establish a hook on your free leg, the position rapidly deteriorates toward 50-50 where your Inside Sankaku advantage is eliminated. Prevention through proper leg positioning, hip pressure, and strategic timing of your submission attempts is far superior to attempting to strip an established counter-entanglement.",
     "key_principles": [
       "Keep your free leg retracted and close to your body rather than extended or posted where it becomes accessible for counter-entanglement",

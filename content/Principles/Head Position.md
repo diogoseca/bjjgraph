@@ -79,7 +79,7 @@ description: "Maintain useful head alignment and manage the opponent’s head po
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Head Position", "item": "https://bjjgraph.org/Principles/Head-Position"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Maintain useful head alignment and manage the opponent’s head po
   "@type": "DefinedTerm",
   "name": "Head Position",
   "description": "Head position is the placement of your head relative to your spine and opponent, affecting balance, movement, and control of the upper body.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

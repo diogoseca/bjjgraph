@@ -4,7 +4,7 @@
 
 ---
 title: "Brabo Choke from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Brabo Choke in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Against the Brabo Choke, keep your elbows tight so no arm can thread under. If it starts, grab that wrist, posture up or circle away and free your arm."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Brabo Choke in BJJ. Recognition, escape path
       "name": "Why should you tap early in a Brabo choke instead of waiting for discomfort?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Brabo Choke is a blood choke that compresses the carotid arteries, cutting blood supply to the brain. Unlike joint locks which produce sharp pain as a warning signal, blood chokes can cause unconsciousness within 5-10 seconds of full compression without significant pain preceding it. You may feel only moderate pressure or slight dizziness before losing consciousness entirely. Tapping early - as soon as you recognize the grip is locked and your escape has failed - is the only safe approach. Training partners and competitors who wait for pain before tapping frequently go unconscious, which carries neurological risks with repeated occurrences."
+        "text": "The Brabo Choke is a blood choke that compresses the carotid arteries, cutting blood supply to the brain. Blood chokes can cause unconsciousness within 5-10 seconds of full compression without significant pain preceding it. You may feel only moderate pressure or slight dizziness before losing consciousness entirely. Tapping early - as soon as you recognize the grip is locked and your escape has failed - is the only safe approach. Training partners and competitors who wait for pain before tapping frequently go unconscious, which carries neurological risks with repeated occurrences."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Brabo Choke in BJJ. Recognition, escape path
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Brabo Choke from Front Headlock Defender",
-  "description": "How to defend against Brabo Choke in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Against the Brabo Choke, keep your elbows tight so no arm can thread under. If it starts, grab that wrist, posture up or circle away and free your arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Brabo Choke in BJJ. Recognition, escape path
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Brabo Choke from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Brabo-Choke-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Brabo-Choke/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Brabo-Choke-from-Front-Headlock/Defender"
+      "item": "https://bjjgraph.org/Submissions/Brabo-Choke/from-Front-Headlock/Defender"
     }
   ]
 }
@@ -338,8 +338,8 @@ Circle away from the choking arm while sitting through to recover half guard, us
 
 ### 5. Waiting too long to tap because the choke feels like pressure rather than a sharp submission
 
-- **Consequence**: Blood chokes cause unconsciousness without the sharp pain warning of joint locks. Delayed tapping results in going unconscious before recognizing severity.
-- **Correction**: Tap as soon as you recognize the grip is locked and you cannot execute an escape within 2-3 seconds. Blood chokes demand early taps because they finish faster than your brain registers danger.
+- **Consequence**: Blood chokes cause unconsciousness without a warning pain. Delayed tapping results in going unconscious before recognizing severity.
+- **Correction**: Tap as soon as you recognize the grip is locked and you cannot escape at once. Blood chokes demand early taps because they finish faster than your brain registers danger.
 
 
 

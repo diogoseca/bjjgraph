@@ -27,7 +27,7 @@ description: "Escape the body triangle to half guard in BJJ. Complete guide to s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Body Triangle Escape to Half Guard", "item": "https://bjjgraph.org/Transitions/Body-Triangle-Escape-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Escape the body triangle to half guard in BJJ. Complete guide to s
   "@type": "DefinedTerm",
   "name": "Body Triangle Escape to Half Guard",
   "description": "The Body Triangle Escape to Half Guard dismantles the figure-four leg lock of body triangle back control by clearing the foot from behind the opponent's knee, then hip escaping to thread the legs and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

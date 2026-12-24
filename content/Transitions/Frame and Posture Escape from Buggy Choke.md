@@ -27,7 +27,7 @@ description: "The caught top player uses inside frames to open the Buggy loop, c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Posture Escape from Buggy Choke", "item": "https://bjjgraph.org/Transitions/Frame-and-Posture-Escape-from-Buggy-Choke" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The caught top player uses inside frames to open the Buggy loop, c
   "@type": "DefinedTerm",
   "name": "Frame and Posture Escape from Buggy Choke",
   "description": "The caught top player uses inside frames to open the Buggy loop, clears the head and arm, and disengages into facing open guard after restoring safe head and torso alignment.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

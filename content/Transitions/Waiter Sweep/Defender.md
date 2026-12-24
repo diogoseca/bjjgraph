@@ -129,7 +129,7 @@ description: "Waiter Sweep (defender): A deep-half player supporting your elevat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

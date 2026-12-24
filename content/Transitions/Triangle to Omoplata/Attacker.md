@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle to Omoplata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Triangle to Omoplata in BJJ. Attacking perspective with setup, execution steps, and counters for converting triangle defense into omoplata."
+description: "Triangle to Omoplata follows their stack against your triangle. Keep hold of the wrist, open your legs, swing one over their back and sit up over the shoulder."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Triangle to Omoplata in BJJ. Attacking perspective 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle to Omoplata Attacker",
-  "description": "How to execute Triangle to Omoplata in BJJ. Attacking perspective with setup, execution steps, and counters for converting triangle defense into omoplata.",
+  "description": "Triangle to Omoplata follows their stack against your triangle. Keep hold of the wrist, open your legs, swing one over their back and sit up over the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Triangle to Omoplata in BJJ. Attacking perspective 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

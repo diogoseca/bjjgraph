@@ -4,7 +4,7 @@
 
 ---
 title: "Mount to Knee on Belly | BJJ Technique | BJJ Graph"
-description: "Master the Mount to Knee on Belly transition in BJJ. Complete guide covering setup, weight shift mechanics, and establishing dynamic KOB pressure control."
+description: "Mount to Knee on Belly trades your straddle for one knee on the solar plexus. Take your grips, post one foot wide, shift forward and lift the other knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mount to Knee on Belly transition in BJJ. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount to Knee on Belly",
-  "description": "Master the Mount to Knee on Belly transition in BJJ. Complete guide covering setup, weight shift mechanics, and establishing dynamic KOB pressure control.",
+  "description": "Mount to Knee on Belly trades your straddle for one knee on the solar plexus. Take your grips, post one foot wide, shift forward and lift the other knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Mount to Knee on Belly transition in BJJ. Complete guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount to Knee on Belly", "item": "https://bjjgraph.org/Transitions/Mount-to-Knee-on-Belly" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Mount to Knee on Belly transition in BJJ. Complete guid
   "@type": "DefinedTerm",
   "name": "Mount to Knee on Belly",
   "description": "Mount to Knee on Belly is a top transition that trades mount's four-point straddle for a single knee driving into the opponent's diaphragm, gaining mobility and submission angles at the cost of a brief control gap during the weight shift.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

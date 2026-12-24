@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Lasso to De La Riva | BJJ Technique | BJJ Graph"
-description: "Master the Russian Lasso to De La Riva Guard transition in BJJ. Complete guide to grip changes, leg repositioning, and timing for seamless guard switching."
+description: "Russian Lasso to De La Riva keeps your collar grip while you take the lasso leg off their arm and set it as a new hook behind their lead knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Russian Lasso to De La Riva Guard transition in BJJ. Co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Lasso to De La Riva",
-  "description": "Master the Russian Lasso to De La Riva Guard transition in BJJ. Complete guide to grip changes, leg repositioning, and timing for seamless guard switching.",
+  "description": "Russian Lasso to De La Riva keeps your collar grip while you take the lasso leg off their arm and set it as a new hook behind their lead knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Russian Lasso to De La Riva Guard transition in BJJ. Co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Russian Lasso to De La Riva", "item": "https://bjjgraph.org/Transitions/Russian-Lasso-to-De-La-Riva" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Russian Lasso to De La Riva Guard transition in BJJ. Co
   "@type": "DefinedTerm",
   "name": "Russian Lasso to De La Riva",
   "description": "Russian Lasso to De La Riva is a gi guard switch in which the bottom player extracts the lasso leg from the opponent's arm and reinserts it as a De La Riva hook behind their lead knee, chaining two open guards to stay ahead of the pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

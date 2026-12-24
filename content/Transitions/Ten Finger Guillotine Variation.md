@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine Variation | BJJ Technique | BJJ Graph"
-description: "Master the Ten Finger Guillotine Variation from top control in BJJ. Expert guide to interlaced grip mechanics, finishing sequences, and counter defense."
+description: "The Ten Finger Guillotine Variation swaps your grip for interlaced fingers around their neck, then arches and drives your hips forward to finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ten Finger Guillotine Variation from top control in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine Variation",
-  "description": "Master the Ten Finger Guillotine Variation from top control in BJJ. Expert guide to interlaced grip mechanics, finishing sequences, and counter defense.",
+  "description": "The Ten Finger Guillotine Variation swaps your grip for interlaced fingers around their neck, then arches and drives your hips forward to finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Ten Finger Guillotine Variation from top control in BJJ
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine Variation", "item": "https://bjjgraph.org/Transitions/Ten-Finger-Guillotine-Variation" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Ten Finger Guillotine Variation from top control in BJJ
   "@type": "DefinedTerm",
   "name": "Ten Finger Guillotine Variation",
   "description": "The Ten Finger Guillotine Variation is a front-headlock choke finish that locks both hands in a fully interlaced ten-finger grip around the opponent's neck, producing cage-like compression that resists hand-fighting defenses far better than standard palm-to-palm or gable grips.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

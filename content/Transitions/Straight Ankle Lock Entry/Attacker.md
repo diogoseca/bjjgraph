@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "For the Straight Ankle Lock Entry, your outside leg first crosses their hip line to block retreat. The inside leg then threads behind their far knee."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock Entry Attacker",
-  "description": "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "For the Straight Ankle Lock Entry, your outside leg first crosses their hip line to block retreat. The inside leg then threads behind their far knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Straight Ankle Lock Entry in BJJ. Attacking perspec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

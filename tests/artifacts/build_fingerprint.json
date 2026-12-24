@@ -3,24 +3,24 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "0ed8cbbae472452d82feb86dcee10d73a9cd1211",
+   "git_head": "9632a1c2bf79920465cf780869f3160aed7ebafe",
    "inputs": {
-    "tree": "4416ac8bff726ef39c74db1d84e3e687897556fa"
+    "tree": "2768a1384fce5ab7e588d97a837ceed97791c731"
    },
-   "package_version": "1.428.0",
+   "package_version": "1.425.4",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
-  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-sitewords-7de1b09ae/pr-sitewords-7de1b09ae",
+  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-texts-2563813b5/pr-texts-2563813b5",
   "content_provenance": {
-   "capture_git_head": "7de1b09ae8936be19bb4f5669a6c6d1209c2cc79",
-   "capture_id": "1cb243d66f974cd7bc5858138a027ada",
+   "capture_git_head": "2563813b519dac65508b1f2b130c01bea858397f",
+   "capture_id": "52b2c7706131485080f71bf42eec42ae",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6321,
    "content_md": 4539,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "01f2a7cad84d69f277b1e0b37dc8e7904853ae4c",
+   "content_tree": "4c121467268cdf326fa3c9af41bd23308e6472a3",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -44,12 +44,12 @@
     }
    },
    "output_identity": {
-    "files": 16344,
-    "sha256": "d51abce1d40097fe1c1c4c19f932cc8e933ea9cb4c0088f5cea201e091dd7e78"
+    "files": 16345,
+    "sha256": "e71f6339c659a1be0e9eaabd04f349d897f55ebf0cb725965fd20b83ce76b1a7"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-sitewords/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-sitewords-7de1b09ae/pr-sitewords-7de1b09ae"
+    "/home/user/bjj-orchestrator/qz/cap-texts/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-texts-2563813b5/pr-texts-2563813b5"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -61,8 +61,8 @@
   "count": 15,
   "files": {
    "static/neural/app/belt-art.js": {
-    "bytes": 6733,
-    "sha256": "a462304e601ce929cf6dc69f2c4fe812d522fdb4816d3569e0f16c8a502aa8bb"
+    "bytes": 8401,
+    "sha256": "2470c84f019297c36cb75a7a0ddc654fb58f015c60f1d0e5a9466f22fb47fcee"
    },
    "static/neural/app/choice-values.js": {
     "bytes": 18168,
@@ -70,42 +70,42 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "a7bfa486307458df1bc29c8447baee235fda0db352461ba6c98e6a8629be83c6"
+    "sha256": "1ea6c1909c5c88d4decc41cc1a581adfb0bb49d81ea2f3ade98d937bc92e9aa8"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78851,
-    "sha256": "12a19d666774910c6e035894383b4648006a76906ff71af7bdfcd5284f9416a6",
+    "sha256": "7ca1ae5bd984f7af924968861bcc65f8c3c0e297e995636f8e7064123f74c283",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "5bae71efe135fb9cd0271882386b812e29606d2ba09d5cb56a395c11770a1dfd",
+    "sha256": "3b5b39fa008f5797af50d73f2717342af0296b0cb74de585d8101cc815075714",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 27361,
-    "sha256": "eb4a24db65f0a9f9dfd14e5afcbd9a006eea148964c5ed79422c4f27dc187b18",
+    "sha256": "298e372464c09e18b0ea817af8a6727857597b6a6f4208bc16c501acfa513d0f",
     "version_token": "normalised"
    },
-   "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
-    "bytes": 72202,
-    "sha256": "8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75"
+   "static/neural/app/game-worker-core-fa661ec35444bd4255ef2cd861b7d617a6bca256f9ef7701e30d870ac7341b4e.js": {
+    "bytes": 72245,
+    "sha256": "fa661ec35444bd4255ef2cd861b7d617a6bca256f9ef7701e30d870ac7341b4e"
    },
    "static/neural/app/gameplan.js": {
-    "bytes": 80141,
-    "sha256": "bf2fc2a03b55a7a85bcd566d44064c44863a3586722968365b18a781c0a96da1"
+    "bytes": 80134,
+    "sha256": "cfbb5dedd6ec6e133ac009654220e3a6488b516d8c31c05415495fc9a3a4e38b"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
     "sha256": "ec8f567a6f736239dab612a393d9026a4a3770821fb42b572bf9523cadb58951"
    },
    "static/neural/app/neural.css": {
-    "bytes": 69430,
-    "sha256": "0f422db90cb364541dc1a0f8a583d540718f9726ab22f5a86472fb37449a4d7a"
+    "bytes": 69521,
+    "sha256": "05b1a047d3861e3a67507cdb2ef09ab9c88b69d8f03365432b238d9a874f3c67"
    },
    "static/neural/app/neural.js": {
-    "bytes": 829054,
-    "sha256": "a61ccc5a76dd4ca449ca3f894b2b88c40196a0892c1911328762f84dcd987876",
+    "bytes": 833841,
+    "sha256": "655f515d0f3a6cc6b4c70b02085940d8002dce84ceb8ee5f678288f8e750f916",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
@@ -143,12 +143,12 @@
    "version_token": "normalised"
   },
   "prescript.js": {
-   "bytes": 2765,
-   "sha256": "ad1e3d5f0063cb29c7aea0a2fd3b7dc4833a5d6a1c181241d7cfefe132c30d84"
+   "bytes": 3047,
+   "sha256": "b32f73a24e1580f185cc8616432ceb231bb929c79e12b0d79cf067cd2ab42f92"
   }
  },
  "by_class": {
-  "binary": 17,
+  "binary": 18,
   "css": 5,
   "gzip": 1,
   "html": 6121,
@@ -169,19 +169,19 @@
   "Systems": 84,
   "Transitions": 4045,
   "markdown": 4537,
-  "static": 5089,
+  "static": 5090,
   "tags": 73
  },
  "census": {
-  "article_headings": 89822,
-  "article_links": 198970,
-  "files": 15779,
+  "article_headings": 89823,
+  "article_links": 198973,
+  "files": 15780,
   "gzip_files": 1,
   "head_links": 73524,
   "html_pages": 6121,
   "jsonld_blocks": 31046,
   "meta_tags": 128442,
-  "outside_links": 150783,
+  "outside_links": 150784,
   "pages_with_article": 6120,
   "pages_with_canonical": 6121,
   "pages_with_description": 6120,
@@ -191,10 +191,10 @@
   "semantic_json": 5,
   "semantic_text": 7,
   "semantic_xml": 13,
-  "static_files": 5089
+  "static_files": 5090
  },
  "distinct_values": {
-  "name=description": 4476,
+  "name=description": 4509,
   "property=og:title": 4621
  },
  "jsonld_types": {

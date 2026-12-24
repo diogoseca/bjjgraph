@@ -67,7 +67,7 @@ description: "Defend against the inside heel hook from ushiro ashi-garami. Recog
       "name": "When should you tap to the inside heel hook from ushiro ashi-garami?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel rotational pressure on your knee that your defensive techniques cannot stop. Unlike arm locks where there is a gradual pain curve, heel hooks damage knee ligaments rapidly once the breaking threshold is reached. Tap before feeling significant pain—if you wait for pain, structural damage has likely already begun. Use verbal tap, hand tap, or foot tap. Any delay in tapping can result in 6-12 months of rehabilitation from ACL surgery."
+        "text": "Tap immediately when you feel any rotational pressure on your knee. Heel hooks damage knee ligaments rapidly once the breaking threshold is reached. Tap before feeling significant pain—if you wait for pain, structural damage has likely already begun. Use verbal tap, hand tap, or foot tap. Any delay in tapping can result in 6-12 months of rehabilitation from ACL surgery."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend against the inside heel hook from ushiro ashi-garami. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Heel Hook from Ushiro Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Ushiro-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Ushiro-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Ushiro-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Ushiro-Ashi-Garami/Defender"
     }
   ]
 }
@@ -336,8 +336,8 @@ Maintain boot defense long enough to frustrate the attacker's finishing attempt,
 
 ### 5. Refusing to tap when rotational pressure is felt on the knee joint
 
-- **Consequence**: Heel hook damage occurs extremely fast once ligaments reach their limit and there is no gradual pain warning like with arm locks—by the time you feel significant pain, structural damage has already occurred
-- **Correction**: Tap immediately when you feel any rotational pressure on the knee that you cannot stop through defensive technique. There is no ego worth a torn ACL and 12 months of rehabilitation
+- **Consequence**: Heel hook damage occurs extremely fast once ligaments reach their limit and there is no pain warning—by the time you feel significant pain, structural damage has already occurred
+- **Correction**: Tap immediately when you feel any rotational pressure on the knee. There is no ego worth a torn ACL and 12 months of rehabilitation
 
 
 

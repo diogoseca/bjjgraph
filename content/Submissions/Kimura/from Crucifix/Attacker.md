@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Crucifix Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Kimura from Crucifix. Step-by-step finishing guide covering grip mechanics, rotation control, and submission chains from crucifix."
+description: "From the Crucifix, the Kimura meets little resistance. Your leg triangle keeps one arm while your hands take the other and turn it behind their back."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to attack with the Kimura from Crucifix. Step-by-step finish
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Crucifix Attacker",
-  "description": "Learn to attack with the Kimura from Crucifix. Step-by-step finishing guide covering grip mechanics, rotation control, and submission chains from crucifix.",
+  "description": "From the Crucifix, the Kimura meets little resistance. Your leg triangle keeps one arm while your hands take the other and turn it behind their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Kimura from Crucifix. Step-by-step finish
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Crucifix/Attacker"
     }
   ]
 }

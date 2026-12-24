@@ -1,7 +1,7 @@
 {
   "name": "Lockdown",
   "slug": "lockdown",
-  "description": "Master Lockdown position in BJJ. 10th Planet's revolutionary half guard control system with leg entanglement. Complete guide covering bottom sweeps and top defense strategies.",
+  "description": "Lockdown is a Half Guard where the bottom player triangles a leg around the trapped leg. It holds that leg still for sweeps, back takes and Electric Chair.",
   "variant_uniqueness": "Leg triangle trades mobility for sweeps",
   "summary": "Lockdown is 10th Planet's signature half guard variation where the bottom player triangles a leg around the opponent's trapped leg, immobilizing it to power sweeps, back takes, and the Electric Chair.",
   "overview": "Lockdown is 10th Planet's revolutionary half guard variation that transforms traditional half guard from a defensive holding position into an aggressive attacking platform. This position features a specialized leg entanglement where the bottom player creates a figure-four lock around the opponent's trapped leg, severely restricting their mobility while enabling powerful sweeps, back takes, and submissions. The lockdown mechanism works by using the bottom player's outside leg to hook under the opponent's shin while the inside leg wraps over the thigh, creating tremendous leverage to break posture, manipulate weight distribution, and create angles for offensive attacks. Within the 10th Planet system, Lockdown serves as the foundation for multiple attacking sequences including the Electric Chair, Old School sweep, and various paths to back control. The position is particularly effective in no-gi grappling where traditional gi grips are unavailable, and has become a cornerstone technique in modern BJJ competition. The lockdown's effectiveness lies in its ability to simultaneously neutralize passing attempts while creating offensive opportunities, making it equally important to understand from both bottom and top perspectives.",
@@ -50,7 +50,7 @@
   ],
   "top": {
     "name": "Lockdown Top",
-    "description": "Master Lockdown Top defense in BJJ. Strategic guide to countering 10th Planet's lockdown system. Learn leg extraction, posture maintenance, and passing strategies against lockdown.",
+    "description": "Lockdown Top is the job of pulling your leg out of a figure-four lock. Spread your free leg wide, flatten them with a crossface and deny the underhook.",
     "tags": [
       "bjj",
       "position",
@@ -518,7 +518,7 @@
   },
   "bottom": {
     "name": "Lockdown Bottom",
-    "description": "Master Lockdown Bottom in BJJ. 10th Planet's signature half guard with leg entanglement for powerful sweeps and submissions. 65% sweep success rate at advanced level.",
+    "description": "Lockdown Bottom triangles your legs around the trapped leg and stretches it. That breaks the base for the Whip-up Sweep and the electric chair.",
     "tags": [
       "bjj",
       "position",

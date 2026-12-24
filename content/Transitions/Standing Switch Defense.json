@@ -1,6 +1,6 @@
 {
   "name": "Standing Switch Defense",
-  "description": "Learn the Standing Switch Defense for BJJ rear clinch control. Counter switch escapes with hip pressure, base widening, and grip retention techniques.",
+  "description": "Standing Switch Defense stops them turning out of your rear clinch. You widen your stance, drive your hips into them and trap the reaching hand.",
   "summary": "Standing Switch Defense is the controlling player's counter to a switch escape from standing rear clinch, using forward hip pressure, a widened base, and grip retention to stop the opponent's 180-degree pivot and preserve back control.",
   "tags": [
     "bjj",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Standing Switch Defense Attacker",
-    "description": "Learn how to defend the standing switch as the controlling player in a BJJ rear clinch. Step-by-step execution covering hip pressure, base widening, grip retention, and transition options after neutralizing the switch.",
+    "description": "With Standing Switch Defense you feel their hips drop, widen your feet, drive your hips into their back, trap the reaching hand and follow any turn.",
     "overview": "As the attacker executing the Standing Switch Defense, you are the controlling player in a standing rear clinch who must recognize and neutralize your opponent's switch escape attempt. Your primary objective is preventing the opponent from completing their 180-degree hip pivot by applying forward hip pressure, tightening your grip configuration, and widening your base to create a structural barrier against the rotation. The defense operates best when recognized early during the opponent's initial hip drop, allowing you to kill the switch before momentum builds. Late recognition demands more dynamic responses including following the rotation and re-establishing control from a new angle. Success in this defense preserves your positional advantage and opens immediate offensive opportunities against an off-balance opponent.",
     "key_principles": [
       "Recognize the switch initiation through tactile cues including hip drop and arm reaching back before the rotation generates momentum",

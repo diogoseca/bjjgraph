@@ -1,4 +1,4 @@
-// THREE MOTIONS OF A ROLL (v1.426.0): the needle is thrown and settles, a landing's ways out light up as one, the opponent's turn is
+// THREE MOTIONS OF A ROLL (v1.427.0): the needle is thrown and settles, a landing's ways out light up as one, the opponent's turn is
 // drawn in the order it happens. The real wire, the real `draw()`, `tensionSweep`, `startLandRipple` and `_drawChain`, on a recording
 // context: what is asserted is what a frame drew. The clocks and the dice are the app's own and are asserted unmoved.
 // What a player sees and may press meanwhile is e2e/journeys/roll-motions.spec.ts.

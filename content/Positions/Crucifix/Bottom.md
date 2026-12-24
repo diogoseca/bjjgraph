@@ -4,7 +4,7 @@
 
 ---
 title: "Crucifix Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive strategies from Crucifix Bottom in BJJ. Complete escape guide covering survival tactics, arm extraction, and position recovery from one of grappling's most dangerous pins."
+description: "Crucifix Bottom leaves you with both arms tied up. Spot the entry early, protect your neck with chin and shoulder, and free the trapped arm with your hips."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master defensive strategies from Crucifix Bottom in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crucifix Bottom",
-  "description": "Master defensive strategies from Crucifix Bottom in BJJ. Complete escape guide covering survival tactics, arm extraction, and position recovery from one of grappling's most dangerous pins.",
+  "description": "Crucifix Bottom leaves you with both arms tied up. Spot the entry early, protect your neck with chin and shoulder, and free the trapped arm with your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master defensive strategies from Crucifix Bottom in BJJ. Complete 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crucifix Bottom",
-      "item": "https://bjjgraph.org/Positions/Crucifix-Bottom"
+      "item": "https://bjjgraph.org/Positions/Crucifix/Bottom"
     }
   ]
 }
@@ -187,7 +187,7 @@ Crucifix Bottom Position represents one of the most disadvantaged and vulnerable
 
 From a positional hierarchy standpoint, Crucifix Bottom sits near the absolute bottom of defensive positions, comparable only to fully mounted back control with both hooks. The fundamental challenge lies in the complete elimination of frames and the inability to create defensive barriers with the arms. Unlike standard back control where both arms remain somewhat mobile, the crucifix's defining characteristic is the systematic removal of arm functionality, creating what can be described as a structural collapse of defensive architecture.
 
-Survival from this position requires immediate recognition, calm systematic defense, and precise technical execution under extreme pressure. The window for escape narrows rapidly as the top player consolidates control and advances toward submissions. Understanding the hierarchy of threats, maintaining defensive posture of the neck and remaining free arm, and executing precise escape sequences represent the core competencies required for position recovery. Competition statistics show that practitioners who recognize crucifix entry early and act decisively have significantly higher escape rates than those who allow full consolidation of the position.
+Survival from this position requires immediate recognition, calm systematic defense, and precise technical execution under extreme pressure. The window for escape narrows rapidly as the top player consolidates control and advances toward submissions. Understanding the hierarchy of threats, maintaining defensive posture of the neck and remaining free arm, and executing precise escape sequences represent the core competencies required for position recovery. Practitioners who recognize crucifix entry early and act decisively escape more often than those who allow full consolidation of the position.
 
 **Other side**: [[Positions/Crucifix/Top|Crucifix from the top]] · **Both sides**: [[Positions/Crucifix|Crucifix]]
 

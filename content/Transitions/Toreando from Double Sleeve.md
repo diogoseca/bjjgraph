@@ -4,7 +4,7 @@
 
 ---
 title: "Toreando from Double Sleeve | BJJ Technique | BJJ Graph"
-description: "Master the Toreando pass from Double Sleeve Guard. Step-by-step guide covering grip transitions, lateral passing mechanics, and side control finishing."
+description: "The Toreando from Double Sleeve breaks their grips on your sleeves and takes hold of the pants. Swing both legs aside and circle round to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Toreando pass from Double Sleeve Guard. Step-by-step gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toreando from Double Sleeve",
-  "description": "Master the Toreando pass from Double Sleeve Guard. Step-by-step guide covering grip transitions, lateral passing mechanics, and side control finishing.",
+  "description": "The Toreando from Double Sleeve breaks their grips on your sleeves and takes hold of the pants. Swing both legs aside and circle round to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Toreando pass from Double Sleeve Guard. Step-by-step gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toreando from Double Sleeve", "item": "https://bjjgraph.org/Transitions/Toreando-from-Double-Sleeve" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Toreando pass from Double Sleeve Guard. Step-by-step gu
   "@type": "DefinedTerm",
   "name": "Toreando from Double Sleeve",
   "description": "The Toreando from Double Sleeve is a gi guard pass where the top player breaks bilateral sleeve grips, seizes both pant legs, and swings the opponent's legs aside to circle into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

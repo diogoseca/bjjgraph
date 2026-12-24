@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Guard to Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Z-Guard to Half Guard transition in BJJ. Step-by-step guide to withdrawing your knee shield and establishing dominant underhook half guard."
+description: "Z-Guard to Half Guard secures an underhook, hip escapes and pulls the knee shield down, closing distance for old school sweeps and back attacks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Z-Guard to Half Guard transition in BJJ. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Guard to Half Guard",
-  "description": "Master the Z-Guard to Half Guard transition in BJJ. Step-by-step guide to withdrawing your knee shield and establishing dominant underhook half guard.",
+  "description": "Z-Guard to Half Guard secures an underhook, hip escapes and pulls the knee shield down, closing distance for old school sweeps and back attacks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Z-Guard to Half Guard transition in BJJ. Step-by-step g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Z-Guard to Half Guard", "item": "https://bjjgraph.org/Transitions/Z-Guard-to-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Z-Guard to Half Guard transition in BJJ. Step-by-step g
   "@type": "DefinedTerm",
   "name": "Z-Guard to Half Guard",
   "description": "Z-Guard to Half Guard is a bottom-player transition that withdraws the elevated knee shield and re-establishes an underhook-based half guard, trading defensive distance for the close-range offense of old school sweeps, back takes, and deep half entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

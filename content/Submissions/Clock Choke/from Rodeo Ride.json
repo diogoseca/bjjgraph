@@ -1,6 +1,6 @@
 {
   "name": "Clock Choke from Rodeo Ride",
-  "description": "Master the Clock Choke from Rodeo Ride in BJJ. Learn gi-based blood choke mechanics using dynamic turtle control and circular walking pressure to finish.",
+  "description": "From Rodeo Ride, the Clock Choke hides its collar feed behind a back take threat. Walk your hips in an arc around their head and sprawl your weight down.",
   "tags": [
     "bjj",
     "submission",
@@ -127,7 +127,7 @@
   ],
   "attacker": {
     "name": "Clock Choke from Rodeo Ride Attacker",
-    "description": "Learn to attack with the Clock Choke from Rodeo Ride. Step-by-step lapel feed, walking arc mechanics, and finishing pressure from dynamic turtle control.",
+    "description": "The Clock Choke from Rodeo Ride works in stages: a back take threat, the deep collar, a second grip, then a walk past the head with hips pressing down.",
     "overview": "Attacking with the Clock Choke from Rodeo Ride requires integrating the dynamic pressure management of the ride with precise gi grip work. The key advantage over a standard turtle-top Clock Choke is that Rodeo Ride's established hip loading and near-arm control create a two-stage entry: first you threaten back attacks to occupy the opponent's defensive attention, then exploit the opening to feed the cross-collar grip. Your perpendicular angle means the walking arc to finish the choke is shorter, and your hip pressure prevents the sit-back escape that defeats most Clock Choke attempts from conventional turtle top. The technique rewards practitioners who can maintain ride pressure while executing fine motor grip work under resistance.",
     "key_principles": [
       "Disguise the lapel feed within your normal Rodeo Ride attack cycling—never telegraph the choke entry",
@@ -552,8 +552,8 @@
         "answer_line": "Both sides pressing, no escape",
         "distractors": {
           "plausible": [
-            "When only one side clamps",
-            "The moment the collar sinks in"
+            "When your vision starts to dim",
+            "After one more escape attempt"
           ],
           "trap": [
             "Tough it out and defend the grip"

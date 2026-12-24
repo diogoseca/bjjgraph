@@ -1,6 +1,6 @@
 {
   "name": "Step Over from X-Guard",
-  "description": "Master the Step Over pass from X-Guard in BJJ. Complete technical guide covering execution mechanics, timing windows, and defensive counters to side control.",
+  "description": "The Step Over from X-Guard breaks their grip on your ankle, drives that knee down and swings your free leg over them in one arc to Side Control.",
   "tags": [
     "bjj",
     "transition",
@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Step Over from X-Guard Attacker",
-    "description": "Master the Step Over pass from X-Guard as the attacker. Detailed execution guide covering grip breaks, weight transfer, timing, and side control consolidation.",
+    "description": "For the Step Over from X-Guard, hold their far hip and load your weight on the trapped leg. Commit to the step with the free one, then land with a crossface.",
     "overview": "As the attacker executing the Step Over from X-Guard, your objective is to clear the bottom player's leg configuration by stepping your free leg over their body and landing directly in side control. This pass requires a combination of grip control, balance management, and decisive commitment that distinguishes it from more methodical X-Guard passing approaches. The key insight is that the step over is not a stand-alone technique but rather a finishing move that capitalizes on structural weaknesses created by prior passing pressure. Your ability to recognize the precise moment when the bottom player's hooks are compromised enough to allow the step over separates successful execution from a failed pass that exposes you to sweeps.",
     "key_principles": [
       "Break or neutralize the bottom player's grip on your trapped ankle before initiating the step over to prevent re-engagement during the pass",

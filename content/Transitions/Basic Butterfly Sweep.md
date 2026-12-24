@@ -4,7 +4,7 @@
 
 ---
 title: "Basic Butterfly Sweep | BJJ Technique | BJJ Graph"
-description: "Learn the Basic Butterfly Sweep in BJJ. Step-by-step execution from Butterfly Guard to Mount with defense strategies, counters, and variations."
+description: "The Basic Butterfly Sweep uses one butterfly hook under their free thigh, with an underhook and grips, to roll them from Half Butterfly and end in Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Basic Butterfly Sweep in BJJ. Step-by-step execution fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Basic Butterfly Sweep",
-  "description": "Learn the Basic Butterfly Sweep in BJJ. Step-by-step execution from Butterfly Guard to Mount with defense strategies, counters, and variations.",
+  "description": "The Basic Butterfly Sweep uses one butterfly hook under their free thigh, with an underhook and grips, to roll them from Half Butterfly and end in Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Basic Butterfly Sweep in BJJ. Step-by-step execution fro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Basic Butterfly Sweep", "item": "https://bjjgraph.org/Transitions/Basic-Butterfly-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn the Basic Butterfly Sweep in BJJ. Step-by-step execution fro
   "@type": "DefinedTerm",
   "name": "Basic Butterfly Sweep",
   "description": "The Basic Butterfly Sweep is a foundational half-butterfly reversal using the single butterfly hook under the opponent's free-side thigh, plus an underhook and grip control, to off-balance and roll a forward-pressuring opponent into a dominant top position such as mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

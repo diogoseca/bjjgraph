@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Ushiro Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar from Ushiro in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Caught by the Kneebar from Ushiro, bend your leg as their hips pivot. Fight the ankle grip, turn toward them, then pull free or roll through to the top."
 ---
 
 
@@ -91,7 +91,7 @@ description: "How to defend against Kneebar from Ushiro in BJJ. Recognition cues
       "name": "When should you consider tapping rather than continuing to defend the kneebar from ushiro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap when the attacker has achieved full perpendicular alignment with knees pinched and is bridging with your ankle locked tight against their chest, especially if your knee is pointing toward the ceiling and you cannot rotate it inward. Also tap immediately if you feel any sharp pain, popping sensation, or significant pressure on the knee joint. Kneebars can cause serious ligament damage and the risk of injury is never worth prolonged resistance against a fully established position."
+        "text": "If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift, and do not wait for pain or a pop. The sign comes earlier: they are square to your leg with knees pinched, your ankle is locked tight against their chest, and your knee points toward the ceiling and will not turn inward. Kneebars can cause serious ligament damage and the risk of injury is never worth prolonged resistance against a fully established position."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "How to defend against Kneebar from Ushiro in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Ushiro Defender",
-  "description": "How to defend against Kneebar from Ushiro in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Caught by the Kneebar from Ushiro, bend your leg as their hips pivot. Fight the ankle grip, turn toward them, then pull free or roll through to the top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Kneebar from Ushiro in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

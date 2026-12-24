@@ -4,7 +4,7 @@
 
 ---
 title: "Truck to Twister Side Control | BJJ Technique | BJJ Graph"
-description: "Master the Truck to Twister Side Control transition in BJJ. Step-by-step guide covering leg repositioning, shoulder pressure, and lateral control mechanics."
+description: "Truck to Twister Side Control keeps your leg hook while you walk your upper body in small steps around their head and drive your shoulder down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Truck to Twister Side Control transition in BJJ. Step-b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck to Twister Side Control",
-  "description": "Master the Truck to Twister Side Control transition in BJJ. Step-by-step guide covering leg repositioning, shoulder pressure, and lateral control mechanics.",
+  "description": "Truck to Twister Side Control keeps your leg hook while you walk your upper body in small steps around their head and drive your shoulder down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Truck to Twister Side Control transition in BJJ. Step-b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Truck to Twister Side Control", "item": "https://bjjgraph.org/Transitions/Truck-to-Twister-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Truck to Twister Side Control transition in BJJ. Step-b
   "@type": "DefinedTerm",
   "name": "Truck to Twister Side Control",
   "description": "Truck to Twister Side Control is a 10th Planet positional advance where the top player rotates to the opponent's side while preserving the leg entanglement, converting truck control into a lateral pin that opens twister and choke finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

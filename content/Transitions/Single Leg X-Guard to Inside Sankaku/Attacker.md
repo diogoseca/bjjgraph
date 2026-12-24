@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X-Guard to Inside Sankaku Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to enter Inside Sankaku from Single Leg X-Guard in BJJ. Attacking perspective with elevation, the spin-under, the leg fold, and finishing the figure-four entanglement."
+description: "Single Leg X-Guard to Inside Sankaku asks you to lift them off their base, spin underneath, swing the outside leg over the thigh and lock a figure-four."
 ---
 
 
@@ -116,7 +116,7 @@ description: "How to enter Inside Sankaku from Single Leg X-Guard in BJJ. Attack
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X-Guard to Inside Sankaku Attacker",
-  "description": "How to enter Inside Sankaku from Single Leg X-Guard in BJJ. Attacking perspective with elevation, the spin-under, the leg fold, and finishing the figure-four entanglement.",
+  "description": "Single Leg X-Guard to Inside Sankaku asks you to lift them off their base, spin underneath, swing the outside leg over the thigh and lock a figure-four.",
   "alternateName": ["SLX to Honey Hole", "Single Leg X to 411"],
   "isPartOf": {
     "@type": "WebSite",
@@ -142,7 +142,7 @@ description: "How to enter Inside Sankaku from Single Leg X-Guard in BJJ. Attack
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

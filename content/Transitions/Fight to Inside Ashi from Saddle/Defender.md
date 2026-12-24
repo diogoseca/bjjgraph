@@ -121,7 +121,7 @@ description: "Guide to defending against Inside Ashi degradation from Saddle top
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

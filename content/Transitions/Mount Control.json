@@ -1,7 +1,7 @@
 {
   "name": "Mount Control",
   "summary": "Mount Control is the continuous top-mount retention battle in which the top player reads and shuts down every bridge, hip escape, and frame with real-time base adjustments and gravity-driven pressure, keeping the mount inescapable while draining the bottom player's energy.",
-  "description": "Master mount control in BJJ. Maintain dominant position against escapes using base adjustments, pressure distribution, and frame elimination techniques.",
+  "description": "Mount Control is the work of holding Mount as they try to escape. Post a hand against bridges, block shrimps with your knee, swim past frames and recenter.",
   "tags": [
     "bjj",
     "transition",
@@ -84,7 +84,7 @@
   ],
   "attacker": {
     "name": "Mount Control Attacker",
-    "description": "How to execute Mount Control in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Mount Control keeps your weight low through their changes of direction. Widen against side escapes, narrow to press, and hook your feet inside their thighs.",
     "overview": "Mount Control represents the ongoing process of maintaining dominant position against an actively escaping opponent. Unlike initial consolidation which establishes the mount, Mount Control addresses the dynamic battle that continues throughout the position - reading escape attempts, adjusting base in real-time, and using pressure to drain defensive resources. The fundamental principle is that mount maintenance is not passive holding but active control through constant micro-adjustments. Every time your opponent creates a frame, you eliminate it. Every bridge attempt requires base adjustment. Every hip escape must be blocked before it generates momentum. This constant responsiveness transforms mount from a position that can be escaped with patience into an inescapable cage that progressively worsens for the defender. The strategic goal of Mount Control extends beyond simply staying on top - it involves systematically degrading your opponent's defensive capacity through sustained pressure while preserving your energy and creating submission opportunities. Skilled practitioners use Mount Control to create dilemmas: the opponent's attempts to escape actually open them to attacks, while staying still allows you to advance position. This creates a lose-lose scenario for the defender where their best option becomes surrendering to a submission rather than continuing to fight the mount.",
     "key_principles": [
       "Maintain heavy hips as the foundation of all control, driving weight through your pelvis into your opponent's centerline",
@@ -375,7 +375,7 @@
   },
   "defender": {
     "name": "Mount Control Defender",
-    "description": "How to defend against Mount Control in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Escaping Mount Control takes small gains chained together. Guard neck and arms, shrimp to a knee shield, trap an arm and bridge, or frame on their hips.",
     "overview": "Defending against Mount Control requires understanding that the top player's primary weapon is sustained pressure combined with constant micro-adjustments that deny you the space needed to escape. Unlike defending a single submission attempt where timing one explosive movement can save you, Mount Control demands a systematic, patient defensive approach that chains incremental gains into a complete escape. Your opponent is actively reading and countering every movement you make, so random explosive efforts waste energy and often expose you to submissions. The defender must first establish protective frames using skeletal alignment rather than muscular effort, then execute precise hip escapes timed to exploit the brief windows that appear when the top player adjusts position. The critical defensive insight is that you are not trying to throw the top player off - you are creating just enough space to insert a knee and recover guard. Every centimeter of space you create must be preserved through frame adjustment before attempting the next increment of movement. Successful defense against active Mount Control requires composure under extreme pressure, systematic escape methodology, and the discipline to chain small movements rather than gambling on explosive attempts that leave you worse off when they fail.",
     "key_principles": [
       "Protect your neck and arms first - tuck elbows tight and keep hands in a defensive position near your collar to deny submission grips before attempting any escape",

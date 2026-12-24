@@ -129,7 +129,7 @@ description: "Overcome Old School Sweep defense in BJJ half guard. Bottom player
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,19 +155,19 @@ description: "Step-by-step guide to executing the calf slicer from twister side 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Twister Side Control",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Twister-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Twister-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Twister-Side-Control/Attacker"
     }
   ]
 }

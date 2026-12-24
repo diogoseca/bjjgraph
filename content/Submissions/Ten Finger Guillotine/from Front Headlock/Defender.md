@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and escape the Ten Finger Guillotine from Front Headlock. Recognition cues, escape timing, and survival techniques for this high-percentage choke."
+description: "Defending the Ten Finger Guillotine from Front Headlock is easiest before their fingers lace. Put both hands on their free one, raise your head and posture up."
 ---
 
 
@@ -38,8 +38,8 @@ description: "How to defend and escape the Ten Finger Guillotine from Front Head
     },
     {
       "@type": "HowToStep",
-      "name": "Tap immediately if the choke locks in and you feel blood flow restriction",
-      "text": "When the ten finger grip is locked, squeeze is engaged, and you feel lightheadedness or tunnel vision beginning If successful: You avoid injury and unconsciousness",
+      "name": "Tap immediately if the choke locks in and you cannot loosen it",
+      "text": "When the ten finger grip is locked and the squeeze is engaged; do not wait for lightheadedness or tunnel vision If successful: You avoid injury and unconsciousness",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "How to defend and escape the Ten Finger Guillotine from Front Head
       "name": "Ten Finger Guillotine: what is the safest way to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately using the clearest available signal—verbal tap (saying 'tap'), physical hand tap on the attacker's body or the mat, or foot tap on the mat. Use multiple signals simultaneously for clarity. Do not wait to see if you can escape once you feel blood flow restriction or lightheadedness beginning. The ten finger grip tightens rapidly and consciousness can be lost within 4-6 seconds of full carotid compression. Tap early in training—there is no benefit to risking unconsciousness."
+        "text": "Tap immediately using the clearest available signal—verbal tap (saying 'tap'), physical hand tap on the attacker's body or the mat, or foot tap on the mat. Use multiple signals simultaneously for clarity. Do not wait to see if you can escape once the squeeze is engaged, and do not wait for lightheadedness. The ten finger grip tightens rapidly and consciousness can be lost within 4-6 seconds of full carotid compression. Tap early in training—there is no benefit to risking unconsciousness."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "How to defend and escape the Ten Finger Guillotine from Front Head
       "name": "What defensive options are available once the ten finger grip has already locked in?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once locked, options are limited but include: turning your chin toward the choking arm to reduce direct throat exposure, swimming your near-side arm inside the grip to create a frame, driving forward to pass guard and change the choke angle, and circle-walking toward the choking arm side while posturing. If none of these work within 5-8 seconds and you feel the squeeze engaging, tap immediately rather than risking unconsciousness."
+        "text": "Once locked, options are limited but include: turning your chin toward the choking arm to reduce direct throat exposure, swimming your near-side arm inside the grip to create a frame, driving forward to pass guard and change the choke angle, and circle-walking toward the choking arm side while posturing. If you feel the squeeze engaging and none of these relieves it at once, tap immediately rather than risking unconsciousness."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend and escape the Ten Finger Guillotine from Front Head
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine from Front Headlock Defender",
-  "description": "How to defend and escape the Ten Finger Guillotine from Front Headlock. Recognition cues, escape timing, and survival techniques for this high-percentage choke.",
+  "description": "Defending the Ten Finger Guillotine from Front Headlock is easiest before their fingers lace. Put both hands on their free one, raise your head and posture up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend and escape the Ten Finger Guillotine from Front Head
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ten Finger Guillotine from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine-from-Front-Headlock/Defender"
+      "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine/from-Front-Headlock/Defender"
     }
   ]
 }
@@ -266,9 +266,9 @@ Defending the Ten Finger Guillotine from Front Headlock requires intervention at
 - **If successful**: Your chin and arm create enough space to relieve carotid compression and you can begin working head extraction
 - **Risk**: Arm inside the guillotine can become trapped, but the arm-in position is generally less dangerous than clean no-arm guillotine
 
-### 4. Tap immediately if the choke locks in and you feel blood flow restriction
+### 4. Tap immediately if the choke locks in and you cannot loosen it
 
-- **When to use**: When the ten finger grip is locked, squeeze is engaged, and you feel lightheadedness or tunnel vision beginning
+- **When to use**: When the ten finger grip is locked and the squeeze is engaged; do not wait for lightheadedness or tunnel vision
 - **Targets**: [[Positions/Front Headlock]]
 - **If successful**: You avoid injury and unconsciousness
 - **Risk**: No risk—this is the correct and safe response when the choke is fully locked

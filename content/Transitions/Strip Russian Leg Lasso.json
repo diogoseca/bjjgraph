@@ -1,6 +1,6 @@
 {
   "name": "Strip Russian Leg Lasso",
-  "description": "Master Strip Russian Leg Lasso in BJJ. Complete step-by-step guide to dismantling this advanced guard and restoring your open guard passing position.",
+  "description": "Strip Russian Leg Lasso breaks their collar and sleeve grips first. Then you step your hips back, rotate the trapped arm out and take control of their legs.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Strip Russian Leg Lasso Attacker",
-    "description": "Master the attacker perspective for Strip Russian Leg Lasso. Complete guide to systematic grip breaking, lasso extraction, and transitioning to open guard passing.",
+    "description": "Strip Russian Leg Lasso is patient work from the top: secure your base, read their grips and remove the helping ones before you attack the lasso itself.",
     "overview": "As the attacker executing Strip Russian Leg Lasso, your objective is to systematically dismantle the opponent's Russian Leg Lasso guard configuration through a precise sequence of grip breaks, positional adjustments, and arm extraction. The technique demands patience and methodical execution rather than explosive force, as the integrated nature of the Russian Leg Lasso means that each control point reinforces the others. Success requires understanding the biomechanical dependencies between the lasso leg, sleeve grip, and collar grip, then attacking these connections in the correct order to create a cascading failure of the entire guard structure. The process typically begins with neutralizing the reinforcing grips before addressing the lasso itself, converting a complex multi-layered problem into manageable individual challenges.",
     "key_principles": [
       "Address reinforcing grips before the lasso itself - the sleeve and collar grips amplify lasso effectiveness and must be broken first",
@@ -380,7 +380,7 @@
   },
   "defender": {
     "name": "Strip Russian Leg Lasso Defender",
-    "description": "Master defending against Strip Russian Leg Lasso in BJJ. Learn to maintain your Russian Leg Lasso guard, counter strip attempts, and capitalize on openings.",
+    "description": "Keeping your lasso against Strip Russian Leg Lasso means catching each grip again, driving your foot past their shoulder or sweeping as they break a grip.",
     "overview": "As the defender against Strip Russian Leg Lasso, your objective is to maintain your Russian Leg Lasso guard configuration despite the opponent's systematic dismantling attempts. Defense operates on two levels: preventing the strip from succeeding through active grip maintenance, re-gripping, and positional adjustments, and capitalizing on the openings created during the strip attempt to execute sweeps or transitions to alternative attacking positions. The most effective defenders recognize that the strip sequence creates predictable windows of vulnerability for the top player, particularly during grip transitions when their base is compromised and their attention is divided between multiple tasks. Understanding the attacker's stripping sequence allows you to anticipate each step and prepare counters before they commit.",
     "key_principles": [
       "Maintain grip tension actively throughout - a passive grip is easily broken while an engaged grip with constant micro-adjustments resists strip attempts",

@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of the Anaconda to Side Control gator roll. Step-by-step execution, grip maintenance during rotation, and side control consolidation techniques."
+description: "The Anaconda to Side Control keeps your elbows tight through the turn. Break their base first, roll fully, then block the far hip and settle the pin."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacking mechanics of the Anaconda to Side Control gat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda to Side Control Attacker",
-  "description": "Master the attacking mechanics of the Anaconda to Side Control gator roll. Step-by-step execution, grip maintenance during rotation, and side control consolidation techniques.",
+  "description": "The Anaconda to Side Control keeps your elbows tight through the turn. Break their base first, roll fully, then block the far hip and settle the pin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacking mechanics of the Anaconda to Side Control gat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

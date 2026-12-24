@@ -1,7 +1,7 @@
 {
   "name": "Technical Stand Up from Open Guard",
-  "summary": "The Technical Stand Up from Open Guard is a defensive reset in which the bottom player posts a hand and same-side foot into a tripod base, then rises to their feet behind leg frames that block the opponent from re-engaging.",
-  "description": "Master the Technical Stand Up from Open Guard in BJJ. Complete guide covering proper base mechanics, timing, and defensive frames for safely returning to standing.",
+  "summary": "The Technical Stand Up from Open Guard is a defensive reset in which the bottom player posts a hand and the opposite foot into a tripod base, then rises to their feet behind leg frames that block the opponent from re-engaging.",
+  "description": "The Technical Stand Up from Open Guard frames with your feet on their hips or knees, then posts a hand behind you, lifts your hips and swings a leg back under.",
   "tags": [
     "bjj",
     "transition",
@@ -53,7 +53,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "Wrestling-Style Technical Stand Up",
-      "description": "Posts the hand and foot on the same side simultaneously, using a tripod base with the opposite foot forward as a kickstand. Emphasizes explosive hip drive and rapid weight transfer to the feet. More explosive than the standard version but requires greater athleticism.",
+      "description": "Posts one hand and the opposite foot at the same time as a tripod base, with the other leg forward as a shield. Emphasizes explosive hip drive and rapid weight transfer to the feet. More explosive than the standard version but requires greater athleticism.",
       "when_to_use": "When you need to stand quickly and explosively, particularly against opponents who react slowly to your initial movement or when you have created significant distance with your frames"
     },
     {
@@ -112,10 +112,10 @@
   ],
   "attacker": {
     "name": "Technical Stand Up from Open Guard Attacker",
-    "description": "Master the attacker perspective for Technical Stand Up from Open Guard. Step-by-step execution covering posting mechanics, hip elevation, defensive frames, and timing for safely returning to standing from bottom position.",
+    "description": "The Technical Stand Up from Open Guard lifts you on a posted hand and foot. Keep them off with your legs, sweep the other leg back under you and stand up.",
     "overview": "As the attacker executing the Technical Stand Up from Open Guard, your objective is to safely transition from your seated or supine open guard position to a fully standing position while maintaining defensive integrity throughout the movement. This requires coordinating your posting hand, base foot, and defensive frames in a specific sequence that prevents your opponent from capitalizing on the transitional vulnerability inherent in any standing motion. The key challenge is managing the moment of commitment where you shift from a guard-based defensive structure to a standing posture, as this transition point creates a brief window where you are neither fully in guard nor fully standing. Mastery of this technique transforms your open guard game by adding a credible standing threat that forces your opponent to maintain engagement, opening up sweep and submission opportunities from guard.",
     "key_principles": [
-      "Post the hand behind your hip on the same side as your base foot, creating a strong tripod structure before any upward movement begins",
+      "Post the hand behind your hip on the side opposite your base foot, creating a strong tripod structure before any upward movement begins",
       "Maintain at least one defensive frame controlling your opponent's distance throughout the entire standing sequence, using foot on hip or stiff-arm",
       "Drive your hips up and forward explosively once committed, minimizing time spent in the vulnerable transitional phase between guard and standing",
       "Keep your eyes on your opponent throughout the movement to read their reactions and adjust your speed and defensive positioning accordingly",
@@ -143,7 +143,7 @@
       {
         "step_number": 3,
         "action": "Set Base Foot",
-        "description": "Bring your same-side foot matching the posting hand flat to the mat with your knee bent at approximately ninety degrees, positioned close to your hip. This foot and your posting hand now form two points of your tripod base. The foot should be flat with full sole contact for maximum stability and pushing power."
+        "description": "Bring the foot opposite your posting hand flat to the mat with your knee bent at approximately ninety degrees, positioned close to your hip. This foot and your posting hand now form two points of your tripod base. The foot should be flat with full sole contact for maximum stability and pushing power."
       },
       {
         "step_number": 4,
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Technical Stand Up from Open Guard Defender",
-    "description": "Learn to defend against the Technical Stand Up from Open Guard in BJJ. Recognition cues, pressure timing, and counter-strategies to prevent the bottom player from reaching standing position.",
+    "description": "Stopping the Technical Stand Up from Open Guard means closing in at once. Grab the ankle of their base foot or drive them flat before the hips lift.",
     "overview": "As the defender against the Technical Stand Up from Open Guard, you are the top player whose objective is to prevent the bottom player from successfully returning to their feet. Your primary tools are pressure, distance closing, and grip control. The moment you recognize the stand-up attempt, you must make a critical decision: close distance immediately to smother the movement, or time a takedown entry to capitalize on their transitional vulnerability. Understanding the mechanics of the technical stand up allows you to identify the precise moments of weakness in the sequence and exploit them before the bottom player completes their transition to standing. Effective defense requires reading the initial posting and framing movements that telegraph the stand-up attempt and responding before the bottom player gains upward momentum.",
     "key_principles": [
       "Recognize the stand-up attempt early by reading the posting hand, hip angle shift, and foot placement changes that precede the movement",

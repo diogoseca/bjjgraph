@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine Variation | BJJ Technique | BJJ Graph"
-description: "Master the arm-in guillotine variation from top control in BJJ. Detailed guide to grip mechanics, trapped-arm finishing details, and escape strategies."
+description: "The Arm in Guillotine Variation keeps the choke when their near arm ends up inside. Their own shoulder presses one side of the neck and your forearm the other."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm-in guillotine variation from top control in BJJ. De
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine Variation",
-  "description": "Master the arm-in guillotine variation from top control in BJJ. Detailed guide to grip mechanics, trapped-arm finishing details, and escape strategies.",
+  "description": "The Arm in Guillotine Variation keeps the choke when their near arm ends up inside. Their own shoulder presses one side of the neck and your forearm the other.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the arm-in guillotine variation from top control in BJJ. De
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine Variation", "item": "https://bjjgraph.org/Transitions/Arm-in-Guillotine-Variation" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the arm-in guillotine variation from top control in BJJ. De
   "@type": "DefinedTerm",
   "name": "Arm in Guillotine Variation",
   "description": "The arm-in guillotine variation is a front-headlock finish from top guillotine control where the opponent's own trapped near-side arm compresses one carotid while the attacker's forearm attacks the other, producing bilateral blood-choke pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

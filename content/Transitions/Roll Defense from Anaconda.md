@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Defense from Anaconda | BJJ Technique | BJJ Graph"
-description: "Master the Roll Defense from Anaconda in BJJ. Counter the anaconda roll-through finish with proper posting, hip positioning, and escape timing to recover turtle."
+description: "The Roll Defense from Anaconda stops the finishing roll as it starts. Post your free hand on the side they roll to, sprawl wide and push your hips away."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Roll Defense from Anaconda in BJJ. Counter the anaconda
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Defense from Anaconda",
-  "description": "Master the Roll Defense from Anaconda in BJJ. Counter the anaconda roll-through finish with proper posting, hip positioning, and escape timing to recover turtle.",
+  "description": "The Roll Defense from Anaconda stops the finishing roll as it starts. Post your free hand on the side they roll to, sprawl wide and push your hips away.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Roll Defense from Anaconda in BJJ. Counter the anaconda
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll Defense from Anaconda", "item": "https://bjjgraph.org/Transitions/Roll-Defense-from-Anaconda" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Roll Defense from Anaconda in BJJ. Counter the anaconda
   "@type": "DefinedTerm",
   "name": "Roll Defense from Anaconda",
   "description": "The Roll Defense from Anaconda is a bottom escape that counters the opponent's anaconda roll-through by posting the free hand, widening the base, and driving the hips against the rotation to deny the finish and recover turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

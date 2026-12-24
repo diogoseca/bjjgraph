@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Kneebar Control | BJJ Submission | BJJ Graph"
-description: "Master the kneebar finish from kneebar control in BJJ. Step-by-step execution guide covering hip mechanics, leg control, defensive counters, and safety protocols."
+description: "The Kneebar from Kneebar Control tightens the grip on their lower leg and closes your hips to the knee. Pull through the bent-knee defense, then arch back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar finish from kneebar control in BJJ. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Kneebar Control",
-  "description": "Master the kneebar finish from kneebar control in BJJ. Step-by-step execution guide covering hip mechanics, leg control, defensive counters, and safety protocols.",
+  "description": "The Kneebar from Kneebar Control tightens the grip on their lower leg and closes your hips to the knee. Pull through the bent-knee defense, then arch back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar finish from kneebar control in BJJ. Step-by-ste
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Kneebar Control", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Kneebar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Kneebar Control", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Kneebar-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the kneebar finish from kneebar control in BJJ. Step-by-ste
   "@type": "DefinedTerm",
   "name": "Kneebar from Kneebar Control",
   "description": "The kneebar from kneebar control is a leg-lock submission that hyperextends the opponent's isolated knee by pulling their captured leg tight to the chest while driving the hips forward and arching the back against the joint's natural flexion.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

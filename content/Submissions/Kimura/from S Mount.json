@@ -1,7 +1,7 @@
 {
   "name": "Kimura from S Mount",
   "summary": "The Kimura from S Mount is a figure-four shoulder lock that isolates the opponent's near arm when they bend it to defend the armbar, rotating the wrist toward their lower back to crank the shoulder past its safe range.",
-  "description": "Master the Kimura shoulder lock from S Mount in BJJ. Complete finishing guide covering figure-four grip mechanics, rotational pressure, and defensive counters for grapplers.",
+  "description": "The Kimura from S Mount catches the near arm when they bend it against the armbar. Pin the elbow to the mat and move the hand toward their lower back.",
   "tags": [
     "bjj",
     "submission",
@@ -586,7 +586,7 @@
         "distractors": {
           "plausible": [
             "Hip escape first to recover guard",
-            "Tap at the first sign of the lock"
+            "Bridge first, grip fight later"
           ],
           "trap": [
             "Straighten the arm to pull free"

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke Finish Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of the Rear Triangle Choke Finish. Learn hip angle optimization, bilateral carotid compression, squeeze sequencing, and chain attacks when the choke is defended."
+description: "The Rear Triangle Choke Finish compresses both sides of their neck. Angle your hips to the trapped arm, bend them forward and squeeze your knees."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacking mechanics of the Rear Triangle Choke Finish. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke Finish Attacker",
-  "description": "Master the attacking mechanics of the Rear Triangle Choke Finish. Learn hip angle optimization, bilateral carotid compression, squeeze sequencing, and chain attacks when the choke is defended.",
+  "description": "The Rear Triangle Choke Finish compresses both sides of their neck. Angle your hips to the trapped arm, bend them forward and squeeze your knees.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacking mechanics of the Rear Triangle Choke Finish. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

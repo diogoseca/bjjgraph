@@ -1,6 +1,6 @@
 {
   "name": "Arm in Guillotine from Front Headlock",
-  "description": "Master the arm-in guillotine from front headlock with expert grip mechanics, step-by-step finishing sequences, and proven defensive strategies for BJJ.",
+  "description": "The Arm in Guillotine from Front Headlock keeps their arm inside your grip as a wedge on the far side of the neck. Your wrist blade presses the near side.",
   "tags": [
     "bjj",
     "submission",
@@ -155,7 +155,7 @@
   ],
   "attacker": {
     "name": "Arm in Guillotine from Front Headlock Attacker",
-    "description": "Learn to execute the arm-in guillotine from front headlock with expert grip mechanics, step-by-step finishing sequences, and counter-responses for every defense.",
+    "description": "The Arm in Guillotine from Front Headlock starts when their arm slips inside as you go from head control to the choke. Close every gap, then lift and arch.",
     "overview": "Executing the arm-in guillotine from front headlock requires recognizing the arm-in opportunity instantly as the opponent's arm becomes trapped during the grip transition from head control to choking position. The attacker must secure the modified grip configuration that uses the opponent's own arm as a compression tool, and apply systematic finishing pressure using body mechanics rather than raw arm strength. From front headlock top, superior leverage allows you to use bodyweight to amplify choking pressure while preventing the common defensive responses that work against standard guillotine attempts. The trapped arm eliminates half of your opponent's defensive toolkit, making this one of the highest-percentage finishes in the front headlock submission system.",
     "key_principles": [
       "Recognize the arm-in opportunity immediately when opponent's arm crosses inside your choking arm and embrace it rather than trying to remove it",
@@ -467,7 +467,7 @@
   },
   "defender": {
     "name": "Arm in Guillotine from Front Headlock Defender",
-    "description": "Learn to defend and escape the arm-in guillotine from front headlock. Recognition cues, defensive priorities, and escape techniques to survive this dangerous choke.",
+    "description": "A trapped arm takes away many Guillotine defenses. Against the Arm in Guillotine from Front Headlock, use the free arm to frame on the hip or shoulder.",
     "overview": "Defending the arm-in guillotine from front headlock is one of the most urgent defensive situations in BJJ because your trapped arm eliminates many standard guillotine defenses. Recognition must happen immediately—before the attacker adjusts their grip and closes the choking loop around your neck. Your remaining free arm becomes your primary defensive tool, and every second of delay narrows your escape window. Understanding the specific mechanics that make the arm-in variation dangerous allows you to target the structural weaknesses in the position rather than fighting against the choke at its strongest points. The key insight is that your defense must address the arm-in trap and the choke simultaneously rather than treating them as separate problems.",
     "key_principles": [
       "Recognize the arm-in trap immediately by feeling your arm pinched between their forearm and your own neck—time is your most critical resource",
@@ -482,7 +482,7 @@
       "You feel increasing bilateral pressure on both sides of your neck simultaneously, which distinguishes the arm-in from standard guillotine where pressure is primarily unilateral",
       "The opponent adjusts their grip deeper while maintaining or increasing hip pressure, indicating they are transitioning from control to finishing mechanics",
       "Your opponent angles their body toward their choking arm side and begins driving their hips forward, signaling the final finishing sequence is beginning",
-      "You notice your vision darkening or hearing changing, indicating carotid compression has begun and immediate defensive action or tap is required"
+      "You notice your vision darkening or hearing changing: you are already past the safe defense window and must tap immediately"
     ],
     "defensive_options": [
       {
@@ -562,7 +562,7 @@
       },
       {
         "question": "Arm-In Guillotine on you: when should you tap to avoid injury?",
-        "answer": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. Warning signs requiring immediate tap include darkening vision, ringing ears, a feeling of lightheadedness, or the sensation that the choke is fully locked with no remaining space to relieve pressure. In training, there is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout.",
+        "answer": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. The sign to tap to is a choke that is locked with no space left to relieve the pressure. Darkening vision, ringing ears, or lightheadedness mean you are already late. In training, there is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout.",
         "safety_critical": true,
         "answer_line": "Tap at carotid squeeze, no escape",
         "distractors": {

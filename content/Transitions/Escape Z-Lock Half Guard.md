@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Z-Lock Half Guard | BJJ Technique | BJJ Graph"
-description: "Master the Escape Z-Lock Half Guard in BJJ. Learn systematic methods to disengage the Z-Lock leg configuration and recover standard Half Guard Bottom position."
+description: "Escape Z-Lock Half Guard is a reset for a stalling position: frame, unhook your butterfly leg, shrimp, release the lockdown and chase the underhook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape Z-Lock Half Guard in BJJ. Learn systematic metho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Z-Lock Half Guard",
-  "description": "Master the Escape Z-Lock Half Guard in BJJ. Learn systematic methods to disengage the Z-Lock leg configuration and recover standard Half Guard Bottom position.",
+  "description": "Escape Z-Lock Half Guard is a reset for a stalling position: frame, unhook your butterfly leg, shrimp, release the lockdown and chase the underhook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Escape Z-Lock Half Guard in BJJ. Learn systematic metho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Z-Lock Half Guard", "item": "https://bjjgraph.org/Transitions/Escape-Z-Lock-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Escape Z-Lock Half Guard in BJJ. Learn systematic metho
   "@type": "DefinedTerm",
   "name": "Escape Z-Lock Half Guard",
   "description": "Escape Z-Lock Half Guard is a controlled bottom-player reset that systematically disengages the Z-Lock's butterfly hook and lockdown to recover standard Half Guard when the specialized position is being neutralized.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

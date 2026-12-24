@@ -1,6 +1,6 @@
 {
   "name": "Pass Overhook Guard",
-  "description": "Master passing Overhook Guard in BJJ. Complete technical guide covering grip stripping, shoulder pressure mechanics, and systematic passing to side control.",
+  "description": "Passing Overhook Guard means dealing with the overhook first: strip it or drive your shoulder through it, then clear the legs and settle into Side Control.",
   "tags": [
     "guard-pass",
     "overhook-guard",
@@ -126,7 +126,7 @@
   ],
   "attacker": {
     "name": "Pass Overhook Guard Attacker",
-    "description": "Complete guide to passing the Overhook Guard from the top position. Step-by-step execution covering grip stripping, pressure application, and pass completion to side control.",
+    "description": "Pass Overhook Guard begins by getting posture and dealing with their overhook. Drive your shoulder in, walk your hips around and clear the legs.",
     "overview": "As the attacker passing the Overhook Guard, your primary objective is to neutralize the bottom player's arm control and advance to side control. The overhook is one of the most disruptive grips a guard player can establish because it eliminates your posting ability on one side, breaks your posture, and creates direct pathways to sweeps and back takes. Your approach must be methodical: first address the grip, then establish dominant pressure, and finally complete the pass. Rushing any phase invites counters that can reverse your position entirely. The most successful passers treat the overhook as a problem to be solved before the pass, not during it.",
     "key_principles": [
       "Address the overhook grip before initiating any passing mechanics to prevent sweeps and back takes",
@@ -380,7 +380,7 @@
   },
   "defender": {
     "name": "Pass Overhook Guard Defender",
-    "description": "Complete guide to defending against the Overhook Guard pass from bottom position. Recognition cues, defensive options, and counter-attacks to maintain guard or reverse position.",
+    "description": "Against Pass Overhook Guard, you hold the overhook from the bottom. Pull your elbow to your ribs to break their posture, hip bump them or close your guard.",
     "overview": "As the defender in the Overhook Guard, your primary objective is to maintain your overhook control and prevent the top player from advancing to side control. Your overhook is a powerful weapon that limits their passing options and creates direct pathways to sweeps and back takes, but only if you actively maintain it and chain attacks. A passive overhook guard player will eventually be passed because the top player can methodically strip the grip and establish pressure. Your defense must be active: constantly threatening sweeps and submissions to force the passer into reactive mode, tightening the overhook when they attempt to strip it, and using hip movement to prevent them from flattening you. When the pass attempt is committed, recognizing which variation they are using determines your optimal counter.",
     "key_principles": [
       "Maintain deep overhook with elbow tight to ribs and hand gripping the opponent's lat or back",

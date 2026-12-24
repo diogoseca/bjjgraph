@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Standing | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Standing in BJJ. Complete safety guide with takedown integration, shoulder lock mechanics, control transitions. Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Kimura from Standing catches the wrist and locks the figure-four on your feet. Lift the elbow to bend the posture, then finish or take them down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Standing in BJJ. Complete safety guide with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Standing",
-  "description": "Master the Kimura from Standing in BJJ. Complete safety guide with takedown integration, shoulder lock mechanics, control transitions. Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Kimura from Standing catches the wrist and locks the figure-four on your feet. Lift the elbow to bend the posture, then finish or take them down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Standing in BJJ. Complete safety guide with
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Standing", "item": "https://bjjgraph.org/Submissions/Kimura-from-Standing" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Standing", "item": "https://bjjgraph.org/Submissions/Kimura/from-Standing" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Kimura from Standing in BJJ. Complete safety guide with
   "@type": "DefinedTerm",
   "name": "Kimura from Standing",
   "description": "The Kimura from Standing is an upright shoulder lock that traps the opponent's extended arm in a figure-four grip and rotates it behind their back, forcing a tap or funneling them into a takedown or back take.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

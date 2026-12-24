@@ -4,7 +4,7 @@
 
 ---
 title: "Double Leg Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Double Leg Setup in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Facing a Double Leg Setup, you stand tall at range and win the grips. A stiff arm on their shoulder lets you circle away before the shot ever comes."
 ---
 
 
@@ -112,7 +112,7 @@ description: "How to defend against Double Leg Setup in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Leg Setup Defender",
-  "description": "How to defend against Double Leg Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Facing a Double Leg Setup, you stand tall at range and win the grips. A stiff arm on their shoulder lets you circle away before the shot ever comes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "How to defend against Double Leg Setup in BJJ. Recognition cues, d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

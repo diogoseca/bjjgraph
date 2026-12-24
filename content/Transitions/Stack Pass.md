@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass in BJJ. High-pressure guard passing technique that drives opponent's hips over their shoulders to eliminate guard retention and secure side control."
+description: "The Stack Pass opens Closed Guard, drives their knees toward their chest until the hips lift and holds both legs together while you go around one side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass in BJJ. High-pressure guard passing techniqu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass",
-  "description": "Master the Stack Pass in BJJ. High-pressure guard passing technique that drives opponent\u0027s hips over their shoulders to eliminate guard retention and secure side control.",
+  "description": "The Stack Pass opens Closed Guard, drives their knees toward their chest until the hips lift and holds both legs together while you go around one side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Stack Pass in BJJ. High-pressure guard passing techniqu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass", "item": "https://bjjgraph.org/Transitions/Stack-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Stack Pass in BJJ. High-pressure guard passing techniqu
   "@type": "DefinedTerm",
   "name": "Stack Pass",
   "description": "The Stack Pass is a top-pressure guard pass that drives the opponent's knees over their shoulders to invert their spine, neutralizing hip mobility and clearing the legs into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

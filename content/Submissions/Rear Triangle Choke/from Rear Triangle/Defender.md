@@ -83,7 +83,7 @@ description: "Essential defensive guide against the rear triangle choke finish. 
       "name": "What are your defensive options at each stage of a rear triangle attack from the back?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the lock: clamp the elbow to prevent arm entrapment and fight the threading leg. During the lock: grip the locking ankle and attempt to peel it from the knee crook while keeping the chin tucked. After the lock but before the squeeze: prioritize arm extraction by pulling the elbow to the ribs and threading the forearm across the centerline. During the squeeze: wedge the free hand between the knees to create space and attempt an emergency roll to disrupt the angle. At every stage, chin protection and controlled breathing extend the survival window."
+        "text": "Before the lock: clamp the elbow to prevent arm entrapment and fight the threading leg. During the lock: grip the locking ankle and attempt to peel it from the knee crook while keeping the chin tucked. After the lock but before the squeeze: prioritize arm extraction by pulling the elbow to the ribs and threading the forearm across the centerline. During the squeeze: wedge the free hand between the knees to create space and attempt an emergency roll to disrupt the angle. At every stage keep your chin tucked. If the squeeze is on and you cannot relieve it at once, tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Essential defensive guide against the rear triangle choke finish. 
       "name": "How do you manage breathing and oxygen conservation when caught in a tightening rear triangle choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Breathe exclusively through the nose using controlled diaphragmatic patterns rather than gasping through the mouth. Avoid holding your breath, which accelerates panic and oxygen depletion. Minimize unnecessary muscular exertion by using technical escape movements rather than explosive strength. Accept that your airway is partially compromised and focus on efficient, deliberate defensive actions. Mental calm directly reduces oxygen demand. If you feel lightheadedness or visual changes, tap immediately."
+        "text": "Breathe exclusively through the nose using controlled diaphragmatic patterns rather than gasping through the mouth. Avoid holding your breath, which accelerates panic and oxygen depletion. Minimize unnecessary muscular exertion by using technical escape movements rather than explosive strength. Accept that your airway is partially compromised and focus on efficient, deliberate defensive actions. Mental calm directly reduces oxygen demand. If the choke tightens and you cannot relieve it at once, tap immediately; do not wait for lightheadedness or visual changes."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "Essential defensive guide against the rear triangle choke finish. 
       "name": "On recognizing the rear triangle locking, what body adjustments extend your survival window?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately tuck your chin tightly to your chest and turn your face toward the non-choking leg side to protect the carotid arteries from full compression. Simultaneously clamp your soon-to-be-trapped elbow tight against your ribs to prevent the arm from being fully isolated inside the triangle. Drop your weight and sink your hips low to resist the attacker's posture-breaking efforts. These three adjustments performed within the first two seconds of recognition can extend your defensive window from mere seconds to thirty seconds or more, providing critical time for systematic escape execution."
+        "text": "Immediately tuck your chin tightly to your chest and turn your face toward the non-choking leg side to protect the carotid arteries from full compression. Simultaneously clamp your soon-to-be-trapped elbow tight against your ribs to prevent the arm from being fully isolated inside the triangle. Drop your weight and sink your hips low to resist the attacker's posture-breaking efforts. Made at once, before the triangle is locked, these three adjustments give you the time for a systematic escape. Once it is locked and you cannot relieve it, tap."
       }
     }
   ]
@@ -137,19 +137,19 @@ description: "Essential defensive guide against the rear triangle choke finish. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Triangle Choke from Rear Triangle",
-      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Rear-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Rear-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Rear-Triangle/Defender"
     }
   ]
 }

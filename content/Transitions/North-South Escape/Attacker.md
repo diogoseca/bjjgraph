@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute North-South Escape in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "North-South Escape begins with your hands on their hips or torso. Tuck your chin, bridge onto your side, insert a knee or frame and shrimp back to guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute North-South Escape in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Escape Attacker",
-  "description": "How to execute North-South Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "North-South Escape begins with your hands on their hips or torso. Tuck your chin, bridge onto your side, insert a knee or frame and shrimp back to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute North-South Escape in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

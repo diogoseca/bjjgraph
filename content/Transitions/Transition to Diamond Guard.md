@@ -4,7 +4,7 @@
 
 ---
 title: "Transition to Diamond Guard | BJJ Technique | BJJ Graph"
-description: "Master the transition to Diamond Guard from closed guard. Complete guide to establishing the overhook-head control frame for superior submission offense."
+description: "The Transition to Diamond Guard breaks their posture in Closed Guard, swims an overhook over one arm and only then adds a hand behind their neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the transition to Diamond Guard from closed guard. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Transition to Diamond Guard",
-  "description": "Master the transition to Diamond Guard from closed guard. Complete guide to establishing the overhook-head control frame for superior submission offense.",
+  "description": "The Transition to Diamond Guard breaks their posture in Closed Guard, swims an overhook over one arm and only then adds a hand behind their neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the transition to Diamond Guard from closed guard. Complete
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Transition to Diamond Guard", "item": "https://bjjgraph.org/Transitions/Transition-to-Diamond-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the transition to Diamond Guard from closed guard. Complete
   "@type": "DefinedTerm",
   "name": "Transition to Diamond Guard",
   "description": "Transition to Diamond Guard is a closed-guard entry where the bottom player swims an overhook on one of the opponent's arms then adds head control, building a posture-breaking diamond frame that opens triangle, omoplata, and kimura chains.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

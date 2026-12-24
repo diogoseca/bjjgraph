@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Gift Wrap in BJJ. Recognition cues, defensive options, and escape strategies from mount bottom."
+description: "Defending the Gift Wrap from the bottom of Mount: keep your elbows at your ribs and pull your arm back as soon as they take the wrist, before they thread."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Gift Wrap in BJJ. Recognition cues, defensiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Defender",
-  "description": "How to defend against Gift Wrap in BJJ. Recognition cues, defensive options, and escape strategies from mount bottom.",
+  "description": "Defending the Gift Wrap from the bottom of Mount: keep your elbows at your ribs and pull your arm back as soon as they take the wrist, before they thread.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Gift Wrap in BJJ. Recognition cues, defensiv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

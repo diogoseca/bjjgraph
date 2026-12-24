@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Top | BJJ Submission | BJJ Graph"
-description: "Master the Kneebar from Top positions in BJJ. Complete safety guide with setup, execution, and control mechanics for attacking the knee joint from dominant positions."
+description: "The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and pry open the bent knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kneebar from Top positions in BJJ. Complete safety guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Top",
-  "description": "Master the Kneebar from Top positions in BJJ. Complete safety guide with setup, execution, and control mechanics for attacking the knee joint from dominant positions.",
+  "description": "The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and pry open the bent knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kneebar from Top positions in BJJ. Complete safety guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Top", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Top" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Top", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Top" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Kneebar from Top positions in BJJ. Complete safety guid
   "@type": "DefinedTerm",
   "name": "Kneebar from Top",
   "description": "The Kneebar from Top is a leg-lock submission applied from dominant positions such as side control, mount, or knee-on-belly, hyperextending the opponent's knee by trapping their leg and driving the hips into the back of the joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

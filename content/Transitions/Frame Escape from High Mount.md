@@ -4,7 +4,7 @@
 
 ---
 title: "Frame Escape from High Mount | BJJ Technique | BJJ Graph"
-description: "Master the Frame Escape from High Mount in BJJ. Learn frame creation, hip movement, and timing to reduce positional severity and create escape opportunities."
+description: "The Frame Escape from High Mount sets short forearm frames in their hip creases and walks them down from your armpits until your knees can block."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Frame Escape from High Mount in BJJ. Learn frame creati
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame Escape from High Mount",
-  "description": "Master the Frame Escape from High Mount in BJJ. Learn frame creation, hip movement, and timing to reduce positional severity and create escape opportunities.",
+  "description": "The Frame Escape from High Mount sets short forearm frames in their hip creases and walks them down from your armpits until your knees can block.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Frame Escape from High Mount in BJJ. Learn frame creati
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame Escape from High Mount", "item": "https://bjjgraph.org/Transitions/Frame-Escape-from-High-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Frame Escape from High Mount in BJJ. Learn frame creati
   "@type": "DefinedTerm",
   "name": "Frame Escape from High Mount",
   "description": "Frame Escape from High Mount is a defensive transition where the bottom player uses short forearm frames and timed hip movement to walk a knees-to-armpits high mount back down to standard mount, where conventional escapes become viable.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

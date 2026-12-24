@@ -27,7 +27,7 @@ description: "Defending Zombie restores an inside hand and elbow before the knee
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Recovery from Zombie", "item": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Zombie" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Defending Zombie restores an inside hand and elbow before the knee
   "@type": "DefinedTerm",
   "name": "Posture Recovery from Zombie",
   "description": "Posture recovery against Zombie prevents the arm-clearing pummel, restores an inside elbow and reduces the high-leg posture connection.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

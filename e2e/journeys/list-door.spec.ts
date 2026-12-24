@@ -27,7 +27,13 @@ import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-au
  *  11. the first search builds its list again when the alias file lands, and the door opened before that stays as the next cards land,
  *      moved to its star's new place, the star saying that its menu is open;
  *  12. a class refused while the mail of a sign-up is out is not kept by the confirmation;
- *  13. the door of 5 stays too when the drawer's list is built again under it (the concepts' index lands) and the next cards land.
+ *  13. the door of 5 stays too when the drawer's list is built again under it (the concepts' index lands) and the next cards land;
+ *  14. the class open in two tabs, kept from the first by a log-in: the second, still a guest's, keeps no second copy of it (v1.424.5);
+ *  15. the class of 5 with a link in a technique's article followed first, so that the page is no longer its link: kept by the log-in all the same.
+ *  16. Save on an account's own page before its lists have come, the class among them, kept on another device and added to since: the button
+ *      says "Saving…", nothing is made meanwhile, and then it is found there, no second copy;
+ *  17. one class kept in one tab, another refused in a second one: the first class's link, opened again, shows its list and offers nothing;
+ *  18. a file of the drawer's that lands late (its concepts, aliases, systems) builds its list again: the button that had the focus has it again.
  * WHO MEETS IT (a build with no accounts, an account played offline, a sign-in being verified) and which tab the menu opens in are
  * rules, in tests/list_door.test.mjs.
  *
@@ -60,7 +66,7 @@ async function service(page: Page) {
       // a network's order, on request (`__late`): the account's lists arrive after its own page has read the class's link
       const from = client.from
       client.from = (table: string) => { const q = from(table), ask = q.maybeSingle
-        q.maybeSingle = async () => { for (let i = 0; w.__late && i < 400; i++) { if (w.__neural?.user && w.__neural._idIndex && w.__neural._sharedIncoming) { w.__late = 0; w.__cameLate = 1 } else await new Promise((r) => setTimeout(r, 25)) } return ask() }
+        q.maybeSingle = async () => { while (sessionStorage.getItem("__holdLists")) await new Promise((r) => setTimeout(r, 25)); for (let i = 0; w.__late && i < 400; i++) { if (w.__neural?.user && w.__neural._idIndex && w.__neural._sharedIncoming) { w.__late = 0; w.__cameLate = 1 } else await new Promise((r) => setTimeout(r, 25)) } return ask() }
         return q }
       auth.signInWithPassword = async () => { w.__authOwnerFixture.emit("SIGNED_IN", "list-door-a", who); return { data: {}, error: null } }
       auth.signUp = async () => ({ data: { user: { id: "list-door-a" }, session: null }, error: null })   // the confirmation is in the mail
@@ -223,6 +229,12 @@ async function builtAgain(page: Page, payload: string, touch: boolean) {
   expect(after, "what it hangs from now says that its menu is open").toMatchObject({ on: true, says: "true" })
   expect(after.gap, "the door stands beside it, as it stood before").toBe(before.gap)
   return after.top - before.top
+}
+/** one of the drawer's files lands: its list is built again, with a new copy of the button in `__btn` */
+async function landsLate(page: Page, payload: string, v: typeof VIEWS[number]) {
+  journey(page).releasePayload(payload)
+  if (!v.touch) await page.mouse.move(v.viewport.width - 8, 300, { steps: 4 })   // a mouse on the list holds it as it is (`_afterPress`)
+  await expect.poll(() => page.evaluate(() => (window as W).__btn.isConnected), { message: `premise: ${payload} built the drawer's list again` }).toBe(false)
 }
 /** exactly these lists, on the device and in the account's cloud, a while after too; the class no longer on offer, no menu open, no note left */
 async function keptOnce(page: Page, want: string[][], what: string) {
@@ -406,6 +418,31 @@ for (const v of VIEWS) test.describe(v.name, () => {
     await doorUp(page, "still"); await notNow(page, v.touch)
   })
 
+  test(`15. a class received, a link in one of its techniques' articles followed, then Save and a log-in at the door: kept, though the page is no longer its link (${v.name})`, async ({ page }) => {
+    const { want, blob } = await classArrives(page), path = () => new URL(page.url()).pathname, link = `/l/${blob.code}`
+    if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, "[data-share-open]", "the class's cue", v.touch)
+    await press(page, "[data-shared-item]", "a technique of the class", v.touch)
+    // the technique's page opens on the class's own address (`_pushUrl`); a link in its article is what leaves it
+    const marked = () => page.evaluate(() => {
+      const a = (window as W).__neural
+      if (a._reader?.root.dataset.readerReady !== "true") return null
+      for (const l of a._reader.root.querySelectorAll("article a[href]") as NodeListOf<HTMLAnchorElement>) {
+        const u = new URL(l.href, location.href)
+        if (u.origin !== location.origin || l.dataset.readerAnchor || l.dataset.sectionLink || !l.getClientRects().length || !/^\/(Positions|Transitions|Submissions)\//.test(u.pathname) || !a._pageTitle(u.pathname)) continue
+        l.setAttribute("data-spec-away", ""); return u.pathname
+      }
+      return null
+    })
+    let to: string | null = null
+    await expect.poll(async () => (to = await marked()), { message: "premise: the technique's article is open, and links another page" }).not.toBeNull()
+    expect(path(), "premise: and the address is still the class's link").toBe(link)
+    await press(page, "[data-spec-away]", "a link in the article", v.touch)
+    await expect.poll(path, { message: "premise: the article's link was followed, and the address is no longer the class's" }).toBe(to)
+    await explore(page, v.touch); expect((await onOffer(page)).class, "premise: the class is still on offer").toEqual([...want].sort())
+    await saveAtTheDoor(page, v.touch); await logInFromDoor(page, v.touch)
+    expect(path(), "premise: signed in away from the link").not.toBe(link)
+    await keptOnce(page, [want], "signed in on another page")
+  })
   test(`8. a class received, Save, then Google: kept beside the account's two lists, once, whatever is loaded again (${v.name})`, async ({ page }) => {
     journey(page).allowNavigation(/^http:\/\/localhost:\d+\/(\?code=synthetic-code|l\/[\w-]+)?$/, "Google's round trip, and a reload of the class's link")
     const { want } = await classArrives(page), mine = await techniques(page, [20, 40, 60, 80])
@@ -416,6 +453,48 @@ for (const v of VIEWS) test.describe(v.name, () => {
     expect((await lists(page)).filter((l: W) => /^(Monday|Friday)$/.test(l.name)).map((l: W) => l.name).sort(), "the account's own two lists are as they were").toEqual(["Friday", "Monday"])
     await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1")); await page.reload(); await waitNeuralAuthOwner(page, A)
     await keptOnce(page, [...two, want], "the link loaded again")
+  })
+
+  test(`16. Save on an account's page before its lists have come, the class among them: taken, and then found there, no second copy (${v.name})`, async ({ page }) => {
+    journey(page).allowNavigation(/\/l\/[\w-]+(\?ngb=1)?$/, "the class's link, loaded again in a browser that is signed in")
+    const CONCEPTS = "concepts.json", { want } = await classArrives(page, undefined, { [CONCEPTS]: { never: true } }), more = await techniques(page, [20, 40]), held = [[...want, more[0]], more]   // (one technique added since: the list is known by its record alone)
+    // this browser is signed in and has never read the account: its session is stored, and its lists are held back
+    await page.evaluate(([id, a, b]) => { const w = window as W, share = w.__neural._sharedIncoming.shareId
+      w.__authOwnerFixture.seedCloud(id, { v: 2, lists: { la: { name: "Monday", items: b, t: 1 }, lb: { name: "Class", items: a, t: 2 } }, settings: { shareSeen: { [share]: { s: "saved", t: 2, listId: "lb" } } }, settingsAt: { shareSeen: 2 } })
+      localStorage.setItem("sb-auth-owner-fixture-auth-token", JSON.stringify({ user: { id, email: "player@example.com", user_metadata: { full_name: "Player" } }, access_token: "synthetic-token-only" }))
+      sessionStorage.setItem("__holdLists", "1"); sessionStorage.setItem("__ng_keep", "1") }, [A, held[0], held[1]] as const)
+    await page.reload(); await waitNeuralAuthOwner(page, A)
+    expect([(await onOffer(page)).class, await page.evaluate(() => (window as W).__neural._pulled), await lists(page)], "premise: the account's page, the class on offer, its lists not here").toEqual([[...want].sort(), false, []])
+    if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, "[data-share-open]", "the class's cue", v.touch)
+    // two of the drawer's three files are in; the third is let land after the press (18)
+    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return [!!a._aliasesReady, !!a.systems?.length, !!a.concepts?.length] }), { message: "premise: the drawer's aliases and systems are in, its concepts are not" }).toEqual([true, true, false])
+    await page.evaluate(() => { (window as W).__btn = document.querySelector("[data-shared-save]") })
+    const save = page.locator("[data-shared-save]")
+    await expect(save, "premise").toHaveText("Save"); await press(page, "[data-shared-save]", "Save, before the lists", v.touch)
+    await expect(save, "the press is seen to be taken").toHaveText("Saving…"); await expect(save, "and asks for no other").toBeDisabled()
+    // v1.425.3: the pressed button is painted, not built again, so it keeps the focus, and its new word is announced
+    await expect(save, "the focus stays on the button pressed").toBeFocused(); await expect(save, "its word is a live region's").toHaveAttribute("aria-live", "polite")
+    expect(await page.evaluate(() => (window as W).__btn.isConnected), "the very button that was pressed").toBe(true)
+    await landsLate(page, CONCEPTS, v)
+    await expect(save, "the drawer built again: the new button has the focus").toBeFocused(); await expect(save, "and its state").toHaveText("Saving…")
+    await page.waitForTimeout(800)
+    expect([await lists(page), (await onOffer(page)).class], "nothing is made while the lists are out, and the class stays on offer").toEqual([[], [...want].sort()])
+    await expect(page.locator("[data-shared-dismiss]"), "with its Not for me").toBeEnabled()
+    await page.evaluate(() => sessionStorage.removeItem("__holdLists"))
+    await keptOnce(page, held, "the lists are in: found there, no second copy")
+    expect((await lists(page)).map((l: W) => l.name).sort(), "the account's lists are as they were").toEqual(["Class", "Monday"])
+  })
+
+  test(`18. a list of the drawer's lands late, held back until Save has the focus: Save has it again, in its new copy; and so for the other two files, with other buttons (${v.name})`, async ({ page }) => {
+    const FILES = ["concepts.json", "aliases.json", "systems-index.json"], held = Object.fromEntries(FILES.map((f) => [f, { never: true }]))
+    const { want } = await classArrives(page, undefined, held)   // a guest's; the pressed button of an account is in 16
+    if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, "[data-share-open]", "the class's cue", v.touch)
+    const buttons = ["[data-shared-save]", `[data-shared-item="${want[1]}"]`, '[data-explore-section="Positions"]'], ringed = (sel: string) => page.locator(sel).evaluate((e) => e.matches(":focus-visible"))
+    for (const [i, file] of FILES.entries()) {
+      const b = page.locator(buttons[i]); await b.focus(); await b.evaluate((e) => { (window as W).__btn = e }); const ring = await ringed(buttons[i])
+      await landsLate(page, file, v)
+      await expect(b, `${file} landed: the focus is on the new copy`).toBeFocused(); expect(await ringed(buttons[i]), "with its ring as it was").toBe(ring)
+    }
   })
 
   test(`9. a class received, Save, then a sign-up by email: the page is loaded again while the mail is out, and the confirmation keeps it once; Not now, a form closed and a pull that fails keep nothing (${v.name})`, async ({ page }) => {
@@ -495,6 +574,76 @@ for (const v of VIEWS) test.describe(v.name, () => {
 
 /** THE FORM'S TWO SMALL CONTROLS (v1.418.2): "Log in" / "Create account" under it, 14 px of words, and the × at its top. A thumb's 44 px of
  *  room each, 8 px past the words at least, all of it theirs; every other control keeps its own; and nothing drawn has moved. */
+/** RED BEFORE (v1.424.1's build): two lists, after the second tab is loaded again. Each tab writes 0.4 s after a change, as it does for a
+ *  player and not at once, as it does in test mode: written at once, a second copy could not be told from the first (`playersWrites`).
+ *  The rules, with both tabs signed in and with a service that does not answer: tests/list_door.test.mjs 8 and 8b. */
+test.describe("two tabs, 390x631 touch", () => {
+  test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
+  /** `_saveProgress` itself, told for its own length that this is no test: on the class, so an instance mounted later has it too */
+  const playersWrites = (page: Page) => page.evaluate(() => {
+    const P = Object.getPrototypeOf((window as W).__neural), save = P._saveProgress
+    P._saveProgress = function (this: W) { this.isTest = () => false; try { return save.call(this) } finally { delete this.isTest } }
+  })
+  test("14. a class open in two tabs, kept from the first by a log-in: Save in the second, still a guest's, keeps no second copy", async ({ page, context }) => {
+    const { blob, want } = await classArrives(page), shell = readFileSync(resolve(PUBLIC, "l.html"))
+    const two = await context.newPage()
+    await two.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
+    const serve = async (p: Page) => { await service(p); await p.route("**/l/*", (r) => r.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: shell })) }
+    await journey(two).boot(`/l/${blob.code}`, { initialState: PRACTISED, beforeNavigate: serve })
+    await waitNeuralAuthOwner(two, null)
+    await playersWrites(page); await playersWrites(two)
+    await page.bringToFront(); await saveAtTheDoor(page, true); await logInFromDoor(page, true)
+    await keptOnce(page, [want], "the first tab")
+    await two.bringToFront()
+    expect([(await onOffer(two)).class, await two.evaluate(() => (window as W).__neural._progressOwner.kind)], "premise: the second tab heard of no sign-in, and offers the class").toEqual([[...want].sort(), "guest"])
+    if (!(await two.evaluate(() => !!(window as W).__neural.deckShown))) await press(two, "[data-share-open]", "the class's cue", true)
+    await press(two, "[data-shared-save]", "Save, in the second tab", true)
+    await expect.poll(async () => (await onOffer(two)).class, { message: "the class is off the second tab's offer", timeout: 20_000 }).toEqual([])
+    await two.waitForTimeout(1200)
+    const copies = async (p: Page) => (await lists(p)).map((l: W) => [...l.items].sort().join(" "))
+    const then = [await two.evaluate(() => (window as W).__neural._progressOwner.kind), await copies(two)]   // (asked for last, so that the app before is red at its second copy)
+    // (a load without `__ng_keep` starts from an empty browser; one with the fixture's hash would write the guest's copy anew, and the list in it)
+    journey(two).allowNavigation(/\/l\/[\w-]+(\?ngb=1)?$/, "the class's link, loaded again in the second tab")
+    await two.evaluate(() => { sessionStorage.setItem("__ng_keep", "1"); (window as W).__old = 1; location.replace(location.pathname + location.search) })
+    await two.waitForFunction(() => !(window as W).__old && !!(window as W).__neural, undefined, { timeout: 60_000 })
+    await waitNeuralAuthOwner(two, A); await two.waitForTimeout(1200)
+    expect(await copies(two), "loaded again, once a guest's copy has joined the account: still one").toEqual([[...want].sort().join(" ")])
+    expect(then, "and before that: the second tab had gone over to the account, with one list of it").toEqual(["account", [[...want].sort().join(" ")]])
+  })
+
+  test("17. one class kept in one tab, another refused in a second: the first one's link opened again shows its list, and offers no second copy", async ({ page, context }) => {
+    // a guest who holds a list keeps a class without the door (a list with something in it: the app keeps no empty one)
+    const { blob, want } = await classArrives(page), other = await techniques(page, [20, 40, 60]), monday = await techniques(page, [80]), shell = readFileSync(resolve(PUBLIC, "l.html"))
+    const second = await page.evaluate((ids) => { const a = (window as W).__neural, id = a.newList(); for (const n of ids) a.addToList(n, id); const c = a.listShareCode(id); a.deleteList(id); return c as string }, other)
+    const HOLDS = { ...PRACTISED, lists: { la: { name: "Monday", items: monday, t: 1 } } }
+    await journey(page).boot(`/l/${blob.code}`, { initialState: HOLDS }); await waitNeuralAuthOwner(page, null)
+    const two = await context.newPage()
+    await two.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
+    const serve = async (p: Page) => { await service(p); await p.route("**/l/*", (r) => r.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: shell })) }
+    await journey(two).boot(`/l/${second}`, { initialState: HOLDS, beforeNavigate: serve }); await waitNeuralAuthOwner(two, null)
+    await playersWrites(page); await playersWrites(two)
+    expect([(await onOffer(page)).class, (await onOffer(two)).class], "premise: each tab offers its own class").toEqual([[...want].sort(), [...other].sort()])
+    expect([(await lists(page)).length, (await lists(two)).length], "premise: a guest who holds one list, in both tabs").toEqual([1, 1])
+    const cue = async (p: Page) => { if (!(await p.evaluate(() => !!(window as W).__neural.deckShown))) await press(p, "[data-share-open]", "the class's cue", true) }
+    await page.bringToFront(); await cue(page); await press(page, "[data-shared-save]", "Save, in the first tab", true)
+    await expect.poll(async () => (await lists(page)).length, { message: "the class is kept there" }).toBe(2)
+    // a technique of the player's own added to it: from here on its record alone says which class it is
+    const kept = [...want, other[0]].sort()
+    await page.evaluate(([n, first]) => { const a = (window as W).__neural; a.addToList(n, a.listsArray().find((id: string) => a.lists[id].items.includes(first))); a._flushSave() }, [other[0], want[0]] as const)
+    await two.bringToFront(); await cue(two); await press(two, "[data-shared-dismiss]", "Not for me, in the second tab", true)
+    await expect.poll(async () => (await onOffer(two)).class, { message: "the second class is refused" }).toEqual([])
+    await two.waitForTimeout(600)
+    journey(two).allowNavigation(/\/l\/[\w-]+(\?ngb=1)?$/, "the first class's link, opened in the second tab")
+    await two.evaluate((code) => { sessionStorage.setItem("__ng_keep", "1"); (window as W).__old = 1; location.replace("/l/" + code + location.search) }, blob.code)
+    await two.waitForFunction(() => !(window as W).__old && !!(window as W).__neural, undefined, { timeout: 60_000 }); await waitNeuralAuthOwner(two, null)
+    const held = (await lists(two)).map((l: W) => [...l.items].sort().join(" ")).sort()
+    expect(held, "premise: this browser holds the class, kept in the other tab").toEqual([kept.join(" "), monday.join(" ")].sort())
+    expect((await onOffer(two)).class, "kept already: not offered again").toEqual([])
+    await cue(two); await expect(two.locator("[data-shared-save]"), "and there is no Save to make a second copy").toHaveCount(0)
+    expect(await two.evaluate(() => { const a = (window as W).__neural; return a.lists[a._listFocusId]?.items.length }), "it shows the list it was kept in").toBe(kept.length)
+  })
+})
+
 for (const [w, h] of [[390, 631], [320, 568], [1280, 800]]) test(`10. the sign-in form's small controls take a press over 44 px, and nothing else loses its own (${w}x${h})`, async ({ page }) => {
   await page.setViewportSize({ width: w, height: h }); await guest(page)
   let read = 0
@@ -549,6 +698,11 @@ for (const [w, h] of [[390, 631], [320, 568], [1280, 800]]) test(`10. the sign-i
  *   list-door-rebuilt-says · -moves   the new star says its menu is shut · the menu stays where it was   11 "… says that its menu is open" · "the door stands beside it …"
  *   class-kept-refused  Dismiss leaves the class in the sign-in's note                       12 "a class refused is not kept"
  *   list-door-save-rebuilt  a class's Save built again is not looked for                     13 "the same door is still there"
+ *   class-kept-by-a-guest-tab  Save in a guest's tab does not ask whether the browser holds a session   14 "loaded again …: still one"
+ *   class-kept-on-its-page-alone  the note's class kept only where its page is on screen    15 "signed in on another page"
+ *   class-kept-before-the-lists  Save on an account's page does not wait for its lists       16 "the press is seen to be taken"
+ *   class-kept-unseen   it waits, and the button does not say so                             16 the same
+ *   class-answer-forgotten  a refusal written without reading what the other tab stored     17 "kept already: not offered again"
  *   form-link-area      the link is its words again, 14 px tall                              10 "44 px tall, 8 px past the words …"
  *   form-link-area-moves   its room is not given back                                        10 "nothing drawn moves for it"
  *   form-link-area-greedy  its room lies over the button above                               10 "every other control keeps its own …"

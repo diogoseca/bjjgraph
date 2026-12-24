@@ -4,7 +4,7 @@
 
 ---
 title: "Ringworm to Spider Guard | BJJ Technique | BJJ Graph"
-description: "Master the Ringworm to Spider Guard transition in BJJ. Convert lapel wrap control into sleeve grips and bicep hooks for versatile open guard sweeps and attacks."
+description: "Ringworm to Spider Guard trades the lapel wrap for both sleeves and feet on their biceps. Take one sleeve before letting go of the lapel, then get the other."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ringworm to Spider Guard transition in BJJ. Convert lap
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ringworm to Spider Guard",
-  "description": "Master the Ringworm to Spider Guard transition in BJJ. Convert lapel wrap control into sleeve grips and bicep hooks for versatile open guard sweeps and attacks.",
+  "description": "Ringworm to Spider Guard trades the lapel wrap for both sleeves and feet on their biceps. Take one sleeve before letting go of the lapel, then get the other.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Ringworm to Spider Guard transition in BJJ. Convert lap
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ringworm to Spider Guard", "item": "https://bjjgraph.org/Transitions/Ringworm-to-Spider-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Ringworm to Spider Guard transition in BJJ. Convert lap
   "@type": "DefinedTerm",
   "name": "Ringworm to Spider Guard",
   "description": "Ringworm to Spider Guard is a gi guard transition in which the bottom player abandons the lapel wrap to secure both sleeve grips and plant the feet on the opponent's biceps, converting specialized lapel control into Spider Guard's distance-managing offense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Flattened Half Guard | BJJ Position Guide | BJJ Graph"
-description: "Master the flattened half guard position in BJJ. Complete guide covering defensive escapes, frame recovery, and survival tactics when pinned flat."
+description: "Flattened Half Guard is half guard after the frames collapse: chest meets chest with one leg still trapped, and the bottom player fights to rebuild."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the flattened half guard position in BJJ. Complete guide co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Flattened Half Guard",
-  "description": "Master the flattened half guard position in BJJ. Complete guide covering defensive escapes, frame recovery, and survival tactics when pinned flat.",
+  "description": "Flattened Half Guard is half guard after the frames collapse: chest meets chest with one leg still trapped, and the bottom player fights to rebuild.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the flattened half guard position in BJJ. Complete guide co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Flattened Half Guard", "item": "https://bjjgraph.org/Positions/Flattened-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Flattened Half Guard", "item": "https://bjjgraph.org/Positions/Half-Guard/Flattened-Half-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the flattened half guard position in BJJ. Complete guide co
   "@type": "DefinedTerm",
   "name": "Flattened Half Guard",
   "description": "Flattened Half Guard is a pinned variation of half guard where the top player collapses the bottom player's frames and settles chest-to-chest with the leg still trapped, reducing the bottom game to survival and frame recovery.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

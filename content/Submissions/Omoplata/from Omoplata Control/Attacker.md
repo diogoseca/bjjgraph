@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Omoplata Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete guide to finishing the omoplata from established control. Step-by-step shoulder lock mechanics, counter responses, and competition finishing strategies."
+description: "The Omoplata from Omoplata Control finishes with your leg across their back. Grip the belt or far hip, angle out, press your shin down and sit up tall."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Complete guide to finishing the omoplata from established control.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Omoplata Control Attacker",
-  "description": "Complete guide to finishing the omoplata from established control. Step-by-step shoulder lock mechanics, counter responses, and competition finishing strategies.",
+  "description": "The Omoplata from Omoplata Control finishes with your leg across their back. Grip the belt or far hip, angle out, press your shin down and sit up tall.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Complete guide to finishing the omoplata from established control.
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Omoplata Control",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Omoplata-Control"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Omoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Omoplata-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Omoplata-Control/Attacker"
     }
   ]
 }

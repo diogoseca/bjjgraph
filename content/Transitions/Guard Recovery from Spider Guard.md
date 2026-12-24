@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Spider Guard | BJJ Technique | BJJ Graph"
-description: "Master guard recovery from Spider Guard to closed guard in BJJ. Step-by-step guide covering grip transitions, leg retraction timing, and guard closure technique."
+description: "Guard Recovery from Spider Guard grabs a collar or cross grip before your feet leave their biceps, then pulls them in and locks your ankles low."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master guard recovery from Spider Guard to closed guard in BJJ. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Spider Guard",
-  "description": "Master guard recovery from Spider Guard to closed guard in BJJ. Step-by-step guide covering grip transitions, leg retraction timing, and guard closure technique.",
+  "description": "Guard Recovery from Spider Guard grabs a collar or cross grip before your feet leave their biceps, then pulls them in and locks your ankles low.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master guard recovery from Spider Guard to closed guard in BJJ. St
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Spider Guard", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Spider-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master guard recovery from Spider Guard to closed guard in BJJ. St
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Spider Guard",
   "description": "Guard Recovery from Spider Guard is a defensive transition in which the bottom player, facing collapsing sleeve and bicep controls, retracts the legs and pulls the opponent forward to wrap and lock closed guard before a pass develops.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

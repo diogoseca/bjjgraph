@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke from Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Buggy Choke in BJJ. Recognition, escape paths, and defensive strategies."
+description: "On top in Half Guard, leaning forward opens you to the Buggy Choke. Keep your arm off your own neck, swim a trapped one to your hip or posture up hard."
 ---
 
 
@@ -39,7 +39,7 @@ description: "How to defend against Buggy Choke in BJJ. Recognition, escape path
     {
       "@type": "HowToStep",
       "name": "Turn your chin toward the choking pressure and tuck to protect your carotid arteries",
-      "text": "Emergency defense when the choke is deeply locked and other options have failed—buys time but does not escape If successful: Reduces carotid compression temporarily, allowing you to work on arm extraction or posture recovery",
+      "text": "Emergency defense when the choke is closing and other options have failed—buys time but does not escape; once it is locked, tap If successful: Reduces carotid compression temporarily, allowing you to work on arm extraction or posture recovery",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "How to defend against Buggy Choke in BJJ. Recognition, escape path
       "name": "What should you do if you feel the Buggy Choke tightening and you cannot extract your arm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If arm extraction fails and the choke is tightening, you must tap immediately rather than waiting to lose consciousness. Blood chokes can cause unconsciousness within seconds once fully locked. If you still have mobility, attempt one explosive posture change or guard pass completion, but if the choke is deeply locked with full compression, tapping is the correct response. In training, there is no benefit to enduring a fully locked blood choke."
+        "text": "If arm extraction fails and the choke is tightening, you must tap immediately rather than waiting to lose consciousness. Blood chokes can cause unconsciousness within seconds once fully locked. Only while the choke is still open, change your posture or finish the pass; once it closes on both sides of your neck, tap. In training, there is no benefit to enduring a fully locked blood choke."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "How to defend against Buggy Choke in BJJ. Recognition, escape path
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke from Half Guard Defender",
-  "description": "How to defend against Buggy Choke in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "On top in Half Guard, leaning forward opens you to the Buggy Choke. Keep your arm off your own neck, swim a trapped one to your hip or posture up hard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "How to defend against Buggy Choke in BJJ. Recognition, escape path
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Buggy Choke from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard/Defender"
     }
   ]
 }
@@ -296,7 +296,7 @@ Defending the Buggy Choke requires early recognition and immediate action, becau
 
 ### 4. Turn your chin toward the choking pressure and tuck to protect your carotid arteries
 
-- **When to use**: Emergency defense when the choke is deeply locked and other options have failed—buys time but does not escape
+- **When to use**: Emergency defense when the choke is closing and other options have failed—buys time but does not escape; once it is locked, tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Reduces carotid compression temporarily, allowing you to work on arm extraction or posture recovery
 - **Risk**: This is a stalling defense only; opponent will maintain position and wait for your chin defense to fatigue

@@ -4,7 +4,7 @@
 
 ---
 title: "Spine Lock from Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Spine Lock in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Spine Lock from Truck starts with the leg hold that anchors it. Shift your hips off line, free the leg or roll through, and never bridge hard."
 ---
 
 
@@ -83,7 +83,7 @@ description: "How to defend against Spine Lock in BJJ. Recognition, escape paths
       "name": "At what point should you abandon escape attempts and tap to a spine lock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap when the attacker has established all three elements simultaneously: secure Truck leg control preventing your rotation, proper hip positioning centered over your lumbar spine, and active compression with their body weight driving downward. If your initial defensive frame has been bypassed and lateral shifting cannot displace their hips, continued resistance risks spinal injury. The decision threshold is when you feel deep, sustained lumbar pressure with no ability to redirect the force. Unlike limb submissions where you can feel incremental stages, spinal compression can transition from discomfort to injury rapidly."
+        "text": "Tap when the attacker has secure Truck leg control preventing your rotation, their hips are centered over your lumbar spine and you cannot shift them at once. Do not wait for pressure on your lower back: spinal compression can transition from discomfort to injury rapidly."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Spine Lock in BJJ. Recognition, escape paths
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spine Lock from Truck Defender",
-  "description": "How to defend against Spine Lock in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Spine Lock from Truck starts with the leg hold that anchors it. Shift your hips off line, free the leg or roll through, and never bridge hard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Spine Lock in BJJ. Recognition, escape paths
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Spine Lock from Truck",
-      "item": "https://bjjgraph.org/Submissions/Spine-Lock-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Spine-Lock/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Spine-Lock-from-Truck/Defender"
+      "item": "https://bjjgraph.org/Submissions/Spine-Lock/from-Truck/Defender"
     }
   ]
 }
@@ -156,7 +156,7 @@ description: "How to defend against Spine Lock in BJJ. Recognition, escape paths
 
 <section id="overview" class="content-section">
 
-Defending the Spine Lock requires immediate recognition and decisive action because the spinal column is uniquely vulnerable to compression injury. Unlike joint lock defenses where you can often fight through incremental pressure, spinal compression creates systemic mechanical failure across multiple vertebrae simultaneously, meaning the window between discomfort and injury is dangerously narrow. The defender's primary challenge is that the Truck position already represents a severe positional disadvantage, and the addition of spinal compression compounds the urgency.
+Defending the Spine Lock requires immediate recognition and decisive action because the spinal column is uniquely vulnerable to compression injury. Spinal compression creates systemic mechanical failure across multiple vertebrae simultaneously, meaning the window between discomfort and injury is dangerously narrow. The defender's primary challenge is that the Truck position already represents a severe positional disadvantage, and the addition of spinal compression compounds the urgency.
 
 The defensive framework centers on three sequential priorities: first, prevent full compression from being established by disrupting hip positioning; second, address the leg control that anchors the entire attack; third, create enough rotational freedom to realign the spine and escape to a recoverable position. Critically, the defender must maintain composure and avoid explosive bridging movements that can worsen spinal loading. Early recognition is paramount because once full compression is locked with proper hip positioning and rotational control, escape options become severely limited and tapping becomes the safest response.
 
@@ -289,8 +289,8 @@ Extract trapped leg from Truck hooks during the compression attempt when attacke
 
 ### 3. Delaying the tap when compression is fully locked
 
-- **Consequence**: Spinal injuries provide less warning than joint locks before permanent damage occurs. Intervertebral disc injuries and nerve impingement can result from seconds of additional resistance
-- **Correction**: Develop the judgment to recognize when escape is no longer viable. If attacker has secure leg control, proper hip positioning, and full compression established, tapping is the correct technical response.
+- **Consequence**: Spinal injuries give little warning before permanent damage occurs. Intervertebral disc injuries and nerve impingement can result from seconds of additional resistance
+- **Correction**: Develop the judgment to recognize when escape is no longer viable. If the attacker has secure leg control and proper hip positioning and you cannot shift them at once, tapping is the correct technical response.
 
 ### 4. Panicking and making explosive uncontrolled movements
 

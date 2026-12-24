@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Tap | BJJ Technique | BJJ Graph"
-description: "Master the Knee Tap takedown in BJJ. Wrestling-based technique from standing to side control with setup, execution, and defensive strategies."
+description: "The Knee Tap is a takedown from standing. You hold a collar tie, step outside their lead foot, then pull their near knee forward and drive into Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Knee Tap takedown in BJJ. Wrestling-based technique fro
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Tap",
-  "description": "Master the Knee Tap takedown in BJJ. Wrestling-based technique from standing to side control with setup, execution, and defensive strategies.",
+  "description": "The Knee Tap is a takedown from standing. You hold a collar tie, step outside their lead foot, then pull their near knee forward and drive into Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Knee Tap takedown in BJJ. Wrestling-based technique fro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Tap", "item": "https://bjjgraph.org/Transitions/Knee-Tap" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Knee Tap takedown in BJJ. Wrestling-based technique fro
   "@type": "DefinedTerm",
   "name": "Knee Tap",
   "description": "The Knee Tap is a wrestling-based takedown where you control the opponent's upper body with a collar tie while sweeping their near knee forward, collapsing their base to land directly in a dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

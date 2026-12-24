@@ -149,19 +149,19 @@ description: "Guillotine Choke from Hindulotine (attacker): Establish a chin-str
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Hindulotine",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Hindulotine"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Hindulotine/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Hindulotine/Attacker"
     }
   ]
 }

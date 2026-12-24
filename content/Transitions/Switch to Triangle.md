@@ -4,7 +4,7 @@
 
 ---
 title: "Switch to Triangle | BJJ Technique | BJJ Graph"
-description: "Master the Switch to Triangle in BJJ. Learn to chain failed attacks into triangle choke from closed guard with step-by-step execution and defense."
+description: "Switch to Triangle turns their defense of your armbar, kimura, omoplata or sweep into a new attack: angle your hips and throw a leg across their neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Switch to Triangle in BJJ. Learn to chain failed attack
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Switch to Triangle",
-  "description": "Master the Switch to Triangle in BJJ. Learn to chain failed attacks into triangle choke from closed guard with step-by-step execution and defense.",
+  "description": "Switch to Triangle turns their defense of your armbar, kimura, omoplata or sweep into a new attack: angle your hips and throw a leg across their neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Switch to Triangle in BJJ. Learn to chain failed attack
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Switch to Triangle", "item": "https://bjjgraph.org/Transitions/Switch-to-Triangle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Switch to Triangle in BJJ. Learn to chain failed attack
   "@type": "DefinedTerm",
   "name": "Switch to Triangle",
   "description": "Switch to Triangle is a closed-guard submission chain that turns an opponent's defense of a failed attack—armbar, kimura, omoplata, or sweep—into a high-percentage triangle choke entry by exploiting the arm isolation and broken posture their defense creates.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

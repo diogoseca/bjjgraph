@@ -1,7 +1,7 @@
 {
   "name": "Outside Heel Hook from Backside 50-50",
   "summary": "The Outside Heel Hook from Backside 50-50 is a rotational leg submission that controls the exposed heel while the leg clamp contains the knee line and the inside foot restricts the defender's turn.",
-  "description": "Master the Outside Heel Hook from Backside 50-50. Complete guide to rotational heel hook mechanics, safety protocols, and competition finishing strategies.",
+  "description": "The Outside Heel Hook from Backside 50-50 cups the exposed heel with your near hand, adds the far hand and keeps the leg clamp so the defender cannot turn.",
   "tags": [
     "bjj",
     "submission",
@@ -329,7 +329,7 @@
     "flashcards": [
       {
         "question": "Which structures does the outside heel hook attack, and why does that matter for safety?",
-        "answer": "The outside heel hook primarily attacks the lateral collateral ligament (LCL), the posterolateral corner structures, and can also damage the anterior cruciate ligament (ACL) and meniscus through rotational shearing forces. This is critically significant for safety because these knee ligaments provide minimal proprioceptive feedback before structural failure—unlike chokes where you feel pressure building, heel hooks can cause serious ligament tears before the defender feels significant pain. This is why controlled application and early tapping are non-negotiable.",
+        "answer": "The outside heel hook primarily attacks the lateral collateral ligament (LCL), the posterolateral corner structures, and can also damage the anterior cruciate ligament (ACL) and meniscus through rotational shearing forces. This is critically significant for safety because these knee ligaments provide minimal proprioceptive feedback before structural failure: heel hooks can cause serious ligament tears before the defender feels significant pain. This is why controlled application and early tapping are non-negotiable.",
         "safety_critical": true,
         "answer_line": "LCL tears before pain signals",
         "distractors": {
@@ -419,7 +419,7 @@
       },
       {
         "question": "Why is explosive outside heel hook application more dangerous than an armbar?",
-        "answer": "Unlike armbars where the elbow joint provides progressive pain signals through increasing extension before structural failure, knee ligaments targeted by heel hooks offer almost no graduated pain response. The ligaments can tear before the defender experiences significant discomfort. Additionally, rotational forces on the knee can damage multiple structures simultaneously (LCL, ACL, meniscus, posterolateral corner), creating compound injuries far more severe than a single-structure failure. Explosive application eliminates the defender's already-narrow window to recognize danger and tap.",
+        "answer": "Knee ligaments targeted by heel hooks offer almost no graduated pain response. The ligaments can tear before the defender experiences significant discomfort. Additionally, rotational forces on the knee can damage multiple structures simultaneously (LCL, ACL, meniscus, posterolateral corner), creating compound injuries far more severe than a single-structure failure. Explosive application eliminates the defender's already-narrow window to recognize danger and tap.",
         "safety_critical": true,
         "answer_line": "No graduated warning like armbars",
         "distractors": {
@@ -594,7 +594,7 @@
         "distractors": {
           "plausible": [
             "Tap when you feel sharp pain",
-            "Tap once grip is fully set"
+            "Tap after one more escape attempt"
           ],
           "trap": [
             "Wait it out, try to posture"

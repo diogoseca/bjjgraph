@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion from Headquarters Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Inversion from Headquarters as the top player. Covers recognition cues, pressure maintenance, counter-passing during inversions, and capitalizing on failed attempts."
+description: "Stopping Inversion from Headquarters as the passer: crossface them toward the mat, keep your weight on the trapped leg or follow the roll to their back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending the Inversion from Headquarters as the
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion from Headquarters Defender",
-  "description": "Complete guide to defending the Inversion from Headquarters as the top player. Covers recognition cues, pressure maintenance, counter-passing during inversions, and capitalizing on failed attempts.",
+  "description": "Stopping Inversion from Headquarters as the passer: crossface them toward the mat, keep your weight on the trapped leg or follow the roll to their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete guide to defending the Inversion from Headquarters as the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

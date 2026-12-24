@@ -155,7 +155,7 @@ description: "Execute the Worm Guard Sweep in BJJ. Complete offensive guide cove
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

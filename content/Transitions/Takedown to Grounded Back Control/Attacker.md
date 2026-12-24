@@ -4,7 +4,7 @@
 
 ---
 title: "Takedown to Grounded Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Takedown to Grounded Back Control in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "In the Takedown to Grounded Back Control, pull their base to the side or rear, never forward. Land them on their side and add the second hook at once."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Takedown to Grounded Back Control in BJJ. Attacking
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Takedown to Grounded Back Control Attacker",
-  "description": "How to execute Takedown to Grounded Back Control in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "In the Takedown to Grounded Back Control, pull their base to the side or rear, never forward. Land them on their side and add the second hook at once.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Takedown to Grounded Back Control in BJJ. Attacking
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -208,7 +208,7 @@ The Takedown to Grounded Back Control is the critical conversion step that trans
 
 The technique operates on a simple mechanical principle: gravity is your ally when you control the angle and speed of the fall. By breaking the opponent's base through lateral displacement, rear-directed pulling, or trip mechanics, you remove their ability to post and dictate where they land. The key differentiator between a successful mat return and a scramble is maintaining chest-to-back connection throughout the entire descent. Losing that connection, even for a fraction of a second, gives the bottom player the space they need to turn, frame, or recover guard.
 
-Strategically, this transition should be attempted when the opponent demonstrates strong upright posture, active grip fighting that threatens your harness, or when they begin loading weight to attempt a throw or reversal. The decision to take the fight down rather than pursue standing submissions reflects a positional-dominance philosophy: grounded back control with hooks is statistically the highest-percentage finishing position in competition grappling. Converting standing back exposure to grounded back control is not merely a positional improvement; it is the single most important conversion in the back attack system.
+Strategically, this transition should be attempted when the opponent demonstrates strong upright posture, active grip fighting that threatens your harness, or when they begin loading weight to attempt a throw or reversal. The decision to take the fight down rather than pursue standing submissions reflects a positional-dominance philosophy: grounded back control with hooks is one of the strongest finishing positions in grappling. Converting standing back exposure to grounded back control is not merely a positional improvement; it is the single most important conversion in the back attack system.
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 

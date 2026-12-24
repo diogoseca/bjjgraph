@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Triangle to S Mount | BJJ Technique | BJJ Graph"
-description: "Master the mounted triangle to S mount transition in BJJ. Learn systematic leg repositioning and arm isolation to convert triangle control into armbar setup."
+description: "Mounted Triangle to S Mount gives up a defended choke for an armbar position. Hold the wrist, uncross your ankles, move your legs and keep the arm isolated."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the mounted triangle to S mount transition in BJJ. Learn sy
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Triangle to S Mount",
-  "description": "Master the mounted triangle to S mount transition in BJJ. Learn systematic leg repositioning and arm isolation to convert triangle control into armbar setup.",
+  "description": "Mounted Triangle to S Mount gives up a defended choke for an armbar position. Hold the wrist, uncross your ankles, move your legs and keep the arm isolated.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the mounted triangle to S mount transition in BJJ. Learn sy
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mounted Triangle to S Mount", "item": "https://bjjgraph.org/Transitions/Mounted-Triangle-to-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the mounted triangle to S mount transition in BJJ. Learn sy
   "@type": "DefinedTerm",
   "name": "Mounted Triangle to S Mount",
   "description": "Mounted Triangle to S Mount is a positional transition where the attacker abandons a defended triangle choke and repositions both legs into S mount, preserving the existing arm isolation to convert into a higher-percentage armbar.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Backside 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against the kneebar from Backside 50-50 in BJJ. Recognition cues, escape timing, and defensive strategies for the bottom player."
+description: "Under a Kneebar from Backside 50-50, act when their heel grip appears and hips pivot. Hold your own shin or sit up and follow as their knee line control eases."
 ---
 
 
@@ -53,7 +53,7 @@ description: "How to defend against the kneebar from Backside 50-50 in BJJ. Reco
       "name": "Why must you tap as kneebar finishing pressure begins instead of trying a late escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs in less than one second. Unlike chokes where unconsciousness provides gradual warning, knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk by loading the ACL in addition to the PCL. A controlled tap preserves all ligaments; a late escape attempt risks 6-12 months of surgical recovery and potential permanent instability."
+        "text": "The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage occurs in less than one second. Knee hyperextension produces structural failure with almost no buffer zone between safe pressure and injury. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk by loading the ACL in addition to the PCL. A controlled tap preserves all ligaments; a late escape attempt risks 6-12 months of surgical recovery and potential permanent instability."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "How to defend against the kneebar from Backside 50-50 in BJJ. Reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Backside 50-50 Defender",
-  "description": "How to defend against the kneebar from Backside 50-50 in BJJ. Recognition cues, escape timing, and defensive strategies for the bottom player.",
+  "description": "Under a Kneebar from Backside 50-50, act when their heel grip appears and hips pivot. Hold your own shin or sit up and follow as their knee line control eases.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend against the kneebar from Backside 50-50 in BJJ. Reco
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Backside-50-50/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Backside-50-50/Defender"
     }
   ]
 }
@@ -176,7 +176,7 @@ Defending the kneebar from Backside 50-50 presents unique challenges because the
 
 The defender's primary advantage is that the attacker must transition from standard Backside 50-50 control to the perpendicular kneebar finishing angle, creating a brief window where knee-line and hip control is released and control is loosened. Early recognition of this transition is the single most important defensive skill. When the attacker begins securing your heel and pivoting their hips, you must immediately address the threat before the perpendicular angle, figure-four leg triangle, and heel control are all established. Once all three control elements lock in, the window for safe defense closes rapidly.
 
-Safety awareness is paramount when defending kneebars. The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage can occur in under one second. If the attacker achieves full kneebar control with locked leg triangle and tight heel grip and begins hip extension, you must tap immediately rather than risk a late explosive escape that could result in multi-ligament surgery and months of rehabilitation.
+Safety awareness is paramount when defending kneebars. The knee joint has minimal tolerance for hyperextension, and the transition from controlled pressure to catastrophic ligament damage can occur in under one second. If the attacker achieves full kneebar control with locked leg triangle and tight heel grip and pulls your leg straight, you must tap immediately rather than risk a late explosive escape that could result in multi-ligament surgery and months of rehabilitation.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 

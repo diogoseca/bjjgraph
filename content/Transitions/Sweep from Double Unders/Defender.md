@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Double Unders Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete guide to defending the Sweep from Double Unders as the top player. Learn to recognize sweep setups, maintain base, and counter-attack to complete the guard pass."
+description: "Facing a Sweep from Double Unders, post a hand and step a foot wide, or drop your hips and sprawl. Watch their hands for grips that power the reversal."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Complete guide to defending the Sweep from Double Unders as the to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Double Unders Defender",
-  "description": "Complete guide to defending the Sweep from Double Unders as the top player. Learn to recognize sweep setups, maintain base, and counter-attack to complete the guard pass.",
+  "description": "Facing a Sweep from Double Unders, post a hand and step a foot wide, or drop your hips and sprawl. Watch their hands for grips that power the reversal.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Complete guide to defending the Sweep from Double Unders as the to
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

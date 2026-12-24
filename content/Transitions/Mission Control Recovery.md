@@ -4,7 +4,7 @@
 
 ---
 title: "Mission Control Recovery | BJJ Technique | BJJ Graph"
-description: "Master Mission Control Recovery in BJJ. Learn to return to rubber guard control when a gogoplata attempt fails, preserving position and offensive cycling."
+description: "Mission Control Recovery is for a failing gogoplata. You keep the overhook, lower your hips a little, take your shin off their throat and set the guard again."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mission Control Recovery in BJJ. Learn to return to rubber 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mission Control Recovery",
-  "description": "Master Mission Control Recovery in BJJ. Learn to return to rubber guard control when a gogoplata attempt fails, preserving position and offensive cycling.",
+  "description": "Mission Control Recovery is for a failing gogoplata. You keep the overhook, lower your hips a little, take your shin off their throat and set the guard again.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Mission Control Recovery in BJJ. Learn to return to rubber 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mission Control Recovery", "item": "https://bjjgraph.org/Transitions/Mission-Control-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Mission Control Recovery in BJJ. Learn to return to rubber 
   "@type": "DefinedTerm",
   "name": "Mission Control Recovery",
   "description": "Mission Control Recovery is a rubber guard transition that returns the bottom player from a failed gogoplata attempt back to Mission Control, salvaging the position to re-cycle triangle, omoplata, and gogoplata attacks instead of conceding the guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

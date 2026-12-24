@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock Counter Roll | BJJ Technique | BJJ Graph"
-description: "Master the Estima Lock Counter Roll in BJJ. Complete guide to escaping the Estima Lock through rolling mechanics, timing, and position reversal techniques."
+description: "The Estima Lock Counter Roll has you post your free foot and roll toward the trapped one, easing the ankle twist and coming up in their half guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Estima Lock Counter Roll in BJJ. Complete guide to esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock Counter Roll",
-  "description": "Master the Estima Lock Counter Roll in BJJ. Complete guide to escaping the Estima Lock through rolling mechanics, timing, and position reversal techniques.",
+  "description": "The Estima Lock Counter Roll has you post your free foot and roll toward the trapped one, easing the ankle twist and coming up in their half guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Estima Lock Counter Roll in BJJ. Complete guide to esca
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Estima Lock Counter Roll", "item": "https://bjjgraph.org/Transitions/Estima-Lock-Counter-Roll" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Estima Lock Counter Roll in BJJ. Complete guide to esca
   "@type": "DefinedTerm",
   "name": "Estima Lock Counter Roll",
   "description": "The Estima Lock Counter Roll is a bottom escape from the Estima Lock where the trapped player rolls toward the controlled foot to neutralize ankle torque and sweep through to half guard top, reversing the leg-lock exchange.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -152,7 +152,7 @@ Success with the Estima Lock Counter Roll depends on three factors: early recogn
 
 - **Initiating the roll when the lock has already reached full submission depth**
   - Consequence: Rolling under deep submission pressure compounds rotational forces on the ankle, risking severe ligament damage or fracture as the body's momentum adds to the existing lock tension
-  - Correction: Assess lock depth honestly before committing. If counter-rotating the ankle produces sharp pain or the opponent's hip pressure has fully consolidated, tap immediately. The counter roll is only viable during the grip consolidation window, not after full pressure application.
+  - Correction: Assess lock depth honestly before committing. If counter-rotating the ankle no longer reduces the pressure, or the opponent's hip pressure has fully consolidated, tap immediately. The counter roll is only viable during the grip consolidation window, not after full pressure application.
 
 - **Failing to post with the free leg before initiating shoulder rotation**
   - Consequence: Without the free leg driving the roll, the rotation stalls midway through, leaving the practitioner in a partially inverted position with the lock still applied and no momentum to complete the escape

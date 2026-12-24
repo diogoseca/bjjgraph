@@ -150,7 +150,7 @@ description: "Half Guard to Leg Weave (attacker): Thread the arm through the ava
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
-import { journey } from "../dsl";
+import { heldReward, journey } from "../dsl";
 
 type Any = any;
 
@@ -575,7 +575,7 @@ test("no position label the graph draws carries its role", async ({ page }) => {
   // whichever way the timer fell. The pick (below) still keeps clear of every control. MUTANT (TOCR1-REDS, on the built bundle):
   // the hover label drawn with the raw title (its `main` from `splitName`, " … Top" kept) → red at "nothing is drawn where
   // " Top" would be" ({"name":513,"role":112}), 2 of 2.
-  for (let i = 0; i < 6 && (await page.locator("[data-reward-close]").isVisible()); i++) {
+  for (let i = 0; i < 6 && (await heldReward(page)); i++) {
     await j.clickByMouse("[data-reward-close]", "dismiss the harness visitor's patch")
   }
   expect(await page.evaluate(() => {

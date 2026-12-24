@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle Flatten to Side Control | BJJ Technique | BJJ Graph"
-description: "Learn Turtle Flatten to Side Control in BJJ. Step-by-step breakdown from Turtle Top to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Turtle Flatten to Side Control starts at the near hip. Hold it so they cannot turtle again, drive sideways until they are flat and slide around."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Turtle Flatten to Side Control in BJJ. Step-by-step breakdow
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle Flatten to Side Control",
-  "description": "Learn Turtle Flatten to Side Control in BJJ. Step-by-step breakdown from Turtle Top to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Turtle Flatten to Side Control starts at the near hip. Hold it so they cannot turtle again, drive sideways until they are flat and slide around.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Turtle Flatten to Side Control in BJJ. Step-by-step breakdow
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle Flatten to Side Control", "item": "https://bjjgraph.org/Transitions/Turtle-Flatten-to-Side-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn Turtle Flatten to Side Control in BJJ. Step-by-step breakdow
   "@type": "DefinedTerm",
   "name": "Turtle Flatten to Side Control",
   "description": "Turtle Flatten to Side Control is a pressure-based pass where the top player collapses a turtled opponent's four-point base with lateral hip-and-chest drive, flattening them belly-down before circling into a dominant side control pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

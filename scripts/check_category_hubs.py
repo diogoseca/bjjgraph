@@ -19,6 +19,11 @@ would write. It fails on any difference, naming the page and its first differing
 fails when it checked nothing (no categories, a category with no leaves, a missing page): a gate
 that looked at zero pages must never read like a clean pass. One positive line either way.
 
+THE LIST FOR SEARCH ENGINES (v1.425.0). Each page also carries its entries as an `ItemList` in its structured data. Its
+1,665 addresses were lower case and left the folder out, so not one named a page, and parity cannot see that: page and
+generator agreed. So this counts the addresses in each list: one per leaf, zero is a failure, and each one is the
+address of a page under content/. check_internal_links.py asks the same of the BUILT site.
+
 Stdlib only (plus the generator and scripts/_slug.py), so it runs in ci-validate.yml, which
 installs no numpy. ~0.5 s.
 
@@ -32,13 +37,24 @@ import argparse
 import collections
 import contextlib
 import io
+import json
 import os
+import re
 import sys
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
 import regenerate_category_hub_pages as hubs  # noqa: E402
+from _slug import page_url  # noqa: E402
+
+LDJSON = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
+
+
+def list_addresses(page: str) -> list:
+    """The addresses of a page's ItemList, in order."""
+    blocks = [json.loads(b) for b in LDJSON.findall(page)]
+    return [e.get("url") for b in blocks if b.get("@type") == "ItemList" for e in b["itemListElement"]]
 
 
 def check(content_dir: Path) -> tuple:
@@ -48,6 +64,7 @@ def check(content_dir: Path) -> tuple:
     gen = hubs.CategoryHubPageGenerator(source_dir=str(content_dir))
     if not gen.categories:
         return ["the generator knows no categories"], 0, 0, lines
+    pages = {page_url(p.relative_to(content_dir).with_suffix("").as_posix()) for p in content_dir.rglob("*.md")}
     for cat in gen.categories:
         with contextlib.redirect_stdout(io.StringIO()):  # the generator narrates; we report
             items = gen.scan_directory(cat)
@@ -63,9 +80,16 @@ def check(content_dir: Path) -> tuple:
         with open(committed_path, encoding="utf-8", newline="") as f:  # Path.read_text(newline=) is 3.13+
             committed = f.read()
         checked += 1
+        listed = list_addresses(committed)
+        dead = [u for u in listed if u not in pages]
+        if not listed or len(listed) != len(items):
+            problems.append(f"{cat}: the list in its structured data holds {len(listed)} address(es) for {len(items)} items")
+        if dead:
+            problems.append(f"{cat}: {len(dead)} of {len(listed)} addresses in its list name no page, e.g. {', '.join(map(str, dead[:3]))}")
+        said = f"{len(items)} items, {len(listed) - len(dead)} of {len(listed)} listed addresses are pages"
         if committed == page:
             in_sync += 1
-            lines.append(f"  {cat}: {len(items)} items, in sync")
+            lines.append(f"  {cat}: {said}, in sync")
             continue
         # LINEAR summary on purpose: a stale Transitions page is ~6,000 lines, and difflib's
         # matcher is quadratic there. The gate's verdict is the byte comparison above; this only
@@ -80,7 +104,7 @@ def check(content_dir: Path) -> tuple:
             f"({removed} line(s) committed, {added} regenerated; {len(items)} items). "
             f"First difference at line {ln}:\n      committed: {was[:160]}\n      generator: {now[:160]}"
         )
-        lines.append(f"  {cat}: {len(items)} items, STALE")
+        lines.append(f"  {cat}: {said}, STALE")
     if gen.files_needing_json_fix:
         problems.append(f"{len(gen.files_needing_json_fix)} leaf JSON file(s) failed to parse: "
                         + ", ".join(str(p) for p in gen.files_needing_json_fix[:5]))

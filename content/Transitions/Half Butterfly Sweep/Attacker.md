@@ -4,7 +4,7 @@
 
 ---
 title: "Half Butterfly Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master executing the Half Butterfly Sweep. Step-by-step guide covering underhook mechanics, butterfly hook elevation, sweep timing, and follow-through to side control top position."
+description: "The Half Butterfly Sweep shifts your hips to an angle, loads their weight onto your hook, then lifts and pulls at once so you follow them on top."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master executing the Half Butterfly Sweep. Step-by-step guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Butterfly Sweep Attacker",
-  "description": "Master executing the Half Butterfly Sweep. Step-by-step guide covering underhook mechanics, butterfly hook elevation, sweep timing, and follow-through to side control top position.",
+  "description": "The Half Butterfly Sweep shifts your hips to an angle, loads their weight onto your hook, then lifts and pulls at once so you follow them on top.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master executing the Half Butterfly Sweep. Step-by-step guide cove
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

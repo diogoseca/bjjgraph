@@ -1,6 +1,6 @@
 {
   "name": "Omoplata from Spider Guard",
-  "description": "Master the Omoplata from Spider Guard in BJJ. Complete guide covering entry mechanics, shoulder lock finish, defense strategies, and competition tactics.",
+  "description": "The Omoplata from Spider Guard pushes and pulls with your feet on their biceps until one arm gives. Keep that sleeve, bring the leg over and sit up beside it.",
   "summary": "The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to crank the trapped arm's shoulder joint.",
   "tags": [
     "bjj",
@@ -152,7 +152,7 @@
   ],
   "attacker": {
     "name": "Omoplata from Spider Guard Attacker",
-    "description": "Master attacking the Omoplata from Spider Guard. Step-by-step entry mechanics, finishing details, grip management, and chain attacks for shoulder lock success.",
+    "description": "The Omoplata from Spider Guard takes one foot off their bicep so that leg can cross the shoulder. Sit up, flatten them and lean forward, sleeve still held.",
     "overview": "Attacking the Omoplata from Spider Guard requires converting your bilateral sleeve control and foot-on-bicep positioning into a unilateral shoulder lock. The entry begins by creating asymmetric pressure - pulling one sleeve strongly while pushing the opposite bicep away - to isolate the target arm and create the angle needed to swing your leg over the opponent's shoulder. The key mechanical principle is that your spider guard already has the opponent's arm extended and controlled, making the omoplata entry a natural extension of the position rather than a dramatic change of configuration. Success depends on maintaining sleeve control throughout the transition, achieving a perpendicular hip angle to the opponent, and sitting up to apply progressive rotational pressure on the trapped shoulder joint.",
     "key_principles": [
       "Maintain the sleeve grip on the target arm throughout the entire entry sequence - releasing this grip eliminates your mechanical advantage and allows escape",
@@ -475,7 +475,7 @@
   },
   "defender": {
     "name": "Omoplata from Spider Guard Defender",
-    "description": "Learn to defend and escape the Omoplata from Spider Guard. Recognition cues, prevention strategies, escape techniques, and recovery methods for BJJ.",
+    "description": "Defending the Omoplata from Spider Guard starts when one arm is pulled harder than the other. Posture, keep your elbows in and strip the grip on your sleeve.",
     "overview": "Defending the Omoplata from Spider Guard requires understanding both early prevention and late-stage escape mechanics. The most effective defense begins before the omoplata is fully established - recognizing the setup cues from spider guard and disrupting the entry before the attacker's leg clears your shoulder. Once the leg is over and the attacker begins sitting up, escape becomes significantly more difficult and the window for safe defense narrows rapidly. The defender must prioritize posture maintenance and grip fighting in spider guard to prevent the conditions that allow the omoplata entry. When caught in a developing omoplata, the forward roll is the highest-percentage escape but must be executed before the attacker secures hip control, or it will be blocked. Understanding the progression from early defense to emergency escape is critical for surviving this submission against skilled spider guard players.",
     "key_principles": [
       "Maintain strong posture in spider guard to prevent the asymmetric pull that creates the omoplata entry angle",
@@ -593,12 +593,12 @@
       },
       {
         "question": "When should you tap to the omoplata rather than continuing to fight the submission?",
-        "answer": "Tap immediately if you feel sharp pain in the shoulder, if you feel a grinding or popping sensation in the joint, if your torso is completely flattened and the attacker has full hip control with no remaining escape options, or if the attacker begins applying finishing pressure and you cannot initiate any escape within 2-3 seconds. The shoulder joint can sustain permanent damage before you fully register the severity of the pressure. When in doubt, tap early - the position can be restarted in training but a damaged shoulder cannot.",
+        "answer": "Tap immediately if you feel pressure on the shoulder joint that you cannot relieve, if your torso is completely flattened and the attacker has full hip control, or if the attacker begins applying finishing pressure and you cannot start an escape at once. Sharp pain, grinding or popping in the joint means you are late: tap. The shoulder joint can sustain permanent damage before you fully register the severity of the pressure. When in doubt, tap early - the position can be restarted in training but a damaged shoulder cannot.",
         "safety_critical": true,
-        "answer_line": "Tap at first sharp shoulder pain",
+        "answer_line": "Tap once the pressure won't ease",
         "distractors": {
           "plausible": [
-            "Wait until the shoulder fully locks",
+            "Wait until the shoulder really hurts",
             "Tap only once the arm goes numb"
           ],
           "trap": [

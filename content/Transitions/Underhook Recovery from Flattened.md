@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Recovery from Flattened | BJJ Technique | BJJ Graph"
-description: "Master underhook recovery from flattened half guard in BJJ. Complete guide to frame creation, hip escape timing, and underhook insertion for guard recovery."
+description: "Underhook Recovery from Flattened starts by framing on hip or shoulder. Shrimp to make room, thread your arm under their far armpit and turn onto your side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master underhook recovery from flattened half guard in BJJ. Comple
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Recovery from Flattened",
-  "description": "Master underhook recovery from flattened half guard in BJJ. Complete guide to frame creation, hip escape timing, and underhook insertion for guard recovery.",
+  "description": "Underhook Recovery from Flattened starts by framing on hip or shoulder. Shrimp to make room, thread your arm under their far armpit and turn onto your side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master underhook recovery from flattened half guard in BJJ. Comple
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook Recovery from Flattened", "item": "https://bjjgraph.org/Transitions/Underhook-Recovery-from-Flattened" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master underhook recovery from flattened half guard in BJJ. Comple
   "@type": "DefinedTerm",
   "name": "Underhook Recovery from Flattened",
   "description": "Underhook Recovery from Flattened is a half guard escape where the bottom player uses frames and incremental hip escapes to thread a deep underhook under the top player's far armpit, converting a pinned survival position into active half guard offense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

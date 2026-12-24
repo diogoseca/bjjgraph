@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Harness Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete guide to executing the Bow and Arrow Choke from Harness. Master collar grip transitions, leg hook mechanics, and extension finishing details."
+description: "The Bow and Arrow Choke from Harness has one risky moment, when your hand leaves the seatbelt for the lapel. Stay chest to back and keep the underhook."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Bow and Arrow Choke from Harness. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Harness Attacker",
-  "description": "Complete guide to executing the Bow and Arrow Choke from Harness. Master collar grip transitions, leg hook mechanics, and extension finishing details.",
+  "description": "The Bow and Arrow Choke from Harness has one risky moment, when your hand leaves the seatbelt for the lapel. Stay chest to back and keep the underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Complete guide to executing the Bow and Arrow Choke from Harness. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Harness",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Harness"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Harness"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Harness/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Harness/Attacker"
     }
   ]
 }

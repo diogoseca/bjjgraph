@@ -121,7 +121,7 @@ description: "Defend against the Smash Pass from X-Guard. Learn to recognize pre
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

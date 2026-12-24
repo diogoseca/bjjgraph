@@ -161,7 +161,7 @@ description: "Execute the Squid Guard Sweep with precision. Step-by-step guide c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

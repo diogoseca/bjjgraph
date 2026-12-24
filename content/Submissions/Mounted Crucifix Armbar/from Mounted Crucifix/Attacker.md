@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Armbar from Mounted Crucifix Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Mounted Crucifix Armbar as the attacker. Step-by-step arm isolation, wrist control, hip pivot mechanics, and finishing details for BJJ."
+description: "The Mounted Crucifix Armbar starts with their arms already trapped by your legs. Keep that hold, take one wrist, pivot to that side and straighten the arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Mounted Crucifix Armbar as the attacker. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Armbar from Mounted Crucifix Attacker",
-  "description": "Learn to execute the Mounted Crucifix Armbar as the attacker. Step-by-step arm isolation, wrist control, hip pivot mechanics, and finishing details for BJJ.",
+  "description": "The Mounted Crucifix Armbar starts with their arms already trapped by your legs. Keep that hold, take one wrist, pivot to that side and straighten the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the Mounted Crucifix Armbar as the attacker. Step
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mounted Crucifix Armbar from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar-from-Mounted-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar/from-Mounted-Crucifix/Attacker"
     }
   ]
 }

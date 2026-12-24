@@ -9,9 +9,11 @@ import { test, expect, type Page } from "@playwright/test"
  *   ONCE    the hand, the film and the article, once seen, are seen on every later frame, stand where they first stood, and never
  *           grow fainter
  *   WHOLE   they are first seen together (a slow article comes later, alone, and moves nothing)
+ *   WITH IT the hand's own ✕ is seen on no frame without its hand (until v1.425.0 it stood there first, alone)
  *   WORDS   "Loading the complete article…" is on screen in no frame
- *   TURN    from the first frame that names the place to the last, its dot stands within 2% of the screen of where it ends (so the map's
- *           names of the dealt moves, the place's own among them on a submission's page, may not show during the glide either)
+ *   TURN    from the first frame that names the place to the last, its dot stands within 2% of the screen of where it ends
+ *   QUIET   from the pick until the map names the place it writes no other name (v1.424.3: the dealt moves' names in the glide were red only when one of
+ *           them had the place's own name)
  *   NAMED   ...every one of those frames names it, and the camera only ever comes closer
  *   STEADY  ...and the name stands beside its dot in one layout: it never jumps (it moves only as its orbs grow)
  *   LIMIT   no wait is without an end (v1.422.0): choices that do not come leave the article and the line that says so on the screen
@@ -31,7 +33,7 @@ import { test, expect, type Page } from "@playwright/test"
  * RED BEFORE: all 16 of the first four tests on v1.417.0's app, the slow question on both place pages, the attacker's page and the
  * hand dealt before the first frame on this change's own drafts. MUTANTS of the served bundle, each red at the claim named here (rows
  * `open-*` of tests/artifacts/neural_app_mutants.mjs): the board let in unplaced (ONCE), its question's file not waited for (ONCE), the
- * glide as long as the zoom (TURN), the moves named in the glide (TURN), the place named at its end (SOON), the film's file asked late
+ * glide as long as the zoom (TURN), the moves named in the glide (QUIET), the place named at its end (SOON), the film's file asked late
  * (EARLY), reduced motion ignored (CALM), a submission's second step ending the opening; by hand in
  * reader.js, the loading line drawn (WORDS); by hand in neural.js, a focus taken whoever holds it (FOCUS), and rows too: an answer taken unseen
  * (UNSEEN), the focus not asked for again (FOCUS). LIMIT, FOCUS, SAID, LINE and UNSEEN were red on this change's first heads.
@@ -45,7 +47,7 @@ const SIZES = [{ name: "phone", width: 390, height: 691, touch: true }, { name: 
 const PLACE = "/Positions/Mount/Top"
 
 type Part = { o: number; x: number; y: number } | null
-type Frame = { t: number; opening: boolean; hand: Part; film: Part; article: Part; words: boolean; cam: { cx: number; cy: number; vw: number; a: number; now: number } | null; said: { a: number; text: string; x: number; y: number }[] }
+type Frame = { t: number; opening: boolean; hush: boolean; hand: Part; close: Part; film: Part; article: Part; words: boolean; cam: { cx: number; cy: number; vw: number; a: number; now: number } | null; said: { a: number; text: string; x: number; y: number }[] }
 
 /** Runs before any script of the page: one entry a frame, what a person sees of each part and what the map's canvas wrote. */
 const LOG = () => {
@@ -63,7 +65,7 @@ const LOG = () => {
   const look = () => {
     const a = w.__neural, art = a?._reader?.articleEl as HTMLElement | undefined, ready = a?._reader?.root?.dataset.readerReady === "true"
     const line = art?.querySelector("[role=status]") as HTMLElement | null
-    L.push({ t: Math.round(performance.now() - t0), opening: !!a?._camOpen, hand: a?.optionsRef?.current?.querySelector("[data-tech]") ? part(a.optionsRef.current) : null, film: part(a?._landFilmEl),
+    L.push({ t: Math.round(performance.now() - t0), opening: !!a?._camOpen, hush: a?._arriveLabelT != null && a.now < a._arriveLabelT, hand: a?.optionsRef?.current?.querySelector("[data-tech]") ? part(a.optionsRef.current) : null, close: part(a?._handCloseEl), film: part(a?._landFilmEl),
       // the article's first part, wherever it is laid: on a phone it starts under the fold
       article: ready ? part([...art!.querySelectorAll("h2,h3,p")].find((e) => (e as HTMLElement).offsetHeight) as HTMLElement, true) : null, words: !!line && !!part(line, true),
       cam: a?.cam && a._fr?.drawn ? { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, a: a.alpha, now: a.now } : null, said: said.splice(0) })
@@ -111,6 +113,8 @@ function comesOnce(r: Run, later = false) {
   expect.soft(Math.abs(first.hand - first.film), "WHOLE: the hand and the film are first seen together").toBeLessThanOrEqual(1)
   if (later) expect.soft(first.article, "premise: the article is the late one").toBeGreaterThan(first.hand + 5)
   else expect.soft(Math.abs(first.hand - first.article), "WHOLE: ...and so is the article").toBeLessThanOrEqual(1)
+  expect.soft(z.close, "premise: the hand's own ✕ is there at the end").not.toBeNull()
+  expect.soft(F.filter((f) => f.close && f.close.o > (f.hand?.o ?? 0) + 0.01).map((f) => [f.t, f.close!.o, f.hand?.o ?? null]).slice(0, 4), "WITH IT: the hand's ✕ stands on no frame without its hand, or stronger than it").toEqual([])
   expect.soft(F.filter((f) => f.words).map((f) => f.t).slice(0, 4), "WORDS: the loading line is on screen in no frame").toEqual([])
   return first
 }
@@ -121,6 +125,10 @@ function turns(r: Run) {
   const names = (f: Frame) => f.said.some((s) => s.text === r.name && s.a > 0.05)
   const i = F.findIndex(names)
   expect(i, "premise: the map names the place, and not on its first frame").toBeGreaterThan(0)
+  // (read on the app's own moment, not on the name's first visible frame: the name fades in, its neighbours are there at once)
+  const hush = F.filter((f) => f.hush)
+  expect(hush.length, "premise: the map was drawn between the pick and the moment it names the place").toBeGreaterThan(0)
+  expect.soft(hush.flatMap((f) => f.said.map((s) => `${f.t} ${s.text}`)).slice(0, 4), "QUIET: until the map names the place it writes no other name").toEqual([])
   const lit = F.slice(i).filter((f) => f.said.length)   // (a frame the sleeping map did not draw wrote nothing)
   const off = lit.map((f) => ({ t: f.t, x: Math.round(at(f).x - end.x), y: Math.round(at(f).y - end.y) })).filter((d) => Math.abs(d.x) > 0.02 * r.W || Math.abs(d.y) > 0.02 * r.H)
   expect.soft(off.slice(0, 4), `TURN: from its first named frame the dot stands within 2% of where it ends (${Math.round(end.x)}, ${Math.round(end.y)})`).toEqual([])
@@ -307,5 +315,231 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
     await page.goto(at + "Attacker", { waitUntil: "commit" })
     await expect.poll(() => first, { message: "one of the two went first", timeout: 30_000 }).not.toBe("")
     expect(first, "the choices did not wait for the reader").toBe("choices")
+  })
+})
+
+/**
+ * THE OUTLINE BEFORE THE MAP (v1.425.0). From its first paint until its app can draw, a page shows the outline of its own map, dot for
+ * dot where the map will stand (source/quartz/opening.inline.ts; the dots themselves, their frame and their weight:
+ * tests/opening_outline.test.mjs). Read off the screen's pixels:
+ *   IN PLACE  one frame at a time, from the page without its app or its styles to the map alone: the dots are there on every one, and none takes a step
+ *             while the map takes over (its first 12 frames, the late second one among them)
+ *   QUIET     no words and no spinner stand in it; a screen reader is told that the graph is loading
+ *   LEAVES    whatever fails (the app's script, its data, its start, a frame of its map), no outline is left over the article or the app
+ *   CALM      reduced motion: the page's colour alone, and after a second the words (in high contrast too); nothing under the map
+ *   BY THE CLOCK  on a slow machine the outline leaves in the same time, not in the same number of frames
+ *   PLAIN     a reader without script gets the page as it was
+ * RED BEFORE: all but PLAIN on v1.422.0's page, which has no outline; its late second frame brought the map 7 to 14 % closer in one step.
+ * MUTANTS: rows `outline-*` of tests/artifacts/neural_app_mutants.mjs, and four by hand in the served prescript.js (named there).
+ */
+const SHOWN = () => /url\("([^"]+)"\)/.exec(getComputedStyle(document.body).backgroundImage)?.[1]
+type Dots = { box: number[]; at: number[][] }
+type Cam = { cx: number; cy: number; vw: number }
+/** The outline the page shows, from its own file. */
+async function outline(page: Page): Promise<Dots> {
+  await page.waitForFunction(() => document.body && document.documentElement.dataset.variant === "neural", undefined, { polling: 50 })
+  const url = await page.evaluate(SHOWN)
+  expect(url, "premise: the page shows an outline").toBeTruthy()
+  const svg = await (await page.request.get(url!)).text(); let x = 0, y = 0
+  return { box: svg.match(/viewBox="([^"]+)"/)![1].split(" ").map(Number), at: [...svg.matchAll(/[Mm](-?\d+) ?(-?\d+)h0/g)].map((m) => [(x += +m[1]), (y += +m[2])]) }
+}
+const frameOf = (d: Dots): Cam => ({ cx: d.box[0] + d.box[2] / 2, cy: d.box[1] + d.box[3] / 2, vw: d.box[2] })
+/** How far the outline's dots stand out from the ground on the screen as it is, under a camera: the middle one of those in sight. */
+async function lit(page: Page, d: Dots, cam: Cam) {
+  const cdp = ((page as W).__cdp ??= await page.context().newCDPSession(page))   // (not page.screenshot: it waits for frames the test holds)
+  const shot = (await cdp.send("Page.captureScreenshot", { format: "png" })).data
+  return page.evaluate(async ({ shot, at, cam }) => {
+    const im = new Image(); im.src = "data:image/png;base64," + shot; await im.decode()
+    const c = document.createElement("canvas"); c.width = im.width; c.height = im.height
+    const g = c.getContext("2d", { willReadFrequently: true })!; g.drawImage(im, 0, 0)
+    const px = g.getImageData(0, 0, im.width, im.height).data, r = im.width / innerWidth, light = (x: number, y: number) => { const i = 4 * (y * im.width + x); return (px[i] + px[i + 1] + px[i + 2]) / 3 }
+    const mid = (a: number[]) => a.sort((p, q) => p - q)[a.length >> 1], ground: number[] = []
+    for (let i = 0; i < im.width * im.height; i += 97) ground.push(light(i % im.width, Math.floor(i / im.width)))
+    const wrap = (window as any).__neural?.wrapRef?.current, ground0 = (e: Element) => e === wrap || e.tagName === "CANVAS" || e === document.body || e === document.documentElement
+    // (what lies over a dot hides it only if it can be seen itself: a board not up yet lies there at opacity 0)
+    const seen = (e: Element | null) => { let o = 1; for (; e; e = e.parentElement) o *= +getComputedStyle(e).opacity; return o > 0.02 }
+    const bare = (x: number, y: number) => document.elementsFromPoint(x, y).every((e) => ground0(e) || !seen(e))
+    const on = at.map(([x, y]) => [(x - cam.cx) * innerWidth / cam.vw + innerWidth / 2, (y - cam.cy) * innerWidth / cam.vw + innerHeight / 2])
+      .filter(([x, y]) => x > 3 && y > 3 && x < innerWidth - 3 && y < innerHeight - 3 && bare(x, y))
+      .map(([x, y]) => { let most = 0; for (let i = -1; i < 2; i++) for (let j = -1; j < 2; j++) most = Math.max(most, light(Math.round(x * r) + i, Math.round(y * r) + j)); return most })
+    const floor = mid(ground)
+    return { n: on.length, on: on.length ? mid(on) - floor : 0, ground: floor }
+  }, { shot, at: d.at, cam })
+}
+/** Every frame a page asks for is kept until `__step(ms)` runs it, `ms` later on its clock: one frame, one look. */
+const STEPPED = () => {
+  const w = window as W, kept = new Map<number, FrameRequestCallback>(); let id = 0, at = 0, u = 0.37
+  Math.random = () => (u = (u * 9301 + 0.49297) % 1)
+  w.requestAnimationFrame = (cb: FrameRequestCallback) => (kept.set(++id, cb), id)
+  w.cancelAnimationFrame = (n: number) => void kept.delete(n)
+  w.__step = (ms: number) => {
+    at = at ? at + ms : performance.now(); const run = [...kept.values()]; kept.clear(); run.forEach((cb) => cb(at))
+    const a = w.__neural; return { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, alpha: a.alpha, drawn: a._frameN || 0 }
+  }
+}
+/** What the app draws of the outline, one entry a frame: a dot's width on the screen and its strength. */
+const OUTLINED = () => {
+  const w = window as W, P = CanvasRenderingContext2D.prototype as W, real = P.stroke; w.__outlined = []
+  P.stroke = function (...a: W[]) { if (this === w.__neural?.ctx && this.lineCap === "round" && this.lineWidth === 18) w.__outlined.push({ px: 18 * this.getTransform().a / devicePixelRatio, a: +/([\d.]+)\)$/.exec(String(this.strokeStyle))![1] }); return real.apply(this, a) }
+}
+const GRAPH = "**/static/neural/graph-data*.json*", APP = "**/static/neural/app/neural.js*"
+const status = (page: Page) => page.getByRole("status").filter({ hasText: "Loading the graph" })
+const gate = async (page: Page, url: string) => { let open!: () => void; const held = new Promise<void>((r) => { open = r }); await page.route(url, async (r) => { await held; await r.continue().catch(() => {}) }); return open }
+
+for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`the outline, ${path === "/" ? "the front page" : "a place's own page"}, ${size.name}`, () => {
+  test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
+  test("IN PLACE: from the first paint to the map alone the dots are there on every frame, and none takes a step", async ({ page }) => {
+    await page.addInitScript(STEPPED)
+    const sheet = await gate(page, "**/static/neural/app/neural.css*"), app = await gate(page, APP), graph = await gate(page, GRAPH)
+    await page.goto(path, { waitUntil: "commit" })
+    const d = await outline(page), own = frameOf(d)
+    await expect.poll(async () => (await lit(page, d, own)).on, { message: "the dots stand out from the page's colour before the app's script is in", timeout: 20_000 }).toBeGreaterThan(30)
+    const first = await lit(page, d, own)
+    expect(first.n, "premise: most dots are in sight").toBeGreaterThan(0.8 * d.at.length)
+    sheet(); await page.waitForFunction(() => [...document.styleSheets].some((s) => s.href?.includes("neural.css")), undefined, { polling: 50 })
+    const styled = await lit(page, d, own)
+    expect(Math.abs(styled.on - first.on) + Math.abs(styled.ground - first.ground), "the app's styles move nothing").toBeLessThan(3)
+    app(); await expect(status(page), "premise: the app is there, its graph is not").toBeAttached({ timeout: 30_000 })
+    expect(await status(page).evaluate((e) => [+getComputedStyle(e).opacity, e.getAnimations().length]), "QUIET: no words on the screen, and none on their way").toEqual([0, 0])
+    const mounted = await lit(page, d, own)
+    expect(Math.abs(mounted.on - first.on) + Math.abs(mounted.ground - first.ground), "the app comes without covering them").toBeLessThan(3)
+    graph(); await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
+    // the frame after the first comes late: the graph is read in, the reader asked for (0.33 s measured, here and on a phone's page)
+    const looks: (Cam & { alpha: number; on: number; n: number; ground: number })[] = [], close = 12
+    for (const [i, ms] of [0, 340, ...Array(close - 2).fill(1000 / 60), ...Array(24).fill(50)].entries()) {
+      const cam = await page.evaluate((ms) => (window as W).__step(ms), ms)
+      if (i < close || i % 3 === 2) looks.push({ ...cam, ...(await lit(page, d, cam)) })   // (every frame of the hand-over, then one in three)
+    }
+    const W = size.width, H = size.height, at = (c: Cam, p: number[]) => [(p[0] - c.cx) * W / c.vw + W / 2, (p[1] - c.cy) * W / c.vw + H / 2]
+    const step = looks.slice(1).map((c, i) => Math.max(...d.at.map((p) => { const a = at(looks[i], p), b = at(c, p); return a[0] < 0 || a[0] > W || a[1] < 0 || a[1] > H ? 0 : Math.hypot(a[0] - b[0], a[1] - b[1]) / W })))
+    console.log(`outline ${first.on.toFixed()} on ${first.ground.toFixed()}; then (alpha, light, dots in sight, step %): ` + looks.map((l, i) => `${l.alpha.toFixed(2)} ${l.on.toFixed()} ${l.n} ${i ? (100 * step[i - 1]).toFixed(1) : "-"}`).join(" | "))
+    expect(looks.at(-1)!.alpha, "premise: followed until the map stands alone").toBe(1)
+    const start = Math.max(...d.at.map((p) => { const a = at(own, p), b = at(looks[0], p); return Math.hypot(a[0] - b[0], a[1] - b[1]) }))
+    expect(start, "IN PLACE: the map's first frame stands where the outline stood (px)").toBeLessThan(1)
+    expect(Math.abs(looks[0].on - mounted.on), `...and as bright (${mounted.on.toFixed()} then ${looks[0].on.toFixed()})`).toBeLessThan(0.15 * mounted.on)
+    expect(looks[0].ground, "...on the same colour").toBe(mounted.ground)
+    expect(Math.min(...looks.map((l) => l.ground)), "...which no later frame loses (the map's own lines only make it lighter)").toBe(mounted.ground)
+    expect.soft(step.slice(0, close - 1).filter((s) => s > 0.015), "IN PLACE: no dot takes a step from one frame to the next (share of the width)").toEqual([])
+    // (from 1.15 px a unit on a pair's two orbs part, and the place between them is dark: the map's own look, `kLOD`)
+    const wide = looks.filter((l) => W / l.vw < 1.15); expect(wide.length, "premise: most frames show the pairs as one orb").toBeGreaterThan(15)
+    expect.soft(wide.filter((l) => l.on < 0.75 * mounted.on).map((l) => [l.alpha, Math.round(l.on)]), "IN PLACE: no frame without them").toEqual([])
+  })
+})
+
+// A SLOW MACHINE. The outline leaves by the clock, as the map comes closer, not by the number of frames: at 5 a second it stood for 2.8 s, its
+// dots grown to pale discs of 46 px on a phone and 75 on a computer (tests/camera_opening.test.mjs has the same without a browser)
+for (const size of SIZES) for (const path of ["/", PLACE]) for (const fps of [10, 5]) test.describe(`${path === "/" ? "the front page" : "a place's own page"}, ${size.name}, ${fps} frames a second`, () => {
+  test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
+  test("BY THE CLOCK: the outline is gone in 1.5 s, never wider and stronger than on the map's first frame, and none is left when the camera lands", async ({ page }) => {
+    await page.addInitScript(STEPPED); await page.addInitScript(OUTLINED)
+    await page.goto(path, { waitUntil: "commit" })
+    await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
+    const seen: { t: number; px: number; a: number }[] = [], late: { t: number; px: number; a: number }[] = []; let alpha = 0, landed = 0
+    for (let i = 0; i < 12 * fps && (landed < 3 || i < 3 * fps); i++) {
+      const f = await page.evaluate((ms) => { const w = window as W, a = w.__neural; w.__outlined.length = 0; const c = w.__step(ms); return { alpha: c.alpha, landed: a.focusIdx >= 0 && (!a._camOpen || !!a._camOpen.landed), drew: w.__outlined[0] } }, i ? 1000 / fps : 0)
+      alpha = f.alpha; if (f.landed) landed++
+      if (f.drew) { seen.push({ t: i / fps, ...f.drew }); if (f.landed) late.push(seen.at(-1)!) }
+      await page.waitForTimeout(1000 / fps)   // each frame lasts as long on the wall too: a landing waits for files, and 12 s of frames can be stepped through in one
+    }
+    expect(landed, "premise: the camera has landed").toBeGreaterThan(2)
+    expect.soft(late, "BY THE CLOCK: nothing of it is left when the camera has landed").toEqual([])
+    expect(alpha, "premise: the map has come up").toBe(1)
+    expect(seen.length, "premise: the outline was drawn on more than one frame").toBeGreaterThan(3)
+    console.log(`${fps}/s (s, px, strength): ` + seen.map((f) => `${f.t.toFixed(1)} ${f.px.toFixed(0)} ${f.a.toFixed(2)}`).join(" | "))
+    expect.soft(seen.at(-1)!.t, "BY THE CLOCK: its last frame (s)").toBeLessThan(1.5)
+    expect.soft(seen.filter((f) => f.px * f.a > 1.05 * seen[0].px * seen[0].a).map((f) => [f.t, Math.round(f.px), f.a]), "BY THE CLOCK: frames on which its dots weigh more than on the first (s, px, strength)").toEqual([])
+  })
+})
+
+// WHATEVER FAILS. Each fails in the way named, on a place's own page; the article is the page then, as it was before the outline
+for (const [what, url, answer] of [
+  ["the app's script does not come", APP, null], ["the app's script is broken", APP, "throw new Error('broken')"],
+  ["the graph does not come", GRAPH, null], ["the graph is broken", GRAPH, '{"nodes":7}'],
+] as const) test(`LEAVES: ${what}: the article stands, without the outline`, async ({ page }) => {
+  let asked = 0, fail!: () => void; const seen = new Promise<void>((r) => { fail = r })
+  await page.route(url, async (r) => { asked++; await seen; await (answer == null ? r.abort() : r.fulfill({ contentType: url === APP ? "text/javascript" : "application/json", body: answer })) })
+  await page.goto(PLACE, { waitUntil: "commit" })
+  await outline(page); fail()
+  await expect(page.locator("article").first()).toBeVisible({ timeout: 30_000 })
+  expect(asked, "premise: it was asked for").toBeGreaterThan(0)
+  expect(await page.evaluate(SHOWN), "no outline under the article").toBeUndefined()
+})
+
+test("LEAVES: a map whose frames fail: the app stands on its own colour, not on the outline", async ({ page }) => {
+  await page.addInitScript(() => { const w = window as W, P = CanvasRenderingContext2D.prototype as W, real = P.fillRect; P.fillRect = function (...a: W[]) { if (this === w.__neural?.ctx) { w.__failed = (w.__failed || 0) + 1; throw new Error("no frame") } return real.apply(this, a) } })
+  await page.goto(PLACE, { waitUntil: "commit" })
+  const d = await outline(page)
+  await page.waitForFunction(() => (window as W).__failed > 3, undefined, { timeout: 30_000, polling: 50 })
+  const left = await lit(page, d, frameOf(d))
+  expect(left.n, "premise: the dots' places are in sight").toBeGreaterThan(40)
+  expect(left.on, "nothing of the outline").toBeLessThan(3)
+})
+
+test("LEAVES: an app that cannot start: the box that says so covers the outline, and Retry brings the app", async ({ page }) => {
+  await page.goto(PLACE, { waitUntil: "commit" })
+  await page.evaluate(() => localStorage.setItem("bjj-neural-owner:guest:progress", "{broken"))
+  await page.goto(PLACE, { waitUntil: "commit" })
+  const box = page.locator("#neural-progress-recovery")
+  await expect(box).toBeVisible({ timeout: 30_000 })
+  const d = await outline(page)
+  expect((await lit(page, d, frameOf(d))).n, "none of its dots is in sight beside the box").toBe(0)
+  await page.evaluate(() => localStorage.removeItem("bjj-neural-owner:guest:progress"))
+  await box.getByRole("button", { name: "Retry" }).click()
+  await expect(box).toHaveCount(0)
+  await page.waitForFunction(() => (window as W).__neural?._fr?.drawn > 0, undefined, { timeout: 30_000 })
+})
+
+test("the outline stands again when the app comes back on the next page", async ({ page }) => {
+  await page.goto(PLACE, { waitUntil: "commit" })
+  await page.waitForFunction(() => (window as W).__neural?._fr?.drawn > 3 && (window as W).spaNavigate, undefined, { timeout: 30_000 })
+  const before = await page.evaluate(SHOWN), graph = await gate(page, GRAPH)
+  await page.evaluate(() => { (window as W).__was = (window as W).__neural; void (window as W).spaNavigate(new URL("/Positions/Side-Control", location.href)) })
+  await page.waitForFunction(() => (window as W).__neural && (window as W).__neural !== (window as W).__was, undefined, { timeout: 30_000 })
+  expect(await page.evaluate(SHOWN)).toBe(before)
+  await expect(status(page), "premise: the graph is on its way once more").toBeAttached()
+  const d = await outline(page)
+  await expect.poll(async () => (await lit(page, d, frameOf(d))).on, "and its dots are in sight").toBeGreaterThan(30)
+  graph(); await page.waitForFunction(() => (window as W).__neural?._fr?.drawn > 0, undefined, { timeout: 30_000 })
+})
+
+/** The words that say so: nobody is left before a page with nothing to see on it, and a fast one shows none (a spinner turned there until v1.425.0). */
+async function words(page: Page) {
+  const w = await status(page).evaluate((e) => {
+    const A = e.getAnimations({ subtree: true }), at = (ms: number) => { A.forEach((x) => { x.pause(); x.currentTime = ms }); return +getComputedStyle(e).opacity }
+    const shown = [0, 900, 1100, 9000].map(at), r = document.createRange(); r.selectNodeContents(e); const b = r.getBoundingClientRect()
+    return { shown, parts: e.childElementCount, middle: [b.left + b.width / 2 - innerWidth / 2, b.top + b.height / 2 - innerHeight / 2].map((v) => Math.abs(Math.round(v))) }
+  })
+  expect(w.shown, "WORDS: not at once; after a second they stand, at full strength").toEqual([0, 0, 1, 1])
+  expect(w.parts, "...nothing turns beside them").toBe(0)
+  expect(Math.max(...w.middle), "...in the middle of the screen (px off)").toBeLessThan(3)
+}
+test("high contrast: the outline is faint dots on white there, so after a second the words say that the graph is loading", async ({ page }) => {
+  await page.emulateMedia({ forcedColors: "active" })
+  const graph = await gate(page, GRAPH)
+  await page.goto("/", { waitUntil: "commit" })
+  await expect(status(page)).toBeAttached({ timeout: 30_000 })
+  await words(page); graph()
+  await expect(status(page), "...and they are gone with the map").toHaveCount(0, { timeout: 30_000 })
+})
+
+test("CALM: reduced motion: the page's colour alone, then, after a second, the words that the graph is loading; no picture under the map", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" }); await page.addInitScript(STEPPED); await page.addInitScript(OUTLINED)
+  const graph = await gate(page, GRAPH)
+  await page.goto("/", { waitUntil: "commit" })
+  await expect(status(page)).toBeAttached({ timeout: 30_000 })
+  expect(await page.evaluate(() => { const s = getComputedStyle(document.body); return [s.backgroundImage, s.backgroundColor] })).toEqual(["none", "rgb(26, 26, 46)"])
+  await words(page)
+  graph(); await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
+  for (let i = 0; i < 12; i++) await page.evaluate(() => (window as W).__step(50))
+  expect(await page.evaluate(() => (window as W).__outlined.length), "the app draws no outline either").toBe(0)
+  await expect(status(page), "...and the words are gone").toHaveCount(0)
+})
+
+test.describe("without script", () => {
+  test.use({ javaScriptEnabled: false })
+  for (const path of ["/", PLACE]) test(`PLAIN: ${path}: the page is its article, on its own colour`, async ({ page }) => {
+    await page.goto(path)
+    await expect(page.locator("article").first()).toBeVisible()
+    expect(await page.content(), "nothing of the outline in the page a crawler reads").not.toContain("static/opening")
   })
 })
