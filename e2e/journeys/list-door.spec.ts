@@ -27,7 +27,8 @@ import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-au
  *  11. the first search builds its list again when the alias file lands, and the door opened before that stays as the next cards land,
  *      moved to its star's new place, the star saying that its menu is open;
  *  12. a class refused while the mail of a sign-up is out is not kept by the confirmation;
- *  13. the door of 5 stays too when the drawer's list is built again under it (the concepts' index lands) and the next cards land.
+ *  13. the door of 5 stays too when the drawer's list is built again under it (the concepts' index lands) and the next cards land;
+ *  14. the class open in two tabs, kept from the first by a log-in: the second, still a guest's, keeps no second copy of it (v1.424.5).
  * WHO MEETS IT (a build with no accounts, an account played offline, a sign-in being verified) and which tab the menu opens in are
  * rules, in tests/list_door.test.mjs.
  *
@@ -495,6 +496,42 @@ for (const v of VIEWS) test.describe(v.name, () => {
 
 /** THE FORM'S TWO SMALL CONTROLS (v1.418.2): "Log in" / "Create account" under it, 14 px of words, and the × at its top. A thumb's 44 px of
  *  room each, 8 px past the words at least, all of it theirs; every other control keeps its own; and nothing drawn has moved. */
+/** RED BEFORE (v1.424.1's build): two lists, after the second tab is loaded again. Each tab writes 0.4 s after a change, as it does for a
+ *  player and not at once, as it does in test mode: written at once, a second copy could not be told from the first (`playersWrites`).
+ *  The rules, with both tabs signed in and with a service that does not answer: tests/list_door.test.mjs 8 and 8b. */
+test.describe("two tabs, 390x631 touch", () => {
+  test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
+  /** `_saveProgress` itself, told for its own length that this is no test: on the class, so an instance mounted later has it too */
+  const playersWrites = (page: Page) => page.evaluate(() => {
+    const P = Object.getPrototypeOf((window as W).__neural), save = P._saveProgress
+    P._saveProgress = function (this: W) { this.isTest = () => false; try { return save.call(this) } finally { delete this.isTest } }
+  })
+  test("14. a class open in two tabs, kept from the first by a log-in: Save in the second, still a guest's, keeps no second copy", async ({ page, context }) => {
+    const { blob, want } = await classArrives(page), shell = readFileSync(resolve(PUBLIC, "l.html"))
+    const two = await context.newPage()
+    await two.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
+    const serve = async (p: Page) => { await service(p); await p.route("**/l/*", (r) => r.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: shell })) }
+    await journey(two).boot(`/l/${blob.code}`, { initialState: PRACTISED, beforeNavigate: serve })
+    await waitNeuralAuthOwner(two, null)
+    await playersWrites(page); await playersWrites(two)
+    await page.bringToFront(); await saveAtTheDoor(page, true); await logInFromDoor(page, true)
+    await keptOnce(page, [want], "the first tab")
+    await two.bringToFront()
+    expect([(await onOffer(two)).class, await two.evaluate(() => (window as W).__neural._progressOwner.kind)], "premise: the second tab heard of no sign-in, and offers the class").toEqual([[...want].sort(), "guest"])
+    if (!(await two.evaluate(() => !!(window as W).__neural.deckShown))) await press(two, "[data-share-open]", "the class's cue", true)
+    await press(two, "[data-shared-save]", "Save, in the second tab", true)
+    await waitNeuralAuthOwner(two, A)
+    await expect.poll(async () => (await onOffer(two)).class, { message: "the class is off the second tab's offer", timeout: 20_000 }).toEqual([])
+    await two.waitForTimeout(1200)
+    const copies = async (p: Page) => (await lists(p)).map((l: W) => [...l.items].sort().join(" "))
+    expect(await copies(two), "one list of it in the second tab").toEqual([[...want].sort().join(" ")])
+    await two.evaluate(() => { sessionStorage.setItem("__ng_keep", "1"); (window as W).__old = 1; location.reload() })   // (a load without `__ng_keep` starts from an empty browser)
+    await two.waitForFunction(() => !(window as W).__old && !!(window as W).__neural, undefined, { timeout: 60_000 })
+    await waitNeuralAuthOwner(two, A); await two.waitForTimeout(1200)
+    expect(await copies(two), "loaded again, once a guest's copy has joined the account: still one").toEqual([[...want].sort().join(" ")])
+  })
+})
+
 for (const [w, h] of [[390, 631], [320, 568], [1280, 800]]) test(`10. the sign-in form's small controls take a press over 44 px, and nothing else loses its own (${w}x${h})`, async ({ page }) => {
   await page.setViewportSize({ width: w, height: h }); await guest(page)
   let read = 0

@@ -7410,6 +7410,12 @@ class Component extends DCLogic {
   // choice): that player's plan is the cards', as before L2, until the pick form ships (L4). ONE test, read by the plan's
   // input and by the day's count, so the two cannot disagree.
   _asksMoves() { return this._answerMode() !== "mc"; }
+  // IS THIS MOVE OF THE DAY STILL TO BE ASKED? The one answer, for a place's "Guess the moves" (`ngClozeAsks`) and for the day's end
+  // (`_paintGameplanProgress`): not answered today, and dealt at its seat in the ruleset played NOW, as the card itself reads the hand
+  // (`ngClozeBuild`). A session under way keeps the plan it was made with, so after a change of ruleset it can hold moves the other one
+  // does not deal: with those counted, › stayed lit before a place that had no card to open, and the day never ended (v1.424.5; 39 moves
+  // at 26 seats are dealt in gi alone). Their rows are not touched: back in gi they are asked again. tests/master_cloze.test.mjs
+  _moveOwed(m) { return this.moves?.[m.key]?.[m.move]?.[2] !== this._epochDay() && typeof this._ratingGame(this._giMode === "nogi" ? "nogi" : "gi").seats?.get(m.key)?.get(m.move) === "number"; }
   // move rows answered today, by the plan's own rule (`ngGameplanMovesToday`, gameplan.src.js: a whole row, a positive
   // interval, last answered today), wherever they were answered (the cloze, a roll's hidden card): each is one of the
   // day's 20 (U200). The eager copy of a deferred rule: tests/master_cloze.test.mjs pins the two equal.
@@ -8186,7 +8192,7 @@ class Component extends DCLogic {
     if (s.practice) this._paintPractice(s);
     const complete = this.drillListRef.current && this.drillListRef.current.querySelector("[data-session-complete]");
     // L2: a session whose cards are answered is not done while its plan still has a move to ask (a position's cloze)
-    const done = p.complete && !(s.plan && s.plan.moves && this._asksMoves() && s.plan.moves.some((m) => { const r = this.moves && this.moves[m.key] && this.moves[m.key][m.move]; return !(r && r[2] === this._epochDay()); }));
+    const done = p.complete && !(s.plan && s.plan.moves && this._asksMoves() && s.plan.moves.some((m) => this._moveOwed(m)));
     if (complete && !done) complete.remove();
     if (!complete && done && p.total > 0 && s.completion) s.completion.appendChild(this._sessionDoneCard(s));   // a list's session (LISTDECK1) has no slot: its end card is `renderSession`'s
   }
@@ -8722,14 +8728,15 @@ class Component extends DCLogic {
    * a page stays open (WebKit bug 217099), and a hold measured across them would last longer and longer, or for good. Within
    * 400 ms EITHER WAY (`Math.abs`): an event of another kind that drew the bar (a worker's message, a screen reader's click) can carry
    * a stamp ahead of a real press's by that same drift, and "less than" alone would hold every press until it was made up. A bar drawn
-   * by no event (the walk, a landing's timer) has the clock alone.
+   * by no event (the walk, a landing's timer) has the clock alone, and so has a press or a drawing event with NO STAMP (0 or missing;
+   * v1.424.5): two zeros stand 0 ms apart for good, and the list or the bar such an event drew took no further one of its kind.
    * WHAT COUNTS AS A CHANGE (`_barDrawn`, the bar's two writers call it): the words of the controls a press can act on, ‹ apart (it
    * never moves), and › whether or not it is off. So ››› over cards that keep their bar is never slowed, a plan landing that only
    * switches ‹ or › on holds nothing, and neither does a bar that was empty (a place opened from the list).
-   * Pinned by e2e/journeys/card-faults.spec.ts (F6).
+   * Pinned by e2e/journeys/card-faults.spec.ts (F6), tests/press_hold.test.mjs (the rule, and no stamp).
    */
   _barTakes(s, e) { return !this._held(s?.dock?.lastChild, e); }
-  _held(el, e) { return performance.now() - el?._at < 400 || Math.abs(e?.timeStamp - el?._by) < 400; }
+  _held(el, e) { const at = e?.timeStamp, by = el?._by; return performance.now() - el?._at < 400 || !!(at && by) && Math.abs(at - by) < 400; }
   _drawn(el) { el._at = performance.now(); el._by = window.event?.timeStamp; }
   /** A LIST DRAWN AGAIN UNDER THE PRESS THAT FINISHED IT (v1.416.3; the reader of PR #580): its new cards, or its end card, take the
    *  place of the card, and on a phone "Go through every card" came to stand where › was, so a quick second tap took it. Nothing of the
@@ -9531,13 +9538,21 @@ class Component extends DCLogic {
   // The window is 24 hours for a sign-up, whose confirmation email may be opened much later, and 30 minutes otherwise (E4).
   _signinCompleted() {
     const take = () => {
-      let intent = null; const live = this._progressHost?.live();
+      let intent = null, here, fresh, due; const live = this._progressHost?.live();
       try {
         intent = JSON.parse(localStorage.getItem(NG_SIGNIN_INTENT_KEY) || "null");
-        if (intent) localStorage.removeItem(NG_SIGNIN_INTENT_KEY);
+        if (intent) {
+          const age = Date.now() - intent.at, at = location.pathname + location.hash;
+          due = age >= 0 && age < (intent.mode === "create" ? NG_SIGNIN_CREATE_MS : NG_SIGNIN_INTENT_MS);
+          fresh = intent.at < performance.timeOrigin; here = at === (intent.page || "/") || (fresh && at === "/");
+          // A CLASS ASKED TO BE KEPT IS LEFT TO THE TAB THAT CAN KEEP IT (v1.424.5): the asking tab, played on to another page, may hear a
+          // sign-up's confirmation before the tab the mail opened. It took the note, and nobody kept the class or said so. Left as it is,
+          // and not counted here: the tab that keeps the class counts the sign-in. A technique's menu is no such loss, and is spent as before.
+          if (due && !here && intent.list && !/\//.test(intent.list)) { live?._openReturn(); return; }
+          localStorage.removeItem(NG_SIGNIN_INTENT_KEY);
+        }
       } catch (e) { intent = null; }
-      const age = intent && Date.now() - intent.at;
-      if (intent && age >= 0 && age < (intent.mode === "create" ? NG_SIGNIN_CREATE_MS : NG_SIGNIN_INTENT_MS)) {
+      if (intent && due) {
         // the page is owed only to a page load that began AFTER the press (`performance.timeOrigin`), the criterion, not "the tab
         // that came back": an older tab standing at the front door (the map alone) that hears the sign-in first counts it and is
         // never moved under its player. ACCEPTED (round 2, R5): a tab at the front door whose page load began after the press may
@@ -9550,13 +9565,11 @@ class Component extends DCLogic {
         // in (its boot's `_openReturn`). The note can be taken after that boot has passed its `_openReturn` (the lock is granted
         // late): then it opens here, at once. With no live instance (none bound, or held) the page is dropped; a later mount of
         // the document (Back or Forward, a sign-out) is a new instance that owes nothing, so it opens nothing.
-        const fresh = intent.at < performance.timeOrigin;
         if (live && typeof intent.page === "string" && fresh) live._returnTo = intent.page;
         // THE LIST DOOR'S TECHNIQUE (v1.418.0): its menu opens again (`_listBack`) where the page itself is owed (the front door of a
         // page load that began after the press), or on the page the door was opened on: a log-in by email never leaves it, and the tab
         // an email sign-up was sent from may hear the confirmation first. A tab standing on any other page opens no menu.
-        const at = location.pathname + location.hash;
-        if (live && intent.list && (at === (intent.page || "/") || (fresh && at === "/"))) live._listBack(intent.list);
+        if (live && intent.list && here) live._listBack(intent.list);
         this.track("neural_signin_completed", { method: intent.method, mode: intent.mode, intent_at: intent.at });
       }
       live?._openReturn();   // its graph is in already; else its boot opens it (after `ingest`)
@@ -13312,22 +13325,18 @@ class Component extends DCLogic {
    * comes from localStorage: only an id the graph knows opens anything. A menu the player opened meanwhile is left alone.
    * A CLASS THEY WERE SENT (v1.418.2): Save asked for the account, so `id` is that class's code (a technique's id holds a "/", a code
    * never), and the class is kept as a second press on Save would, once, by the same function. AFTER THE FIRST PULL, never before: the
-   * account's own lists are in, and what it answered of this link before. If the list it kept then still has EVERY technique of this
-   * class, it is told so, as the link opened again tells it, and gets no second copy (an answer is remembered by the code's first 12
-   * characters, which another class can share, so the list is asked). Only the class on offer here, by its whole code. A pull that fails keeps
-   * nothing: the class stays on offer. ONCE: the note is taken by one tab and is gone (`_signinCompleted`), so neither a reload nor
-   * another tab keeps it again. Not now, Escape and a closed form write no note.
+   * account's own lists are in, and what it answered of this link before: one it holds whole is not kept twice (`saveSharedList`). Only
+   * the class on offer here, by its whole code. A pull that fails keeps nothing: the class stays on offer. ONCE: the note is taken by one
+   * tab and is gone (`_signinCompleted`), so neither a reload nor another tab keeps it again. Not now, Escape and a closed form write no
+   * note. `was` (`_saveClass`): the class as the guest's tab had it on offer, for a page whose address is no longer its link.
    */
-  _listBack(id, n = 40) {
-    const on = this._idIndex && this._pulled, inc = this._sharedIncoming;
+  _listBack(id, n = 40, was) {
+    const on = this._idIndex && this._pulled;
     if (this.__ngDestroyed || (this._pickEl && /\//.test(id))) return;
-    if (on && inc && inc.code === id) {
-      const held = this._listsMap()[this._shareSeen()[inc.shareId]?.listId];
-      if (held && inc.ids.every((x) => held.items.includes(x))) this._openSharedListFromUrl(); else this.saveSharedList();
-      return;
-    }
+    if (on && was) this._sharedIncoming = this._sharedIncoming || was;
+    if (on && this._sharedIncoming?.code === id) { this.saveSharedList(); return; }
     const at = on && this._starOf(id);
-    if (!at && n > 0) { setTimeout(() => this._listBack(id, (on ? Math.min(n, 12) : n) - 1), 250); return; }
+    if (!at && n > 0) { setTimeout(() => this._listBack(id, (on ? Math.min(n, 12) : n) - 1, was), 250); return; }
     if (this._idIndex?.has(id)) this.openListPicker(id, "signin", at || null);
   }
   /** the first star of this technique on the screen, by its SITE, or the Save of the received class with this code; with `from`, only one of the same surface (a technique can carry a star on a
@@ -14324,7 +14333,7 @@ class Component extends DCLogic {
     save.setAttribute("data-shared-save", inc.code);   // its class, as a star's `data-list-add` is its technique (`_starOf`)
     save.textContent = "Save";
     save.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:8px;border:1px solid rgba(126,224,168,.4);background:rgba(126,224,168,.12);color:#cdebd9;";
-    save.addEventListener("click", () => { if (this._listDoor()) this.openListPicker(inc.code, "shared-save", save); else this.saveSharedList(); });
+    save.addEventListener("click", () => { if (this._listDoor()) this.openListPicker(inc.code, "shared-save", save); else this._saveClass(); });
     acts.appendChild(save);
     box.appendChild(acts);
     for (const id of inc.ids) {
@@ -14451,8 +14460,37 @@ class Component extends DCLogic {
     for (const k of keys.slice(0, 24)) trimmed[k] = seen[k];
     this.set("shareSeen", trimmed); // settings are LWW per key → follows the user across devices
   }
+  /**
+   * SAVE, PRESSED (v1.424.5). A guest's tab loads no sign-in code, so it hears of no sign-in made in another tab: it plays the guest's copy
+   * on, and a class kept there joins the account later, beside the one the other tab kept. So where the browser holds a session this tab
+   * signs in first, and the account's own instance keeps the class after its first pull, as the way back from a sign-in does
+   * (`_listBack`); what the guest practised joins by the ordinary join. The sign-in code is loaded by this press alone, and only where a
+   * session is stored (one key of the browser's storage, `isAuthenticated`). A sign-in that fails, was ended since, or gives no answer in
+   * 5 s: kept here, as a guest's, once, as before. Copies made before this are left as they are. tests/list_door.test.mjs 8, 8b, 8c
+   */
+  async _saveClass() {
+    const inc = this._sharedIncoming;
+    if (this._progressOwner?.kind === "guest" && this._auth()?.isAuthenticated?.()) {
+      await Promise.race([this._initAuth(), new Promise((r) => setTimeout(r, 5000))]);
+      const now = this._progressHost.live();
+      if (now !== this) { now?._listBack(inc.code, 40, inc); return; }
+    }
+    this.saveSharedList();
+  }
+  /** Kept as a new list, unless the list this link was kept in before still has EVERY technique of this class: then it is told so, and gets no
+   *  second copy. (The record is by the code's first 12 characters, which another class can share, so the list is asked.) STORAGE FIRST
+   *  (v1.424.5): another tab may have kept it since this one last wrote, and a write is what brings that in (`_flushSave`: this tab's own
+   *  changes are written with it, and nothing is dropped). tests/list_door.test.mjs 6, 8, 8b */
   saveSharedList() {
     const inc = this._sharedIncoming; if (!inc) return "";
+    this._flushSave();
+    const had = this._shareSeen()[inc.shareId]?.listId, held = this._listsMap()[had];
+    if (held && inc.ids.every((x) => held.items.includes(x))) {
+      this._sharedIncoming = this._arrivalSay = null;
+      this._classSaved(inc.shareId, had);
+      this._refreshListSurfaces();
+      return had;
+    }
     const id = this.newList("Shared · " + ngListDefaultName(new Date()).replace(/^Class · /, ""));
     for (const nid of inc.ids) this.addToList(nid, id);
     this._sharedIncoming = null;
@@ -14480,6 +14518,15 @@ class Component extends DCLogic {
     this.clearFocus();
     this._flushSave();
     this._refreshListSurfaces();
+  }
+  /** this class is in the list `mine` already: said, and shown there */
+  _classSaved(shareId, mine) {
+    this.track("neural_share_list_reopened", { share_id: shareId, state: "saved" });
+    this._listFocusId = mine;
+    this._revealLists(mine); // the pane opens on it (desktop): "the list is read first"
+    this.setFocusIdxSet(this.listIdxs(mine));
+    this.setEvent("Already saved", "This class is in your Lists", "good");
+    this._offerShare({ kind: "class", n: this._listsMap()[mine].items.length, target: mine });
   }
   /**
    * RECIPIENT LANDING. Runs once per boot, right after ingest, off `location`. Works on the
@@ -14535,15 +14582,7 @@ class Component extends DCLogic {
     // message, on a URL whose entire job is to show a class. The record loses to the list set.
     if (seen && seen.s === "saved") {
       const mine = seen.listId && this._listsMap()[seen.listId] && this._listsMap()[seen.listId].items.length ? seen.listId : null;
-      if (mine) {
-        this.track("neural_share_list_reopened", { share_id: shareId, state: "saved" });
-        this._listFocusId = mine;
-        this._revealLists(mine); // the pane opens on it (desktop): "the list is read first"
-        this.setFocusIdxSet(this.listIdxs(mine));
-        this.setEvent("Already saved", "This class is in your Lists", "good");
-        this._offerShare({ kind: "class", n: this._listsMap()[mine].items.length, target: mine });
-        return;
-      }
+      if (mine) { this._classSaved(shareId, mine); return; }
       this.track("neural_share_list_reoffered", { share_id: shareId, reason: "saved_list_missing" });
       // fall through and OFFER it again — exactly as if it had never been saved
     } else if (seen && seen.s === "dismissed" && sameVisit) {
@@ -26036,8 +26075,8 @@ class Component extends DCLogic {
   }
   // MAY A PRESS ON THE MAP ACT YET? (v1.416.3.) The one answer, asked at BOTH ENDS of a press (`attachInput`): one that begins or
   // ends while the map waits does nothing, on the bare map or on a place; a drag, a pinch, a wheel and Esc never ask.
-  //  · THE HAND IS HELD HIDDEN (G0): after a landing `_readerHold` keeps it `data-reader-pending` for up to 800 ms while the article is
-  //    laid out. Hidden, it takes no press, so one aimed at a card reached the map behind it, and one press there closes the page and
+  //  · THE HAND IS HELD HIDDEN (G0): after a landing `_readerHold` keeps it `data-reader-pending` while the article is laid out, for up to
+  //    800 ms A HOLD: two in a row, a landing and then a layout of its own, came to 1,487 ms on a computer slowed six times. Hidden, it takes no press, so one aimed at a card reached the map behind it, and one press there closes the page and
   //    files the roll. Its LIFTER is `_readerHold` (every layout of the reader), and with cards in the hand it always comes: the hold
   //    arms a timer for its own end, and `layoutNow` waits only for a press on the card or the hand, which nothing hidden can take.
   //    WITHOUT CARDS THE MARK CAN OUTLIVE THE HOLD: a reference page's layout returns before `_readerHold`, so a Principle opened inside

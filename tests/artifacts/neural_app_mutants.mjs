@@ -735,6 +735,10 @@ const controls = [
     [['t?.hasAttribute("data-reader-pending")&&t.querySelector("[data-tech]")', 't?.querySelector("[data-tech]")']], 'the hold over, the first press on the bare map closes the page'],
   ['fault2-hold-never-lifts', 'map-press-keeps-lit.spec.ts', "a System: the place's hand held as long as it can be",
     [['d<800?(a=801-d,', 'd<1/0?(a=801,']], 'premise: the hold ended by itself: the hand is dealt and shown'],
+  // (v1.424.5: a press made inside the hold leaves the map deaf for good. It lived in map-press-keeps-lit, whose case presses nothing
+  // inside the hold; the test whose press begins there is the one that can see it)
+  ['fault2-map-deaf-after-a-hold', 'card-faults-2.spec.ts', 'G0, 1440x900, mouse a press begun while the hand is held and ended after it',
+    [['return this._handHeld()||this._landTapGuard("land")', 'return this._deaf||=this._handHeld()||this._landTapGuard("land")']], 'control: a press on the bare map after the hold closes the page'],
   ['fault2-press-down-not-judged', 'card-faults-2.spec.ts', 'G0, 1440x900, mouse a press begun while the hand is held and ended after it',
     [['p.size===0&&this._mapWaits()&&(a=!0),p.set(', 'p.set(']], 'the roll is still on, at its place and address'],
   ['fault2-lift-not-judged', 'card-faults-2.spec.ts', 'G0, 1440x900, mouse a press begun before the hand is dealt',
