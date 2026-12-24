@@ -20,7 +20,7 @@ const PLACE = "side-control";   // on top: the same place for everybody, where m
 // neither `opacity` nor `visibility` will do.
 const PARTS = {
   hand: "#reader-hand-body,[data-hand-close]",
-  land: "#reader-card-body,.ng-landcard",
+  land: "#reader-card-body,.ng-landcard,.ng-landstack,[data-land-nav]",
   film: ".ng-landfilm,.ng-reader-media-home",
   reader: ".ng-reader-article,.ng-reader-head,.ng-reader-closed-part",
   chrome: ".ng-logo,.ng-search,[data-map-you],.ng-seat-star",
@@ -121,7 +121,7 @@ export class Intro {
       this.queue.length = 0; const answered = this.beat("land_q_answered"); this.show("land"); this.free = PARTS.land; if (a._landAsk) a._landReveal(); this.nap(350).then(() => this.fit());
       this.right = !!(await answered).correct; this.free = ""; dev.pass(3); await this.nap(1100, true);
     }
-    this.hush("land");
+    this.hush("land"); await this.unfit();
     if (first <= 5) await this.move();
     this.n = 6; this.skip.remove(); Object.assign(this.facts, a.practiceToday()); await t.say(6);
     dev.pass(6); dev.done(); this.stop(); this.then?.();
@@ -271,11 +271,17 @@ export class Intro {
     }
     await this.nap(3000, true);
   }
-  /** The whole question on the screen, all its answers: the column is scrolled by what is missing. */
+  /** The whole question on the screen, all its answers: the column is scrolled by what is missing, and the place goes up with it, clear of
+   *  the hand. */
   fit() {
-    const over = Math.max(0, ...[...document.querySelectorAll("[data-land-q] button")].map((b) => b.getBoundingClientRect().bottom)) + 14 - innerHeight, r = this.app._reader?.root;
-    if (over > 0 && r) r.scrollBy({ top: over, behavior: this.calm ? "auto" : "smooth" });
+    const a = this.app, r = a._reader?.root, over = Math.max(0, ...[...document.querySelectorAll("[data-land-q] button")].map((b) => b.getBoundingClientRect().bottom)) + 14 - innerHeight;
+    if (!(over > 0) || !r) return;
+    const n = this.here(), t = a.camTarget, top = Math.min(...this.parts("hand").map((e) => e.getBoundingClientRect().top)) - over;
+    this.was = r.scrollTop; r.scrollBy({ top: over, behavior: this.calm ? "auto" : "smooth" });
+    this.onto(n, [(n.x - t.cx) * a.W / t.vw + a.W / 2, Math.max(56, top * 0.55)], t.vw);
   }
+  /** ...and back again once it is answered: the next words are placed by where the cards stand, so they wait for it. */
+  async unfit() { if (this.was == null) return; this.app._reader?.root.scrollTo({ top: this.was, behavior: this.calm ? "auto" : "smooth" }); this.was = null; this.home(); await this.nap(450); }
 
   // ───── the words ─────
   /** `[title, line, press line]` as said: places read from the app, "Tap" for a finger and "Click" for a mouse, and announced. */
