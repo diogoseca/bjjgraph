@@ -373,8 +373,8 @@ calmly. Only an in-roll opponent catch enables the vignette and defensive questi
 `optionsFor` deals **every legal move** — origin-filtered (or a `deal_here` listing, wire `alsoFrom`) and role-filtered, uncapped — ranked by
 EDGE, then sorted ONCE by Win chance (§4). The order is otherwise **frozen at deal time**: `ord` and `ordOdds` are stamped once, and `_cmpDealt`
 compares only stamped values (EDGE desc → odds desc → attempt% desc → name asc, unvalued last and
-never as 0). A study grade must move the printed numbers and must never re-sort a tray the
-player is already reaching into.
+never as 0). A grade moves the numbers, never the order of a tray in reach. A ruleset switched in Settings
+deals the hand again; a place it lacks: a new roll once they close.
 
 Choice cards show a direct title, approved video, immediate chance and Win chance; the shortcut
 sits inside the same category shape used on the map. A threat card's colour is your win chance.

@@ -29450,3 +29450,11 @@ What stays slow stays for a reason: `map-sleeps` counts three pulses 2.6 s apart
 **The gate.** `validate:availability` reads every landing of every move a ruleset reaches, counts them, those in a finish apart, and fails when one leads to a place that ruleset does not have or to a name nothing knows. A synthetic graph holds the walk to it (`selftest_landing_walk`).
 
 **Tests.** `tests/ruleset_availability.test.mjs` (every landing of a move the game deals, on the real app), `tests/listing_absence.test.mjs`, `tests/listing_tables_test.py`, `e2e/journeys/nogi-landing.spec.ts`.
+
+## v1.424.13 — The ruleset switched under a hand, and a belt's pool that left the opponent nothing (24 Dec 2026)
+
+**Found by counting.** Every landing of every move, both players, walked with the app's own functions: 12,951 in gi and 11,610 in no-gi, none without cards. Two things stood beside it.
+
+**The switch.** Settings, gi to no-gi, changed all but the cards already dealt. 27 of 1,581 cards at seats no-gi has, and 9 of 134 at seats it lacks, then led to a place no-gi does not have: no cards, and the roll began again. Now `setGiMode` deals the hand again (`_dealAgain`) and touches nothing else of the roll. A seat the ruleset lacks (12 guards that need the gi, and the gi finishes) keeps its cards until Settings closes; then a new roll begins (`_seatGone`, `startRoll`: what New roll does, a belt test included) and says why. A move under way that lands in such a place does the same. The escapes of a finish already begun stay; so does a page opened and not yet played.
+
+**The pool.** In a belt test the opponent finishes only from the belt's pool. Where they hold finishes alone and none is in it, they had no move and the test ended, on points: white and blue at Twister Control underneath, and in no-gi white, blue and purple at Backside 50-50 underneath. There they play what they hold (`_oppOptions`, and the planner's copy in mdp-adapter.src.js); every other seat is as before.
