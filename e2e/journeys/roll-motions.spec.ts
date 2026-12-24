@@ -29,7 +29,7 @@ const his = (page: Page) => page.evaluate(() => {
   const w = window as any, a = w.__neural
   w.__his ||= () => { const s = a.W / a.cam.vw; return a._lastChain.legs.filter((L: any) => L.who === "opp").map((L: any) => Math.hypot(L.x2 - L.x1, L.y2 - L.y1) / (Math.hypot(a.nodes[L.b].x - a.nodes[L.a].x, a.nodes[L.b].y - a.nodes[L.a].y) * s)) }
   const p = a.pulse && !a.pulse.done ? a.pulse : null
-  return { seg: p ? p.seg : null, t: p ? p.t : null, run: p ? a.ease(p.t) as number : 0, legs: (a._chain?.legs || []).filter((L: any) => L.who === "opp").length, open: !!a._chain && !a._chain.ended, drawn: (a._chain && a._lastChain ? w.__his() : []) as number[] }
+  return { seg: p ? p.seg : null, t: p ? p.t : null, grown: (a._chain?.legs || []).find((L: any) => L.who === "opp")?.g as number, legs: (a._chain?.legs || []).filter((L: any) => L.who === "opp").length, open: !!a._chain && !a._chain.ended, drawn: (a._chain && a._lastChain ? w.__his() : []) as number[] }
 })
 /** a press where the control lies, once it is there and shown (a mouse, or a finger where the page has touch) */
 const press = async (page: Page, selector: string, what: string) => {
@@ -156,18 +156,19 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     // (told by the light that runs on it, not by a length: between two orbs close together even the whole arrow is short)
     for (let k = 0; k < 400 && !(s.legs === 2 && s.seg === 0 && s.t! > 0.45); k++) { await j.advance(20); s = await his(page) }
     expect([s.legs, s.seg, s.drawn.length, s.open], "premise: his first arrow is under way, the second has not begun").toEqual([2, 0, 1, true])
-    expect(s.t, "premise: and it is not whole").toBeLessThan(0.7)
+    expect(s.grown, "premise: and it is not whole").toBeLessThan(0.9)
     await leave(page)
     // each frame of the 0.6 s the path takes to fade
     const after = await page.evaluate(() => {
-      const w = window as any, a = w.__neural, out: { open: boolean; drawn: number[] }[] = []
-      for (let k = 0; k < 24; k++) { a.advance(1000 / 30); if (a._chain && a._lastChain) out.push({ open: !a._chain.ended, drawn: w.__his() }) }
+      const w = window as any, a = w.__neural, out: { open: boolean; drawn: number[]; grown: number }[] = []
+      for (let k = 0; k < 24; k++) { a.advance(1000 / 30); if (a._chain && a._lastChain) out.push({ open: !a._chain.ended, drawn: w.__his(), grown: a._chain.legs.find((L: any) => L.who === "opp").g }) }
       return out
     })
-    console.log(`${width}, ${way}: first arrow at ${s.drawn[0].toFixed(2)} of the way, its light at ${s.run.toFixed(2)}, as you leave; ${after.length} frames of the fade, at most ${Math.max(...after.map((f) => f.drawn.length))} of his arrows, the longest at ${Math.max(...after.flatMap((f) => f.drawn)).toFixed(2)}`)
+    console.log(`${width}, ${way}: first arrow grown to ${s.grown.toFixed(2)} as you leave; ${after.length} frames of the fade, at most ${Math.max(...after.map((f) => f.drawn.length))} of his arrows, the first at ${Math.max(...after.map((f) => f.grown)).toFixed(2)}`)
     expect(after.length, "premise: the fade was read").toBeGreaterThan(5)
     expect(after.some((f) => f.open), "premise: his turn is over").toBe(false)
-    expect(Math.max(...after.map((f) => f.drawn.length)), "the arrow he never came to is not drawn").toBe(1)
-    expect(Math.max(...after.flatMap((f) => f.drawn)), "and the one under way grows no further than the light had run").toBeLessThan(s.run + 0.02)
+    expect.soft(Math.max(...after.map((f) => f.drawn.length)), "the arrow he never came to is not drawn").toBe(1)
+    // (the app's own number, 0 to 1: how long the arrow is on the screen says little where two orbs are close)
+    expect.soft([...new Set(after.map((f) => f.grown))], "and the one under way grows no further").toEqual([s.grown])
   })
 })
