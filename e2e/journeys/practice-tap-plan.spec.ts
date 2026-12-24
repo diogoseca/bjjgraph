@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test";
 import { journey } from "../dsl";
 
 /** TAP1. A TAP on Practice gets the plan a CLICK gets: the same decks in the same order, and the
- * same count line ("N positions: M new, what helps you win and comes up most"; until v1.398.0, for a player with no answer,
+ * same count line ("N positions: M new, by how much and how often they help"; until v1.398.0, for a player with no answer,
  * "N new across M techniques, weakest first"), which is not empty.
  *
  * The defect (v1.248.0 to v1.256.5, production included): `_afterPress` held Practice's plan while
@@ -92,7 +92,7 @@ for (const viewport of [{ width: 390, height: 844 }, { width: 768, height: 1024 
     await page.setViewportSize(viewport);
     const tapped = await openPractice(page, "tap", held);
     const clicked = await openPractice(page, "click", held);
-    expect(clicked.count, "a click's count line names new work").toMatch(/\d+ new, what helps you win and comes up most/);
+    expect(clicked.count, "a click's count line names new work").toMatch(/\d+ new, by how much and how often they help/);
     expect(tapped.count, "the count line a tap gives is the count line a click gives").toBe(clicked.count);
     expect(clicked.rows.length, "deck rows compared (a positive count)").toBeGreaterThan(0);
     expect(tapped.rows, "a tap gives the same decks, in the same order").toEqual(clicked.rows);

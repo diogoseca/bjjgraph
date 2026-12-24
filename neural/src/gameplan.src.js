@@ -426,7 +426,7 @@ export function ngGameplanLines(plan, live, key) {
   const fresh = plan.newCards - extra - path;
   return { heading: !row ? "Master the game" : placed(row) ? name(row.seat) + " \u00b7 position " + (row.visit + 1) + " of " + n : lesson(row) ? "Belt lessons" : place(row) ? name(row.seat || row.key) + (row.owed?.length ? "" : " \u00b7 free review") : "More new cards",
     count: n + (n === 1 ? " position" : " positions") + ": " + (live.dueCards ? cards(live.dueCards) + " to review \u00b7 " : "") +
-      (fresh ? fresh + (plan.value?.status === "ok" ? " new, what helps you win and comes up most" : " new, by how often they come up in your rolls")
+      (fresh ? fresh + (plan.value?.status === "ok" ? " new, by how much and how often " + (fresh === 1 ? "it helps" : "they help") : " new, by how often they come up in your rolls")
         : "new cards come when nothing is due") +
       // (PLAN2: rows "More new cards" added by value say so, as its button does; "weakest first" there was false from v1.398.0)
       (extra ? "; " + extra + " more new, " + ((plan.moreFrom === "worth" && plan.moreText) || (plan.status === "weak-spots" ? "weakest first" : "ranked by your study comparison")) : "") +

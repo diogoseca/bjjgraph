@@ -105,7 +105,7 @@ async function worthLine(page: any, plan: any) {
     // ANKI1: new cards only when nothing is due, and a day of reviews says so; until then "N new, by how often they come up in
     // your rolls and how close you are to forgetting them"
     // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
-    (plan.newCards ? plan.newCards + (plan.byValue ? " new, what helps you win and comes up most" : " new, by how often they come up in your rolls") : "new cards come when nothing is due")));
+    (plan.newCards ? plan.newCards + (plan.byValue ? " new, by how much and how often " + (plan.newCards === 1 ? "it helps" : "they help") : " new, by how often they come up in your rolls") : "new cards come when nothing is due")));
 }
 // answer every card the session holds, through its own controls: Reveal, then Got it (or Review again for the first, when
 // `again`), the deck's next card, and the queue's own walk to the next unfinished row (`_sessionGraded`, 520 ms). ONE action
@@ -519,7 +519,7 @@ test("D1, PLAN2: a new player with no comparison still gets a plan, its new rows
     { timeout: 90_000, message: "the value is priced for a player with no answer" }).toBe("ok");
   await openPractice(page, isMobile);
   await inDetails(page, async () => {
-    await expect(page.locator('[data-session-section="Practice"]'), "the count line of a plan by value").toContainText("new, what helps you win and comes up most");
+    await expect(page.locator('[data-session-section="Practice"]'), "the count line of a plan by value").toContainText("new, by how much and how often they help");
     await expect(page.locator('[data-gameplan-summary]')).toContainText("new ones by how much they help you win and how often they come up");
     // item 9's caveat on the path every first session takes, in the plan's own words: the game is not the mat
     await expect(page.locator('[data-gameplan-summary]'), "the game caveat stays").toContainText("that is not a measure of real grappling");
