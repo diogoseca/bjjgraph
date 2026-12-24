@@ -605,7 +605,9 @@ const hiddenFrame = (page: Page, only?: string) => page.evaluate(([ids, only]) =
   if (only) {
     const n = a.nodes[a._optionCards.find((c: W) => c.card.getAttribute("data-ks") === only).opt.idx]
     for (let vw = a.cam.vw, k = 0; k < 40 && a._nodeHalfW(n, a.W / vw, a._nodeK, a._lodK, true) < 8; k++) vw *= 0.8, a.cam = { ...a.cam, cx: n.x, cy: a._LY(n), vw, lvw: Math.log(vw) }, a.draw()
-    a.cam = { ...a.cam, cx: n.x, cy: a._LY(n) }
+    // in the middle of the map that shows, not of the canvas, which lies behind the cards (v1.426.0: a dealt orb there is held on the map's edge)
+    const R = a._viewRect(), px = a.cam.vw / a.W
+    a.cam = { ...a.cam, cx: n.x + (a.W - R.left - R.right) / 2 * px, cy: a._LY(n) + (a.H - R.top - R.bottom) / 2 * px }
   }
   a.draw()
   const marks = (a._lastMapMarks || []).map((m: W) => ({ ...m }))
