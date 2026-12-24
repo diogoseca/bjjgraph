@@ -22,6 +22,7 @@ const M = [
   ["where", "intro", WRONG, "what the move does is told", 'else if (b.beat === "land") this.now("You are " + this.facts.now);', ""],
   ["caught", "intro", "light: a missed needle", "that they are caught is said", 'b.beat === "caught" || b.beat === "land" && !!sub && a.playerRole !== sub.fromRole', 'b.beat === "caught"'],
   ["twofacts", "intro", WRONG, "one short line at a time", '(/^It /.test(text) ? "" : text)', "text"],
+  ["away", "intro", WRONG, "the picture goes with the move", "a.releaseCamera(); t.landed?.();", "t.landed?.();"],
   ["way", "intro", WRONG, "the opponent's way is seen", "if (!this.run) return r;", "return r;"],
   ["lies", "intro", "light: a newcomer", "never written over a name", "innerHeight * 0.76; }", "innerHeight * 0.3; }"],
   ["onbar", "intro-film", FILM, "stands on the film's own bar", "low: edge + 26,", "low: edge - 60,"],

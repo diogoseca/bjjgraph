@@ -42,7 +42,7 @@ const pump = () => {
 }
 /** Every frame the page draws while a story stands: where each of its words is, what it says of the move while it happens, and what lies under that. */
 const watch = () => {
-  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "" })
+  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", away: 0 }); let left: number | null = null
   const note = (list: string[], text: string) => { if (list.length < 8 && !list.includes(text)) list.push(text) }
   const opacity = (e: Element | null): number => (e ? +getComputedStyle(e).opacity * opacity(e.parentElement) : 1), text = (e: Element) => (e.textContent || "").trim().replace(/\s+/g, " ")
   const box = (e: Element) => { const r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect() }
@@ -60,6 +60,9 @@ const watch = () => {
     }
     const mine = root.querySelector(".ngi-now"), up = news(); if (mine && text(mine) && log.lines.at(-1) !== text(mine)) log.lines.push(text(mine)); if (up) note(log.news, text(up))
     const bar = root.querySelector(".ngf-shut .ngf-low"); if (mine && bar && !bar.getAnimations().length && box(mine).top < bar.getBoundingClientRect().top) note(log.ground, text(mine))
+    // the light of a move on its way: how long at most, by the app's clock, it was off the picture (the camera catches up with it)
+    const p = mine && a.pulse && !a.pulse.done ? a.headPos() : null
+    if (p) { const s = a.W / a.cam.vw, x = (p.x - a.cam.cx) * s + a.W / 2, y = (p.y - a.cam.cy) * s + a.H / 2 + a.canvas.getBoundingClientRect().top; left = x > 0 && x < innerWidth && y > (root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0) && y < box(mine!).top ? null : left ?? a.now; if (left != null) log.away = Math.max(log.away, a.now - left) } else left = null
     // the opponent's way, framed: every orb of it over the line and under what lies at the top
     const c = a._chain; if (c?.opp != null && c.out == null && mine) {
       const s = a.W / a.cam.vw, y0 = a.canvas.getBoundingClientRect().top, top = Math.max(0, root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0), low = box(mine).top
@@ -90,6 +93,7 @@ async function watched(page: Page, g: string, hit: boolean, from = 1) {
   let i = 0; for (const t of s.lines) if (want[i]?.test(t)) i++
   expect(i < want.length ? { said: s.lines, missing: String(want[i]) } : "all", "what the move does is told where the words stand, while it happens").toBe("all")
   expect(s.lines.filter((t: string) => t.split(/\s+/).length > 10 || / from |:/.test(t)), "...one short line at a time").toEqual([])
+  expect(s.away, "the picture goes with the move: seconds its light was out of sight").toBeLessThan(0.8)
   if (!hit) expect(s.way, "the opponent's way is seen, over that line").toBe("seen")
 }
 /** What a newcomer saw land before the first words. */
