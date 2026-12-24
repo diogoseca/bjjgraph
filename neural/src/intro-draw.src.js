@@ -14,15 +14,23 @@
 //          others are (`today` gets no line), so the line is never a reason to leave one group and stay in another. The story begins
 //          (`begin`) when the line is pressed, or on the front page at a later visit if nothing has been saved here by then.
 // Both are asked at a page's start: "newcomer" is fixed there, and does not see what is played after it.
-// THE KEY, `bjj_onboarding`: a plain browser key beside `bjj_meter` and `bjj_gi_mode`, `{g, how, s, b, c, l, d}`: the group, the way
-// in, the last step passed (0 to 6), `b` the story has begun, `c` whether the draw was counted (below), `l` "left" was sent, `d` the
-// story is over. Never in the saved progress, never a setting, never read for an account: no sync, pull or guest join can carry it, a
+// THE KEY, `bjj_onboarding`: a plain browser key beside `bjj_meter` and `bjj_gi_mode`, `{g, how, s, b, r, c, l, d}`: the group, the way
+// in, the last step passed (0 to 6), `b` the story has begun, `r` how often it began since the last new step, `c` whether the draw was
+// counted (below), `l` "left" was sent, `d` the story is over. Never in the saved progress, never a setting, never read for an account: no sync, pull or guest join can carry it, a
 // sign-in leaves it alone, and it goes when the browser's data for this site is cleared. No storage, no introduction: a key that
 // cannot be written and read back draws nothing, because the device would be drawn again on every visit. A damaged value is a device
 // already drawn, and over.
 //
+// A STORY NEVER FOLLOWS ANYBODY ABOUT. Left in the middle it is gone on with, but:
+//   · twice without a new step is enough (`NG_INTRO_TRIES`): a story that kills its page would else come back on every visit. Then it is
+//     over, told as `failed`. It is counted at `begin`, and a beginning that cannot be written does not happen.
+//   · once an account is used here, or being signed in to, it is over, silently: drawn, never done.
+//   · ended on this page it is over for as long as the page lives (`PAGES`), also when the end could not be written.
+//
 // WHAT IS SENT, through the app's own `track` (nothing without a key in the build, or for a visitor who opted out):
-//   neural_onboarding_drawn {group, how}               once per device, for `today` too, before anything is shown
+//   neural_onboarding_drawn {group, how, loaded}       once per device, for `today` too, before anything is shown. `loaded`: the library
+//                          was there. If not, the event waits in the page and is lost when the page closes first, and how soon that is
+//                          depends on the group: only draws with `loaded: true` may be compared
 //   neural_onboarding_step  {group, step, how}         1 to 6, when the player has passed it, once each
 //   neural_onboarding_left  {group, step, why, how}    `skip`, `closed` or `failed`, with the step they were in; once
 //   neural_onboarding_done  {group, how}               once
@@ -30,8 +38,9 @@
 // never doubles one, and another tab reads what this one wrote.
 // NOTHING OF A DEVICE WHOSE DRAW WAS NOT COUNTED (`c`). The statistics may be blocked, or still loading when the page closes: then
 // `drawn` never left, and a later visit's `step` would be one with no draw before it. `c`: 0 there was nothing to hand the draw to; 1
-// handed to a library not loaded yet, which keeps a queue in the page; 2 the library has loaded and taken the queue. A new page that
-// finds 1 makes it 0. The same for every group, so the shares stay even. The story runs in every case.
+// handed to a library not loaded yet, which keeps a queue in the page; 2 the library has loaded and taken the queue. A 1 counts on the page
+// that holds the queue and on no other, and only that page may make it a 2: another tab leaves it as it is, because the first one's library
+// may still come. The same for every group, so the shares stay even. The story runs in every case.
 //
 // EVERY OTHER EVENT CARRIES THE GROUP from the draw on: `onboarding` and `onboarding_how`, registered with the library, which keeps
 // them on the device for its own later events. `in_story: true` is on every event sent while a story stands and on none after it. NOT
@@ -41,28 +50,49 @@
 //   the app's own events   marked here as they are sent (`track` on this instance), whether the library is there yet or not
 //   the library's own      (a press, a page left) by its `before_send`, which lives in memory only. It leaves the app's (`variant:
 //                          "neural"`) alone: those come out of the queue late, and some were sent before the story stood.
+//                          At the end it is taken out again, and nothing but it: a filter somebody else has set meanwhile stays.
 // What the app sent before the draw and the library had not taken yet carries the group too: `register` runs before the queue's events.
+// AN APP THAT IS TAKEN DOWN TAKES ITS STORY WITH IT (a sign-in mounts a new one in the same page): the marks go at its `_life`'s end, and
+// the new app starts with its own `IntroDevice`.
 // tests/intro_draw.test.mjs.
 
 export const NG_INTRO_KEY = "bjj_onboarding";
 export const NG_INTRO_GROUPS = ["today", "light", "film", "map"];
 export const NG_INTRO_WINNER = "";
 export const NG_INTRO_STEPS = 6;
+export const NG_INTRO_TRIES = 3;   // beginnings without a new step: the first, and two more
 
+// What one page knows and the key cannot say: `queued`, the draw waits in this page's own queue; `over`, a story has ended here.
+const PAGES = new WeakMap();
+const pageOf = (win) => PAGES.get(win) || (PAGES.set(win, {}), PAGES.get(win));
+
+/** An account is used on this device: signed in, being signed in, played offline, or signed out since (its saved progress stays here). */
+export function ngIntroAccount(app, store, search = "") {
+  if (app.user || app._progressLocalOnly || /[?&](code|error)=/.test(search)) return true;
+  try { if (app._auth()?.isAuthenticated()) return true; } catch (e) { return true; }
+  for (let i = 0; i < store.length; i++) if (/^bjj-neural-owner:account:/.test(store.key(i))) return true;
+  return false;
+}
 /** A device nobody has played on, as the page began (`_returningVisitor` is fixed at the app's start, so today's first roll does not
- *  spoil it). It asks the guest's own progress alone, so what an account left here is asked too: signed in, being signed in, played
- *  offline, or signed out since (its saved progress stays on the device). */
-export function ngIntroNewcomer(app, store, search = "") {
-  if (app._returningVisitor() || app.user || app._progressLocalOnly || /[?&](code|error)=/.test(search)) return false;
-  try { if (app._auth()?.isAuthenticated()) return false; } catch (e) { return false; }
-  for (let i = 0; i < store.length; i++) if (/^bjj-neural-owner:account:/.test(store.key(i))) return false;
-  return true;
+ *  spoil it). That asks the guest's own progress alone, hence the account beside it. */
+export const ngIntroNewcomer = (app, store, search) => !app._returningVisitor() && !ngIntroAccount(app, store, search);
+
+/** Is there anything for the introduction to do on this page, so that its file is worth fetching? Asked by the reader, which bundles this
+ *  function alone: a group named in the address, a story not over yet, or a device never drawn that nobody has played on. A device
+ *  drawn and through with it fetches nothing more. Never in a journey, unless it asks. */
+export function ngIntroWanted(app, win = window) {
+  try {
+    if (/[?&]onboarding=/.test(win.location.search)) return true;
+    if (app.isTest() && !win.__NG_INTRO__) return false;
+    const raw = win.localStorage.getItem(NG_INTRO_KEY);
+    return raw == null ? !app._returningVisitor() : /"d":0/.test(raw);
+  } catch (e) { return false; }
 }
 
 export class IntroDevice {
   /** `look`: a group shown on request (`?onboarding=`, Settings): draws nothing, stores nothing, sends none of the four. */
   constructor(app, { look = "", winner = NG_INTRO_WINNER, store, win = window } = {}) {
-    this.app = app; this.win = win; this.winner = winner; this.standing = false;
+    this.app = app; this.win = win; this.winner = winner; this.standing = false; this.page = pageOf(win);
     this.look = NG_INTRO_GROUPS.includes(look) ? look : "";
     try { this.store = store || win.localStorage; } catch (e) { this.store = null; }   // refused altogether: no introduction
     this.sent = app.track;   // the app's own, whatever else is laid over it later
@@ -89,29 +119,37 @@ export class IntroDevice {
     try { return await locks.request(NG_INTRO_KEY, once); } catch (e) { return ran ? null : take(); }
   }
   take(how) {
-    if (this.read() || !ngIntroNewcomer(this.app, this.store, this.win.location?.search)) return null;
+    if (this.page.over || this.read() || !ngIntroNewcomer(this.app, this.store, this.win.location?.search)) return null;
     const g = this.winner || NG_INTRO_GROUPS[Math.floor(this.app.rng("onboarding") * NG_INTRO_GROUPS.length)];
-    const v = { g, how, s: 0, b: how === "auto" ? 1 : 0, c: this.winner ? 0 : this.counting(), d: g === "today" ? 1 : 0 };
+    const v = { g, how, s: 0, b: how === "auto" ? 1 : 0, r: 0, c: this.winner ? 0 : this.counting(), d: g === "today" ? 1 : 0 };
     this.write(v);
     if (this.read()?.g !== g) return null;   // a store that takes a value and does not keep it
-    if (v.c) { this.sent.call(this.app, "neural_onboarding_drawn", { group: g, how }); this.carry(v); }
+    if (v.c) { this.page.queued = v.c === 1; this.sent.call(this.app, "neural_onboarding_drawn", { group: g, how, loaded: v.c === 2 }); this.carry(v); }
     return { g, how, s: 0 };
   }
   /** A story owed to this device on a new page, `{g, how, s, begun}`: one left in the middle (`s`, the last step passed), or one never
-   *  begun, which only a newcomer still gets. Null: nothing is owed. */
+   *  begun, which only a newcomer still gets. Null: nothing is owed. Either way the device's events name its group from here on. */
   owed() {
     if (this.look) return null;
     try {
-      const v = this.read();
-      if (!v || v.d || (this.winner && v.g !== this.winner)) return null;
-      if (!v.b && !ngIntroNewcomer(this.app, this.store, this.win.location?.search)) return null;
-      if (v.c === 1 || this.winner) { v.c = 0; this.write(v); }   // 1: its queue went with the page that held it
-      if (v.c) this.carry(v);
+      const v = this.read(); if (!v) return null;
+      if (this.counts(v)) this.carry(v);
+      if (v.d || this.page.over) return null;
+      const search = this.win.location?.search;
+      if ((this.winner && v.g !== this.winner) || (v.b ? ngIntroAccount(this.app, this.store, search) : !ngIntroNewcomer(this.app, this.store, search))) { v.d = 1; this.write(v); return null; }
+      if (v.r >= NG_INTRO_TRIES) { this.leave("failed"); return null; }
       return { g: v.g, how: v.how, s: v.s, begun: !!v.b };
     } catch (e) { return null; }
   }
-  /** The story of a device drawn on a page of its own begins now. */
-  begin() { this.tell((v) => { if (v.b) return; v.b = 1; return []; }); }
+  /** The story begins now, for the first time or again. False: it may not, because that could not be kept. */
+  begin() {
+    if (this.look) return true;
+    try {
+      const v = this.read(); if (!v || v.d || this.page.over) return false;
+      v.b = 1; v.r = (v.r || 0) + 1; this.write(v);
+      return this.read()?.r === v.r;
+    } catch (e) { return false; }
+  }
 
   // ───── what is counted ─────
   /** 0 nothing to hand an event to, 1 a queue, 2 the library itself: `track`'s own test, and whether it has loaded */
@@ -122,6 +160,8 @@ export class IntroDevice {
       return ph.__loaded ? 2 : 1;
     } catch (e) { return 0; }
   }
+  /** Is the draw of `v` one that was counted, as far as this page can know? */
+  counts(v) { return !this.winner && (v.c === 2 || (v.c === 1 && !!this.page.queued)); }
   /** Change the key by `change(v)` and send the event it returns: `[name, props]`, `[]` for none, nothing when nothing has changed. A
    *  story shown on request, a key that is gone (cleared in the middle) or refused: nothing is sent, and the story goes on. */
   tell(change) {
@@ -129,20 +169,22 @@ export class IntroDevice {
     try {
       const v = this.read(), e = v && change(v); if (!e) return;
       this.write(v);
-      if (v.c && e[0]) this.app.track("neural_onboarding_" + e[0], { group: v.g, ...e[1], how: v.how });
+      if (e[0] && this.counts(v)) this.app.track("neural_onboarding_" + e[0], { group: v.g, ...e[1], how: v.how });
     } catch (e) { /* no storage any more */ }
   }
   /** The player has passed step `n`. */
-  pass(n) { this.tell((v) => { if (v.d || n <= v.s) return; v.s = n; return ["step", { step: n }]; }); }
+  pass(n) { this.tell((v) => { if (v.d || n <= v.s) return; v.s = n; v.r = 1; return ["step", { step: n }]; }); }
   /** The story ends early: `skip` or `failed`. `closed` is no end: the page was left in the middle, and the next one may go on with it. */
   leave(why) {
+    if (why !== "closed") this.end();
     this.tell((v) => {
       if (v.d) return;
       const once = v.l; v.l = 1; if (why !== "closed") v.d = 1;
       return once ? [] : ["left", { step: Math.min(v.s + 1, NG_INTRO_STEPS), why }];
     });
   }
-  done() { this.tell((v) => { if (v.d) return; v.d = 1; return ["done"]; }); }
+  done() { this.end(); this.tell((v) => { if (v.d) return; v.d = 1; return ["done"]; }); }
+  end() { if (!this.look) this.page.over = true; }
 
   // ───── what every other event carries ─────
   /** From here on the app's own events name the group, and the library keeps it for its own. */
@@ -156,25 +198,37 @@ export class IntroDevice {
     const self = this, sent = this.sent;
     this.app.track = function (event, props) { return sent.call(this, event, { ...self.group, ...(self.standing && { in_story: true }), ...props }); };
   }
-  /** The story stands (true, once its draw is told), or has given everything back (false, after that). */
+  /** The story stands (true, once its draw is told), or has given everything back (false, after that; also when its app goes). */
   stand(on) {
-    if (on === this.standing) return;
+    if (on === this.standing || (on && this.app.__ngDestroyed)) return;
     this.standing = on; this.mark();
-    if (on) { this.hook(this.win.posthog); this.listen(); return; }
-    if (this.hooked) { const { ph, was } = this.hooked; this.hooked = null; try { ph.set_config({ before_send: was }); } catch (e) { /* as above */ } }
+    if (!on) { this.unhook(); return; }
+    (this.app._life ||= new AbortController()).signal.addEventListener("abort", this.gone ||= () => this.stand(false), { once: true });
+    this.hook(this.win.posthog); this.listen();
   }
   /** A library still on its way calls this when it lands, before it takes the queue, itself as `this` (`window.posthog` is still the queue) */
   listen() {
     if (this.listening || this.counting() !== 1) return; this.listening = true;
     const self = this;
-    try { this.win.posthog.push(function () { self.tell((v) => { if (v.c !== 1) return; v.c = 2; return []; }); self.hook(this); }); } catch (e) { /* as above */ }
+    try { this.win.posthog.push(function () { self.tell((v) => { if (v.c !== 1 || !self.page.queued) return; v.c = 2; return []; }); self.hook(this); }); } catch (e) { /* as above */ }
   }
   hook(ph) {
     if (!this.standing || this.hooked || !ph?.__loaded) return;
     try {
       const was = ph.config.before_send ?? null;   // null, never undefined: the library leaves an undefined setting as it is
-      ph.set_config({ before_send: [].concat(was || [], (e) => { if (e?.properties && e.properties.variant !== "neural") e.properties.in_story = true; return e; }) });
-      this.hooked = { ph, was };
+      const mine = (e) => { if (this.standing && e?.properties && e.properties.variant !== "neural") e.properties.in_story = true; return e; };
+      const all = [].concat(was || [], mine);
+      ph.set_config({ before_send: all });
+      this.hooked = { ph, was, mine, all };
+    } catch (e) { /* as above */ }
+  }
+  /** Ours is taken out of whatever filters there are now. Built into somebody else's function it stays, and marks nothing. */
+  unhook() {
+    const h = this.hooked; this.hooked = null; if (!h) return;
+    try {
+      const now = h.ph.config.before_send;
+      if (now === h.all) h.ph.set_config({ before_send: h.was });
+      else if (Array.isArray(now) && now.includes(h.mine)) h.ph.set_config({ before_send: now.filter((f) => f !== h.mine) });
     } catch (e) { /* as above */ }
   }
 }

@@ -7,47 +7,48 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 const ROOT = resolve(import.meta.dirname, "../.."), FILE = "neural/src/intro-draw.src.js", TEST = "tests/intro_draw.test.mjs";
 const src = readFileSync(join(ROOT, FILE), "utf8");
+const TESTS = 22;
 // [name, the test that must be red, old, new]
 const M = [
   ["shares: a quarter more for one group", 1, "* NG_INTRO_GROUPS.length)]", "* 5) % 4]"],
   ["shares: the last group is never drawn", 1, "* NG_INTRO_GROUPS.length)]", "* 3)]"],
-  ["drawn again on every page", 2, "if (this.read() || !ngIntroNewcomer", "if (!ngIntroNewcomer"],
+  ["drawn again on every page", 2, "if (this.page.over || this.read() || !ngIntroNewcomer", "if (this.page.over || !ngIntroNewcomer"],
   ["two tabs: no lock", 2, 'if (typeof locks?.request !== "function") return take();', "return take();"],
   ["a refused lock draws nothing", 2, "return ran ? null : take();", "return null;"],
-  ["a returning visitor is drawn", 3, "app._returningVisitor() || ", ""],
+  ["a returning visitor is drawn", 3, "!app._returningVisitor() && !ngIntroAccount", "!ngIntroAccount"],
   ["a signed-in one is drawn", 3, "app.user || ", ""],
-  ["a stored session is drawn", 3, "if (app._auth()?.isAuthenticated()) return false;", ""],
-  ["a failing auth part counts as a guest", 3, "catch (e) { return false; }\n  for", "catch (e) { }\n  for"],
+  ["a stored session is drawn", 3, "if (app._auth()?.isAuthenticated()) return true;", ""],
+  ["a failing auth part counts as a guest", 3, "catch (e) { return true; }\n  for", "catch (e) { }\n  for"],
   ["an account played offline is drawn", 3, "app._progressLocalOnly || ", ""],
   ["coming back from a sign-in is drawn", 3, "|| /[?&](code|error)=/.test(search)", ""],
-  ["an account signed out of here is drawn", 11, "if (/^bjj-neural-owner:account:/.test(store.key(i))) return false;", ""],
-  ["`today` is not counted", 4, "if (v.c) { this.sent.call", 'if (v.c && g !== "today") { this.sent.call'],
+  ["an account signed out of here is drawn", 11, "if (/^bjj-neural-owner:account:/.test(store.key(i))) return true;", ""],
+  ["`today` is not counted", 4, "if (v.c) { this.page.queued", 'if (v.c && g !== "today") { this.page.queued'],
   ["`today` is left open", 4, 'd: g === "today" ? 1 : 0', "d: 0"],
   ["a step is sent twice", 4, "|| n <= v.s) return; v.s = n;", ") return; v.s = n;"],
-  ["done is sent twice", 4, "done() { this.tell((v) => { if (v.d) return; v.d = 1;", "done() { this.tell((v) => { v.d = 1;"],
-  ["left after the end", 4, "leave(why) {\n    this.tell((v) => {\n      if (v.d) return;", "leave(why) {\n    this.tell((v) => {"],
+  ["done is sent twice", 4, "done() { this.end(); this.tell((v) => { if (v.d) return; v.d = 1;", "done() { this.end(); this.tell((v) => { v.d = 1;"],
+  ["left after the end", 4, "this.tell((v) => {\n      if (v.d) return;", "this.tell((v) => {"],
   ["left names the step before", 4, "Math.min(v.s + 1, NG_INTRO_STEPS)", "v.s"],
-  ["sent before it is written", 4, "      this.write(v);\n      if (v.c && e[0]) this.app.track(\"neural_onboarding_\" + e[0], { group: v.g, ...e[1], how: v.how });", "      if (v.c && e[0]) this.app.track(\"neural_onboarding_\" + e[0], { group: v.g, ...e[1], how: v.how });\n      this.write(v);"],
+  ["sent before it is written", 4, "      this.write(v);\n      if (e[0] && this.counts(v)) this.app.track(\"neural_onboarding_\" + e[0], { group: v.g, ...e[1], how: v.how });", "      if (e[0] && this.counts(v)) this.app.track(\"neural_onboarding_\" + e[0], { group: v.g, ...e[1], how: v.how });\n      this.write(v);"],
   ["the way in is not told", 4, "...e[1], how: v.how }", "...e[1] }"],
-  ["counted although the draw never was", 5, "if (v.c && e[0])", "if (e[0])"],
+  ["counted although the draw never was", 5, "if (e[0] && this.counts(v))", "if (e[0])"],
   ["an opted-out visitor counts as counted", 5, "|| ph.has_opted_out_capturing?.() === true) return 0;", ") return 0;"],
-  ["a lost queue counts as sent", 5, "if (v.c === 1 || this.winner)", "if (this.winner)"],
-  ["a queue that was taken counts as lost", 5, "if (v.c !== 1) return; v.c = 2; return [];", "return;"],
-  ["the group is registered without a counted draw", 5, "if (v.c) this.carry(v);", "this.carry(v);"],
+  ["a lost queue counts as sent", 5, "(v.c === 1 && !!this.page.queued)", "v.c === 1"],
+  ["a queue that was taken counts as lost", 5, "if (v.c !== 1 || !self.page.queued) return; v.c = 2; return [];", "return;"],
+  ["the group is registered without a counted draw", 5, "if (this.counts(v)) this.carry(v);", "this.carry(v);"],
   ["a statistics part that throws stops the draw", 5, "try { this.win.posthog.register(this.group); } catch (e) { /* the statistics never break the app */ }", "this.win.posthog.register(this.group);"],
   ["a reload begins at the start", 6, "return { g: v.g, how: v.how, s: v.s, begun: !!v.b };", "return { g: v.g, how: v.how, s: 0, begun: !!v.b };"],
   ["closed is the end", 6, 'if (why !== "closed") v.d = 1;', "v.d = 1;"],
   ["skipped is not the end", 6, 'if (why !== "closed") v.d = 1;', ""],
   ["left is sent twice", 6, "return once ? [] :", "return"],
-  ["a story begun is dropped once progress is saved", 6, "if (!v.b && !ngIntroNewcomer", "if (!ngIntroNewcomer"],
+  ["a story begun is dropped once progress is saved", 6, "(v.b ? ngIntroAccount(this.app, this.store, search) : !ngIntroNewcomer(this.app, this.store, search))", "!ngIntroNewcomer(this.app, this.store, search)"],
   ["the library is not told the group", 7, "this.win.posthog.register(this.group);", ""],
   ["the app's events lose their own properties", 7, "...(self.standing && { in_story: true }), ...props }", "...(self.standing && { in_story: true }) }"],
   ["the app's events are not marked", 8, "...(self.standing && { in_story: true }), ", ""],
   ["the mark stays on the app's events", 8, "this.standing = on; this.mark();", "this.standing = this.standing || on; this.mark();"],
-  ["the library's events are not marked", 8, "if (on) { this.hook(this.win.posthog); this.listen(); return; }", "if (on) { this.listen(); return; }"],
+  ["the library's events are not marked", 8, "this.hook(this.win.posthog); this.listen();", "this.listen();"],
   ["a library that lands in the middle is not marked", 8, "return []; }); self.hook(this); })", "return []; }); })"],
-  ["the mark stays on the library's events", 8, "ph.set_config({ before_send: was });", ""],
-  ["the filter that was there is lost", 8, "[].concat(was || [], (e)", "[].concat([], (e)"],
+  ["the mark stays on the library's events", 8, "if (now === h.all) h.ph.set_config({ before_send: h.was });", "if (now === h.all) return;"],
+  ["the filter that was there is lost", 8, "[].concat(was || [], mine)", "[].concat([], mine)"],
   ["undefined cannot be given back", 8, "ph.config.before_send ?? null", "ph.config.before_send"],
   ["what waited in the queue is marked late", 8, '&& e.properties.variant !== "neural")', ")"],
   ["the mark is registered, and outlives the page", 8, "this.standing = on; this.mark();", "this.standing = on; this.mark(); try { on && this.win.posthog.register({ in_story: true }); } catch (e) {}"],
@@ -56,15 +57,44 @@ const M = [
   ["a look goes on with the device's own story", 9, "owed() {\n    if (this.look) return null;", "owed() {"],
   ["the end: still drawn", 10, "const g = this.winner || ", "const g = "],
   ["the end: still counted", 10, "c: this.winner ? 0 : this.counting()", "c: this.counting()"],
-  ["the end: a loser goes on", 10, "|| (this.winner && v.g !== this.winner)", ""],
-  ["the end: the winner's rest is counted", 10, "if (v.c === 1 || this.winner)", "if (v.c === 1)"],
+  ["the end: a loser goes on", 10, "(this.winner && v.g !== this.winner) || ", ""],
+  ["the end: the winner's rest is counted", 10, "return !this.winner && (v.c === 2", "return (v.c === 2"],
   ["a store that forgets is drawn on every visit", 12, "if (this.read()?.g !== g) return null;", ""],
   ["a cleared key is written again", 12, "const v = this.read(), e = v && change(v);", 'const v = this.read() || { g: "film", how: "auto", s: 0, c: 1 }, e = change(v);'],
   ["a damaged key is drawn over", 12, '{ g: "", how: "", s: 0, d: 1 }', "null"],
   ["nonsense steps are taken", 12, "Number.isInteger(v.s) && v.s >= 0 && v.s <= NG_INTRO_STEPS", "true"],
-  ["a player who never asked meets it later", 13, "if (!v.b && !ngIntroNewcomer(this.app, this.store, this.win.location?.search)) return null;", ""],
+  ["a player who never asked meets it later", 13, "(v.b ? ngIntroAccount(this.app, this.store, search) : !ngIntroNewcomer(this.app, this.store, search))", "ngIntroAccount(this.app, this.store, search)"],
   ["asked begins at once", 13, 'b: how === "auto" ? 1 : 0', "b: 1"],
-  ["begin is not kept", 13, "v.b = 1; return [];", "v.b = 1; return;"],
+  ["begin is not kept", 13, "v.b = 1; v.r = (v.r || 0) + 1; this.write(v);", "v.b = 1; v.r = (v.r || 0) + 1;"],
+  ["`drawn` always says loaded", 15, "loaded: v.c === 2 }", "loaded: true }"],
+  ["the library's state is not told", 15, ", loaded: v.c === 2 }", " }"],
+  ["a device through with it has no label", 16, "if (this.counts(v)) this.carry(v);\n      if (v.d || this.page.over) return null;", "if (v.d || this.page.over) return null;\n      if (this.counts(v)) this.carry(v);"],
+  ["a story that kills its page comes back for ever", 17, 'if (v.r >= NG_INTRO_TRIES) { this.leave("failed"); return null; }', ""],
+  ["one try fewer", 17, "NG_INTRO_TRIES = 3", "NG_INTRO_TRIES = 2"],
+  ["given up without a word", 17, 'if (v.r >= NG_INTRO_TRIES) { this.leave("failed"); return null; }', "if (v.r >= NG_INTRO_TRIES) return null;"],
+  ["a new step does not begin the count again", 17, "v.s = n; v.r = 1;", "v.s = n;"],
+  ["a page only looked at is a try", 17, "return { g: v.g, how: v.how, s: v.s, begun: !!v.b };", "v.r++; this.write(v); return { g: v.g, how: v.how, s: v.s, begun: !!v.b };"],
+  ["a skip that was not kept is asked again on the page", 17, 'if (why !== "closed") this.end();', ""],
+  ["the end is this app's, not the page's", 17, "this.page = pageOf(win);", "this.page = {};"],
+  ["ended here, it is owed all the same", 17, "if (v.d || this.page.over) return null;", "if (v.d) return null;"],
+  ["ended here, it begins all the same", 17, "if (!v || v.d || this.page.over) return false;", "if (!v || v.d) return false;"],
+  ["ended here, the page draws again", 17, "if (this.page.over || this.read()", "if (this.read()"],
+  ["a beginning that was not kept begins", 17, "return this.read()?.r === v.r;", "return true;"],
+  ["the marks outlive their app", 18, 'addEventListener("abort", this.gone ||= () => this.stand(false), { once: true })', 'addEventListener("abort", () => {}, { once: true })'],
+  ["an app that is gone has a story", 18, "|| (on && this.app.__ngDestroyed)", ""],
+  ["a second tab takes the draw for lost", 19, "      if (v.d || this.page.over) return null;", "      if (v.c === 1 && !this.page.queued) { v.c = 0; this.write(v); }\n      if (v.d || this.page.over) return null;"],
+  ["a second tab's library takes the draw for sent", 19, "if (v.c !== 1 || !self.page.queued) return;", "if (v.c !== 1) return;"],
+  ["the page that holds the draw is not known", 19, "this.page.queued = v.c === 1; ", ""],
+  ["a story goes on over an account", 20, "(v.b ? ngIntroAccount(this.app, this.store, search) : !ngIntroNewcomer(this.app, this.store, search))", "(!v.b && !ngIntroNewcomer(this.app, this.store, search))"],
+  ["over an account it is only put off", 20, "{ v.d = 1; this.write(v); return null; }", "return null;"],
+  ["over an account it is told as failed", 20, "{ v.d = 1; this.write(v); return null; }", '{ this.leave("failed"); return null; }'],
+  ["somebody else's filter is wiped", 21, "if (now === h.all) h.ph", "h.ph"],
+  ["ours stays beside theirs", 21, "else if (Array.isArray(now) && now.includes(h.mine)) h.ph.set_config({ before_send: now.filter((f) => f !== h.mine) });", ""],
+  ["ours marks on inside theirs", 21, "if (this.standing && e?.properties", "if (e?.properties"],
+  ["a device drawn fetches the file on every page", 22, 'return raw == null ? !app._returningVisitor() : /"d":0/.test(raw);', 'return !app._returningVisitor() || /"d":0/.test(raw);'],
+  ["a player's device fetches the file", 22, "return raw == null ? !app._returningVisitor() :", "return raw == null ? true :"],
+  ["a journey meets it", 22, "if (app.isTest() && !win.__NG_INTRO__) return false;", ""],
+  ["a request fetches nothing", 22, "if (/[?&]onboarding=/.test(win.location.search)) return true;", ""],
 ];
 const base = mkdtempSync(join(process.env.TMPDIR || tmpdir(), "intro-draw-"));
 const run = (name, text) => new Promise((ok) => {
@@ -76,13 +106,13 @@ const run = (name, text) => new Promise((ok) => {
   p.stdout.on("data", (b) => { out += b; }); p.on("close", () => { rmSync(dir, { recursive: true, force: true }); ok({ red: [...out.matchAll(/^not ok \d+ - (\d+)\./gm)].map((m) => +m[1]), ran: [...out.matchAll(/^(not )?ok \d+ - \d+\./gm)].length }); });
 });
 let bad = 0;
-const clean = await run("clean", src); if (clean.ran !== 14 || clean.red.length) { console.log("CONTROL NOT GREEN", clean); process.exit(2); }
+const clean = await run("clean", src); if (clean.ran !== TESTS || clean.red.length) { console.log("CONTROL NOT GREEN", clean); process.exit(2); }
 const only = process.argv.slice(2).join(" "), todo = M.filter((m) => m[0].includes(only)), queue = [...todo];
 if (!todo.length) { console.log("no mutant of that name"); process.exit(2); }
 await Promise.all([0, 1].map(async () => { for (let m; (m = queue.shift());) {
   const [name, want, old, now] = m; if (src.split(old).length !== 2) { bad++; console.log("NO SINGLE MATCH  " + name); continue; }
-  const r = await run(name, src.replace(old, () => now)), dead = r.red.includes(want); if (!dead || r.ran !== 14) bad++;
-  console.log((dead && r.ran === 14 ? "killed " : "SURVIVED ") + "test " + want + "  " + name + "  (red: " + (r.red.join(", ") || "none") + (r.ran === 14 ? "" : ", ran " + r.ran) + ")");
+  const r = await run(name, src.replace(old, () => now)), dead = r.red.includes(want); if (!dead || r.ran !== TESTS) bad++;
+  console.log((dead && r.ran === TESTS ? "killed " : "SURVIVED ") + "test " + want + "  " + name + "  (red: " + (r.red.join(", ") || "none") + (r.ran === TESTS ? "" : ", ran " + r.ran) + ")");
 } }));
 rmSync(base, { recursive: true, force: true });
-console.log(todo.length - bad + " of " + todo.length + " killed at the test they name; control green, 14 tests"); process.exit(bad ? 1 : 0);
+console.log(todo.length - bad + " of " + todo.length + " killed at the test they name; control green, " + TESTS + " tests"); process.exit(bad ? 1 : 0);

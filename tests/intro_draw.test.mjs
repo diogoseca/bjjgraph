@@ -9,13 +9,17 @@
 //   7. the group on every other event   8. `in_story` on the first and the last event of a story, and on none beside it
 //   9. a group shown on request   10. the end of the test   11. the key stays on the device, through a real sign-in and sync
 //   12. storage that refuses, forgets, is cleared or damaged   13. the story on a page of its own   14. one module names the key
+//   15. `drawn` says whether the library was there   16. a drawn device names its group on every page this runs on   17. a story that kills
+//   its page, and an end that cannot be written   18. the app taken down in the middle   19. two tabs, the library late in the first
+//   20. an account in the middle   21. a filter somebody else sets meanwhile   22. on which pages the file is fetched at all
 // Mutants: tests/artifacts/intro_draw_mutants.mjs, each red at the claim it names.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { IntroDevice, ngIntroNewcomer, NG_INTRO_KEY, NG_INTRO_GROUPS, NG_INTRO_WINNER, NG_INTRO_STEPS } from "../neural/src/intro-draw.src.js";
+import * as D from "../neural/src/intro-draw.src.js";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 
+const { IntroDevice, ngIntroNewcomer, NG_INTRO_KEY, NG_INTRO_GROUPS, NG_INTRO_WINNER, NG_INTRO_STEPS } = D;
 const rd = (p) => readFileSync(new URL("../" + p, import.meta.url), "utf8");
 const strip = (s) => s.replace(/^export (function|const|let|var|class) /gm, "$1 ");
 const src = (name) => strip(rd("neural/src/" + name));
@@ -57,9 +61,9 @@ class Library {
 function device(init) {
   const store = memory(init), kept = {};
   return { store, kept, get key() { return JSON.parse(store.getItem(NG_INTRO_KEY)); },
-    /** `stats`: "here" (loaded), "coming" (the snippet's queue), "none" */
-    page({ stats = "here", u = [], search = "", app = {}, win = {}, ...opts } = {}) {
-      const w = { localStorage: store, location: { search }, posthog: stats === "none" ? undefined : stats === "coming" ? snippet() : new Library(kept), ...win };
+    /** `stats`: "here" (loaded), "coming" (the snippet's queue), "none". `same`: another app in that page, the one before it gone */
+    page({ stats = "here", u = [], search = "", app = {}, win = {}, same, ...opts } = {}) {
+      const w = same ? same.w : { localStorage: store, location: { search }, posthog: stats === "none" ? undefined : stats === "coming" ? snippet() : new Library(kept), ...win };
       const a = Object.assign(Object.create(C.Component.prototype), { _auth: () => null, _progressLocalKey: (f) => "bjj-neural-owner:guest:" + f }, app);
       if (u.length) a.rig("onboarding", u);
       // the app reads the page's own globals: they are this page's while it acts
@@ -68,6 +72,7 @@ function device(init) {
       const intro = own(() => new IntroDevice(a, { win: w, ...opts }))();
       const p = { a, w, intro, land: () => Library.land(w, kept), get out() { return w.posthog?.out || []; },
         send: own((e, props) => a.track(e, props)), press: own(() => w.posthog.capture("$autocapture", { $event_type: "click" })) };
+      p.gone = own(() => a.componentWillUnmount());
       for (const m of ["draw", "take", "owed", "begin", "pass", "leave", "done", "stand"]) p[m] = own((...args) => intro[m](...args));
       return p;
     } };
@@ -142,13 +147,13 @@ const whole = async (g, how = "auto", opts = {}) => {
 test("4. the four events: exact, in order, each once", async () => {
   for (const how of ["auto", "asked"]) for (const g of ["light", "film", "map"]) {
     const { d, p } = await whole(g, how);
-    assert.deepEqual(four(p.out).map(bare), [{ event: "neural_onboarding_drawn", group: g, how },
+    assert.deepEqual(four(p.out).map(bare), [{ event: "neural_onboarding_drawn", group: g, how, loaded: true },
       ...[1, 2, 3, 4, 5, 6].map((step) => ({ event: "neural_onboarding_step", group: g, step, how })), { event: "neural_onboarding_done", group: g, how }]);
     const n = p.out.length; p.pass(3); p.pass(6); p.done(); p.leave("skip"); p.leave("closed");
     assert.equal(p.out.length, n, "none of them twice, and nothing after the end"); assert.equal(d.key.d, 1);
   }
   const t = device().page({ u: [U.today] }); await t.draw("auto"); t.pass(1); t.leave("closed"); t.done();
-  assert.deepEqual(four(t.out).map(bare), [{ event: "neural_onboarding_drawn", group: "today", how: "auto" }], "`today` is counted, and is only ever drawn");
+  assert.deepEqual(four(t.out).map(bare), [{ event: "neural_onboarding_drawn", group: "today", how: "auto", loaded: true }], "`today` is counted, and is only ever drawn");
   // left: with the step the player was in, whatever the reason; then it is over
   for (const why of ["skip", "failed"]) {
     const p = device().page({ u: [U.map] }); await p.draw("auto"); p.stand(true); if (why === "skip") { p.pass(1); p.pass(2); } p.leave(why); p.pass(4); p.done(); p.leave("closed");
@@ -169,7 +174,7 @@ test("5. no step, left or done of a device whose draw was never counted; the sto
   }
   // the library never came: the queue, `drawn` in it, went with the page
   const d = device(), p = d.page({ stats: "coming", u: [U.film] }); await p.draw("auto"); p.stand(true); p.pass(1); assert.equal(d.key.c, 1);
-  const q = d.page(); q.owed(); q.stand(true); q.pass(2); q.done(); out.push(...q.out); assert.equal(d.key.c, 0);
+  const q = d.page(); q.owed(); q.stand(true); q.pass(2); q.done(); out.push(...q.out); assert.equal(d.key.s, 2, "the story goes on");
   assert.deepEqual(names(four(out)), []);
   // it came in the middle: the queue was taken, so the next page counts on
   const e = device(), r = e.page({ stats: "coming", u: [U.film] }); await r.draw("auto"); r.stand(true); r.pass(1); const lib = r.land(); assert.equal(e.key.c, 2);
@@ -244,8 +249,9 @@ test("10. the end of the test: every newcomer gets the winner, nothing is drawn 
     p.stand(true); p.pass(1); assert.equal(p.out.length, 0, "nothing is counted"); assert.deepEqual(d.kept, {}); assert.equal(await d.page({ winner }).draw("auto"), null, "and it comes once");
     assert.deepEqual(d.page({ winner }).owed()?.s ?? null, winner === "today" ? null : 1);
   }
+  const l = device(), lost = l.page({ u: [U.map] }); await lost.draw("auto"); lost.pass(1);
+  assert.equal(l.page({ winner: "film" }).owed(), null, "a losing story in the middle is not gone on with"); assert.equal(l.key.d, 1, "and is over");
   const d = device(), p = d.page({ u: [U.map] }); await p.draw("auto"); p.pass(1);
-  assert.equal(d.page({ winner: "film" }).owed(), null, "a losing story in the middle is not gone on with");
   const q = d.page({ winner: "map" }); assert.equal(q.owed().s, 1); q.pass(2); q.done(); assert.equal(q.out.length, 0, "the winning one is, uncounted");
   assert.equal(await device({ "bjj-neural-owner:guest:progress": "{}" }).page({ winner: "film" }).draw("auto"), null, "nor does a player meet it now");
 });
@@ -290,7 +296,7 @@ test("12. storage that refuses, forgets, is cleared in the middle or holds nonse
 test("13. drawn on a page of its own: the story waits to be asked for, and a player never meets it later", async () => {
   const d = device(), p = d.page({ u: [U.light] }); assert.deepEqual(await p.draw("asked"), { g: "light", how: "asked", s: 0 }); assert.equal(d.key.b, 0);
   assert.deepEqual(d.page().owed(), { g: "light", how: "asked", s: 0, begun: false }, "not begun, and still a newcomer's device");
-  d.store.setItem("bjj-neural-owner:guest:progress", "{}"); assert.equal(d.page().owed(), null, "played meanwhile: never");
+  d.store.setItem("bjj-neural-owner:guest:progress", "{}"); assert.equal(d.page().owed(), null, "played meanwhile: never"); assert.equal(d.key.d, 1, "and over");
   const e = device(), q = e.page({ u: [U.light] }); await q.draw("asked"); q.begin(); q.pass(1); e.store.setItem("bjj-neural-owner:guest:progress", "{}");
   assert.deepEqual(e.page().owed(), { g: "light", how: "asked", s: 1, begun: true }, "begun: gone on with after a reload");
   assert.deepEqual(four(q.out).map(bare).map((x) => x.how), ["asked", "asked"]);
@@ -301,4 +307,88 @@ test("14. the key is named in one module, and the list of an account's own keys 
   assert.equal(NG_INTRO_KEY, "bjj_onboarding"); assert.ok(files.length > 20);
   assert.deepEqual(files.filter((f) => /bjj_onboarding|NG_INTRO_KEY/.test(text(f))), ["intro-draw.src.js"]);
   assert.ok(!/Math\.random\(/.test(text("intro-draw.src.js")), "it draws through the app's own `rng`");
+});
+
+test("15. `drawn` says whether the library was there when the group was drawn, before the group can act", async () => {
+  for (const g of NG_INTRO_GROUPS) for (const stats of ["here", "coming"]) {
+    const p = device().page({ stats, u: [U[g]] }); await p.draw("auto"); const lib = stats === "here" ? p.w.posthog : p.land();
+    assert.deepEqual(four(lib.out).map(bare), [{ event: "neural_onboarding_drawn", group: g, how: "auto", loaded: stats === "here" }], g + ", " + stats);
+  }
+});
+
+test("16. a device drawn names its group on every page this runs on, its story over or not", async () => {
+  const ends = { today: async (d) => { await d.page({ u: [U.today] }).draw("auto"); }, film: async (d) => { const p = d.page({ u: [U.film] }); await p.draw("auto"); p.done(); }, light: async (d) => { const p = d.page({ u: [U.light] }); await p.draw("auto"); p.leave("skip"); }, map: async (d) => { await d.page({ u: [U.map] }).draw("auto"); } };
+  for (const [g, end] of Object.entries(ends)) {
+    const d = device(); await end(d); for (const k in d.kept) delete d.kept[k];   // what the library keeps is another store, and can be gone
+    const q = d.page(); assert.equal(q.owed()?.g ?? null, g === "map" ? "map" : null); q.send("neural_move_picked"); q.press();
+    assert.deepEqual(q.out.map((e) => e.properties.onboarding), [g, g], g);
+  }
+});
+
+test("17. a story that kills its page comes back twice, then never; an end that cannot be written holds for the page", async () => {
+  const d = device(), p = d.page({ u: [U.film] }), seen = [], out = []; await p.draw("auto"); assert.equal(p.begin(), true); p.stand(true); out.push(p);
+  const next = () => { const q = d.page(), o = q.owed(); out.push(q); if (!o) return seen.push("-"); assert.equal(q.begin(), true); q.stand(true); seen.push(o.s); return q; };
+  next(); next(); next(); next(); assert.deepEqual(seen, [0, 0, "-", "-"]);   // each of these pages died without a word
+  const sent = () => four(out.flatMap((q) => q.out)).map((e) => [names([e])[0], e.properties.step, e.properties.why].filter((x) => x != null).join(" "));
+  assert.deepEqual(sent(), ["drawn", "left 1 failed"]); assert.equal(d.key.d, 1);
+  // a new step begins the count again: only a story that gets nowhere is given up
+  const e = device(), q = e.page({ u: [U.map] }); await q.draw("auto"); q.begin(); let n = 0;
+  for (; n < 5; n++) { const r = e.page(); assert.equal(r.owed().s, n, "page " + n); r.begin(); r.pass(n + 1); const w = e.page(); assert.equal(w.owed().s, n + 1); w.begin(); }
+  for (const want of [5, null]) { const r = e.page(), o = r.owed(); assert.equal(o?.s ?? null, want); if (o) r.begin(); }
+  // looked at on a page and not begun there (the page was closed before its landing stood) is no try
+  const c = device(); await c.page({ u: [U.film] }).draw("auto"); for (let i = 0; i < 6; i++) assert.equal(c.page().owed().s, 0);
+  // the skip cannot be written: over on this page, for this app and for the next one in it, and it is not begun where that cannot be kept
+  const f = device(), g = f.page({ u: [U.light] }), write = f.store.setItem; await g.draw("auto"); g.begin(); g.stand(true); f.store.setItem = () => { throw new Error("full"); }; g.leave("skip"); g.stand(false);
+  assert.equal(f.key.d, 0, "premise: the end was not kept"); assert.equal(g.owed(), null); assert.equal(g.begin(), false);
+  const h = f.page({ same: g }); assert.equal(h.owed(), null, "nor for a new app in the page"); assert.equal(h.begin(), false);
+  f.store.removeItem(NG_INTRO_KEY); f.store.setItem = write; assert.equal(await h.draw("auto"), null, "nor drawn again there, the key cleared");
+  for (const refuse of [() => { throw new Error("full"); }, () => {}]) { const x = device(); await x.page({ u: [U.film] }).draw("auto"); x.store.setItem = refuse; const y = x.page(); assert.equal(y.owed().s, 0); assert.equal(y.begin(), false); }
+});
+
+test("18. an app taken down in the middle takes the marks with it, and the new one starts clean", async () => {
+  for (const stats of ["here", "coming"]) {
+    const d = device(), p = d.page({ stats, u: [U.film] }); await p.draw("auto"); p.begin(); p.stand(true); let lib = p.w.posthog; if (stats === "coming") lib = p.land();
+    p.send("in"); p.press(); p.gone(); p.send("late"); p.press();
+    const q = d.page({ same: p }); assert.equal(q.owed().s, 0); q.send("beside"); q.press(); assert.equal(q.begin(), true); q.stand(true); q.send("again"); q.press(); q.pass(1); q.stand(false); q.send("after"); q.press();
+    assert.deepEqual(lib.out.slice(-10).map((e) => [e.event.replace("neural_onboarding_", ""), !!e.properties.in_story, e.properties.onboarding]),
+      [["$autocapture", true, "film"], ["late", false, "film"], ["$autocapture", false, "film"], ["beside", false, "film"], ["$autocapture", false, "film"], ["again", true, "film"], ["$autocapture", true, "film"], ["step", true, "film"], ["after", false, "film"], ["$autocapture", false, "film"]], stats);
+    assert.equal(lib.config.before_send, null, "nothing of ours is left on the library"); p.stand(true); p.press(); assert.ok(!lib.out.at(-1).properties.in_story, "an app that is gone has no story");
+  }
+});
+
+test("19. two tabs, the library late in the first: its events all arrive, in order, and the second sends none before the draw", async () => {
+  const d = device(), p = d.page({ stats: "coming", u: [U.film] }); await p.draw("auto"); p.begin(); p.stand(true); p.pass(1);
+  const q = d.page({ stats: "coming" }); q.owed(); const second = q.land(); q.send("beside"); q.pass(2);
+  assert.deepEqual(names(four(second.out)), [], "the draw is still in the first tab's queue"); const waiting = d.key.c;
+  const lib = p.land(); for (let n = 3; n <= 6; n++) p.pass(n); p.done();
+  assert.deepEqual(four(lib.out).map((e) => names([e])[0] + (e.properties.step || "")), ["drawn", "step1", "step3", "step4", "step5", "step6", "done"]); assert.deepEqual([waiting, d.key.c], [1, 2], "only the tab that holds the draw could say it was taken");
+});
+
+test("20. a story in the middle ends without a word once an account is used here, or being signed in to", async () => {
+  const A = "bjj-neural-owner:account:0b1c:progress";
+  const cases = { "signed in": { app: { user: { id: "x" } } }, "a stored session": { app: { _auth: () => ({ isAuthenticated: () => true }) } }, "played offline": { app: { _progressLocalOnly: true } }, "coming back from a sign-in": { search: "?code=abc" }, "signed out since": { row: true } };
+  for (const [what, { row, ...page }] of Object.entries(cases)) {
+    const d = device(), p = d.page({ u: [U.film] }); await p.draw("auto"); p.begin(); p.stand(true); p.pass(1); if (row) d.store.setItem(A, "{}");
+    const q = d.page(page); assert.equal(q.owed(), null, what); assert.equal(q.begin(), false, what); assert.deepEqual(names(four([...p.out, ...q.out])), ["drawn", "step"], what); assert.equal(d.key.d, 1, what);
+    assert.equal(d.page().owed(), null, what + ": and it stays over");
+  }
+});
+
+test("21. a filter somebody else sets on the library while a story stands is left as it is", async () => {
+  const seen = [], theirs = (e) => { seen.push(e.event); return e; }, start = async () => { const p = device().page({ u: [U.map] }); await p.draw("auto"); p.begin(); p.stand(true); return [p, p.w.posthog]; };
+  const [p, lib] = await start(); lib.set_config({ before_send: theirs }); p.stand(false); assert.equal(lib.config.before_send, theirs, "in the place of ours");
+  const [q, two] = await start(), ours = two.config.before_send; two.set_config({ before_send: [...ours, theirs] }); q.press(); assert.equal(two.out.at(-1).properties.in_story, true); q.stand(false); assert.deepEqual(two.config.before_send, [theirs], "beside ours");
+  const [r, three] = await start(), f = three.config.before_send[0], round = (e) => theirs(f(e)); three.set_config({ before_send: round }); r.press(); assert.equal(three.out.at(-1).properties.in_story, true); r.stand(false); r.press();
+  assert.equal(three.config.before_send, round, "round ours"); assert.ok(!("in_story" in three.out.at(-1).properties), "which marks nothing any more"); assert.equal(seen.length, 3);
+});
+
+test("22. the file is fetched for a newcomer never drawn, a story not over and a request, and on no other page", async () => {
+  const wanted = (d, { search = "", test = false, flag, returning = false } = {}) => D.ngIntroWanted({ isTest: () => test, _returningVisitor: () => returning }, { location: { search }, localStorage: d.store, __NG_INTRO__: flag });
+  const none = device(), open = device(), over = device(), today = device(), odd = device({ [NG_INTRO_KEY]: "" });
+  await open.page({ u: [U.film] }).draw("auto"); const p = over.page({ u: [U.film] }); await p.draw("auto"); p.leave("skip"); await today.page({ u: [U.today] }).draw("auto");
+  assert.equal(wanted(none), true); assert.equal(wanted(none, { returning: true }), false, "played on"); assert.equal(wanted(open, { returning: true }), true, "in the middle, its question saved");
+  for (const [what, d] of [["skipped", over], ["`today`", today], ["a damaged key", odd]]) for (const returning of [false, true]) assert.equal(wanted(d, { returning }), false, what + ": nothing more is fetched");
+  assert.equal(wanted(over, { search: "?a=1&onboarding=film" }), true, "asked for by name"); assert.equal(wanted(none, { test: true }), false, "a journey does not meet it"); assert.equal(wanted(none, { test: true, flag: true }), true, "unless it asks");
+  const refused = { location: { search: "" } }; Object.defineProperty(refused, "localStorage", { get() { throw new Error("SecurityError"); } });
+  assert.equal(D.ngIntroWanted({ isTest: () => false, _returningVisitor: () => false }, refused), false, "nor one that can keep nothing");
 });
