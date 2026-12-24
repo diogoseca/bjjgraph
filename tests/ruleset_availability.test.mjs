@@ -259,6 +259,37 @@ test("exclusion costs the no-gi hand no probability mass", () => {
   assert.equal(dropped, 0, `${dropped} attempt-percentage points dropped from live no-gi hands — renormalization has become a real question and is the owner's call`);
 });
 
+// ── 2b: WHERE A DEALT MOVE LANDS IS THERE ──────────────────────────────────────────────────
+
+test("every landing of a move the game deals is a place its ruleset has, and a finish it lands in can be finished", () => {
+  // Until v1.424.x the walk followed a move into positions only, never into a finish, so "Inside Heel Hook from Inside Sankaku"
+  // was absent in no-gi while 34 of 100 attempts at Inside Sankaku led there: whoever landed the move got no cards.
+  // The landing is resolved as the roll resolves it (`resolveOutcomeTo`, `canonicalState`), over the hand it deals. (The escapes of
+  // whoever is caught come from a file loaded at the landing, `loadSubmissionChoices`: not read here.)
+  for (const [frame, a] of [["gi", GI], ["nogi", NOGI]]) {
+    let moves = 0, landings = 0, finishes = 0; const absent = new Set(), empty = new Set(), unknown = new Set();
+    for (const p of a.nodes.filter((n) => n.ty === "positions" && a.rsAllows(n))) for (const o of hand(a, p)) {
+      if (o.node.ty !== "transitions") continue;
+      moves++;
+      for (const c of o.node.cal?.outcomes || []) {
+        const r = a.resolveOutcomeTo(c.to); if (r.terminal) continue;
+        landings++;
+        if (r.idx < 0) { unknown.add(c.to); continue; }
+        const at = a.canonicalState(r.idx, r.role), n = a.nodes[at];
+        if (!a.rsAllowsIdx(at)) absent.add(o.node.t + " → " + n.t);
+        if (n.ty !== "submissions") continue;
+        finishes++;
+        const sub = a.submissionNode(n);
+        if (!a.submissionOptions(sub, sub.fromRole).some((x) => x.action === "finish")) empty.add(n.t);
+      }
+    }
+    assert.ok(moves > 900 && landings > 2900 && finishes > 80, `${frame}: the check starved: ${moves} moves, ${landings} landings, ${finishes} in a finish`);
+    assert.deepEqual([...unknown], [], `${frame}: a landing nobody can name`);
+    assert.deepEqual([...absent], [], `${frame}: a move is dealt and lands in a place this ruleset does not have`);
+    assert.deepEqual([...empty], [], `${frame}: a finish that is landed in cannot be finished`);
+  }
+});
+
 // ── 3: THE SURFACES ACTUALLY HONOUR IT ──────────────────────────────────────────────────────
 
 test("every node-visible surface inherits the filter", () => {

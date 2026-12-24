@@ -242,12 +242,31 @@ def frame_reachable(graph: dict, frame: str) -> dict:
     walk adds is a guard against the NEXT away-from-origin listing, and
     `validate_ruleset_availability.selftest_origin_walk` pins it on a synthetic graph.
 
+    A LANDING IN A FINISH IS FOLLOWED TOO. A move can land in a submission (16 authored cells do: "Darce Setup"
+    into the darce), and the walk followed landings into positions alone, so a finish that no position lists in a
+    frame was absent there although a dealt move ends in it. One was: Inside Heel Hook from Inside Sankaku, in no-gi.
+    Whoever landed the move held no cards and the roll began again. The cell must have a share in this frame.
+    Pinned by `validate_ruleset_availability` (`selftest_landing_walk`, and its count of every landing) and by
+    tests/ruleset_availability.test.mjs ("every landing of a move the game deals").
+
     Cost: two BFS passes over ~1.5k nodes plus one `build_hand` per role-node at build time,
     well under a second. Not memoised on purpose — it is called twice, once per frame.
     """
     from solve_edge_values import Opts, build_hand   # the game's own dealing rule, not a copy
 
     positions = graph.get("positions", {})
+    finishes = {n["hub"] for n in graph.get("submissions", {}).values() if n.get("hub") and n.get("role") != "hub"}
+
+    def lands(outcomes):
+        """The walkable places these cells land in: role-nodes, and the finishes this frame gives a share."""
+        for o in outcomes or []:
+            to = o.get("to") or ""
+            # `game-over` and bare hubs are not walkable states; only role-nodes and finishes lead on.
+            if to in positions:
+                yield to
+            elif to in finishes and (o.get("probabilityByRuleset") or {}).get(frame, o.get("probability")):
+                yield "T:" + to
+
     opts = Opts(frame=frame)
     out, dealt = {}, 0
     for key, node in positions.items():
@@ -265,7 +284,7 @@ def frame_reachable(graph: dict, frame: str) -> dict:
                 # this walk exists to stop. The technique still counts as reached (the report below).
                 lk = "T:" + a.target + "@" + key
                 nxt.add(lk)
-                out[lk] = {o["to"] for o in a.tech.get("outcomes") or [] if (o.get("to") or "") in positions}
+                out[lk] = set(lands(a.tech.get("outcomes")))
             else:
                 nxt.add("T:" + a.target)
         out[key] = nxt
@@ -280,12 +299,7 @@ def frame_reachable(graph: dict, frame: str) -> dict:
             hub = node.get("hub")
             if not hub or node.get("role") == "hub":
                 continue
-            dst = out.setdefault("T:" + hub, set())
-            for o in (node.get("outcomes") or []):
-                to = o.get("to") or ""
-                # `game-over` and bare hubs are not walkable states; only role-nodes carry edges.
-                if to in positions:
-                    dst.add(to)
+            out.setdefault("T:" + hub, set()).update(lands(node.get("outcomes")))
 
     seeds = [s for s in ROLL_SEEDS if s in positions]
     if not seeds:
