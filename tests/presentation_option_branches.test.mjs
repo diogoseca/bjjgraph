@@ -227,10 +227,14 @@ test("TableOfContents layout:'legacy' renders a DIFFERENT component, not a varia
   branchesExercised++
 })
 
-test("Footer renders its links map, and the SHIPPING call site passes the empty default", async () => {
-  // `quartz.layout.ts:22-24` passes `links: {}` — which IS defaultOptions. So the EXERCISED branch
-  // is the empty one and the UNEXERCISED branch is a NON-EMPTY map. (I had this backwards in an
-  // earlier report and am pinning the measured direction here.)
+test("Footer renders its links map, and the SHIPPING call site passes one link, Contact", async () => {
+  // `quartz.layout.ts` passes one link since v1.420.0 (it passed the empty default before), so the NON-EMPTY map is the
+  // branch every page exercises: the word stands alone in its list, above the copyright line, at the page's own address.
+  const layout = fs.readFileSync(path.join(SRC, "quartz.layout.ts"), "utf8")
+  const shipping = /Component\.Footer\(\{\s*links: (\{[^}]*\}),\s*\}\)/.exec(layout)
+  assert.ok(shipping, "premise: quartz.layout.ts passes the footer one literal links map")
+  const shippingLinks = new Function(`return ${shipping[1]}`)()
+  assert.deepEqual(shippingLinks, { Contact: "/contact" })
   const makeFooter = await loadComponent("Footer.tsx")
   const props = { ...baseProps, fileData: page("Note", "Note") }
   const LINKS = { Example: "https://example.invalid" }
@@ -248,6 +252,12 @@ test("Footer renders its links map, and the SHIPPING call site passes the empty 
     "the supplied link href is not in the emitted footer",
   )
   assert.ok(!empty.includes("example.invalid"), "the empty-links default must emit no link")
+  assert.ok(
+    render(makeFooter({ links: shippingLinks })(props)).includes(
+      '<ul><li><a href="/contact">Contact</a></li></ul><p class="footer-copyright">',
+    ),
+    "the shipping footer's one link, above the copyright line",
+  )
   branchesExercised++
 })
 

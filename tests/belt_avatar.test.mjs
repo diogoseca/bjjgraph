@@ -45,7 +45,7 @@
 //   F25 a damaged row walked                                             → "a row nothing can read"
 //   F26 a player at the goal told it is his own pace                     → P2
 //   F27 (app.src.jsx) the first reading's record kept for good           → "the slab reads his record once a reading"
-// v1.419.0, THE MEMORY (a fifth, the floor in the memory), run again on 23 Dec 2026 with F9, F10, F12 to F15, F22 and F26, each red
+// v1.422.0, THE MEMORY (a fifth, the floor in the memory), run again on 23 Dec 2026 with F9, F10, F12 to F15, F22 and F26, each red
 // at its claim (F9 now a quarter for a fifth, F10 → P1). F8's floor is the memory's: G1 takes its place. F11 is gone: from the
 // goal a day with nothing stored leaves the goal, so the days before his first have no line of their own any more.
 //   G1  the floor on the shown number only                               → P8      G2  a poor day entering as the goal         → P7
@@ -150,7 +150,7 @@ test("the next step: the belt row's first, in its words; none without a number",
   assert.equal(ngBeltNextStep(null, NG_BELT_IDS), null);
 });
 
-// ── THE PACE (v1.413.0; its memory v1.419.0): his answers a day, an average that starts at today's goal, takes a fifth of each
+// ── THE PACE (v1.413.0; its memory v1.422.0): his answers a day, an average that starts at today's goal, takes a fifth of each
 // day's distance and never sinks under the goal: THE FLOOR IS IN THE MEMORY, not only in the number shown, so a break builds no
 // debt a returning player must first work off ─────────────────────────────────────────────────────────────────────────────────
 // The expected values are the rule's formulas, written on these two numbers and never read from the source: each is ONE line

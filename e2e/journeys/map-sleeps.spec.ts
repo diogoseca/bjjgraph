@@ -293,6 +293,17 @@ async function fixedPoint(page: Page) {
   expect(await pixels(page), "a frame drawn later differs from the map that slept: a mover did not keep it awake").toBe(before)
 }
 
+/** the world point at the centre of the screen now, and its screen x where every frame from here leaves it (`cam`), in `__xs`; its
+ *  first entry is where it stands before the press (the ease moves it on frame 1). The app's frame is wrapped ONCE and reads the point
+ *  from the page: the loop hands its frame function over when it ASKS for a frame, so with a wrapper per recording a frame asked for
+ *  before the second one still ran the first one's, and wrote the place of the first one's point into the second one's list: 180 px off
+ *  for one frame, on a map that slid as it should (seen on a busy machine; the same with a frame asked for on purpose just before) */
+const recordSlide = (page: Page) => page.evaluate(() => {
+  const a = (window as any).__neural, at = () => a.W / 2 + (a.__px - a.cam.cx) * a.W / a.cam.vw
+  a.__px = a.cam.cx; a.__xs = [at()]
+  if (!a.__ff) { const ff = (a.__ff = a._frameFn); a._frameFn = (ms: number) => { ff(ms); a.__xs.push(at()) } }
+})
+
 /** orbs drawn on the open map, as early-presses.spec.ts finds them: the frame's own published `_LY`, the point hit-tested as
  *  the canvas, never the seat's pair or a dealt move. Which of them the map NAMES under a pointer is the map's to say (`_hover`). */
 const openOrbs = (page: Page) => page.evaluate(() => {
@@ -510,11 +521,11 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     expect(leg, "premise: a place 350 to 700 away").not.toBeNull()
     await page.evaluate(({ from, to }) => {
       const a = (window as any).__neural, out: any[] = (a.__frozen = [])
-      a.__flight = 0; a.__arrived = false; a.__sent = performance.now() + 50; a.__took = -1
+      a.__flight = 0; a.__seen = [Infinity, 0]; a.__arrived = false; a.__sent = performance.now() + 50; a.__took = -1
       a.__probe = setInterval(() => {
         const p = a.pulse
         if (!p || p.done || a.paused) return
-        a.__flight++
+        a.__flight++; a.__seen = [Math.min(a.__seen[0], performance.now()), performance.now()]
         if (a._zz != null && out.length < 5) out.push({ seg: p.seg, t: +p.t.toFixed(3), woke: { ...a._fr.woke } })
       }, 10)
       // a plain timer, not the app's `after` (which wakes the map itself): only `startTravel`'s own wake can set it off
@@ -522,10 +533,11 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     }, leg!)
     // until it arrives or is seen frozen (a frozen pulse may never arrive: the freeze is the claim, so it is asserted first)
     await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural; return a.__arrived || a.__frozen.length > 0 }), { timeout: 15_000 }).toBe(true)
-    const flight = await page.evaluate(() => { const a = (window as any).__neural; clearInterval(a.__probe); return { samples: a.__flight, frozen: a.__frozen, arrived: a.__arrived, took: a.__took } })
+    const flight = await page.evaluate(() => { const a = (window as any).__neural; clearInterval(a.__probe); return { looks: a.__flight, seen: Math.round(a.__seen[1] - a.__seen[0]), frozen: a.__frozen, arrived: a.__arrived, took: a.__took } })
     expect(flight.frozen, "a pulse in flight on a sleeping map (frozen where it was drawn)").toEqual([])
     expect(flight.arrived, "the pulse arrived").toBe(true)
-    expect(flight.samples, `premise: the pulse was seen in flight for over a second (its flight took ${flight.took} ms)`).toBeGreaterThan(100)
+    // (by the clock: 100 looks of 10 ms stood for the second, and a busy machine took 76 in a flight of 4.9 s)
+    expect(flight.seen > 1000 && flight.looks > 20, `premise: the pulse was seen in flight for over a second, more than 20 times (${JSON.stringify(flight)})`).toBe(true)
     await asleep(page, 10_000)
     await fixedPoint(page)
   })
@@ -567,7 +579,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await boot(page, { opening: true })
     const S: any[] = await page.evaluate(() => (window as any).__openS)
     const directed = S.filter((x, i) => i > 0 && x.poses > S[i - 1].poses)
-    // (over 20 since v1.419.0: it is 2.4 s from its pick, 3.7 s at the latest, where it was always 3.7 s and the bound 30: the same rate)
+    // (over 20 since v1.422.0: it is 2.4 s from its pick, 3.7 s at the latest, where it was always 3.7 s and the bound 30: the same rate)
     expect(directed.length, "premise: the opening was a directed pose (`_openingFrame`), frame by frame").toBeGreaterThan(20)
     // before the pick the pose zooms in on every frame: a frame whose clock moved and whose view did not is the camera held
     const held: any[] = [], cuts: any[] = []
@@ -586,14 +598,8 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
 
   test("the drawer opened at rest: the map slides with it over its ease, and back when it closes", async ({ page }) => {
     await boot(page)
-    // the world point at the centre of the screen, where every frame left it (`cam`): its screen x, frame by frame
-    const record = () => page.evaluate(() => {
-      const a = (window as any).__neural, ff = (a.__ff ||= a._frameFn), px = a.cam.cx   // the app's own frame, wrapped once
-      a.__xs = [a.W / 2 + (px - a.cam.cx) * a.W / a.cam.vw]   // where it stands before the press (the ease moves it on frame 1)
-      a._frameFn = (ms: number) => { ff(ms); a.__xs.push(a.W / 2 + (px - a.cam.cx) * a.W / a.cam.vw) }
-    })
     const read = () => page.evaluate(() => { const a = (window as any).__neural, xs: number[] = a.__xs; let jump = 0; for (let i = 1; i < xs.length; i++) jump = Math.max(jump, Math.abs(xs[i] - xs[i - 1])); return { n: xs.length, first: xs[0], last: xs[xs.length - 1], jump, left: a._paneLayout().left, shown: a.deckShown } })
-    await record()
+    await recordSlide(page)
     const box = (await page.locator(".ng-logo").boundingBox())!
     await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
     await asleep(page, 15_000)
@@ -607,7 +613,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     // fault this pins moved it 0 px through the ease, then the whole 180 at once
     expect(o.jump, `no frame of the slide jumps (${JSON.stringify(o)})`).toBeLessThan(45)
     await fixedPoint(page)
-    await record()
+    await recordSlide(page)
     await page.keyboard.press("Escape")
     await asleep(page, 15_000)
     const c = await read()
@@ -711,7 +717,63 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
   const sampleFrames = (page: Page) => page.evaluate(() => {
     const a = (window as any).__neural, ff = a._frameFn
     a.__hp = []
-    a._frameFn = (ms: number) => { ff(ms); const p = a._lastHoverPulse; a.__hp.push({ now: a.now, k: p ? p.k : null, lit: a._lastHoverLit, slept: a._fr.slept, why: a._fr.why }) }
+    a._frameFn = (ms: number) => { ff(ms); const p = a._lastHoverPulse; a.__hp.push({ t: ms / 1000, now: a.now, k: p ? p.k : null, lit: a._lastHoverLit, slept: a._fr.slept, why: a._fr.why }) }
+  })
+  /** THE BROWSER'S OWN FRAMES beside the map's, from here until `pulsesOf` reads them: a bare requestAnimationFrame, which wakes nothing
+   *  of the map's. It runs before the mouse rests: started after it, on a slow machine it missed the start of pulse 1. A
+   *  machine that stalls gives no frame to either of them, so a pulse is held to the frames there WERE, never to a length of time:
+   *  measured by the time between two frames, a stall of 0.25 s inside pulse 1 and one over the last 0.12 s of pulse 3 were both red
+   *  on a correct build (a shared runner, 23 Dec 2026). Replayed with a stall put into the map's own frame, on two builds: 24 pulses,
+   *  not one frame of the browser's without its dash, and the old measure red in all 8 runs. What it does not see: work of the map's own
+   *  that holds the browser up, since that takes the frame from both.
+   *  Mutants (rows `map-sleeps-pulse-*` of tests/artifacts/neural_app_mutants.mjs, each on both tests): a pulse that sleeps between two
+   *  of its frames, and one that ends at 0.89 of its way; both red at "on every frame the browser drew". One 0.3 s late: the measure's own
+   *  test, below, at 60, 47, 20 and 10 frames a second. */
+  const browserFrames = (page: Page) => page.evaluate(() => {
+    const B: number[] = ((window as any).__raf = [])
+    const tick = (ms: number) => { B.push(ms / 1000); if ((window as any).__raf === B) requestAnimationFrame(tick) }
+    requestAnimationFrame(tick)
+  })
+  type Pulse = { frames: number; soon: number; first: number; missed: number; off: number }
+  /** three pulses from a rest at `rest`, each against the browser's frames of its 1.1 s (`all`; `dash`, the map's with a dash, and where it
+   *  was): how many there were, and in its first 0.15 s; how many had passed when the dash first showed (its timer wakes the map),
+   *  how many after that had no dash, and how far its place was from the clock's */
+  const readPulses = (all: number[], dash: [number, number][], rest: number): Pulse[] => [0, 1, 2].map((i) => {
+    const k = new Map(dash), from = rest + 0.35 + 2.6 * i, B = all.filter((t) => t > from && t < from + 1.1), first = B.findIndex((t) => k.has(t)), on = first < 0 ? [] : B.slice(first)
+    return { frames: B.length, soon: B.filter((t) => t < from + 0.15).length, first, missed: on.filter((t) => !k.has(t)).length, off: +Math.max(0, ...on.filter((t) => k.has(t)).map((t) => Math.abs(k.get(t)! - (t - from) / 1.1))).toFixed(3) }
+  })
+  /** on time, frames missed, in its place. On time: after no more frames than its first 0.15 s had (9 at 60 a second, 3 at 20; a fixed 9 was
+   *  most of a pulse on a slow machine, so one 0.3 s late passed), and one frame always: a timer that comes due while the browser is held
+   *  up is heard after the first frame that follows */
+  const verdict = (f: Pulse) => [f.first >= 0 && f.first <= Math.max(1, f.soon), f.missed, f.off < 0.01]
+
+  test("the pulse's measure, on frames made up: a correct pulse passes at any speed and through a stall, a late, short or broken one does not", () => {
+    const rest = 100, read = (fps: number, { late = 0, end = 1.1, stall = [0, 0], deaf = 0, skip = 0 } = {}) => {
+      const all: number[] = []; for (let t = rest - 1; t < rest + 10; t += 1 / fps) if (t - rest <= stall[0] || t - rest >= stall[1]) all.push(t)
+      const after = all.find((t) => t - rest >= stall[1])   // (`deaf`: the first frame after a stall, drawn before the timer is heard)
+      const dash = all.map((t) => [t, (t - rest - 0.35) % 2.6 / 1.1] as [number, number]).filter(([t, k], n) => t > rest + 0.35 && k * 1.1 > late && k * 1.1 < end && !(deaf && t === after) && !(skip && n % skip === 0))
+      return readPulses(all, dash, rest).every((f) => JSON.stringify(verdict(f)) === "[true,0,true]")
+    }
+    for (const fps of [60, 47, 20, 10, 5]) {
+      expect(read(fps), `a correct pulse, ${fps} frames a second`).toBe(true)
+      expect(read(fps, { stall: [0.2, 0.6], deaf: 1 }), `...the machine held up as it begins, ${fps}`).toBe(true); expect(read(fps, { stall: [6.5, 6.8] }), `...and over its end, ${fps}`).toBe(true)
+      if (fps < 10) continue   // (under 10 a second 0.3 s is a frame or two: nobody could tell)
+      expect(read(fps, { late: 0.3 }), `0.3 s late, ${fps}`).toBe(false); expect(read(fps, { skip: 4 }), `every fourth frame without it, ${fps}`).toBe(false)
+      if (fps > 10) expect(read(fps, { end: 0.98 }), `ends at 0.89 of its way, ${fps}`).toBe(false)
+    }
+  })
+  const pulsesOf = async (page: Page, rest: number) => {
+    const [all, dash] = await page.evaluate(() => { const w = window as any, all = w.__raf; w.__raf = null; return [all, w.__neural.__hp.filter((f: any) => f.k != null && f.k >= 0).map((f: any) => [f.t, f.k])] }) as [number[], [number, number][]]
+    if (!(all[0] < rest)) throw Error("the browser's frames must be recorded from before the rest (browserFrames)")
+    const pulses = readPulses(all, dash, rest)
+    // (66 at 60 a second; 5 to 47 seen on a busy machine. Asked here and not beside the claim: the mutants' harness looks for a claim's
+    // words in the whole message, and Playwright prints the lines around the one that failed)
+    expect(Math.min(...pulses.map((f) => f.frames)), `premise: the browser drew frames during each pulse: ${JSON.stringify(pulses)}`).toBeGreaterThan(2)
+    return pulses
+  }
+  /** ...each begins within 0.15 s of its time, is on every frame from there to its end, and is where the clock says */
+  const wholeWay = (pulses: Pulse[]) => pulses.forEach((f, i) => {
+    expect(verdict(f), `pulse ${i + 1} on time and its whole way, on every frame the browser drew: ${JSON.stringify(pulses)}`).toEqual([true, 0, true])
   })
   const framesSince = (page: Page, n: number) => page.evaluate((n) => (window as any).__neural.__hp.slice(n), n)
   /** a point of the canvas where the picker names nothing (the mouse's way out) */
@@ -746,6 +808,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     const t = await mountMove(page)
     await sampleFrames(page)
     await asleep(page)
+    await browserFrames(page)
     await wakesBy(page, "input", () => page.mouse.move(t.x, t.y))
     await expect.poll(() => page.evaluate(() => (window as any).__neural._lastHoverLit), { message: `premise: ${t.id} lit`, timeout: 2_000 }).toBe(t.idx)
     const s0 = await stats(page), rest = await page.evaluate(() => (window as any).__neural._hover.t)
@@ -764,11 +827,8 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     test.info().annotations.push({ type: "measured", description: JSON.stringify({ node: t.id, flights: seen, framesBetween: between.map((b) => b.length), woke: s1.woke, slept: s1.slept - s0.slept }) })
     expect(F.every((f) => f.lit === t.idx), "premise: the node stayed lit").toBe(true)
     // first that each pulse drawn ran its whole way (a pulse frozen mid-flight also ends the run of pulses: read it as itself)
-    for (const f of seen.slice(0, 3)) {
-      expect([f.k0 < 0.1, f.k1 > 0.9, f.gap < 0.1], `each pulse travels its whole way, frame after frame (k from, k to, the longest step under 0.1 s): ${JSON.stringify(seen)}`).toEqual([true, true, true])
-    }
+    wholeWay(await pulsesOf(page, rest))
     expect(seen.length, `a pulse every 2.6 s: ${JSON.stringify(seen)}`).toBeGreaterThanOrEqual(3)
-    seen.slice(0, 3).forEach((f, i) => expect(Math.abs(f.at - (0.35 + 2.6 * i)), `pulse ${i + 1} starts on time: ${JSON.stringify(seen)}`).toBeLessThan(0.15))
     // between two pulses: the calm frames, then asleep until the pulse's own timer
     for (const b of between.slice(0, 2)) expect([b.length <= 8, b.length > 0 && b[b.length - 1].slept > b[0].slept], `asleep between two pulses (frames ${between.map((x) => x.length)})`).toEqual([true, true])
     expect((s1.woke.hoverpulse || 0) - (s0.woke.hoverpulse || 0), `woken by its own name: ${JSON.stringify(s1.woke)}`).toBeGreaterThanOrEqual(2)
@@ -923,6 +983,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     expect(t && !(t as any).premise ? "found" : JSON.stringify(t), "premise: the roll in play, a dealt move on screen with an edge from where you stand, 80 px or more away").toBe("found")
     const m = t as { idx: number; id: string; x: number; y: number; len: number }
     await sampleFrames(page)
+    await browserFrames(page)
     await wakesBy(page, "input", () => page.mouse.move(m.x, m.y))
     await expect.poll(() => page.evaluate(() => (window as any).__neural._lastRollPulse), { message: `the roll's pulse sent to ${m.id}`, timeout: 2_000 }).toBe(m.idx)
     const s0 = await stats(page), rest = await page.evaluate(() => (window as any).__neural._hover.pt)
@@ -938,7 +999,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     test.info().annotations.push({ type: "measured", description: JSON.stringify({ node: m.id, flights: seen, woke: s1.woke }) })
     expect(F.every((f) => f.lit === -1), "nothing lit over the roll, the whole while").toBe(true)
     expect(seen.length, `three pulses: ${JSON.stringify(seen)}`).toBe(3)
-    seen.forEach((f, i) => expect([Math.abs(f.at - (0.35 + 2.6 * i)) < 0.15, f.k0 < 0.1, f.k1 > 0.9, f.gap < 0.1], `pulse ${i + 1} on time and its whole way, frame after frame: ${JSON.stringify(seen)}`).toEqual([true, true, true, true]))
+    wholeWay(await pulsesOf(page, rest))
     expect((s1.woke.hoverpulse || 0) - (s0.woke.hoverpulse || 0), `woken by its own name: ${JSON.stringify(s1.woke)}`).toBeGreaterThanOrEqual(2)
     expect([late.filter((f) => f.k != null && f.k >= 0).length, late.filter((f) => f.why === "hoverpulse").length, (s2.woke.hoverpulse || 0) - (s1.woke.hoverpulse || 0)],
       "after the third: no dash, no frame the pulse kept going, no wake by its name").toEqual([0, 0, 0])
@@ -1006,12 +1067,6 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
 
   test("a press on the bare map beside the open drawer closes it, the map sliding back over its ease, and the roll goes on", async ({ page }) => {
     await boot(page)
-    // as "the drawer opened at rest" above: the world point at the centre of the screen, its screen x frame by frame
-    const record = () => page.evaluate(() => {
-      const a = (window as any).__neural, ff = (a.__ff ||= a._frameFn), px = a.cam.cx
-      a.__xs = [a.W / 2 + (px - a.cam.cx) * a.W / a.cam.vw]
-      a._frameFn = (ms: number) => { ff(ms); a.__xs.push(a.W / 2 + (px - a.cam.cx) * a.W / a.cam.vw) }
-    })
     const read = () => page.evaluate(() => { const a = (window as any).__neural, xs: number[] = a.__xs; let jump = 0; for (let i = 1; i < xs.length; i++) jump = Math.max(jump, Math.abs(xs[i] - xs[i - 1])); return { n: xs.length, first: xs[0], last: xs[xs.length - 1], jump, left: a._paneLayout().left, shown: a.deckShown, roll: !a._roam && a.currentPos != null && !!a._landEl?.isConnected } })
     const logo = (await page.locator(".ng-logo").boundingBox())!
     await page.mouse.click(logo.x + logo.width / 2, logo.y + logo.height / 2)
@@ -1029,7 +1084,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     }
     expect(spot, "premise: a spot of the bare map beside the drawer").not.toBeNull()
     await page.waitForFunction(() => { const a = (window as any).__neural; return a._zz != null && a._dueT === Infinity }, null, { timeout: 20_000 })
-    await record()
+    await recordSlide(page)
     await page.mouse.down(); await page.mouse.up()
     await asleep(page, 15_000)
     const c = await read()

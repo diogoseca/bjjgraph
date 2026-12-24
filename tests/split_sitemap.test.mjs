@@ -32,7 +32,7 @@ const SITE = "https://bjjgraph.org/"
 // role page sits one level deeper (from-Turtle), and a role word is a role only in its own family, below a page,
 // and only as the site spells it: a lowercase "top" is a fault in the content and stays visible among the positions.
 const FAMILIES = {
-  pages: ["", "privacy", "terms"],
+  pages: ["", "contact", "privacy", "terms"],
   learning: ["Learning", "Learning/Guard-Types"],
   principles: ["Principles", "Principles/Frames"],
   systems: ["Systems", "Systems/Leg-Locks"],

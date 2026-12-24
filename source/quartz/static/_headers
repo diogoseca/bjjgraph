@@ -41,6 +41,11 @@
   Cache-Control: public, max-age=14400, stale-while-revalidate=86400
 /prescript.js
   Cache-Control: public, max-age=14400, stale-while-revalidate=86400
+# The two icons a browser asks for at the root by name (scripts/regenerate_pwa.py puts them there)
+/favicon.ico
+  Cache-Control: public, max-age=14400, stale-while-revalidate=86400
+/apple-touch-icon.png
+  Cache-Control: public, max-age=14400, stale-while-revalidate=86400
 # /postscript.js is REVALIDATED ON EVERY LOAD (v1.205.1): it carries the deploy's build stamp
 # (window.__NEURAL_BUILD), and the app loader requests neural.js?v=<stamp>. A stale postscript would
 # mean a stale stamp, which would bring back the fixed-URL skew of 2026-09-29: the edge served a

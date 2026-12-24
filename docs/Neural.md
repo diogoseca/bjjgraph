@@ -657,7 +657,7 @@ Horizontally it parks the node at ~44% of the width on desktop, because a name r
 on the drawn silhouette.
 
 **The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one log-width zoom, 2.4 s
-from the pick, touching down at rest. **The first opening turns about its place** (v1.419.0; "/" and a place's own
+from the pick, touching down at rest. **The first opening turns about its place** (v1.422.0; "/" and a place's own
 page): the whole map glides once, unlit, until the place stands where it will end (0.9 s); then it lights with its name and
 only the distance changes. **Its board comes once**: hand, film and article fade in together where they stand, when the
 reader has placed them; an article later than 0.8 s leaves its room empty, wordless; under reduced motion nothing flies.
@@ -690,7 +690,7 @@ order: Search, **Explore** (an expandable list: Positions, Transitions, Submissi
 Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (drawn at once, belt later): the goal
 slab (Master the game's door, with days to the next step) over the **badge**
 (not on a short phone, card up), a belted avatar (the map's, black's numbered), a cog (Settings); the badge opens
-Account; under: Feedback, Terms, Privacy, GitHub. A guest's: Create account. A card or a settled hover is the map's one look (`_lookAt`).
+Account; under: Feedback, Terms, Privacy, Contact, GitHub. A guest's: Create account. A card or a settled hover is the map's one look (`_lookAt`).
 Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game
 (`openCorridor`), and a stored `challenges` lands on the list, not written back. A lit page fades the rest of the

@@ -9,11 +9,11 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  * the terms, privacy, stars, and feedback should be a final line under the user card in side bar or something". The badge's menu
  * (v1.94.0 to v1.408.x; this file was account-menu.spec.ts and pinned it) is GONE. The cog opens Settings on General, the badge
  * opens Settings on Account (a new group, second), the card under the name says what you know, and the last line under it holds
- * Feedback, Terms, Privacy and GitHub ★ N.
+ * Feedback, Terms, Privacy, Contact and GitHub's ★ N.
  *
  * THE CAPABILITY CHECKLIST IS THIS SPEC (the design report's §1): every row the menu held has a home, one claim a row, for a guest
  * and for an account, at 1440x900 by mouse and 390x631 by a real touch (claim 1; each row is a `test.step` named for it):
- *   Settings · Feedback · Terms · Privacy · GitHub ★ N · Mastered N (the card) · Mastered's share X% (Account) · Mastered's list
+ *   Settings · Feedback · Terms · Privacy · Contact · GitHub's ★ N · Mastered N (the card) · Mastered's share X% (Account) · Mastered's list
  *   (Account's Show them) · Moves known N (the card) · Moves known "of M" (Account) · Create account and Log in (a guest: Account,
  *   and the card's own link, "Log in" before progress, "Save" after) · the address (an account: Account, inside the no-capture mark)
  *   · Sign out (an account: Account's own button; the real path is claim 5) · the storage error (the card's "Not saving on this
@@ -158,7 +158,7 @@ for (const who of ["guest", "signed in"] as const) {
             expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "...and leaves the drawer").toBe(true)
           } else await shut(page)
         })
-        for (const [item, what, opened] of [["feedback", "Feedback", "[data-feedback-title]"], ["terms", "Terms", '.ng-legal[data-legal="terms"] [data-legal-short]'], ["privacy", "Privacy", '.ng-legal[data-legal="privacy"] [data-legal-short]']] as const) {
+        for (const [item, what, opened] of [["feedback", "Feedback", "[data-feedback-title]"], ["terms", "Terms", '.ng-legal[data-legal="terms"] [data-legal-short]'], ["privacy", "Privacy", '.ng-legal[data-legal="privacy"] [data-legal-short]'], ["contact", "Contact", '.ng-legal[data-legal="contact"] [data-legal-short]']] as const) {
           await test.step(`${what}: the last line's ${what} opens it, one press`, async () => {
             await expect(page.locator(`.ng-last [data-last="${item}"]`)).toHaveText(what)
             await press(page, `[data-last="${item}"]`, what, touch)
@@ -167,11 +167,12 @@ for (const who of ["guest", "signed in"] as const) {
             await shut(page)
           })
         }
-        await test.step("GitHub ★ N: the last line's link to the repository, in a new tab; 'GitHub ★' while no count has landed", async () => {
+        await test.step("★ N: the last line's link to the repository, in a new tab; '★' while no count has landed, GitHub its tooltip", async () => {
           const gh = page.locator(".ng-last [data-gh-chip]")
           await expect(gh).toHaveAttribute("href", "https://github.com/diogoseca/bjjgraph")
           await expect(gh).toHaveAttribute("target", "_blank")
-          await expect(gh, "the harness answers no request: the word and the star, no count").toHaveText("GitHub ★")
+          await expect(gh, "the harness answers no request: the star, no count").toHaveText("★")
+          await expect(gh, "where it goes, for a pointer").toHaveAttribute("title", "GitHub")
         })
         expect(await seedKnown(page), "premise: one deck mastered and one move known").toEqual({ mastered: 1, known: 1 })
         if (who === "signed in") await test.step("Mastered N and Moves known N: on the card, each once above 0", async () => {
@@ -405,18 +406,20 @@ for (const [label, viewport] of [["1440x900", { width: 1440, height: 900 }], ["3
       // stands beside "Create account", its target ending before that button; the line starts under the goal,
       // which stands where the name did. Signed in there is no link, and the line starts under the name, as it did for everyone.
       for (const stake of [false, true]) {
-        if (stake) await seedKnown(page)
+        // ...and the second time with a star count of the longest kind drawn ("★ 1.2k"), the line at its fullest
+        if (stake) { await seedKnown(page); await page.evaluate(() => { const a = (window as W).__neural; a._ghStars = 1234; a._refreshGhChip() }) }
+        await expect(page.locator("[data-gh-label]"), "premise: the star's count").toHaveText(stake ? "★ 1.2k" : "★")
         const read = await page.evaluate(() => {
           const own = (el: Element, pts: [number, number][]) => pts.filter(([x, y]) => { const t = document.elementFromPoint(x, y); return !!t && (t === el || el.contains(t)) }).length
           const line = document.querySelector(".ng-last") as HTMLElement, name = (document.querySelector(document.querySelector("[data-guest]") ? "[data-goal-line]" : ".ngAcctChip b") as HTMLElement).getBoundingClientRect()
           const L = line.getBoundingClientRect(), D = (document.querySelector(".ng-drill") as HTMLElement).getBoundingClientRect()
           const items = [...line.children].map((el) => {
-            // the target is the word and 6 px either side, down to the foot's edge (`.ng-last>:after`, inset 0 -6px -12px); a point 1 px in
-            const r = el.getBoundingClientRect(), x0 = r.left - 6 + 1, x1 = r.right + 6 - 1, y0 = r.top + 1, y1 = r.bottom + 12 - 1
+            // the target is the word and 6 px either side, 3 under 380 px, down to the foot's edge (`.ng-last>:after`, inset 0 -6px
+            // -12px); a point 1 px in
+            const side = innerWidth < 380 ? 3 : 6, r = el.getBoundingClientRect(), x0 = r.left - side + 1, x1 = r.right + side - 1, y0 = r.top + 1, y1 = r.bottom + 12 - 1
             const pts: [number, number][] = []
             for (const fx of [0, 0.5, 1]) for (const fy of [0, 0.5, 1]) pts.push([x0 + (x1 - x0) * fx, y0 + (y1 - y0) * fy])
-            const word = el.querySelector("i")
-            return { what: el.getAttribute("data-last") || "github", own: own(el, pts), h: Math.round(r.height + 12), word: word ? getComputedStyle(word).display !== "none" : null }
+            return { what: el.getAttribute("data-last") || "github", own: own(el, pts), h: Math.round(r.height + 12), l: r.left - side, r: r.right + side }
           })
           // the link's target: its box's middle, max(its width + 8, 44) wide, 44 tall (`.ngSignupCta::after`); a point 1 px in
           const cta = document.querySelector("[data-badge-save]") as HTMLElement, c = cta.getBoundingClientRect()
@@ -430,12 +433,12 @@ for (const [label, viewport] of [["1440x900", { width: 1440, height: 900 }], ["3
           }
         })
         const when = stake ? "with something kept" : "with nothing kept"
-        expect(read.items.map((i) => i.what), "Feedback, Terms, Privacy, GitHub").toEqual(["feedback", "terms", "privacy", "github"])
+        expect(read.items.map((i) => i.what), "Feedback, Terms, Privacy, Contact, GitHub").toEqual(["feedback", "terms", "privacy", "contact", "github"])
         for (const i of read.items) expect(i.own, `${when}: ${i.what}: all nine points of its target are its own`).toBe(9)
         for (const i of read.items) expect(i.h, `${i.what}: a 36 px target (24 of line, 12 under it)`).toBe(36)
         expect(read.left, who === "guest" ? "the line starts under the goal" : "the line starts under the name").toBe(0)
         expect(read.inside, "whole inside the drawer and the screen").toBe(true)
-        expect(read.items[3].word, viewport.width < 380 ? "under 380 px the word GitHub goes, its star stays" : "the word GitHub shows").toBe(viewport.width >= 380)
+        for (const [i, x] of read.items.slice(1).entries()) expect(x.l - read.items[i].r, `${when}: ${read.items[i].what} and ${x.what}: their targets do not meet`).toBeGreaterThanOrEqual(0)
         if (who === "signed in") { expect(read.cta.shown, "signed in: no link").toBe(false); continue }
         expect([read.cta.kind, read.cta.shown], `premise (${when}): the guest's link is Log in`).toEqual(["login", true])
         expect(read.ctaLeft, `${when}: its target begins after the button ends`).toBeGreaterThanOrEqual(read.join)
@@ -454,7 +457,7 @@ for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, hei
       // SIGNED IN SINCE v1.418.0: a guest's row changes when the card opens, by design (guest-foot.spec.ts claim 3 has it coming back to
       // the pixel). So the link's own boxes left this claim with the guest: its text is measured nowhere else under the card
       await signedIn(page)
-      /** the row's boxes to a tenth of a pixel: the badge, the name and its text (a range over it), the cog, the last line's four */
+      /** the row's boxes to a tenth of a pixel: the badge, the name and its text (a range over it), the cog, the last line's five */
       const row = () => page.evaluate(() => {
         const b = (r: DOMRect) => [r.left, r.top, r.width, r.height].map((v) => Math.round(v * 10) / 10)
         const name = document.querySelector(".ngAcctChip b") as HTMLElement, rg = document.createRange(); rg.selectNodeContents(name)
@@ -465,7 +468,7 @@ for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, hei
       await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "premise: the drawer is open" }).toBe(true)
       await expect(page.locator(".ngAcctChip b"), "premise: the account's name in the row").toHaveText(PLAYER.name)
       const rest = await row()
-      expect([rest.cog[3], ...rest.last.map((l) => l[3])], "premise: at rest the cog is 34 px tall, the last line's words 24").toEqual([34, 24, 24, 24, 24])
+      expect([rest.cog[3], ...rest.last.map((l) => l[3])], "premise: at rest the cog is 34 px tall, the last line's words 24").toEqual([34, 24, 24, 24, 24, 24])
       await press(page, '[data-goal-slab] [data-b="due"]', "the goal slab", touch)
       await expect(page.locator(".ng-drill[data-practice-page]"), "premise: the slab opened Master the game").toHaveCount(1)
       const open = await row()

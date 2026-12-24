@@ -75,8 +75,8 @@ async function pressCog(c: Ctx) {
   await openDrawer(c)
   await tap(c, ".ng-you-cog", "the cog")
 }
-/** a word on the foot's last line: Feedback, Terms or Privacy (dsl.ts `pressLast`) */
-async function pressLast(c: Ctx, item: "feedback" | "terms" | "privacy") {
+/** a word on the foot's last line: Feedback, Terms, Privacy or Contact (dsl.ts `pressLast`) */
+async function pressLast(c: Ctx, item: "feedback" | "terms" | "privacy" | "contact") {
   await openDrawer(c)
   await tap(c, `[data-last="${item}"]`, item)
 }
