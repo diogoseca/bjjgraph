@@ -218,7 +218,7 @@ test("each of the opponent's arrows grows at the pulse that runs it: the tip is 
 test("a turn that stands still lets the map sleep: an arrow asks for no picture of its own while a light runs on it; his own arrow and its cross ask until they stand", () => {
   const f = turnOf(), { a, P, def } = f, asks = (t) => { const why = [], was = a._live; a._live = (w) => why.push(w); chain(f, t); a._live = was; return why.filter((w) => w === "chain").length; };
   a.paused = true;   // (both run on the wall clock, paused or not: a picture less and they would stop half way)
-  for (const [t, what] of [[10.15, "his own arrow under way"], [10.35, "the cross landing"]]) assert.ok(asks(t) > 0, what);
+  for (const [t, what] of [[10.27, "his own arrow under way, the path itself faded in (0.25 s)"], [10.35, "the cross landing"]]) assert.ok(asks(t) > 0, what);
   assert.equal(asks(11.5), 0, "both stand");
   a._chainOn([{ a: P, b: def, who: "opp" }, { a: def, b: P, who: "opp" }]); a._chain.opp = 12;
   for (const [seg, t] of [[0, 0], [0, 0.4], [1, 0.4]]) { a.pulse = { path: [P, def, P], seg, t, done: false }; assert.equal(asks(14), 0, `the light stands at ${seg}/${t}: it is kept awake by the light alone (updateTravel)`); }
