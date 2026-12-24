@@ -168,7 +168,7 @@ for (const touch of [true, false]) {
       const row = '[data-explore-stats] [data-b="due"]'
       await expect(page.locator(row), "the Practice row").toBeVisible()
       await expect(page.locator(row), "no due count on the slab").not.toContainText("due")
-      await expect(page.locator(row + " [data-goal-line]"), "today's count against the goal").toHaveText("0 of 20 · reach today's goal")
+      await expect(page.locator(row + " [data-goal-line]"), "today's count against the goal (a guest's words, v1.418.0)").toHaveText("0 of 20 today")
       const title = await page.locator(row).getAttribute("title")
       expect(title, "the tooltip names no due count").not.toMatch(/due/)
       // since the merge with v1.276.0 the tooltip opens with what a tap does (#412, STAGE2-GO 7); before, "0 answered today · "

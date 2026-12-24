@@ -587,7 +587,7 @@ test("INSTALLS: both deploys install with `npm ci --ignore-scripts` on the comma
 // before the build; a job that runs Playwright installs Chromium by its own step first. Across EVERY workflow: no
 // `npm install|i|add|update`, every `npm ci` carries the flag on its own command line, and the flag appears nowhere else
 // (a run line or an env value would reach `npm run` and skip its post hooks). Zero installs read is red.
-const CI_WORKFLOWS = { "e2e-full.yml": 5, "e2e-gen.yml": 2, "ci-validate.yml": 1 }; // the npm ci lines each holds: build 2, shards 2, gen 1
+const CI_WORKFLOWS = { "e2e-full.yml": 6, "e2e-gen.yml": 2, "ci-validate.yml": 1 }; // the npm ci lines each holds: build 2, shards 2, gen 2
 const PLAYWRIGHT_RUNS = /^npm (test|run (e2e:gen|test:curated|e2e))\b/;
 const BUILDS = /^npm run (build|regenerate:neural)\b/;
 function shellParts(run) {
@@ -763,6 +763,23 @@ test("e2e-full: every push to dev runs the full suite, one run per burst, and ch
   assert.equal(listed.length, 1, "exactly one step checks Playwright's own selection against the rows");
 });
 
+// v1.418.1: a deploy is keyed and a pull request's build is not, so v1.418.0 was green on its pull request and red in the
+// deploy's own gate. The gen job runs that gate on a copy keyed by the real emitter, after the generated suite has read the
+// site as it was built. That no step here may be conditional or tolerated is the test below's.
+test("e2e-full: the deploy's own gate also runs on a site keyed as a deploy is, after the suite that reads the unkeyed one", () => {
+  const steps = workflow("e2e-full.yml").jobs.gen.steps, at = (run) => steps.map((s, i) => ((s.run || "").trim() === run ? i : -1)).filter((i) => i >= 0);
+  const [gen, key, gate] = ["npm run e2e:gen", "node scripts/key_tested_site.mjs source/public", "npm run test:curated"].map((run) => {
+    const found = at(run); assert.equal(found.length, 1, `exactly one step runs \`${run}\``); return found[0];
+  });
+  assert.ok(gen < key, "the generated suite reads the site before it is keyed");
+  assert.equal(gate, key + 1, "the gate runs right after the keying");
+  const src = steps.findIndex((s) => s["working-directory"] === "source" && /^npm ci/.test(s.run || ""));
+  assert.ok(src >= 0 && src < key, "the emitter that writes the key is installed before it");
+  assert.equal(steps.find((s) => /actions\/checkout@/.test(s.uses || ""))?.with?.["fetch-depth"], 0, "the publication journeys read complete history");
+  // ...and nothing before the gate cuts it: Playwright's diff capture fetches a pull request's base with --depth=1, which leaves the checkout shallow
+  for (const config of ["playwright.gen.config.ts", "playwright.config.ts"]) assert.match(readFileSync(new URL(`../e2e/${config}`, import.meta.url), "utf8"), /^  captureGitInfo: \{ commit: true, diff: false \},$/m, `${config}: no diff capture, or the history is cut before the gate reads it`);
+});
+
 // v1.263.3 (GATE6 part 5, the reviewer's finding 5 on #388): the promotion rule relies on the push-run being the WHOLE
 // suite, so nothing may narrow it: no path filter on either trigger, and no condition that could skip a job beyond
 // the one part 4 adds (the shards and gen wait on the tested site's upload, not on the build job's other gates).
@@ -784,9 +801,9 @@ test("e2e-full: nothing narrows the push-run: no path filter, no job condition b
   assert.equal(wf.jobs.build.outputs?.site, "${{ steps.upload-site.outcome }}", "the output the shards wait on is the tested site's upload");
   assert.equal(upload?.if, "${{ !cancelled() && steps.site-build.outcome == 'success' }}");
   assert.equal(upload?.with?.["if-no-files-found"], "error", "nothing packaged fails the upload, so outputs.site is not success and the shards skip (GATE7)");
-  const shard = wf.jobs.test.steps.filter((s) => /npm test -- --shard=\$\{\{ matrix\.shard \}\}\/4/.test(s.run || ""));
+  const shard = wf.jobs.test.steps.filter((s) => /npm test -- --shard=\$\{\{ matrix\.shard \}\}\/5/.test(s.run || ""));
   const gen = wf.jobs.gen.steps.filter((s) => /npm run e2e:gen/.test(s.run || ""));
-  assert.equal(shard.length, 1, "each shard runs its quarter of the core suite");
+  assert.equal(shard.length, 1, "each shard runs its fifth of the core suite");
   assert.equal(gen.length, 1, "gen runs the generated suite");
   assert.ok(![...shard, ...gen].some((s) => "if" in s || s["continue-on-error"]), "the suite commands themselves are unconditional and blocking");
   const ALLOWED = { "steps.pw-cache.outputs.cache-hit != 'true'": "Install Chromium", "steps.pw-cache.outputs.cache-hit == 'true'": "Install Chromium OS deps (cache hit)", "failure()": "Upload failure artifacts" };
@@ -797,5 +814,6 @@ test("e2e-full: nothing narrows the push-run: no path filter, no job condition b
     if ("if" in st) assert.equal(ALLOWED[st.if], st.name, `${j}: "${st.name || st.uses}" carries the condition ${st.if}, which could skip it on a push`);
   }
   assert.ok(pinned >= 20, `positive coverage: every step of test and gen was read (${pinned})`);
-  assert.deepEqual(wf.jobs.test.strategy?.matrix?.shard, [1, 2, 3, 4], "all four shards");
+  assert.deepEqual(wf.jobs.test.strategy?.matrix?.shard, [1, 2, 3, 4, 5], "all five shards");
+  assert.equal(wf.jobs.test.name, "E2E shard ${{ matrix.shard }}/5", "and each names itself by the same count");
 });

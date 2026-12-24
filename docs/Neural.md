@@ -66,7 +66,7 @@ No `cache: "no-cache"` anywhere — the edge serves these with real Cache-Contro
 footer, name or side. Top-right: card-layer ✕, then noninteractive grey `done/total` text.
 
 The star beside each graph seat label opens the list picker: outline if unsaved, gold if listed.
-It remains after card dismissal. Lists save whole techniques across both seats.
+A guest's first list: `_listDoor`. It remains after card dismissal. Lists save whole techniques across both seats.
 
 Three modes share `renderLandCard`: `land` for a position, `attempt` for a technique or
 staged exchange, and `defense` above the escape hand. Every defending half owns its deck,
@@ -333,8 +333,7 @@ after Space hides it or paging brings it back.
 **Danger animation**, beside Answer time in Rolling, uses permanent boolean `dangerAnimation`
 (default `true`). Off removes pulsing edges and card warnings, retaining static catch status,
 countdown and mechanics. Reduced motion also suppresses frame-driven glow without changing
-the saved key. Pressure, settings, progress receipts and a cached motion-query change listener
-synchronize visuals only when the effective state changes; frame ticks still drive the clock.
+the saved key.
 U36: a catch starts with one full-strength double beat in 1 second, then one
 softer double beat every 30 seconds (peaks .4 and .296 opacity). The question clock cannot
 accelerate it. Reduced motion keeps a static .144-opacity cue. Sound/volume still govern
@@ -637,6 +636,10 @@ nothing; journeys pin the row's absence, draw, reload and default boot bytes.
 qualified lower roles join the subtitle stack. `richLabel` retains name/qualifier at merge;
 `graphName` never bakes in role.
 
+**Direction (v1.417.0).** On the lines of your place, lights run out on its ways out and
+in on its ways in, more where likelier; after 45 s untouched or under reduced motion, still
+arrowheads. None on other lines or while a move travels.
+
 ---
 
 ## 6. Camera
@@ -682,17 +685,17 @@ drawn inside a node at any zoom; zoom changes how many nodes you can see, never 
 
 ## 7. The pane
 
-One pane, anchored left, 360px: **the drawer** (v1.242.0, owner A5 / E1 / T-b), opened by one
+One pane, anchored left, 360px: **the drawer**, opened by one
 drawer icon with no label (an amber dot while reviews are owed). It is ONE list, in the owner's
 order: Search, **Explore** (an expandable list: Positions, Transitions, Submissions, Systems,
-Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (v1.401.0; drawn at once, belt later): the goal
+Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (drawn at once, belt later): the goal
 slab (Master the game's door, with days to the next step) over the **badge**
 (not on a short phone, card up), a belted avatar (the map's, black's numbered), a cog (Settings); the badge opens
-Account (v1.409.0); under: Feedback, Terms, Privacy, GitHub. A card or a settled hover is the map's one look (`_lookAt`).
+Account; under: Feedback, Terms, Privacy, GitHub. A guest's: Create account. A card or a settled hover is the map's one look (`_lookAt`).
 Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game
 (`openCorridor`), and a stored `challenges` lands on the list, not written back. A lit page fades the rest of the
-map to 20%, easing on the wall clock. The icon stays reachable during a catch (U16 b, U66 a);
+map to 20%, easing on the wall clock. The icon stays reachable during a catch;
 opening the drawer pauses the roll through the same pane law.
 
 Desktop opening, "/" and the search icon under it (`openSearchPane`, phones too) focus Search. Cold index arrivals

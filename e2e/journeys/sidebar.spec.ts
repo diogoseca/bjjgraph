@@ -145,10 +145,13 @@ test("the drawer lists Search, Explore, your lists and Last rolls, in that order
   for (let i = 1; i < order.length; i++) expect(order[i].top, order[i].k + " sits below " + order[i - 1].k).toBeGreaterThan(order[i - 1].top)
   const foot = await page.evaluate(() => {
     const top = (s: string) => document.querySelectorAll(s).length === 1 ? document.querySelector(s)!.getBoundingClientRect().top : -1
-    return { slab: top('.ng-acctwrap [data-explore-stats] [data-b="due"]'), badge: top(".ng-acctwrap .ngAcctChip"), inList: document.querySelectorAll('.ng-learning-list [data-b="due"]').length }
+    return { join: top(".ng-acctwrap .ng-join"), slab: top('.ng-acctwrap [data-explore-stats] [data-b="due"]'), badge: top(".ng-acctwrap .ngAcctChip"), inList: document.querySelectorAll('.ng-learning-list [data-b="due"]').length }
   })
-  expect(foot.slab, "Practice is the goal slab, once, at the foot").toBeGreaterThan(0)
-  expect(foot.badge, "the badge under it, the drawer's last row").toBeGreaterThan(foot.slab)
+  // v1.418.0: a guest's foot has "Create account" on top and the goal on the badge's own row, in the place of the name
+  // (guest-foot.spec.ts). Until then the slab stood over the badge for everyone, as it still does signed in (its claim 4)
+  expect(foot.join, "a guest's Create account, once, on top of the foot").toBeGreaterThan(0)
+  expect(foot.slab, "Practice is the goal slab, once, under it").toBeGreaterThan(foot.join)
+  expect(foot.badge, "the badge on the goal's row, the drawer's last").toBe(foot.slab)
   expect(foot.inList, "no Practice row left in the list").toBe(0)
   // v1.287.0 (owner 15 Nov: "it's time to remove the Path section from the sidebar"): Practice was one of two rows here;
   // v1.401.0: it is the goal slab (until then "Practice is the only row", `[data-explore-stats] .ng-dr-row`)
@@ -215,10 +218,11 @@ test("the goal slab shows today's cards before it is pressed, a real grade moves
     a.updateAccountUI()
   })
   await openDrawer(j, page)
-  // v1.401.0: the slab's line (until then the badge's, "Today: 3 of 20 cards · 1 roll", owner U46 b; the lab's #10 and #34)
+  // v1.401.0: the slab's line (until then the badge's, "Today: 3 of 20 cards · 1 roll", owner U46 b; the lab's #10 and #34).
+  // v1.418.0: a guest's says "today" (it stands in the name's place); signed in it is "3 of 20 · reach today's goal" as before
   const today = page.locator("[data-goal-slab] [data-goal-line]")
   const rolls = () => page.evaluate(() => { const a = (window as W).__neural; return (a._rollDays || {})[a._dayKey()] || 0 })
-  await expect(today, "today, on the slab, unpressed").toHaveText("3 of 20 · reach today's goal")
+  await expect(today, "today, on the slab, unpressed").toHaveText("3 of 20 today")
   expect(await rolls(), "the day's roll, counted").toBe(1)
   expect(await page.evaluate(() => (window as W).__neural.modalRef.current.style.display), "no dialog is up").not.toBe("flex")
   // Practice: grade the owed review, then come home by the brand
@@ -229,14 +233,14 @@ test("the goal slab shows today's cards before it is pressed, a real grade moves
   await pressDeck(page, j, "[data-master-bar] [data-mini-got]", "Got it")
   await j.clickByMouse(".ng-drawer-brand", "the brand, home")
   await expect(page.locator("[data-drawer-explore]")).toBeVisible()
-  await expect(today, "the grade moved the slab").toHaveText("4 of 20 · reach today's goal")
+  await expect(today, "the grade moved the slab").toHaveText("4 of 20 today")
   // THE DAY'S ROLLS SURVIVE A RELOAD (SIDE-R2 M4): the shelf of past rolls is this visit's, the count is not
   await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1"))   // the app's own save, no flush of ours
   await page.reload()
   await page.waitForFunction(() => !!(window as W).__neural?.nodes?.length)
   expect(await page.evaluate(() => ((window as W).__neural._pastRolls || []).length), "premise: the shelf itself did not survive").toBe(0)
   await openDrawer(j, page)
-  await expect(today, "the day's cards survived the reload").toHaveText("4 of 20 · reach today's goal")
+  await expect(today, "the day's cards survived the reload").toHaveText("4 of 20 today")
   // the rolls no longer show in the foot (v1.401.0); the count is still kept and synced, and the save offer reads it (`_saveLater`)
   expect(await rolls(), "the day's roll survived the reload").toBe(1)
 })
@@ -255,8 +259,8 @@ test("@curated Practice and Last rolls open their views, and the brand leads bac
   const practice = page.locator('[data-explore-stats] [data-b="due"]')
   // until v1.278.0 the row also carried the owed reviews ("2 due"); the owner took that count out of the drawer (U171 a)
   await expect(practice, "no due count on the slab (U171 a)").not.toContainText("due")
-  // v1.401.0: the goal slab's line (until then the row's tail, "1/20"; the lab's #34)
-  await expect(practice.locator("[data-goal-line]"), "the day's goal, up front").toHaveText("1 of 20 · reach today's goal")
+  // v1.401.0: the goal slab's line (until then the row's tail, "1/20"; the lab's #34); a guest's reads "today" since v1.418.0
+  await expect(practice.locator("[data-goal-line]"), "the day's goal, up front").toHaveText("1 of 20 today")
   // v1.276.0 (ruled STAGE2-GO 3, one belt in the drawer): the worn belt was the "Master the game" row's (before:
   // `[data-path-belt] .ng-tab-belt[data-tab-belt='white'][data-tab-stripes='0']`). v1.287.0: the Path row that said its
   // course's units in words ("0 of 6 units") left the drawer with the Path (the first small loss, accepted). v1.401.0 (the
@@ -350,7 +354,7 @@ test("a principle lights its places and fades the rest of the map to ~20%, smoot
   expect(levels[levels.length - 1], "and settles at ~20%").toBeCloseTo(0.2, 2)
 })
 
-test("keyboard: Tab walks the foot in reading order, Enter on the cog opens Settings and Esc hands focus back, and the last line works by key", async ({ page }) => {
+test("keyboard: Tab walks the foot, every control once, Enter on the cog opens Settings and Esc hands focus back, and the last line works by key", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
   await page.waitForFunction(() => !!(window as W).__neural?._progressLoaded)
@@ -360,15 +364,17 @@ test("keyboard: Tab walks the foot in reading order, Enter on the cog opens Sett
   const focused = () => page.evaluate(() => {
     const e = document.activeElement as HTMLElement | null
     if (!e || !e.closest(".ng-acctwrap")) return "outside"
-    return e.matches('[data-goal-slab] [data-b="due"]') ? "slab" : e.matches(".ngAcctChip") ? "badge" : e.matches(".ngSignupCta") ? "link"
+    return e.matches(".ng-join") ? "join" : e.matches('[data-goal-slab] [data-b="due"]') ? "slab" : e.matches(".ngAcctChip") ? "badge" : e.matches(".ngSignupCta") ? "link"
       : e.matches(".ng-you-cog") ? "cog" : e.getAttribute("data-last") || (e.hasAttribute("data-gh-chip") ? "github" : e.tagName)
   })
   let presses = 0
-  for (; presses < 80 && (await focused()) !== "slab"; presses++) await page.keyboard.press("Tab")
-  console.log("[sidebar] Tab presses from search to the goal slab: " + presses)
+  for (; presses < 80 && (await focused()) !== "join"; presses++) await page.keyboard.press("Tab")
+  console.log("[sidebar] Tab presses from search to a guest's Create account: " + presses)
   const walk = [String(await focused())]
-  for (let i = 0; i < 7; i++) { await page.keyboard.press("Tab"); walk.push(String(await focused())) }
-  expect(walk, "real Tab presses walk the foot in reading order").toEqual(["slab", "badge", "link", "cog", "feedback", "terms", "privacy", "github"])
+  for (let i = 0; i < 8; i++) { await page.keyboard.press("Tab"); walk.push(String(await focused())) }
+  // v1.418.0: the button first. The order is the page's own, which is the drawn order of the signed-in foot; in a guest's, moved by
+  // rules alone, "Log in" stands beside the button and the goal right of the badge, so Tab meets those two later and earlier than the eye
+  expect(walk, "real Tab presses walk the foot, every control of it once").toEqual(["join", "slab", "badge", "link", "cog", "feedback", "terms", "privacy", "github"])
   for (const sel of ['[data-last="feedback"]', '[data-last="terms"]', '[data-last="privacy"]', "[data-gh-chip]"]) {
     expect(["BUTTON", "A"], sel + " is a real control").toContain(await page.locator(".ng-last " + sel).evaluate((el) => el.tagName))
   }
@@ -396,7 +402,10 @@ test("keyboard: Tab walks the foot in reading order, Enter on the cog opens Sett
 // toast for a signed-in player". The save lines that replace it are pinned by save-lines.spec.ts, the signed-in half included.
 // v1.401.0 (the owner's lab "medal" #10, the lab's #2 rule): a guest with nothing here is offered "Log in", and "Save" (gold)
 // once he has something at stake (an answer today, a number, a list, a card or a move stored); until then always "Save".
-test("a guest's badge offers to log in, and to save once he has something here; a signed-in player gets neither", async ({ page }) => {
+// v1.418.0: the guest's foot has the button "Create account", which is the save, from the first visit; the link beside it stays
+// "Log in" whatever is stored, and the foot says where it is kept. The gold "Save" is left under Master the game's card, where the
+// foot is the one of v1.409.0 and has no button.
+test("a guest's foot offers the account and the log-in, and Save under the practice card once something is here; a signed-in player gets none", async ({ page }) => {
   const j = journey(page)
   await j.boot("/", { beforeNavigate: beforeNeuralAuthNavigate })
   await waitNeuralAuthOwner(page, null)
@@ -414,6 +423,14 @@ test("a guest's badge offers to log in, and to save once he has something here; 
     a.srs = { [key]: { [a.cardKey(a._cardsOf(a.flashcards.decks[key])[0])]: [day + 1, 1, day - 1] } }
     a.updateAccountUI()
   })
+  await expect(page.locator("[data-goal-kept]"), "the foot says where it is kept").toHaveText("Kept in this browser only")
+  await expect(page.locator("[data-badge-save]"), "the link is still the log-in: the button is the save").toHaveText("Log in")
+  await j.clickByMouse(".ng-join", "the guest's Create account")
+  await expect(page.locator("body")).toContainText("Create your account")
+  await page.evaluate(() => (window as W).__neural.closeModal())
+  await j.clickByMouse('[data-goal-slab] [data-b="due"]', "the goal")
+  await expect(page.locator(".ng-drill[data-practice-page]"), "premise: Master the game is open").toHaveCount(1)
+  await expect(page.locator(".ng-join"), "no button under the practice card").toBeHidden()
   await expect(page.locator("[data-badge-save]")).toHaveText("Save")
   await expect(page.locator("[data-badge-save]")).toHaveAttribute("data-cta", "save")
   await j.clickByMouse("[data-badge-save]", "the guest's Save")
@@ -422,7 +439,7 @@ test("a guest's badge offers to log in, and to save once he has something here; 
 
   await signInNeuralAuthSDK(page, "sidebar-user", { email: "player@example.com", name: "Player" })
   await expect(page.locator(".ngAcctChip")).toContainText("Player")
-  await expect(page.locator("[data-badge-save]"), "no save offer once signed in").toBeHidden()
+  await expect(page.locator("[data-badge-save], .ng-join, [data-goal-kept]:not(:empty)").filter({ visible: true }), "no save offer once signed in").toHaveCount(0)
   await j.openSettings("account", "the signed-in badge")
   const account = page.locator('[data-settings-group="account"]')
   await expect(account.locator('[data-account="signout"]')).toHaveText("Sign out")

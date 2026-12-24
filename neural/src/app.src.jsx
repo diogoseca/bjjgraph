@@ -18,10 +18,12 @@ const NG_OUTCOME_BUBBLE = false;
 // v1.255.2: a sign-in this browser started (see _signinCompleted), and how long it may take to complete: 30 minutes for a log-in or
 // Google's round trip, 24 hours for a sign-up's email confirmation. One localStorage key per browser, never per account: no owner.
 const NG_SIGNIN_INTENT_KEY = "bjj-neural-signin-intent", NG_SIGNIN_INTENT_MS = 30 * 60 * 1000, NG_SIGNIN_CREATE_MS = 24 * 60 * 60 * 1000;
-// SAVE1 (v1.301.3): the save lines' own mark, one browser key and never an account's (see `_saveLineFor`); the three lines (the
-// badge's fourth went in UXLAB #81, and a mark stored for it is dropped at the next write: a browser key, never a setting); a ✕ hides
+// SAVE1 (v1.301.3): the save lines' own mark, one browser key and never an account's (see `_saveLineFor`); the two lines (the
+// badge's went in UXLAB #81, the list's in v1.418.0; a mark stored for either is dropped at the next write: a browser key, never a
+// setting); a ✕ hides
 // its line for this many days
-const NG_SAVE_LINES_KEY = "bjj_save_lines", NG_SAVE_LINE_KINDS = ["belt", "list", "done"], NG_SAVE_LINE_WEEK = 7;
+const NG_SAVE_LINES_KEY = "bjj_save_lines", NG_SAVE_LINE_KINDS = ["belt", "done"], NG_SAVE_LINE_WEEK = 7;
+const NG_LIST_DOOR = "Lists are kept in a free account.";   // `_listDoor`
 // THE SIGNED-IN NAME, ITS INITIAL AND THE ADDRESS NEVER REACH ANALYTICS (v1.261.2). The app never calls identify(), but it PRINTS the
 // identity, and PostHog's autocapture and session replay read what is printed. posthog-js 1.447.12, as the site loads it: a click's
 // target and every ancestor to <body> go into `$elements_chain` with ALL their attributes (`attr__title`, `attr__aria-label`, data-*)
@@ -654,7 +656,7 @@ class Component extends DCLogic {
       optionsRef: this.optionsRef, fxRef: this.fxRef,
       drillRef: this.drillRef, drillHeadRef: this.drillHeadRef, drillListRef: this.drillListRef, drillFootRef: this.drillFootRef, drillCountRef: this.drillCountRef,
       shareCueRef: this.shareCueRef,
-      closeDeck: () => this.setDeckOpen(false), drawerHome: () => this.drawerHome(), openSignup: () => this._badgeCta(),
+      closeDeck: () => this.setDeckOpen(false), drawerHome: () => this.drawerHome(), openSignup: () => this._badgeCta(), openJoin: () => this._saveLineSave(),
       accountRef: this.accountRef, acctChipRef: this.acctChipRef, acctCtaRef: this.acctCtaRef, ghChipRef: this.ghChipRef,
       openYou: (e) => this._footPress(e, "account"), openCog: (e) => this._footPress(e), openLast: (e) => this._lastPress(e),
       goalSlabRef: this.goalSlabRef, openGoal: () => this._goalPress(),
@@ -1393,6 +1395,12 @@ class Component extends DCLogic {
     } catch (e) { /* a malformed rig must never stop the app booting */ }
     this.canvas = this.canvasRef.current;
     this.ctx = this.canvas.getContext("2d");
+    // THE LIGHTS' OWN LAYER (MAPL1, v1.417.0; painted at the end of `draw()`): a canvas like the map's, right over it and under
+    // everything else, so the map keeps sleeping while the lights run. It takes no press and no drag, and `_nameBlocks` leaves it
+    // out: a child of the map's box the size of the screen counts there as a control every name must keep off, and all the names go
+    // without an error
+    const lights = this.canvas.cloneNode(); lights.style.pointerEvents = "none";
+    this.canvas.after(lights); this._wayG = lights.getContext("2d");
     this._ro = new ResizeObserver(() => this.resize());
     this._ro.observe(this.wrapRef.current);
     // a font that lands changes every map name's width (`_planNames`), and its face (SLEEP1: a waker). AND THE WIDTHS `_labelWidthPx`
@@ -4209,7 +4217,7 @@ class Component extends DCLogic {
     return b;
   }
 
-  buildDrillPanel(posIdx, deckKeyOverride, first) {
+  buildDrillPanel(posIdx, deckKeyOverride, first, refresh) {
     // A ROLL'S FIRST LANDING UNDER A SESSION THE PLAYER HAS OPEN keeps the session (the roll's own start already ended any
     // session it was to end: `_sessionShown`) AND LEAVES THE PAGE AS A SESSION OPENED AFTER THE LANDING FINDS IT
     // (REFSEARCH-R1; the reader of #436, finding 1: the first build returned here at once, so the position's key stayed
@@ -4267,7 +4275,7 @@ class Component extends DCLogic {
     }
     this._lastHomeRollLen = this.rollLog ? this.rollLog.length : 0;
     this.deckReady = true;
-    this.applyDeckVisibility(); // hidden by default; tab invites the user to open it
+    this.applyDeckVisibility(false, refresh); // hidden by default; tab invites the user to open it
   }
 
   // The ONLY way the pane opens or closes is a user action routed through here (or through the
@@ -4285,11 +4293,20 @@ class Component extends DCLogic {
     if (!open && this._session && this._session.cz) this._czSync();   // L2: the map as it is today
     this.lastInteract = this.now;
   }
-  applyDeckVisibility(keepLit) {
-    // an anchored chooser cannot outlive the surface it hangs off (v1.99.5)
-    if (this._pickEl) this.closeListPicker();
+  applyDeckVisibility(keepLit, refresh) {
     const open = this.deckReady && this.deckOpen;
     const wasShown = this.deckShown;
+    // an anchored chooser cannot outlive the surface it hangs off (v1.99.5)...
+    // ...AND A PAYLOAD THAT LANDS IS NOT THE END OF ONE (v1.418.0): `refresh` is `onFlashcardsReady`'s rebuild of the panel for the
+    // state already on screen. It shut the menu given back after a sign-in (`_listBack`), which opens in the second the deck
+    // manifest arrives: 15 of 33 returns lost it. So a refresh leaves a menu up while the drawer stays as it was and the menu's
+    // star is still on the page (a menu with no star has none to lose). Every other caller shuts it as before: a landing, a catch
+    // and a round's end change what is under it. list-door.spec.ts 6, tests/list_door.test.mjs 4b.
+    // A STAR BUILT AGAIN IS STILL ITS STAR (v1.418.2): the first search builds its list a second time when the alias file lands, so a
+    // menu opened before that hung from an element that had left the page, and the next deck's cards shut it (forced: 2 of 2). The
+    // star is looked for by its technique and its surface, and the menu hangs from the new one; with none on screen it shuts, as
+    // before (`_pickHeld`). list-door.spec.ts 11 and 13.
+    if (this._pickEl && !(refresh && !open === !wasShown && this._pickHeld())) this.closeListPicker();
     this.deckShown = open;
     if (open !== wasShown) this._seatReplayBar();   // a film's bar stands in the drawer where it cannot stand whole beside it, on the map otherwise (FOLLOW1; FOLLOW2-R1)
     if (!open) this._searchAsked = false;   // the search row's "asked for" ends with the panel (`_syncExploreTools`)
@@ -4399,14 +4416,13 @@ class Component extends DCLogic {
     // is `_paintTrain`'s, from the list's render and `_refreshGameplanUI`, so reopening on a study surface asks the planner nothing)
     // THE STAR COUNT IS ASKED FOR HERE, when the sidebar opens, and never before the person's first press on the page: boot opens
     // the sidebar itself on a category page and a share-link arrival, and `_refreshGhChip` waits for the press (`_firstPress`)
-    if (open) { this._paintBadge(); this._paintGoal(); this._refreshGhChip(); }   // (the foot's belt drawing was asked above, v1.401.0)
+    if (open) { this._paintBadge(); this._refreshGhChip(); }   // (the foot's belt drawing was asked above, v1.401.0)
     this._layoutPane();
     this.updateUiShift(0);
     this.forceUpdate();
     // SAVE1: a save line lives while the drawer shows. Closing drops it (one of the slot's lifters) and writes the day it
-    // was shown; opening asks for the one a guest is owed on screen now, the belt's on his first day (`_saveLinesOnOpen`)
-    if (open && !wasShown) this._saveLinesOnOpen();
-    else if (!open && wasShown) { this._saveLineDrop(); this._saveMarksFlush(); }
+    // was shown; the one a guest is owed on the first day, the belt's, is asked for by `_layoutPane`, above
+    if (!open && wasShown) { this._saveLineDrop(); this._saveMarksFlush(); }
   }
   // ── merged-pane layout ── two body modes share the one pane:
   //  · tabs mode — knowledge header + Explore|Challenges|History nav + the active tab's body
@@ -4516,6 +4532,9 @@ class Component extends DCLogic {
     // renders no head since the stat row + save nudge moved to the bottom anchor (v1.93.0)
     const dh = this.drillHeadRef.current; if (dh) dh.style.display = study && !card ? "block" : "none";
     const dl = this.drillListRef.current; if (dl) dl.style.display = showDrill ? "flex" : "none";
+    // the belt row was painted while this list was still hidden (`renderSession` runs first), so with the number in already the
+    // save line under it found no row on screen, and nothing asked again (until v1.418.0 it stood in the foot then, and hid this)
+    if (card) this._placeBeltLine();
     const df = this.drillFootRef.current; if (df && !showDrill) df.style.display = "none";
     this._paintFrame();
   }
@@ -4647,14 +4666,15 @@ class Component extends DCLogic {
     this._noteBlackBelt();
   }
   // ── THE SAVE LINES (SAVE1, v1.301.3; the owner's U215 a, 24 Nov: "Go") ──────────────────────────────────────────────
-  // THREE QUIET LINES, each at the moment a guest has just made something he would lose, each naming it: never a modal, never
+  // TWO QUIET LINES (three until v1.418.0), each at the moment a guest has just made something he would lose, each naming it: never a modal, never
   // in the way of play. One line, one Save (the sign-in there is, `openAuth("create")`) and a ✕. Where each stands:
   //   belt   under the belt row, on his first day, once its number shows (`_placeBeltLine`)
-  //   list   on the row of the first list he makes (`newList` marks it, the Your lists rows draw it)
   //   done   in a Master the game session's Done card (`_sessionDoneCard`)
   // UXLAB #81 (owner, 2026-12-04: no "In this browser only: N cards." note): the fourth, the badge's line over the account badge on
   // a later day ("In this browser only: N cards, N lists and your … belt."), is gone; the badge's own Save (`[data-badge-save]`)
-  // stays. A later day still carries no belt line (`_placeBeltLine`), so a later day's drawer now opens with no line at all.
+  // stays. THE LIST'S LINE ("Kept in this browser only." on the row of a guest's first list) went in v1.418.0: a list needs a free
+  // account before a guest makes the first one (`_listDoor`), so its moment no longer comes; only a build with no accounts still
+  // reached it, and there its Save opened a sign-in with nothing behind it. A later day still carries no belt line (`_placeBeltLine`), so a later day's drawer now opens with no line at all.
   // THE RULES: a guest only, while the drawer shows (an account, or one played offline, never sees one); gone for good once
   // anyone has signed in on this browser; each at most once a local day; its ✕ hides that one for a week; ONE ON SCREEN AT A
   // TIME.
@@ -4663,13 +4683,13 @@ class Component extends DCLogic {
   // `save_hint` beat, `bumpBounce`'s only purpose), and it is deleted: the lines say the same where it is true, its second
   // line no longer was (the sidebar keeps nothing), and five nudges were one too many.
   // THE ONE SLOT (`_saveLine`, §6.5) AND ITS LIFTERS, the complete set: the drawer closing (`applyDeckVisibility`), a ✕, a
-  // Save (the badge's included), a sign-in (`updateAccountUI`), and a later MOMENT (a list made, a session done) taking it
+  // Save (the badge's included), a sign-in (`updateAccountUI`), and a later MOMENT (a session done) taking it
   // from a line that was only come upon (the belt's; the badge's went with UXLAB #81). A line come upon never takes it from
   // another on screen.
   // THE MARK (approved by the orchestrator, 24 Nov): NG_SAVE_LINES_KEY, a plain browser key beside `bjj_view_mode` and
   // `bjj_gi_mode`. Never in the progress blob, never a setting, never synced, never read for an account. Its whole shape:
-  // `{in: 1 once a sign-in happened here, <kind>: [day shown, day hidden]}` in local epoch days (0 = never), three fixed
-  // kinds (UXLAB #81, v1.395.0, took the fourth, `badge`: a stored badge pair is read by nothing and dropped at the next
+  // `{in: 1 once a sign-in happened here, <kind>: [day shown, day hidden]}` in local epoch days (0 = never), two fixed
+  // kinds (UXLAB #81, v1.395.0, took `badge`, v1.418.0 `list`: a stored pair of either is read by nothing and dropped at the next
   // write, `_saveMarksFlush`), under 100 B. A ✕ and a sign-in write it at once; a SHOWING is written when it ends (the drawer closes, the page
   // hides, the app goes), so a drawer that is only read writes nothing while it is open (belt-row.spec.ts and
   // master-cloze.spec.ts compare storage key by key across exactly that). Storage that cannot be read shows nothing: a
@@ -4703,8 +4723,8 @@ class Component extends DCLogic {
     return shown !== day && !(hid && day - hid < NG_SAVE_LINE_WEEK);
   }
   /**
-   * TAKE THE SLOT for `kind` and return its line (the same element while it holds), or null. `moment`: a list made or a
-   * session done, which may take the slot from a line that was only come upon. Taking it marks the day (written when the
+   * TAKE THE SLOT for `kind` and return its line (the same element while it holds), or null. `moment`: a session done,
+   * which may take the slot from a line that was only come upon. Taking it marks the day (written when the
    * showing ends) and counts the showing once.
    */
   _saveLineFor(kind, text, moment) {
@@ -4724,7 +4744,6 @@ class Component extends DCLogic {
   _saveLineDrop() {
     const cur = this._saveLine; this._saveLine = null;
     if (!cur) return;
-    if (cur.kind === "list") this._saveListId = null;   // the list's moment is spent with its line
     cur.el.remove();
   }
   _saveLineBuild(kind, text) {
@@ -4778,31 +4797,17 @@ class Component extends DCLogic {
     for (const days of [this._days, this._rollDays]) for (const k in days) if (k < todayKey && days[k] > 0) later = true;
     return later && n > 0;
   }
-  /** THE DRAWER OPENS: on his first day the belt row's number says what is kept here (a later day's badge line went, UXLAB #81) */
-  _saveLinesOnOpen() {
-    if (this._saveLineOk()) this._placeBeltLine();
-  }
-  /**
-   * CAN A LINE IN THE FOOT BE SEEN: the foot on screen, and not on Master the game's page, where challenge-ui.css hides the
-   * foot's line (`[data-practice-page] .ng-acctwrap [data-save-line]`, so a phone's card keeps that room). Since v1.401.0 the
-   * foot itself stays there, so "on screen" alone let a drawer opened straight into Master the game (the map's play) spend
-   * the day's line unseen: its day marked and `neural_save_line_shown` sent for a line nobody saw (the independent reader of
-   * v1.401.0, finding 3). The line that stands in the foot asks this: the belt's, over the badge (the badge's own line over
-   * it went with UXLAB #81; `_footLineSeen` stays for the belt's).
-   */
-  _footLineSeen() { return !!this.accountRef.current?.getClientRects().length && !this._practiceInDrawer(); }
-  /** the line under the belt row on screen, once its number shows, on his first day only; with no belt row on screen (the
-   *  drawer's list: its row left in v1.401.0), over the badge, whose avatar wears the belt */
+  /** the line under Master the game's belt row, once its number shows, on a guest's first day only. IT LEFT THE FOOT (v1.418.0): from
+   *  v1.401.0 it stood over the badge while no belt row was on screen, which is exactly when the guest's "Create account" shows
+   *  now (`_paintBadgeCta`), so that half and its test of the foot (`_footLineSeen`) are gone. The day is spent only by a line seen. */
   _placeBeltLine() {
     if (!this._beltNumShown || !this._saveLineOk()) return;
     // the stored mark and the day first: a line spent today reads no layout at all (this runs at every repaint of the row)
     if (!(this._saveLine && this._saveLine.kind === "belt") && (!this._saveLineFree("belt") || this._saveLater())) return;
     const row = [...(this.drillRef?.current?.querySelectorAll("[data-belt-row]") || [])].find((r) => r.getClientRects().length);
-    const you = !row && this._footLineSeen() ? this.acctChipRef.current?.closest("[data-you-row]") : null;
-    if (!row && !you) return;
+    if (!row) return;
     const el = this._saveLineFor("belt", "Your belt lives in this browser only.", false);
-    if (el && row && el.previousElementSibling !== row) row.after(el);
-    else if (el && you && el.nextElementSibling !== you) you.before(el);
+    if (el && el.previousElementSibling !== row) row.after(el);
   }
   // (v1.94.0) the chip's old toggleMenu — open the pane / close the pane — is gone: the chip opened the ACCOUNT MENU
   // (v1.94.0 to v1.408.x) and opens Settings on Account since v1.409.0 (`_footPress`); the pane opener is the top-left logo.
@@ -5748,7 +5753,7 @@ class Component extends DCLogic {
    *  write fails, gone when one succeeds (SIDE2, the reader of PR #554: the card waited for the next badge paint) */
   _persistNow() {
     const was = !!this._progressStorageError, saved = this._progressHost.persist(this, this._progressBlob());
-    if (was !== !!this._progressStorageError) this._paintKnown();
+    if (was !== !!this._progressStorageError) this._paintBadge();
     return saved;
   }
   set(k, v) { this.requestFrame("setting"); this.settings = this.settings || {}; this.settings[k] = v; (this._settingsAt = this._settingsAt || {})[k] = Date.now(); this._saveProgress(); if (k === "dangerAnimation") this._syncDangerAnimation(); if (k === "hideMoves") { this._hideVia = this._hideViaNext || "settings"; this._hideViaNext = null; this._syncHideMoves(); } }
@@ -5764,7 +5769,7 @@ class Component extends DCLogic {
       // — the monolith landing — that was harmless. Now a deck chunk landing calls it, and
       // without this guard an arriving chunk wiped the very deck the user had just opened:
       // the card stayed on screen but `deck` went null, so grading and keyboard nav went dead.
-      if (this.currentPos != null && this.currentPos >= 0 && !this._paneStudyActive()) this.buildDrillPanel(this.currentPos);
+      if (this.currentPos != null && this.currentPos >= 0 && !this._paneStudyActive()) this.buildDrillPanel(this.currentPos, undefined, undefined, true);
       if (this.deckShown && this._viewMode === "history" && this._drillView === "home" && !this._paneStudyActive()) this.renderDrillHome();
       this.refreshOptionOdds();
       this._landBackfill(); // the state on screen right now gets the question it was owed
@@ -9392,7 +9397,9 @@ class Component extends DCLogic {
       host.appendChild(add);
     }
   }
-  openAuth(mode) { this._authMode = mode || "create"; this.openModal(); this.renderAuth(); }
+  /** `list`: the technique the list door was opened for (`_listDoor`). Every opener writes it, so a dialog opened from anywhere else
+   *  carries none; the sign-in's note takes it from here (`_signinIntent`). */
+  openAuth(mode, list) { this._authMode = mode || "create"; this._authList = list; this.openModal(); this.renderAuth(); }
   // ---------- real auth via the page's Supabase facade (window.__bjjAuth, see supabase.ts) ----------
   _auth() { const A = window.__bjjAuth; return (A && typeof A.isAuthenticated === "function") ? A : null; }
   // LOCAL-ONLY PLAY (owner ruling 2026-09-29, FGLOCAL1). The progress host restored this account's
@@ -9501,7 +9508,7 @@ class Component extends DCLogic {
   _signinIntent(method, mode) {
     try {
       const at = location.pathname, page = at !== "/" && (this._sharedIncoming || !/^\/l\//.test(at)) ? at + location.hash : undefined;
-      localStorage.setItem(NG_SIGNIN_INTENT_KEY, JSON.stringify({ method, mode, at: Date.now(), page }));
+      localStorage.setItem(NG_SIGNIN_INTENT_KEY, JSON.stringify({ method, mode, at: Date.now(), page, list: this._authList || undefined }));
     } catch (e) { /* private mode */ }
   }
   // #360's review: the read-and-remove runs under a Web Lock where the browser has one (E3: storage reaches another tab on its own
@@ -9528,7 +9535,13 @@ class Component extends DCLogic {
         // in (its boot's `_openReturn`). The note can be taken after that boot has passed its `_openReturn` (the lock is granted
         // late): then it opens here, at once. With no live instance (none bound, or held) the page is dropped; a later mount of
         // the document (Back or Forward, a sign-out) is a new instance that owes nothing, so it opens nothing.
-        if (live && typeof intent.page === "string" && intent.at < performance.timeOrigin) live._returnTo = intent.page;
+        const fresh = intent.at < performance.timeOrigin;
+        if (live && typeof intent.page === "string" && fresh) live._returnTo = intent.page;
+        // THE LIST DOOR'S TECHNIQUE (v1.418.0): its menu opens again (`_listBack`) where the page itself is owed (the front door of a
+        // page load that began after the press), or on the page the door was opened on: a log-in by email never leaves it, and the tab
+        // an email sign-up was sent from may hear the confirmation first. A tab standing on any other page opens no menu.
+        const at = location.pathname + location.hash;
+        if (live && intent.list && (at === (intent.page || "/") || (fresh && at === "/"))) live._listBack(intent.list);
         this.track("neural_signin_completed", { method: intent.method, mode: intent.mode, intent_at: intent.at });
       }
       live?._openReturn();   // its graph is in already; else its boot opens it (after `ingest`)
@@ -10045,7 +10058,7 @@ class Component extends DCLogic {
     const b = document.createElement("div");
     b.style.cssText = "padding:26px 26px 28px;";
     b.innerHTML =
-      '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;"><div style="display:flex;align-items:center;gap:9px;">' + this.iconStack("#7e9bff") + '<span style="font-size:17px;font-weight:700;color:#eef1f6;font-family:\'Space Grotesk\',sans-serif;">bjjgraph<span style="color:#7b8aa8;">.org</span></span></div><span class="x" style="cursor:pointer;color:#8b97b0;font-size:20px;">&times;</span></div>' +
+      '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;"><div style="display:flex;align-items:center;gap:9px;">' + this.iconStack("#7e9bff") + '<span style="font-size:17px;font-weight:700;color:#eef1f6;font-family:\'Space Grotesk\',sans-serif;">bjjgraph<span style="color:#7b8aa8;">.org</span></span></div><span class="x" style="cursor:pointer;color:#8b97b0;font-size:20px;padding:12px 16px;margin:-12px -16px;">&times;</span></div>' +
       '<div style="font-size:21px;font-weight:700;color:#eef1f6;letter-spacing:-.01em;margin-top:14px;">' + (mode === "create" ? "Create your account" : "Welcome back") + '</div>' +
       '<div style="font-size:13px;color:#93a0bd;margin-top:6px;line-height:1.5;">' + (mode === "create" ? "Keep your drilled reps, progress and rolling stats across sessions." : "Log back in and pick up where you left off.") + '</div>';
     // email + password (real Supabase auth via the page facade; guest-only when unconfigured)
@@ -10100,9 +10113,12 @@ class Component extends DCLogic {
       });
       b.appendChild(sb);
     }
+    // ITS HIT AREA (v1.418.2): the words are 14 px tall, so the link carries its own room, 44 px high and 8 px past its words on each
+    // side, given back by an equal negative margin: nothing drawn moves. The close at the top has the same. Neither reaches another
+    // control (list-door.spec.ts 10: both forms, with the error line and without, 390x631, 320x568, 1280x800).
     const sw = document.createElement("div");
     sw.style.cssText = "text-align:center;margin-top:14px;font-size:12.5px;color:#93a0bd;";
-    sw.innerHTML = (mode === "create" ? "Already have an account? " : "New here? ") + '<span class="sw" style="cursor:pointer;color:#9ab0e0;font-weight:600;">' + (mode === "create" ? "Log in" : "Create account") + '</span>';
+    sw.innerHTML = (mode === "create" ? "Already have an account? " : "New here? ") + '<span class="sw" style="cursor:pointer;color:#9ab0e0;font-weight:600;padding:16px 8px;margin:-16px -8px;">' + (mode === "create" ? "Log in" : "Create account") + '</span>';
     sw.querySelector(".sw").addEventListener("click", () => { this._authMode = mode === "create" ? "login" : "create"; this.renderAuth(); });
     b.appendChild(sw);
     b.querySelector(".x").addEventListener("click", () => this.closeModal());
@@ -10287,7 +10303,8 @@ class Component extends DCLogic {
     this._paintGoal(t);
   }
   /**
-   * THE SLAB'S LINE AND THREAD. Shut: "<n> of <goal> · reach today's goal" (#34). While Master the game is open (#44): "<n> of
+   * THE SLAB'S LINE AND THREAD. Shut: "<n> of <goal> · reach today's goal" (#34), a guest's "<n> of <goal> today" (v1.418.0; the
+   * guest's foot is painted first, here, so the two never disagree: `_paintBadgeCta`). While Master the game is open (#44): "<n> of
    * <goal> a day · <d> days to <next>", the next step being the belt line's first ("1st stripe", or a belt, "blue"), and the
    * days the answers that step still needs at this player's pace, never under the goal (belt-art.src.js `ngBeltForecast`,
    * v1.413.0: "a day" names the goal as the pace those days hold at; the line's own tooltip says whose pace it is); with no
@@ -10305,8 +10322,8 @@ class Component extends DCLogic {
   _paintGoal(t) {
     const box = this._goalSlab(); if (!box) return;
     t = t || this.practiceToday();
-    const on = this.practiceOpen(), line = box.querySelector("[data-goal-line]"), b = (x) => "<b>" + x + "</b>";
-    let html = b(t.done) + " of " + b(t.goal) + (on ? " a day" : " \u00b7 reach today's goal"), tip = "";
+    const on = this.practiceOpen(), guest = this._paintBadgeCta(t, on), line = box.querySelector("[data-goal-line]"), b = (x) => "<b>" + x + "</b>";
+    let html = b(t.done) + " of " + b(t.goal) + (on ? " a day" : guest ? " today" : " \u00b7 reach today's goal"), tip = "";
     const A = on && this._beltArt;
     if (A) {
       const r = this._beltReading, frame = this._giMode === "nogi" ? "nogi" : "gi";
@@ -10500,28 +10517,38 @@ class Component extends DCLogic {
     const t = this.practiceToday();
     const dot = this.wrapRef?.current?.querySelector("[data-drawer-dot]");
     if (dot) dot.style.display = t.done < t.goal && this.dueCount() ? "block" : "none";
-    this._paintBadgeCta(t);
+    this._paintGoal(t);   // the slab's line, and the guest's foot with it
     this._paintKnown();   // the card's line: what you know, or that nothing is being saved (SIDE2)
   }
   /**
-   * THE GUEST'S LINK UNDER HIS NAME (the lab's #2 / #10): "Log in" while he has nothing at stake here, "Save" (gold, the save
-   * offer of round 4, after G7 e) once he has: a number, an answer today, or anything stored (a card, a move, a list). None for
-   * an account, or one played offline. `data-cta` says which; the press is `_badgeCta`.
+   * THE GUEST'S FOOT (v1.418.0): the button "Create account" with "Log in" beside it, the goal in the place of the name, and under
+   * its thread where the cards are kept, once anything is stored here ("Kept in this browser only"), or, amber, that nothing is
+   * being saved. `data-guest` on the foot is the whole switch (helmet.html), and this is its one writer, called by `_paintGoal`
+   * alone, so every painter of the slab brings it. Three feet:
+   *   a guest, Master the game shut   `data-guest`, the link "Log in";
+   *   a guest under the practice card the foot of v1.409.0 as it was, no button: the slab closes the card there. The link under
+   *     the name is "Log in" while nothing is stored here, then "Save" (gold), and `data-cta` says which (`_badgeCta`);
+   *   an account, or one played offline: no link, no button, not a pixel moved. AN ACCOUNT STILL BEING VERIFIED is no guest
+   *     (`ngAuthIsGuest`: a stored session, or a sign-in's way back): it wears the second foot for that moment, as before.
+   * What the guest's foot no longer says, "N mastered · N moves", is in Settings, Account (the avatar's press). Returns whether
+   * the foot is the guest's.
    */
-  _paintBadgeCta(t) {
-    const cta = this.acctCtaRef?.current; if (!cta) return;
-    const offline = !this.user && this._progressLocalOnly;
-    const row = cta.closest("[data-you-row]");
-    if (this.user || offline) { cta.style.display = "none"; if (row) row.removeAttribute("data-cta"); return; }
-    t = t || this.practiceToday();
+  _paintBadgeCta(t, on) {
+    const cta = this.acctCtaRef?.current; if (!cta) return false;
+    const row = cta.closest("[data-you-row]"), foot = row.parentNode, kept = foot.querySelector("[data-goal-kept]");
+    const acct = this.user || this._progressLocalOnly, guest = !acct && !on && ngAuthIsGuest(this._auth()), err = !!this._progressStorageError;
     const stake = t.done > 0 || !!this._beltNumShown || this.listsArray().length > 0 ||
       Object.values(this.srs || {}).some((d) => d && Object.keys(d).length) || Object.values(this.moves || {}).some((d) => d && Object.keys(d).length);
-    const kind = stake ? "save" : "login", label = stake ? "Save" : "Log in";
-    if (cta.getAttribute("data-cta") !== kind) cta.setAttribute("data-cta", kind);
-    if (cta.textContent !== label) cta.textContent = label;
-    cta.setAttribute("aria-label", stake ? "Save your progress: create an account" : "Log in");
-    cta.style.display = "";
-    if (row) row.setAttribute("data-cta", "");
+    const kind = stake && !guest ? "save" : "login", label = kind === "save" ? "Save" : "Log in", say = !guest ? "" : err ? "Not saving on this device" : stake ? "Kept in this browser only" : "";
+    foot.toggleAttribute("data-guest", guest);
+    row.toggleAttribute("data-cta", !acct && !guest);
+    kept.textContent = say;
+    kept.toggleAttribute("data-err", err);
+    cta.setAttribute("data-cta", kind);
+    cta.textContent = label;
+    cta.setAttribute("aria-label", kind === "save" ? "Save your progress: create an account" : "Log in");
+    cta.style.display = acct ? "none" : "";
+    return guest;
   }
   /** the guest's link: "Save" is the save lines' own Save (`_saveLineSave`, the sign-in there is), "Log in" the log-in */
   _badgeCta() {
@@ -10740,7 +10767,7 @@ class Component extends DCLogic {
     this._paintYou(v);
     this._beltNumShown = v.number != null;
     this._paintGoal();
-    if (!rows.size) { this._paintBadgeCta(); this._placeBeltLine(); return; }
+    if (!rows.size) return;
     const html = this._beltRowHTML(v);
     for (const el of rows) {
       el.setAttribute("data-belt-state", v.state);
@@ -10749,7 +10776,6 @@ class Component extends DCLogic {
     }
     // SAVE1: the first time his number shows, the row on screen carries the save line under it (a sibling, so the row's
     // own markup and its rewrite rule are untouched)
-    this._paintBadgeCta();
     this._placeBeltLine();
   }
   /** The row's markup for an `ngRatingRow` result: the belt, its stripes, the next slot, the number, the line(s). */
@@ -11974,8 +12000,6 @@ class Component extends DCLogic {
     // spent on bookkeeping), and a same-millisecond collision across two devices is merged
     // harmlessly by the add-wins rule anyway.
     const id = "l" + Date.now().toString(36) + (this._listSeq = (this._listSeq || 0) + 1).toString(36);
-    // SAVE1: a guest's FIRST list is a moment its row says it is kept in this browser only (drawn by the Your lists rows)
-    if (!this.user && !Object.keys(this._listsMap()).length) this._saveListId = id;
     this._listsMap()[id] ={ name: name || ngListDefaultName(new Date()), items: [], t: this._listStamp() };
     this._saveProgress();
     this._expandList(id); // a list you just made is a list you are about to fill — show its inside
@@ -13198,7 +13222,7 @@ class Component extends DCLogic {
    */
   _placeListPicker(el, anchor) {
     const vw = window.innerWidth, vh = window.innerHeight;
-    let r = anchor ? anchor.getBoundingClientRect() : { left: vw / 2, right: vw / 2, top: vh / 2, bottom: vh / 2 };
+    let r = anchor ? anchor.getBoundingClientRect() : { left: vw / 2, right: vw / 2, top: vh / 2, bottom: vh / 2, width: 0 };   // (`width`: without it `left` is no number and the menu stands at the edge)
     const w = Math.min(272, vw - 16);
     el.style.width = w + "px";
     const h = el.offsetHeight || 220;
@@ -13242,6 +13266,59 @@ class Component extends DCLogic {
     top = Math.max(8, Math.min(top, vh - h - 8));
     el.style.left = left + "px";
     el.style.top = top + "px";
+  }
+  /**
+   * THE LIST DOOR (v1.418.0, the owner's decision, 23 Dec 2026): LISTS ARE KEPT IN A FREE ACCOUNT. A guest whose device holds no list
+   * meets it where the list menu opens, whichever control was pressed: a star, the + beside Your lists, Save on a class they were
+   * sent. "Not now" shuts it and writes nothing; "Create a free account" opens the sign-in there is.
+   * WHO NEVER MEETS IT, the complete set: a device that holds one list (it goes on as before, every list, unasked); an account, or
+   * one played offline; a sign-in still being verified (`ngAuthIsGuest`), whose lists are not in yet; and a build with no accounts
+   * (no `__SUPABASE_URL`: a self-hosted copy, a keyless test build), where a door would open on nothing.
+   * AN EMPTY LIST HOLDS A DEVICE ONLY UNTIL A RELOAD (accepted, 23 Dec 2026): every load drops a list with nothing in it, or whose
+   * items are damaged (`ngListsNormalize`, long before the door), so a device whose only list is empty may be asked after one. It
+   * loses no technique: there was none in it.
+   * NOTHING READS LESS: a class they were sent is shown, lit and drilled as before; only keeping it asks.
+   * NOTHING SAVED IS LOST: the door takes no write path away from what is stored, and a guest's practice, and any list, joins the
+   * account at its first pull (`_joinGuestPractice`). e2e/journeys/list-door.spec.ts, tests/list_door.test.mjs.
+   */
+  _listDoor() { return !this.user && !this._progressLocalOnly && !!window.__SUPABASE_URL && !this.listsArray().length && ngAuthIsGuest(this._auth()); }
+  /**
+   * SIGNED IN FROM THE DOOR: the menu opens again for the same technique, on the star it hangs from. It waits for the graph and the
+   * account's first pull (its own lists are then in the menu), 10 s at most, and then up to 3 s for a star of that technique on
+   * screen (by its SITE, as the note has it: half the seats' stars carry the partner's own id, `Closed-Guard/Bottom`); with none (the star was a row of a drawer now shut) it opens in the middle, and names the technique in full. `id`
+   * comes from localStorage: only an id the graph knows opens anything. A menu the player opened meanwhile is left alone.
+   * A CLASS THEY WERE SENT (v1.418.2): Save asked for the account, so `id` is that class's code (a technique's id holds a "/", a code
+   * never), and the class is kept as a second press on Save would, once, by the same function. AFTER THE FIRST PULL, never before: the
+   * account's own lists are in, and what it answered of this link before. If the list it kept then still has EVERY technique of this
+   * class, it is told so, as the link opened again tells it, and gets no second copy (an answer is remembered by the code's first 12
+   * characters, which another class can share, so the list is asked). Only the class on offer here, by its whole code. A pull that fails keeps
+   * nothing: the class stays on offer. ONCE: the note is taken by one tab and is gone (`_signinCompleted`), so neither a reload nor
+   * another tab keeps it again. Not now, Escape and a closed form write no note.
+   */
+  _listBack(id, n = 40) {
+    const on = this._idIndex && this._pulled, inc = this._sharedIncoming;
+    if (this.__ngDestroyed || (this._pickEl && /\//.test(id))) return;
+    if (on && inc && inc.code === id) {
+      const held = this._listsMap()[this._shareSeen()[inc.shareId]?.listId];
+      if (held && inc.ids.every((x) => held.items.includes(x))) this._openSharedListFromUrl(); else this.saveSharedList();
+      return;
+    }
+    const at = on && this._starOf(id);
+    if (!at && n > 0) { setTimeout(() => this._listBack(id, (on ? Math.min(n, 12) : n) - 1), 250); return; }
+    if (this._idIndex?.has(id)) this.openListPicker(id, "signin", at || null);
+  }
+  /** the first star of this technique on the screen, by its SITE, or the Save of the received class with this code; with `from`, only one of the same surface (a technique can carry a star on a
+   *  row, on a card and in the reader at once). What is no star (an item's "Move to…") has no surface, and no star answers for it. */
+  _starOf(id, from) { return [...document.querySelectorAll("[data-list-add],[data-shared-save]")].find((b) => this.siteIdOf(b.getAttribute("data-list-add") || b.getAttribute("data-shared-save")) === id && b.getClientRects().length && (!from || b.getAttribute("data-list-surface") === from.getAttribute("data-list-surface"))); }
+  /** has the open menu still what it hangs from? One built again is taken in the old one's place: the menu MOVES to it (the list may have
+   *  shifted: by 30 px when the alias file landed, and the menu covered its own star), and it says that its menu is open. A menu in the
+   *  middle of the screen hangs from nothing and has nothing to lose. */
+  _pickHeld() {
+    const was = this._pickAnchor;
+    if (!was || was.isConnected) return true;
+    const at = this._pickAnchor = this._starOf(this._pickNode, was);
+    if (at) { at.setAttribute("aria-expanded", "true"); this._placeListPicker(this._pickEl, at); }
+    return at;
   }
   openListPicker(nodeId, surface, anchor, opts) {
     nodeId = this.siteIdOf(nodeId);   // the picker's ✓ must read the id the list will hold
@@ -13308,7 +13385,7 @@ class Component extends DCLogic {
       this.closeListPicker();
     };
     this._on(document, "pointerdown", this._pickAway, true);
-    this.track("neural_list_picker_opened", { surface: surface || "unknown", lists: this.listsArray().length });
+    this.track("neural_list_picker_opened", { surface: surface || "unknown", lists: this.listsArray().length, door: el.hasAttribute("data-list-door") });
     return el;
   }
   renderListPicker() {
@@ -13316,6 +13393,15 @@ class Component extends DCLogic {
     const nodeId = this._pickNode;
     const m = this._listsMap();
     el.innerHTML = "";
+    if (this._listDoor()) {
+      el.setAttribute("data-list-door", "1"); el.setAttribute("role", "dialog"); el.setAttribute("aria-label", NG_LIST_DOOR);
+      el.innerHTML = "<p>" + NG_LIST_DOOR + '</p><div><button type="button" class="ng-join">Create a free account</button><button type="button">Not now</button></div>';
+      const [join, no] = el.querySelectorAll("button");
+      join.addEventListener("click", () => { this.closeListPicker(); this.openAuth("create", nodeId); });
+      no.addEventListener("click", () => this.closeListPicker());
+      join.focus();
+      return;
+    }
     const head = document.createElement("div");
     head.setAttribute("data-picker-head", "1");
     head.className = "ng-listpicker-head";
@@ -13777,6 +13863,7 @@ class Component extends DCLogic {
     plus.style.pointerEvents = "auto"; // inherited property — re-enabled inline like every pane control
     plus.innerHTML = '<span class="ng-lists-new-chip" aria-hidden="true">+</span>';
     plus.addEventListener("click", () => {
+      if (this._listDoor()) { this.openListPicker("", "lists-head", plus); return; }
       const id = this.newList();
       this._listFocusId = id; // highlight the newborn row (no graph set yet — it is empty)
       // "+ then rename" (v1.99.3): the newborn opens straight into its name field. The
@@ -14056,11 +14143,6 @@ class Component extends DCLogic {
       });
       row.addEventListener("drop", (e) => this._listDrop(e, id));
       body.appendChild(row);
-      // SAVE1: the guest's first list says, under its own row, where it is kept (a moment: it takes the one slot), once it
-      // holds a technique: an EMPTY list is kept nowhere (`ngListsNormalize` drops it at the next load), so saying it is kept
-      // here would be untrue until then. A SIBLING of the row, never inside it: the row is one line, and every point of it
-      // that is not a control opens or shuts the list (lists-menu.spec.ts pins both), which a line inside it broke.
-      if (id === this._saveListId && l.items.length) { const sl = this._saveLineFor("list", "Kept in this browser only.", true); if (sl) body.appendChild(sl); }
     }
     list.appendChild(sec);
     // give the disclosure toggle its focus back after the re-render it caused (keyboard only —
@@ -14216,10 +14298,10 @@ class Component extends DCLogic {
     acts.appendChild(drill);
     const save = document.createElement("button");
     save.type = "button";
-    save.setAttribute("data-shared-save", "1");
+    save.setAttribute("data-shared-save", inc.code);   // its class, as a star's `data-list-add` is its technique (`_starOf`)
     save.textContent = "Save";
     save.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:8px;border:1px solid rgba(126,224,168,.4);background:rgba(126,224,168,.12);color:#cdebd9;";
-    save.addEventListener("click", () => this.saveSharedList());
+    save.addEventListener("click", () => { if (this._listDoor()) this.openListPicker(inc.code, "shared-save", save); else this.saveSharedList(); });
     acts.appendChild(save);
     box.appendChild(acts);
     for (const id of inc.ids) {
@@ -14364,6 +14446,10 @@ class Component extends DCLogic {
   }
   dismissSharedList() {
     if (!this._sharedIncoming) return;
+    // a sign-up from Save may be waiting for its mail: a class refused since is not owed (`_listBack`; list-door.spec.ts 12). The rest of
+    // the note stays, for the sign-in it counts and the page it goes back to. In quotes the code can only be the note's `list`: its
+    // `page` has "/l/" before the code.
+    try { localStorage.setItem(NG_SIGNIN_INTENT_KEY, localStorage.getItem(NG_SIGNIN_INTENT_KEY).replace('"' + this._sharedIncoming.code + '"', "0")); } catch (e) { /* no note, or private mode */ }
     this._arrivalSay = null; // they answered the offer; a held sentence about it is now stale
     this._markShareSeen(this._sharedIncoming.shareId, "dismissed");
     this._sharedIncoming = null;
@@ -25658,7 +25744,8 @@ class Component extends DCLogic {
     // ngPop 1.1 s), so a name can sit on a still-rising pop for up to 0.7 s, until its end wakes the map. Kept at 0.6 s: the
     // window keeps the WHOLE map drawing, so 1.4 s would draw ~48 more frames (0.8 s at 60 a second) after every transition
     // or animation that starts, the hover's and the cards' included, to spare a name a moment over a rising pop.
-    const wake = () => this.requestFrame("input"), css = (e) => { if (/run|start/.test(e.type)) this._cssT = this.now + 0.6; this.requestFrame("css"); };
+    // (`_touchT`: the last touch of the page, from which the lights' 45 seconds count)
+    const wake = () => { this._touchT = this.now; this.requestFrame("input"); }, css = (e) => { if (/run|start/.test(e.type)) this._cssT = this.now + 0.6; this.requestFrame("css"); };
     // (no touch events: a touch fires the pointer events too, and a pan the browser takes over ends in pointercancel, then scroll.
     // `pointerout`: a pointer leaving the window moves nothing else, and the hover look's leave wait starts there:
     // master-list.src.js's own `pointerout` listener, the reader of PR #518)
@@ -25669,7 +25756,7 @@ class Component extends DCLogic {
     // focus back counts nothing until the next move (a new rest starts the pulses again). `blur`: the window's own, not an
     // element's (those do not bubble to a listener on the window outside the capture phase)
     this._on(window, "blur", (e) => { if (e.target === window) { this._winBlur = true; wake(); } });
-    this._on(window, "focus", (e) => { if (e.target === window) this._winBlur = false; });
+    this._on(window, "focus", (e) => { if (e.target === window) { this._winBlur = false; wake(); } });
     // a 2D canvas whose context the GPU lost is blank when it comes back, until a frame draws it (the reader of PR #518)
     if (this.canvas) this._on(this.canvas, "contextrestored", () => this.requestFrame("context"));
     this._on(document, "visibilitychange", () => this.requestFrame("shown"));
@@ -25756,7 +25843,8 @@ class Component extends DCLogic {
     if (this._pickEl && phone !== this.isMobile()) this.closeListPicker();
     this._seatReplayBar();   // ...and a film's bar changes seat with the room beside the drawer, at any width (FOLLOW1; FOLLOW2-R1)
     this.dpr = Math.min(window.devicePixelRatio || 1, 2);
-    this.canvas.width = this.W * this.dpr; this.canvas.height = this.H * this.dpr;
+    // (the lights' layer is given the same size: a light stands on the line it runs along)
+    for (const g of [this.ctx, this._wayG]) { g.canvas.width = this.W * this.dpr; g.canvas.height = this.H * this.dpr; }
     this._applyTypeScale();
     this.fitChoiceTitles();
     this.updateUiShift(0);
@@ -26397,7 +26485,7 @@ class Component extends DCLogic {
   _nameBlocks() {
     const wrap = this.wrapRef.current, root = this.__ngRoot, rd = this._reader, cv = this.canvas.getBoundingClientRect(), blocks = [];
     for (const el of [...wrap.children, ...(root && root !== wrap ? root.children : []), ...(rd && this._readerEl?.isConnected ? [...rd.game.children, rd.articleEl, ...rd.articleEl.children] : [])]) {
-      if (el === this.canvas || el === this._readerEl || el === wrap || el.hidden || el.hasAttribute("data-seat-star")) continue;
+      if (el === this.canvas || el === this._wayG?.canvas || el === this._readerEl || el === wrap || el.hidden || el.hasAttribute("data-seat-star")) continue;
       const r = el.getBoundingClientRect(), cs = getComputedStyle(el);
       const o = +(el.style.opacity || cs.opacity);
       // A PICKER KEEPS WHAT IT IS ANCHORED TO (v1.280.4, STAR2, ruled): the list menu opened from a seat's star is tagged `pick`, and
@@ -26745,6 +26833,7 @@ class Component extends DCLogic {
     // brightness scaled by the PRECOMPUTED likelihood of actually taking that edge (occurrence% ×
     // success% for a position's moves; outcome% for a technique's landings) relative to the
     // node's strongest edge — the probable paths read instantly, the unlikely ones stay whisper-faint.
+    const ways = this._ways = [];   // the ways out of the place you stand on and into it, for the lights (the end of this pass)
     if (this.adj && this.alpha > 0.05) {
       const NN = this.nodes.length;
       const lit = [];
@@ -26756,6 +26845,16 @@ class Component extends DCLogic {
           const o = this.nodes[k2]; if (!o || !rsOk[k2]) continue;
           const w = (this._edgeW && this._edgeW.get(li * NN + k2)) || 0;
           const rel = mw > 0 ? w / mw : 0, oy = LY(o);
+          // THE WAYS OUT AND THE WAYS IN (MAPL1, v1.417.0): read off the edges' own direction in the graph's data for the member
+          // stood on, never off the drawing, among the lines drawn this frame (so what the ruleset hides has none). A line that is
+          // neither (the opponent's half, a finish played from elsewhere) says nothing. An edge that runs both ways is a move and
+          // the place it is played from, where a miss leads back to: it runs from the place, whichever end you stand on. None while
+          // a move travels (`activeMove`), so that the move is the only thing that moves.
+          // `k`: 1 out, -1 in. `r`, how busy, 0 to 1: a way out by its share against the likeliest one (as the lines' own
+          // strength); a way in by how often the move that leads here does lead here, a ninth of it, because a place can have over
+          // two hundred of them (Side Control Top: 24 out, 211 in)
+          const q = (this._edgeW && this._edgeW.get(k2 * NN + li)) || 0, out = w > 0 && (cn.ty === "positions" || !q);
+          if (li === this.focusIdx && !this.activeMove && w + q > 0) ways.push({ n: o, k: out ? 1 : -1, r: out ? Math.sqrt(rel) : q / 9 });
           ctx.lineWidth = (0.8 + 1.4 * rel) / scale;
           const g2 = ctx.createLinearGradient(cn.x, cy, o.x, oy);
           g2.addColorStop(0, this.rgba(this._mapColor(o), (0.04 + 0.06 * rel) * A * dim));
@@ -27188,6 +27287,7 @@ class Component extends DCLogic {
     // labels — none while a phone's drawer is open: it takes the screen (`applyDeckVisibility`), and a name under it cannot be
     // read, the position's own included (v1.275.0; measured: 343 of 390 px, the rest too narrow for any name)
     const covered = cfg.showLabels && this.deckShown && this.isMobile();
+    let nb;
     if (covered) this._lastPairLabel = this._lastRichLabel = this._lastHoverLabel = this._lastOptLabels = this._lastOptBoxes = null, this._lastNameBoxes = [];
     if (cfg.showLabels && !covered) {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -27779,8 +27879,51 @@ class Component extends DCLogic {
         this._lastOptBoxes = this._lastOptLabels.map((idx) => { const b = plan.get(idx); return { idx, l: b.l, r: b.r, t: b.t, b: b.b }; });
       }
       if (trail.length && !czLit) write("lit", chK > 0 ? trail.filter((c) => !czNamed.has(c.i)) : trail, litCol);
-      this._lastNameBoxes = claims;
+      this._lastNameBoxes = claims; nb = NB;
     }
     this._syncSeatStars(seatStars);
+    // ── THE LIGHTS THAT SHOW DIRECTION (MAPL1, v1.417.0) ──────────────────────────────────────────────────────────────────────
+    // Small arrowheads run outward on the ways out and inward on the ways in, more of them on a way often taken. When they rest,
+    // one larger arrowhead stands still on each way, at once: direction is never gone. They rest 45 s after the last touch, under
+    // reduced motion, in a window that is not in front, and with the page scrolled over the place.
+    // PAINTED WITH EVERY FRAME OF THE MAP (same transform, same `LY`: line, dot, press and light share one point) and, between
+    // them, by a loop of its own that asks the map for nothing: at most 30 pictures a second, none once they rest, none where no
+    // way leads. `_fr` is null in test mode and after unmount: no loop there. `still` starts true: nothing to show asks for nothing.
+    // THE STRETCH A LIGHT RUNS ALONG is what a player can see of the line: from the place's rim to the other dot, the screen's
+    // edge, the left pane (`nb.l`) or the first thing the page puts below the place (`foot`, the cards), whichever is first. A line
+    // to a far move is thousands of px long on a phone that shows a hundred, and three lights spread over all of it are none.
+    // Within it, distances are px from the rim and the gap is a power of two: a pan or a zoom, which changes the stretch in every
+    // frame, then moves the lights with the map instead of dealing them out anew. At least 2.5 a stretch (2.5 to 5 on the rarest),
+    // a little uneven, each line at its own pace (20 to 32 px a second): in any one second some light is seen to run on every way
+    // (e2e/journeys/map-lights.spec.ts measures it in pixels).
+    // NOTHING UNDER A NAME OR A CONTROL (`taken`): a light passing one goes out and comes back behind it; a resting arrowhead
+    // looks for the free spot nearest its own, which differs from line to line, or two hundred of them stand in a ring.
+    const g = this._wayG, c = this.nodes[this.focusIdx];
+    let last = 0, still = true;
+    const paint = (t) => {
+      if (t - last > 31) {
+        last = t; g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);   // (the scale each time, as the map's: a canvas the GPU lost comes back without one)
+        if (nb && ways.length) {
+          const x = c.x * scale + ox, y = LY(c) * scale + oy, a = c.r * nodeK * scale, taken = [...nb.blocks, ...this._lastNameBoxes]; let foot = H;
+          still = this._reducedMotion() || this._winBlur || this.now - (this._touchT || 0) > 45;
+          for (const b of nb.blocks) if (b.l < x && b.r > x && b.b > y) if (b.t > y) foot = Math.min(foot, b.t); else still = true;   // (over the place itself: the page is scrolled over the map)
+          for (const { n, k, r } of ways) {
+            const dx = n.x * scale + ox - x, dy = LY(n) * scale + oy - y, L = Math.hypot(dx, dy), own = Math.sin(n.idx),
+              len = L * Math.min(1, ((dx < 0 ? nb.l : W) - x) / dx, ((dy < 0 ? 0 : foot) - y) / dy) - a, put = (u) => {   // one arrowhead `u` px along the stretch, in the line's own axes; it grows from nothing at the stretch's ends
+                const h = k * Math.min(still ? 2 : 1.2, u / 5, (len - u) / 5), v = u + a, px = x + dx / L * v, py = y + dy / L * v;
+                return h * k > still && !taken.some((b) => px > b.l && px < b.r && py > b.t && py < b.b) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
+              };
+            g.save(); g.translate(x, y); g.rotate(Math.atan2(dy, dx));
+            g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow);   // (a lit page fades them with the rest of the map)
+            g.beginPath();
+            if (still) for (let d = 0, u = len * (0.5 + 0.3 * own); d < len && !put(u + d) && !put(u - d); d += 4);
+            else for (let gap = 1 << Math.max(3, Math.log2(len / (2.5 + 12 * r))), from = k * this.now * (26 + 6 * own), m = (-from / gap | 0) - 1, u; (u = from + (m + Math.sin(m) / 6) * gap) < len; m++) put(u);
+            g.fill(); g.restore();
+          }
+        }
+      }
+      if (!still && this._fr) this._wayRaf = requestAnimationFrame(paint);
+    };
+    if (g) { cancelAnimationFrame(this._wayRaf); paint(performance.now()); }
   }
 }
