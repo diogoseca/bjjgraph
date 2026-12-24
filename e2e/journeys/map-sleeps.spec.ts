@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { handTakes } from "../dsl"
 
 /**
  * THE MAP SLEEPS WHEN IT IS STILL (SLEEP1, v1.388.0). The owner, 7 Dec: "when nothing is moving yeah, the map should stop
@@ -545,7 +546,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
   test("a move played runs to its end, then the map sleeps", async ({ page }) => {
     await boot(page)
     const card = page.locator("[data-tech]").first()
-    await card.waitFor({ state: "visible", timeout: 30_000 })
+    await card.waitFor({ state: "visible", timeout: 30_000 }); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const box = (await card.boundingBox())!
     const beats0 = await page.evaluate(() => (window as any).__neural.beats.length)
     // THE PULSE NEVER STANDS STILL MID-FLIGHT: sampled every 10 ms from the press, a pulse in flight (`pulse`, not `done`, the

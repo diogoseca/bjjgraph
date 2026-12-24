@@ -105,7 +105,7 @@ test("grading the drill in time pumps the escape odds and spends the window (v1.
   await j.openQuestion();
   const before = await page.evaluate(() => {
     const a: any = (window as any).__neural;
-    return { rem: a._decision.remaining, odds: a._optList.map((o: any) => a.escapeChance(o)) };
+    return { rem: a._decision.remaining, odds: Object.fromEntries(a._optList.map((o: any) => [o.node.t, a.escapeChance(o)])) as Record<string, number> };
   });
   expect(before.rem, "the DRILL carries the question clock (v1.133.0)").not.toBeNull();
 
@@ -132,10 +132,12 @@ test("grading the drill in time pumps the escape odds and spends the window (v1.
 
   const after = await page.evaluate(() => {
     const a: any = (window as any).__neural;
-    return { rem: a._decision.remaining, odds: a._optList.map((o: any) => a.escapeChance(o)) };
+    return { rem: a._decision.remaining, odds: Object.fromEntries(a._optList.map((o: any) => [o.node.t, a.escapeChance(o)])) as Record<string, number> };
   });
   expect(after.rem, "drilled in time — the window is spent, not refunded").toBeNull();
-  expect(after.odds.some((o: number, i: number) => o > before.odds[i]), "every escape's odds climb").toBe(true);
+  // By name: the escapes sort themselves once too, and by index a sort alone read as a climb (v1.424.8). `some` said less than its message.
+  expect(Object.keys(before.odds).length, "premise: escapes are dealt").toBeGreaterThan(0);
+  expect(Object.keys(before.odds).filter((t) => !(after.odds[t] > before.odds[t])), "every escape's odds climb").toEqual([]);
   await j.expectBeat("escape_odds_pumped");
 });
 

@@ -256,7 +256,7 @@ export const controls = [
   // REAL BREAK inherited from bfdfad39d: a reading arrival has intent=true and a live hand. Restoring that
   // gate leaves plain digits dead although the same card plays by mouse (H138 video-cards cross).
   ['reading-intent-blocks-digit', 'submission-choices.spec.ts', 'triangle defender',
-    [['if(d&&!this._reader?.interacting)', 'if(d&&!this._reader?.intent&&!this._reader?.interacting)']],
+    [['if(d&&!this._reader?.interacting&&', 'if(d&&!this._reader?.intent&&!this._reader?.interacting&&']],
     '...and the chosen escape stays on the table'],
   // U109 b (owner, 2026-11-09): the no-video card's ask is the Feedback form about the shown move, reported as a video.
   ['film-suggest-unwired', 'film-suggest.spec.ts', 'about that move at 1440',
@@ -676,17 +676,17 @@ export const controls = [
     [['!this._session.list&&this._barTakes(this._session,a)&&this._masterStep(', '!this._session.list&&this._masterStep(']],
     '→ and ⏎ inside the hold wrote nothing'],
   ['fault-hold-reads-the-clock', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse Show, then a second pointer press 131 ms on',
-    [['||!!(s&&i)&&Math.abs(s-i)<400', '']], 'the second press, made in the hold, wrote nothing'],
+    [['||!!(i&&n)&&Math.abs(i-n)<s', '']], 'the second press, made in the hold, wrote nothing'],
   ['fault-key-hold-reads-the-clock', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse Show, then a second key press 131 ms on',
-    [['||!!(s&&i)&&Math.abs(s-i)<400', '']], 'the second press, made in the hold, wrote nothing'],
+    [['||!!(i&&n)&&Math.abs(i-n)<s', '']], 'the second press, made in the hold, wrote nothing'],
   ['fault-hold-clock-ahead', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse a bar drawn by an event whose clock',
-    [['Math.abs(s-i)<400', 's-i<400']], 'a press after the hold acts, whatever clock drew the bar'],
+    [['Math.abs(i-n)<s', 'i-n<s']], 'a press after the hold acts, whatever clock drew the bar'],
   ['fault-hold-too-long', 'card-faults.spec.ts', "F6, 1440x900, mouse two quick presses on a recall card's Show .its right",
-    [['performance.now()-t?._at<400', 'performance.now()-t?._at<4e3']], 'a press after the hold acts, once'],
+    [['performance.now()-t?._at<s', 'performance.now()-t?._at<4e3']], 'a press after the hold acts, once'],
   ['fault-hold-too-long-keys', 'card-faults.spec.ts', 'F6, 1440x900, mouse the keys keep the same hold',
-    [['let s=e?.timeStamp,i=t?._by;return performance.now()-t?._at<400||', 'let s=e?.timeStamp,i=t?._by;return performance.now()-t?._at<(e?.key==="Enter"?4e3:400)||']], '⏎ after the hold shows it'],   // (⏎'s alone: Space's own hold stays, or "Try again" is what it drops)
+    [['let i=e?.timeStamp,n=t?._by;return performance.now()-t?._at<s||', 'let i=e?.timeStamp,n=t?._by;return performance.now()-t?._at<(e?.key==="Enter"?4e3:s)||']], '⏎ after the hold shows it'],   // (⏎'s alone: Space's own hold stays, or "Try again" is what it drops)
   ['fault-late-press-dropped', 'card-faults.spec.ts', 'F6, the page busy, 1440x900, mouse Show, then a second pointer press 520 ms on',
-    [['Math.abs(s-i)<400', 'Math.abs(s-i)<4e3']], 'a press made after the hold acts, once'],
+    [['Math.abs(i-n)<s', 'Math.abs(i-n)<4e3']], 'a press made after the hold acts, once'],
   ['fault-key-measured-when-gone', 'card-faults.spec.ts', "F5: once the legend's key is gone",
     [['o||n.toggleAttribute("data-away",!this._mapAlone())', 'n.toggleAttribute("data-away",!this._mapAlone())']], 'the key gone: nothing is measured for it'],
   // FAULTS-2 (v1.416.3), one row at least per claim of card-faults-2.spec.ts, and G3's in card-faults.spec.ts
@@ -845,6 +845,19 @@ export const controls = [
     [['padding:16px 8px;margin:-16px -8px;', 'padding:16px 8px;margin:-16px 0;']], 'nothing drawn moves for it'],
   ['form-link-area-greedy', 'list-door.spec.ts', '10\\. the sign-in form.*1280x800',
     [['padding:16px 8px;margin:-16px -8px;', 'padding:40px 8px 16px;margin:-40px -8px -16px;position:relative;']], 'every other control keeps its own'],
+  // THE HALF SECOND AFTER THE HAND SORTED ITSELF (v1.424.8, `_handTakes`)
+  ['press-sort-no-hold', 'press-after-sort.spec.ts', 'a mouse 0.4 s after the sort a press plays nothing',
+    [['_optionCards?.[0]?.card.parentElement,t,500)', '_optionCards?.[0]?.card.parentElement,t,0)']], 'lies now, plays neither'],
+  ['press-sort-no-hold-tap', 'press-after-sort.spec.ts', 'a finger 0.4 s after the sort a tap plays nothing',
+    [['_optionCards?.[0]?.card.parentElement,t,500)', '_optionCards?.[0]?.card.parentElement,t,0)']], 'lies now, plays neither'],
+  ['press-sort-asked-at-release', 'press-after-sort.spec.ts', 'a mouse 0.4 s after the sort a press plays nothing',
+    [['(s.detail?e:!this._handTakes(s))&&s.stopPropagation()', '!this._handTakes(s)&&s.stopPropagation()']], 'lies now, plays neither'],
+  ['press-sort-digit-not-asked', 'press-after-sort.spec.ts', 'a mouse a digit or Enter 0.4 s after the sort plays nothing',
+    [['?.interacting&&this._handTakes(o)){', '?.interacting){']], 'it plays neither'],
+  ['press-sort-enter-not-asked', 'press-after-sort.spec.ts', 'a mouse a digit or Enter 0.4 s after the sort plays nothing',
+    [['(s.detail?e:!this._handTakes(s))&&s.stopPropagation()', 's.detail&&e&&s.stopPropagation()']], 'nor does Enter on the card that stands there'],
+  ['press-sort-clock-not-started', 'press-after-sort.spec.ts', 'a finger 0.4 s after the sort a tap plays nothing',
+    [['!this._handTakes(s))&&s.stopPropagation()},!0),this._drawn(t)}', '!this._handTakes(s))&&s.stopPropagation()},!0)}']], 'the sort began a hold'],
   // THE WAITS OF v1.424.7: the journeys that no longer stand still for a file they forbid (dsl.ts, boot()), and restart-notice's polls, which
   // move the game's clock without a pause between two looks. One row for each claim such a wait stands before.
   ['wait-intro-goes-on-after-esc', 'esc-leaves-roll.spec.ts', '1440x900 Esc at the intro, before the start is picked',

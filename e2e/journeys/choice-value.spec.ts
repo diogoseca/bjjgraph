@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
-import { journey } from '../dsl'
+import { handTakes, journey } from '../dsl'
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 
@@ -304,6 +304,7 @@ test('a re-solve after an answer keeps each card\'s last Win chance, dimmed, and
   expect([(await slot(page)).press, (await slot(page)).act], 'a re-solve that changes the best offers the sort, it never applies it').toEqual(['Sort by win chance', 'sort'])
   expect(await names(page)).toEqual(sorted)
   // a new deal has no previous numbers: it starts from "—"
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await page.keyboard.press('1')
   await j.nextHand()
   await expect.poll(() => page.evaluate(() => (window as any).__neural._choiceFixture.pending.length)).toBeGreaterThan(2)
@@ -529,7 +530,7 @@ test('unmount makes a late runtime and its old solve inert', async ({ page }) =>
 test.describe('touch choice controls', () => {
   test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } })
   test('touch the empty media region commits its move and preserves an inert status card', async ({ page }) => {
-    const j = await ready(page)
+    const j = await ready(page); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const card = page.locator('[data-choice-group="you"] [data-tech]').first()
     const name = await card.locator('.ngchoice-title').textContent()
     await card.scrollIntoViewIfNeeded()
@@ -548,7 +549,7 @@ test.describe('touch choice controls', () => {
 
 
 test('Enter on the focused card commits its move; choice groups remain separate', async ({ page }) => {
-  await ready(page)
+  await ready(page); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   const card = page.locator('[data-choice-group="you"] [data-tech]').first()
   const name = await card.locator('.ngchoice-title').textContent()
   const before = await page.evaluate(() => ((window as any).__neural.beats || []).filter((b: any) => b.beat === 'commit').length)

@@ -493,15 +493,16 @@ deferred worker (`game-model.worker.js`; mechanics under `static/neural/mdp/`) o
 seats, gi/no-gi, move counter, momentum, sharpness, question penalty, belt verdict, `opponentDefend`. Objective `max-win/min-loss/min-nontermination`. Practice moves odds and forward
 value through ONE module (`knowledge-profile.src.js`), so a correct answer moves the numbers.
 
-- **Card**: equal score columns under small labels **Move % / Works % / Submit % / Escape %** and
-  **Win %**, with whole-number values and no repeated percent sign. Certified intervals and honest
-  endpoint qualifiers stay intact. A stale value reads “52…” and is announced “…, updating”. A
+- **Card**: equal score columns under **Move % / Works % / Submit % / Escape %** and
+  **Win %**, whole numbers, no percent sign. Certified intervals and honest
+  endpoint qualifiers stay. A stale value reads “52…” and is announced “…, updating”. A
   submission entry prints **Works**, the follow-up finish chance, never the certain step's
   100%. The best card is **Suggested** (certified) or **Recommended** (exact).
   The tooltip keeps the engine's decomposition
   `P(lands)·[win | lands] + P(misses)·[win | misses]`; a non-reconciling split is dropped.
 - **Order**: dealt by EDGE, **sorted once** by Win chance when every card has one unless touched
-  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. Then
+  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. No press plays
+  for 0.5 s after (`_handTakes`). Then
   "Sorted by win chance", or that sort offered.
 - **Threat cards**: YOUR win chance if the opponent tries that move now (threat probes,
   `threatIds`; on your submission, their escapes), most dangerous first. Defending: V(s).
