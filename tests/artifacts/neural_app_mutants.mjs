@@ -485,6 +485,8 @@ export const controls = [
     ['map-sleeps-pulse-short-' + k, 'map-sleeps.spec.ts', title, [['%2.6<1.1?', '%2.6<.98?']], 'its whole way, on every frame the browser drew'],
     ['map-sleeps-pulse-late-' + k, 'map-sleeps.spec.ts', title, [['$=Q?N<0?1:-1:H>=0&&H%2.6<1.1?H%2.6/1.1:-1;if(this._lastHoverPulse={path:D,k:Q?null:$},Q||($>=0?this._live("hoverpulse")', '$=Q?N<0?1:-1:H%2.6>.3&&H%2.6<1.1?H%2.6/1.1:-1;if(this._lastHoverPulse={path:D,k:Q?null:$},Q||(H>=0&&H%2.6<1.1?this._live("hoverpulse")']], 'its whole way, on every frame the browser drew'],
   ]),
+  // map-sleeps' J1: every 1 px move on the lit node a new rest, its pulses counted from there.
+  ['map-sleeps-jitter-new-rest', 'map-sleeps.spec.ts', 'a 1 px jitter on the node is no new rest', [['d.pt!=null&&(d.idx===h||d.star&&d.p===h)&&s(h)?d.pt:this.now', 'this.now']], 'a jitter is no new rest: no pulse starts after the third'],
   // the drawer's slide, there in one frame: opened, closed by its key, closed by a press on the map (`recordSlide`).
   ['map-sleeps-drawer-opens-at-once', 'map-sleeps.spec.ts', 'the drawer opened at rest', [['+(e-s)*(1-Math.exp(-t/.4))', '+(e-s)*(e?1:1-Math.exp(-t/.4))']], 'no frame of the slide jumps ({"n"'],
   ...[['key', 'the drawer opened at rest'], ['press', 'a press on the bare map beside the open drawer']].map(([k, title]) =>
