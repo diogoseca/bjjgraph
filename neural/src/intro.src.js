@@ -80,7 +80,8 @@ async function offer(app, dev) {
   const got = await dev.draw("asked");
   if (!got || got.g === "today" || !here()) return;
   const line = el("p", ""), b = el("button", "", "Show me how it works"), leave = r.leaveReading, off = () => { line.remove(); other.disconnect(); r.leaveReading = leave; }, other = new MutationObserver(off);
-  line.dataset.introOffer = ""; line.style.cssText = "position:absolute;top:8px;right:8px;z-index:8;margin:0"; b.type = "button";
+  line.dataset.introOffer = ""; line.style.cssText = "position:absolute;top:8px;right:8px;z-index:8;margin:0;opacity:1";   // (`opacity`: the names read where a fade is GOING from the inline one, and the map may draw one frame only)
+  b.type = "button";
   b.style.cssText = "height:44px;padding:0 14px;border:0;background:radial-gradient(closest-side,rgba(12,13,22,.86) 45%,rgba(12,13,22,0));color:#adc9ff;font:600 15px var(--bodyFont);cursor:pointer;pointer-events:auto";
   b.onclick = () => { off(); if (dev.begin()) new Intro(app, dev).play(got.g, 0); };
   r.leaveReading = function () { off(); return leave.call(this); }; other.observe(r.root, { attributeFilter: ["data-reader-path"] });

@@ -39,6 +39,7 @@ const M = [
   ["learned", "intro", WRONG, "learned", "this.right = !!(await answered).correct;", "await answered; this.right = true;"],
   ["asked", "intro", ART, "", "position:absolute;top:8px;right:8px", "position:absolute;top:8px;left:50%;width:20px;overflow:hidden"],
   ["names", "intro", LINE, "names: false", "r.game.prepend(line);", "r.root.prepend(line);"],
+  ["fade", "intro", LINE, "names: false", "margin:0;opacity:1", "margin:0"],
   ["centre", "intro", "light: a newcomer", "does not lie over the move's name", 'this.over("showCenter", () => () => {});', ""],
   ["gold", "intro-light", "light: a newcomer", "a colour of its own", "color:#ffe7a6!important}", "color:#ffe7a6}"],
   ["foot", "intro-map", MAP, "the words of step 1 are on the screen", "if (over > 0) { word.dy -= over; place(); }", ""],

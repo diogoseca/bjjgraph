@@ -141,7 +141,9 @@ const lineAlone = (page: Page) => page.evaluate(() => {
   const places = () => [...root.querySelectorAll("[data-reader-body]>*,.ng-reader-game>*,h2,h3,p")].filter((e) => !line.contains(e)).map((e) => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map(Math.round).join() })
   const withIt = places(), b = line.getBoundingClientRect(); line.style.display = "none"; const without = places(); line.style.display = ""
   const under = [...document.querySelectorAll("a,button,input,h1,h2,h3,p,summary,li")].filter((e) => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return !line.contains(e) && r.width > 1 && r.height > 1 && s.visibility !== "hidden" && s.clipPath === "none" && +s.opacity > 0.05 && r.left < b.right && r.right > b.left && r.top < b.bottom && r.bottom > b.top })
-  const names = (window as W).__neural._nameBlocks().blocks.some((q: any) => q.el === line)
+  // the map's names keep clear of it from its first frame on, while it still fades in: a map at rest may not draw a second one
+  const fade = line.animate([{ opacity: 0 }, { opacity: 0 }], 1000); fade.pause()
+  const names = getComputedStyle(line).opacity === "0" && (window as W).__neural._nameBlocks().blocks.some((q: any) => q.el === line); fade.cancel()
   return { names, parts: withIt.length > 3, moved: withIt.filter((r, i) => r !== without[i]).length, under: under.map((e) => e.outerHTML.slice(0, 80)), on: b.left >= 0 && b.top >= 0 && b.right <= innerWidth && b.height >= 44 }
 })
 const ALL = ["drawn", "step 1", "step 2", "step 3", "step 4", "step 5", "step 6", "done"]
