@@ -161,7 +161,7 @@ description: "The Knee Pin from X-Guard has you on top. Drive their inside hooki
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

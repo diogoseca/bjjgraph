@@ -129,7 +129,7 @@ description: "Defending the Arm in Guillotine Variation, tuck your chin and turn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

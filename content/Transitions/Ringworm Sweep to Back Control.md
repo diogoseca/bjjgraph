@@ -27,7 +27,7 @@ description: "The Ringworm Sweep to Back Control blocks their post with the wrap
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ringworm Sweep to Back Control", "item": "https://bjjgraph.org/Transitions/Ringworm-Sweep-to-Back-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Ringworm Sweep to Back Control blocks their post with the wrap
   "@type": "DefinedTerm",
   "name": "Ringworm Sweep to Back Control",
   "description": "The Ringworm Sweep to Back Control is a lapel-guard back take where the bottom player uses the leg-wrapped lapel to block the opponent's post, then follows their off-balanced rotation to thread hooks and secure back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -155,7 +155,7 @@ description: "Kneebar Control Maintenance is the work of keeping a kneebar. Alte
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

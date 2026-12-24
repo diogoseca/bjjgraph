@@ -27,7 +27,7 @@ description: "From Butterfly Guard, the Arm Drag to Back holds their wrist and t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Drag to Back", "item": "https://bjjgraph.org/Transitions/Arm-Drag-to-Back" }
   ]
 }
@@ -77,7 +77,7 @@ description: "From Butterfly Guard, the Arm Drag to Back holds their wrist and t
   "@type": "DefinedTerm",
   "name": "Arm Drag to Back",
   "description": "Arm Drag to Back is a butterfly guard back-take where the bottom player traps the opponent's arm, drags it across their centerline to kill the post, and circles behind to secure seat-belt back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

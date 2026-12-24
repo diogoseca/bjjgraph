@@ -155,7 +155,7 @@ description: "The Anaconda Setup attacks a turtle. Pull their near arm so it can
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,19 +155,19 @@ description: "The Omoplata from Guard wraps their arm in a deep overhook, then m
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard/Attacker"
     }
   ]
 }

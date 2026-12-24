@@ -27,8 +27,8 @@ description: "The Americana from Kimura Trap answers an elbow pulled tight again
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Kimura Trap", "item": "https://bjjgraph.org/Submissions/Americana-from-Kimura-Trap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Kimura Trap", "item": "https://bjjgraph.org/Submissions/Americana/from-Kimura-Trap" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Americana from Kimura Trap answers an elbow pulled tight again
   "@type": "DefinedTerm",
   "name": "Americana from Kimura Trap",
   "description": "The Americana from Kimura Trap is a shoulder lock that redirects an already-established figure-four grip into external rotation when the opponent defends the Kimura by pulling their elbow down, finishing the same shoulder from the opposite angle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -113,7 +113,7 @@ description: "On top of Quarter Guard, act when they frame and turn to hip escap
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

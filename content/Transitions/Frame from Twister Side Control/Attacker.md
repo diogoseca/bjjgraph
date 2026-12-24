@@ -155,7 +155,7 @@ description: "Frame from Twister Side Control works in layers: guard your spine,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

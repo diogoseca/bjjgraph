@@ -149,7 +149,7 @@ description: "Closed Guard to Triangle, from your back: take collar and sleeve g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

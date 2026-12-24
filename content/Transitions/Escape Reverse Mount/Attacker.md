@@ -161,7 +161,7 @@ description: "To Escape Reverse Mount, tuck your chin, feel where their weight s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

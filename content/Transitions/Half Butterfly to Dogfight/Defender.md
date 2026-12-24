@@ -123,7 +123,7 @@ description: "Stopping Half Butterfly to Dogfight means denying the underhook. C
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

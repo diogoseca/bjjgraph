@@ -161,7 +161,7 @@ description: "With Honey Hole to Saddle, you keep one control on at all times, p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

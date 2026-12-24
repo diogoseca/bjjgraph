@@ -140,13 +140,13 @@ description: "High Mount Top walks your knees up step by step while your chest l
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "High Mount Top",
-      "item": "https://bjjgraph.org/Positions/High-Mount-Top"
+      "item": "https://bjjgraph.org/Positions/Mount/High-Mount/Top"
     }
   ]
 }

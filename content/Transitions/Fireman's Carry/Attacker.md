@@ -156,7 +156,7 @@ description: "The Fireman's Carry starts from a clinch: drop, step deep between 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

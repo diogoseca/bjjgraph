@@ -27,8 +27,8 @@ description: "The Buggy Choke from Half Guard comes from underneath: turn into t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Buggy Choke from Half Guard", "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Buggy Choke from Half Guard", "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Buggy Choke from Half Guard comes from underneath: turn into t
   "@type": "DefinedTerm",
   "name": "Buggy Choke from Half Guard",
   "description": "The Buggy Choke from Half Guard is a bottom-position blood choke in which the attacker traps the opponent's own arm against their neck and uses shoulder and core compression to seal the carotid arteries from underneath.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

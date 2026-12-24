@@ -155,7 +155,7 @@ description: "As a passer shifts between passes, the Sweep from Headquarters add
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

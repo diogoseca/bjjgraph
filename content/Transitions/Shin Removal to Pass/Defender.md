@@ -129,7 +129,7 @@ description: "Stopping Shin Removal to Pass keeps your Gogoplata alive. Pull you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

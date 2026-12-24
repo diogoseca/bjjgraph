@@ -149,19 +149,19 @@ description: "The Darce Choke from Overhook Control turns your overhook into a c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Overhook Control",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Overhook-Control"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Overhook-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Overhook-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Overhook-Control/Attacker"
     }
   ]
 }

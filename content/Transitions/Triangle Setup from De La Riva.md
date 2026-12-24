@@ -27,7 +27,7 @@ description: "The Triangle Setup from De La Riva pulls their far arm across with
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Setup from De La Riva", "item": "https://bjjgraph.org/Transitions/Triangle-Setup-from-De-La-Riva" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Triangle Setup from De La Riva pulls their far arm across with
   "@type": "DefinedTerm",
   "name": "Triangle Setup from De La Riva",
   "description": "The Triangle Setup from De La Riva is a bottom-guard submission entry that uses the DLR hook and a cross-sleeve grip to isolate the opponent's far arm and break their posture, then shoots a leg across the neck into a triangle lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

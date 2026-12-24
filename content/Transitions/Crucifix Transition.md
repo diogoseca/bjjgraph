@@ -27,7 +27,7 @@ description: "The Crucifix Transition catches the arm they extend to fight your 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crucifix Transition", "item": "https://bjjgraph.org/Transitions/Crucifix-Transition" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Crucifix Transition catches the arm they extend to fight your 
   "@type": "DefinedTerm",
   "name": "Crucifix Transition",
   "description": "The Crucifix Transition advances from standing back control to the dominant crucifix position by capturing an opponent's arm when their defensive grip fighting extends it, isolating both arms for high-percentage choke and armbar finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Rubber Guard is a system that builds on closed guard. A high leg a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Rubber Guard", "item": "https://bjjgraph.org/Positions/Rubber-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Rubber Guard is a system that builds on closed guard. A high leg a
   "@type": "DefinedTerm",
   "name": "Rubber Guard",
   "description": "Rubber Guard is a flexibility-dependent 10th Planet guard system in which the bottom player uses a leg threaded high across the opponent's back to trap an arm and break posture, opening triangles, omoplatas, and gogoplatas.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

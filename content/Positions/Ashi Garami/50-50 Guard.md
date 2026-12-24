@@ -27,8 +27,8 @@ description: "In 50-50 Guard both players hold each other's leg the same way. Wh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "50-50 Guard", "item": "https://bjjgraph.org/Positions/50-50-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "50-50 Guard", "item": "https://bjjgraph.org/Positions/Ashi-Garami/50-50-Guard" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "In 50-50 Guard both players hold each other's leg the same way. Wh
   "@type": "DefinedTerm",
   "name": "50-50 Guard",
   "description": "The 50-50 Guard is a symmetrical leg entanglement in which both grapplers trap one of each other's legs across the hips in a mirror image, giving each equal access to heel hooks and other leg attacks while neither scores points.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

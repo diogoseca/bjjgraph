@@ -155,7 +155,7 @@ description: "The Basic Butterfly Sweep works on a forward leaning opponent. Gri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

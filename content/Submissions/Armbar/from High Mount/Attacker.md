@@ -155,19 +155,19 @@ description: "Execute the Armbar from High Mount in BJJ. Step-by-step mechanics 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-High-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-High-Mount/Attacker"
     }
   ]
 }

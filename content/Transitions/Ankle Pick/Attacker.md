@@ -155,7 +155,7 @@ description: "The Ankle Pick is a standing takedown. With a collar tie on, drop 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "From Back Control, the Bow and Arrow Choke feeds a deep collar gri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Back-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Back-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "From Back Control, the Bow and Arrow Choke feeds a deep collar gri
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Back Control",
   "description": "The Bow and Arrow Choke from back control is a gi strangle where one hand pulls the far collar while the other controls the opponent's leg, stretching their body into a bow shape that compresses both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

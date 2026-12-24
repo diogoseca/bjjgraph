@@ -129,7 +129,7 @@ description: "Against the Inversion Escape, you take the heel hook grip early, d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

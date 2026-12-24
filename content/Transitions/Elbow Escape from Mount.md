@@ -27,7 +27,7 @@ description: "The Elbow Escape from Mount frames on their hip and shrimps away i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Elbow Escape from Mount", "item": "https://bjjgraph.org/Transitions/Elbow-Escape-from-Mount" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Elbow Escape from Mount frames on their hip and shrimps away i
   "@type": "DefinedTerm",
   "name": "Elbow Escape from Mount",
   "description": "The Elbow Escape from Mount is the highest-percentage fundamental mount escape, where the bottom player uses forearm frames and chained hip escapes (shrimps) to create space, insert a knee, and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

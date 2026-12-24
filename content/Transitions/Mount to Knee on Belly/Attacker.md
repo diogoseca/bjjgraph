@@ -155,7 +155,7 @@ description: "The Mount to Knee on Belly switch waits until their hands are busy
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

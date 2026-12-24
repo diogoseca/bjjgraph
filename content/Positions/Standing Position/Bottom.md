@@ -140,13 +140,13 @@ description: "In Standing Position Bottom, deny their grips while you take yours
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Standing Position Bottom",
-      "item": "https://bjjgraph.org/Positions/Standing-Position-Bottom"
+      "item": "https://bjjgraph.org/Positions/Standing-Position/Bottom"
     }
   ]
 }

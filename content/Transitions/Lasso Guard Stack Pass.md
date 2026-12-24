@@ -27,7 +27,7 @@ description: "The Lasso Guard Stack Pass holds their free leg, then drives their
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lasso Guard Stack Pass", "item": "https://bjjgraph.org/Transitions/Lasso-Guard-Stack-Pass" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Lasso Guard Stack Pass holds their free leg, then drives their
   "@type": "DefinedTerm",
   "name": "Lasso Guard Stack Pass",
   "description": "The Lasso Guard Stack Pass is a pressure-based gi guard pass that defeats lasso control by driving the bottom player's hips over their shoulders, collapsing the lasso's leverage so the passer can clear the legs and reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

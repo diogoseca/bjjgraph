@@ -27,7 +27,7 @@ description: "The Underhook Sweep loads them onto your Butterfly Guard hook. Fal
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook Sweep", "item": "https://bjjgraph.org/Transitions/Underhook-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Underhook Sweep loads them onto your Butterfly Guard hook. Fal
   "@type": "DefinedTerm",
   "name": "Underhook Sweep",
   "description": "The Underhook Sweep is a butterfly guard reversal where the seated bottom player secures a deep underhook, loads the opponent onto a butterfly hook, and falls to the shoulder to elevate and roll them over, coming up to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

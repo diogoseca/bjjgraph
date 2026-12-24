@@ -155,7 +155,7 @@ description: "Counter from Estima Lock is your way out from the bottom: counter-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

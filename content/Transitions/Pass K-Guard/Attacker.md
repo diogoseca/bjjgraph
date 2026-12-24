@@ -155,7 +155,7 @@ description: "Pass K-Guard keeps your hips low and strips their grips. Drive the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

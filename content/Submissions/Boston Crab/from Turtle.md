@@ -27,8 +27,8 @@ description: "The Boston Crab from Turtle controls both legs from behind. Step o
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Boston Crab from Turtle", "item": "https://bjjgraph.org/Submissions/Boston-Crab-from-Turtle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Boston Crab from Turtle", "item": "https://bjjgraph.org/Submissions/Boston-Crab/from-Turtle" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "The Boston Crab from Turtle controls both legs from behind. Step o
   "@type": "DefinedTerm",
   "name": "Boston Crab from Turtle",
   "description": "The Boston Crab from Turtle is a spinal-compression submission where the attacker captures both of a turtled opponent's ankles, steps over the body, and sits back to hyperextend their lumbar spine into a forced backward arch.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

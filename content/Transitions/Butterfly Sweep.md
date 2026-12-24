@@ -27,7 +27,7 @@ description: "The Butterfly Sweep from Butterfly Guard pulls their weight forwar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Sweep", "item": "https://bjjgraph.org/Transitions/Butterfly-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Butterfly Sweep from Butterfly Guard pulls their weight forwar
   "@type": "DefinedTerm",
   "name": "Butterfly Sweep",
   "description": "The Butterfly Sweep is a foundational reversal from Butterfly Guard bottom where active hooks under the opponent's thighs combine with an upper-body grip and a base-hand post to elevate and roll a forward-weighted opponent over into Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -155,19 +155,19 @@ description: "For a Saddle Kneebar, you already have the square angle. Slide the
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Saddle/Attacker"
     }
   ]
 }

@@ -123,19 +123,19 @@ description: "Defending the Omoplata from Inverted Guard means reacting before t
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Inverted Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Inverted-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Inverted-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Inverted-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Inverted-Guard/Defender"
     }
   ]
 }

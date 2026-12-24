@@ -129,7 +129,7 @@ description: "Defending against Pass Butterfly Hook Control, you stay upright wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

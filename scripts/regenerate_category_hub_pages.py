@@ -24,7 +24,7 @@ from dataclasses import dataclass
 from datetime import datetime
 import argparse
 
-from _slug import slugify
+from _slug import page_url, slugify
 
 
 @dataclass
@@ -224,6 +224,10 @@ class CategoryHubPageGenerator:
         items.sort(key=lambda x: x.name)
         return items
     
+    def item_url(self, item: ContentItem) -> str:
+        """The address of the item's page, from the file it was read from, as the visible link beside it goes."""
+        return page_url(Path(item.file_path).relative_to(self.source_dir).with_suffix("").as_posix())
+
     def generate_schema_markup(self, category_name: str, items: List[ContentItem]) -> str:
         """Generate schema.org markup for hub page"""
         category_info = self.categories[category_name]
@@ -234,7 +238,7 @@ class CategoryHubPageGenerator:
             "@type": "WebPage",
             "name": category_info["page_title"],
             "description": category_info["description"],
-            "url": f"https://bjjgraph.org/{category_info['url_slug']}",
+            "url": page_url(category_info['dir']),
             "isPartOf": {
                 "@type": "WebSite",
                 "name": "BJJ Graph",
@@ -249,7 +253,7 @@ class CategoryHubPageGenerator:
                 "@type": "ListItem",
                 "position": i,
                 "name": item.display_name or item.name,
-                "url": f"https://bjjgraph.org/{category_info['dir']}/{item.slug}"
+                "url": self.item_url(item)
             })
         
         itemlist_schema = {
@@ -275,7 +279,7 @@ class CategoryHubPageGenerator:
                     "@type": "ListItem",
                     "position": 2,
                     "name": category_info["title"],
-                    "item": f"https://bjjgraph.org/{category_info['url_slug']}"
+                    "item": page_url(category_info['dir'])
                 }
             ]
         }

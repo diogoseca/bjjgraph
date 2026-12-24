@@ -155,19 +155,19 @@ description: "Legs first in the Bow and Arrow Choke from Rear Triangle: pull the
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Rear Triangle",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rear-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rear-Triangle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rear-Triangle/Attacker"
     }
   ]
 }

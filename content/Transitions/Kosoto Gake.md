@@ -28,7 +28,7 @@ description: "Kosoto Gake is a standing throw. You pull their upper body back to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kosoto Gake", "item": "https://bjjgraph.org/Transitions/Kosoto-Gake" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Kosoto Gake is a standing throw. You pull their upper body back to
   "@type": "DefinedTerm",
   "name": "Kosoto Gake",
   "description": "Kosoto Gake (minor outer hook) is a judo throw from standing where you hook and reap your opponent's weighted rear leg from the outside while pulling their upper body backward, dropping them straight into your side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

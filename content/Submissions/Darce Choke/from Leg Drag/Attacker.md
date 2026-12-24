@@ -155,19 +155,19 @@ description: "For the Darce Choke from Leg Drag, your crossface makes them turn 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Leg Drag",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Leg-Drag"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Leg-Drag"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Leg-Drag/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Leg-Drag/Attacker"
     }
   ]
 }

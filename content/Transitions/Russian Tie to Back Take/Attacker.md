@@ -149,7 +149,7 @@ description: "The Russian Tie to Back Take starts with one of your hands on thei
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

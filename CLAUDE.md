@@ -234,7 +234,7 @@ PR with `validate:build-shape:update`) · `validate:seo`
 crawlable-surface ratchet · `validate:sitemap-dates` the built sitemap's `<lastmod>`: none after the
 built commit or the clock, ≥5 UTC days, ≥99% dated; and `sitemap-index.xml`'s files, one per family
 (`regenerate:sitemaps`), add up to `sitemap.xml` (both deploys, e2e-full) ·
-`validate:internal-links` every internal link of the built site reaches a page it emitted, 0 dead
+`validate:internal-links` every link and JSON-LD address of the built site reaches its page, 0 dead
 (both deploys, e2e-full) ·
 `validate:headers` cache/security headers · `validate:redirect-limits` the built `_redirects`
 through an exact port of Cloudflare's parser (it loads 100 wildcard rules, and every rule after

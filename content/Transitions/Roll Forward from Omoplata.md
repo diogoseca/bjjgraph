@@ -27,7 +27,7 @@ description: "Roll Forward from Omoplata rides the pressure already on their sho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll Forward from Omoplata", "item": "https://bjjgraph.org/Transitions/Roll-Forward-from-Omoplata" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Roll Forward from Omoplata rides the pressure already on their sho
   "@type": "DefinedTerm",
   "name": "Roll Forward from Omoplata",
   "description": "The Roll Forward from Omoplata is a sweep that converts bottom omoplata control into top side control by driving the hips forward and rolling over the opponent's trapped shoulder, using a belt or hip grip to steer the landing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

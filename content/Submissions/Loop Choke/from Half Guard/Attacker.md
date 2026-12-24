@@ -149,19 +149,19 @@ description: "The Loop Choke from Half Guard starts on top with a crossface and 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Half-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Half-Guard/Attacker"
     }
   ]
 }

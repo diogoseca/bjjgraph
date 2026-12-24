@@ -149,7 +149,7 @@ description: "The Leg Drag Pass takes one leg over their centerline and pins it 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -161,7 +161,7 @@ description: "X-Guard to Ashi Garami is timed to them pulling their trapped leg 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "High Crotch attacks one leg. Step in deep, drive your shoulder int
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "High Crotch", "item": "https://bjjgraph.org/Transitions/High-Crotch" }
   ]
 }
@@ -77,7 +77,7 @@ description: "High Crotch attacks one leg. Step in deep, drive your shoulder int
   "@type": "DefinedTerm",
   "name": "High Crotch",
   "description": "The High Crotch is a wrestling-based single-leg takedown where the attacker drives a shoulder high into the opponent's hip crease while capturing the near leg, breaking their base backward to finish in a dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

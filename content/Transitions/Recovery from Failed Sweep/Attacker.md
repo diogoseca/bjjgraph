@@ -155,7 +155,7 @@ description: "Recovery from Failed Sweep is for Open Guard attacks that get stuf
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

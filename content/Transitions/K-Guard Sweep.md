@@ -27,7 +27,7 @@ description: "K-Guard Sweep drags their trapped leg across the centerline with t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "K-Guard Sweep", "item": "https://bjjgraph.org/Transitions/K-Guard-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "K-Guard Sweep drags their trapped leg across the centerline with t
   "@type": "DefinedTerm",
   "name": "K-Guard Sweep",
   "description": "K-Guard Sweep is a bottom-position reversal from K-Guard where an inverted inside hook drags the opponent's trapped leg across their centerline while a butterfly hook elevates, toppling them so the bottom player comes up to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

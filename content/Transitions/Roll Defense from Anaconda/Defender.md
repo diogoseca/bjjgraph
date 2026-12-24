@@ -107,7 +107,7 @@ description: "Roll Defense from Anaconda is what stalls your finishing roll. Tra
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Stopping the Knee Slice from Butterfly Half means keeping your hoo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

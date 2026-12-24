@@ -27,7 +27,7 @@ description: "From Crucifix to Mount, anchor the crossface and hold the far arm,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crucifix to Mount", "item": "https://bjjgraph.org/Transitions/Crucifix-to-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "From Crucifix to Mount, anchor the crossface and hold the far arm,
   "@type": "DefinedTerm",
   "name": "Crucifix to Mount",
   "description": "Crucifix to Mount is a top-position transition where the attacker releases the crucifix's figure-four leg trap and swings a leg across the opponent's torso to establish mount, converting bilateral arm control into a high-scoring pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

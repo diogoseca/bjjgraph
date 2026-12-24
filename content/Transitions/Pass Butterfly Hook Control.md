@@ -27,7 +27,7 @@ description: "Pass Butterfly Hook Control wins the grips and posture first. Pin 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Butterfly Hook Control", "item": "https://bjjgraph.org/Transitions/Pass-Butterfly-Hook-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Pass Butterfly Hook Control wins the grips and posture first. Pin 
   "@type": "DefinedTerm",
   "name": "Pass Butterfly Hook Control",
   "description": "Pass Butterfly Hook Control is a top guard-passing transition that neutralizes the bottom player's active butterfly hooks through upper-body control, sequential hook elimination, and a decisive hip switch to arrive in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

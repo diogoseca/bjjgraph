@@ -155,7 +155,7 @@ description: "Standing Back Control Entry reads their hips as they load to rise.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

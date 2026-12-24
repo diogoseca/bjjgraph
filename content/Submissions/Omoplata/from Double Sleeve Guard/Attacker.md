@@ -155,19 +155,19 @@ description: "The Omoplata from Double Sleeve Guard starts with both their arms 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Double Sleeve Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Double-Sleeve-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Double-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Double-Sleeve-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Double-Sleeve-Guard/Attacker"
     }
   ]
 }

@@ -129,7 +129,7 @@ description: "On top in North-South, meet Bridge and Turn to Turtle by sprawling
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

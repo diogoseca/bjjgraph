@@ -121,7 +121,7 @@ description: "Facing the Backstep from Single Leg X, keep your foot on their hip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

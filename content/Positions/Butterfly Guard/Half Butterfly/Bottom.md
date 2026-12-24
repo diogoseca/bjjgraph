@@ -140,13 +140,13 @@ description: "Half Butterfly Bottom lifts with one butterfly hook while the othe
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Half Butterfly Bottom",
-      "item": "https://bjjgraph.org/Positions/Half-Butterfly-Bottom"
+      "item": "https://bjjgraph.org/Positions/Butterfly-Guard/Half-Butterfly/Bottom"
     }
   ]
 }

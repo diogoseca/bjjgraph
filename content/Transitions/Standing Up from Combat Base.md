@@ -27,7 +27,7 @@ description: "Standing Up from Combat Base takes you from a knee to your feet fo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Up from Combat Base", "item": "https://bjjgraph.org/Transitions/Standing-Up-from-Combat-Base" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Standing Up from Combat Base takes you from a knee to your feet fo
   "@type": "DefinedTerm",
   "name": "Standing Up from Combat Base",
   "description": "Standing Up from Combat Base is a guard-passing transition where the top player rises from a kneeling combat base to a fully standing stance while controlling the opponent's legs, unlocking high-leverage standing passes like the toreando and leg drag.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

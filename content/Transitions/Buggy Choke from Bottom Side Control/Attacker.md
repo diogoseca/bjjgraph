@@ -150,7 +150,7 @@ description: "With the Buggy Choke from Bottom Side Control, pull their head dow
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

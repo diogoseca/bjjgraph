@@ -27,7 +27,7 @@ description: "Lockdown Escape to Half Guard Pass: chest pressure forward, wide b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown Escape to Half Guard Pass", "item": "https://bjjgraph.org/Transitions/Lockdown-Escape-to-Half-Guard-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Lockdown Escape to Half Guard Pass: chest pressure forward, wide b
   "@type": "DefinedTerm",
   "name": "Lockdown Escape to Half Guard Pass",
   "description": "The Lockdown Escape to Half Guard Pass is a top-game counter to the 10th Planet lockdown: break the foot triangle, extract the trapped leg with limp-leg mechanics and forward pressure, then pass directly to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

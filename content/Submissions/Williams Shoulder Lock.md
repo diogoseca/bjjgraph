@@ -27,7 +27,7 @@ description: "The Williams Shoulder Lock uses an overhook in Williams Guard to i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Williams Shoulder Lock", "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Williams Shoulder Lock uses an overhook in Williams Guard to i
   "@type": "DefinedTerm",
   "name": "Williams Shoulder Lock",
   "description": "The Williams Shoulder Lock is an overhook-based shoulder submission from Williams Guard that isolates the opponent's trapped arm and applies rotational torque to the glenohumeral joint, forcing a tap or a transition to omoplata.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

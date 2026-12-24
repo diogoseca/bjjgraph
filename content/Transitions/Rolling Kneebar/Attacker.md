@@ -149,7 +149,7 @@ description: "The Rolling Kneebar uses your raised hips. Turn them toward the tr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

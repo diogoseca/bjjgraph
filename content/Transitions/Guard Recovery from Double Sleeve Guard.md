@@ -27,7 +27,7 @@ description: "Guard Recovery from Double Sleeve Guard is for stripped grips: pul
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Double Sleeve Guard", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Double-Sleeve-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Guard Recovery from Double Sleeve Guard is for stripped grips: pul
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Double Sleeve Guard",
   "description": "Guard Recovery from Double Sleeve Guard is a defensive transition where the bottom player, after sleeve grips are stripped, retracts the legs and closes guard around the passer's torso before they can establish combat base or complete a pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "In the Turtle to Back Take you hook over their near hip, slide the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Back Take", "item": "https://bjjgraph.org/Transitions/Turtle-to-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "In the Turtle to Back Take you hook over their near hip, slide the
   "@type": "DefinedTerm",
   "name": "Turtle to Back Take",
   "description": "The Turtle to Back Take is a high-percentage BJJ transition where the top player attacks a turtled opponent's exposed back, securing seatbelt control and inserting hooks in sequence to establish dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

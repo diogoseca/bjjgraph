@@ -155,7 +155,7 @@ description: "For the Body Lock Pass, plant your head opposite your stuck leg, p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

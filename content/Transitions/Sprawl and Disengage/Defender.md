@@ -129,7 +129,7 @@ description: "As the inverted player, you meet Sprawl and Disengage by keeping o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

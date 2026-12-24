@@ -161,7 +161,7 @@ description: "With Inside Ashi-Garami to Cross Ashi, you grip the heel with both
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

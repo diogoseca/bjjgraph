@@ -27,7 +27,7 @@ description: "The Baratoplata Setup starts from the Meathook with your shin pres
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Baratoplata Setup", "item": "https://bjjgraph.org/Transitions/Baratoplata-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Baratoplata Setup starts from the Meathook with your shin pres
   "@type": "DefinedTerm",
   "name": "Baratoplata Setup",
   "description": "The Baratoplata Setup is a rotational shoulder-lock entry from the Meathook position that threads the attacker's arm through the opponent's isolated limb to build a figure-four grip, attacking the shoulder through internal rotation rather than the elbow.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

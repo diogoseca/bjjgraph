@@ -149,19 +149,19 @@ description: "On the Armbar from Mount, go after the arm they push you with. The
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Mount",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Mount/Attacker"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The Rolling Kneebar starts in Inverted Guard. You hook behind thei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling Kneebar", "item": "https://bjjgraph.org/Transitions/Rolling-Kneebar" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Rolling Kneebar starts in Inverted Guard. You hook behind thei
   "@type": "DefinedTerm",
   "name": "Rolling Kneebar",
   "description": "The Rolling Kneebar is a dynamic leg attack from Inverted Guard where the bottom player uses rotational momentum to roll through the opponent's base, capturing and hyperextending the knee in a belly-down finishing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

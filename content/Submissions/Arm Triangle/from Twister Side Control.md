@@ -27,8 +27,8 @@ description: "From Twister Side Control, the Arm Triangle traps the arm they fra
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Twister Side Control", "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Twister-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Twister Side Control", "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Twister-Side-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "From Twister Side Control, the Arm Triangle traps the arm they fra
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Twister Side Control",
   "description": "The Arm Triangle from Twister Side Control is a head-and-arm blood choke that converts the opponent's own shoulder-frame defense into a trapped arm, compressing both carotids while leg entanglement and lateral torque keep their posture broken.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

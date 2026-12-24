@@ -27,8 +27,8 @@ description: "Modified Mount lets you attack the Americana on the arm by your ac
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Modified Mount", "item": "https://bjjgraph.org/Submissions/Americana-from-Modified-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Modified Mount", "item": "https://bjjgraph.org/Submissions/Americana/from-Modified-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Modified Mount lets you attack the Americana on the arm by your ac
   "@type": "DefinedTerm",
   "name": "Americana from Modified Mount",
   "description": "The Americana from Modified Mount is a figure-four shoulder lock applied from the asymmetric top mount, using the posted leg's stability to pin the near-side wrist to the mat and externally rotate the trapped shoulder until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "From Anaconda Control, the Anaconda Choke threads your arm under t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Anaconda Choke from Anaconda Control", "item": "https://bjjgraph.org/Submissions/Anaconda-Choke-from-Anaconda-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Anaconda Choke from Anaconda Control", "item": "https://bjjgraph.org/Submissions/Anaconda-Choke/from-Anaconda-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "From Anaconda Control, the Anaconda Choke threads your arm under t
   "@type": "DefinedTerm",
   "name": "Anaconda Choke from Anaconda Control",
   "description": "The Anaconda Choke from Anaconda Control is a front-headlock blood choke in which you thread an arm under the opponent's neck and trapped near-arm, lock a figure-four grip, and roll to your side to compress both carotid arteries simultaneously.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

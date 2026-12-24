@@ -155,7 +155,7 @@ description: "Stack from Williams Guard is for a trapped arm. Protect that shoul
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

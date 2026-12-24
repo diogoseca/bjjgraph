@@ -161,7 +161,7 @@ description: "The RDLR Pass takes apart Reverse De La Riva Guard. Control their 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

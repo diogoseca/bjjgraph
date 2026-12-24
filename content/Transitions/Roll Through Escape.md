@@ -27,7 +27,7 @@ description: "The Roll Through Escape uses the pressure of Twister Control again
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll Through Escape", "item": "https://bjjgraph.org/Transitions/Roll-Through-Escape" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Roll Through Escape uses the pressure of Twister Control again
   "@type": "DefinedTerm",
   "name": "Roll Through Escape",
   "description": "The Roll Through Escape is a no-gi defense against Twister Control where the bottom player rolls with the opponent's spinal rotation rather than against it, using that momentum to realign the spine, free the trapped leg, and recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

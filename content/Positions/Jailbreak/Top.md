@@ -140,13 +140,13 @@ description: "Jailbreak Top is a pass in progress while the bottom player tries 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Jailbreak Top",
-      "item": "https://bjjgraph.org/Positions/Jailbreak-Top"
+      "item": "https://bjjgraph.org/Positions/Jailbreak/Top"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "Seat Belt to Body Triangle keeps your grip while one leg crosses t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Seat Belt to Body Triangle", "item": "https://bjjgraph.org/Transitions/Seat-Belt-to-Body-Triangle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Seat Belt to Body Triangle keeps your grip while one leg crosses t
   "@type": "DefinedTerm",
   "name": "Seat Belt to Body Triangle",
   "description": "The Seat Belt to Body Triangle is a back-control upgrade in which the attacker threads one leg across the opponent's torso and locks a figure-four behind their own knee, trading hook mobility for a breathing-restricting compression lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

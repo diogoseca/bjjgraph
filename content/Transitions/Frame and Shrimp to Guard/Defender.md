@@ -129,7 +129,7 @@ description: "Shutting down Frame and Shrimp to Guard from Leg Drag Control: col
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

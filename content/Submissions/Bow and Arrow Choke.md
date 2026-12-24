@@ -27,7 +27,7 @@ description: "The Bow and Arrow Choke is a gi choke from back control. Pull the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Bow and Arrow Choke is a gi choke from back control. Pull the 
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke",
   "description": "The Bow and Arrow Choke is a gi blood choke from back control in which you grip the opponent's collar and pull their leg in the opposite direction, drawing your body like a bow to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

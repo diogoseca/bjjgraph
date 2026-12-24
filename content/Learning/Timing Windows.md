@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "timing", "transitions", "awareness", "offensive-timin
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Recognize the opening", "item": "https://bjjgraph.org/Learning/Timing-Windows"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "strategy", "timing", "transitions", "awareness", "offensive-timin
   "@type": "DefinedTerm",
   "name": "Recognize the opening",
   "description": "A timing window is a temporary change in balance, contact, or position that makes a particular action available.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

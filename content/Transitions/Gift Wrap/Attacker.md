@@ -155,7 +155,7 @@ description: "The Gift Wrap starts in Mount with their wrist. Thread your other 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

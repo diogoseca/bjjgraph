@@ -155,19 +155,19 @@ description: "The Neck Crank from Twister Control loads a spine the position has
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Neck Crank from Twister Control",
-      "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Twister-Control"
+      "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Twister-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Twister-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Twister-Control/Attacker"
     }
   ]
 }

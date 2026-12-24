@@ -129,7 +129,7 @@ description: "Escaping the Back Take from Anaconda hinges on the grip swap. Turn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

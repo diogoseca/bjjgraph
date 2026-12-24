@@ -27,8 +27,8 @@ description: "With the Short Choke from Harness, you tie up their defending hand
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Harness", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Harness" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Harness", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Harness" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "With the Short Choke from Harness, you tie up their defending hand
   "@type": "DefinedTerm",
   "name": "Short Choke from Harness",
   "description": "The Short Choke from Harness is a gi blood choke from back control where the attacker drives a forearm across the neck and feeds the hand into their own opposite sleeve, compressing both carotids without needing to clear the chin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

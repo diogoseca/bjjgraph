@@ -27,7 +27,7 @@ description: "The Arm in Guillotine is a front headlock choke with one of the op
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine", "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Arm in Guillotine is a front headlock choke with one of the op
   "@type": "DefinedTerm",
   "name": "Arm in Guillotine",
   "description": "The Arm in Guillotine is a front-headlock blood choke that wraps the opponent's neck while trapping one of their arms inside the lock, removing their defensive hand-fighting and tightening carotid compression for a higher-percentage finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

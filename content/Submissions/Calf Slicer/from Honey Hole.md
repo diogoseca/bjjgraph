@@ -27,8 +27,8 @@ description: "From Honey Hole, the Calf Slicer trades the heel hook for foot con
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Honey Hole", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Honey Hole", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Honey-Hole" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "From Honey Hole, the Calf Slicer trades the heel hook for foot con
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Honey Hole",
   "description": "The calf slicer from Honey Hole is a leg compression submission that folds the trapped foot toward the glute while your shin acts as a fulcrum behind the knee, crushing the calf muscle and loading the Achilles tendon.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

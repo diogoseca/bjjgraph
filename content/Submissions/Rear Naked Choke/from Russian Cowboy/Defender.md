@@ -123,19 +123,19 @@ description: "Defend the Rear Naked Choke from Russian Cowboy. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Russian-Cowboy/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Russian-Cowboy/Defender"
     }
   ]
 }

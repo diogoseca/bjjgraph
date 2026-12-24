@@ -135,7 +135,7 @@ description: "Facing Turtle to Back Control, keep your elbows on your knees and 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

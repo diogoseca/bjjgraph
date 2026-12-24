@@ -28,7 +28,7 @@ description: "The Half Guard Whizzer Counter answers their underhook from the to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard Whizzer Counter", "item": "https://bjjgraph.org/Transitions/Half-Guard-Whizzer-Counter" }
   ]
 }
@@ -67,7 +67,7 @@ description: "The Half Guard Whizzer Counter answers their underhook from the to
   "@type": "DefinedTerm",
   "name": "Half Guard Whizzer Counter",
   "description": "The Half Guard Whizzer Counter is a top-game transition where the passer answers the bottom player's underhook by wrapping an overhook (whizzer) over that same arm, killing the underhook and establishing overhook control to flatten and pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

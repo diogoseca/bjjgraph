@@ -27,8 +27,8 @@ description: "From Overhook Control, the Darce Choke starts with their arm alrea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Overhook Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Overhook-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Overhook Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Overhook-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "From Overhook Control, the Darce Choke starts with their arm alrea
   "@type": "DefinedTerm",
   "name": "Darce Choke from Overhook Control",
   "description": "The Darce Choke from Overhook Control is a no-gi arm-triangle blood choke in which the attacker converts an existing overhook into a figure-four grip beneath the opponent's neck, compressing both carotid arteries against the opponent's own trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Knee Slice from Knee Shield grips their ankle to pin the shin down
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Knee Shield", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Knee-Shield" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Knee Slice from Knee Shield grips their ankle to pin the shin down
   "@type": "DefinedTerm",
   "name": "Knee Slice from Knee Shield",
   "description": "The knee slice from knee shield is a half guard pass where the top player neutralizes the opponent's shin barrier with crossface and ankle control, then drives the knee diagonally across the thigh to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

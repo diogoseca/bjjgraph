@@ -155,7 +155,7 @@ description: "Spider to Lasso Guard is timed to their fight against your other h
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

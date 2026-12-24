@@ -27,7 +27,7 @@ description: "The Body Lock Takedown starts with your arms locked around their t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Body Lock Takedown", "item": "https://bjjgraph.org/Transitions/Body-Lock-Takedown" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Body Lock Takedown starts with your arms locked around their t
   "@type": "DefinedTerm",
   "name": "Body Lock Takedown",
   "description": "The Body Lock Takedown is a standing technique that converts a locked body lock grip into a dominant ground position by breaking the opponent's base with sustained pressure, strategic foot placement, and controlled weight transfer to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

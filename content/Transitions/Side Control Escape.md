@@ -27,7 +27,7 @@ description: "The Side Control Escape frames on your attacker, bridges and shrim
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control Escape", "item": "https://bjjgraph.org/Transitions/Side-Control-Escape" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Side Control Escape frames on your attacker, bridges and shrim
   "@type": "DefinedTerm",
   "name": "Side Control Escape",
   "description": "The Side Control Escape is a defensive transition where the bottom player frames, bridges, and angle-shrimps to create space, then turns into the opponent and inserts a knee shield to recover closed or half guard from underneath side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

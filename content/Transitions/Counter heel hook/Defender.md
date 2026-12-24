@@ -129,7 +129,7 @@ description: "Meeting a Counter heel hook while attacking from the top of 50-50 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

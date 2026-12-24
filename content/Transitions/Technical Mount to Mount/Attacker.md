@@ -155,7 +155,7 @@ description: "Use Technical Mount to Mount when the submission chance is gone. C
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

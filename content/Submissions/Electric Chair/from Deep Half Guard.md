@@ -27,8 +27,8 @@ description: "The Electric Chair from Deep Half Guard works on the lockdown. Dig
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Electric Chair from Deep Half Guard", "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Deep-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Electric Chair from Deep Half Guard", "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Deep-Half-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Electric Chair from Deep Half Guard works on the lockdown. Dig
   "@type": "DefinedTerm",
   "name": "Electric Chair from Deep Half Guard",
   "description": "The Electric Chair from Deep Half Guard is a 10th Planet compression submission where the bottom player hyperextends the opponent's trapped leg by fusing lockdown control, hip extension, and spinal rotation to attack the knee, hip flexors, and groin at once.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

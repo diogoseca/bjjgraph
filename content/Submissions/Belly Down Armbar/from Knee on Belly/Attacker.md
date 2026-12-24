@@ -155,19 +155,19 @@ description: "Knee on Belly makes them push to breathe, and that arm starts your
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Knee-on-Belly/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Knee-on-Belly/Attacker"
     }
   ]
 }

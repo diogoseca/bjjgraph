@@ -155,7 +155,7 @@ description: "Seat Belt Control Back starts as they turn their back in your cruc
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

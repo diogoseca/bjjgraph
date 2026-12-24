@@ -129,7 +129,7 @@ description: "Turtle leaves your neck open to the Guillotine from Turtle. Tuck y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

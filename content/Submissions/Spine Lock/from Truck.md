@@ -27,8 +27,8 @@ description: "The Spine Lock from Truck keeps hold of one leg while your hips dr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Spine Lock from Truck", "item": "https://bjjgraph.org/Submissions/Spine-Lock-from-Truck" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Spine Lock from Truck", "item": "https://bjjgraph.org/Submissions/Spine-Lock/from-Truck" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "The Spine Lock from Truck keeps hold of one leg while your hips dr
   "@type": "DefinedTerm",
   "name": "Spine Lock from Truck",
   "description": "The Spine Lock from Truck is an advanced no-gi spinal compression submission that drives hip pressure into the opponent's lumbar spine from the 10th Planet truck position, forcing hyperextension that compels a tap to avoid disc or vertebral injury.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

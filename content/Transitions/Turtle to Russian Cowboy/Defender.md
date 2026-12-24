@@ -108,7 +108,7 @@ description: "Defending Turtle to Russian Cowboy means saving your near leg. Kee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

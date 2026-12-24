@@ -27,7 +27,7 @@ description: "The Muscle Sweep from Closed Guard uses collar and sleeve grips. B
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Muscle Sweep", "item": "https://bjjgraph.org/Transitions/Muscle-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Muscle Sweep from Closed Guard uses collar and sleeve grips. B
   "@type": "DefinedTerm",
   "name": "Muscle Sweep",
   "description": "The Muscle Sweep is a fundamental Closed Guard sweep where the bottom player breaks the opponent's posture, controls the collar and sleeve, then drives them over with coordinated hip elevation and an upper-body pull to land in Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

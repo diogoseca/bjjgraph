@@ -137,19 +137,19 @@ description: "Defending the Omoplata from Guard depends on how far it has gone. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard/Defender"
     }
   ]
 }

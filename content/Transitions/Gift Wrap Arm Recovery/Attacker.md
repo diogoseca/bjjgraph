@@ -155,7 +155,7 @@ description: "Gift Wrap Arm Recovery guards your neck with the free hand. On you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

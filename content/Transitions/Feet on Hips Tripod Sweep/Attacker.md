@@ -155,7 +155,7 @@ description: "For the Feet on Hips Tripod Sweep, grip the far ankle, slide your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,7 +149,7 @@ description: "Ushiro Ashi-Garami Escape takes patience: flex your foot, grip the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

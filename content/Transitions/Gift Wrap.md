@@ -27,7 +27,7 @@ description: "The Gift Wrap traps one of their arms from Mount. Take the wrist, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap", "item": "https://bjjgraph.org/Transitions/Gift-Wrap" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Gift Wrap traps one of their arms from Mount. Take the wrist, 
   "@type": "DefinedTerm",
   "name": "Gift Wrap",
   "description": "The Gift Wrap from Mount is an arm-trapping transition where the top player threads an arm under the opponent's armpit and pins it high across their chest, stripping half their defense and opening back takes, chokes, and armbars.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

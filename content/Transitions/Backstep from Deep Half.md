@@ -27,7 +27,7 @@ description: "The Backstep from Deep Half stops trying to pry the leg out forwar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from Deep Half", "item": "https://bjjgraph.org/Transitions/Backstep-from-Deep-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Backstep from Deep Half stops trying to pry the leg out forwar
   "@type": "DefinedTerm",
   "name": "Backstep from Deep Half",
   "description": "The backstep from deep half is a passing transition where the top player, trapped in deep half guard, swings their free leg backward over the bottom player's body to circle behind and establish back control instead of extracting forward.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

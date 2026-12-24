@@ -141,13 +141,13 @@ description: "Ushiro Kesa Gatame Top pins while you face away from the opponent'
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ushiro Kesa Gatame Top",
-      "item": "https://bjjgraph.org/Positions/Ushiro-Kesa-Gatame-Top"
+      "item": "https://bjjgraph.org/Positions/Side-Control/Ushiro-Kesa-Gatame/Top"
     }
   ]
 }

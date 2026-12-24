@@ -27,8 +27,8 @@ description: "Backside 50-50 is a turned-away leg entanglement. The attacker lie
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Backside 50-50", "item": "https://bjjgraph.org/Positions/Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Backside 50-50", "item": "https://bjjgraph.org/Positions/Ashi-Garami/Backside-50-50" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Backside 50-50 is a turned-away leg entanglement. The attacker lie
   "@type": "DefinedTerm",
   "name": "Backside 50-50",
   "description": "Backside 50-50 is a leg entanglement in which one player turns away while the attacker lies on a hip behind the trapped leg, using an inside foot across the stomach and knee-line control to expose the heel.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Level Change Takedown starts standing. You bend your knees to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Level Change Takedown", "item": "https://bjjgraph.org/Transitions/Level-Change-Takedown" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Level Change Takedown starts standing. You bend your knees to 
   "@type": "DefinedTerm",
   "name": "Level Change Takedown",
   "description": "The Level Change Takedown is a standing wrestling entry where the attacker bends the knees to drop their hips below the opponent's center of gravity, then drives a penetration step forward to attack the legs for a single or double leg finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

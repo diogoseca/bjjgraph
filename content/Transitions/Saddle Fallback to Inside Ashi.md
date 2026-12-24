@@ -27,7 +27,7 @@ description: "The Saddle Fallback to Inside Ashi is a retreat when your Saddle i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Saddle Fallback to Inside Ashi", "item": "https://bjjgraph.org/Transitions/Saddle-Fallback-to-Inside-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Saddle Fallback to Inside Ashi is a retreat when your Saddle i
   "@type": "DefinedTerm",
   "name": "Saddle Fallback to Inside Ashi",
   "description": "The Saddle Fallback to Inside Ashi is a deliberate positional retreat from a compromised Saddle to the foundational Inside Ashi-Garami, trading the saddle's dominance to preserve leg-entanglement control and sustain the leg-lock attack.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

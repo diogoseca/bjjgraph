@@ -27,7 +27,7 @@ description: "Stack Defense frames against their hips as your knees are driven b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Defense", "item": "https://bjjgraph.org/Transitions/Stack-Defense" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Stack Defense frames against their hips as your knees are driven b
   "@type": "DefinedTerm",
   "name": "Stack Defense",
   "description": "Stack Defense is the guard-bottom counter to stacking passes, using upper-body frames, lateral hip escapes, and a knee shield to break the passer's forward pressure and recover guard before the spine compresses.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

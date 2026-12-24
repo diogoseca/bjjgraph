@@ -129,7 +129,7 @@ description: "Defending the Lockdown Escape to Half Guard Pass, stretch your hip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

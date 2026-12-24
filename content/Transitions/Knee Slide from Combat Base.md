@@ -27,7 +27,7 @@ description: "Knee Slide from Combat Base angles your lead knee inward and cuts 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slide from Combat Base", "item": "https://bjjgraph.org/Transitions/Knee-Slide-from-Combat-Base" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Knee Slide from Combat Base angles your lead knee inward and cuts 
   "@type": "DefinedTerm",
   "name": "Knee Slide from Combat Base",
   "description": "The Knee Slide from Combat Base is a high-percentage pressure guard pass where the top player drives the lead knee diagonally across the opponent's trapped thigh while controlling the upper body with a crossface, cutting through to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

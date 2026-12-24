@@ -121,7 +121,7 @@ description: "Stop Half Guard to Pocket Half Guard by winning the underhook firs
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

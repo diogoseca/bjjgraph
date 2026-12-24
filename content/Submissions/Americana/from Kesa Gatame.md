@@ -27,8 +27,8 @@ description: "Kesa Gatame already traps their near arm, which the Americana uses
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Americana-from-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Americana/from-Kesa-Gatame" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Kesa Gatame already traps their near arm, which the Americana uses
   "@type": "DefinedTerm",
   "name": "Americana from Kesa Gatame",
   "description": "The Americana from Kesa Gatame is a figure-four shoulder lock applied from the scarf hold that exploits the already-trapped near arm, cranking the opponent's bent arm toward the mat to force a tap through external rotation of the glenohumeral joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "Against the Technical Stand-up, drive in as their hips rise. Take 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

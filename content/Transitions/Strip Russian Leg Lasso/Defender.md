@@ -129,7 +129,7 @@ description: "Keeping your lasso against Strip Russian Leg Lasso means catching 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

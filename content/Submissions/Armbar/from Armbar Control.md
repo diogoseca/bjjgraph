@@ -27,8 +27,8 @@ description: "The Armbar from Armbar Control is the finish itself: hips close, k
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Armbar Control", "item": "https://bjjgraph.org/Submissions/Armbar-from-Armbar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Armbar Control", "item": "https://bjjgraph.org/Submissions/Armbar/from-Armbar-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Armbar from Armbar Control is the finish itself: hips close, k
   "@type": "DefinedTerm",
   "name": "Armbar from Armbar Control",
   "description": "The Armbar from Armbar Control is the finishing phase of the armbar, hyperextending the opponent's isolated elbow by bridging the hips into the trapped arm while pulling the wrist to the chest until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

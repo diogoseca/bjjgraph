@@ -129,19 +129,19 @@ description: "Your neck is at stake in the Can Opener, so do not wait it out. De
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Can Opener from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Can-Opener-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Can-Opener/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Can-Opener-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Can-Opener/from-Closed-Guard/Defender"
     }
   ]
 }

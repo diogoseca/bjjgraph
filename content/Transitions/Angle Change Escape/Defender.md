@@ -129,7 +129,7 @@ description: "Defending the Angle Change Escape keeps your gogoplata on. Turn yo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

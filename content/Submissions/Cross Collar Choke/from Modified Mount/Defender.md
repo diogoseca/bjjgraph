@@ -121,19 +121,19 @@ description: "To defend the Cross Collar Choke from Modified Mount, use both han
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Modified Mount",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Modified-Mount"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Modified-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Modified-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Modified-Mount/Defender"
     }
   ]
 }

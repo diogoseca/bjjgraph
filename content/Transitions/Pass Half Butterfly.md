@@ -27,7 +27,7 @@ description: "Pass Half Butterfly takes the lift out of their one hook. Set the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Half Butterfly", "item": "https://bjjgraph.org/Transitions/Pass-Half-Butterfly" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Pass Half Butterfly takes the lift out of their one hook. Set the 
   "@type": "DefinedTerm",
   "name": "Pass Half Butterfly",
   "description": "Pass Half Butterfly is a top-position guard pass that neutralizes the bottom player's remaining butterfly hook through forward weight and low hip pressure, then clears the trapped leg to complete the pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

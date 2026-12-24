@@ -149,19 +149,19 @@ description: "The Armbar from Side Control starts by trapping the near arm. Step
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Side-Control/Attacker"
     }
   ]
 }

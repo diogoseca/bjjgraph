@@ -27,7 +27,7 @@ description: "Escape Vaporizer gives up a stalled lockdown on purpose. From bott
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Vaporizer", "item": "https://bjjgraph.org/Transitions/Escape-Vaporizer" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Escape Vaporizer gives up a stalled lockdown on purpose. From bott
   "@type": "DefinedTerm",
   "name": "Escape Vaporizer",
   "description": "The Escape Vaporizer is a tactical disengagement in which the Vaporizer bottom player releases the lockdown and immediately inserts foot frames to reset into open guard once their lockdown-based attacks have been neutralized.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

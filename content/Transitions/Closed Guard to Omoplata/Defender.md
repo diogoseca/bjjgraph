@@ -129,7 +129,7 @@ description: "Against Closed Guard to Omoplata, pull the targeted elbow back to 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

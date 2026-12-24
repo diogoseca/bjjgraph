@@ -27,7 +27,7 @@ description: "Twister SC to Back Take follows their turn away. Get the seatbelt 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Twister SC to Back Take", "item": "https://bjjgraph.org/Transitions/Twister-SC-to-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Twister SC to Back Take follows their turn away. Get the seatbelt 
   "@type": "DefinedTerm",
   "name": "Twister SC to Back Take",
   "description": "Twister SC to Back Take is a 10th Planet transition where the top player follows the opponent's defensive turn out of Twister Side Control, threading hooks behind the hips and securing a seatbelt to convert lateral control into dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

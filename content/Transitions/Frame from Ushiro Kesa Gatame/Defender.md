@@ -115,7 +115,7 @@ description: "Stopping the Frame from Ushiro Kesa Gatame: drive your hips throug
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

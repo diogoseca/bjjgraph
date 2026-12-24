@@ -149,7 +149,7 @@ description: "Head Extraction to Posture frees you from a gogoplata. Set both ha
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

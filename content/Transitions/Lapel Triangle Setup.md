@@ -27,7 +27,7 @@ description: "The Lapel Triangle Setup uses the wrapped lapel to leave one of th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Triangle Setup", "item": "https://bjjgraph.org/Transitions/Lapel-Triangle-Setup" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Lapel Triangle Setup uses the wrapped lapel to leave one of th
   "@type": "DefinedTerm",
   "name": "Lapel Triangle Setup",
   "description": "The Lapel Triangle Setup is a gi-specific submission entry from lapel guard that uses the wrapped lapel to isolate one of the opponent's arms, creating the one-arm-in, one-arm-out configuration needed to swing a leg over into triangle control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

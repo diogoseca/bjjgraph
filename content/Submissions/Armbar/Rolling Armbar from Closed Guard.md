@@ -27,8 +27,8 @@ description: "The Rolling Armbar from Closed Guard breaks the posture, then roll
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rolling Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Rolling-Armbar-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rolling Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Armbar/Rolling-Armbar-from-Closed-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Rolling Armbar from Closed Guard breaks the posture, then roll
   "@type": "DefinedTerm",
   "name": "Rolling Armbar from Closed Guard",
   "description": "The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, and somersaults backward over a shoulder to finish a hyperextending armbar mid-rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

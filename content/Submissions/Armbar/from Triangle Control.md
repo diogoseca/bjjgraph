@@ -27,8 +27,8 @@ description: "The Armbar from Triangle Control keeps your triangle on while you 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Triangle Control", "item": "https://bjjgraph.org/Submissions/Armbar-from-Triangle-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Triangle Control", "item": "https://bjjgraph.org/Submissions/Armbar/from-Triangle-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Armbar from Triangle Control keeps your triangle on while you 
   "@type": "DefinedTerm",
   "name": "Armbar from Triangle Control",
   "description": "A straight arm lock from the bottom player’s established triangle entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

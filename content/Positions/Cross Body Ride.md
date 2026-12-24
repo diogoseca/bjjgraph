@@ -27,7 +27,7 @@ description: "Cross Body Ride holds a turtled opponent chest to back at a right 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Body Ride", "item": "https://bjjgraph.org/Positions/Cross-Body-Ride" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Cross Body Ride holds a turtled opponent chest to back at a right 
   "@type": "DefinedTerm",
   "name": "Cross Body Ride",
   "description": "Cross Body Ride is a dominant turtle-top control where the attacker lies perpendicular across the opponent's back with seatbelt control, pinning their structure while threatening back takes, crucifix entries, and other rear attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

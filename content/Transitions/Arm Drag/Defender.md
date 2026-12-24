@@ -137,7 +137,7 @@ description: "Defending the Arm Drag, yank your arm back to your own hip and squ
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

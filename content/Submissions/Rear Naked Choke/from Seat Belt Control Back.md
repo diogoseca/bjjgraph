@@ -27,8 +27,8 @@ description: "The Rear Naked Choke from Seat Belt Control Back starts with your 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Seat-Belt-Control-Back" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Seat-Belt-Control-Back" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Rear Naked Choke from Seat Belt Control Back starts with your 
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Seat Belt Control Back",
   "description": "The Rear Naked Choke from Seat Belt Control Back is the highest-percentage finish in BJJ, threading the over-arm forearm from the seat belt grip under the chin to compress both carotid arteries in a figure-four lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

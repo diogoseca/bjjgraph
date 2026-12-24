@@ -161,7 +161,7 @@ description: "Sprawl Defense is for a shot at your legs: hips back and down, leg
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,7 +155,7 @@ description: "Turn to Turtle from Knee on Belly frames your near forearm on thei
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Side Control to Kuzure Kesa Gatame scoops their near arm across th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Side-Control-to-Kuzure-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Side Control to Kuzure Kesa Gatame scoops their near arm across th
   "@type": "DefinedTerm",
   "name": "Side Control to Kuzure Kesa Gatame",
   "description": "Side Control to Kuzure Kesa Gatame is a top-game positional transition where the player shifts from chest-to-chest side control into the modified scarf hold by isolating and trapping the opponent's near arm across their own torso for crushing control and immediate armlock threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

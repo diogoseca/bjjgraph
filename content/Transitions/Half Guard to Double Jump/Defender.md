@@ -121,7 +121,7 @@ description: "Turning to Turtle invites Half Guard to Double Jump. Keep your kne
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

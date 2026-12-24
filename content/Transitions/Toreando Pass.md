@@ -28,7 +28,7 @@ description: "The Toreando Pass beats Open Guard with grips on the knees or pant
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toreando Pass", "item": "https://bjjgraph.org/Transitions/Toreando-Pass" }
   ]
 }
@@ -78,7 +78,7 @@ description: "The Toreando Pass beats Open Guard with grips on the knees or pant
   "@type": "DefinedTerm",
   "name": "Toreando Pass",
   "description": "The Toreando Pass is a standing open-guard pass where you grip both of the opponent's knees or pant legs and step laterally while redirecting their legs the opposite way, clearing a direct path to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Extract legs and stand up leaves 50-50 Guard on your feet. Keep yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Extract legs and stand up", "item": "https://bjjgraph.org/Transitions/Extract-legs-and-stand-up" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Extract legs and stand up leaves 50-50 Guard on your feet. Keep yo
   "@type": "DefinedTerm",
   "name": "Extract legs and stand up",
   "description": "Extract Legs and Stand Up is a defensive escape from bottom 50-50 Guard where you break grips, protect your heel, clear your trapped leg from the entanglement, and rise to standing to reset the exchange on neutral terms.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

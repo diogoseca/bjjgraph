@@ -149,7 +149,7 @@ description: "The Arm Triangle from Front Headlock is a no-gi choke. Push their 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

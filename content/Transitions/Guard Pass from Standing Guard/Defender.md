@@ -121,7 +121,7 @@ description: "Facing a Guard Pass from Standing Guard, turn your hips toward the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

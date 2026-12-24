@@ -155,19 +155,19 @@ description: "Your Twister Side Control Kimura strikes when they frame or post. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Twister Side Control",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Twister-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Twister-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Twister-Side-Control/Attacker"
     }
   ]
 }

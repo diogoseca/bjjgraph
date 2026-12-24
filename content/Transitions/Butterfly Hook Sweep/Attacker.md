@@ -155,7 +155,7 @@ description: "The Butterfly Hook Sweep, for you on the bottom: seat your instep 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

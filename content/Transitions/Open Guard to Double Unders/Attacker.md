@@ -142,7 +142,7 @@ description: "Open Guard to Double Unders scoops both their legs onto your shoul
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

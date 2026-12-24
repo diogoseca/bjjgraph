@@ -149,7 +149,7 @@ description: "Elbow Escape to Guard frees you from a choke: tuck your chin, wedg
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

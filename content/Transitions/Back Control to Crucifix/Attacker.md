@@ -155,7 +155,7 @@ description: "Back Control to Crucifix opens when they reach to defend your chok
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "SLX to Ashi Garami leaves Single Leg X for a leg lock position. Yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "SLX to Ashi Garami", "item": "https://bjjgraph.org/Transitions/SLX-to-Ashi-Garami" }
   ]
 }
@@ -66,7 +66,7 @@ description: "SLX to Ashi Garami leaves Single Leg X for a leg lock position. Yo
   "@type": "DefinedTerm",
   "name": "SLX to Ashi Garami",
   "description": "SLX to Ashi Garami is a leg-entanglement transition that converts Single Leg X-Guard control into Inside Ashi-Garami by securing heel control before threading the inside leg across the opponent's hip, opening direct leg-lock attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

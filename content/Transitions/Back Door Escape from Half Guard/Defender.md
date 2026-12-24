@@ -115,7 +115,7 @@ description: "Shut down the Back Door Escape from Half Guard with a heavy crossf
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

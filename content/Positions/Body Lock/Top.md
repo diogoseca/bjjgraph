@@ -140,13 +140,13 @@ description: "Body Lock Top closes both arms around the torso and drives the che
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Body Lock Top",
-      "item": "https://bjjgraph.org/Positions/Body-Lock-Top"
+      "item": "https://bjjgraph.org/Positions/Body-Lock/Top"
     }
   ]
 }

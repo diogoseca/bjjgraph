@@ -27,7 +27,7 @@ description: "Kesa Gatame to Kuzure Kesa Gatame walks your hips forward and lowe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kesa Gatame to Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Kesa-Gatame-to-Kuzure-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Kesa Gatame to Kuzure Kesa Gatame walks your hips forward and lowe
   "@type": "DefinedTerm",
   "name": "Kesa Gatame to Kuzure Kesa Gatame",
   "description": "Kesa Gatame to Kuzure Kesa Gatame is a side-control-family transition where the top player walks their hips forward and drops chest-to-chest, trading the scarf hold's back exposure for heavier compression and cleaner access to americana, kimura, and arm-triangle attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

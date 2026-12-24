@@ -121,7 +121,7 @@ description: "Defending the Ashi Garami Escape, hold the heel, ankle or foot and
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

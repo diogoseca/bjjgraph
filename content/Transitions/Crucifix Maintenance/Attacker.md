@@ -155,7 +155,7 @@ description: "Crucifix Maintenance is your checklist on top: test the triangle o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

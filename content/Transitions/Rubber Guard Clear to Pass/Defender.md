@@ -135,7 +135,7 @@ description: "Against the Rubber Guard Clear to Pass, hold on to your shin or fo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

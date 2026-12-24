@@ -27,7 +27,7 @@ description: "Leg Drag While Clearing Lapel passes Lapel Guard in one motion. Yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag While Clearing Lapel", "item": "https://bjjgraph.org/Transitions/Leg-Drag-While-Clearing-Lapel" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Drag While Clearing Lapel passes Lapel Guard in one motion. Yo
   "@type": "DefinedTerm",
   "name": "Leg Drag While Clearing Lapel",
   "description": "Leg Drag While Clearing Lapel is a gi guard pass that strips an opponent's lapel-guard wrap and drags their legs across the body in one motion, converting lapel control directly into dominant leg drag passing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

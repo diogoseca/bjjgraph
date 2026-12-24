@@ -155,7 +155,7 @@ description: "The 50-50 Guard to Backside 50-50 puts you behind the trapped leg.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

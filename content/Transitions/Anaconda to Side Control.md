@@ -27,7 +27,7 @@ description: "When the choke stalls, Anaconda to Side Control keeps the grip and
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda to Side Control", "item": "https://bjjgraph.org/Transitions/Anaconda-to-Side-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "When the choke stalls, Anaconda to Side Control keeps the grip and
   "@type": "DefinedTerm",
   "name": "Anaconda to Side Control",
   "description": "Anaconda to Side Control is a positional advancement that converts the anaconda front-headlock grip into a dominant side-control pin via a committed gator roll, often arriving with the choke even tighter than before.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

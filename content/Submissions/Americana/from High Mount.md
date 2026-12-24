@@ -27,8 +27,8 @@ description: "From High Mount, the Americana pins their wrist to the mat before 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from High Mount", "item": "https://bjjgraph.org/Submissions/Americana-from-High-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from High Mount", "item": "https://bjjgraph.org/Submissions/Americana/from-High-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "From High Mount, the Americana pins their wrist to the mat before 
   "@type": "DefinedTerm",
   "name": "Americana from High Mount",
   "description": "The Americana from High Mount is a figure-four shoulder lock where the top player pins the opponent's wrist to the mat and rotates the arm toward the hip, torquing the shoulder joint until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -131,7 +131,7 @@ description: "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Stand Up in Closed Guard rebuilds your posture, plants your hands 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stand Up in Closed Guard", "item": "https://bjjgraph.org/Transitions/Stand-Up-in-Closed-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Stand Up in Closed Guard rebuilds your posture, plants your hands 
   "@type": "DefinedTerm",
   "name": "Stand Up in Closed Guard",
   "description": "Stand Up in Closed Guard is a top-player guard break in which the trapped passer rises to their feet and uses hip extension and gravity to force the bottom player's crossed ankles apart, opening a path to pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

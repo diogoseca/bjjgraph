@@ -161,7 +161,7 @@ description: "Posture Recovery from Diamond Guard is your way up from inside it.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

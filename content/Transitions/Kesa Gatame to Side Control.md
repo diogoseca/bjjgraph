@@ -27,7 +27,7 @@ description: "Kesa Gatame to Side Control trades the scarf hold for a chest pin.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kesa Gatame to Side Control", "item": "https://bjjgraph.org/Transitions/Kesa-Gatame-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Kesa Gatame to Side Control trades the scarf hold for a chest pin.
   "@type": "DefinedTerm",
   "name": "Kesa Gatame to Side Control",
   "description": "Kesa Gatame to Side Control is a top-control transition in which the player rotates from the perpendicular kesa-gatame pinning angle into standard chest-to-chest side control, trading scarf hold's hip pressure for side control's broader submission and advancement options.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

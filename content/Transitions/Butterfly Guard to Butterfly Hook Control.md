@@ -27,7 +27,7 @@ description: "Butterfly Guard to Butterfly Hook Control tightens a loose guard. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Guard to Butterfly Hook Control", "item": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-Butterfly-Hook-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Butterfly Guard to Butterfly Hook Control tightens a loose guard. 
   "@type": "DefinedTerm",
   "name": "Butterfly Guard to Butterfly Hook Control",
   "description": "Butterfly Guard to Butterfly Hook Control is the bottom player's consolidation transition that converts a loose butterfly guard into locked hook control by deepening both hooks to the hip crease, recovering upright seated posture, and securing upper-body grips for sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

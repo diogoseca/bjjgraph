@@ -149,7 +149,7 @@ description: "From the bottom of Leg Drag Control, Half Guard Recovery puts your
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -108,7 +108,7 @@ description: "Against De La Riva to Inverted Guard, their tucked chin and droppi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

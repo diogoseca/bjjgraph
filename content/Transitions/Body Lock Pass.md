@@ -27,7 +27,7 @@ description: "With the Body Lock Pass you clasp your hands behind their back in 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Body Lock Pass", "item": "https://bjjgraph.org/Transitions/Body-Lock-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "With the Body Lock Pass you clasp your hands behind their back in 
   "@type": "DefinedTerm",
   "name": "Body Lock Pass",
   "description": "The Body Lock Pass is a pressure-passing technique from half guard top in which the passer clasps both hands behind the opponent's back to eliminate framing space, flattens them, then clears the trapped leg to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Reverse X-Guard to Standard X-Guard moves your hooks from same sid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse X-Guard to Standard X-Guard", "item": "https://bjjgraph.org/Transitions/Reverse-X-Guard-to-Standard-X-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Reverse X-Guard to Standard X-Guard moves your hooks from same sid
   "@type": "DefinedTerm",
   "name": "Reverse X-Guard to Standard X-Guard",
   "description": "Reverse X-Guard to Standard X-Guard is a bottom-game hook reconfiguration that swaps your same-side inverted X hooks into the opposite-side standard X structure, unlocking far-side elevation sweeps when same-side attacks stall.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

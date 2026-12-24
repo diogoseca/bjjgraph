@@ -155,7 +155,7 @@ description: "Set up the Back Take from Ashi by reaching your inside arm to thei
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

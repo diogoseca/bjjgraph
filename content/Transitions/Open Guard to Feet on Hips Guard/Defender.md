@@ -129,7 +129,7 @@ description: "As the top player against Open Guard to Feet on Hips Guard, grip t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

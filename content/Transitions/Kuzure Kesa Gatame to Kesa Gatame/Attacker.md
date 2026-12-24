@@ -161,7 +161,7 @@ description: "Kuzure Kesa Gatame to Kesa Gatame turns a chest pin into a seated 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,7 +155,7 @@ description: "The Single Leg Entry starts with hand fighting or grips. You chang
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

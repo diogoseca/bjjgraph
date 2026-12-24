@@ -140,13 +140,13 @@ description: "Honey Hole Bottom is a dangerous spot: your leg is trapped and you
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Honey Hole Bottom",
-      "item": "https://bjjgraph.org/Positions/Honey-Hole-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Honey-Hole/Bottom"
     }
   ]
 }

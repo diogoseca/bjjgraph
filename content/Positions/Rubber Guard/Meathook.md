@@ -27,8 +27,8 @@ description: "Meathook is a Rubber Guard control where a shin hooks over one tra
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Meathook", "item": "https://bjjgraph.org/Positions/Meathook" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Meathook", "item": "https://bjjgraph.org/Positions/Rubber-Guard/Meathook" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Meathook is a Rubber Guard control where a shin hooks over one tra
   "@type": "DefinedTerm",
   "name": "Meathook",
   "description": "Meathook is a 10th Planet Rubber Guard control where the bottom player hooks a shin over the opponent's trapped arm to isolate it and break posture, opening gogoplata, triangle, and omoplata attack chains.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

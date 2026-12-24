@@ -28,7 +28,7 @@ description: "The Spine Lock is a family of submissions from the Truck and Twist
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Spine Lock", "item": "https://bjjgraph.org/Submissions/Spine-Lock" }
   ]
 }
@@ -78,7 +78,7 @@ description: "The Spine Lock is a family of submissions from the Truck and Twist
   "@type": "DefinedTerm",
   "name": "Spine Lock",
   "description": "The Spine Lock is a compression submission family from the 10th Planet truck and twister positions that bends or torques the opponent's spine beyond its safe range, forcing a tap through whole-column pressure rather than isolating a single joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

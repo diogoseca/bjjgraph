@@ -27,8 +27,8 @@ description: "Zombie is the rubber-guard arm-pummeling action that moves the opp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Zombie", "item": "https://bjjgraph.org/Positions/Zombie" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Zombie", "item": "https://bjjgraph.org/Positions/Rubber-Guard/Zombie" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Zombie is the rubber-guard arm-pummeling action that moves the opp
   "@type": "DefinedTerm",
   "name": "Zombie",
   "description": "Zombie is the rubber-guard arm-pummeling action that moves the opponent's hand to the mat from Mission Control so the bottom player can hug the knee and establish New York.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

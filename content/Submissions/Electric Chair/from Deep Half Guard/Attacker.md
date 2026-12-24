@@ -155,19 +155,19 @@ description: "An Electric Chair from Deep Half Guard stretches their trapped leg
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Electric Chair from Deep Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Deep-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Deep-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Deep-Half-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Deep-Half-Guard/Attacker"
     }
   ]
 }

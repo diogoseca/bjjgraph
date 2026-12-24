@@ -137,7 +137,7 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

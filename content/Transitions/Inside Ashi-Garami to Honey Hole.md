@@ -27,7 +27,7 @@ description: "From Inside Ashi-Garami to Honey Hole, lift your hips, unhook your
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Ashi-Garami to Honey Hole", "item": "https://bjjgraph.org/Transitions/Inside-Ashi-Garami-to-Honey-Hole" }
   ]
 }
@@ -66,7 +66,7 @@ description: "From Inside Ashi-Garami to Honey Hole, lift your hips, unhook your
   "@type": "DefinedTerm",
   "name": "Inside Ashi-Garami to Honey Hole",
   "description": "The Inside Ashi-Garami to Honey Hole transition threads the outside leg through the opponent's legs to form an inside-leg triangle, converting a foundational ashi-garami into the dominant saddle for high-percentage heel hook control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

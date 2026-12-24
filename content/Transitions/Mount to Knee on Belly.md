@@ -27,7 +27,7 @@ description: "Mount to Knee on Belly trades your straddle for one knee on the so
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount to Knee on Belly", "item": "https://bjjgraph.org/Transitions/Mount-to-Knee-on-Belly" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Mount to Knee on Belly trades your straddle for one knee on the so
   "@type": "DefinedTerm",
   "name": "Mount to Knee on Belly",
   "description": "Mount to Knee on Belly is a top transition that trades mount's four-point straddle for a single knee driving into the opponent's diaphragm, gaining mobility and submission angles at the cost of a brief control gap during the weight shift.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

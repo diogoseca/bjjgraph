@@ -155,19 +155,19 @@ description: "The Outside Heel Hook from Ushiro Ashi-Garami changes where your h
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Ushiro Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Ushiro-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Ushiro-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Ushiro-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Ushiro-Ashi-Garami/Attacker"
     }
   ]
 }

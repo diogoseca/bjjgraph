@@ -27,7 +27,7 @@ description: "Leg Extraction from Leg Knot holds their upper body down while you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction from Leg Knot", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Leg-Knot" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Extraction from Leg Knot holds their upper body down while you
   "@type": "DefinedTerm",
   "name": "Leg Extraction from Leg Knot",
   "description": "Leg Extraction from Leg Knot is the conservative top-game disengagement in which the top player systematically peels the opponent's hooks off their trapped leg — ankle then knee — to exit the leg entanglement and consolidate dominant Half Guard Top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

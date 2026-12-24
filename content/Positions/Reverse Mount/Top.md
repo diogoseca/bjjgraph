@@ -123,13 +123,13 @@ description: "Reverse Mount Top asks you to balance through your core while faci
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Mount Top",
-      "item": "https://bjjgraph.org/Positions/Reverse-Mount-Top"
+      "item": "https://bjjgraph.org/Positions/Reverse-Mount/Top"
     }
   ]
 }

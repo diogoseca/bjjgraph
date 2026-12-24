@@ -155,19 +155,19 @@ description: "The North-South Choke from Side Control doubles as a move to North
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Side Control",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Side-Control/Attacker"
     }
   ]
 }

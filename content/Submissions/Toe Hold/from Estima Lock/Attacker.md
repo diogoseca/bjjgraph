@@ -149,19 +149,19 @@ description: "The Toe Hold from Estima Lock changes grip without losing the leg.
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Estima Lock",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Estima-Lock"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Estima-Lock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Estima-Lock/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Estima-Lock/Attacker"
     }
   ]
 }

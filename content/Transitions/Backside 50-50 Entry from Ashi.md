@@ -27,7 +27,7 @@ description: "The Backside 50-50 Entry from Ashi takes your inside leg off their
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backside 50-50 Entry from Ashi", "item": "https://bjjgraph.org/Transitions/Backside-50-50-Entry-from-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Backside 50-50 Entry from Ashi takes your inside leg off their
   "@type": "DefinedTerm",
   "name": "Backside 50-50 Entry from Ashi",
   "description": "The Backside 50-50 Entry from Ashi is a leg-lock transition where the attacker rotates from Inside Ashi-Garami behind the opponent and threads into a mirrored 50-50, establishing dominant backside leg control Backside 50-50 control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Guillotine from Turtle starts with a front headlock on top of 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine from Turtle", "item": "https://bjjgraph.org/Transitions/Guillotine-from-Turtle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Guillotine from Turtle starts with a front headlock on top of 
   "@type": "DefinedTerm",
   "name": "Guillotine from Turtle",
   "description": "The Guillotine from Turtle is a front-headlock submission setup where the top player threads an arm under the turtled opponent's exposed neck, clasps the hands, and breaks their base to secure guillotine control before finishing the choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

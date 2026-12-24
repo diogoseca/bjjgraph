@@ -123,7 +123,7 @@ description: "Halfway out of their leg lock, you face Return to Outside Ashi. Ke
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

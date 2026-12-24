@@ -123,7 +123,7 @@ description: "When someone has you in a Body Lock Takedown, sprawl early and wid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

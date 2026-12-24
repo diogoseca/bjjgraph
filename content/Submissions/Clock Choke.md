@@ -27,7 +27,7 @@ description: "The Clock Choke is a gi choke from the top of Turtle. Feed a deep 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Clock Choke", "item": "https://bjjgraph.org/Submissions/Clock-Choke" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Clock Choke is a gi choke from the top of Turtle. Feed a deep 
   "@type": "DefinedTerm",
   "name": "Clock Choke",
   "description": "The Clock Choke is a gi blood choke attacked from the top of turtle, where the attacker feeds a deep grip on the opponent's collar and walks in a circle around their head to compress the carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

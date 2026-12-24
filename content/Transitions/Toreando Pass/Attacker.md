@@ -156,7 +156,7 @@ description: "In the Toreando Pass, you push down on their legs, then swing them
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

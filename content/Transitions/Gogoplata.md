@@ -27,7 +27,7 @@ description: "The Gogoplata goes from Mission Control: let go of your shin, loop
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gogoplata", "item": "https://bjjgraph.org/Transitions/Gogoplata" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Gogoplata goes from Mission Control: let go of your shin, loop
   "@type": "DefinedTerm",
   "name": "Gogoplata",
   "description": "The Gogoplata is an advanced rubber-guard choke where, from Mission Control, you thread your shin across the opponent's throat and pull their head down into it, simultaneously compressing the airway and carotids for a fast finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

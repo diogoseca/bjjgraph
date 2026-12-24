@@ -27,7 +27,7 @@ description: "Underhook from Knee Shield provokes their forward push, then drops
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook from Knee Shield", "item": "https://bjjgraph.org/Transitions/Underhook-from-Knee-Shield" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Underhook from Knee Shield provokes their forward push, then drops
   "@type": "DefinedTerm",
   "name": "Underhook from Knee Shield",
   "description": "The Underhook from Knee Shield is a half guard transition where the bottom player trades the knee shield frame for a deep underhook and drives forward to elevate into the Dogfight position, unlocking sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

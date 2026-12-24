@@ -129,7 +129,7 @@ description: "You hold the Estima Lock, and the Estima Lock Counter Roll is comi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

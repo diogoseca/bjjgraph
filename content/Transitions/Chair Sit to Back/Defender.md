@@ -129,7 +129,7 @@ description: "To stop Chair Sit to Back from your Turtle, act as their leg threa
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

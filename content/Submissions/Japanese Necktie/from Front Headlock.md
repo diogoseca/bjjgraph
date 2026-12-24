@@ -27,8 +27,8 @@ description: "The Japanese Necktie from Front Headlock traps the near arm, so th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Japanese Necktie from Front Headlock", "item": "https://bjjgraph.org/Submissions/Japanese-Necktie-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Japanese Necktie from Front Headlock", "item": "https://bjjgraph.org/Submissions/Japanese-Necktie/from-Front-Headlock" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Japanese Necktie from Front Headlock traps the near arm, so th
   "@type": "DefinedTerm",
   "name": "Japanese Necktie from Front Headlock",
   "description": "The Japanese Necktie from Front Headlock is a blood choke that traps the opponent's near arm and drives your shoulder into the far side of their neck, using their own trapped shoulder to complete bilateral carotid compression.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

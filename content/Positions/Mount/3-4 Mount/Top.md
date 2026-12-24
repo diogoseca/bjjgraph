@@ -140,13 +140,13 @@ description: "3-4 Mount Top keeps one knee tight to their ribs while the posted 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "3-4 Mount Top",
-      "item": "https://bjjgraph.org/Positions/3-4-Mount-Top"
+      "item": "https://bjjgraph.org/Positions/Mount/3-4-Mount/Top"
     }
   ]
 }

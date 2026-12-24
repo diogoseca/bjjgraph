@@ -129,7 +129,7 @@ description: "As they work Crossface to Combat Base on you, fight for the underh
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

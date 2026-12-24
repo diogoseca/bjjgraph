@@ -149,7 +149,7 @@ description: "Single Leg X Recovery frees your trapped leg in Ushiro Ashi-Garami
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

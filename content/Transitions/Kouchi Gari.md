@@ -28,7 +28,7 @@ description: "Kouchi Gari from the Clinch is a small inner reap. Off balance the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kouchi Gari", "item": "https://bjjgraph.org/Transitions/Kouchi-Gari" }
   ]
 }
@@ -78,7 +78,7 @@ description: "Kouchi Gari from the Clinch is a small inner reap. Off balance the
   "@type": "DefinedTerm",
   "name": "Kouchi Gari",
   "description": "Kouchi Gari is a standing small inner-reap takedown executed from the clinch, hooking the back of the opponent's near ankle while off-balancing them diagonally backward to drop them and establish a dominant top pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

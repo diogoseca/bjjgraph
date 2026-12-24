@@ -27,7 +27,7 @@ description: "Overhook to Half Guard is for an overhook that is losing its hold.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook to Half Guard", "item": "https://bjjgraph.org/Transitions/Overhook-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Overhook to Half Guard is for an overhook that is losing its hold.
   "@type": "DefinedTerm",
   "name": "Overhook to Half Guard",
   "description": "Overhook to Half Guard is a bottom-position guard transition where the practitioner converts a failing or tactically limited overhook (whizzer) control into an established half guard by threading the inside leg between the opponent's legs while the overhook serves as a controlling frame.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

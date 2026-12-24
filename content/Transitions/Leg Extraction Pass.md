@@ -27,7 +27,7 @@ description: "The Leg Extraction Pass frees your leg from their entanglement. Cl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction Pass", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Leg Extraction Pass frees your leg from their entanglement. Cl
   "@type": "DefinedTerm",
   "name": "Leg Extraction Pass",
   "description": "The Leg Extraction Pass frees the top player's leg from an opponent's leg entanglement by neutralizing the heel grip and driving the knee to the mat to strip hooks, then advancing directly to half guard or side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

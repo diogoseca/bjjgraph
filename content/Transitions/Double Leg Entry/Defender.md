@@ -129,7 +129,7 @@ description: "Defending the Double Leg Entry, you watch for the level change, th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

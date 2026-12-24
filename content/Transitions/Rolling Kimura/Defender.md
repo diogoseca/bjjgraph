@@ -129,7 +129,7 @@ description: "Caught in a figure-four as the Rolling Kimura starts, keep your el
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

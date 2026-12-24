@@ -27,7 +27,7 @@ description: "The Armbar from Back Transition begins standing behind them. When 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar from Back Transition", "item": "https://bjjgraph.org/Transitions/Armbar-from-Back-Transition" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Armbar from Back Transition begins standing behind them. When 
   "@type": "DefinedTerm",
   "name": "Armbar from Back Transition",
   "description": "The Armbar from Back Transition is a submission setup that converts standing back control into an armbar by isolating the arm an opponent commits to neck defense, then rotating to the ground to attack the exposed elbow joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

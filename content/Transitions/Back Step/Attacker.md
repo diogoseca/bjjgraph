@@ -155,7 +155,7 @@ description: "The Back Step clears Outside Ashi-Garami. Control the near arm, pu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

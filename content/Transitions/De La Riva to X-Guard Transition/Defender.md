@@ -129,7 +129,7 @@ description: "From on top, you stop De La Riva to X-Guard Transition while the h
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

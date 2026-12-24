@@ -27,8 +27,8 @@ description: "The Gogoplata from Gogoplata Control starts with a high guard and 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Gogoplata from Gogoplata Control", "item": "https://bjjgraph.org/Submissions/Gogoplata-from-Gogoplata-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Gogoplata from Gogoplata Control", "item": "https://bjjgraph.org/Submissions/Gogoplata/from-Gogoplata-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Gogoplata from Gogoplata Control starts with a high guard and 
   "@type": "DefinedTerm",
   "name": "Gogoplata from Gogoplata Control",
   "description": "The Gogoplata is an advanced shin choke—most associated with the 10th Planet rubber guard—in which the attacker drives the blade of the shin across the opponent's throat while pulling the head forward to compress the trachea.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

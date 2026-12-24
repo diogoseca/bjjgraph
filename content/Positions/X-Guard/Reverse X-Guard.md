@@ -27,8 +27,8 @@ description: "Reverse X-Guard turns X-Guard around so the guard player faces awa
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Reverse X-Guard", "item": "https://bjjgraph.org/Positions/Reverse-X-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Reverse X-Guard", "item": "https://bjjgraph.org/Positions/X-Guard/Reverse-X-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Reverse X-Guard turns X-Guard around so the guard player faces awa
   "@type": "DefinedTerm",
   "name": "Reverse X-Guard",
   "description": "Reverse X-Guard is an inverted open guard where the bottom player traps one of the opponent's legs with both hooks stacked on the same side and faces away to generate explosive elevation sweeps, back takes, and leg-entanglement entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

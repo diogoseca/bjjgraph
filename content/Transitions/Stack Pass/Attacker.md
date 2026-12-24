@@ -161,7 +161,7 @@ description: "A Stack Pass starts with grips that open the guard. Drive their kn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

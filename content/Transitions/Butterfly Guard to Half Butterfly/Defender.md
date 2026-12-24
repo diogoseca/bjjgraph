@@ -121,7 +121,7 @@ description: "Defend your hooks in Butterfly Guard to Half Butterfly. Sweep wher
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

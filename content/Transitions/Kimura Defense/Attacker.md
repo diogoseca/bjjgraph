@@ -149,7 +149,7 @@ description: "In Kimura Defense you are escaping the lock. Spot the wrist grab e
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Turtle to Truck Entry is the hook stage of the Truck: reach fo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Truck Entry", "item": "https://bjjgraph.org/Transitions/Turtle-to-Truck-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Turtle to Truck Entry is the hook stage of the Truck: reach fo
   "@type": "DefinedTerm",
   "name": "Turtle to Truck Entry",
   "description": "The Turtle to Truck Entry is the initial hook-threading phase of establishing the Truck from behind a turtled opponent, weaving the near-side leg through their legs to lock the leg entanglement that opens the Twister system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

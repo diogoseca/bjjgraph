@@ -121,7 +121,7 @@ description: "Answer the Backstep Pass from Reverse X-Guard while their back is 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

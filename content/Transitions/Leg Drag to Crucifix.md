@@ -27,7 +27,7 @@ description: "From Leg Drag Control to Crucifix: when the opponent turns in to d
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to Crucifix", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-Crucifix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "From Leg Drag Control to Crucifix: when the opponent turns in to d
   "@type": "DefinedTerm",
   "name": "Leg Drag to Crucifix",
   "description": "Leg Drag to Crucifix is a guard-passing transition where the top player punishes an opponent's turn-in guard-recovery attempt from leg drag by capturing the exposed far arm and isolating both arms in the crucifix.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

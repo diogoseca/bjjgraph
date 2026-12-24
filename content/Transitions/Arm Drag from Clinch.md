@@ -27,7 +27,7 @@ description: "The Arm Drag from Clinch takes the wrist and then the upper arm. Y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Drag from Clinch", "item": "https://bjjgraph.org/Transitions/Arm-Drag-from-Clinch" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Arm Drag from Clinch takes the wrist and then the upper arm. Y
   "@type": "DefinedTerm",
   "name": "Arm Drag from Clinch",
   "description": "The arm drag from clinch is a standing back-take entry where you secure two-on-one control of an opponent's arm, pull it across your centerline with hip rotation, and step past their shoulder line to establish dominant rear control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

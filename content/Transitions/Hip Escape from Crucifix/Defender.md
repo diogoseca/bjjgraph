@@ -121,7 +121,7 @@ description: "Meeting the Hip Escape from Crucifix as the controller, you follow
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

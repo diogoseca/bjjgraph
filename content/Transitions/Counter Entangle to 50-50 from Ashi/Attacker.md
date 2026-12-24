@@ -155,7 +155,7 @@ description: "Counter Entangle to 50-50 from Ashi starts in your own Inside Ashi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

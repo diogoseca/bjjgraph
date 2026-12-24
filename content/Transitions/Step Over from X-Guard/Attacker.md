@@ -155,7 +155,7 @@ description: "For the Step Over from X-Guard, hold their far hip and load your w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

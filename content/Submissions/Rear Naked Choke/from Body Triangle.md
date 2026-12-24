@@ -27,8 +27,8 @@ description: "The Rear Naked Choke from Body Triangle uses your locked legs to h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Body Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Body-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Body Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Body-Triangle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Rear Naked Choke from Body Triangle uses your locked legs to h
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Body Triangle",
   "description": "The Rear Naked Choke from Body Triangle is a blood choke applied from back control where the figure-four leg lock immobilizes the opponent's torso, freeing both arms to compress the carotid arteries for one of grappling's highest-percentage finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -137,19 +137,19 @@ description: "Turtled against the Arm Triangle, tuck your chin, swim the trapped
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Turtle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Turtle/Defender"
     }
   ]
 }

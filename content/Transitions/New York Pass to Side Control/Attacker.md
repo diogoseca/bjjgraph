@@ -155,7 +155,7 @@ description: "New York Pass to Side Control builds a base, then posture, then fr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

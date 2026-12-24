@@ -149,7 +149,7 @@ description: "Half Guard to Quarter Guard is your slow pass from on top. Shut do
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

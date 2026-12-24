@@ -27,8 +27,8 @@ description: "The Heel Hook from Saddle pins their hip, then moves your outside 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Saddle", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Saddle", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Saddle" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "The Heel Hook from Saddle pins their hip, then moves your outside 
   "@type": "DefinedTerm",
   "name": "Heel Hook from Saddle",
   "description": "The heel hook from saddle is a high-percentage inside leg lock that torques the knee's ligaments by rotating the trapped heel while the saddle entanglement pins the hip and knee line to eliminate defensive rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

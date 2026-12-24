@@ -161,7 +161,7 @@ description: "With Side Control to Knee on Belly, hold the crossface, shift your
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

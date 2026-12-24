@@ -27,8 +27,8 @@ description: "The Armbar from Back starts with a rear naked choke threat. When t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Back", "item": "https://bjjgraph.org/Submissions/Armbar-from-Back" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Back", "item": "https://bjjgraph.org/Submissions/Armbar/from-Back" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Armbar from Back starts with a rear naked choke threat. When t
   "@type": "DefinedTerm",
   "name": "Armbar from Back",
   "description": "The Armbar from Back is a joint lock attacked from back control: when the opponent defends the choke and exposes an arm, the attacker isolates it, swings a leg over the head, and extends the hips to hyperextend the elbow.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

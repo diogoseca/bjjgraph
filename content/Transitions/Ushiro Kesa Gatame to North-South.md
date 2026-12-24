@@ -27,7 +27,7 @@ description: "Ushiro Kesa Gatame to North-South walks your feet around their hea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ushiro Kesa Gatame to North-South", "item": "https://bjjgraph.org/Transitions/Ushiro-Kesa-Gatame-to-North-South" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Ushiro Kesa Gatame to North-South walks your feet around their hea
   "@type": "DefinedTerm",
   "name": "Ushiro Kesa Gatame to North-South",
   "description": "Ushiro Kesa Gatame to North-South is a pin-advancement transition where the top player rotates from reverse scarf hold toward the opponent's head into north-south, maintaining unbroken chest pressure to open new submissions while disrupting escape timing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

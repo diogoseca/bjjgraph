@@ -139,7 +139,7 @@ description: "The Heel Hook from Ashi Garami is taken when a chance opens, not f
   "mainEntityOfPage": {
     "@type": "CollectionPage",
     "name": "Heel Hook",
-    "url": "https://bjjgraph.org/Families/heel-hook"
+    "url": "https://bjjgraph.org/Submissions/Heel-Hook"
   }
 }
 </script>
@@ -160,19 +160,19 @@ description: "The Heel Hook from Ashi Garami is taken when a chance opens, not f
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Ashi Garami",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ashi-Garami/Attacker"
     }
   ]
 }

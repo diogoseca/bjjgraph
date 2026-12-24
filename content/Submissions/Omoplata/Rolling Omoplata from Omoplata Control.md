@@ -27,8 +27,8 @@ description: "The Rolling Omoplata from Omoplata Control rolls backward over you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rolling Omoplata from Omoplata Control", "item": "https://bjjgraph.org/Submissions/Rolling-Omoplata-from-Omoplata-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rolling Omoplata from Omoplata Control", "item": "https://bjjgraph.org/Submissions/Omoplata/Rolling-Omoplata-from-Omoplata-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Rolling Omoplata from Omoplata Control rolls backward over you
   "@type": "DefinedTerm",
   "name": "Rolling Omoplata from Omoplata Control",
   "description": "The Rolling Omoplata is a dynamic shoulder lock finished by inverting into your opponent's posted arm during scrambles or failed sweeps, isolating the shoulder and driving rotational torque through hip extension while pinning their head with your leg.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

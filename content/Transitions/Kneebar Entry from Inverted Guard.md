@@ -27,7 +27,7 @@ description: "Kneebar Entry from Inverted Guard goes under a standing passer. Tu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar Entry from Inverted Guard", "item": "https://bjjgraph.org/Transitions/Kneebar-Entry-from-Inverted-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Kneebar Entry from Inverted Guard goes under a standing passer. Tu
   "@type": "DefinedTerm",
   "name": "Kneebar Entry from Inverted Guard",
   "description": "Kneebar Entry from Inverted Guard is a leg attack that inverts beneath a standing passer to thread and isolate their lead leg, aligning the back of the knee against your hip for a straight-line hyperextension finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

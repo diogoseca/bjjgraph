@@ -27,7 +27,7 @@ description: "The Sickle Sweep starts in De La Riva Guard. Hold the collar, keep
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sickle Sweep", "item": "https://bjjgraph.org/Transitions/Sickle-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Sickle Sweep starts in De La Riva Guard. Hold the collar, keep
   "@type": "DefinedTerm",
   "name": "Sickle Sweep",
   "description": "The Sickle Sweep is a De La Riva Guard sweep where the bottom player scythes the hooking leg in a wide arc while pushing the opponent's far hip and pulling the collar, toppling a standing opponent backward into mount or side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

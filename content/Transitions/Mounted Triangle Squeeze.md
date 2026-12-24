@@ -27,7 +27,7 @@ description: "The Mounted Triangle Squeeze tightens a triangle from on top. Chec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mounted Triangle Squeeze", "item": "https://bjjgraph.org/Transitions/Mounted-Triangle-Squeeze" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Mounted Triangle Squeeze tightens a triangle from on top. Chec
   "@type": "DefinedTerm",
   "name": "Mounted Triangle Squeeze",
   "description": "The Mounted Triangle Squeeze is the consolidation phase from a mounted triangle where the attacker progressively tightens the figure-four lock, cuts the hip angle, and breaks posture to build finishing carotid pressure before committing to the choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

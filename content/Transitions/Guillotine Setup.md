@@ -27,7 +27,7 @@ description: "The Guillotine Setup starts in Front Headlock: your arm goes far u
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Setup", "item": "https://bjjgraph.org/Transitions/Guillotine-Setup" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Guillotine Setup starts in Front Headlock: your arm goes far u
   "@type": "DefinedTerm",
   "name": "Guillotine Setup",
   "description": "The Guillotine Setup is a submission-entry transition that converts dominant front-headlock control into a locked guillotine choke by threading the choking arm deep under the opponent's chin, clasping a grip, and angling off to trap the neck.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

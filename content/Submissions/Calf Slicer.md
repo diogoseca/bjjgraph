@@ -28,7 +28,7 @@ description: "The Calf Slicer puts your shin behind their knee and folds the low
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Calf Slicer", "item": "https://bjjgraph.org/Submissions/Calf-Slicer" }
   ]
 }
@@ -100,7 +100,7 @@ description: "The Calf Slicer puts your shin behind their knee and folds the low
   "@type": "DefinedTerm",
   "name": "Calf Slicer",
   "description": "The Calf Slicer is a leg-compression submission that traps the attacker's shin behind the opponent's knee and folds the lower leg over it, crushing the calf and Achilles against the bony wedge until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Hip Escape from Crucifix shrimps in small steps away from the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape from Crucifix", "item": "https://bjjgraph.org/Transitions/Hip-Escape-from-Crucifix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Hip Escape from Crucifix shrimps in small steps away from the 
   "@type": "DefinedTerm",
   "name": "Hip Escape from Crucifix",
   "description": "The Hip Escape from Crucifix is a methodical bottom escape that uses lateral shrimping to change the leg-trap angle, generate slack around the trapped arm, and extract it to recover turtle from one of grappling's most dominant pins.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

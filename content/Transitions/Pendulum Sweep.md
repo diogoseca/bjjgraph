@@ -27,7 +27,7 @@ description: "The Pendulum Sweep goes from Closed Guard to Mount. Hold sleeve an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pendulum Sweep", "item": "https://bjjgraph.org/Transitions/Pendulum-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Pendulum Sweep goes from Closed Guard to Mount. Hold sleeve an
   "@type": "DefinedTerm",
   "name": "Pendulum Sweep",
   "description": "The Pendulum Sweep is a high-percentage closed guard sweep that swings a straight outside leg in an arc while pulling sleeve and collar grips to rotate an upright opponent over and land directly in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

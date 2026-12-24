@@ -121,7 +121,7 @@ description: "Stopping the Collar Drag means denying the grips on your collar an
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

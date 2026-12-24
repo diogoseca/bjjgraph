@@ -155,7 +155,7 @@ description: "Reversal from Triangle Escape begins with a deep stack from your l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

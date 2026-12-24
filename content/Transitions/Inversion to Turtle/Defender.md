@@ -129,7 +129,7 @@ description: "Countering Inversion to Turtle, you are the leg locker. Watch for 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

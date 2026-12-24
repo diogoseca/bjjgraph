@@ -27,7 +27,7 @@ description: "Kimura from Crab Ride goes after the far arm a turtled player post
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura from Crab Ride", "item": "https://bjjgraph.org/Transitions/Kimura-from-Crab-Ride" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Kimura from Crab Ride goes after the far arm a turtled player post
   "@type": "DefinedTerm",
   "name": "Kimura from Crab Ride",
   "description": "The Kimura from Crab Ride is a turtle-attack transition where the top player isolates the opponent's exposed far arm with a figure-four grip and peels it from the body to secure Kimura Trap control and threaten the shoulder lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

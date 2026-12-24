@@ -129,7 +129,7 @@ description: "Stopping a Single Leg Entry begins with stance, distance and grip 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,7 +149,7 @@ description: "The Roll Through Escape has you loosen your trapped leg, set your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

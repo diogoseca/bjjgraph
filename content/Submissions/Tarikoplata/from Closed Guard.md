@@ -27,8 +27,8 @@ description: "With the Tarikoplata from Closed Guard, you first set an Omoplata.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Tarikoplata from Closed Guard", "item": "https://bjjgraph.org/Submissions/Tarikoplata-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Tarikoplata from Closed Guard", "item": "https://bjjgraph.org/Submissions/Tarikoplata/from-Closed-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "With the Tarikoplata from Closed Guard, you first set an Omoplata.
   "@type": "DefinedTerm",
   "name": "Tarikoplata from Closed Guard",
   "description": "The Tarikoplata from Closed Guard is a compound shoulder lock that augments an omoplata with wrist control and rotation, trapping the opponent's arm while torquing the wrist to attack the shoulder joint and rotator cuff from the bottom.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

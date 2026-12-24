@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "reactions", "action-reaction", "setups", "offensive-s
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Read the response", "item": "https://bjjgraph.org/Learning/Predictable-Responses"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "strategy", "reactions", "action-reaction", "setups", "offensive-s
   "@type": "DefinedTerm",
   "name": "Read the response",
   "description": "Useful follow-ups begin with the response you can observe, not the reaction you expected an opponent to give.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Inside Sankaku to Saddle waits for their movement, then turns your
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Sankaku to Saddle", "item": "https://bjjgraph.org/Transitions/Inside-Sankaku-to-Saddle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Inside Sankaku to Saddle waits for their movement, then turns your
   "@type": "DefinedTerm",
   "name": "Inside Sankaku to Saddle",
   "description": "Inside Sankaku to Saddle is a leg-entanglement transition where the attacker switches hips and releases the figure-four to trade single-leg Inside Sankaku control for the Saddle's perpendicular, bilateral grip on the trapped leg, unlocking higher-percentage inside heel hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

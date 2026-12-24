@@ -161,7 +161,7 @@ description: "Pummeling Escape from Body Lock starts with bent knees and a wide 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -161,7 +161,7 @@ description: "The Cartwheel Escape from Omoplata has you plant your free hand, t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

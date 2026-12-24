@@ -155,7 +155,7 @@ description: "Pressure Through Squid Guard lines your weight up with their lapel
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

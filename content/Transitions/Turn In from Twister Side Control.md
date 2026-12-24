@@ -27,7 +27,7 @@ description: "Turn In from Twister Side Control rotates you toward them, not awa
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn In from Twister Side Control", "item": "https://bjjgraph.org/Transitions/Turn-In-from-Twister-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Turn In from Twister Side Control rotates you toward them, not awa
   "@type": "DefinedTerm",
   "name": "Turn In from Twister Side Control",
   "description": "Turn In from Twister Side Control is a defensive escape where the bottom player rotates inward toward the opponent rather than away, using frames and incremental hip rotation to neutralize spinal torque and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

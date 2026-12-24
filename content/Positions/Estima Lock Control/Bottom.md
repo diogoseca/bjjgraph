@@ -128,13 +128,13 @@ description: "Estima Lock Control Bottom has your foot turned and caught. Rotate
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Estima Lock Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Estima-Lock-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Estima-Lock-Control/Bottom"
     }
   ]
 }

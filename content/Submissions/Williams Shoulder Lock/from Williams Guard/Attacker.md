@@ -155,19 +155,19 @@ description: "The Williams Shoulder Lock from Williams Guard rotates the shoulde
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Williams Shoulder Lock from Williams Guard",
-      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock-from-Williams-Guard"
+      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock/from-Williams-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock-from-Williams-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock/from-Williams-Guard/Attacker"
     }
   ]
 }

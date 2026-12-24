@@ -27,8 +27,8 @@ description: "High Mount brings both of your knees up by the opponent's armpits.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "High Mount", "item": "https://bjjgraph.org/Positions/High-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "High Mount", "item": "https://bjjgraph.org/Positions/Mount/High-Mount" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "High Mount brings both of your knees up by the opponent's armpits.
   "@type": "DefinedTerm",
   "name": "High Mount",
   "description": "High Mount is an advanced mount variation where the top player climbs both knees up to the opponent's armpits, pinning the upper chest to eliminate bridging power and unlock the highest-percentage submission finishes in grappling.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

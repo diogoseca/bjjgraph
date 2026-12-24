@@ -140,13 +140,13 @@ description: "Piranha Guard Bottom pulls the opponent's lapel through your legs 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Piranha Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Piranha-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Piranha-Guard/Bottom"
     }
   ]
 }

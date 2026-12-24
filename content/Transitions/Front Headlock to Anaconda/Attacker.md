@@ -155,7 +155,7 @@ description: "Front Headlock to Anaconda threads your choking arm across their n
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

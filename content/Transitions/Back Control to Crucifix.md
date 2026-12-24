@@ -27,7 +27,7 @@ description: "Back Control to Crucifix baits a defending hand with a choke threa
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Control to Crucifix", "item": "https://bjjgraph.org/Transitions/Back-Control-to-Crucifix" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Back Control to Crucifix baits a defending hand with a choke threa
   "@type": "DefinedTerm",
   "name": "Back Control to Crucifix",
   "description": "Back Control to Crucifix is a back-attack transition where you trap the opponent's near arm with your shin and capture the far arm under your armpit, converting rear mount into the dual-arm-isolating crucifix for higher-percentage finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

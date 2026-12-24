@@ -28,7 +28,7 @@ description: "The Kneebar traps their leg against your body and drives your hips
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar", "item": "https://bjjgraph.org/Submissions/Kneebar" }
   ]
 }
@@ -100,7 +100,7 @@ description: "The Kneebar traps their leg against your body and drives your hips
   "@type": "DefinedTerm",
   "name": "Kneebar",
   "description": "The Kneebar is a leg-lock submission that hyperextends the opponent's knee by trapping their leg against your torso and driving your hips forward, attacked from ashi garami and other leg entanglements as the linear-force complement to the heel hook.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -155,7 +155,7 @@ description: "Closed Guard to Omoplata starts on your back: control their arm, h
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

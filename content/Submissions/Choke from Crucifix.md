@@ -27,7 +27,7 @@ description: "The Choke from Crucifix attacks the neck while both their arms are
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Choke from Crucifix", "item": "https://bjjgraph.org/Submissions/Choke-from-Crucifix" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Choke from Crucifix attacks the neck while both their arms are
   "@type": "DefinedTerm",
   "name": "Choke from Crucifix",
   "description": "The Choke from Crucifix is a high-percentage blood choke applied from the crucifix position, where both of the opponent's arms are trapped—one by the legs, the other pinned—leaving the neck defenseless for bilateral carotid compression via rear naked choke, short-choke, or arm-in grips.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

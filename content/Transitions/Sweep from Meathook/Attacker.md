@@ -155,7 +155,7 @@ description: "Before the Sweep from Meathook, make sure your shin hook is tight 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

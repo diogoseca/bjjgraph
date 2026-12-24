@@ -155,7 +155,7 @@ description: "De La Riva to X-Guard Transition starts underneath: turn your hips
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Push Knee and Reguard from Knee on Belly attacks the pinning knee 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Push Knee and Reguard from Knee on Belly", "item": "https://bjjgraph.org/Transitions/Push-Knee-and-Reguard-from-Knee-on-Belly" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Push Knee and Reguard from Knee on Belly attacks the pinning knee 
   "@type": "DefinedTerm",
   "name": "Push Knee and Reguard from Knee on Belly",
   "description": "Push Knee and Reguard from Knee on Belly is a bottom escape where you drive the opponent's pinning knee diagonally off your torso while hip-escaping away, creating space to reinsert your legs and recover closed or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

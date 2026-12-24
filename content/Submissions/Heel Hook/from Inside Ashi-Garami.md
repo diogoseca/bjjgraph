@@ -27,8 +27,8 @@ description: "The Heel Hook from Inside Ashi-Garami first catches the heel with 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Heel Hook from Inside Ashi-Garami first catches the heel with 
   "@type": "DefinedTerm",
   "name": "Heel Hook from Inside Ashi-Garami",
   "description": "The heel hook from Inside Ashi-Garami is a rotational knee-ligament attack that twists the captured heel toward your centerline while your inside leg pins the opponent's hip to prevent the defensive rotation that would otherwise spin them free.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

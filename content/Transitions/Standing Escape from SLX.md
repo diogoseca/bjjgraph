@@ -27,7 +27,7 @@ description: "A Standing Escape from SLX plants your free foot, breaks their gri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Escape from SLX", "item": "https://bjjgraph.org/Transitions/Standing-Escape-from-SLX" }
   ]
 }
@@ -44,7 +44,7 @@ description: "A Standing Escape from SLX plants your free foot, breaks their gri
   "@type": "DefinedTerm",
   "name": "Standing Escape from SLX",
   "description": "The Standing Escape from SLX is a defensive disengagement in which the top player, trapped in Single Leg X-Guard, systematically clears the opponent's hooks and extracts the trapped leg to return to neutral standing instead of passing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

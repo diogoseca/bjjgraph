@@ -155,19 +155,19 @@ description: "The Omoplata from Armbar Control turns their defense into your cha
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Armbar Control",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Armbar-Control"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Armbar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Armbar-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Armbar-Control/Attacker"
     }
   ]
 }

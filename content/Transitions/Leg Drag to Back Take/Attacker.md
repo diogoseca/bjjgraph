@@ -155,7 +155,7 @@ description: "The Leg Drag to Back Take reads the turn at the hips. Once they ro
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

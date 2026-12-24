@@ -155,7 +155,7 @@ description: "The Ankle Pick Sweep turns Seated Guard into Headquarters Position
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

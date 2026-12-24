@@ -27,7 +27,7 @@ description: "The Armbar from Clamp Guard keeps the wrist while you break postur
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar from Clamp Guard", "item": "https://bjjgraph.org/Transitions/Armbar-from-Clamp-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Armbar from Clamp Guard keeps the wrist while you break postur
   "@type": "DefinedTerm",
   "name": "Armbar from Clamp Guard",
   "description": "Armbar from Clamp Guard converts the shin-on-bicep arm isolation of clamp guard into a finishing armbar by swinging the free leg over the opponent's head while retaining wrist control, yielding one of the highest-percentage open-guard submission entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

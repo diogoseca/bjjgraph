@@ -27,7 +27,7 @@ description: "The Harness Escape to Half Guard holds the choking arm, clears the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Harness Escape to Half Guard", "item": "https://bjjgraph.org/Transitions/Harness-Escape-to-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Harness Escape to Half Guard holds the choking arm, clears the
   "@type": "DefinedTerm",
   "name": "Harness Escape to Half Guard",
   "description": "The Harness Escape to Half Guard is a back-control escape where the bottom player neutralizes the seatbelt grip with two-on-one control, hip escapes diagonally toward the underhook side, and threads the legs to recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

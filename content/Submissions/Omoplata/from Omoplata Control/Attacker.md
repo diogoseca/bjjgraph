@@ -149,19 +149,19 @@ description: "The Omoplata from Omoplata Control finishes with your leg across t
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Omoplata Control",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Omoplata-Control"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Omoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Omoplata-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Omoplata-Control/Attacker"
     }
   ]
 }

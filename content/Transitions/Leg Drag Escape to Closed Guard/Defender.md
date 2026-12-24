@@ -129,7 +129,7 @@ description: "Shutting down the Leg Drag Escape to Closed Guard means shoulder p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

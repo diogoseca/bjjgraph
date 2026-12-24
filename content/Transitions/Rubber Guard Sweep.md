@@ -27,7 +27,7 @@ description: "The Rubber Guard Sweep uses their trapped arm and your angled hip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rubber Guard Sweep", "item": "https://bjjgraph.org/Transitions/Rubber-Guard-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Rubber Guard Sweep uses their trapped arm and your angled hip 
   "@type": "DefinedTerm",
   "name": "Rubber Guard Sweep",
   "description": "The Rubber Guard Sweep is a 10th Planet reversal from Mission Control where the bottom player uses the leg-trapped arm and an angled hip bridge to topple a posturing opponent and arrive in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

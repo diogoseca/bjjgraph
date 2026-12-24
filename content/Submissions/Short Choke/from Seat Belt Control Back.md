@@ -27,8 +27,8 @@ description: "The Short Choke from Seat Belt Control Back uses their own lapel. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Seat-Belt-Control-Back" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Seat-Belt-Control-Back" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Short Choke from Seat Belt Control Back uses their own lapel. 
   "@type": "DefinedTerm",
   "name": "Short Choke from Seat Belt Control Back",
   "description": "The Short Choke from Seat Belt Control Back is a gi blood choke that feeds the opponent's own lapel across their throat from the seat belt grip, compressing both carotid arteries through a compact cross-collar configuration that bypasses chin-tuck defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

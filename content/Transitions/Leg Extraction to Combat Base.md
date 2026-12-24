@@ -27,7 +27,7 @@ description: "Leg Extraction to Combat Base gets you out of Lockdown. With a cro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction to Combat Base", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-to-Combat-Base" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Extraction to Combat Base gets you out of Lockdown. With a cro
   "@type": "DefinedTerm",
   "name": "Leg Extraction to Combat Base",
   "description": "Leg Extraction to Combat Base is the lockdown-top escape where the trapped player uses crossface pressure and circular hip motion—never a straight backward pull—to free the leg from the figure-four and establish a combat-base passing platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

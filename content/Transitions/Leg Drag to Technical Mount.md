@@ -27,7 +27,7 @@ description: "Leg Drag to Technical Mount keeps them on their side. You slide yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to Technical Mount", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-Technical-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Drag to Technical Mount keeps them on their side. You slide yo
   "@type": "DefinedTerm",
   "name": "Leg Drag to Technical Mount",
   "description": "Leg Drag to Technical Mount is a guard-passing advancement where the top player converts leg drag hip control into technical mount, sliding a knee behind the turned opponent's back to arrive with immediate armbar and arm-triangle threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -129,19 +129,19 @@ description: "Defending the Loop Choke from Turtle starts with your chin on your
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Turtle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Turtle/Defender"
     }
   ]
 }

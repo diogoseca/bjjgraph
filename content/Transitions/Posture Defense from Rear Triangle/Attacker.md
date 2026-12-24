@@ -161,7 +161,7 @@ description: "Posture Defense from Rear Triangle protects your neck while you wo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

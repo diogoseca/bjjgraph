@@ -129,7 +129,7 @@ description: "When your underhook meets the Whizzer from Deep Half, do not stay 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

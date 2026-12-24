@@ -27,7 +27,7 @@ description: "Counter Roll from Matrix is the bail out when your back take stall
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Roll from Matrix", "item": "https://bjjgraph.org/Transitions/Counter-Roll-from-Matrix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Counter Roll from Matrix is the bail out when your back take stall
   "@type": "DefinedTerm",
   "name": "Counter Roll from Matrix",
   "description": "The Counter Roll from Matrix is a contingency bail-out in Brazilian Jiu-Jitsu that redirects a defended Matrix back take's rotational momentum into capturing the opponent's near leg, recovering to half guard bottom rather than conceding turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

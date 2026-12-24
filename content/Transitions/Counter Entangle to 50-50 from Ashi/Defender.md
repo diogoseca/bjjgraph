@@ -129,7 +129,7 @@ description: "Your leg is caught in their Inside Ashi-Garami. To stop the Counte
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

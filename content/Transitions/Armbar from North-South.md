@@ -27,7 +27,7 @@ description: "The Armbar from North-South takes the near wrist and underhooks th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar from North-South", "item": "https://bjjgraph.org/Transitions/Armbar-from-North-South" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Armbar from North-South takes the near wrist and underhooks th
   "@type": "DefinedTerm",
   "name": "Armbar from North-South",
   "description": "The Armbar from North-South is a top-position submission setup that isolates the opponent's near-side arm under perpendicular chest pressure, then rotates the hips to trap the extended elbow and transition into armbar control for the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

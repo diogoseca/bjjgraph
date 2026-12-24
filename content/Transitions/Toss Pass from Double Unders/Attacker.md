@@ -155,7 +155,7 @@ description: "The Toss Pass starts in Double Unders like a stack. Drive forward,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

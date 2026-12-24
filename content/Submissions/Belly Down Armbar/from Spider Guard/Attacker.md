@@ -149,19 +149,19 @@ description: "Your feet in Spider Guard already hold their arms apart. For the B
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Spider Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Spider-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Spider-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Spider-Guard/Attacker"
     }
   ]
 }

@@ -121,7 +121,7 @@ description: "Keep your overhook when they try to Break Overhook Guard. Pull you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

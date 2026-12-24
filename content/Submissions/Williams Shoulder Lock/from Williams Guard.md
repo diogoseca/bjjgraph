@@ -27,8 +27,8 @@ description: "The Williams Shoulder Lock from Williams Guard traps their arm in 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Williams Shoulder Lock from Williams Guard", "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock-from-Williams-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Williams Shoulder Lock from Williams Guard", "item": "https://bjjgraph.org/Submissions/Williams-Shoulder-Lock/from-Williams-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Williams Shoulder Lock from Williams Guard traps their arm in 
   "@type": "DefinedTerm",
   "name": "Williams Shoulder Lock from Williams Guard",
   "description": "The Williams Shoulder Lock from Williams Guard is a bottom-position shoulder lock that traps the opponent's arm in a figure-four overhook behind the tricep and torques the glenohumeral joint into external (posterior) rotation, forcing a tap or feeding omoplata, triangle, and armbar chains.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

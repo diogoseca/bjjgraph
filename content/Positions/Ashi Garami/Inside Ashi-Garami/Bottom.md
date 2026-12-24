@@ -134,13 +134,13 @@ description: "Inside Ashi-Garami Bottom is the side with the trapped leg. Hide t
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Ashi-Garami Bottom",
-      "item": "https://bjjgraph.org/Positions/Inside-Ashi-Garami-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Inside-Ashi-Garami/Bottom"
     }
   ]
 }

@@ -161,7 +161,7 @@ description: "With Deep Half Entry from Flattened, you slip your near arm throug
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

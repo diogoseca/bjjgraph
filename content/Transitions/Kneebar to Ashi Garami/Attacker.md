@@ -155,7 +155,7 @@ description: "Kneebar to Ashi Garami answers a knee they have bent hard. Tighten
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

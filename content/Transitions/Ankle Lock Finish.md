@@ -27,7 +27,7 @@ description: "The Ankle Lock Finish from Ushiro Ashi-Garami catches an opponent 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ankle Lock Finish", "item": "https://bjjgraph.org/Transitions/Ankle-Lock-Finish" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Ankle Lock Finish from Ushiro Ashi-Garami catches an opponent 
   "@type": "DefinedTerm",
   "name": "Ankle Lock Finish",
   "description": "The Ankle Lock Finish is a straight ankle lock applied from Ushiro Ashi-Garami that attacks the exposed Achilles tendon when an opponent inverts to escape, using back-arch and hip-extension mechanics to finish through the reversed entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

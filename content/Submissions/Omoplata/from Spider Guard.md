@@ -27,8 +27,8 @@ description: "The Omoplata from Spider Guard pushes and pulls with your feet on 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Spider Guard", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Spider-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Spider Guard", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Spider-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Omoplata from Spider Guard pushes and pulls with your feet on 
   "@type": "DefinedTerm",
   "name": "Omoplata from Spider Guard",
   "description": "The Omoplata from Spider Guard is a gi shoulder lock in which the bottom player swings a leg over the opponent's same-side shoulder while retaining the sleeve grip, then sits up perpendicular to crank the trapped arm's shoulder joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

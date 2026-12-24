@@ -155,7 +155,7 @@ description: "The Counter Leg Hook starts under Leg Hook: as they commit to the 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

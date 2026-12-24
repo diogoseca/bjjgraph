@@ -129,7 +129,7 @@ description: "Facing the Russian Lasso Sweep, strip the collar grip with both ha
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -29,7 +29,7 @@ description: "Side Control has you lying chest to chest across a grounded oppone
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control", "item": "https://bjjgraph.org/Positions/Side-Control" }
   ]
 }
@@ -46,7 +46,7 @@ description: "Side Control has you lying chest to chest across a grounded oppone
   "@type": "DefinedTerm",
   "name": "Side Control",
   "description": "Side Control is a dominant top pin in which you lie chest-to-chest perpendicular across a grounded opponent, beyond their legs, scoring 3 IBJJF points while threatening submissions and advances to mount, knee-on-belly, or the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "Holding inverted guard against Stack from Inverted, keep your feet
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

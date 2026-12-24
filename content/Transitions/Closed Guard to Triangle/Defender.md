@@ -129,7 +129,7 @@ description: "Defending Closed Guard to Triangle from on top, keep your spine up
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

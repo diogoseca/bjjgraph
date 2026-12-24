@@ -27,7 +27,7 @@ description: "Caught in a kneebar, the Turn and Extract has you rotate your hips
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn and Extract from Kneebar", "item": "https://bjjgraph.org/Transitions/Turn-and-Extract-from-Kneebar" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Caught in a kneebar, the Turn and Extract has you rotate your hips
   "@type": "DefinedTerm",
   "name": "Turn and Extract from Kneebar",
   "description": "The turn and extract from kneebar is a defensive escape in which the trapped player rotates their hips toward the kneebar attacker to collapse the hyperextension angle, then frees the captured leg to reach turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

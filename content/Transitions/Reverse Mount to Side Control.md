@@ -27,7 +27,7 @@ description: "Reverse Mount to Side Control is a quarter turn of your hips into 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse Mount to Side Control", "item": "https://bjjgraph.org/Transitions/Reverse-Mount-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Reverse Mount to Side Control is a quarter turn of your hips into 
   "@type": "DefinedTerm",
   "name": "Reverse Mount to Side Control",
   "description": "Reverse Mount to Side Control is a top-position conversion in which the mounted player drives a controlled 90-degree hip rotation out of the backward-facing reverse mount into perpendicular, chest-to-chest side control for a more stable, submission-rich pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

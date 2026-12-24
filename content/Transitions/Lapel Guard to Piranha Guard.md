@@ -27,7 +27,7 @@ description: "Lapel Guard to Piranha Guard feeds their collar through your own l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Guard to Piranha Guard", "item": "https://bjjgraph.org/Transitions/Lapel-Guard-to-Piranha-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lapel Guard to Piranha Guard feeds their collar through your own l
   "@type": "DefinedTerm",
   "name": "Lapel Guard to Piranha Guard",
   "description": "Lapel Guard to Piranha Guard is a gi guard transition in which the bottom player reconfigures existing lapel control by threading the opponent's collar between their own legs, creating pulley-like leverage that powers sweeps, back takes, and posture breaks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

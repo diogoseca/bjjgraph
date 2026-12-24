@@ -27,7 +27,7 @@ description: "With the Sprawl Defense you shoot both legs straight back out of t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sprawl Defense", "item": "https://bjjgraph.org/Transitions/Sprawl-Defense" }
   ]
 }
@@ -88,7 +88,7 @@ description: "With the Sprawl Defense you shoot both legs straight back out of t
   "@type": "DefinedTerm",
   "name": "Sprawl Defense",
   "description": "The sprawl is a takedown defense where you explosively drive your hips back and down while shooting your legs away from the attacker's grip, stuffing a double or single leg shot and transitioning to front headlock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

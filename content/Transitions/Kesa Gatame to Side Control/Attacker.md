@@ -149,7 +149,7 @@ description: "Kesa Gatame to Side Control swaps the scarf hold angle for chest t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

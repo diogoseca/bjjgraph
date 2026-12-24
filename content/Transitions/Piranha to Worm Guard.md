@@ -27,7 +27,7 @@ description: "Piranha to Worm Guard moves their lapel from between your legs to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Piranha to Worm Guard", "item": "https://bjjgraph.org/Transitions/Piranha-to-Worm-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Piranha to Worm Guard moves their lapel from between your legs to 
   "@type": "DefinedTerm",
   "name": "Piranha to Worm Guard",
   "description": "Piranha to Worm Guard is a gi lapel-guard transition where the bottom player re-routes the opponent's lapel from threading through their own legs to wrapping it around the opponent's lead leg, upgrading into Worm Guard's higher-percentage sweeping control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

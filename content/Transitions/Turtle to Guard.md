@@ -27,7 +27,7 @@ description: "Turtle to Guard keeps your elbows by your knees, fights off their 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Guard", "item": "https://bjjgraph.org/Transitions/Turtle-to-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Turtle to Guard keeps your elbows by your knees, fights off their 
   "@type": "DefinedTerm",
   "name": "Turtle to Guard",
   "description": "Turtle to Guard is a defensive recovery transition where the bottom player escapes the turtle position with an explosive lateral hip shift and rotation to face the opponent, re-establishing a guard before a back take or submission can be secured.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Lockdown Recovery answers Modified Mount. The opponent's posted le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown Recovery", "item": "https://bjjgraph.org/Transitions/Lockdown-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lockdown Recovery answers Modified Mount. The opponent's posted le
   "@type": "DefinedTerm",
   "name": "Lockdown Recovery",
   "description": "Lockdown Recovery is a bottom escape from Modified Mount where you capture the opponent's posted leg in a figure-four lockdown, converting the mounted position into an attacking 10th Planet half guard with sweep and Electric Chair threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

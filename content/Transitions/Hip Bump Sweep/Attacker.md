@@ -150,7 +150,7 @@ description: "For the Hip Bump Sweep, you pull their posture forward, open your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "From Side Control to Mount: keep your shoulder heavy all the way, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to Mount", "item": "https://bjjgraph.org/Transitions/Side-Control-to-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "From Side Control to Mount: keep your shoulder heavy all the way, 
   "@type": "DefinedTerm",
   "name": "Side Control to Mount",
   "description": "Side Control to Mount is a fundamental top transition in which you isolate the near-side arm and step your near leg over a pinned opponent's body to advance from the perpendicular side control pin into the higher-scoring mount position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

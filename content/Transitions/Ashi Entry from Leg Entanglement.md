@@ -27,7 +27,7 @@ description: "The Ashi Entry from Leg Entanglement picks a leg and fakes a submi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ashi Entry from Leg Entanglement", "item": "https://bjjgraph.org/Transitions/Ashi-Entry-from-Leg-Entanglement" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Ashi Entry from Leg Entanglement picks a leg and fakes a submi
   "@type": "DefinedTerm",
   "name": "Ashi Entry from Leg Entanglement",
   "description": "The Ashi Entry from Leg Entanglement is a positional transition that converts a loose or neutral leg entanglement into structured Inside Ashi-Garami by threading the inside leg across the opponent's hip and hooking the outside leg behind their knee.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

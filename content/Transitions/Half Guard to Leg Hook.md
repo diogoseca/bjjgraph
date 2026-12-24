@@ -27,7 +27,7 @@ description: "Half Guard to Leg Hook works from the top. Pin their upper body, p
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Leg Hook", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Leg-Hook" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Half Guard to Leg Hook works from the top. Pin their upper body, p
   "@type": "DefinedTerm",
   "name": "Half Guard to Leg Hook",
   "description": "Half Guard to Leg Hook is a Half Guard Top transition where the passer threads their trapped leg into a controlling hook beneath the opponent's defending knee, prying the knees apart to build a stable platform for completing the pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

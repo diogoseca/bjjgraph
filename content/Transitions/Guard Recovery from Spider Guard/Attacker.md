@@ -155,7 +155,7 @@ description: "Guard Recovery from Spider Guard starts when your grips begin to f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

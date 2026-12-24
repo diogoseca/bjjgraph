@@ -149,19 +149,19 @@ description: "The Banana Split from Truck works by opposing forces: the twister 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Banana Split from Truck",
-      "item": "https://bjjgraph.org/Submissions/Banana-Split-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Banana-Split/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Banana-Split-from-Truck/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Banana-Split/from-Truck/Attacker"
     }
   ]
 }

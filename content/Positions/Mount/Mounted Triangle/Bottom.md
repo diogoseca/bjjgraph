@@ -140,13 +140,13 @@ description: "Defensive strategies and escape fundamentals from mounted triangle
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mounted Triangle Bottom",
-      "item": "https://bjjgraph.org/Positions/Mounted-Triangle-Bottom"
+      "item": "https://bjjgraph.org/Positions/Mount/Mounted-Triangle/Bottom"
     }
   ]
 }

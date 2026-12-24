@@ -27,7 +27,7 @@ description: "The Sweep from Reverse Half Guard keeps your legs clamped on their
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Reverse Half Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Reverse-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Sweep from Reverse Half Guard keeps your legs clamped on their
   "@type": "DefinedTerm",
   "name": "Sweep from Reverse Half Guard",
   "description": "The Sweep from Reverse Half Guard is a momentum-based reversal from the inverted bottom of reverse half guard that redirects the opponent's forward pressure into a rotation, landing the bottom player directly in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

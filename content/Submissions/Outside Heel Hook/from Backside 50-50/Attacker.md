@@ -161,19 +161,19 @@ description: "Execute the Outside Heel Hook from Backside 50-50 with systematic 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Backside-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Backside-50-50/Attacker"
     }
   ]
 }

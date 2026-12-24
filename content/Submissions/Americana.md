@@ -28,7 +28,7 @@ description: "The Americana is a figure-four shoulder lock, also called the keyl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Americana", "item": "https://bjjgraph.org/Submissions/Americana" }
   ]
 }
@@ -100,7 +100,7 @@ description: "The Americana is a figure-four shoulder lock, also called the keyl
   "@type": "DefinedTerm",
   "name": "Americana",
   "description": "The Americana is a figure-four shoulder lock — also called the keylock or ude garami — that pins the opponent's bent arm at 90 degrees and externally rotates the shoulder past its range, most often finished from mount or side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

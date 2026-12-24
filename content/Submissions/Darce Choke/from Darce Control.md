@@ -27,8 +27,8 @@ description: "From Darce Control, the Darce Choke locks a figure four, walks you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Darce Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Darce-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Darce Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Darce-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "From Darce Control, the Darce Choke locks a figure four, walks you
   "@type": "DefinedTerm",
   "name": "Darce Choke from Darce Control",
   "description": "The Darce Choke from Darce Control is an arm-in blood choke finished by locking a figure-four grip, dropping the hip to the mat, and extending the body to compress both carotid arteries against the opponent's trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

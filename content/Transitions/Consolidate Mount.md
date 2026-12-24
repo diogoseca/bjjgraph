@@ -27,7 +27,7 @@ description: "Consolidate Mount secures a fresh mount. Drop your weight, grapevi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Consolidate Mount", "item": "https://bjjgraph.org/Transitions/Consolidate-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Consolidate Mount secures a fresh mount. Drop your weight, grapevi
   "@type": "DefinedTerm",
   "name": "Consolidate Mount",
   "description": "Consolidate Mount is the positional transition where the top player secures a freshly-achieved mount by dropping weight, inserting grapevines, and clearing frames before climbing knees toward the armpits, converting a fragile pin into a dominant attacking platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

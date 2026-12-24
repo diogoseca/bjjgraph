@@ -27,7 +27,7 @@ description: "The Takedown to Grounded Back Control keeps your seatbelt while yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Takedown to Grounded Back Control", "item": "https://bjjgraph.org/Transitions/Takedown-to-Grounded-Back-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Takedown to Grounded Back Control keeps your seatbelt while yo
   "@type": "DefinedTerm",
   "name": "Takedown to Grounded Back Control",
   "description": "The Takedown to Grounded Back Control is the mat-return transition that converts unstable standing back exposure into grounded back control, breaking the opponent's base while preserving the seatbelt grip and threading hooks during the descent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

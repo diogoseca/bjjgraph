@@ -155,7 +155,7 @@ description: "The Lockdown Break from Z-Lock takes apart two hooks in turn to ge
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

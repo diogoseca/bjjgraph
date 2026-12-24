@@ -27,7 +27,7 @@ description: "The Elbow Escape from Flattened Half wedges your bottom elbow betw
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Elbow Escape from Flattened Half", "item": "https://bjjgraph.org/Transitions/Elbow-Escape-from-Flattened-Half" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Elbow Escape from Flattened Half wedges your bottom elbow betw
   "@type": "DefinedTerm",
   "name": "Elbow Escape from Flattened Half",
   "description": "The Elbow Escape from Flattened Half Guard is a defensive recovery transition in which the flattened bottom player wedges an elbow to create space, then chains incremental hip escapes to rebuild frames and return to an active half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

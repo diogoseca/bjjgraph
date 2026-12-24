@@ -27,7 +27,7 @@ description: "Guillotine Defense tucks your chin, hooks a hand on the choking wr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Defense", "item": "https://bjjgraph.org/Transitions/Guillotine-Defense" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Guillotine Defense tucks your chin, hooks a hand on the choking wr
   "@type": "DefinedTerm",
   "name": "Guillotine Defense",
   "description": "Guillotine Defense is the systematic escape from a guillotine choke in which the trapped player frames against the choking wrist, creates hip distance, and circles into the choking arm to extract the head and reach side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

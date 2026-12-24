@@ -27,7 +27,7 @@ description: "Pass Inverted Lasso Guard begins by holding their free leg. You br
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Inverted Lasso Guard", "item": "https://bjjgraph.org/Transitions/Pass-Inverted-Lasso-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Pass Inverted Lasso Guard begins by holding their free leg. You br
   "@type": "DefinedTerm",
   "name": "Pass Inverted Lasso Guard",
   "description": "Passing the Inverted Lasso Guard is a top-game sequence that neutralizes the bottom player's inversion by controlling the free leg, weakening the lasso, then extracting the trapped arm or stacking the hips to clear the legs and reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

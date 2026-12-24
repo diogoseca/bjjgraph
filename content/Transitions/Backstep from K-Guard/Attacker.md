@@ -155,7 +155,7 @@ description: "The Backstep from K-Guard pulls your trapped leg back in a circle 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

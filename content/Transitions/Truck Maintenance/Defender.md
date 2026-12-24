@@ -129,7 +129,7 @@ description: "Under Truck Maintenance, guard your neck, then clear the boot from
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

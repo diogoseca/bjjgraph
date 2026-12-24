@@ -27,7 +27,7 @@ description: "Inverted Guard is an open guard played upside down on the shoulder
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Inverted Guard", "item": "https://bjjgraph.org/Positions/Inverted-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Inverted Guard is an open guard played upside down on the shoulder
   "@type": "DefinedTerm",
   "name": "Inverted Guard",
   "description": "Inverted Guard is a dynamic, upside-down open guard in which the practitioner rotates onto their shoulders with legs elevated toward the opponent, creating unconventional angles for berimbolos, back takes, and leg-entanglement entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Pass Z-Lock sets the crossface and shoulder pressure first. You ex
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Z-Lock", "item": "https://bjjgraph.org/Transitions/Pass-Z-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Pass Z-Lock sets the crossface and shoulder pressure first. You ex
   "@type": "DefinedTerm",
   "name": "Pass Z-Lock",
   "description": "Pass Z-Lock is a half guard pass that defeats the Z-Lock by establishing crossface and shoulder pressure, sequentially stripping the lockdown hook then the butterfly element, and cutting the knee through to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

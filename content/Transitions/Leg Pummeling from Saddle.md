@@ -27,7 +27,7 @@ description: "Leg Pummeling from Saddle works your free leg inside their figure 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Pummeling from Saddle", "item": "https://bjjgraph.org/Transitions/Leg-Pummeling-from-Saddle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Pummeling from Saddle works your free leg inside their figure 
   "@type": "DefinedTerm",
   "name": "Leg Pummeling from Saddle",
   "description": "Leg pummeling from the saddle is a defensive leg-entanglement technique in which the trapped player threads their free leg inside the opponent's figure-four to break the perpendicular lock and downgrade the dangerous saddle into the safer inside ashi-garami.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

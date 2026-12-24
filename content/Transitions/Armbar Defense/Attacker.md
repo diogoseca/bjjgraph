@@ -155,7 +155,7 @@ description: "Armbar Defense takes you from the bottom to the top. A gable grip 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

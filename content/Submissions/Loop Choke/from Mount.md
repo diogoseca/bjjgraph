@@ -27,8 +27,8 @@ description: "The Loop Choke from Mount takes a deep collar grip on the far side
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Mount", "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Mount", "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Loop Choke from Mount takes a deep collar grip on the far side
   "@type": "DefinedTerm",
   "name": "Loop Choke from Mount",
   "description": "The Loop Choke from Mount is a gi blood choke where the top player threads one hand deep into the far collar and grips the opposite lapel, turning the opponent's own jacket into a noose that compresses both carotid arteries without ever giving up mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -129,19 +129,19 @@ description: "Armbar from Back Control hits when you are already in a bad spot. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Back",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back/Defender"
     }
   ]
 }

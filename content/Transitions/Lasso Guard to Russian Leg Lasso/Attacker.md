@@ -155,7 +155,7 @@ description: "Lasso Guard to Russian Leg Lasso is timed for when their free arm 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

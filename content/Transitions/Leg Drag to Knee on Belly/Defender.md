@@ -129,7 +129,7 @@ description: "Defending Leg Drag to Knee on Belly happens as they let go of your
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

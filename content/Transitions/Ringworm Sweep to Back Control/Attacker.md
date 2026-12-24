@@ -149,7 +149,7 @@ description: "The Ringworm Sweep to Back Control is yours once the lapel is tigh
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

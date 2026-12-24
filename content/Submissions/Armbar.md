@@ -28,7 +28,7 @@ description: "The Armbar traps the opponent's straightened arm between your legs
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar", "item": "https://bjjgraph.org/Submissions/Armbar" }
   ]
 }
@@ -89,7 +89,7 @@ description: "The Armbar traps the opponent's straightened arm between your legs
   "@type": "DefinedTerm",
   "name": "Armbar",
   "description": "The Armbar is a fundamental BJJ joint lock that hyperextends the opponent's elbow by trapping their straightened arm between your legs and bridging your hips against the joint as a fulcrum, forcing the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -155,19 +155,19 @@ description: "From the Crucifix, the Kimura meets little resistance. Your leg tr
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Crucifix/Attacker"
     }
   ]
 }

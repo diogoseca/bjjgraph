@@ -27,7 +27,7 @@ description: "The Sweep from Diamond Guard keeps your overhook deep while you si
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Diamond Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Diamond-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Sweep from Diamond Guard keeps your overhook deep while you si
   "@type": "DefinedTerm",
   "name": "Sweep from Diamond Guard",
   "description": "The Sweep from Diamond Guard is a closed-guard reversal that uses the overhook-and-head-control diamond frame to off-balance an opponent over their trapped-arm side and land in mount, where they cannot post to stop the rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

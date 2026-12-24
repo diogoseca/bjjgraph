@@ -149,7 +149,7 @@ description: "The Kneebar entry is your option in 50-50 Guard when they defend t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Ankle Pick takes a standing opponent down. A collar tie draws 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ankle Pick", "item": "https://bjjgraph.org/Transitions/Ankle-Pick" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Ankle Pick takes a standing opponent down. A collar tie draws 
   "@type": "DefinedTerm",
   "name": "Ankle Pick",
   "description": "The Ankle Pick is a low-risk standing takedown where you control the opponent's upper body with a collar tie while cupping and pulling their lead ankle, collapsing their base to land in a dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

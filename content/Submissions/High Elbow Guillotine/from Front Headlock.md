@@ -27,8 +27,8 @@ description: "The High Elbow Guillotine from Front Headlock raises your choking 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "High Elbow Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "High Elbow Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Front-Headlock" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The High Elbow Guillotine from Front Headlock raises your choking 
   "@type": "DefinedTerm",
   "name": "High Elbow Guillotine from Front Headlock",
   "description": "The High Elbow Guillotine from Front Headlock is a blood choke that elevates the choking elbow above the opponent's shoulder line and adds Hindulotine hip rotation, bypassing chin-tuck defenses to compress both carotid arteries from a steep downward angle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

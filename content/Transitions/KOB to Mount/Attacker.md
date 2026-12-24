@@ -161,7 +161,7 @@ description: "With KOB to Mount, you drive more weight into the knee and watch t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

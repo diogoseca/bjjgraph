@@ -155,7 +155,7 @@ description: "The Omoplata from Lasso releases your lasso and swings that leg ov
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

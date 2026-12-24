@@ -149,7 +149,7 @@ description: "For the Explosive Bridge to Turtle, pull your heels in, tuck your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

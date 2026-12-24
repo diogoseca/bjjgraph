@@ -121,7 +121,7 @@ description: "When they try to Break Clinch on you, keep an anchor grip and step
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

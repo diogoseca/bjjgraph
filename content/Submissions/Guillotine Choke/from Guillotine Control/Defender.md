@@ -129,19 +129,19 @@ description: "Stuck in the Guillotine Choke from Guillotine Control, tuck your c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Guillotine Control",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Guillotine-Control"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Guillotine-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Guillotine-Control/Defender"
     }
   ]
 }

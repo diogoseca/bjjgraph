@@ -140,13 +140,13 @@ description: "Leg Hook Top is a half guard pass in progress, with your hook on t
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Hook Top",
-      "item": "https://bjjgraph.org/Positions/Leg-Hook-Top"
+      "item": "https://bjjgraph.org/Positions/Leg-Hook/Top"
     }
   ]
 }

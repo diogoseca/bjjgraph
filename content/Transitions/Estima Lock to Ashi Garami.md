@@ -27,7 +27,7 @@ description: "Estima Lock to Ashi Garami is for a footlock they are defending. Y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Estima Lock to Ashi Garami", "item": "https://bjjgraph.org/Transitions/Estima-Lock-to-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Estima Lock to Ashi Garami is for a footlock they are defending. Y
   "@type": "DefinedTerm",
   "name": "Estima Lock to Ashi Garami",
   "description": "Estima Lock to Ashi Garami is a leg-lock chain transition in which the top player abandons a defended inverted footlock and re-secures the trapped leg in standard ashi garami, converting a stalled ankle attack into heel-hook and kneeline control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

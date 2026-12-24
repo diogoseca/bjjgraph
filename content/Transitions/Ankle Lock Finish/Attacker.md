@@ -149,7 +149,7 @@ description: "The Ankle Lock Finish attacks the Achilles tendon. Set your forear
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,7 +155,7 @@ description: "Knee Slice from Knee Shield is patient work: crossface first, ankl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

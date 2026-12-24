@@ -27,7 +27,7 @@ description: "The Half Guard Pass takes you from Half Guard to Side Control. Win
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard Pass", "item": "https://bjjgraph.org/Transitions/Half-Guard-Pass" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Half Guard Pass takes you from Half Guard to Side Control. Win
   "@type": "DefinedTerm",
   "name": "Half Guard Pass",
   "description": "The Half Guard Pass is the top player's systematic progression from Half Guard, where one of their legs is trapped, to dominant Side Control by winning upper-body control, neutralizing the underhook, and extracting the trapped leg.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

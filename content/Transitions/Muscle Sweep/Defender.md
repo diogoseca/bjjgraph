@@ -115,7 +115,7 @@ description: "Stopping the Muscle Sweep inside their Closed Guard means upright 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

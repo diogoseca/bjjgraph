@@ -27,7 +27,7 @@ description: "The Forward Roll from Saddle spins your trapped leg out by rolling
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Forward Roll from Saddle", "item": "https://bjjgraph.org/Transitions/Forward-Roll-from-Saddle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Forward Roll from Saddle spins your trapped leg out by rolling
   "@type": "DefinedTerm",
   "name": "Forward Roll from Saddle",
   "description": "The Forward Roll from Saddle is an explosive inversion escape in which the bottom player rolls diagonally over the trapped-side shoulder to spiral their leg out of the figure-four, usually surfacing in turtle at the cost of temporary back exposure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

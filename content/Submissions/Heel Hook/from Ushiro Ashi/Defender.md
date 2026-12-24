@@ -135,19 +135,19 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Ushiro Ashi",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ushiro-Ashi"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ushiro-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ushiro-Ashi/Defender"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ushiro-Ashi/Defender"
     }
   ]
 }

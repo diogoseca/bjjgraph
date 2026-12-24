@@ -149,7 +149,7 @@ description: "The Triangle Escape posts your free hand, stacks their hips and st
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

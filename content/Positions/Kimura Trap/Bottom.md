@@ -140,13 +140,13 @@ description: "Kimura Trap Bottom upsets the base from below with a figure-four g
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura Trap Bottom",
-      "item": "https://bjjgraph.org/Positions/Kimura-Trap-Bottom"
+      "item": "https://bjjgraph.org/Positions/Kimura-Trap/Bottom"
     }
   ]
 }

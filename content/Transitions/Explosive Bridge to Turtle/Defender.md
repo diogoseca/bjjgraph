@@ -129,7 +129,7 @@ description: "From Mounted Crucifix, you counter the Explosive Bridge to Turtle 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

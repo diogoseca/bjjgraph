@@ -27,7 +27,7 @@ description: "When the choke from Rear Triangle is defended, keep the trapped ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rear Triangle to Armbar", "item": "https://bjjgraph.org/Transitions/Rear-Triangle-to-Armbar" }
   ]
 }
@@ -66,7 +66,7 @@ description: "When the choke from Rear Triangle is defended, keep the trapped ar
   "@type": "DefinedTerm",
   "name": "Rear Triangle to Armbar",
   "description": "Rear Triangle to Armbar is a back-control submission transition that abandons the rear triangle choke to attack the trapped arm, pivoting the hips perpendicular and swinging a leg over the opponent's face to lock in armbar control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

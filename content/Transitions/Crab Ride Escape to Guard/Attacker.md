@@ -161,7 +161,7 @@ description: "Crab Ride Escape to Guard, for you underneath: tuck your chin, pus
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

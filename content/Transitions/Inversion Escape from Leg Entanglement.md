@@ -27,7 +27,7 @@ description: "Inversion Escape from Leg Entanglement rolls over the shoulder on 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inversion Escape from Leg Entanglement", "item": "https://bjjgraph.org/Transitions/Inversion-Escape-from-Leg-Entanglement" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Inversion Escape from Leg Entanglement rolls over the shoulder on 
   "@type": "DefinedTerm",
   "name": "Inversion Escape from Leg Entanglement",
   "description": "The Inversion Escape from Leg Entanglement is a rolling defensive technique where the trapped bottom player inverts over the shoulder on the entangled side to carry their knee past the attacker's leg lines, extract the foot, and recover to butterfly guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

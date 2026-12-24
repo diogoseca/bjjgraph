@@ -27,7 +27,7 @@ description: "Gift Wrap is a form of back control where one arm goes under the d
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap", "item": "https://bjjgraph.org/Positions/Gift-Wrap" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Gift Wrap is a form of back control where one arm goes under the d
   "@type": "DefinedTerm",
   "name": "Gift Wrap",
   "description": "Gift Wrap is a dominant back-control variation in BJJ where the attacker threads one arm under the defender's armpit and pins it high across their chest, stripping away half of their defensive capability.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

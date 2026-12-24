@@ -27,7 +27,7 @@ description: "Butterfly Smash pushes a seated butterfly player flat with your ch
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Smash", "item": "https://bjjgraph.org/Transitions/Butterfly-Smash" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Butterfly Smash pushes a seated butterfly player flat with your ch
   "@type": "DefinedTerm",
   "name": "Butterfly Smash",
   "description": "The Butterfly Smash is a pressure-based guard pass that flattens a seated butterfly player by driving forward chest weight to collapse their posture, then clearing the hooks one at a time to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "The Cross Collar Choke from Knee on Belly takes one collar grip, t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Knee-on-Belly" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Knee-on-Belly" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Cross Collar Choke from Knee on Belly takes one collar grip, t
   "@type": "DefinedTerm",
   "name": "Cross Collar Choke from Knee on Belly",
   "description": "The cross collar choke from knee on belly is a gi blood choke that threads both lapels across the opponent's neck while knee pressure forces defensive reactions, then drops to low side control to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

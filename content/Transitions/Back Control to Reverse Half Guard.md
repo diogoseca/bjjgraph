@@ -27,7 +27,7 @@ description: "Back Control to Reverse Half Guard is a backstep for when your hoo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Control to Reverse Half Guard", "item": "https://bjjgraph.org/Transitions/Back-Control-to-Reverse-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Back Control to Reverse Half Guard is a backstep for when your hoo
   "@type": "DefinedTerm",
   "name": "Back Control to Reverse Half Guard",
   "description": "Back Control to Reverse Half Guard is a backstep transition where the back attacker, facing cleared hooks, threads their free leg between the opponent's legs to convert deteriorating back control into a dominant reverse half guard top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

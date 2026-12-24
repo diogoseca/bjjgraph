@@ -149,19 +149,19 @@ description: "The Short Choke from Body Triangle frees both hands for the gi. Pu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Body Triangle",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Body-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Body-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Body-Triangle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Body-Triangle/Attacker"
     }
   ]
 }

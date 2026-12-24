@@ -155,19 +155,19 @@ description: "The Omoplata from Russian Leg Lasso reuses the leg wound around th
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Russian Leg Lasso",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Russian-Leg-Lasso"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Russian-Leg-Lasso"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Russian-Leg-Lasso/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Russian-Leg-Lasso/Attacker"
     }
   ]
 }

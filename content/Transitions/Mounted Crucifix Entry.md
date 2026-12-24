@@ -27,7 +27,7 @@ description: "The Mounted Crucifix Entry starts in S Mount. When their far arm c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mounted Crucifix Entry", "item": "https://bjjgraph.org/Transitions/Mounted-Crucifix-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Mounted Crucifix Entry starts in S Mount. When their far arm c
   "@type": "DefinedTerm",
   "name": "Mounted Crucifix Entry",
   "description": "The Mounted Crucifix Entry is a transition from S Mount where the top player threads a leg over the opponent's exposed far arm to trap both arms, advancing to the dominant Mounted Crucifix control position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

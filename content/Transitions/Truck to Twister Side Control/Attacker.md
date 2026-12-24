@@ -155,7 +155,7 @@ description: "Truck to Twister Side Control moves you to their side. Let go of t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

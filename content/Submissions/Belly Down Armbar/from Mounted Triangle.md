@@ -27,8 +27,8 @@ description: "The Belly Down Armbar from Mounted Triangle holds the wrist while 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mounted Triangle", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mounted Triangle", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Triangle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Belly Down Armbar from Mounted Triangle holds the wrist while 
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Mounted Triangle",
   "description": "The belly down armbar from mounted triangle is a prone arm-extension finish where the attacker rotates face-down over the triangle-trapped arm, using hip pressure and bodyweight to hyperextend the isolated elbow.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

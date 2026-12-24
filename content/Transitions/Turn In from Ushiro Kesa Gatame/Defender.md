@@ -107,7 +107,7 @@ description: "To stop Turn In from Ushiro Kesa Gatame, keep your hips low on the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

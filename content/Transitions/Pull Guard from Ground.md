@@ -27,7 +27,7 @@ description: "Pull Guard from Ground is for when you are already sitting or knee
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pull Guard from Ground", "item": "https://bjjgraph.org/Transitions/Pull-Guard-from-Ground" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Pull Guard from Ground is for when you are already sitting or knee
   "@type": "DefinedTerm",
   "name": "Pull Guard from Ground",
   "description": "Pull Guard from Ground is a guard pull initiated from a seated, kneeling, or partially grounded base, where the bottom player uses established grips and an explosive hip bridge to wrap and lock closed guard around an advancing opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

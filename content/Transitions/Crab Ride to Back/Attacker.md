@@ -149,7 +149,7 @@ description: "Crab Ride to Back starts on top of a turtled player: insert one ho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

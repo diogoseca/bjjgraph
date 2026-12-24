@@ -27,7 +27,7 @@ description: "RDLR to Crab Ride inverts under them but stops short of the full b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "RDLR to Crab Ride", "item": "https://bjjgraph.org/Transitions/RDLR-to-Crab-Ride" }
   ]
 }
@@ -66,7 +66,7 @@ description: "RDLR to Crab Ride inverts under them but stops short of the full b
   "@type": "DefinedTerm",
   "name": "RDLR to Crab Ride",
   "description": "RDLR to Crab Ride is an inversion where the bottom player threads under their opponent from Reverse De La Riva and arrests the rotation at the crab ride, securing a single hook and perpendicular upper-body control instead of committing to a full berimbolo back-take.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Anaconda from Turtle starts on top with your arm under their n
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda from Turtle", "item": "https://bjjgraph.org/Transitions/Anaconda-from-Turtle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Anaconda from Turtle starts on top with your arm under their n
   "@type": "DefinedTerm",
   "name": "Anaconda from Turtle",
   "description": "Anaconda from Turtle is a front-headlock attack from turtle top where you thread an arm under the opponent's neck, trap their near arm, lock a figure-four grip, and roll to secure anaconda control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

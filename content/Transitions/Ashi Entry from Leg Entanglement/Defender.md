@@ -129,7 +129,7 @@ description: "Defending the Ashi Entry from Leg Entanglement, frame on their ins
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

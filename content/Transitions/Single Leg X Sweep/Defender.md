@@ -129,7 +129,7 @@ description: "Facing a Single Leg X Sweep, keep low on a wide free leg. Clear th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

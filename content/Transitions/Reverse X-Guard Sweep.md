@@ -27,7 +27,7 @@ description: "The Reverse X-Guard Sweep stacks both hooks on one of their legs. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse X-Guard Sweep", "item": "https://bjjgraph.org/Transitions/Reverse-X-Guard-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Reverse X-Guard Sweep stacks both hooks on one of their legs. 
   "@type": "DefinedTerm",
   "name": "Reverse X-Guard Sweep",
   "description": "The Reverse X-Guard Sweep is an inverted-guard elevation sweep in which the bottom player stacks both hooks on one of the opponent's legs, then lifts and rotates to off-balance a standing or based opponent and come up directly into Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

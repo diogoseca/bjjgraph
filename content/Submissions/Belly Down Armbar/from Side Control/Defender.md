@@ -115,19 +115,19 @@ description: "Pinned in Side Control, clasp your hands to stop the Belly Down Ar
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Side-Control/Defender"
     }
   ]
 }

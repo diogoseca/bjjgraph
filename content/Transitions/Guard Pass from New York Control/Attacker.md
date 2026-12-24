@@ -155,7 +155,7 @@ description: "The Guard Pass from New York Control drops your hips, works the tr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

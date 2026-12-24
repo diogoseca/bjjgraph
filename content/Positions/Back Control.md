@@ -28,7 +28,7 @@ description: "Back Control puts your chest on the opponent's back, with leg hook
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Back Control", "item": "https://bjjgraph.org/Positions/Back-Control" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Back Control puts your chest on the opponent's back, with leg hook
   "@type": "DefinedTerm",
   "name": "Back Control",
   "description": "Back Control is the dominant rear position in BJJ where you attack an opponent from behind using leg hooks or a body triangle plus a harness grip, delivering the sport's highest submission rate at minimal defensive risk.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

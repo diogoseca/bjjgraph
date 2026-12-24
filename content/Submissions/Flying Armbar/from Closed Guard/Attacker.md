@@ -155,19 +155,19 @@ description: "A Flying Armbar from Closed Guard is timed to their base. Secure t
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Flying Armbar from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard/Attacker"
     }
   ]
 }

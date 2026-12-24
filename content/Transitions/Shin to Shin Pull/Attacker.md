@@ -149,7 +149,7 @@ description: "Shin to Shin Pull puts your shin on their same-side shin as you si
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

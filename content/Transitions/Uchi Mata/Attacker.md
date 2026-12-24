@@ -156,7 +156,7 @@ description: "Uchi Mata starts with grips that pull them forward. Step deep betw
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

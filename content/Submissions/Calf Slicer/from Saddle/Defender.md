@@ -121,19 +121,19 @@ description: "The Calf Slicer from Saddle adds a second threat to Heel Hooks. St
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Saddle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Saddle/Defender"
     }
   ]
 }

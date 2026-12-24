@@ -27,7 +27,7 @@ description: "Toe Hold to Ashi Garami lets go of a defended toe hold and moves i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toe Hold to Ashi Garami", "item": "https://bjjgraph.org/Transitions/Toe-Hold-to-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Toe Hold to Ashi Garami lets go of a defended toe hold and moves i
   "@type": "DefinedTerm",
   "name": "Toe Hold to Ashi Garami",
   "description": "Toe Hold to Ashi Garami is a leg-lock transition where the attacker abandons a defended toe hold figure-four grip and repositions into inside ashi-garami, preserving leg control while opening straight ankle locks, heel hooks, and kneebars.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

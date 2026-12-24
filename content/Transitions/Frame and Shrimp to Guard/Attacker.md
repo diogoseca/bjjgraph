@@ -149,7 +149,7 @@ description: "Frame and Shrimp to Guard starts with your forearm on their should
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

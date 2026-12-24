@@ -161,7 +161,7 @@ description: "Underhook Recovery from Flattened works by small hip escapes, not 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

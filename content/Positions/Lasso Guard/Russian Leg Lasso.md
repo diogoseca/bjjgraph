@@ -27,8 +27,8 @@ description: "Russian Leg Lasso is a gi guard with a deep lasso behind the oppon
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Russian Leg Lasso", "item": "https://bjjgraph.org/Positions/Russian-Leg-Lasso" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Russian Leg Lasso", "item": "https://bjjgraph.org/Positions/Lasso-Guard/Russian-Leg-Lasso" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Russian Leg Lasso is a gi guard with a deep lasso behind the oppon
   "@type": "DefinedTerm",
   "name": "Russian Leg Lasso",
   "description": "Russian Leg Lasso is an advanced gi open-guard variation where the bottom player threads a deep lasso behind the opponent's arm and reinforces it with collar and sleeve grips, forming a rotational pulley system for sweeps and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

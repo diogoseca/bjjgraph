@@ -27,7 +27,7 @@ description: "S Mount to Mounted Triangle answers an armbar defense. You keep bo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "S Mount to Mounted Triangle", "item": "https://bjjgraph.org/Transitions/S-Mount-to-Mounted-Triangle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "S Mount to Mounted Triangle answers an armbar defense. You keep bo
   "@type": "DefinedTerm",
   "name": "S Mount to Mounted Triangle",
   "description": "S Mount to Mounted Triangle is a submission-chain transition where the top player, meeting armbar defense, threads the head-side leg under the opponent's chin to convert arm isolation into a mounted triangle that threatens both choke and armbar.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -121,7 +121,7 @@ description: "On top against Escape Z-Lock Half Guard, feel for the butterfly ho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

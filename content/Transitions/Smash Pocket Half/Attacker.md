@@ -155,7 +155,7 @@ description: "Smash Pocket Half begins with your chest heavy on them. Add the cr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

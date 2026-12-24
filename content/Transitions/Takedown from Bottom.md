@@ -27,7 +27,7 @@ description: "Takedown from Bottom is for when you are losing the grip fight on 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Takedown from Bottom", "item": "https://bjjgraph.org/Transitions/Takedown-from-Bottom" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Takedown from Bottom is for when you are losing the grip fight on 
   "@type": "DefinedTerm",
   "name": "Takedown from Bottom",
   "description": "Takedown from Bottom is an offensive standing transition where a grappler at a grip or positional disadvantage commits to a level change and penetration step, converting the deficit into a takedown that lands them in dominant top side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

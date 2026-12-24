@@ -27,7 +27,7 @@ description: "Defend Vaporizer Sweep is the top player's answer to that lockdown
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Defend Vaporizer Sweep", "item": "https://bjjgraph.org/Transitions/Defend-Vaporizer-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Defend Vaporizer Sweep is the top player's answer to that lockdown
   "@type": "DefinedTerm",
   "name": "Defend Vaporizer Sweep",
   "description": "Defend Vaporizer Sweep is the top player's defensive sequence against the 10th Planet Vaporizer, using base widening, shoulder pressure, and systematic lockdown clearing to neutralize whip-up sweeps and escape to half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

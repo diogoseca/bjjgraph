@@ -27,7 +27,7 @@ description: "The Guillotine Counter tucks your chin, controls the choking arm a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Counter", "item": "https://bjjgraph.org/Transitions/Guillotine-Counter" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Guillotine Counter tucks your chin, controls the choking arm a
   "@type": "DefinedTerm",
   "name": "Guillotine Counter",
   "description": "The Guillotine Counter is a systematic escape in which the trapped player tucks the chin, controls the choking arm, and drives forward pressure while circling away from the choke to extract the head and pass to Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

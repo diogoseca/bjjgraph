@@ -27,8 +27,8 @@ description: "The Kimura from Kimura Trap is finished from underneath. Lock thei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Kimura Trap", "item": "https://bjjgraph.org/Submissions/Kimura-from-Kimura-Trap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Kimura Trap", "item": "https://bjjgraph.org/Submissions/Kimura/from-Kimura-Trap" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Kimura from Kimura Trap is finished from underneath. Lock thei
   "@type": "DefinedTerm",
   "name": "Kimura from Kimura Trap",
   "description": "The Kimura from Kimura Trap is a figure-four shoulder lock finished from underneath: the bottom player who owns the grip rotates the opponent's trapped arm behind their back, attacking the glenohumeral joint while the half guard entanglement denies the escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

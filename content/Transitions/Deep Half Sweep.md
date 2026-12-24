@@ -27,7 +27,7 @@ description: "The Deep Half Sweep hugs their far leg, walks your feet toward the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Deep Half Sweep", "item": "https://bjjgraph.org/Transitions/Deep-Half-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Deep Half Sweep hugs their far leg, walks your feet toward the
   "@type": "DefinedTerm",
   "name": "Deep Half Sweep",
   "description": "The Deep Half Sweep is a bottom-position reversal from deep half guard where the attacker wedges a shoulder under the opponent's far hip and drives hip elevation through a deep underhook to topple them into side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

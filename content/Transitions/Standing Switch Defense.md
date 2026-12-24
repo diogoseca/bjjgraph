@@ -27,7 +27,7 @@ description: "Standing Switch Defense stops them turning out of your rear clinch
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Switch Defense", "item": "https://bjjgraph.org/Transitions/Standing-Switch-Defense" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Standing Switch Defense stops them turning out of your rear clinch
   "@type": "DefinedTerm",
   "name": "Standing Switch Defense",
   "description": "Standing Switch Defense is the controlling player's counter to a switch escape from standing rear clinch, using forward hip pressure, a widened base, and grip retention to stop the opponent's 180-degree pivot and preserve back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

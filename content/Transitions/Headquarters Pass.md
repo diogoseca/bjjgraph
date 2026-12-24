@@ -27,7 +27,7 @@ description: "The Headquarters Pass goes from Headquarters Position to Side Cont
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Headquarters Pass", "item": "https://bjjgraph.org/Transitions/Headquarters-Pass" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Headquarters Pass goes from Headquarters Position to Side Cont
   "@type": "DefinedTerm",
   "name": "Headquarters Pass",
   "description": "The Headquarters Pass is a half-guard passing sequence in which the top player consolidates crossface and near-leg control from the headquarters platform, clears both legs, and advances to side control while shutting down knee shield and deep half retention.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Open Guard to Double Sleeve Guard takes one cuff and then the othe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard to Double Sleeve Guard", "item": "https://bjjgraph.org/Transitions/Open-Guard-to-Double-Sleeve-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Open Guard to Double Sleeve Guard takes one cuff and then the othe
   "@type": "DefinedTerm",
   "name": "Open Guard to Double Sleeve Guard",
   "description": "Open Guard to Double Sleeve Guard is a gi guard-establishment transition where the bottom player sequentially secures both of the opponent's sleeve cuffs while framing on the hips, converting neutral open guard into a controlling double sleeve attacking platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

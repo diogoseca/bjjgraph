@@ -155,7 +155,7 @@ description: "When turtle defense is failing against a Buggy Choke, Sit to Half 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

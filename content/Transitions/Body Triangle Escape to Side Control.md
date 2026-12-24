@@ -27,7 +27,7 @@ description: "The Body Triangle Escape to Side Control goes after the foot tucke
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Body Triangle Escape to Side Control", "item": "https://bjjgraph.org/Transitions/Body-Triangle-Escape-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Body Triangle Escape to Side Control goes after the foot tucke
   "@type": "DefinedTerm",
   "name": "Body Triangle Escape to Side Control",
   "description": "The Body Triangle Escape to Side Control is a back-defense transition in which the trapped player clears the opponent's figure-four leg lock by attacking the foot tucked behind the knee, then turns into them to recover side control bottom.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

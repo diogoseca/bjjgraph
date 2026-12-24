@@ -137,19 +137,19 @@ description: "Crucifix takes most of your tools before the armbar starts. Grab y
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Crucifix/Defender"
     }
   ]
 }

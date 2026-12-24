@@ -155,7 +155,7 @@ description: "Half Butterfly to Dogfight pairs a deep underhook with your butter
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

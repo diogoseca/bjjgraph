@@ -137,7 +137,7 @@ description: "Defending the Back Take from Armbar, do not turn too far as you sa
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

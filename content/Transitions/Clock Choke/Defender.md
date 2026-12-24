@@ -129,7 +129,7 @@ description: "Defending the Clock Choke in Turtle, tuck your chin and elbows, pu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

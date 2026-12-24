@@ -27,7 +27,7 @@ description: "With the Collar Drag from Worm Guard, the wrapped lapel holds thei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Collar Drag from Worm Guard", "item": "https://bjjgraph.org/Transitions/Collar-Drag-from-Worm-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "With the Collar Drag from Worm Guard, the wrapped lapel holds thei
   "@type": "DefinedTerm",
   "name": "Collar Drag from Worm Guard",
   "description": "The collar drag from worm guard is a gi-specific transition where a deep collar grip pulls a posturing opponent forward and down while the lapel-trapped lead leg blocks their retreat, converting bottom guard into front headlock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

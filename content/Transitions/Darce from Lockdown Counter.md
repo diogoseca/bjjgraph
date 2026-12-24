@@ -27,7 +27,7 @@ description: "The Darce from Lockdown Counter answers the Electric Chair. When t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Darce from Lockdown Counter", "item": "https://bjjgraph.org/Transitions/Darce-from-Lockdown-Counter" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Darce from Lockdown Counter answers the Electric Chair. When t
   "@type": "DefinedTerm",
   "name": "Darce from Lockdown Counter",
   "description": "Darce from Lockdown Counter is a no-gi front-headlock attack where the top player, trapped in the Electric Chair, threads a Darce choke across the bottom player's exposed neck and over-extended underhook, turning a defensive lockdown bind into a head-and-arm strangle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "The Reverse Armbar from Mount starts as a standard armbar. Pin the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Reverse Armbar from Mount", "item": "https://bjjgraph.org/Submissions/Reverse-Armbar-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Reverse Armbar from Mount", "item": "https://bjjgraph.org/Submissions/Armbar/Reverse-Armbar-from-Mount" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Reverse Armbar from Mount starts as a standard armbar. Pin the
   "@type": "DefinedTerm",
   "name": "Reverse Armbar from Mount",
   "description": "The Reverse Armbar from Mount is an elbow lock attacked by rotating 180 degrees to face your opponent's feet, hyperextending their isolated arm in the opposite plane to defeat defenses trained against the conventional mount armbar.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

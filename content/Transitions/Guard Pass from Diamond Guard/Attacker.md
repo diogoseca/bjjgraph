@@ -161,7 +161,7 @@ description: "A Guard Pass from Diamond Guard starts by circling your head free.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

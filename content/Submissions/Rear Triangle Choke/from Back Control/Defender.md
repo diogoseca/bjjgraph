@@ -129,19 +129,19 @@ description: "Defending the Rear Triangle Choke from Back Control is about actin
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Triangle Choke from Back Control",
-      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Back-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Back-Control/Defender"
     }
   ]
 }

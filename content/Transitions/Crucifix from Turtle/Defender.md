@@ -129,7 +129,7 @@ description: "Stopping the Crucifix from Turtle starts with elbows tight to knee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

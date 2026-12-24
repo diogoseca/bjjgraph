@@ -27,8 +27,8 @@ description: "The Kneebar from Guard opens the guard and turns your hips square 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Guard", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Guard", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Kneebar from Guard opens the guard and turns your hips square 
   "@type": "DefinedTerm",
   "name": "Kneebar from Guard",
   "description": "Kneebar from Guard is a bottom-position leg lock where the guard player pivots perpendicular to an isolated leg, traps it with a figure-four, and hyperextends the knee by driving the hips upward while pinning the heel tight to the chest.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

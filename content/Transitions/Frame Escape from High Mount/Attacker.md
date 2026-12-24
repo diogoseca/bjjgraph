@@ -155,7 +155,7 @@ description: "The Frame Escape from High Mount starts with your chin tucked. Wai
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

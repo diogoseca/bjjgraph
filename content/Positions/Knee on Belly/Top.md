@@ -141,13 +141,13 @@ description: "Knee on Belly Top drives the knee into the ribs or solar plexus. G
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Knee on Belly Top",
-      "item": "https://bjjgraph.org/Positions/Knee-on-Belly-Top"
+      "item": "https://bjjgraph.org/Positions/Knee-on-Belly/Top"
     }
   ]
 }

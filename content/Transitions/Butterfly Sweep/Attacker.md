@@ -149,7 +149,7 @@ description: "The Butterfly Sweep is yours from the bottom: sit up, take underho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

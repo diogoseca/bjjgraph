@@ -27,7 +27,7 @@ description: "The Triangle Escape Position is a triangle still in play. The play
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Escape Position", "item": "https://bjjgraph.org/Positions/Triangle-Escape-Position" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Triangle Escape Position is a triangle still in play. The play
   "@type": "DefinedTerm",
   "name": "Triangle Escape Position",
   "description": "Triangle Escape Position is the live triangle exchange where the bottom-role guard player finishes the choke or chains to armbar, omoplata, and back control, while the top-role caught player postures, stacks, and works arm extraction to survive and pass the guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

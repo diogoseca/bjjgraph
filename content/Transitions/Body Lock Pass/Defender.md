@@ -129,7 +129,7 @@ description: "Beat the Body Lock Pass before their hands meet. Wedge a knee shie
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

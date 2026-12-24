@@ -129,7 +129,7 @@ description: "Standing over an open guard, you beat the Foot Grab Sweep by pulli
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

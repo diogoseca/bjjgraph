@@ -137,19 +137,19 @@ description: "Defend against the Electric Chair in BJJ. Recognition cues, escape
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Electric Chair from Electric Chair",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Electric-Chair"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Electric-Chair"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Electric-Chair/Defender"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Electric-Chair/Defender"
     }
   ]
 }

@@ -129,19 +129,19 @@ description: "Caught in the Crotch Ripper from Lockdown, drive your weight forwa
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crotch Ripper from Lockdown",
-      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper-from-Lockdown"
+      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper/from-Lockdown"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper-from-Lockdown/Defender"
+      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper/from-Lockdown/Defender"
     }
   ]
 }

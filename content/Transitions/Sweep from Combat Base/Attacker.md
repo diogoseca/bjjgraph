@@ -155,7 +155,7 @@ description: "A butterfly hook under their posted knee starts the Sweep from Com
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

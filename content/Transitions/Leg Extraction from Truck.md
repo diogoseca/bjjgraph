@@ -27,7 +27,7 @@ description: "Leg Extraction from Truck frees you from their figure four. Protec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction from Truck", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Truck" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Extraction from Truck frees you from their figure four. Protec
   "@type": "DefinedTerm",
   "name": "Leg Extraction from Truck",
   "description": "Leg Extraction from Truck is a defensive escape in which the bottom player frees their trapped leg from the figure-four entanglement using circular ankle, knee, and hip rotation, then immediately turtles up to neutralize the truck's submission threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

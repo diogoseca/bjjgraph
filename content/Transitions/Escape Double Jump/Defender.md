@@ -121,7 +121,7 @@ description: "As the top player, you meet Escape Double Jump while their legs ar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

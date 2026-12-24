@@ -149,7 +149,7 @@ description: "The Underhook Sweep from Half Guard uses an underhook on the side 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

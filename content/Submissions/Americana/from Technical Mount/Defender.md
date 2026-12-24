@@ -129,19 +129,19 @@ description: "Defend against the Americana from Technical Mount in BJJ. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Technical Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Technical-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Technical-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Technical-Mount/Defender"
     }
   ]
 }

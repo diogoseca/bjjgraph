@@ -140,13 +140,13 @@ description: "Shin-to-Shin Guard Bottom puts your shin across theirs on the same
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Shin-to-Shin Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Shin-to-Shin-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Shin-to-Shin-Guard/Bottom"
     }
   ]
 }

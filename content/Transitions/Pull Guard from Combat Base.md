@@ -27,7 +27,7 @@ description: "Pull Guard from Combat Base trades the open exchange for Closed Gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pull Guard from Combat Base", "item": "https://bjjgraph.org/Transitions/Pull-Guard-from-Combat-Base" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Pull Guard from Combat Base trades the open exchange for Closed Gu
   "@type": "DefinedTerm",
   "name": "Pull Guard from Combat Base",
   "description": "Pull Guard from Combat Base is a bottom-player transition where the guard player breaks the kneeling passer's posture and wraps their legs to establish closed guard, converting a contested open-guard exchange into an offensive guard platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Frame from Side Control puts your forearm on their hip and your ot
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame from Side Control", "item": "https://bjjgraph.org/Transitions/Frame-from-Side-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Frame from Side Control puts your forearm on their hip and your ot
   "@type": "DefinedTerm",
   "name": "Frame from Side Control",
   "description": "Frame from Side Control is a defensive micro-transition where the bottom player wedges forearm-bone frames against the opponent's hip and shoulder to halt consolidation, preserve breathing and hip space, and re-open escape pathways back to neutral side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

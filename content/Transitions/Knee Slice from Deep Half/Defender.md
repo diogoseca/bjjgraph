@@ -129,7 +129,7 @@ description: "From Deep Half Guard, meet the knee slice by holding your underhoo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

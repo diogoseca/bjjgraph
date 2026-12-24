@@ -27,7 +27,7 @@ description: "The Boot Scoot Escape from Saddle makes distance. Protect your hee
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Boot Scoot Escape from Saddle", "item": "https://bjjgraph.org/Transitions/Boot-Scoot-Escape-from-Saddle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Boot Scoot Escape from Saddle makes distance. Protect your hee
   "@type": "DefinedTerm",
   "name": "Boot Scoot Escape from Saddle",
   "description": "The Boot Scoot Escape from Saddle is a distance-based leg-lock defense where the trapped player protects the heel, frames the free foot on the opponent's hip, and rhythmically scoots the hips backward to degrade the entanglement and recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

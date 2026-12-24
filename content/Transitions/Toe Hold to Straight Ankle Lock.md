@@ -27,7 +27,7 @@ description: "When their boot defends the rotation, Toe Hold to Straight Ankle L
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toe Hold to Straight Ankle Lock", "item": "https://bjjgraph.org/Transitions/Toe-Hold-to-Straight-Ankle-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "When their boot defends the rotation, Toe Hold to Straight Ankle L
   "@type": "DefinedTerm",
   "name": "Toe Hold to Straight Ankle Lock",
   "description": "The Toe Hold to Straight Ankle Lock is a leg-lock chain attack in which the attacker abandons rotational ankle pressure and re-grips across the Achilles, switching to extension-based compression once the defender's boot defense neutralizes the toe hold.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

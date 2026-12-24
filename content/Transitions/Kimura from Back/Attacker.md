@@ -155,7 +155,7 @@ description: "The Kimura from Back attacks the arm your Rear Triangle already tr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

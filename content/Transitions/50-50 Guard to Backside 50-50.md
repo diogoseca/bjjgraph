@@ -27,7 +27,7 @@ description: "The 50-50 Guard to Backside 50-50 walks your hips behind your part
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "50-50 Guard to Backside 50-50", "item": "https://bjjgraph.org/Transitions/50-50-Guard-to-Backside-50-50" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The 50-50 Guard to Backside 50-50 walks your hips behind your part
   "@type": "DefinedTerm",
   "name": "50-50 Guard to Backside 50-50",
   "description": "The 50-50 Guard to Backside 50-50 transition is a rotational advancement in which the top player walks their hips behind the opponent—pivoting on a locked inside leg—to convert the symmetrical 50-50 entanglement into the dominant, back-facing Backside 50-50.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

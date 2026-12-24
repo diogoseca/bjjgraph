@@ -27,7 +27,7 @@ description: "The Sprawl meets a takedown shot by throwing your hips back and do
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sprawl", "item": "https://bjjgraph.org/Transitions/Sprawl" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Sprawl meets a takedown shot by throwing your hips back and do
   "@type": "DefinedTerm",
   "name": "Sprawl",
   "description": "The Sprawl is a takedown defense where you explosively drive your hips back and down while dropping chest weight onto a shooting opponent's shoulders, stuffing single- and double-leg attacks and transitioning to front headlock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

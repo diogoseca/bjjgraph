@@ -161,7 +161,7 @@ description: "Cross Ashi to 50-50 is made in one smooth move: cup their heel, un
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

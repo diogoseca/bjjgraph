@@ -149,7 +149,7 @@ description: "With Estima Lock to Saddle, you move your grip to control the leg,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

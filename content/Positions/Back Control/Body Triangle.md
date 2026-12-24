@@ -27,8 +27,8 @@ description: "The Body Triangle replaces the back hooks with legs locked in a fi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Body Triangle", "item": "https://bjjgraph.org/Positions/Body-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Body Triangle", "item": "https://bjjgraph.org/Positions/Back-Control/Body-Triangle" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "The Body Triangle replaces the back hooks with legs locked in a fi
   "@type": "DefinedTerm",
   "name": "Body Triangle",
   "description": "The body triangle is a back control variation where the attacker figure-fours their legs around the opponent's torso, replacing standard hooks with a mechanical lock that restricts breathing and resists hip-based escapes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

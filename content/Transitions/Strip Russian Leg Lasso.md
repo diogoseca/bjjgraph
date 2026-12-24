@@ -27,7 +27,7 @@ description: "Strip Russian Leg Lasso breaks their collar and sleeve grips first
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Strip Russian Leg Lasso", "item": "https://bjjgraph.org/Transitions/Strip-Russian-Leg-Lasso" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Strip Russian Leg Lasso breaks their collar and sleeve grips first
   "@type": "DefinedTerm",
   "name": "Strip Russian Leg Lasso",
   "description": "Strip Russian Leg Lasso is a top-player grip-fighting sequence that breaks the collar and sleeve grips, creates slack with hip distance, then rotationally extracts the trapped arm to dismantle the lasso and return to a neutral Open Guard passing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

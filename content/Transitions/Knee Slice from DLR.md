@@ -27,7 +27,7 @@ description: "Against De La Riva Guard, the Knee Slice from DLR first peels the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from DLR", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-DLR" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Against De La Riva Guard, the Knee Slice from DLR first peels the 
   "@type": "DefinedTerm",
   "name": "Knee Slice from DLR",
   "description": "The Knee Slice from DLR is a guard pass where the top player strips the De La Riva hook and ankle grip, then drives a knee diagonally across the bottom player's thigh line behind a crossface to cut into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

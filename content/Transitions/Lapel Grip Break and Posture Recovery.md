@@ -27,7 +27,7 @@ description: "Lapel Grip Break and Posture Recovery gets you out of Ringworm Gua
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Grip Break and Posture Recovery", "item": "https://bjjgraph.org/Transitions/Lapel-Grip-Break-and-Posture-Recovery" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Lapel Grip Break and Posture Recovery gets you out of Ringworm Gua
   "@type": "DefinedTerm",
   "name": "Lapel Grip Break and Posture Recovery",
   "description": "Lapel Grip Break and Posture Recovery is the top player's systematic escape from Ringworm Guard, stripping the threaded lapel with two-on-one grip fighting, securing the tail, and extracting the trapped leg to recover neutral passing posture.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

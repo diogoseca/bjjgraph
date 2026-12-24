@@ -27,7 +27,7 @@ description: "The Toreando Pass from De La Riva strips their ankle grip before t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toreando Pass from De La Riva", "item": "https://bjjgraph.org/Transitions/Toreando-Pass-from-De-La-Riva" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Toreando Pass from De La Riva strips their ankle grip before t
   "@type": "DefinedTerm",
   "name": "Toreando Pass from De La Riva",
   "description": "The Toreando Pass from De La Riva is a mobile, bullfighter-style guard pass that strips the DLR hook and ankle grip, pins both legs, and circles dynamically around them to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

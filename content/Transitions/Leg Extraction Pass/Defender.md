@@ -121,7 +121,7 @@ description: "Stopping the Leg Extraction Pass, you hold the heel and put each c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -121,7 +121,7 @@ description: "Stopping the Lasso Sweep, you keep your free leg back wide and you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

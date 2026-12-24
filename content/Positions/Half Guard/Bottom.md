@@ -141,13 +141,13 @@ description: "Half Guard Bottom keeps one of the opponent's legs and a frame at 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Half Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Half-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Bottom"
     }
   ]
 }

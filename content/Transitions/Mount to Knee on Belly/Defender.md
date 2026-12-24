@@ -123,7 +123,7 @@ description: "Against Mount to Knee on Belly, your moment is their weight shift.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

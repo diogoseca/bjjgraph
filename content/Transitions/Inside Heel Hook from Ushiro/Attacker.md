@@ -149,7 +149,7 @@ description: "The Inside Heel Hook from Ushiro attacks their knee by rotation. H
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

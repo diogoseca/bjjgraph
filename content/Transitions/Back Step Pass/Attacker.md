@@ -155,7 +155,7 @@ description: "In the Back Step Pass, put your weight on the safe leg and step th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

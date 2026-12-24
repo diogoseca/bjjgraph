@@ -155,7 +155,7 @@ description: "The Leg Drag to Crucifix catches their far arm above the elbow as 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "In S Mount the Armbar finds your leg already set over their head. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from S Mount", "item": "https://bjjgraph.org/Submissions/Armbar-from-S-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from S Mount", "item": "https://bjjgraph.org/Submissions/Armbar/from-S-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "In S Mount the Armbar finds your leg already set over their head. 
   "@type": "DefinedTerm",
   "name": "Armbar from S Mount",
   "description": "The Armbar from S Mount is a high-percentage joint lock that hyperextends the opponent's elbow by isolating their near arm between the legs in the perpendicular S Mount and driving the hips upward against the trapped joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

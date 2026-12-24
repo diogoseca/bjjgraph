@@ -27,7 +27,7 @@ description: "Kneebar from Estima Lock starts when they defend the footlock. You
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar from Estima Lock", "item": "https://bjjgraph.org/Transitions/Kneebar-from-Estima-Lock" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Kneebar from Estima Lock starts when they defend the footlock. You
   "@type": "DefinedTerm",
   "name": "Kneebar from Estima Lock",
   "description": "Kneebar from Estima Lock is a leg-lock chain attack that converts a defended inverted footlock into a knee hyperextension by switching the hips from the ankle to across the opponent's knee while maintaining continuous leg isolation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

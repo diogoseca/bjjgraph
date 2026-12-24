@@ -149,7 +149,7 @@ description: "The Guard Pull starts standing with firm grips. Tug their posture 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

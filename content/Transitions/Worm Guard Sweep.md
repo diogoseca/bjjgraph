@@ -27,7 +27,7 @@ description: "The Worm Guard Sweep grips their far collar, angles your hips, pul
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Worm Guard Sweep", "item": "https://bjjgraph.org/Transitions/Worm-Guard-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Worm Guard Sweep grips their far collar, angles your hips, pul
   "@type": "DefinedTerm",
   "name": "Worm Guard Sweep",
   "description": "The Worm Guard Sweep is an advanced gi-only lapel sweep where you wrap the opponent's lapel under their trapped leg and elevate, turning that rigid lapel-leg connection into an irresistible off-balancing force that topples them into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "In S Mount, the Americana starts by sliding your near hand under t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from S Mount", "item": "https://bjjgraph.org/Submissions/Americana-from-S-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from S Mount", "item": "https://bjjgraph.org/Submissions/Americana/from-S-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "In S Mount, the Americana starts by sliding your near hand under t
   "@type": "DefinedTerm",
   "name": "Americana from S Mount",
   "description": "The Americana from S Mount is a figure-four shoulder lock that uses the perpendicular S Mount angle to pin the opponent's bent near arm and paint the wrist toward the mat, torquing the shoulder joint until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

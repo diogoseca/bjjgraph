@@ -140,13 +140,13 @@ description: "Dominate with mounted crucifix top position in BJJ. Complete guide
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mounted Crucifix Top",
-      "item": "https://bjjgraph.org/Positions/Mounted-Crucifix-Top"
+      "item": "https://bjjgraph.org/Positions/Mount/Mounted-Crucifix/Top"
     }
   ]
 }

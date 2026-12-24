@@ -27,7 +27,7 @@ description: "Leg Knot weaves both players' legs together so neither clearly lea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Knot", "item": "https://bjjgraph.org/Positions/Leg-Knot" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Knot weaves both players' legs together so neither clearly lea
   "@type": "DefinedTerm",
   "name": "Leg Knot",
   "description": "Leg Knot is a transitional leg entanglement in which both grapplers' legs are interwoven so neither holds clear dominance, producing simultaneous heel hook, kneebar, and reversal threats for both players.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "Stop the Pressure Pass before their chest weight settles. Frame on
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

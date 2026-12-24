@@ -149,19 +149,19 @@ description: "A Kimura from Guard locks a figure four on one arm from the bottom
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Guard/Attacker"
     }
   ]
 }

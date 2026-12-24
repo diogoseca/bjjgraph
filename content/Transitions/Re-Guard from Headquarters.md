@@ -27,7 +27,7 @@ description: "Re-Guard from Headquarters uses the moment before their control se
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Re-Guard from Headquarters", "item": "https://bjjgraph.org/Transitions/Re-Guard-from-Headquarters" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Re-Guard from Headquarters uses the moment before their control se
   "@type": "DefinedTerm",
   "name": "Re-Guard from Headquarters",
   "description": "Re-Guard from Headquarters is a bottom-player guard recovery that uses frames, hip escapes, and sequential leg reinsertion to rebuild open guard during the brief window before the passer consolidates the Headquarters control position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -140,13 +140,13 @@ description: "Guillotine Control Bottom holds the neck from the guard. Lift with
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Guillotine-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Guillotine-Control/Bottom"
     }
   ]
 }

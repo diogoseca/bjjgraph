@@ -27,7 +27,7 @@ description: "The Matrix Back Take threads your arm and leg between their elbow 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Matrix Back Take", "item": "https://bjjgraph.org/Transitions/Matrix-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Matrix Back Take threads your arm and leg between their elbow 
   "@type": "DefinedTerm",
   "name": "Matrix Back Take",
   "description": "The Matrix Back Take is an advanced no-gi turtle attack where the attacker threads an arm and leg through the opponent's elbow-knee gap and slides the hips underneath to surface on the far side with back-control hooks already set.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "Stopping the Sweep from Leg Hook, keep your weight centered and hi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

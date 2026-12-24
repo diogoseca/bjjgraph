@@ -27,7 +27,7 @@ description: "The Reversal from Body Lock breaks their hands apart first. Drop y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reversal from Body Lock", "item": "https://bjjgraph.org/Transitions/Reversal-from-Body-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Reversal from Body Lock breaks their hands apart first. Drop y
   "@type": "DefinedTerm",
   "name": "Reversal from Body Lock",
   "description": "The Reversal from Body Lock is a defensive standing transition where the bottom player breaks the opponent's locked grip, rotates their hips, and inserts a knee to recover half guard, escaping an otherwise dominant clinch control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

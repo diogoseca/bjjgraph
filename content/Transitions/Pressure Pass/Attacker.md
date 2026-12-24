@@ -155,7 +155,7 @@ description: "The Pressure Pass starts upright in Combat Base. Push their knees 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

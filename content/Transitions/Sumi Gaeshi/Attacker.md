@@ -150,7 +150,7 @@ description: "For Sumi Gaeshi, put your lifting foot on their hip or thigh, not 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

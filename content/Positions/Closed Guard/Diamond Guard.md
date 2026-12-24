@@ -27,8 +27,8 @@ description: "Diamond Guard is a closed guard that joins an overhook on one arm 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Diamond Guard", "item": "https://bjjgraph.org/Positions/Diamond-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Diamond Guard", "item": "https://bjjgraph.org/Positions/Closed-Guard/Diamond-Guard" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Diamond Guard is a closed guard that joins an overhook on one arm 
   "@type": "DefinedTerm",
   "name": "Diamond Guard",
   "description": "Diamond Guard is a closed guard variation that pairs an overhook on one arm with head control to build a diamond-shaped frame, amplifying posture breaks and chaining triangle, omoplata, and kimura attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

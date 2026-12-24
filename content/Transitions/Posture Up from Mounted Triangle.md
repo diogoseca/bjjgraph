@@ -27,7 +27,7 @@ description: "Posture Up from Mounted Triangle frames on their hips before lifti
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Up from Mounted Triangle", "item": "https://bjjgraph.org/Transitions/Posture-Up-from-Mounted-Triangle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Posture Up from Mounted Triangle frames on their hips before lifti
   "@type": "DefinedTerm",
   "name": "Posture Up from Mounted Triangle",
   "description": "Posture Up from Mounted Triangle is a defensive escape where the bottom player establishes hip frames and creates structural posture to disrupt the triangle lock, extract the trapped arm, and recover to half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

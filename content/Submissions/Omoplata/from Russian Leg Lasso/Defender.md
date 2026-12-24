@@ -129,19 +129,19 @@ description: "Defend against the omoplata from Russian Leg Lasso. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Russian Leg Lasso",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Russian-Leg-Lasso"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Russian-Leg-Lasso"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Russian-Leg-Lasso/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Russian-Leg-Lasso/Defender"
     }
   ]
 }

@@ -27,8 +27,8 @@ description: "Electric Chair is a lockdown attack from half guard that threatens
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Electric Chair", "item": "https://bjjgraph.org/Positions/Electric-Chair" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Electric Chair", "item": "https://bjjgraph.org/Positions/Half-Guard/Electric-Chair" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Electric Chair is a lockdown attack from half guard that threatens
   "@type": "DefinedTerm",
   "name": "Electric Chair",
   "description": "Electric Chair is a lockdown half-guard attack from 10th Planet Jiu-Jitsu that simultaneously threatens a crotch-splitting submission and a high-percentage sweep, forcing the top player into a no-win dilemma between defending the finish and conceding position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

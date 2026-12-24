@@ -27,7 +27,7 @@ description: "Instead of shrimping away, Turn In from Ushiro Kesa Gatame bridges
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn In from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Turn-In-from-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Instead of shrimping away, Turn In from Ushiro Kesa Gatame bridges
   "@type": "DefinedTerm",
   "name": "Turn In from Ushiro Kesa Gatame",
   "description": "Turn In from Ushiro Kesa Gatame-Gatame is a bottom escape that bridges to unweight the pin, then rotates the hips toward the top player to thread a knee inside and recover half guard instead of shrimping away.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

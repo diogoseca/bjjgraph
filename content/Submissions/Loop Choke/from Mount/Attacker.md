@@ -149,19 +149,19 @@ description: "The Loop Choke from Mount sets one hand deep in the collar and the
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Mount",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Mount/Attacker"
     }
   ]
 }

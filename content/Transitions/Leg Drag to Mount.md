@@ -27,7 +27,7 @@ description: "Leg Drag to Mount is for when they stay flat. You secure the upper
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to Mount", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Leg Drag to Mount is for when they stay flat. You secure the upper
   "@type": "DefinedTerm",
   "name": "Leg Drag to Mount",
   "description": "Leg Drag to Mount is a guard-passing transition where the top player, having established leg drag control, releases the trapped leg and steps over a flattened opponent to secure the dominant mount position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -155,19 +155,19 @@ description: "The Bicep Slicer from Crucifix crushes the biceps against the bone
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bicep Slicer from Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer-from-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer/from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer-from-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer/from-Crucifix/Attacker"
     }
   ]
 }

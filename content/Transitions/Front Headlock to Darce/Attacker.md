@@ -155,7 +155,7 @@ description: "Front Headlock to Darce digs an underhook below their near arm and
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

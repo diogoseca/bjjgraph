@@ -27,7 +27,7 @@ description: "Squid to Ringworm Guard reroutes the gi lapel from one wrap into t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Squid to Ringworm Guard", "item": "https://bjjgraph.org/Transitions/Squid-to-Ringworm-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Squid to Ringworm Guard reroutes the gi lapel from one wrap into t
   "@type": "DefinedTerm",
   "name": "Squid to Ringworm Guard",
   "description": "Squid to Ringworm Guard is a bottom-player lapel reconfiguration that reroutes the gi lapel from the Squid wrap into the Ringworm wrap around the opponent's leg, opening new sweep and back-take angles while the opponent re-adapts.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

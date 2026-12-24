@@ -27,7 +27,7 @@ description: "Lockdown Break from Z-Lock starts with a crossface and heavy hips.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown Break from Z-Lock", "item": "https://bjjgraph.org/Transitions/Lockdown-Break-from-Z-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lockdown Break from Z-Lock starts with a crossface and heavy hips.
   "@type": "DefinedTerm",
   "name": "Lockdown Break from Z-Lock",
   "description": "The Lockdown Break from Z-Lock is a top-player half guard transition that neutralizes the butterfly hook, strips the lockdown ankle hook, and extracts the trapped leg to restore standard Half Guard top passing control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

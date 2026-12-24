@@ -149,19 +149,19 @@ description: "Your triangle guides the arm while you turn prone in the Belly Dow
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Mounted Triangle",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Triangle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Triangle/Attacker"
     }
   ]
 }

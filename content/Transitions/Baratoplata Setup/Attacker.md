@@ -149,7 +149,7 @@ description: "From the Meathook, the Baratoplata Setup builds a figure four arou
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

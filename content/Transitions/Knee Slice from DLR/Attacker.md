@@ -161,7 +161,7 @@ description: "The Knee Slice from DLR starts with a collar or lapel grip. Free y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

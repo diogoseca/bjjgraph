@@ -161,7 +161,7 @@ description: "Stack from Inverted Lasso starts as their shoulders touch the mat.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

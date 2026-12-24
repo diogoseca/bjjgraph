@@ -129,7 +129,7 @@ description: "Stopping Leg Recovery to De La Riva as the top player: drive your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Triangle to Back begins as they turn out of your choke. Angle off,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle to Back", "item": "https://bjjgraph.org/Transitions/Triangle-to-Back" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Triangle to Back begins as they turn out of your choke. Angle off,
   "@type": "DefinedTerm",
   "name": "Triangle to Back",
   "description": "Triangle to Back is a guard-based transition that converts a defended triangle choke into dominant back control by following the opponent's defensive rotation, releasing the triangle lock, and inserting hooks behind a seat belt grip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

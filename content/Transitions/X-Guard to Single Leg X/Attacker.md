@@ -155,7 +155,7 @@ description: "For X-Guard to Single Leg X, anchor the ankle and wrap it with you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

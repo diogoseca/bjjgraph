@@ -149,7 +149,7 @@ description: "Sprawl and Disengage starts when you spot their legs threading fro
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

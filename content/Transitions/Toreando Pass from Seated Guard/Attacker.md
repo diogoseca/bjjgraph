@@ -155,7 +155,7 @@ description: "Beating Seated Guard with a Toreando relies on footwork more than 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,19 +149,19 @@ description: "The Spine Lock from Truck squeezes the lower back with your hips s
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Spine Lock from Truck",
-      "item": "https://bjjgraph.org/Submissions/Spine-Lock-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Spine-Lock/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Spine-Lock-from-Truck/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Spine-Lock/from-Truck/Attacker"
     }
   ]
 }

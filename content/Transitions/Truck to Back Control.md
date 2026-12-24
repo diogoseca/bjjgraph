@@ -27,7 +27,7 @@ description: "Truck to Back Control slides you from across their body to behind 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Truck to Back Control", "item": "https://bjjgraph.org/Transitions/Truck-to-Back-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Truck to Back Control slides you from across their body to behind 
   "@type": "DefinedTerm",
   "name": "Truck to Back Control",
   "description": "Truck to Back Control is a 10th Planet transition where the top player trades the truck's figure-four leg entanglement and boot pressure for standard back control, threading both hooks behind the opponent to reach the sport's highest-scoring position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

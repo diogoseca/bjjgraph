@@ -28,7 +28,7 @@ description: "Ippon Seoi Nage is a judo shoulder throw on one arm. Break their b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ippon Seoi Nage", "item": "https://bjjgraph.org/Transitions/Ippon-Seoi-Nage" }
   ]
 }
@@ -78,7 +78,7 @@ description: "Ippon Seoi Nage is a judo shoulder throw on one arm. Break their b
   "@type": "DefinedTerm",
   "name": "Ippon Seoi Nage",
   "description": "Ippon Seoi Nage is a classical judo one-arm shoulder throw adapted for BJJ, where you load a grip-controlled opponent across your back and rotate them forward to the mat, landing directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Posture from Williams Guard protects your shoulder first. Base on 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture from Williams Guard", "item": "https://bjjgraph.org/Transitions/Posture-from-Williams-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Posture from Williams Guard protects your shoulder first. Base on 
   "@type": "DefinedTerm",
   "name": "Posture from Williams Guard",
   "description": "Posture from Williams Guard is a defensive transition where the trapped top player extracts their controlled arm through circular elbow movement and redistributes weight to degrade the shoulder-lock grip, recovering upright posture into closed guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

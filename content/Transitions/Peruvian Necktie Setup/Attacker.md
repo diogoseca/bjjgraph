@@ -155,7 +155,7 @@ description: "The Peruvian Necktie Setup puts you beneath a turtled opponent. Af
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

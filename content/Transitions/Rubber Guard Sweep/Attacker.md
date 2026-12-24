@@ -155,7 +155,7 @@ description: "The Rubber Guard Sweep goes from Mission Control as they posture. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Rolling Back Take from Half Butterfly skips the sweep. Take a 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling Back Take from Half Butterfly", "item": "https://bjjgraph.org/Transitions/Rolling-Back-Take-from-Half-Butterfly" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Rolling Back Take from Half Butterfly skips the sweep. Take a 
   "@type": "DefinedTerm",
   "name": "Rolling Back Take from Half Butterfly",
   "description": "The Rolling Back Take from Half Butterfly is a bottom-guard attack where the player uses a deep underhook and butterfly-hook elevation to duck beneath the opponent's arm and roll directly into back control, bypassing the sweep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

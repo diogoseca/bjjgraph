@@ -149,7 +149,7 @@ description: "To Extract leg and establish Single Leg X, angle your hips, let th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

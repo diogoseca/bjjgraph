@@ -129,7 +129,7 @@ description: "Defending the Anaconda to Side Control, post your far hand, sprawl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

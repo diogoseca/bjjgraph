@@ -27,7 +27,7 @@ description: "Float Passing keeps you light on your feet, circling and steering 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Float Passing", "item": "https://bjjgraph.org/Transitions/Float-Passing" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Float Passing keeps you light on your feet, circling and steering 
   "@type": "DefinedTerm",
   "name": "Float Passing",
   "description": "Float Passing is a movement-based guard pass where the top player stays light on their feet and circles with leg-control grips, breaking down the opponent's guard structure through constant angle changes before explosively committing to side control or knee-on-belly.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

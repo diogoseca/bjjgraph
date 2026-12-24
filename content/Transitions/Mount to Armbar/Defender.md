@@ -129,7 +129,7 @@ description: "Defending Mount to Armbar means keeping your elbows tight under th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

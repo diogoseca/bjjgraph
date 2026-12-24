@@ -27,7 +27,7 @@ description: "From Gift Wrap, the Bow and Arrow Choke Setup trades the trapped a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke Setup", "item": "https://bjjgraph.org/Transitions/Bow-and-Arrow-Choke-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "From Gift Wrap, the Bow and Arrow Choke Setup trades the trapped a
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke Setup",
   "description": "The Bow and Arrow Choke Setup is a gi-based back attack entry from Gift Wrap where the attacker trades trapped-arm control for a deep collar grip and a perpendicular hip angle, building the bow-and-arrow finishing frame.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

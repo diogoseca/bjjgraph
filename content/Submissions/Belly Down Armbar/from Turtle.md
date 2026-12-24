@@ -27,8 +27,8 @@ description: "From Turtle top, the Belly Down Armbar catches a posted or reachin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Turtle", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Turtle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Turtle", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Turtle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "From Turtle top, the Belly Down Armbar catches a posted or reachin
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Turtle",
   "description": "The belly down armbar from turtle is a prone elbow lock where the top player isolates a turtled opponent's exposed arm, steps over their back, and settles belly-down to hyperextend the trapped elbow under body weight.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

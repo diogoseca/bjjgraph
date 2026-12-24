@@ -155,7 +155,7 @@ description: "In Bridge and Turn to Turtle, you set your feet flat, bridge towar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

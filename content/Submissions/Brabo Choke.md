@@ -27,7 +27,7 @@ description: "The Brabo Choke is an arm-in blood choke, close to the Darce and t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Brabo Choke", "item": "https://bjjgraph.org/Submissions/Brabo-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Brabo Choke is an arm-in blood choke, close to the Darce and t
   "@type": "DefinedTerm",
   "name": "Brabo Choke",
   "description": "The Brabo Choke is an arm-in blood choke from the front headlock and top pins where you thread an arm across the opponent's neck and trap their own near-side shoulder against it, compressing the carotid arteries until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

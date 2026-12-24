@@ -27,8 +27,8 @@ description: "The Darce Choke from Twister Side Control threads an arm through t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Twister Side Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Twister-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Twister Side Control", "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Twister-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Darce Choke from Twister Side Control threads an arm through t
   "@type": "DefinedTerm",
   "name": "Darce Choke from Twister Side Control",
   "description": "The Darce Choke from Twister Side Control is a no-gi blood choke where the top player threads an arm under the chin and through the far armpit, using the position's leg entanglement and shoulder pressure to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

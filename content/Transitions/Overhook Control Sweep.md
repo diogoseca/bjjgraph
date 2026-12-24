@@ -27,7 +27,7 @@ description: "The Overhook Control Sweep starts with their arm clamped under you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Control Sweep", "item": "https://bjjgraph.org/Transitions/Overhook-Control-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Overhook Control Sweep starts with their arm clamped under you
   "@type": "DefinedTerm",
   "name": "Overhook Control Sweep",
   "description": "The Overhook Control Sweep is a bottom guard sweep that traps the top player's arm with a tight overhook (whizzer) grip and uses coordinated hip and leg drive to topple them over the controlled side directly into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

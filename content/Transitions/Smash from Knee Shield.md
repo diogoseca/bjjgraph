@@ -27,7 +27,7 @@ description: "A Smash from Knee Shield grips their shield ankle, angles your bod
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash from Knee Shield", "item": "https://bjjgraph.org/Transitions/Smash-from-Knee-Shield" }
   ]
 }
@@ -66,7 +66,7 @@ description: "A Smash from Knee Shield grips their shield ankle, angles your bod
   "@type": "DefinedTerm",
   "name": "Smash from Knee Shield",
   "description": "The Smash from Knee Shield is a pressure-based half guard pass where the top player uses a 45-degree angle, crossface, and ankle control to collapse the bottom player's shin frame and advance to standard half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

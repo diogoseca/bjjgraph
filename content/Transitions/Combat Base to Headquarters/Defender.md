@@ -129,7 +129,7 @@ description: "As Combat Base to Headquarters starts on your legs, keep them movi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

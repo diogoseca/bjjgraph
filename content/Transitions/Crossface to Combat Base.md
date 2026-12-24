@@ -27,7 +27,7 @@ description: "Crossface to Combat Base flattens them in Half Guard, draws your l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crossface to Combat Base", "item": "https://bjjgraph.org/Transitions/Crossface-to-Combat-Base" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Crossface to Combat Base flattens them in Half Guard, draws your l
   "@type": "DefinedTerm",
   "name": "Crossface to Combat Base",
   "description": "Crossface to Combat Base is a half guard top transition where the passer uses heavy crossface pressure to flatten the bottom player, extract the trapped leg, and establish combat base as a stable, multi-option platform for systematic guard passing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -79,7 +79,7 @@ description: "Coordinate grips, hooks, and timing to move the opponent off balan
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Kuzushi", "item": "https://bjjgraph.org/Principles/Kuzushi"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Coordinate grips, hooks, and timing to move the opponent off balan
   "@type": "DefinedTerm",
   "name": "Kuzushi",
   "description": "Kuzushi is off-balancing an opponent by shifting their weight toward a direction where their existing base or available posts cannot support them.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

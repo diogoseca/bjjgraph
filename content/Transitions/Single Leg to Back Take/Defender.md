@@ -129,7 +129,7 @@ description: "Turning away is what feeds the Single Leg to Back Take. Square you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Single Leg Entry drops your level from standing, steps deep, w
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg Entry", "item": "https://bjjgraph.org/Transitions/Single-Leg-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Single Leg Entry drops your level from standing, steps deep, w
   "@type": "DefinedTerm",
   "name": "Single Leg Entry",
   "description": "The Single Leg Entry is a wrestling-based takedown from standing where you change levels, step deep into your opponent's base, and capture one leg against your chest to break their balance and establish top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

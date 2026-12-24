@@ -129,7 +129,7 @@ description: "Facing the Butterfly Hook Sweep from on top, you can post a hand w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

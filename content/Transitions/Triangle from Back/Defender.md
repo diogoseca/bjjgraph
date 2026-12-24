@@ -129,7 +129,7 @@ description: "Defending the Triangle from Back, raise your shoulder and tuck you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

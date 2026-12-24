@@ -142,13 +142,13 @@ description: "Under Mount, guard your neck first, then link elbows to knees as f
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mount Bottom",
-      "item": "https://bjjgraph.org/Positions/Mount-Bottom"
+      "item": "https://bjjgraph.org/Positions/Mount/Bottom"
     }
   ]
 }

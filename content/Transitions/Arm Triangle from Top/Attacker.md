@@ -155,7 +155,7 @@ description: "The Arm Triangle from Top is a blood choke using their own arm. Lo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

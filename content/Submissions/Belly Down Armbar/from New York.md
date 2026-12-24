@@ -27,8 +27,8 @@ description: "From New York, the Belly Down Armbar turns your deep overhook into
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from New York", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-New-York" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from New York", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-New-York" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "From New York, the Belly Down Armbar turns your deep overhook into
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from New York",
   "description": "The Belly Down Armbar from New York is a 10th Planet Rubber Guard finish where the bottom player converts a deep overhook into arm isolation, rotates belly-down, and hyperextends the trapped elbow between their thighs for a high-leverage tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

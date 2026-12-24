@@ -27,7 +27,7 @@ description: "The Russian Tie to Back Take controls one of their arms with both 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Russian Tie to Back Take", "item": "https://bjjgraph.org/Transitions/Russian-Tie-to-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Russian Tie to Back Take controls one of their arms with both 
   "@type": "DefinedTerm",
   "name": "Russian Tie to Back Take",
   "description": "The Russian Tie to Back Take is a wrestling-based standing technique where you control one of the opponent's arms with a 2-on-1 grip and forehead pressure, then circle laterally past their hip to take their back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "The Far Side Armbar from Side Control takes the arm furthest from 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Far Side Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Far Side Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Far Side Armbar from Side Control takes the arm furthest from 
   "@type": "DefinedTerm",
   "name": "Far Side Armbar from Side Control",
   "description": "The Far Side Armbar is a top-position elbow lock that isolates and hyperextends the opponent's far arm (the one furthest from you) from side control, mount, or north-south, punishing the very arm they use to frame and create distance.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

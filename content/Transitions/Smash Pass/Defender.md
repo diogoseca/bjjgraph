@@ -129,7 +129,7 @@ description: "Smash Pass defense from the bottom means staying off your back. Ke
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

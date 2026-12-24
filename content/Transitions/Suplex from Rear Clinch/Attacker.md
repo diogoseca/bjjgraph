@@ -155,7 +155,7 @@ description: "A Suplex from Rear Clinch lifts with your legs and hips, not your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

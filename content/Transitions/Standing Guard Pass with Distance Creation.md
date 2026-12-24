@@ -27,7 +27,7 @@ description: "The Standing Guard Pass with Distance Creation beats Ringworm Guar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Guard Pass with Distance Creation", "item": "https://bjjgraph.org/Transitions/Standing-Guard-Pass-with-Distance-Creation" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Standing Guard Pass with Distance Creation beats Ringworm Guar
   "@type": "DefinedTerm",
   "name": "Standing Guard Pass with Distance Creation",
   "description": "The Standing Guard Pass with Distance Creation is a top guard pass against Ringworm Guard where you stand fully upright to nullify the lapel wrap's leverage, strip it with both hands while circling away, then pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Timing drives the Sweep from New York: hold the overhook and shin 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from New York", "item": "https://bjjgraph.org/Transitions/Sweep-from-New-York" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Timing drives the Sweep from New York: hold the overhook and shin 
   "@type": "DefinedTerm",
   "name": "Sweep from New York",
   "description": "The Sweep from New York is a 10th Planet Rubber Guard reversal where the bottom player times an angled hip bump against the overhook-and-shin control to roll a posturing opponent over and claim mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

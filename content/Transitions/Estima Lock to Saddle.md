@@ -27,7 +27,7 @@ description: "Estima Lock to Saddle backsteps around their trapped leg. Your ins
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Estima Lock to Saddle", "item": "https://bjjgraph.org/Transitions/Estima-Lock-to-Saddle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Estima Lock to Saddle backsteps around their trapped leg. Your ins
   "@type": "DefinedTerm",
   "name": "Estima Lock to Saddle",
   "description": "Estima Lock to Saddle is a leg-lock transition where the top attacker backsteps from an inverted footlock into the Saddle (Inside Sankaku), trading a single ankle attack for a multi-submission entanglement threatening heel hooks, kneebars, and calf slicers.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

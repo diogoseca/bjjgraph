@@ -27,7 +27,7 @@ description: "Japanese Necktie Setup threads an arm deep under the neck from Fro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Japanese Necktie Setup", "item": "https://bjjgraph.org/Transitions/Japanese-Necktie-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Japanese Necktie Setup threads an arm deep under the neck from Fro
   "@type": "DefinedTerm",
   "name": "Japanese Necktie Setup",
   "description": "The Japanese Necktie Setup is a front-headlock attack where the attacker threads an arm deep under a turtled opponent's neck, locks a figure-four grip, and rolls to one side to establish a rolling blood choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

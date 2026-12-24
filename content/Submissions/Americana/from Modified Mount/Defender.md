@@ -115,19 +115,19 @@ description: "Against the Americana from Modified Mount, work on the grip and yo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Modified Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Modified-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Modified-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Modified-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Modified-Mount/Defender"
     }
   ]
 }

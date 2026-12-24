@@ -28,7 +28,7 @@ description: "The Harness, or seat belt, puts one arm over the shoulder and one 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Harness", "item": "https://bjjgraph.org/Positions/Harness" }
   ]
 }
@@ -67,7 +67,7 @@ description: "The Harness, or seat belt, puts one arm over the shoulder and one 
   "@type": "DefinedTerm",
   "name": "Harness",
   "description": "The Harness, or seat belt, is a back-control grip where the attacker wraps one arm over the opponent's shoulder and the other under the far armpit and clasps the hands at the chest, anchoring the rear-mount attacking system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

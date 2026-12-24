@@ -129,19 +129,19 @@ description: "Defend the arm triangle from high mount. Recognize the setup, prev
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-High-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-High-Mount/Defender"
     }
   ]
 }

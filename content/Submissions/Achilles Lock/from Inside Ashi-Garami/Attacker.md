@@ -133,7 +133,7 @@ description: "Capturing the foot, placing the blade on the tendon, and extending
   "mainEntityOfPage": {
     "@type": "CollectionPage",
     "name": "Achilles Lock",
-    "url": "https://bjjgraph.org/Families/achilles-lock"
+    "url": "https://bjjgraph.org/Submissions/Achilles-Lock"
   }
 }
 </script>
@@ -154,19 +154,19 @@ description: "Capturing the foot, placing the blade on the tendon, and extending
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Achilles Lock from Inside Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Achilles-Lock-from-Inside-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Achilles-Lock/from-Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Achilles-Lock-from-Inside-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Achilles-Lock/from-Inside-Ashi-Garami/Attacker"
     }
   ]
 }

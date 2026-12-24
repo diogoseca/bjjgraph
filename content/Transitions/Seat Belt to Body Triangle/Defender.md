@@ -129,7 +129,7 @@ description: "When they switch from Seat Belt to Body Triangle, move your hips w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

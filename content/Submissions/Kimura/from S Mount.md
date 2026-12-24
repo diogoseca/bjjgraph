@@ -27,8 +27,8 @@ description: "The Kimura from S Mount catches the near arm when they bend it aga
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from S Mount", "item": "https://bjjgraph.org/Submissions/Kimura-from-S-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from S Mount", "item": "https://bjjgraph.org/Submissions/Kimura/from-S-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kimura from S Mount catches the near arm when they bend it aga
   "@type": "DefinedTerm",
   "name": "Kimura from S Mount",
   "description": "The Kimura from S Mount is a figure-four shoulder lock that isolates the opponent's near arm when they bend it to defend the armbar, rotating the wrist toward their lower back to crank the shoulder past its safe range.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

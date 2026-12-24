@@ -140,13 +140,13 @@ description: "Seated Guard Top has you facing an opponent who sits upright. Cont
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Seated Guard Top",
-      "item": "https://bjjgraph.org/Positions/Seated-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Seated-Guard/Top"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The Escape Seat Belt Control grips the arm over your shoulder with
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Seat Belt Control", "item": "https://bjjgraph.org/Transitions/Escape-Seat-Belt-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Escape Seat Belt Control grips the arm over your shoulder with
   "@type": "DefinedTerm",
   "name": "Escape Seat Belt Control",
   "description": "The Escape from Seat Belt Control is a back-defense sequence that breaks the over-under harness by isolating the choking arm in a two-on-one grip, creating hip angle, and turning face-down to recover turtle or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Leg Drag Pass to Side Control locks in the pass. Get your crossfac
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag Pass to Side Control", "item": "https://bjjgraph.org/Transitions/Leg-Drag-Pass-to-Side-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Leg Drag Pass to Side Control locks in the pass. Get your crossfac
   "@type": "DefinedTerm",
   "name": "Leg Drag Pass to Side Control",
   "description": "Leg Drag Pass to Side Control is the consolidation transition in which a passer converts temporary leg-drag control into stable, scoring side control by establishing crossface and hip pressure before releasing the trapped leg.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

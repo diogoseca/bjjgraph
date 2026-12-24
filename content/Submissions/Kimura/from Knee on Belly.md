@@ -27,8 +27,8 @@ description: "The Kimura from Knee on Belly waits for the bottom player to push 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Kimura-from-Knee-on-Belly" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Kimura/from-Knee-on-Belly" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Kimura from Knee on Belly waits for the bottom player to push 
   "@type": "DefinedTerm",
   "name": "Kimura from Knee on Belly",
   "description": "The Kimura from Knee on Belly is a figure-four shoulder lock applied from top, where crushing knee pressure forces the bottom player to expose an arm that is then trapped and rotated against the shoulder joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

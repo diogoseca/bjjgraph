@@ -129,7 +129,7 @@ description: "As they rise for the Standing Guard Pass with Distance Creation, s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Half Guard to Triangle Escape Position is for a top player caught 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Triangle Escape Position", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Triangle-Escape-Position" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Half Guard to Triangle Escape Position is for a top player caught 
   "@type": "DefinedTerm",
   "name": "Half Guard to Triangle Escape Position",
   "description": "Half Guard to Triangle Escape Position is the defensive transition where a half guard top player caught in a developing triangle establishes posture, base, and arm protection to convert the submission threat into a structured, escapable position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Vaporizer adds an underhook and a whipping hip motion to the l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Vaporizer", "item": "https://bjjgraph.org/Positions/Vaporizer" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Vaporizer adds an underhook and a whipping hip motion to the l
   "@type": "DefinedTerm",
   "name": "Vaporizer",
   "description": "The Vaporizer is a 10th Planet half-guard control where the bottom player combines a deep lockdown with a hip-driven whip-up motion and an upper-body underhook to off-balance the top player, opening sweeps, the Electric Chair, and Truck entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

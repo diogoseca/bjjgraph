@@ -27,7 +27,7 @@ description: "Roll to Guard from Truck leaves before the attack is set. Push the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll to Guard from Truck", "item": "https://bjjgraph.org/Transitions/Roll-to-Guard-from-Truck" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Roll to Guard from Truck leaves before the attack is set. Push the
   "@type": "DefinedTerm",
   "name": "Roll to Guard from Truck",
   "description": "Roll to Guard from Truck is a forward rolling escape from truck bottom that converts the opponent's forward attacking pressure into rotational momentum to free the trapped leg and recover half guard or open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

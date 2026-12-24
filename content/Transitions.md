@@ -10,7 +10,7 @@ description: "BJJ transitions are the moves between positions: sweeps, guard pas
   "@type": "WebPage",
   "name": "Transitions | BJJ Technique Guide",
   "description": "BJJ transitions are the moves between positions: sweeps, guard passes, takedowns, escapes and back takes. Each page shows where a move starts and can end.",
-  "url": "https://bjjgraph.org/transitions",
+  "url": "https://bjjgraph.org/Transitions",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -30,6067 +30,6067 @@ description: "BJJ transitions are the moves between positions: sweeps, guard pas
       "@type": "ListItem",
       "position": 1,
       "name": "100% Sweep",
-      "url": "https://bjjgraph.org/Transitions/100%-sweep"
+      "url": "https://bjjgraph.org/Transitions/100-percent-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "3-4 Mount to S Mount",
-      "url": "https://bjjgraph.org/Transitions/3-4-mount-to-s-mount"
+      "url": "https://bjjgraph.org/Transitions/3-4-Mount-to-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "3-4 Mount to Technical Mount",
-      "url": "https://bjjgraph.org/Transitions/3-4-mount-to-technical-mount"
+      "url": "https://bjjgraph.org/Transitions/3-4-Mount-to-Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "50-50 Entry",
-      "url": "https://bjjgraph.org/Transitions/50-50-entry"
+      "url": "https://bjjgraph.org/Transitions/50-50-Entry"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "50-50 Entry from Standing",
-      "url": "https://bjjgraph.org/Transitions/50-50-entry-from-standing"
+      "url": "https://bjjgraph.org/Transitions/50-50-Entry-from-Standing"
     },
     {
       "@type": "ListItem",
       "position": 6,
       "name": "50-50 Guard to Backside 50-50",
-      "url": "https://bjjgraph.org/Transitions/50-50-guard-to-backside-50-50"
+      "url": "https://bjjgraph.org/Transitions/50-50-Guard-to-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 7,
       "name": "50-50 Guard to Inside Ashi",
-      "url": "https://bjjgraph.org/Transitions/50-50-guard-to-inside-ashi"
+      "url": "https://bjjgraph.org/Transitions/50-50-Guard-to-Inside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 8,
       "name": "50-50 Guard to Outside Ashi",
-      "url": "https://bjjgraph.org/Transitions/50-50-guard-to-outside-ashi"
+      "url": "https://bjjgraph.org/Transitions/50-50-Guard-to-Outside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 9,
       "name": "50-50 Guard to Single Leg X-Guard",
-      "url": "https://bjjgraph.org/Transitions/50-50-guard-to-single-leg-x-guard"
+      "url": "https://bjjgraph.org/Transitions/50-50-Guard-to-Single-Leg-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 10,
       "name": "50-50 Pass",
-      "url": "https://bjjgraph.org/Transitions/50-50-pass"
+      "url": "https://bjjgraph.org/Transitions/50-50-Pass"
     },
     {
       "@type": "ListItem",
       "position": 11,
       "name": "Advance to Chill Dog",
-      "url": "https://bjjgraph.org/Transitions/advance-to-chill-dog"
+      "url": "https://bjjgraph.org/Transitions/Advance-to-Chill-Dog"
     },
     {
       "@type": "ListItem",
       "position": 12,
       "name": "Anaconda Choke",
-      "url": "https://bjjgraph.org/Transitions/anaconda-choke"
+      "url": "https://bjjgraph.org/Transitions/Anaconda-Choke"
     },
     {
       "@type": "ListItem",
       "position": 13,
       "name": "Anaconda Grip Break to Front Headlock",
-      "url": "https://bjjgraph.org/Transitions/anaconda-grip-break-to-front-headlock"
+      "url": "https://bjjgraph.org/Transitions/Anaconda-Grip-Break-to-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 14,
       "name": "Anaconda Setup",
-      "url": "https://bjjgraph.org/Transitions/anaconda-setup"
+      "url": "https://bjjgraph.org/Transitions/Anaconda-Setup"
     },
     {
       "@type": "ListItem",
       "position": 15,
       "name": "Anaconda from Turtle",
-      "url": "https://bjjgraph.org/Transitions/anaconda-from-turtle"
+      "url": "https://bjjgraph.org/Transitions/Anaconda-from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 16,
       "name": "Anaconda to Side Control",
-      "url": "https://bjjgraph.org/Transitions/anaconda-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Anaconda-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 17,
       "name": "Angle Change Escape",
-      "url": "https://bjjgraph.org/Transitions/angle-change-escape"
+      "url": "https://bjjgraph.org/Transitions/Angle-Change-Escape"
     },
     {
       "@type": "ListItem",
       "position": 18,
       "name": "Ankle Lock Escape to Standing",
-      "url": "https://bjjgraph.org/Transitions/ankle-lock-escape-to-standing"
+      "url": "https://bjjgraph.org/Transitions/Ankle-Lock-Escape-to-Standing"
     },
     {
       "@type": "ListItem",
       "position": 19,
       "name": "Ankle Lock Finish",
-      "url": "https://bjjgraph.org/Transitions/ankle-lock-finish"
+      "url": "https://bjjgraph.org/Transitions/Ankle-Lock-Finish"
     },
     {
       "@type": "ListItem",
       "position": 20,
       "name": "Ankle Pick",
-      "url": "https://bjjgraph.org/Transitions/ankle-pick"
+      "url": "https://bjjgraph.org/Transitions/Ankle-Pick"
     },
     {
       "@type": "ListItem",
       "position": 21,
       "name": "Ankle Pick Sweep",
-      "url": "https://bjjgraph.org/Transitions/ankle-pick-sweep"
+      "url": "https://bjjgraph.org/Transitions/Ankle-Pick-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 22,
       "name": "Aoki Control Release to Ashi",
-      "url": "https://bjjgraph.org/Transitions/aoki-control-release-to-ashi"
+      "url": "https://bjjgraph.org/Transitions/Aoki-Control-Release-to-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 23,
       "name": "Aoki Grip and Hip Release",
-      "url": "https://bjjgraph.org/Transitions/aoki-grip-and-hip-release"
+      "url": "https://bjjgraph.org/Transitions/Aoki-Grip-and-Hip-Release"
     },
     {
       "@type": "ListItem",
       "position": 24,
       "name": "Aoki Lock",
-      "url": "https://bjjgraph.org/Transitions/aoki-lock"
+      "url": "https://bjjgraph.org/Transitions/Aoki-Lock"
     },
     {
       "@type": "ListItem",
       "position": 25,
       "name": "Arm Drag",
-      "url": "https://bjjgraph.org/Transitions/arm-drag"
+      "url": "https://bjjgraph.org/Transitions/Arm-Drag"
     },
     {
       "@type": "ListItem",
       "position": 26,
       "name": "Arm Drag Escape",
-      "url": "https://bjjgraph.org/Transitions/arm-drag-escape"
+      "url": "https://bjjgraph.org/Transitions/Arm-Drag-Escape"
     },
     {
       "@type": "ListItem",
       "position": 27,
       "name": "Arm Drag Sweep",
-      "url": "https://bjjgraph.org/Transitions/arm-drag-sweep"
+      "url": "https://bjjgraph.org/Transitions/Arm-Drag-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 28,
       "name": "Arm Drag from Clinch",
-      "url": "https://bjjgraph.org/Transitions/arm-drag-from-clinch"
+      "url": "https://bjjgraph.org/Transitions/Arm-Drag-from-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 29,
       "name": "Arm Drag from Clinch Bottom",
-      "url": "https://bjjgraph.org/Transitions/arm-drag-from-clinch-bottom"
+      "url": "https://bjjgraph.org/Transitions/Arm-Drag-from-Clinch-Bottom"
     },
     {
       "@type": "ListItem",
       "position": 30,
       "name": "Arm Drag to Back",
-      "url": "https://bjjgraph.org/Transitions/arm-drag-to-back"
+      "url": "https://bjjgraph.org/Transitions/Arm-Drag-to-Back"
     },
     {
       "@type": "ListItem",
       "position": 31,
       "name": "Arm Extraction",
-      "url": "https://bjjgraph.org/Transitions/arm-extraction"
+      "url": "https://bjjgraph.org/Transitions/Arm-Extraction"
     },
     {
       "@type": "ListItem",
       "position": 32,
       "name": "Arm Extraction and Pass",
-      "url": "https://bjjgraph.org/Transitions/arm-extraction-and-pass"
+      "url": "https://bjjgraph.org/Transitions/Arm-Extraction-and-Pass"
     },
     {
       "@type": "ListItem",
       "position": 33,
       "name": "Arm Extraction from Clamp Guard",
-      "url": "https://bjjgraph.org/Transitions/arm-extraction-from-clamp-guard"
+      "url": "https://bjjgraph.org/Transitions/Arm-Extraction-from-Clamp-Guard"
     },
     {
       "@type": "ListItem",
       "position": 34,
       "name": "Arm Recovery from Crucifix",
-      "url": "https://bjjgraph.org/Transitions/arm-recovery-from-crucifix"
+      "url": "https://bjjgraph.org/Transitions/Arm-Recovery-from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 35,
       "name": "Arm Recovery to Guard",
-      "url": "https://bjjgraph.org/Transitions/arm-recovery-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Arm-Recovery-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 36,
       "name": "Arm Triangle Setup",
-      "url": "https://bjjgraph.org/Transitions/arm-triangle-setup"
+      "url": "https://bjjgraph.org/Transitions/Arm-Triangle-Setup"
     },
     {
       "@type": "ListItem",
       "position": 37,
       "name": "Arm Triangle from Front Headlock",
-      "url": "https://bjjgraph.org/Transitions/arm-triangle-from-front-headlock"
+      "url": "https://bjjgraph.org/Transitions/Arm-Triangle-from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 38,
       "name": "Arm Triangle from Top",
-      "url": "https://bjjgraph.org/Transitions/arm-triangle-from-top"
+      "url": "https://bjjgraph.org/Transitions/Arm-Triangle-from-Top"
     },
     {
       "@type": "ListItem",
       "position": 39,
       "name": "Arm in Guillotine Variation",
-      "url": "https://bjjgraph.org/Transitions/arm-in-guillotine-variation"
+      "url": "https://bjjgraph.org/Transitions/Arm-in-Guillotine-Variation"
     },
     {
       "@type": "ListItem",
       "position": 40,
       "name": "Armbar Defense",
-      "url": "https://bjjgraph.org/Transitions/armbar-defense"
+      "url": "https://bjjgraph.org/Transitions/Armbar-Defense"
     },
     {
       "@type": "ListItem",
       "position": 41,
       "name": "Armbar Setup from Double Sleeve",
-      "url": "https://bjjgraph.org/Transitions/armbar-setup-from-double-sleeve"
+      "url": "https://bjjgraph.org/Transitions/Armbar-Setup-from-Double-Sleeve"
     },
     {
       "@type": "ListItem",
       "position": 42,
       "name": "Armbar from Back Transition",
-      "url": "https://bjjgraph.org/Transitions/armbar-from-back-transition"
+      "url": "https://bjjgraph.org/Transitions/Armbar-from-Back-Transition"
     },
     {
       "@type": "ListItem",
       "position": 43,
       "name": "Armbar from Clamp Guard",
-      "url": "https://bjjgraph.org/Transitions/armbar-from-clamp-guard"
+      "url": "https://bjjgraph.org/Transitions/Armbar-from-Clamp-Guard"
     },
     {
       "@type": "ListItem",
       "position": 44,
       "name": "Armbar from New York",
-      "url": "https://bjjgraph.org/Transitions/armbar-from-new-york"
+      "url": "https://bjjgraph.org/Transitions/Armbar-from-New-York"
     },
     {
       "@type": "ListItem",
       "position": 45,
       "name": "Armbar from North-South",
-      "url": "https://bjjgraph.org/Transitions/armbar-from-north-south"
+      "url": "https://bjjgraph.org/Transitions/Armbar-from-North-South"
     },
     {
       "@type": "ListItem",
       "position": 46,
       "name": "Armbar from Reverse Mount",
-      "url": "https://bjjgraph.org/Transitions/armbar-from-reverse-mount"
+      "url": "https://bjjgraph.org/Transitions/Armbar-from-Reverse-Mount"
     },
     {
       "@type": "ListItem",
       "position": 47,
       "name": "Armbar on Free Arm",
-      "url": "https://bjjgraph.org/Transitions/armbar-on-free-arm"
+      "url": "https://bjjgraph.org/Transitions/Armbar-on-Free-Arm"
     },
     {
       "@type": "ListItem",
       "position": 48,
       "name": "Ashi Entry from Leg Entanglement",
-      "url": "https://bjjgraph.org/Transitions/ashi-entry-from-leg-entanglement"
+      "url": "https://bjjgraph.org/Transitions/Ashi-Entry-from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 49,
       "name": "Ashi Garami Escape",
-      "url": "https://bjjgraph.org/Transitions/ashi-garami-escape"
+      "url": "https://bjjgraph.org/Transitions/Ashi-Garami-Escape"
     },
     {
       "@type": "ListItem",
       "position": 50,
       "name": "Ashi Garami Maintenance",
-      "url": "https://bjjgraph.org/Transitions/ashi-garami-maintenance"
+      "url": "https://bjjgraph.org/Transitions/Ashi-Garami-Maintenance"
     },
     {
       "@type": "ListItem",
       "position": 51,
       "name": "Ashi Garami to Leg Entanglement",
-      "url": "https://bjjgraph.org/Transitions/ashi-garami-to-leg-entanglement"
+      "url": "https://bjjgraph.org/Transitions/Ashi-Garami-to-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 52,
       "name": "Ashi Garami to Toe Hold Control",
-      "url": "https://bjjgraph.org/Transitions/ashi-garami-to-toe-hold-control"
+      "url": "https://bjjgraph.org/Transitions/Ashi-Garami-to-Toe-Hold-Control"
     },
     {
       "@type": "ListItem",
       "position": 53,
       "name": "Back Control Maintenance",
-      "url": "https://bjjgraph.org/Transitions/back-control-maintenance"
+      "url": "https://bjjgraph.org/Transitions/Back-Control-Maintenance"
     },
     {
       "@type": "ListItem",
       "position": 54,
       "name": "Back Control to Cross Body Ride",
-      "url": "https://bjjgraph.org/Transitions/back-control-to-cross-body-ride"
+      "url": "https://bjjgraph.org/Transitions/Back-Control-to-Cross-Body-Ride"
     },
     {
       "@type": "ListItem",
       "position": 55,
       "name": "Back Control to Crucifix",
-      "url": "https://bjjgraph.org/Transitions/back-control-to-crucifix"
+      "url": "https://bjjgraph.org/Transitions/Back-Control-to-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 56,
       "name": "Back Control to Reverse Half Guard",
-      "url": "https://bjjgraph.org/Transitions/back-control-to-reverse-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Back-Control-to-Reverse-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 57,
       "name": "Back Control to Seat Belt Control Back",
-      "url": "https://bjjgraph.org/Transitions/back-control-to-seat-belt-control-back"
+      "url": "https://bjjgraph.org/Transitions/Back-Control-to-Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 58,
       "name": "Back Door Escape",
-      "url": "https://bjjgraph.org/Transitions/back-door-escape"
+      "url": "https://bjjgraph.org/Transitions/Back-Door-Escape"
     },
     {
       "@type": "ListItem",
       "position": 59,
       "name": "Back Door Escape from Half Guard",
-      "url": "https://bjjgraph.org/Transitions/back-door-escape-from-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Back-Door-Escape-from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 60,
       "name": "Back Step",
-      "url": "https://bjjgraph.org/Transitions/back-step"
+      "url": "https://bjjgraph.org/Transitions/Back-Step"
     },
     {
       "@type": "ListItem",
       "position": 61,
       "name": "Back Step Pass",
-      "url": "https://bjjgraph.org/Transitions/back-step-pass"
+      "url": "https://bjjgraph.org/Transitions/Back-Step-Pass"
     },
     {
       "@type": "ListItem",
       "position": 62,
       "name": "Back Take from 50-50",
-      "url": "https://bjjgraph.org/Transitions/back-take-from-50-50"
+      "url": "https://bjjgraph.org/Transitions/Back-Take-from-50-50"
     },
     {
       "@type": "ListItem",
       "position": 63,
       "name": "Back Take from Anaconda",
-      "url": "https://bjjgraph.org/Transitions/back-take-from-anaconda"
+      "url": "https://bjjgraph.org/Transitions/Back-Take-from-Anaconda"
     },
     {
       "@type": "ListItem",
       "position": 64,
       "name": "Back Take from Armbar",
-      "url": "https://bjjgraph.org/Transitions/back-take-from-armbar"
+      "url": "https://bjjgraph.org/Transitions/Back-Take-from-Armbar"
     },
     {
       "@type": "ListItem",
       "position": 65,
       "name": "Back Take from Ashi",
-      "url": "https://bjjgraph.org/Transitions/back-take-from-ashi"
+      "url": "https://bjjgraph.org/Transitions/Back-Take-from-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 66,
       "name": "Back Take from Bottom",
-      "url": "https://bjjgraph.org/Transitions/back-take-from-bottom"
+      "url": "https://bjjgraph.org/Transitions/Back-Take-from-Bottom"
     },
     {
       "@type": "ListItem",
       "position": 67,
       "name": "Back Take from Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/back-take-from-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Back-Take-from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 68,
       "name": "Back Take from Lockdown Defense",
-      "url": "https://bjjgraph.org/Transitions/back-take-from-lockdown-defense"
+      "url": "https://bjjgraph.org/Transitions/Back-Take-from-Lockdown-Defense"
     },
     {
       "@type": "ListItem",
       "position": 69,
       "name": "Back Turn from Technical Mount",
-      "url": "https://bjjgraph.org/Transitions/back-turn-from-technical-mount"
+      "url": "https://bjjgraph.org/Transitions/Back-Turn-from-Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 70,
       "name": "Backside 50-50 Entry from Ashi",
-      "url": "https://bjjgraph.org/Transitions/backside-50-50-entry-from-ashi"
+      "url": "https://bjjgraph.org/Transitions/Backside-50-50-Entry-from-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 71,
       "name": "Backstep Around Worm Guard",
-      "url": "https://bjjgraph.org/Transitions/backstep-around-worm-guard"
+      "url": "https://bjjgraph.org/Transitions/Backstep-Around-Worm-Guard"
     },
     {
       "@type": "ListItem",
       "position": 72,
       "name": "Backstep Pass from Reverse X-Guard",
-      "url": "https://bjjgraph.org/Transitions/backstep-pass-from-reverse-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Backstep-Pass-from-Reverse-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 73,
       "name": "Backstep from De La Riva",
-      "url": "https://bjjgraph.org/Transitions/backstep-from-de-la-riva"
+      "url": "https://bjjgraph.org/Transitions/Backstep-from-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 74,
       "name": "Backstep from Deep Half",
-      "url": "https://bjjgraph.org/Transitions/backstep-from-deep-half"
+      "url": "https://bjjgraph.org/Transitions/Backstep-from-Deep-Half"
     },
     {
       "@type": "ListItem",
       "position": 75,
       "name": "Backstep from K-Guard",
-      "url": "https://bjjgraph.org/Transitions/backstep-from-k-guard"
+      "url": "https://bjjgraph.org/Transitions/Backstep-from-K-Guard"
     },
     {
       "@type": "ListItem",
       "position": 76,
       "name": "Backstep from Leg Knot",
-      "url": "https://bjjgraph.org/Transitions/backstep-from-leg-knot"
+      "url": "https://bjjgraph.org/Transitions/Backstep-from-Leg-Knot"
     },
     {
       "@type": "ListItem",
       "position": 77,
       "name": "Backstep from Leg Weave",
-      "url": "https://bjjgraph.org/Transitions/backstep-from-leg-weave"
+      "url": "https://bjjgraph.org/Transitions/Backstep-from-Leg-Weave"
     },
     {
       "@type": "ListItem",
       "position": 78,
       "name": "Backstep from Reverse Half",
-      "url": "https://bjjgraph.org/Transitions/backstep-from-reverse-half"
+      "url": "https://bjjgraph.org/Transitions/Backstep-from-Reverse-Half"
     },
     {
       "@type": "ListItem",
       "position": 79,
       "name": "Backstep from Single Leg X",
-      "url": "https://bjjgraph.org/Transitions/backstep-from-single-leg-x"
+      "url": "https://bjjgraph.org/Transitions/Backstep-from-Single-Leg-X"
     },
     {
       "@type": "ListItem",
       "position": 80,
       "name": "Backstep from Worm Guard",
-      "url": "https://bjjgraph.org/Transitions/backstep-from-worm-guard"
+      "url": "https://bjjgraph.org/Transitions/Backstep-from-Worm-Guard"
     },
     {
       "@type": "ListItem",
       "position": 81,
       "name": "Balloon Sweep",
-      "url": "https://bjjgraph.org/Transitions/balloon-sweep"
+      "url": "https://bjjgraph.org/Transitions/Balloon-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 82,
       "name": "Baratoplata Setup",
-      "url": "https://bjjgraph.org/Transitions/baratoplata-setup"
+      "url": "https://bjjgraph.org/Transitions/Baratoplata-Setup"
     },
     {
       "@type": "ListItem",
       "position": 83,
       "name": "Basic Butterfly Sweep",
-      "url": "https://bjjgraph.org/Transitions/basic-butterfly-sweep"
+      "url": "https://bjjgraph.org/Transitions/Basic-Butterfly-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 84,
       "name": "Belly Down Armbar Transition",
-      "url": "https://bjjgraph.org/Transitions/belly-down-armbar-transition"
+      "url": "https://bjjgraph.org/Transitions/Belly-Down-Armbar-Transition"
     },
     {
       "@type": "ListItem",
       "position": 85,
       "name": "Berimbolo Entry",
-      "url": "https://bjjgraph.org/Transitions/berimbolo-entry"
+      "url": "https://bjjgraph.org/Transitions/Berimbolo-Entry"
     },
     {
       "@type": "ListItem",
       "position": 86,
       "name": "Body Lock Pass",
-      "url": "https://bjjgraph.org/Transitions/body-lock-pass"
+      "url": "https://bjjgraph.org/Transitions/Body-Lock-Pass"
     },
     {
       "@type": "ListItem",
       "position": 87,
       "name": "Body Lock Takedown",
-      "url": "https://bjjgraph.org/Transitions/body-lock-takedown"
+      "url": "https://bjjgraph.org/Transitions/Body-Lock-Takedown"
     },
     {
       "@type": "ListItem",
       "position": 88,
       "name": "Body Lock Takedown from Clinch",
-      "url": "https://bjjgraph.org/Transitions/body-lock-takedown-from-clinch"
+      "url": "https://bjjgraph.org/Transitions/Body-Lock-Takedown-from-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 89,
       "name": "Body Lock to Standing",
-      "url": "https://bjjgraph.org/Transitions/body-lock-to-standing"
+      "url": "https://bjjgraph.org/Transitions/Body-Lock-to-Standing"
     },
     {
       "@type": "ListItem",
       "position": 90,
       "name": "Body Triangle Escape to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/body-triangle-escape-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Body-Triangle-Escape-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 91,
       "name": "Body Triangle Escape to Side Control",
-      "url": "https://bjjgraph.org/Transitions/body-triangle-escape-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Body-Triangle-Escape-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 92,
       "name": "Body Triangle Lock",
-      "url": "https://bjjgraph.org/Transitions/body-triangle-lock"
+      "url": "https://bjjgraph.org/Transitions/Body-Triangle-Lock"
     },
     {
       "@type": "ListItem",
       "position": 93,
       "name": "Body Triangle Squeeze",
-      "url": "https://bjjgraph.org/Transitions/body-triangle-squeeze"
+      "url": "https://bjjgraph.org/Transitions/Body-Triangle-Squeeze"
     },
     {
       "@type": "ListItem",
       "position": 94,
       "name": "Bodylock Pass from Seated",
-      "url": "https://bjjgraph.org/Transitions/bodylock-pass-from-seated"
+      "url": "https://bjjgraph.org/Transitions/Bodylock-Pass-from-Seated"
     },
     {
       "@type": "ListItem",
       "position": 95,
       "name": "Bolo Sweep",
-      "url": "https://bjjgraph.org/Transitions/bolo-sweep"
+      "url": "https://bjjgraph.org/Transitions/Bolo-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 96,
       "name": "Boot Defense from Toe Hold",
-      "url": "https://bjjgraph.org/Transitions/boot-defense-from-toe-hold"
+      "url": "https://bjjgraph.org/Transitions/Boot-Defense-from-Toe-Hold"
     },
     {
       "@type": "ListItem",
       "position": 97,
       "name": "Boot Scoot Escape from Saddle",
-      "url": "https://bjjgraph.org/Transitions/boot-scoot-escape-from-saddle"
+      "url": "https://bjjgraph.org/Transitions/Boot-Scoot-Escape-from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 98,
       "name": "Bow and Arrow Choke Setup",
-      "url": "https://bjjgraph.org/Transitions/bow-and-arrow-choke-setup"
+      "url": "https://bjjgraph.org/Transitions/Bow-and-Arrow-Choke-Setup"
     },
     {
       "@type": "ListItem",
       "position": 99,
       "name": "Bow and Arrow Setup from Standing Back",
-      "url": "https://bjjgraph.org/Transitions/bow-and-arrow-setup-from-standing-back"
+      "url": "https://bjjgraph.org/Transitions/Bow-and-Arrow-Setup-from-Standing-Back"
     },
     {
       "@type": "ListItem",
       "position": 100,
       "name": "Break Clinch",
-      "url": "https://bjjgraph.org/Transitions/break-clinch"
+      "url": "https://bjjgraph.org/Transitions/Break-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 101,
       "name": "Break Overhook Guard",
-      "url": "https://bjjgraph.org/Transitions/break-overhook-guard"
+      "url": "https://bjjgraph.org/Transitions/Break-Overhook-Guard"
     },
     {
       "@type": "ListItem",
       "position": 102,
       "name": "Bridge Defense from Mounted Triangle",
-      "url": "https://bjjgraph.org/Transitions/bridge-defense-from-mounted-triangle"
+      "url": "https://bjjgraph.org/Transitions/Bridge-Defense-from-Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 103,
       "name": "Bridge Escape from 3-4 Mount",
-      "url": "https://bjjgraph.org/Transitions/bridge-escape-from-3-4-mount"
+      "url": "https://bjjgraph.org/Transitions/Bridge-Escape-from-3-4-Mount"
     },
     {
       "@type": "ListItem",
       "position": 104,
       "name": "Bridge Escape from Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/bridge-escape-from-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 105,
       "name": "Bridge Escape from Kuzure Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/bridge-escape-from-kuzure-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 106,
       "name": "Bridge Escape from Modified Mount",
-      "url": "https://bjjgraph.org/Transitions/bridge-escape-from-modified-mount"
+      "url": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Modified-Mount"
     },
     {
       "@type": "ListItem",
       "position": 107,
       "name": "Bridge Escape from Mounted Crucifix",
-      "url": "https://bjjgraph.org/Transitions/bridge-escape-from-mounted-crucifix"
+      "url": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 108,
       "name": "Bridge Escape from S Mount",
-      "url": "https://bjjgraph.org/Transitions/bridge-escape-from-s-mount"
+      "url": "https://bjjgraph.org/Transitions/Bridge-Escape-from-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 109,
       "name": "Bridge Escape from Ushiro Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/bridge-escape-from-ushiro-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 110,
       "name": "Bridge and Roll",
-      "url": "https://bjjgraph.org/Transitions/bridge-and-roll"
+      "url": "https://bjjgraph.org/Transitions/Bridge-and-Roll"
     },
     {
       "@type": "ListItem",
       "position": 111,
       "name": "Bridge and Turn to Turtle",
-      "url": "https://bjjgraph.org/Transitions/bridge-and-turn-to-turtle"
+      "url": "https://bjjgraph.org/Transitions/Bridge-and-Turn-to-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 112,
       "name": "Bridge from Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/bridge-from-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Bridge-from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 113,
       "name": "Bridge from Kuzure Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/bridge-from-kuzure-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Bridge-from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 114,
       "name": "Bridge from Reverse Mount",
-      "url": "https://bjjgraph.org/Transitions/bridge-from-reverse-mount"
+      "url": "https://bjjgraph.org/Transitions/Bridge-from-Reverse-Mount"
     },
     {
       "@type": "ListItem",
       "position": 115,
       "name": "Bridge from Technical Mount",
-      "url": "https://bjjgraph.org/Transitions/bridge-from-technical-mount"
+      "url": "https://bjjgraph.org/Transitions/Bridge-from-Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 116,
       "name": "Bridge from Ushiro Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/bridge-from-ushiro-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Bridge-from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 117,
       "name": "Bridge to Mount from High Mount",
-      "url": "https://bjjgraph.org/Transitions/bridge-to-mount-from-high-mount"
+      "url": "https://bjjgraph.org/Transitions/Bridge-to-Mount-from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 118,
       "name": "Buggy Choke from Bottom Side Control",
-      "url": "https://bjjgraph.org/Transitions/buggy-choke-from-bottom-side-control"
+      "url": "https://bjjgraph.org/Transitions/Buggy-Choke-from-Bottom-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 119,
       "name": "Buggy Choke to Front Headlock",
-      "url": "https://bjjgraph.org/Transitions/buggy-choke-to-front-headlock"
+      "url": "https://bjjgraph.org/Transitions/Buggy-Choke-to-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 120,
       "name": "Buggy Choke to North-South",
-      "url": "https://bjjgraph.org/Transitions/buggy-choke-to-north-south"
+      "url": "https://bjjgraph.org/Transitions/Buggy-Choke-to-North-South"
     },
     {
       "@type": "ListItem",
       "position": 121,
       "name": "Buggy Choke to Triangle Control",
-      "url": "https://bjjgraph.org/Transitions/buggy-choke-to-triangle-control"
+      "url": "https://bjjgraph.org/Transitions/Buggy-Choke-to-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 122,
       "name": "Buggy Release to Guard",
-      "url": "https://bjjgraph.org/Transitions/buggy-release-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Buggy-Release-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 123,
       "name": "Bull Pass from Collar Sleeve",
-      "url": "https://bjjgraph.org/Transitions/bull-pass-from-collar-sleeve"
+      "url": "https://bjjgraph.org/Transitions/Bull-Pass-from-Collar-Sleeve"
     },
     {
       "@type": "ListItem",
       "position": 124,
       "name": "Bull Pass from Seated",
-      "url": "https://bjjgraph.org/Transitions/bull-pass-from-seated"
+      "url": "https://bjjgraph.org/Transitions/Bull-Pass-from-Seated"
     },
     {
       "@type": "ListItem",
       "position": 125,
       "name": "Butterfly Guard Pull",
-      "url": "https://bjjgraph.org/Transitions/butterfly-guard-pull"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Guard-Pull"
     },
     {
       "@type": "ListItem",
       "position": 126,
       "name": "Butterfly Guard to Butterfly Half Guard",
-      "url": "https://bjjgraph.org/Transitions/butterfly-guard-to-butterfly-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-Butterfly-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 127,
       "name": "Butterfly Guard to Butterfly Hook Control",
-      "url": "https://bjjgraph.org/Transitions/butterfly-guard-to-butterfly-hook-control"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-Butterfly-Hook-Control"
     },
     {
       "@type": "ListItem",
       "position": 128,
       "name": "Butterfly Guard to Half Butterfly",
-      "url": "https://bjjgraph.org/Transitions/butterfly-guard-to-half-butterfly"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-Half-Butterfly"
     },
     {
       "@type": "ListItem",
       "position": 129,
       "name": "Butterfly Guard to Williams Guard",
-      "url": "https://bjjgraph.org/Transitions/butterfly-guard-to-williams-guard"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-Williams-Guard"
     },
     {
       "@type": "ListItem",
       "position": 130,
       "name": "Butterfly Guard to X-Guard",
-      "url": "https://bjjgraph.org/Transitions/butterfly-guard-to-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 131,
       "name": "Butterfly Half Guard Sweep",
-      "url": "https://bjjgraph.org/Transitions/butterfly-half-guard-sweep"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Half-Guard-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 132,
       "name": "Butterfly Hook Recovery",
-      "url": "https://bjjgraph.org/Transitions/butterfly-hook-recovery"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Hook-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 133,
       "name": "Butterfly Hook Sweep",
-      "url": "https://bjjgraph.org/Transitions/butterfly-hook-sweep"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Hook-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 134,
       "name": "Butterfly Pass",
-      "url": "https://bjjgraph.org/Transitions/butterfly-pass"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Pass"
     },
     {
       "@type": "ListItem",
       "position": 135,
       "name": "Butterfly Smash",
-      "url": "https://bjjgraph.org/Transitions/butterfly-smash"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Smash"
     },
     {
       "@type": "ListItem",
       "position": 136,
       "name": "Butterfly Sweep",
-      "url": "https://bjjgraph.org/Transitions/butterfly-sweep"
+      "url": "https://bjjgraph.org/Transitions/Butterfly-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 137,
       "name": "Carni Release to Guard",
-      "url": "https://bjjgraph.org/Transitions/carni-release-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Carni-Release-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 138,
       "name": "Carni to Gogoplata Setup",
-      "url": "https://bjjgraph.org/Transitions/carni-to-gogoplata-setup"
+      "url": "https://bjjgraph.org/Transitions/Carni-to-Gogoplata-Setup"
     },
     {
       "@type": "ListItem",
       "position": 139,
       "name": "Cartwheel Escape from Omoplata",
-      "url": "https://bjjgraph.org/Transitions/cartwheel-escape-from-omoplata"
+      "url": "https://bjjgraph.org/Transitions/Cartwheel-Escape-from-Omoplata"
     },
     {
       "@type": "ListItem",
       "position": 140,
       "name": "Cartwheel Pass",
-      "url": "https://bjjgraph.org/Transitions/cartwheel-pass"
+      "url": "https://bjjgraph.org/Transitions/Cartwheel-Pass"
     },
     {
       "@type": "ListItem",
       "position": 141,
       "name": "Chair Sit to Back",
-      "url": "https://bjjgraph.org/Transitions/chair-sit-to-back"
+      "url": "https://bjjgraph.org/Transitions/Chair-Sit-to-Back"
     },
     {
       "@type": "ListItem",
       "position": 142,
       "name": "Chill Dog to Gogoplata Control",
-      "url": "https://bjjgraph.org/Transitions/chill-dog-to-gogoplata-control"
+      "url": "https://bjjgraph.org/Transitions/Chill-Dog-to-Gogoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 143,
       "name": "Chill Dog to Invisible Collar",
-      "url": "https://bjjgraph.org/Transitions/chill-dog-to-invisible-collar"
+      "url": "https://bjjgraph.org/Transitions/Chill-Dog-to-Invisible-Collar"
     },
     {
       "@type": "ListItem",
       "position": 144,
       "name": "Clear leg and transition to X-Guard",
-      "url": "https://bjjgraph.org/Transitions/clear-leg-and-transition-to-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Clear-leg-and-transition-to-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 145,
       "name": "Clock Choke",
-      "url": "https://bjjgraph.org/Transitions/clock-choke"
+      "url": "https://bjjgraph.org/Transitions/Clock-Choke"
     },
     {
       "@type": "ListItem",
       "position": 146,
       "name": "Closed Guard to Hindulotine",
-      "url": "https://bjjgraph.org/Transitions/closed-guard-to-hindulotine"
+      "url": "https://bjjgraph.org/Transitions/Closed-Guard-to-Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 147,
       "name": "Closed Guard to Omoplata",
-      "url": "https://bjjgraph.org/Transitions/closed-guard-to-omoplata"
+      "url": "https://bjjgraph.org/Transitions/Closed-Guard-to-Omoplata"
     },
     {
       "@type": "ListItem",
       "position": 148,
       "name": "Closed Guard to Overhook Guard",
-      "url": "https://bjjgraph.org/Transitions/closed-guard-to-overhook-guard"
+      "url": "https://bjjgraph.org/Transitions/Closed-Guard-to-Overhook-Guard"
     },
     {
       "@type": "ListItem",
       "position": 149,
       "name": "Closed Guard to Triangle",
-      "url": "https://bjjgraph.org/Transitions/closed-guard-to-triangle"
+      "url": "https://bjjgraph.org/Transitions/Closed-Guard-to-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 150,
       "name": "Collar Drag",
-      "url": "https://bjjgraph.org/Transitions/collar-drag"
+      "url": "https://bjjgraph.org/Transitions/Collar-Drag"
     },
     {
       "@type": "ListItem",
       "position": 151,
       "name": "Collar Drag from Open Guard",
-      "url": "https://bjjgraph.org/Transitions/collar-drag-from-open-guard"
+      "url": "https://bjjgraph.org/Transitions/Collar-Drag-from-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 152,
       "name": "Collar Drag from Worm Guard",
-      "url": "https://bjjgraph.org/Transitions/collar-drag-from-worm-guard"
+      "url": "https://bjjgraph.org/Transitions/Collar-Drag-from-Worm-Guard"
     },
     {
       "@type": "ListItem",
       "position": 153,
       "name": "Collar Sleeve Sweep",
-      "url": "https://bjjgraph.org/Transitions/collar-sleeve-sweep"
+      "url": "https://bjjgraph.org/Transitions/Collar-Sleeve-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 154,
       "name": "Collar Sleeve to De La Riva",
-      "url": "https://bjjgraph.org/Transitions/collar-sleeve-to-de-la-riva"
+      "url": "https://bjjgraph.org/Transitions/Collar-Sleeve-to-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 155,
       "name": "Collar Sleeve to Spider Guard",
-      "url": "https://bjjgraph.org/Transitions/collar-sleeve-to-spider-guard"
+      "url": "https://bjjgraph.org/Transitions/Collar-Sleeve-to-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 156,
       "name": "Combat Base to Headquarters",
-      "url": "https://bjjgraph.org/Transitions/combat-base-to-headquarters"
+      "url": "https://bjjgraph.org/Transitions/Combat-Base-to-Headquarters"
     },
     {
       "@type": "ListItem",
       "position": 157,
       "name": "Complete Leg Weave Pass",
-      "url": "https://bjjgraph.org/Transitions/complete-leg-weave-pass"
+      "url": "https://bjjgraph.org/Transitions/Complete-Leg-Weave-Pass"
     },
     {
       "@type": "ListItem",
       "position": 158,
       "name": "Complete Pass from Flattened Half",
-      "url": "https://bjjgraph.org/Transitions/complete-pass-from-flattened-half"
+      "url": "https://bjjgraph.org/Transitions/Complete-Pass-from-Flattened-Half"
     },
     {
       "@type": "ListItem",
       "position": 159,
       "name": "Complete Pass from Quarter",
-      "url": "https://bjjgraph.org/Transitions/complete-pass-from-quarter"
+      "url": "https://bjjgraph.org/Transitions/Complete-Pass-from-Quarter"
     },
     {
       "@type": "ListItem",
       "position": 160,
       "name": "Complete Triangle Escape",
-      "url": "https://bjjgraph.org/Transitions/complete-triangle-escape"
+      "url": "https://bjjgraph.org/Transitions/Complete-Triangle-Escape"
     },
     {
       "@type": "ListItem",
       "position": 161,
       "name": "Consolidate Mount",
-      "url": "https://bjjgraph.org/Transitions/consolidate-mount"
+      "url": "https://bjjgraph.org/Transitions/Consolidate-Mount"
     },
     {
       "@type": "ListItem",
       "position": 162,
       "name": "Controlled Descent",
-      "url": "https://bjjgraph.org/Transitions/controlled-descent"
+      "url": "https://bjjgraph.org/Transitions/Controlled-Descent"
     },
     {
       "@type": "ListItem",
       "position": 163,
       "name": "Counter Ashi Entry",
-      "url": "https://bjjgraph.org/Transitions/counter-ashi-entry"
+      "url": "https://bjjgraph.org/Transitions/Counter-Ashi-Entry"
     },
     {
       "@type": "ListItem",
       "position": 164,
       "name": "Counter Entangle from Cross Ashi",
-      "url": "https://bjjgraph.org/Transitions/counter-entangle-from-cross-ashi"
+      "url": "https://bjjgraph.org/Transitions/Counter-Entangle-from-Cross-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 165,
       "name": "Counter Entangle to 50-50 from Ashi",
-      "url": "https://bjjgraph.org/Transitions/counter-entangle-to-50-50-from-ashi"
+      "url": "https://bjjgraph.org/Transitions/Counter-Entangle-to-50-50-from-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 166,
       "name": "Counter Entry to Opponent's Leg",
-      "url": "https://bjjgraph.org/Transitions/counter-entry-to-opponent's-leg"
+      "url": "https://bjjgraph.org/Transitions/Counter-Entry-to-Opponent's-Leg"
     },
     {
       "@type": "ListItem",
       "position": 167,
       "name": "Counter Leg Attack",
-      "url": "https://bjjgraph.org/Transitions/counter-leg-attack"
+      "url": "https://bjjgraph.org/Transitions/Counter-Leg-Attack"
     },
     {
       "@type": "ListItem",
       "position": 168,
       "name": "Counter Leg Hook",
-      "url": "https://bjjgraph.org/Transitions/counter-leg-hook"
+      "url": "https://bjjgraph.org/Transitions/Counter-Leg-Hook"
     },
     {
       "@type": "ListItem",
       "position": 169,
       "name": "Counter Roll from Matrix",
-      "url": "https://bjjgraph.org/Transitions/counter-roll-from-matrix"
+      "url": "https://bjjgraph.org/Transitions/Counter-Roll-from-Matrix"
     },
     {
       "@type": "ListItem",
       "position": 170,
       "name": "Counter Roll to Top",
-      "url": "https://bjjgraph.org/Transitions/counter-roll-to-top"
+      "url": "https://bjjgraph.org/Transitions/Counter-Roll-to-Top"
     },
     {
       "@type": "ListItem",
       "position": 171,
       "name": "Counter Rotation from Toe Hold",
-      "url": "https://bjjgraph.org/Transitions/counter-rotation-from-toe-hold"
+      "url": "https://bjjgraph.org/Transitions/Counter-Rotation-from-Toe-Hold"
     },
     {
       "@type": "ListItem",
       "position": 172,
       "name": "Counter Sweep",
-      "url": "https://bjjgraph.org/Transitions/counter-sweep"
+      "url": "https://bjjgraph.org/Transitions/Counter-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 173,
       "name": "Counter Sweep from Leg Entanglement",
-      "url": "https://bjjgraph.org/Transitions/counter-sweep-from-leg-entanglement"
+      "url": "https://bjjgraph.org/Transitions/Counter-Sweep-from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 174,
       "name": "Counter Sweep from Outside Ashi",
-      "url": "https://bjjgraph.org/Transitions/counter-sweep-from-outside-ashi"
+      "url": "https://bjjgraph.org/Transitions/Counter-Sweep-from-Outside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 175,
       "name": "Counter Throw from Standing Rear Clinch",
-      "url": "https://bjjgraph.org/Transitions/counter-throw-from-standing-rear-clinch"
+      "url": "https://bjjgraph.org/Transitions/Counter-Throw-from-Standing-Rear-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 176,
       "name": "Counter from Ankle Lock",
-      "url": "https://bjjgraph.org/Transitions/counter-from-ankle-lock"
+      "url": "https://bjjgraph.org/Transitions/Counter-from-Ankle-Lock"
     },
     {
       "@type": "ListItem",
       "position": 177,
       "name": "Counter from Estima Lock",
-      "url": "https://bjjgraph.org/Transitions/counter-from-estima-lock"
+      "url": "https://bjjgraph.org/Transitions/Counter-from-Estima-Lock"
     },
     {
       "@type": "ListItem",
       "position": 178,
       "name": "Counter heel hook",
-      "url": "https://bjjgraph.org/Transitions/counter-heel-hook"
+      "url": "https://bjjgraph.org/Transitions/Counter-heel-hook"
     },
     {
       "@type": "ListItem",
       "position": 179,
       "name": "Counter-entangle to 50-50 Guard",
-      "url": "https://bjjgraph.org/Transitions/counter-entangle-to-50-50-guard"
+      "url": "https://bjjgraph.org/Transitions/Counter-entangle-to-50-50-Guard"
     },
     {
       "@type": "ListItem",
       "position": 180,
       "name": "Crab Ride Escape to Guard",
-      "url": "https://bjjgraph.org/Transitions/crab-ride-escape-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Crab-Ride-Escape-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 181,
       "name": "Crab Ride to Back",
-      "url": "https://bjjgraph.org/Transitions/crab-ride-to-back"
+      "url": "https://bjjgraph.org/Transitions/Crab-Ride-to-Back"
     },
     {
       "@type": "ListItem",
       "position": 182,
       "name": "Crackhead Control Entry",
-      "url": "https://bjjgraph.org/Transitions/crackhead-control-entry"
+      "url": "https://bjjgraph.org/Transitions/Crackhead-Control-Entry"
     },
     {
       "@type": "ListItem",
       "position": 183,
       "name": "Crackhead Control to Dead Orchard",
-      "url": "https://bjjgraph.org/Transitions/crackhead-control-to-dead-orchard"
+      "url": "https://bjjgraph.org/Transitions/Crackhead-Control-to-Dead-Orchard"
     },
     {
       "@type": "ListItem",
       "position": 184,
       "name": "Crackhead Control to Mission Control",
-      "url": "https://bjjgraph.org/Transitions/crackhead-control-to-mission-control"
+      "url": "https://bjjgraph.org/Transitions/Crackhead-Control-to-Mission-Control"
     },
     {
       "@type": "ListItem",
       "position": 185,
       "name": "Crackhead Control to New York",
-      "url": "https://bjjgraph.org/Transitions/crackhead-control-to-new-york"
+      "url": "https://bjjgraph.org/Transitions/Crackhead-Control-to-New-York"
     },
     {
       "@type": "ListItem",
       "position": 186,
       "name": "Cross Ashi Transition",
-      "url": "https://bjjgraph.org/Transitions/cross-ashi-transition"
+      "url": "https://bjjgraph.org/Transitions/Cross-Ashi-Transition"
     },
     {
       "@type": "ListItem",
       "position": 187,
       "name": "Cross Ashi to 50-50",
-      "url": "https://bjjgraph.org/Transitions/cross-ashi-to-50-50"
+      "url": "https://bjjgraph.org/Transitions/Cross-Ashi-to-50-50"
     },
     {
       "@type": "ListItem",
       "position": 188,
       "name": "Cross Body to Back Control",
-      "url": "https://bjjgraph.org/Transitions/cross-body-to-back-control"
+      "url": "https://bjjgraph.org/Transitions/Cross-Body-to-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 189,
       "name": "Cross Body to Side Control",
-      "url": "https://bjjgraph.org/Transitions/cross-body-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Cross-Body-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 190,
       "name": "Cross Face Pass from Flattened Half",
-      "url": "https://bjjgraph.org/Transitions/cross-face-pass-from-flattened-half"
+      "url": "https://bjjgraph.org/Transitions/Cross-Face-Pass-from-Flattened-Half"
     },
     {
       "@type": "ListItem",
       "position": 191,
       "name": "Crossface Pass",
-      "url": "https://bjjgraph.org/Transitions/crossface-pass"
+      "url": "https://bjjgraph.org/Transitions/Crossface-Pass"
     },
     {
       "@type": "ListItem",
       "position": 192,
       "name": "Crossface from Dogfight",
-      "url": "https://bjjgraph.org/Transitions/crossface-from-dogfight"
+      "url": "https://bjjgraph.org/Transitions/Crossface-from-Dogfight"
     },
     {
       "@type": "ListItem",
       "position": 193,
       "name": "Crossface from Old School",
-      "url": "https://bjjgraph.org/Transitions/crossface-from-old-school"
+      "url": "https://bjjgraph.org/Transitions/Crossface-from-Old-School"
     },
     {
       "@type": "ListItem",
       "position": 194,
       "name": "Crossface to Combat Base",
-      "url": "https://bjjgraph.org/Transitions/crossface-to-combat-base"
+      "url": "https://bjjgraph.org/Transitions/Crossface-to-Combat-Base"
     },
     {
       "@type": "ListItem",
       "position": 195,
       "name": "Crucifix Choke Defense",
-      "url": "https://bjjgraph.org/Transitions/crucifix-choke-defense"
+      "url": "https://bjjgraph.org/Transitions/Crucifix-Choke-Defense"
     },
     {
       "@type": "ListItem",
       "position": 196,
       "name": "Crucifix Maintenance",
-      "url": "https://bjjgraph.org/Transitions/crucifix-maintenance"
+      "url": "https://bjjgraph.org/Transitions/Crucifix-Maintenance"
     },
     {
       "@type": "ListItem",
       "position": 197,
       "name": "Crucifix Transition",
-      "url": "https://bjjgraph.org/Transitions/crucifix-transition"
+      "url": "https://bjjgraph.org/Transitions/Crucifix-Transition"
     },
     {
       "@type": "ListItem",
       "position": 198,
       "name": "Crucifix from Turtle",
-      "url": "https://bjjgraph.org/Transitions/crucifix-from-turtle"
+      "url": "https://bjjgraph.org/Transitions/Crucifix-from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 199,
       "name": "Crucifix to Mount",
-      "url": "https://bjjgraph.org/Transitions/crucifix-to-mount"
+      "url": "https://bjjgraph.org/Transitions/Crucifix-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 200,
       "name": "Darce Control Maintenance",
-      "url": "https://bjjgraph.org/Transitions/darce-control-maintenance"
+      "url": "https://bjjgraph.org/Transitions/Darce-Control-Maintenance"
     },
     {
       "@type": "ListItem",
       "position": 201,
       "name": "Darce Setup",
-      "url": "https://bjjgraph.org/Transitions/darce-setup"
+      "url": "https://bjjgraph.org/Transitions/Darce-Setup"
     },
     {
       "@type": "ListItem",
       "position": 202,
       "name": "Darce from Lockdown Counter",
-      "url": "https://bjjgraph.org/Transitions/darce-from-lockdown-counter"
+      "url": "https://bjjgraph.org/Transitions/Darce-from-Lockdown-Counter"
     },
     {
       "@type": "ListItem",
       "position": 203,
       "name": "Darce from Turtle",
-      "url": "https://bjjgraph.org/Transitions/darce-from-turtle"
+      "url": "https://bjjgraph.org/Transitions/Darce-from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 204,
       "name": "Darce to Anaconda Switch",
-      "url": "https://bjjgraph.org/Transitions/darce-to-anaconda-switch"
+      "url": "https://bjjgraph.org/Transitions/Darce-to-Anaconda-Switch"
     },
     {
       "@type": "ListItem",
       "position": 205,
       "name": "De La Riva Inversion Entry",
-      "url": "https://bjjgraph.org/Transitions/de-la-riva-inversion-entry"
+      "url": "https://bjjgraph.org/Transitions/De-La-Riva-Inversion-Entry"
     },
     {
       "@type": "ListItem",
       "position": 206,
       "name": "De La Riva Sweep",
-      "url": "https://bjjgraph.org/Transitions/de-la-riva-sweep"
+      "url": "https://bjjgraph.org/Transitions/De-La-Riva-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 207,
       "name": "De La Riva to Inverted Guard",
-      "url": "https://bjjgraph.org/Transitions/de-la-riva-to-inverted-guard"
+      "url": "https://bjjgraph.org/Transitions/De-La-Riva-to-Inverted-Guard"
     },
     {
       "@type": "ListItem",
       "position": 208,
       "name": "De La Riva to Lapel Guard",
-      "url": "https://bjjgraph.org/Transitions/de-la-riva-to-lapel-guard"
+      "url": "https://bjjgraph.org/Transitions/De-La-Riva-to-Lapel-Guard"
     },
     {
       "@type": "ListItem",
       "position": 209,
       "name": "De La Riva to X-Guard Transition",
-      "url": "https://bjjgraph.org/Transitions/de-la-riva-to-x-guard-transition"
+      "url": "https://bjjgraph.org/Transitions/De-La-Riva-to-X-Guard-Transition"
     },
     {
       "@type": "ListItem",
       "position": 210,
       "name": "Deashi Harai",
-      "url": "https://bjjgraph.org/Transitions/deashi-harai"
+      "url": "https://bjjgraph.org/Transitions/Deashi-Harai"
     },
     {
       "@type": "ListItem",
       "position": 211,
       "name": "Deep Half Entry",
-      "url": "https://bjjgraph.org/Transitions/deep-half-entry"
+      "url": "https://bjjgraph.org/Transitions/Deep-Half-Entry"
     },
     {
       "@type": "ListItem",
       "position": 212,
       "name": "Deep Half Entry from Flattened",
-      "url": "https://bjjgraph.org/Transitions/deep-half-entry-from-flattened"
+      "url": "https://bjjgraph.org/Transitions/Deep-Half-Entry-from-Flattened"
     },
     {
       "@type": "ListItem",
       "position": 213,
       "name": "Deep Half Sweep",
-      "url": "https://bjjgraph.org/Transitions/deep-half-sweep"
+      "url": "https://bjjgraph.org/Transitions/Deep-Half-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 214,
       "name": "Deep Half to X-Guard",
-      "url": "https://bjjgraph.org/Transitions/deep-half-to-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Deep-Half-to-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 215,
       "name": "Defend Old School Sweep",
-      "url": "https://bjjgraph.org/Transitions/defend-old-school-sweep"
+      "url": "https://bjjgraph.org/Transitions/Defend-Old-School-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 216,
       "name": "Defend Vaporizer Sweep",
-      "url": "https://bjjgraph.org/Transitions/defend-vaporizer-sweep"
+      "url": "https://bjjgraph.org/Transitions/Defend-Vaporizer-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 217,
       "name": "Defense from Standing Rear Clinch",
-      "url": "https://bjjgraph.org/Transitions/defense-from-standing-rear-clinch"
+      "url": "https://bjjgraph.org/Transitions/Defense-from-Standing-Rear-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 218,
       "name": "Defensive Roll",
-      "url": "https://bjjgraph.org/Transitions/defensive-roll"
+      "url": "https://bjjgraph.org/Transitions/Defensive-Roll"
     },
     {
       "@type": "ListItem",
       "position": 219,
       "name": "Demi Guard Elevation Sweep",
-      "url": "https://bjjgraph.org/Transitions/demi-guard-elevation-sweep"
+      "url": "https://bjjgraph.org/Transitions/Demi-Guard-Elevation-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 220,
       "name": "Demi Guard to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/demi-guard-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Demi-Guard-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 221,
       "name": "Demi Guard to Lapel Guard",
-      "url": "https://bjjgraph.org/Transitions/demi-guard-to-lapel-guard"
+      "url": "https://bjjgraph.org/Transitions/Demi-Guard-to-Lapel-Guard"
     },
     {
       "@type": "ListItem",
       "position": 222,
       "name": "Distance Creation to Reset",
-      "url": "https://bjjgraph.org/Transitions/distance-creation-to-reset"
+      "url": "https://bjjgraph.org/Transitions/Distance-Creation-to-Reset"
     },
     {
       "@type": "ListItem",
       "position": 223,
       "name": "Dogfight Position",
-      "url": "https://bjjgraph.org/Transitions/dogfight-position"
+      "url": "https://bjjgraph.org/Transitions/Dogfight-Position"
     },
     {
       "@type": "ListItem",
       "position": 224,
       "name": "Dogfight Sweep",
-      "url": "https://bjjgraph.org/Transitions/dogfight-sweep"
+      "url": "https://bjjgraph.org/Transitions/Dogfight-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 225,
       "name": "Double Jump to Mount",
-      "url": "https://bjjgraph.org/Transitions/double-jump-to-mount"
+      "url": "https://bjjgraph.org/Transitions/Double-Jump-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 226,
       "name": "Double Jump to Side Control",
-      "url": "https://bjjgraph.org/Transitions/double-jump-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Double-Jump-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 227,
       "name": "Double Leg Entry",
-      "url": "https://bjjgraph.org/Transitions/double-leg-entry"
+      "url": "https://bjjgraph.org/Transitions/Double-Leg-Entry"
     },
     {
       "@type": "ListItem",
       "position": 228,
       "name": "Double Leg Finish",
-      "url": "https://bjjgraph.org/Transitions/double-leg-finish"
+      "url": "https://bjjgraph.org/Transitions/Double-Leg-Finish"
     },
     {
       "@type": "ListItem",
       "position": 229,
       "name": "Double Leg Setup",
-      "url": "https://bjjgraph.org/Transitions/double-leg-setup"
+      "url": "https://bjjgraph.org/Transitions/Double-Leg-Setup"
     },
     {
       "@type": "ListItem",
       "position": 230,
       "name": "Double Sleeve Sweep",
-      "url": "https://bjjgraph.org/Transitions/double-sleeve-sweep"
+      "url": "https://bjjgraph.org/Transitions/Double-Sleeve-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 231,
       "name": "Double Sleeve to De La Riva",
-      "url": "https://bjjgraph.org/Transitions/double-sleeve-to-de-la-riva"
+      "url": "https://bjjgraph.org/Transitions/Double-Sleeve-to-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 232,
       "name": "Double Sleeve to Lasso",
-      "url": "https://bjjgraph.org/Transitions/double-sleeve-to-lasso"
+      "url": "https://bjjgraph.org/Transitions/Double-Sleeve-to-Lasso"
     },
     {
       "@type": "ListItem",
       "position": 233,
       "name": "Double Sleeve to Spider",
-      "url": "https://bjjgraph.org/Transitions/double-sleeve-to-spider"
+      "url": "https://bjjgraph.org/Transitions/Double-Sleeve-to-Spider"
     },
     {
       "@type": "ListItem",
       "position": 234,
       "name": "Double Sleeve to Spider Guard",
-      "url": "https://bjjgraph.org/Transitions/double-sleeve-to-spider-guard"
+      "url": "https://bjjgraph.org/Transitions/Double-Sleeve-to-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 235,
       "name": "Double Under Pass",
-      "url": "https://bjjgraph.org/Transitions/double-under-pass"
+      "url": "https://bjjgraph.org/Transitions/Double-Under-Pass"
     },
     {
       "@type": "ListItem",
       "position": 236,
       "name": "Duck Under from Clinch",
-      "url": "https://bjjgraph.org/Transitions/duck-under-from-clinch"
+      "url": "https://bjjgraph.org/Transitions/Duck-Under-from-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 237,
       "name": "Elbow Escape from 3-4 Mount",
-      "url": "https://bjjgraph.org/Transitions/elbow-escape-from-3-4-mount"
+      "url": "https://bjjgraph.org/Transitions/Elbow-Escape-from-3-4-Mount"
     },
     {
       "@type": "ListItem",
       "position": 238,
       "name": "Elbow Escape from Back",
-      "url": "https://bjjgraph.org/Transitions/elbow-escape-from-back"
+      "url": "https://bjjgraph.org/Transitions/Elbow-Escape-from-Back"
     },
     {
       "@type": "ListItem",
       "position": 239,
       "name": "Elbow Escape from Flattened Half",
-      "url": "https://bjjgraph.org/Transitions/elbow-escape-from-flattened-half"
+      "url": "https://bjjgraph.org/Transitions/Elbow-Escape-from-Flattened-Half"
     },
     {
       "@type": "ListItem",
       "position": 240,
       "name": "Elbow Escape from Mount",
-      "url": "https://bjjgraph.org/Transitions/elbow-escape-from-mount"
+      "url": "https://bjjgraph.org/Transitions/Elbow-Escape-from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 241,
       "name": "Elbow Escape to Guard",
-      "url": "https://bjjgraph.org/Transitions/elbow-escape-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Elbow-Escape-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 242,
       "name": "Electric Chair Entry from Deep Half",
-      "url": "https://bjjgraph.org/Transitions/electric-chair-entry-from-deep-half"
+      "url": "https://bjjgraph.org/Transitions/Electric-Chair-Entry-from-Deep-Half"
     },
     {
       "@type": "ListItem",
       "position": 243,
       "name": "Electric Chair Transition",
-      "url": "https://bjjgraph.org/Transitions/electric-chair-transition"
+      "url": "https://bjjgraph.org/Transitions/Electric-Chair-Transition"
     },
     {
       "@type": "ListItem",
       "position": 244,
       "name": "Elevation Sweep to Mount",
-      "url": "https://bjjgraph.org/Transitions/elevation-sweep-to-mount"
+      "url": "https://bjjgraph.org/Transitions/Elevation-Sweep-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 245,
       "name": "Elevator Sweep",
-      "url": "https://bjjgraph.org/Transitions/elevator-sweep"
+      "url": "https://bjjgraph.org/Transitions/Elevator-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 246,
       "name": "Escape Body Lock",
-      "url": "https://bjjgraph.org/Transitions/escape-body-lock"
+      "url": "https://bjjgraph.org/Transitions/Escape-Body-Lock"
     },
     {
       "@type": "ListItem",
       "position": 247,
       "name": "Escape Chill Dog",
-      "url": "https://bjjgraph.org/Transitions/escape-chill-dog"
+      "url": "https://bjjgraph.org/Transitions/Escape-Chill-Dog"
     },
     {
       "@type": "ListItem",
       "position": 248,
       "name": "Escape Dead Orchard Control",
-      "url": "https://bjjgraph.org/Transitions/escape-dead-orchard-control"
+      "url": "https://bjjgraph.org/Transitions/Escape-Dead-Orchard-Control"
     },
     {
       "@type": "ListItem",
       "position": 249,
       "name": "Escape Double Jump",
-      "url": "https://bjjgraph.org/Transitions/escape-double-jump"
+      "url": "https://bjjgraph.org/Transitions/Escape-Double-Jump"
     },
     {
       "@type": "ListItem",
       "position": 250,
       "name": "Escape Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/escape-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Escape-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 251,
       "name": "Escape Kuzure Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/escape-kuzure-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Escape-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 252,
       "name": "Escape Leg Hook",
-      "url": "https://bjjgraph.org/Transitions/escape-leg-hook"
+      "url": "https://bjjgraph.org/Transitions/Escape-Leg-Hook"
     },
     {
       "@type": "ListItem",
       "position": 253,
       "name": "Escape Matrix Position",
-      "url": "https://bjjgraph.org/Transitions/escape-matrix-position"
+      "url": "https://bjjgraph.org/Transitions/Escape-Matrix-Position"
     },
     {
       "@type": "ListItem",
       "position": 254,
       "name": "Escape Reverse Half Guard",
-      "url": "https://bjjgraph.org/Transitions/escape-reverse-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Escape-Reverse-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 255,
       "name": "Escape Reverse Mount",
-      "url": "https://bjjgraph.org/Transitions/escape-reverse-mount"
+      "url": "https://bjjgraph.org/Transitions/Escape-Reverse-Mount"
     },
     {
       "@type": "ListItem",
       "position": 256,
       "name": "Escape Seat Belt Control",
-      "url": "https://bjjgraph.org/Transitions/escape-seat-belt-control"
+      "url": "https://bjjgraph.org/Transitions/Escape-Seat-Belt-Control"
     },
     {
       "@type": "ListItem",
       "position": 257,
       "name": "Escape Shoulder of Justice",
-      "url": "https://bjjgraph.org/Transitions/escape-shoulder-of-justice"
+      "url": "https://bjjgraph.org/Transitions/Escape-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 258,
       "name": "Escape Technical Mount to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/escape-technical-mount-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Escape-Technical-Mount-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 259,
       "name": "Escape Twister Side Control",
-      "url": "https://bjjgraph.org/Transitions/escape-twister-side-control"
+      "url": "https://bjjgraph.org/Transitions/Escape-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 260,
       "name": "Escape Ushiro Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/escape-ushiro-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Escape-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 261,
       "name": "Escape Vaporizer",
-      "url": "https://bjjgraph.org/Transitions/escape-vaporizer"
+      "url": "https://bjjgraph.org/Transitions/Escape-Vaporizer"
     },
     {
       "@type": "ListItem",
       "position": 262,
       "name": "Escape Z-Lock Half Guard",
-      "url": "https://bjjgraph.org/Transitions/escape-z-lock-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Escape-Z-Lock-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 263,
       "name": "Escape from Crab Ride",
-      "url": "https://bjjgraph.org/Transitions/escape-from-crab-ride"
+      "url": "https://bjjgraph.org/Transitions/Escape-from-Crab-Ride"
     },
     {
       "@type": "ListItem",
       "position": 264,
       "name": "Escape from Cross Body Ride",
-      "url": "https://bjjgraph.org/Transitions/escape-from-cross-body-ride"
+      "url": "https://bjjgraph.org/Transitions/Escape-from-Cross-Body-Ride"
     },
     {
       "@type": "ListItem",
       "position": 265,
       "name": "Escape from Dead Orchard",
-      "url": "https://bjjgraph.org/Transitions/escape-from-dead-orchard"
+      "url": "https://bjjgraph.org/Transitions/Escape-from-Dead-Orchard"
     },
     {
       "@type": "ListItem",
       "position": 266,
       "name": "Escape from Rodeo Ride",
-      "url": "https://bjjgraph.org/Transitions/escape-from-rodeo-ride"
+      "url": "https://bjjgraph.org/Transitions/Escape-from-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 267,
       "name": "Escape from Russian Cowboy",
-      "url": "https://bjjgraph.org/Transitions/escape-from-russian-cowboy"
+      "url": "https://bjjgraph.org/Transitions/Escape-from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 268,
       "name": "Escape from Truck",
-      "url": "https://bjjgraph.org/Transitions/escape-from-truck"
+      "url": "https://bjjgraph.org/Transitions/Escape-from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 269,
       "name": "Escape from Vaporizer",
-      "url": "https://bjjgraph.org/Transitions/escape-from-vaporizer"
+      "url": "https://bjjgraph.org/Transitions/Escape-from-Vaporizer"
     },
     {
       "@type": "ListItem",
       "position": 270,
       "name": "Estima Lock Counter Roll",
-      "url": "https://bjjgraph.org/Transitions/estima-lock-counter-roll"
+      "url": "https://bjjgraph.org/Transitions/Estima-Lock-Counter-Roll"
     },
     {
       "@type": "ListItem",
       "position": 271,
       "name": "Estima Lock to Ashi Garami",
-      "url": "https://bjjgraph.org/Transitions/estima-lock-to-ashi-garami"
+      "url": "https://bjjgraph.org/Transitions/Estima-Lock-to-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 272,
       "name": "Estima Lock to Saddle",
-      "url": "https://bjjgraph.org/Transitions/estima-lock-to-saddle"
+      "url": "https://bjjgraph.org/Transitions/Estima-Lock-to-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 273,
       "name": "Explosive Bridge to Guard Recovery",
-      "url": "https://bjjgraph.org/Transitions/explosive-bridge-to-guard-recovery"
+      "url": "https://bjjgraph.org/Transitions/Explosive-Bridge-to-Guard-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 274,
       "name": "Explosive Bridge to Turtle",
-      "url": "https://bjjgraph.org/Transitions/explosive-bridge-to-turtle"
+      "url": "https://bjjgraph.org/Transitions/Explosive-Bridge-to-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 275,
       "name": "Explosive Forward Roll",
-      "url": "https://bjjgraph.org/Transitions/explosive-forward-roll"
+      "url": "https://bjjgraph.org/Transitions/Explosive-Forward-Roll"
     },
     {
       "@type": "ListItem",
       "position": 276,
       "name": "Extract leg and establish Single Leg X",
-      "url": "https://bjjgraph.org/Transitions/extract-leg-and-establish-single-leg-x"
+      "url": "https://bjjgraph.org/Transitions/Extract-leg-and-establish-Single-Leg-X"
     },
     {
       "@type": "ListItem",
       "position": 277,
       "name": "Extract legs and stand up",
-      "url": "https://bjjgraph.org/Transitions/extract-legs-and-stand-up"
+      "url": "https://bjjgraph.org/Transitions/Extract-legs-and-stand-up"
     },
     {
       "@type": "ListItem",
       "position": 278,
       "name": "Fallback to Inside Ashi-Garami",
-      "url": "https://bjjgraph.org/Transitions/fallback-to-inside-ashi-garami"
+      "url": "https://bjjgraph.org/Transitions/Fallback-to-Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 279,
       "name": "Far Side Armbar from KOB",
-      "url": "https://bjjgraph.org/Transitions/far-side-armbar-from-kob"
+      "url": "https://bjjgraph.org/Transitions/Far-Side-Armbar-from-KOB"
     },
     {
       "@type": "ListItem",
       "position": 280,
       "name": "Feet on Hips Sickle Sweep",
-      "url": "https://bjjgraph.org/Transitions/feet-on-hips-sickle-sweep"
+      "url": "https://bjjgraph.org/Transitions/Feet-on-Hips-Sickle-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 281,
       "name": "Feet on Hips Tripod Sweep",
-      "url": "https://bjjgraph.org/Transitions/feet-on-hips-tripod-sweep"
+      "url": "https://bjjgraph.org/Transitions/Feet-on-Hips-Tripod-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 282,
       "name": "Feet on Hips to De La Riva",
-      "url": "https://bjjgraph.org/Transitions/feet-on-hips-to-de-la-riva"
+      "url": "https://bjjgraph.org/Transitions/Feet-on-Hips-to-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 283,
       "name": "Fight to Inside Ashi from Saddle",
-      "url": "https://bjjgraph.org/Transitions/fight-to-inside-ashi-from-saddle"
+      "url": "https://bjjgraph.org/Transitions/Fight-to-Inside-Ashi-from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 284,
       "name": "Fireman's Carry",
-      "url": "https://bjjgraph.org/Transitions/fireman's-carry"
+      "url": "https://bjjgraph.org/Transitions/Fireman's-Carry"
     },
     {
       "@type": "ListItem",
       "position": 285,
       "name": "Float Passing",
-      "url": "https://bjjgraph.org/Transitions/float-passing"
+      "url": "https://bjjgraph.org/Transitions/Float-Passing"
     },
     {
       "@type": "ListItem",
       "position": 286,
       "name": "Flower Sweep",
-      "url": "https://bjjgraph.org/Transitions/flower-sweep"
+      "url": "https://bjjgraph.org/Transitions/Flower-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 287,
       "name": "Follow to Back Control",
-      "url": "https://bjjgraph.org/Transitions/follow-to-back-control"
+      "url": "https://bjjgraph.org/Transitions/Follow-to-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 288,
       "name": "Foot Grab Sweep",
-      "url": "https://bjjgraph.org/Transitions/foot-grab-sweep"
+      "url": "https://bjjgraph.org/Transitions/Foot-Grab-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 289,
       "name": "Forward Drive Sweep from Dogfight",
-      "url": "https://bjjgraph.org/Transitions/forward-drive-sweep-from-dogfight"
+      "url": "https://bjjgraph.org/Transitions/Forward-Drive-Sweep-from-Dogfight"
     },
     {
       "@type": "ListItem",
       "position": 290,
       "name": "Forward Roll",
-      "url": "https://bjjgraph.org/Transitions/forward-roll"
+      "url": "https://bjjgraph.org/Transitions/Forward-Roll"
     },
     {
       "@type": "ListItem",
       "position": 291,
       "name": "Forward Roll from Saddle",
-      "url": "https://bjjgraph.org/Transitions/forward-roll-from-saddle"
+      "url": "https://bjjgraph.org/Transitions/Forward-Roll-from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 292,
       "name": "Frame Escape from Darce",
-      "url": "https://bjjgraph.org/Transitions/frame-escape-from-darce"
+      "url": "https://bjjgraph.org/Transitions/Frame-Escape-from-Darce"
     },
     {
       "@type": "ListItem",
       "position": 293,
       "name": "Frame Escape from High Mount",
-      "url": "https://bjjgraph.org/Transitions/frame-escape-from-high-mount"
+      "url": "https://bjjgraph.org/Transitions/Frame-Escape-from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 294,
       "name": "Frame Escape from Kuzure Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/frame-escape-from-kuzure-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Frame-Escape-from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 295,
       "name": "Frame Escape from Shoulder of Justice",
-      "url": "https://bjjgraph.org/Transitions/frame-escape-from-shoulder-of-justice"
+      "url": "https://bjjgraph.org/Transitions/Frame-Escape-from-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 296,
       "name": "Frame and Distance Creation",
-      "url": "https://bjjgraph.org/Transitions/frame-and-distance-creation"
+      "url": "https://bjjgraph.org/Transitions/Frame-and-Distance-Creation"
     },
     {
       "@type": "ListItem",
       "position": 297,
       "name": "Frame and Escape Mounted Triangle",
-      "url": "https://bjjgraph.org/Transitions/frame-and-escape-mounted-triangle"
+      "url": "https://bjjgraph.org/Transitions/Frame-and-Escape-Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 298,
       "name": "Frame and Extract to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/frame-and-extract-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Frame-and-Extract-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 299,
       "name": "Frame and Posture Escape from Buggy Choke",
-      "url": "https://bjjgraph.org/Transitions/frame-and-posture-escape-from-buggy-choke"
+      "url": "https://bjjgraph.org/Transitions/Frame-and-Posture-Escape-from-Buggy-Choke"
     },
     {
       "@type": "ListItem",
       "position": 300,
       "name": "Frame and Posture from Anaconda",
-      "url": "https://bjjgraph.org/Transitions/frame-and-posture-from-anaconda"
+      "url": "https://bjjgraph.org/Transitions/Frame-and-Posture-from-Anaconda"
     },
     {
       "@type": "ListItem",
       "position": 301,
       "name": "Frame and Shrimp from Knee on Belly",
-      "url": "https://bjjgraph.org/Transitions/frame-and-shrimp-from-knee-on-belly"
+      "url": "https://bjjgraph.org/Transitions/Frame-and-Shrimp-from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 302,
       "name": "Frame and Shrimp from S Mount",
-      "url": "https://bjjgraph.org/Transitions/frame-and-shrimp-from-s-mount"
+      "url": "https://bjjgraph.org/Transitions/Frame-and-Shrimp-from-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 303,
       "name": "Frame and Shrimp to Guard",
-      "url": "https://bjjgraph.org/Transitions/frame-and-shrimp-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Frame-and-Shrimp-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 304,
       "name": "Frame and Turn",
-      "url": "https://bjjgraph.org/Transitions/frame-and-turn"
+      "url": "https://bjjgraph.org/Transitions/Frame-and-Turn"
     },
     {
       "@type": "ListItem",
       "position": 305,
       "name": "Frame from Shoulder of Justice",
-      "url": "https://bjjgraph.org/Transitions/frame-from-shoulder-of-justice"
+      "url": "https://bjjgraph.org/Transitions/Frame-from-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 306,
       "name": "Frame from Side Control",
-      "url": "https://bjjgraph.org/Transitions/frame-from-side-control"
+      "url": "https://bjjgraph.org/Transitions/Frame-from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 307,
       "name": "Frame from Twister Side Control",
-      "url": "https://bjjgraph.org/Transitions/frame-from-twister-side-control"
+      "url": "https://bjjgraph.org/Transitions/Frame-from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 308,
       "name": "Frame from Ushiro Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/frame-from-ushiro-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Frame-from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 309,
       "name": "Frame to Guard from Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/frame-to-guard-from-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Frame-to-Guard-from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 310,
       "name": "Front Headlock to Anaconda",
-      "url": "https://bjjgraph.org/Transitions/front-headlock-to-anaconda"
+      "url": "https://bjjgraph.org/Transitions/Front-Headlock-to-Anaconda"
     },
     {
       "@type": "ListItem",
       "position": 311,
       "name": "Front Headlock to Back",
-      "url": "https://bjjgraph.org/Transitions/front-headlock-to-back"
+      "url": "https://bjjgraph.org/Transitions/Front-Headlock-to-Back"
     },
     {
       "@type": "ListItem",
       "position": 312,
       "name": "Front Headlock to Darce",
-      "url": "https://bjjgraph.org/Transitions/front-headlock-to-darce"
+      "url": "https://bjjgraph.org/Transitions/Front-Headlock-to-Darce"
     },
     {
       "@type": "ListItem",
       "position": 313,
       "name": "Front Headlock to Guillotine",
-      "url": "https://bjjgraph.org/Transitions/front-headlock-to-guillotine"
+      "url": "https://bjjgraph.org/Transitions/Front-Headlock-to-Guillotine"
     },
     {
       "@type": "ListItem",
       "position": 314,
       "name": "Ghost Escape from Side Control",
-      "url": "https://bjjgraph.org/Transitions/ghost-escape-from-side-control"
+      "url": "https://bjjgraph.org/Transitions/Ghost-Escape-from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 315,
       "name": "Gift Wrap",
-      "url": "https://bjjgraph.org/Transitions/gift-wrap"
+      "url": "https://bjjgraph.org/Transitions/Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 316,
       "name": "Gift Wrap Arm Recovery",
-      "url": "https://bjjgraph.org/Transitions/gift-wrap-arm-recovery"
+      "url": "https://bjjgraph.org/Transitions/Gift-Wrap-Arm-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 317,
       "name": "Gift Wrap Control",
-      "url": "https://bjjgraph.org/Transitions/gift-wrap-control"
+      "url": "https://bjjgraph.org/Transitions/Gift-Wrap-Control"
     },
     {
       "@type": "ListItem",
       "position": 318,
       "name": "Gift Wrap Maintenance",
-      "url": "https://bjjgraph.org/Transitions/gift-wrap-maintenance"
+      "url": "https://bjjgraph.org/Transitions/Gift-Wrap-Maintenance"
     },
     {
       "@type": "ListItem",
       "position": 319,
       "name": "Gift Wrap Transition",
-      "url": "https://bjjgraph.org/Transitions/gift-wrap-transition"
+      "url": "https://bjjgraph.org/Transitions/Gift-Wrap-Transition"
     },
     {
       "@type": "ListItem",
       "position": 320,
       "name": "Gift Wrap from Back",
-      "url": "https://bjjgraph.org/Transitions/gift-wrap-from-back"
+      "url": "https://bjjgraph.org/Transitions/Gift-Wrap-from-Back"
     },
     {
       "@type": "ListItem",
       "position": 321,
       "name": "Gift Wrap to Back",
-      "url": "https://bjjgraph.org/Transitions/gift-wrap-to-back"
+      "url": "https://bjjgraph.org/Transitions/Gift-Wrap-to-Back"
     },
     {
       "@type": "ListItem",
       "position": 322,
       "name": "Gift Wrap to Technical Mount",
-      "url": "https://bjjgraph.org/Transitions/gift-wrap-to-technical-mount"
+      "url": "https://bjjgraph.org/Transitions/Gift-Wrap-to-Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 323,
       "name": "Gogoplata",
-      "url": "https://bjjgraph.org/Transitions/gogoplata"
+      "url": "https://bjjgraph.org/Transitions/Gogoplata"
     },
     {
       "@type": "ListItem",
       "position": 324,
       "name": "Gogoplata to Armbar",
-      "url": "https://bjjgraph.org/Transitions/gogoplata-to-armbar"
+      "url": "https://bjjgraph.org/Transitions/Gogoplata-to-Armbar"
     },
     {
       "@type": "ListItem",
       "position": 325,
       "name": "Granby Roll to Guard",
-      "url": "https://bjjgraph.org/Transitions/granby-roll-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Granby-Roll-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 326,
       "name": "Grip Break",
-      "url": "https://bjjgraph.org/Transitions/grip-break"
+      "url": "https://bjjgraph.org/Transitions/Grip-Break"
     },
     {
       "@type": "ListItem",
       "position": 327,
       "name": "Grip Break and Face",
-      "url": "https://bjjgraph.org/Transitions/grip-break-and-face"
+      "url": "https://bjjgraph.org/Transitions/Grip-Break-and-Face"
     },
     {
       "@type": "ListItem",
       "position": 328,
       "name": "Grip Fight Escape from Rear Triangle",
-      "url": "https://bjjgraph.org/Transitions/grip-fight-escape-from-rear-triangle"
+      "url": "https://bjjgraph.org/Transitions/Grip-Fight-Escape-from-Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 329,
       "name": "Grip Strip from Buggy Choke",
-      "url": "https://bjjgraph.org/Transitions/grip-strip-from-buggy-choke"
+      "url": "https://bjjgraph.org/Transitions/Grip-Strip-from-Buggy-Choke"
     },
     {
       "@type": "ListItem",
       "position": 330,
       "name": "Guard Opening Sequence",
-      "url": "https://bjjgraph.org/Transitions/guard-opening-sequence"
+      "url": "https://bjjgraph.org/Transitions/Guard-Opening-Sequence"
     },
     {
       "@type": "ListItem",
       "position": 331,
       "name": "Guard Pass from Chill Dog",
-      "url": "https://bjjgraph.org/Transitions/guard-pass-from-chill-dog"
+      "url": "https://bjjgraph.org/Transitions/Guard-Pass-from-Chill-Dog"
     },
     {
       "@type": "ListItem",
       "position": 332,
       "name": "Guard Pass from Diamond Guard",
-      "url": "https://bjjgraph.org/Transitions/guard-pass-from-diamond-guard"
+      "url": "https://bjjgraph.org/Transitions/Guard-Pass-from-Diamond-Guard"
     },
     {
       "@type": "ListItem",
       "position": 333,
       "name": "Guard Pass from Leg Entanglement",
-      "url": "https://bjjgraph.org/Transitions/guard-pass-from-leg-entanglement"
+      "url": "https://bjjgraph.org/Transitions/Guard-Pass-from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 334,
       "name": "Guard Pass from New York Control",
-      "url": "https://bjjgraph.org/Transitions/guard-pass-from-new-york-control"
+      "url": "https://bjjgraph.org/Transitions/Guard-Pass-from-New-York-Control"
     },
     {
       "@type": "ListItem",
       "position": 335,
       "name": "Guard Pass from Standing Guard",
-      "url": "https://bjjgraph.org/Transitions/guard-pass-from-standing-guard"
+      "url": "https://bjjgraph.org/Transitions/Guard-Pass-from-Standing-Guard"
     },
     {
       "@type": "ListItem",
       "position": 336,
       "name": "Guard Pass from Williams Guard",
-      "url": "https://bjjgraph.org/Transitions/guard-pass-from-williams-guard"
+      "url": "https://bjjgraph.org/Transitions/Guard-Pass-from-Williams-Guard"
     },
     {
       "@type": "ListItem",
       "position": 337,
       "name": "Guard Pull",
-      "url": "https://bjjgraph.org/Transitions/guard-pull"
+      "url": "https://bjjgraph.org/Transitions/Guard-Pull"
     },
     {
       "@type": "ListItem",
       "position": 338,
       "name": "Guard Pull from Clinch",
-      "url": "https://bjjgraph.org/Transitions/guard-pull-from-clinch"
+      "url": "https://bjjgraph.org/Transitions/Guard-Pull-from-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 339,
       "name": "Guard Recovery from Combat Base",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-combat-base"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Combat-Base"
     },
     {
       "@type": "ListItem",
       "position": 340,
       "name": "Guard Recovery from Double Sleeve Guard",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-double-sleeve-guard"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Double-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 341,
       "name": "Guard Recovery from Double Unders",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-double-unders"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Double-Unders"
     },
     {
       "@type": "ListItem",
       "position": 342,
       "name": "Guard Recovery from Guillotine Control",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-guillotine-control"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 343,
       "name": "Guard Recovery from Hindulotine",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-hindulotine"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 344,
       "name": "Guard Recovery from Inside Ashi-Garami",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-inside-ashi-garami"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 345,
       "name": "Guard Recovery from Jailbreak",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-jailbreak"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Jailbreak"
     },
     {
       "@type": "ListItem",
       "position": 346,
       "name": "Guard Recovery from Leg Entanglement",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-leg-entanglement"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 347,
       "name": "Guard Recovery from Reverse Half Guard",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-reverse-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Reverse-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 348,
       "name": "Guard Recovery from Spider Guard",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-spider-guard"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 349,
       "name": "Guard Recovery from Squid Guard",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-squid-guard"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Squid-Guard"
     },
     {
       "@type": "ListItem",
       "position": 350,
       "name": "Guard Recovery from Triangle Control",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-triangle-control"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 351,
       "name": "Guard Recovery from Zombie",
-      "url": "https://bjjgraph.org/Transitions/guard-recovery-from-zombie"
+      "url": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Zombie"
     },
     {
       "@type": "ListItem",
       "position": 352,
       "name": "Guillotine Counter",
-      "url": "https://bjjgraph.org/Transitions/guillotine-counter"
+      "url": "https://bjjgraph.org/Transitions/Guillotine-Counter"
     },
     {
       "@type": "ListItem",
       "position": 353,
       "name": "Guillotine Defense",
-      "url": "https://bjjgraph.org/Transitions/guillotine-defense"
+      "url": "https://bjjgraph.org/Transitions/Guillotine-Defense"
     },
     {
       "@type": "ListItem",
       "position": 354,
       "name": "Guillotine Escape to Von Flue",
-      "url": "https://bjjgraph.org/Transitions/guillotine-escape-to-von-flue"
+      "url": "https://bjjgraph.org/Transitions/Guillotine-Escape-to-Von-Flue"
     },
     {
       "@type": "ListItem",
       "position": 355,
       "name": "Guillotine Escape via Posture",
-      "url": "https://bjjgraph.org/Transitions/guillotine-escape-via-posture"
+      "url": "https://bjjgraph.org/Transitions/Guillotine-Escape-via-Posture"
     },
     {
       "@type": "ListItem",
       "position": 356,
       "name": "Guillotine Setup",
-      "url": "https://bjjgraph.org/Transitions/guillotine-setup"
+      "url": "https://bjjgraph.org/Transitions/Guillotine-Setup"
     },
     {
       "@type": "ListItem",
       "position": 357,
       "name": "Guillotine from Turtle",
-      "url": "https://bjjgraph.org/Transitions/guillotine-from-turtle"
+      "url": "https://bjjgraph.org/Transitions/Guillotine-from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 358,
       "name": "Half Butterfly Sweep",
-      "url": "https://bjjgraph.org/Transitions/half-butterfly-sweep"
+      "url": "https://bjjgraph.org/Transitions/Half-Butterfly-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 359,
       "name": "Half Butterfly to Dogfight",
-      "url": "https://bjjgraph.org/Transitions/half-butterfly-to-dogfight"
+      "url": "https://bjjgraph.org/Transitions/Half-Butterfly-to-Dogfight"
     },
     {
       "@type": "ListItem",
       "position": 360,
       "name": "Half Guard Pass",
-      "url": "https://bjjgraph.org/Transitions/half-guard-pass"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-Pass"
     },
     {
       "@type": "ListItem",
       "position": 361,
       "name": "Half Guard Recovery",
-      "url": "https://bjjgraph.org/Transitions/half-guard-recovery"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 362,
       "name": "Half Guard Whizzer Counter",
-      "url": "https://bjjgraph.org/Transitions/half-guard-whizzer-counter"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-Whizzer-Counter"
     },
     {
       "@type": "ListItem",
       "position": 363,
       "name": "Half Guard to Back Take",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-back-take"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 364,
       "name": "Half Guard to Demi Guard",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-demi-guard"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Demi-Guard"
     },
     {
       "@type": "ListItem",
       "position": 365,
       "name": "Half Guard to Double Jump",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-double-jump"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Double-Jump"
     },
     {
       "@type": "ListItem",
       "position": 366,
       "name": "Half Guard to Flattened Half Guard",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-flattened-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Flattened-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 367,
       "name": "Half Guard to Jailbreak",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-jailbreak"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Jailbreak"
     },
     {
       "@type": "ListItem",
       "position": 368,
       "name": "Half Guard to K-Guard",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-k-guard"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-K-Guard"
     },
     {
       "@type": "ListItem",
       "position": 369,
       "name": "Half Guard to Kimura Trap",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-kimura-trap"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Kimura-Trap"
     },
     {
       "@type": "ListItem",
       "position": 370,
       "name": "Half Guard to Leg Hook",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-leg-hook"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Leg-Hook"
     },
     {
       "@type": "ListItem",
       "position": 371,
       "name": "Half Guard to Leg Weave",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-leg-weave"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Leg-Weave"
     },
     {
       "@type": "ListItem",
       "position": 372,
       "name": "Half Guard to Old School",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-old-school"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Old-School"
     },
     {
       "@type": "ListItem",
       "position": 373,
       "name": "Half Guard to Pocket Half Guard",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-pocket-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Pocket-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 374,
       "name": "Half Guard to Quarter Guard",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-quarter-guard"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Quarter-Guard"
     },
     {
       "@type": "ListItem",
       "position": 375,
       "name": "Half Guard to Triangle Escape Position",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-triangle-escape-position"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-Triangle-Escape-Position"
     },
     {
       "@type": "ListItem",
       "position": 376,
       "name": "Half Guard to X-Guard",
-      "url": "https://bjjgraph.org/Transitions/half-guard-to-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Half-Guard-to-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 377,
       "name": "Hand Control to Extract",
-      "url": "https://bjjgraph.org/Transitions/hand-control-to-extract"
+      "url": "https://bjjgraph.org/Transitions/Hand-Control-to-Extract"
     },
     {
       "@type": "ListItem",
       "position": 378,
       "name": "Hand Fight from Seat Belt Control",
-      "url": "https://bjjgraph.org/Transitions/hand-fight-from-seat-belt-control"
+      "url": "https://bjjgraph.org/Transitions/Hand-Fight-from-Seat-Belt-Control"
     },
     {
       "@type": "ListItem",
       "position": 379,
       "name": "Hand Fight to Turtle from Back",
-      "url": "https://bjjgraph.org/Transitions/hand-fight-to-turtle-from-back"
+      "url": "https://bjjgraph.org/Transitions/Hand-Fight-to-Turtle-from-Back"
     },
     {
       "@type": "ListItem",
       "position": 380,
       "name": "Hand Fighting from Back",
-      "url": "https://bjjgraph.org/Transitions/hand-fighting-from-back"
+      "url": "https://bjjgraph.org/Transitions/Hand-Fighting-from-Back"
     },
     {
       "@type": "ListItem",
       "position": 381,
       "name": "Harai Goshi",
-      "url": "https://bjjgraph.org/Transitions/harai-goshi"
+      "url": "https://bjjgraph.org/Transitions/Harai-Goshi"
     },
     {
       "@type": "ListItem",
       "position": 382,
       "name": "Harness Escape to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/harness-escape-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Harness-Escape-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 383,
       "name": "Harness to Body Lock",
-      "url": "https://bjjgraph.org/Transitions/harness-to-body-lock"
+      "url": "https://bjjgraph.org/Transitions/Harness-to-Body-Lock"
     },
     {
       "@type": "ListItem",
       "position": 384,
       "name": "Head Extraction to Posture",
-      "url": "https://bjjgraph.org/Transitions/head-extraction-to-posture"
+      "url": "https://bjjgraph.org/Transitions/Head-Extraction-to-Posture"
     },
     {
       "@type": "ListItem",
       "position": 385,
       "name": "Headquarters Pass",
-      "url": "https://bjjgraph.org/Transitions/headquarters-pass"
+      "url": "https://bjjgraph.org/Transitions/Headquarters-Pass"
     },
     {
       "@type": "ListItem",
       "position": 386,
       "name": "Heel Drag Escape",
-      "url": "https://bjjgraph.org/Transitions/heel-drag-escape"
+      "url": "https://bjjgraph.org/Transitions/Heel-Drag-Escape"
     },
     {
       "@type": "ListItem",
       "position": 387,
       "name": "Heel Grab Sweep",
-      "url": "https://bjjgraph.org/Transitions/heel-grab-sweep"
+      "url": "https://bjjgraph.org/Transitions/Heel-Grab-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 388,
       "name": "Heel Hook Defense Escape",
-      "url": "https://bjjgraph.org/Transitions/heel-hook-defense-escape"
+      "url": "https://bjjgraph.org/Transitions/Heel-Hook-Defense-Escape"
     },
     {
       "@type": "ListItem",
       "position": 389,
       "name": "Heel Strip from Ashi Garami",
-      "url": "https://bjjgraph.org/Transitions/heel-strip-from-ashi-garami"
+      "url": "https://bjjgraph.org/Transitions/Heel-Strip-from-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 390,
       "name": "High Crotch",
-      "url": "https://bjjgraph.org/Transitions/high-crotch"
+      "url": "https://bjjgraph.org/Transitions/High-Crotch"
     },
     {
       "@type": "ListItem",
       "position": 391,
       "name": "High Guard to Rubber Guard",
-      "url": "https://bjjgraph.org/Transitions/high-guard-to-rubber-guard"
+      "url": "https://bjjgraph.org/Transitions/High-Guard-to-Rubber-Guard"
     },
     {
       "@type": "ListItem",
       "position": 392,
       "name": "High Mount Transition",
-      "url": "https://bjjgraph.org/Transitions/high-mount-transition"
+      "url": "https://bjjgraph.org/Transitions/High-Mount-Transition"
     },
     {
       "@type": "ListItem",
       "position": 393,
       "name": "High Mount to S Mount",
-      "url": "https://bjjgraph.org/Transitions/high-mount-to-s-mount"
+      "url": "https://bjjgraph.org/Transitions/High-Mount-to-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 394,
       "name": "Hindu Control Head and Leg Release",
-      "url": "https://bjjgraph.org/Transitions/hindu-control-head-and-leg-release"
+      "url": "https://bjjgraph.org/Transitions/Hindu-Control-Head-and-Leg-Release"
     },
     {
       "@type": "ListItem",
       "position": 395,
       "name": "Hindu Control to Triangle",
-      "url": "https://bjjgraph.org/Transitions/hindu-control-to-triangle"
+      "url": "https://bjjgraph.org/Transitions/Hindu-Control-to-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 396,
       "name": "Hindulotine to Anaconda Choke",
-      "url": "https://bjjgraph.org/Transitions/hindulotine-to-anaconda-choke"
+      "url": "https://bjjgraph.org/Transitions/Hindulotine-to-Anaconda-Choke"
     },
     {
       "@type": "ListItem",
       "position": 397,
       "name": "Hip Bump Sweep",
-      "url": "https://bjjgraph.org/Transitions/hip-bump-sweep"
+      "url": "https://bjjgraph.org/Transitions/Hip-Bump-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 398,
       "name": "Hip Escape from Back Control",
-      "url": "https://bjjgraph.org/Transitions/hip-escape-from-back-control"
+      "url": "https://bjjgraph.org/Transitions/Hip-Escape-from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 399,
       "name": "Hip Escape from Cross Body Ride",
-      "url": "https://bjjgraph.org/Transitions/hip-escape-from-cross-body-ride"
+      "url": "https://bjjgraph.org/Transitions/Hip-Escape-from-Cross-Body-Ride"
     },
     {
       "@type": "ListItem",
       "position": 400,
       "name": "Hip Escape from Crucifix",
-      "url": "https://bjjgraph.org/Transitions/hip-escape-from-crucifix"
+      "url": "https://bjjgraph.org/Transitions/Hip-Escape-from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 401,
       "name": "Hip Escape from Front Headlock",
-      "url": "https://bjjgraph.org/Transitions/hip-escape-from-front-headlock"
+      "url": "https://bjjgraph.org/Transitions/Hip-Escape-from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 402,
       "name": "Hip Escape from Mounted Crucifix",
-      "url": "https://bjjgraph.org/Transitions/hip-escape-from-mounted-crucifix"
+      "url": "https://bjjgraph.org/Transitions/Hip-Escape-from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 403,
       "name": "Hip Escape from Russian Cowboy",
-      "url": "https://bjjgraph.org/Transitions/hip-escape-from-russian-cowboy"
+      "url": "https://bjjgraph.org/Transitions/Hip-Escape-from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 404,
       "name": "Hip Escape from Side Control",
-      "url": "https://bjjgraph.org/Transitions/hip-escape-from-side-control"
+      "url": "https://bjjgraph.org/Transitions/Hip-Escape-from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 405,
       "name": "Hip Escape from Truck",
-      "url": "https://bjjgraph.org/Transitions/hip-escape-from-truck"
+      "url": "https://bjjgraph.org/Transitions/Hip-Escape-from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 406,
       "name": "Hip Escape to Guard",
-      "url": "https://bjjgraph.org/Transitions/hip-escape-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Hip-Escape-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 407,
       "name": "Hip Escape to Turtle",
-      "url": "https://bjjgraph.org/Transitions/hip-escape-to-turtle"
+      "url": "https://bjjgraph.org/Transitions/Hip-Escape-to-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 408,
       "name": "Hip Rotation Defense",
-      "url": "https://bjjgraph.org/Transitions/hip-rotation-defense"
+      "url": "https://bjjgraph.org/Transitions/Hip-Rotation-Defense"
     },
     {
       "@type": "ListItem",
       "position": 409,
       "name": "Hip Rotation Escape from Electric Chair",
-      "url": "https://bjjgraph.org/Transitions/hip-rotation-escape-from-electric-chair"
+      "url": "https://bjjgraph.org/Transitions/Hip-Rotation-Escape-from-Electric-Chair"
     },
     {
       "@type": "ListItem",
       "position": 410,
       "name": "Hitchhiker Escape from Armbar",
-      "url": "https://bjjgraph.org/Transitions/hitchhiker-escape-from-armbar"
+      "url": "https://bjjgraph.org/Transitions/Hitchhiker-Escape-from-Armbar"
     },
     {
       "@type": "ListItem",
       "position": 411,
       "name": "Homer Simpson Sweep",
-      "url": "https://bjjgraph.org/Transitions/homer-simpson-sweep"
+      "url": "https://bjjgraph.org/Transitions/Homer-Simpson-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 412,
       "name": "Honey Hole to Saddle",
-      "url": "https://bjjgraph.org/Transitions/honey-hole-to-saddle"
+      "url": "https://bjjgraph.org/Transitions/Honey-Hole-to-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 413,
       "name": "Hook Sweep",
-      "url": "https://bjjgraph.org/Transitions/hook-sweep"
+      "url": "https://bjjgraph.org/Transitions/Hook-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 414,
       "name": "Inside Ashi Entry",
-      "url": "https://bjjgraph.org/Transitions/inside-ashi-entry"
+      "url": "https://bjjgraph.org/Transitions/Inside-Ashi-Entry"
     },
     {
       "@type": "ListItem",
       "position": 415,
       "name": "Inside Ashi to Outside Ashi",
-      "url": "https://bjjgraph.org/Transitions/inside-ashi-to-outside-ashi"
+      "url": "https://bjjgraph.org/Transitions/Inside-Ashi-to-Outside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 416,
       "name": "Inside Ashi-Garami to Cross Ashi",
-      "url": "https://bjjgraph.org/Transitions/inside-ashi-garami-to-cross-ashi"
+      "url": "https://bjjgraph.org/Transitions/Inside-Ashi-Garami-to-Cross-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 417,
       "name": "Inside Ashi-Garami to Honey Hole",
-      "url": "https://bjjgraph.org/Transitions/inside-ashi-garami-to-honey-hole"
+      "url": "https://bjjgraph.org/Transitions/Inside-Ashi-Garami-to-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 418,
       "name": "Inside Ashi-Garami to Ushiro Ashi",
-      "url": "https://bjjgraph.org/Transitions/inside-ashi-garami-to-ushiro-ashi"
+      "url": "https://bjjgraph.org/Transitions/Inside-Ashi-Garami-to-Ushiro-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 419,
       "name": "Inside Heel Hook from Ushiro",
-      "url": "https://bjjgraph.org/Transitions/inside-heel-hook-from-ushiro"
+      "url": "https://bjjgraph.org/Transitions/Inside-Heel-Hook-from-Ushiro"
     },
     {
       "@type": "ListItem",
       "position": 420,
       "name": "Inside Position Recovery",
-      "url": "https://bjjgraph.org/Transitions/inside-position-recovery"
+      "url": "https://bjjgraph.org/Transitions/Inside-Position-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 421,
       "name": "Inside Sankaku Heel Hook",
-      "url": "https://bjjgraph.org/Transitions/inside-sankaku-heel-hook"
+      "url": "https://bjjgraph.org/Transitions/Inside-Sankaku-Heel-Hook"
     },
     {
       "@type": "ListItem",
       "position": 422,
       "name": "Inside Sankaku to Saddle",
-      "url": "https://bjjgraph.org/Transitions/inside-sankaku-to-saddle"
+      "url": "https://bjjgraph.org/Transitions/Inside-Sankaku-to-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 423,
       "name": "Inversion Escape",
-      "url": "https://bjjgraph.org/Transitions/inversion-escape"
+      "url": "https://bjjgraph.org/Transitions/Inversion-Escape"
     },
     {
       "@type": "ListItem",
       "position": 424,
       "name": "Inversion Escape from Leg Entanglement",
-      "url": "https://bjjgraph.org/Transitions/inversion-escape-from-leg-entanglement"
+      "url": "https://bjjgraph.org/Transitions/Inversion-Escape-from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 425,
       "name": "Inversion from Headquarters",
-      "url": "https://bjjgraph.org/Transitions/inversion-from-headquarters"
+      "url": "https://bjjgraph.org/Transitions/Inversion-from-Headquarters"
     },
     {
       "@type": "ListItem",
       "position": 426,
       "name": "Inversion to Turtle",
-      "url": "https://bjjgraph.org/Transitions/inversion-to-turtle"
+      "url": "https://bjjgraph.org/Transitions/Inversion-to-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 427,
       "name": "Invert from Reverse Half Guard",
-      "url": "https://bjjgraph.org/Transitions/invert-from-reverse-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Invert-from-Reverse-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 428,
       "name": "Inverted Guard Elevation Sweep",
-      "url": "https://bjjgraph.org/Transitions/inverted-guard-elevation-sweep"
+      "url": "https://bjjgraph.org/Transitions/Inverted-Guard-Elevation-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 429,
       "name": "Inverted Lasso Sweep",
-      "url": "https://bjjgraph.org/Transitions/inverted-lasso-sweep"
+      "url": "https://bjjgraph.org/Transitions/Inverted-Lasso-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 430,
       "name": "Inverted Lasso to Lasso Guard",
-      "url": "https://bjjgraph.org/Transitions/inverted-lasso-to-lasso-guard"
+      "url": "https://bjjgraph.org/Transitions/Inverted-Lasso-to-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 431,
       "name": "Inverted Triangle",
-      "url": "https://bjjgraph.org/Transitions/inverted-triangle"
+      "url": "https://bjjgraph.org/Transitions/Inverted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 432,
       "name": "Invisible Collar Guard Reset",
-      "url": "https://bjjgraph.org/Transitions/invisible-collar-guard-reset"
+      "url": "https://bjjgraph.org/Transitions/Invisible-Collar-Guard-Reset"
     },
     {
       "@type": "ListItem",
       "position": 433,
       "name": "Invisible Collar Posture Recovery",
-      "url": "https://bjjgraph.org/Transitions/invisible-collar-posture-recovery"
+      "url": "https://bjjgraph.org/Transitions/Invisible-Collar-Posture-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 434,
       "name": "Invisible Collar to Chill Dog",
-      "url": "https://bjjgraph.org/Transitions/invisible-collar-to-chill-dog"
+      "url": "https://bjjgraph.org/Transitions/Invisible-Collar-to-Chill-Dog"
     },
     {
       "@type": "ListItem",
       "position": 435,
       "name": "Ippon Seoi Nage",
-      "url": "https://bjjgraph.org/Transitions/ippon-seoi-nage"
+      "url": "https://bjjgraph.org/Transitions/Ippon-Seoi-Nage"
     },
     {
       "@type": "ListItem",
       "position": 436,
       "name": "Jailbreak to Back Take",
-      "url": "https://bjjgraph.org/Transitions/jailbreak-to-back-take"
+      "url": "https://bjjgraph.org/Transitions/Jailbreak-to-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 437,
       "name": "Jailbreak to Deep Half Entry",
-      "url": "https://bjjgraph.org/Transitions/jailbreak-to-deep-half-entry"
+      "url": "https://bjjgraph.org/Transitions/Jailbreak-to-Deep-Half-Entry"
     },
     {
       "@type": "ListItem",
       "position": 438,
       "name": "Jailbreak to Turtle",
-      "url": "https://bjjgraph.org/Transitions/jailbreak-to-turtle"
+      "url": "https://bjjgraph.org/Transitions/Jailbreak-to-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 439,
       "name": "Japanese Necktie Setup",
-      "url": "https://bjjgraph.org/Transitions/japanese-necktie-setup"
+      "url": "https://bjjgraph.org/Transitions/Japanese-Necktie-Setup"
     },
     {
       "@type": "ListItem",
       "position": 440,
       "name": "John Wayne Sweep",
-      "url": "https://bjjgraph.org/Transitions/john-wayne-sweep"
+      "url": "https://bjjgraph.org/Transitions/John-Wayne-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 441,
       "name": "Jumping Guard",
-      "url": "https://bjjgraph.org/Transitions/jumping-guard"
+      "url": "https://bjjgraph.org/Transitions/Jumping-Guard"
     },
     {
       "@type": "ListItem",
       "position": 442,
       "name": "K-Guard Sweep",
-      "url": "https://bjjgraph.org/Transitions/k-guard-sweep"
+      "url": "https://bjjgraph.org/Transitions/K-Guard-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 443,
       "name": "K-Guard to Single Leg X",
-      "url": "https://bjjgraph.org/Transitions/k-guard-to-single-leg-x"
+      "url": "https://bjjgraph.org/Transitions/K-Guard-to-Single-Leg-X"
     },
     {
       "@type": "ListItem",
       "position": 444,
       "name": "KOB to Mount",
-      "url": "https://bjjgraph.org/Transitions/kob-to-mount"
+      "url": "https://bjjgraph.org/Transitions/KOB-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 445,
       "name": "KOB to Side Control",
-      "url": "https://bjjgraph.org/Transitions/kob-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/KOB-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 446,
       "name": "Kesa Gatame to Kuzure Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/kesa-gatame-to-kuzure-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Kesa-Gatame-to-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 447,
       "name": "Kesa Gatame to Mount",
-      "url": "https://bjjgraph.org/Transitions/kesa-gatame-to-mount"
+      "url": "https://bjjgraph.org/Transitions/Kesa-Gatame-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 448,
       "name": "Kesa Gatame to Side Control",
-      "url": "https://bjjgraph.org/Transitions/kesa-gatame-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Kesa-Gatame-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 449,
       "name": "Kesa Gatame to Ushiro Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/kesa-gatame-to-ushiro-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Kesa-Gatame-to-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 450,
       "name": "Kimura Counter via Roll",
-      "url": "https://bjjgraph.org/Transitions/kimura-counter-via-roll"
+      "url": "https://bjjgraph.org/Transitions/Kimura-Counter-via-Roll"
     },
     {
       "@type": "ListItem",
       "position": 451,
       "name": "Kimura Defense",
-      "url": "https://bjjgraph.org/Transitions/kimura-defense"
+      "url": "https://bjjgraph.org/Transitions/Kimura-Defense"
     },
     {
       "@type": "ListItem",
       "position": 452,
       "name": "Kimura Defense Arm Extraction",
-      "url": "https://bjjgraph.org/Transitions/kimura-defense-arm-extraction"
+      "url": "https://bjjgraph.org/Transitions/Kimura-Defense-Arm-Extraction"
     },
     {
       "@type": "ListItem",
       "position": 453,
       "name": "Kimura Sweep",
-      "url": "https://bjjgraph.org/Transitions/kimura-sweep"
+      "url": "https://bjjgraph.org/Transitions/Kimura-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 454,
       "name": "Kimura Trap to Ushiro Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/kimura-trap-to-ushiro-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Kimura-Trap-to-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 455,
       "name": "Kimura from Back",
-      "url": "https://bjjgraph.org/Transitions/kimura-from-back"
+      "url": "https://bjjgraph.org/Transitions/Kimura-from-Back"
     },
     {
       "@type": "ListItem",
       "position": 456,
       "name": "Kimura from Crab Ride",
-      "url": "https://bjjgraph.org/Transitions/kimura-from-crab-ride"
+      "url": "https://bjjgraph.org/Transitions/Kimura-from-Crab-Ride"
     },
     {
       "@type": "ListItem",
       "position": 457,
       "name": "Kimura from Diamond Guard",
-      "url": "https://bjjgraph.org/Transitions/kimura-from-diamond-guard"
+      "url": "https://bjjgraph.org/Transitions/Kimura-from-Diamond-Guard"
     },
     {
       "@type": "ListItem",
       "position": 458,
       "name": "Kimura on Trapped Arm",
-      "url": "https://bjjgraph.org/Transitions/kimura-on-trapped-arm"
+      "url": "https://bjjgraph.org/Transitions/Kimura-on-Trapped-Arm"
     },
     {
       "@type": "ListItem",
       "position": 459,
       "name": "Kimura to Back Take",
-      "url": "https://bjjgraph.org/Transitions/kimura-to-back-take"
+      "url": "https://bjjgraph.org/Transitions/Kimura-to-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 460,
       "name": "Kiss of the Dragon from RDLR",
-      "url": "https://bjjgraph.org/Transitions/kiss-of-the-dragon-from-rdlr"
+      "url": "https://bjjgraph.org/Transitions/Kiss-of-the-Dragon-from-RDLR"
     },
     {
       "@type": "ListItem",
       "position": 461,
       "name": "Knee Cut from Feet on Hips",
-      "url": "https://bjjgraph.org/Transitions/knee-cut-from-feet-on-hips"
+      "url": "https://bjjgraph.org/Transitions/Knee-Cut-from-Feet-on-Hips"
     },
     {
       "@type": "ListItem",
       "position": 462,
       "name": "Knee Cut from Headquarters",
-      "url": "https://bjjgraph.org/Transitions/knee-cut-from-headquarters"
+      "url": "https://bjjgraph.org/Transitions/Knee-Cut-from-Headquarters"
     },
     {
       "@type": "ListItem",
       "position": 463,
       "name": "Knee Extraction",
-      "url": "https://bjjgraph.org/Transitions/knee-extraction"
+      "url": "https://bjjgraph.org/Transitions/Knee-Extraction"
     },
     {
       "@type": "ListItem",
       "position": 464,
       "name": "Knee Pin from X-Guard",
-      "url": "https://bjjgraph.org/Transitions/knee-pin-from-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Knee-Pin-from-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 465,
       "name": "Knee Shield Half Guard to Z-Guard",
-      "url": "https://bjjgraph.org/Transitions/knee-shield-half-guard-to-z-guard"
+      "url": "https://bjjgraph.org/Transitions/Knee-Shield-Half-Guard-to-Z-Guard"
     },
     {
       "@type": "ListItem",
       "position": 466,
       "name": "Knee Shield Retention",
-      "url": "https://bjjgraph.org/Transitions/knee-shield-retention"
+      "url": "https://bjjgraph.org/Transitions/Knee-Shield-Retention"
     },
     {
       "@type": "ListItem",
       "position": 467,
       "name": "Knee Shield from Quarter Guard",
-      "url": "https://bjjgraph.org/Transitions/knee-shield-from-quarter-guard"
+      "url": "https://bjjgraph.org/Transitions/Knee-Shield-from-Quarter-Guard"
     },
     {
       "@type": "ListItem",
       "position": 468,
       "name": "Knee Shield to Closed Guard",
-      "url": "https://bjjgraph.org/Transitions/knee-shield-to-closed-guard"
+      "url": "https://bjjgraph.org/Transitions/Knee-Shield-to-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 469,
       "name": "Knee Slice Despite Lapel",
-      "url": "https://bjjgraph.org/Transitions/knee-slice-despite-lapel"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slice-Despite-Lapel"
     },
     {
       "@type": "ListItem",
       "position": 470,
       "name": "Knee Slice Pass",
-      "url": "https://bjjgraph.org/Transitions/knee-slice-pass"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slice-Pass"
     },
     {
       "@type": "ListItem",
       "position": 471,
       "name": "Knee Slice from Butterfly Half",
-      "url": "https://bjjgraph.org/Transitions/knee-slice-from-butterfly-half"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slice-from-Butterfly-Half"
     },
     {
       "@type": "ListItem",
       "position": 472,
       "name": "Knee Slice from Closed Guard",
-      "url": "https://bjjgraph.org/Transitions/knee-slice-from-closed-guard"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slice-from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 473,
       "name": "Knee Slice from DLR",
-      "url": "https://bjjgraph.org/Transitions/knee-slice-from-dlr"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slice-from-DLR"
     },
     {
       "@type": "ListItem",
       "position": 474,
       "name": "Knee Slice from Deep Half",
-      "url": "https://bjjgraph.org/Transitions/knee-slice-from-deep-half"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slice-from-Deep-Half"
     },
     {
       "@type": "ListItem",
       "position": 475,
       "name": "Knee Slice from Half",
-      "url": "https://bjjgraph.org/Transitions/knee-slice-from-half"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slice-from-Half"
     },
     {
       "@type": "ListItem",
       "position": 476,
       "name": "Knee Slice from Knee Shield",
-      "url": "https://bjjgraph.org/Transitions/knee-slice-from-knee-shield"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slice-from-Knee-Shield"
     },
     {
       "@type": "ListItem",
       "position": 477,
       "name": "Knee Slice from Reverse X-Guard",
-      "url": "https://bjjgraph.org/Transitions/knee-slice-from-reverse-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slice-from-Reverse-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 478,
       "name": "Knee Slice from Seated Guard",
-      "url": "https://bjjgraph.org/Transitions/knee-slice-from-seated-guard"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slice-from-Seated-Guard"
     },
     {
       "@type": "ListItem",
       "position": 479,
       "name": "Knee Slice from Z-Guard",
-      "url": "https://bjjgraph.org/Transitions/knee-slice-from-z-guard"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slice-from-Z-Guard"
     },
     {
       "@type": "ListItem",
       "position": 480,
       "name": "Knee Slide from Combat Base",
-      "url": "https://bjjgraph.org/Transitions/knee-slide-from-combat-base"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slide-from-Combat-Base"
     },
     {
       "@type": "ListItem",
       "position": 481,
       "name": "Knee Slide from Flattened Half",
-      "url": "https://bjjgraph.org/Transitions/knee-slide-from-flattened-half"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slide-from-Flattened-Half"
     },
     {
       "@type": "ListItem",
       "position": 482,
       "name": "Knee Slide from Jailbreak",
-      "url": "https://bjjgraph.org/Transitions/knee-slide-from-jailbreak"
+      "url": "https://bjjgraph.org/Transitions/Knee-Slide-from-Jailbreak"
     },
     {
       "@type": "ListItem",
       "position": 483,
       "name": "Knee Tap",
-      "url": "https://bjjgraph.org/Transitions/knee-tap"
+      "url": "https://bjjgraph.org/Transitions/Knee-Tap"
     },
     {
       "@type": "ListItem",
       "position": 484,
       "name": "Knee Through",
-      "url": "https://bjjgraph.org/Transitions/knee-through"
+      "url": "https://bjjgraph.org/Transitions/Knee-Through"
     },
     {
       "@type": "ListItem",
       "position": 485,
       "name": "Knee Through from Quarter",
-      "url": "https://bjjgraph.org/Transitions/knee-through-from-quarter"
+      "url": "https://bjjgraph.org/Transitions/Knee-Through-from-Quarter"
     },
     {
       "@type": "ListItem",
       "position": 486,
       "name": "Knee Torque Sweep",
-      "url": "https://bjjgraph.org/Transitions/knee-torque-sweep"
+      "url": "https://bjjgraph.org/Transitions/Knee-Torque-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 487,
       "name": "Knee on Belly",
-      "url": "https://bjjgraph.org/Transitions/knee-on-belly"
+      "url": "https://bjjgraph.org/Transitions/Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 488,
       "name": "Kneebar",
-      "url": "https://bjjgraph.org/Transitions/kneebar"
+      "url": "https://bjjgraph.org/Transitions/Kneebar"
     },
     {
       "@type": "ListItem",
       "position": 489,
       "name": "Kneebar Control Maintenance",
-      "url": "https://bjjgraph.org/Transitions/kneebar-control-maintenance"
+      "url": "https://bjjgraph.org/Transitions/Kneebar-Control-Maintenance"
     },
     {
       "@type": "ListItem",
       "position": 490,
       "name": "Kneebar Entry from Inverted Guard",
-      "url": "https://bjjgraph.org/Transitions/kneebar-entry-from-inverted-guard"
+      "url": "https://bjjgraph.org/Transitions/Kneebar-Entry-from-Inverted-Guard"
     },
     {
       "@type": "ListItem",
       "position": 491,
       "name": "Kneebar Setup",
-      "url": "https://bjjgraph.org/Transitions/kneebar-setup"
+      "url": "https://bjjgraph.org/Transitions/Kneebar-Setup"
     },
     {
       "@type": "ListItem",
       "position": 492,
       "name": "Kneebar entry",
-      "url": "https://bjjgraph.org/Transitions/kneebar-entry"
+      "url": "https://bjjgraph.org/Transitions/Kneebar-entry"
     },
     {
       "@type": "ListItem",
       "position": 493,
       "name": "Kneebar from Estima Lock",
-      "url": "https://bjjgraph.org/Transitions/kneebar-from-estima-lock"
+      "url": "https://bjjgraph.org/Transitions/Kneebar-from-Estima-Lock"
     },
     {
       "@type": "ListItem",
       "position": 494,
       "name": "Kneebar from Ushiro",
-      "url": "https://bjjgraph.org/Transitions/kneebar-from-ushiro"
+      "url": "https://bjjgraph.org/Transitions/Kneebar-from-Ushiro"
     },
     {
       "@type": "ListItem",
       "position": 495,
       "name": "Kneebar to 50-50 Transition",
-      "url": "https://bjjgraph.org/Transitions/kneebar-to-50-50-transition"
+      "url": "https://bjjgraph.org/Transitions/Kneebar-to-50-50-Transition"
     },
     {
       "@type": "ListItem",
       "position": 496,
       "name": "Kneebar to Ashi Garami",
-      "url": "https://bjjgraph.org/Transitions/kneebar-to-ashi-garami"
+      "url": "https://bjjgraph.org/Transitions/Kneebar-to-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 497,
       "name": "Kosoto Gake",
-      "url": "https://bjjgraph.org/Transitions/kosoto-gake"
+      "url": "https://bjjgraph.org/Transitions/Kosoto-Gake"
     },
     {
       "@type": "ListItem",
       "position": 498,
       "name": "Kosoto Gari",
-      "url": "https://bjjgraph.org/Transitions/kosoto-gari"
+      "url": "https://bjjgraph.org/Transitions/Kosoto-Gari"
     },
     {
       "@type": "ListItem",
       "position": 499,
       "name": "Kouchi Gari",
-      "url": "https://bjjgraph.org/Transitions/kouchi-gari"
+      "url": "https://bjjgraph.org/Transitions/Kouchi-Gari"
     },
     {
       "@type": "ListItem",
       "position": 500,
       "name": "Kuzure Kesa Gatame to Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/kuzure-kesa-gatame-to-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Kuzure-Kesa-Gatame-to-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 501,
       "name": "Kuzure Kesa Gatame to Mount",
-      "url": "https://bjjgraph.org/Transitions/kuzure-kesa-gatame-to-mount"
+      "url": "https://bjjgraph.org/Transitions/Kuzure-Kesa-Gatame-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 502,
       "name": "Lapel Clear from Demi Guard",
-      "url": "https://bjjgraph.org/Transitions/lapel-clear-from-demi-guard"
+      "url": "https://bjjgraph.org/Transitions/Lapel-Clear-from-Demi-Guard"
     },
     {
       "@type": "ListItem",
       "position": 503,
       "name": "Lapel Clear to Toreando Pass",
-      "url": "https://bjjgraph.org/Transitions/lapel-clear-to-toreando-pass"
+      "url": "https://bjjgraph.org/Transitions/Lapel-Clear-to-Toreando-Pass"
     },
     {
       "@type": "ListItem",
       "position": 504,
       "name": "Lapel Elevator Sweep",
-      "url": "https://bjjgraph.org/Transitions/lapel-elevator-sweep"
+      "url": "https://bjjgraph.org/Transitions/Lapel-Elevator-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 505,
       "name": "Lapel Grip Break and Posture Recovery",
-      "url": "https://bjjgraph.org/Transitions/lapel-grip-break-and-posture-recovery"
+      "url": "https://bjjgraph.org/Transitions/Lapel-Grip-Break-and-Posture-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 506,
       "name": "Lapel Guard to Piranha Guard",
-      "url": "https://bjjgraph.org/Transitions/lapel-guard-to-piranha-guard"
+      "url": "https://bjjgraph.org/Transitions/Lapel-Guard-to-Piranha-Guard"
     },
     {
       "@type": "ListItem",
       "position": 507,
       "name": "Lapel Omoplata Entry",
-      "url": "https://bjjgraph.org/Transitions/lapel-omoplata-entry"
+      "url": "https://bjjgraph.org/Transitions/Lapel-Omoplata-Entry"
     },
     {
       "@type": "ListItem",
       "position": 508,
       "name": "Lapel Strip from Worm Guard",
-      "url": "https://bjjgraph.org/Transitions/lapel-strip-from-worm-guard"
+      "url": "https://bjjgraph.org/Transitions/Lapel-Strip-from-Worm-Guard"
     },
     {
       "@type": "ListItem",
       "position": 509,
       "name": "Lapel Sweep to Back",
-      "url": "https://bjjgraph.org/Transitions/lapel-sweep-to-back"
+      "url": "https://bjjgraph.org/Transitions/Lapel-Sweep-to-Back"
     },
     {
       "@type": "ListItem",
       "position": 510,
       "name": "Lapel Triangle Setup",
-      "url": "https://bjjgraph.org/Transitions/lapel-triangle-setup"
+      "url": "https://bjjgraph.org/Transitions/Lapel-Triangle-Setup"
     },
     {
       "@type": "ListItem",
       "position": 511,
       "name": "Lapel to De La Riva",
-      "url": "https://bjjgraph.org/Transitions/lapel-to-de-la-riva"
+      "url": "https://bjjgraph.org/Transitions/Lapel-to-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 512,
       "name": "Lapel to Lasso Guard",
-      "url": "https://bjjgraph.org/Transitions/lapel-to-lasso-guard"
+      "url": "https://bjjgraph.org/Transitions/Lapel-to-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 513,
       "name": "Lapel to Spider Guard",
-      "url": "https://bjjgraph.org/Transitions/lapel-to-spider-guard"
+      "url": "https://bjjgraph.org/Transitions/Lapel-to-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 514,
       "name": "Lasso Guard Backstep Pass",
-      "url": "https://bjjgraph.org/Transitions/lasso-guard-backstep-pass"
+      "url": "https://bjjgraph.org/Transitions/Lasso-Guard-Backstep-Pass"
     },
     {
       "@type": "ListItem",
       "position": 515,
       "name": "Lasso Guard Pass",
-      "url": "https://bjjgraph.org/Transitions/lasso-guard-pass"
+      "url": "https://bjjgraph.org/Transitions/Lasso-Guard-Pass"
     },
     {
       "@type": "ListItem",
       "position": 516,
       "name": "Lasso Guard Stack Pass",
-      "url": "https://bjjgraph.org/Transitions/lasso-guard-stack-pass"
+      "url": "https://bjjgraph.org/Transitions/Lasso-Guard-Stack-Pass"
     },
     {
       "@type": "ListItem",
       "position": 517,
       "name": "Lasso Guard to Inverted Lasso Guard",
-      "url": "https://bjjgraph.org/Transitions/lasso-guard-to-inverted-lasso-guard"
+      "url": "https://bjjgraph.org/Transitions/Lasso-Guard-to-Inverted-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 518,
       "name": "Lasso Guard to Russian Leg Lasso",
-      "url": "https://bjjgraph.org/Transitions/lasso-guard-to-russian-leg-lasso"
+      "url": "https://bjjgraph.org/Transitions/Lasso-Guard-to-Russian-Leg-Lasso"
     },
     {
       "@type": "ListItem",
       "position": 519,
       "name": "Lasso Sweep",
-      "url": "https://bjjgraph.org/Transitions/lasso-sweep"
+      "url": "https://bjjgraph.org/Transitions/Lasso-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 520,
       "name": "Leg Drag Counter to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-counter-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-Counter-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 521,
       "name": "Leg Drag Escape to Closed Guard",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-escape-to-closed-guard"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-Escape-to-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 522,
       "name": "Leg Drag Pass",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-pass"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-Pass"
     },
     {
       "@type": "ListItem",
       "position": 523,
       "name": "Leg Drag Pass to Side Control",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-pass-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-Pass-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 524,
       "name": "Leg Drag While Clearing Lapel",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-while-clearing-lapel"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-While-Clearing-Lapel"
     },
     {
       "@type": "ListItem",
       "position": 525,
       "name": "Leg Drag from DLR",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-from-dlr"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-from-DLR"
     },
     {
       "@type": "ListItem",
       "position": 526,
       "name": "Leg Drag from Headquarters",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-from-headquarters"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-from-Headquarters"
     },
     {
       "@type": "ListItem",
       "position": 527,
       "name": "Leg Drag to Back Take",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-to-back-take"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-to-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 528,
       "name": "Leg Drag to Crucifix",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-to-crucifix"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-to-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 529,
       "name": "Leg Drag to Darce Setup",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-to-darce-setup"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-to-Darce-Setup"
     },
     {
       "@type": "ListItem",
       "position": 530,
       "name": "Leg Drag to Inside Ashi",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-to-inside-ashi"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-to-Inside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 531,
       "name": "Leg Drag to Knee on Belly",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-to-knee-on-belly"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-to-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 532,
       "name": "Leg Drag to Mount",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-to-mount"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 533,
       "name": "Leg Drag to North-South",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-to-north-south"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-to-North-South"
     },
     {
       "@type": "ListItem",
       "position": 534,
       "name": "Leg Drag to Technical Mount",
-      "url": "https://bjjgraph.org/Transitions/leg-drag-to-technical-mount"
+      "url": "https://bjjgraph.org/Transitions/Leg-Drag-to-Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 535,
       "name": "Leg Extraction",
-      "url": "https://bjjgraph.org/Transitions/leg-extraction"
+      "url": "https://bjjgraph.org/Transitions/Leg-Extraction"
     },
     {
       "@type": "ListItem",
       "position": 536,
       "name": "Leg Extraction Escape",
-      "url": "https://bjjgraph.org/Transitions/leg-extraction-escape"
+      "url": "https://bjjgraph.org/Transitions/Leg-Extraction-Escape"
     },
     {
       "@type": "ListItem",
       "position": 537,
       "name": "Leg Extraction Escape from Entanglement",
-      "url": "https://bjjgraph.org/Transitions/leg-extraction-escape-from-entanglement"
+      "url": "https://bjjgraph.org/Transitions/Leg-Extraction-Escape-from-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 538,
       "name": "Leg Extraction Pass",
-      "url": "https://bjjgraph.org/Transitions/leg-extraction-pass"
+      "url": "https://bjjgraph.org/Transitions/Leg-Extraction-Pass"
     },
     {
       "@type": "ListItem",
       "position": 539,
       "name": "Leg Extraction from Cross Ashi",
-      "url": "https://bjjgraph.org/Transitions/leg-extraction-from-cross-ashi"
+      "url": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Cross-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 540,
       "name": "Leg Extraction from Inside Ashi",
-      "url": "https://bjjgraph.org/Transitions/leg-extraction-from-inside-ashi"
+      "url": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Inside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 541,
       "name": "Leg Extraction from Lapel Wrap",
-      "url": "https://bjjgraph.org/Transitions/leg-extraction-from-lapel-wrap"
+      "url": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Lapel-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 542,
       "name": "Leg Extraction from Leg Knot",
-      "url": "https://bjjgraph.org/Transitions/leg-extraction-from-leg-knot"
+      "url": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Leg-Knot"
     },
     {
       "@type": "ListItem",
       "position": 543,
       "name": "Leg Extraction from Truck",
-      "url": "https://bjjgraph.org/Transitions/leg-extraction-from-truck"
+      "url": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 544,
       "name": "Leg Extraction to Combat Base",
-      "url": "https://bjjgraph.org/Transitions/leg-extraction-to-combat-base"
+      "url": "https://bjjgraph.org/Transitions/Leg-Extraction-to-Combat-Base"
     },
     {
       "@type": "ListItem",
       "position": 545,
       "name": "Leg Extraction to Guard",
-      "url": "https://bjjgraph.org/Transitions/leg-extraction-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Leg-Extraction-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 546,
       "name": "Leg Hook to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/leg-hook-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Leg-Hook-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 547,
       "name": "Leg Hook to Side Control",
-      "url": "https://bjjgraph.org/Transitions/leg-hook-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Leg-Hook-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 548,
       "name": "Leg Pummeling from Saddle",
-      "url": "https://bjjgraph.org/Transitions/leg-pummeling-from-saddle"
+      "url": "https://bjjgraph.org/Transitions/Leg-Pummeling-from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 549,
       "name": "Leg Recovery to De La Riva",
-      "url": "https://bjjgraph.org/Transitions/leg-recovery-to-de-la-riva"
+      "url": "https://bjjgraph.org/Transitions/Leg-Recovery-to-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 550,
       "name": "Leg Weave Escape to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/leg-weave-escape-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Leg-Weave-Escape-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 551,
       "name": "Leg Weave Pass",
-      "url": "https://bjjgraph.org/Transitions/leg-weave-pass"
+      "url": "https://bjjgraph.org/Transitions/Leg-Weave-Pass"
     },
     {
       "@type": "ListItem",
       "position": 552,
       "name": "Level Change Takedown",
-      "url": "https://bjjgraph.org/Transitions/level-change-takedown"
+      "url": "https://bjjgraph.org/Transitions/Level-Change-Takedown"
     },
     {
       "@type": "ListItem",
       "position": 553,
       "name": "Limp Leg Escape to Pass",
-      "url": "https://bjjgraph.org/Transitions/limp-leg-escape-to-pass"
+      "url": "https://bjjgraph.org/Transitions/Limp-Leg-Escape-to-Pass"
     },
     {
       "@type": "ListItem",
       "position": 554,
       "name": "Limp leg extraction to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/limp-leg-extraction-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Limp-leg-extraction-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 555,
       "name": "Lockdown Break and Pass",
-      "url": "https://bjjgraph.org/Transitions/lockdown-break-and-pass"
+      "url": "https://bjjgraph.org/Transitions/Lockdown-Break-and-Pass"
     },
     {
       "@type": "ListItem",
       "position": 556,
       "name": "Lockdown Break from Z-Lock",
-      "url": "https://bjjgraph.org/Transitions/lockdown-break-from-z-lock"
+      "url": "https://bjjgraph.org/Transitions/Lockdown-Break-from-Z-Lock"
     },
     {
       "@type": "ListItem",
       "position": 557,
       "name": "Lockdown Escape to Half Guard Pass",
-      "url": "https://bjjgraph.org/Transitions/lockdown-escape-to-half-guard-pass"
+      "url": "https://bjjgraph.org/Transitions/Lockdown-Escape-to-Half-Guard-Pass"
     },
     {
       "@type": "ListItem",
       "position": 558,
       "name": "Lockdown Recovery",
-      "url": "https://bjjgraph.org/Transitions/lockdown-recovery"
+      "url": "https://bjjgraph.org/Transitions/Lockdown-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 559,
       "name": "Lockdown Whizzer Pass",
-      "url": "https://bjjgraph.org/Transitions/lockdown-whizzer-pass"
+      "url": "https://bjjgraph.org/Transitions/Lockdown-Whizzer-Pass"
     },
     {
       "@type": "ListItem",
       "position": 560,
       "name": "Lockdown to Vaporizer",
-      "url": "https://bjjgraph.org/Transitions/lockdown-to-vaporizer"
+      "url": "https://bjjgraph.org/Transitions/Lockdown-to-Vaporizer"
     },
     {
       "@type": "ListItem",
       "position": 561,
       "name": "Lockdown to Z-Lock Half Guard",
-      "url": "https://bjjgraph.org/Transitions/lockdown-to-z-lock-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Lockdown-to-Z-Lock-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 562,
       "name": "Long Step Around Ringworm",
-      "url": "https://bjjgraph.org/Transitions/long-step-around-ringworm"
+      "url": "https://bjjgraph.org/Transitions/Long-Step-Around-Ringworm"
     },
     {
       "@type": "ListItem",
       "position": 563,
       "name": "Long Step Pass",
-      "url": "https://bjjgraph.org/Transitions/long-step-pass"
+      "url": "https://bjjgraph.org/Transitions/Long-Step-Pass"
     },
     {
       "@type": "ListItem",
       "position": 564,
       "name": "Lumberjack Sweep",
-      "url": "https://bjjgraph.org/Transitions/lumberjack-sweep"
+      "url": "https://bjjgraph.org/Transitions/Lumberjack-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 565,
       "name": "Mat Return from Standing Rear Clinch",
-      "url": "https://bjjgraph.org/Transitions/mat-return-from-standing-rear-clinch"
+      "url": "https://bjjgraph.org/Transitions/Mat-Return-from-Standing-Rear-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 566,
       "name": "Mat Return to Back Mount",
-      "url": "https://bjjgraph.org/Transitions/mat-return-to-back-mount"
+      "url": "https://bjjgraph.org/Transitions/Mat-Return-to-Back-Mount"
     },
     {
       "@type": "ListItem",
       "position": 567,
       "name": "Matrix Back Take",
-      "url": "https://bjjgraph.org/Transitions/matrix-back-take"
+      "url": "https://bjjgraph.org/Transitions/Matrix-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 568,
       "name": "Matrix to Back Control",
-      "url": "https://bjjgraph.org/Transitions/matrix-to-back-control"
+      "url": "https://bjjgraph.org/Transitions/Matrix-to-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 569,
       "name": "Matrix to Side Control",
-      "url": "https://bjjgraph.org/Transitions/matrix-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Matrix-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 570,
       "name": "Meathook Entry from Rubber Guard",
-      "url": "https://bjjgraph.org/Transitions/meathook-entry-from-rubber-guard"
+      "url": "https://bjjgraph.org/Transitions/Meathook-Entry-from-Rubber-Guard"
     },
     {
       "@type": "ListItem",
       "position": 571,
       "name": "Meathook to Gogoplata Control",
-      "url": "https://bjjgraph.org/Transitions/meathook-to-gogoplata-control"
+      "url": "https://bjjgraph.org/Transitions/Meathook-to-Gogoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 572,
       "name": "Mission Control Entry from Rubber Guard",
-      "url": "https://bjjgraph.org/Transitions/mission-control-entry-from-rubber-guard"
+      "url": "https://bjjgraph.org/Transitions/Mission-Control-Entry-from-Rubber-Guard"
     },
     {
       "@type": "ListItem",
       "position": 573,
       "name": "Mission Control Recovery",
-      "url": "https://bjjgraph.org/Transitions/mission-control-recovery"
+      "url": "https://bjjgraph.org/Transitions/Mission-Control-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 574,
       "name": "Morote Seoi Nage",
-      "url": "https://bjjgraph.org/Transitions/morote-seoi-nage"
+      "url": "https://bjjgraph.org/Transitions/Morote-Seoi-Nage"
     },
     {
       "@type": "ListItem",
       "position": 575,
       "name": "Mount Control",
-      "url": "https://bjjgraph.org/Transitions/mount-control"
+      "url": "https://bjjgraph.org/Transitions/Mount-Control"
     },
     {
       "@type": "ListItem",
       "position": 576,
       "name": "Mount Escape to Half Guard Back Take",
-      "url": "https://bjjgraph.org/Transitions/mount-escape-to-half-guard-back-take"
+      "url": "https://bjjgraph.org/Transitions/Mount-Escape-to-Half-Guard-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 577,
       "name": "Mount to 3-4 Mount",
-      "url": "https://bjjgraph.org/Transitions/mount-to-3-4-mount"
+      "url": "https://bjjgraph.org/Transitions/Mount-to-3-4-Mount"
     },
     {
       "@type": "ListItem",
       "position": 578,
       "name": "Mount to Armbar",
-      "url": "https://bjjgraph.org/Transitions/mount-to-armbar"
+      "url": "https://bjjgraph.org/Transitions/Mount-to-Armbar"
     },
     {
       "@type": "ListItem",
       "position": 579,
       "name": "Mount to Knee on Belly",
-      "url": "https://bjjgraph.org/Transitions/mount-to-knee-on-belly"
+      "url": "https://bjjgraph.org/Transitions/Mount-to-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 580,
       "name": "Mount to Modified Mount",
-      "url": "https://bjjgraph.org/Transitions/mount-to-modified-mount"
+      "url": "https://bjjgraph.org/Transitions/Mount-to-Modified-Mount"
     },
     {
       "@type": "ListItem",
       "position": 581,
       "name": "Mount to Technical Mount",
-      "url": "https://bjjgraph.org/Transitions/mount-to-technical-mount"
+      "url": "https://bjjgraph.org/Transitions/Mount-to-Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 582,
       "name": "Mounted Crucifix Entry",
-      "url": "https://bjjgraph.org/Transitions/mounted-crucifix-entry"
+      "url": "https://bjjgraph.org/Transitions/Mounted-Crucifix-Entry"
     },
     {
       "@type": "ListItem",
       "position": 583,
       "name": "Mounted Crucifix to S Mount",
-      "url": "https://bjjgraph.org/Transitions/mounted-crucifix-to-s-mount"
+      "url": "https://bjjgraph.org/Transitions/Mounted-Crucifix-to-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 584,
       "name": "Mounted Triangle",
-      "url": "https://bjjgraph.org/Transitions/mounted-triangle"
+      "url": "https://bjjgraph.org/Transitions/Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 585,
       "name": "Mounted Triangle Squeeze",
-      "url": "https://bjjgraph.org/Transitions/mounted-triangle-squeeze"
+      "url": "https://bjjgraph.org/Transitions/Mounted-Triangle-Squeeze"
     },
     {
       "@type": "ListItem",
       "position": 586,
       "name": "Mounted Triangle to S Mount",
-      "url": "https://bjjgraph.org/Transitions/mounted-triangle-to-s-mount"
+      "url": "https://bjjgraph.org/Transitions/Mounted-Triangle-to-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 587,
       "name": "Muscle Sweep",
-      "url": "https://bjjgraph.org/Transitions/muscle-sweep"
+      "url": "https://bjjgraph.org/Transitions/Muscle-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 588,
       "name": "New York Control Entry from Rubber Guard",
-      "url": "https://bjjgraph.org/Transitions/new-york-control-entry-from-rubber-guard"
+      "url": "https://bjjgraph.org/Transitions/New-York-Control-Entry-from-Rubber-Guard"
     },
     {
       "@type": "ListItem",
       "position": 589,
       "name": "New York Control Escape",
-      "url": "https://bjjgraph.org/Transitions/new-york-control-escape"
+      "url": "https://bjjgraph.org/Transitions/New-York-Control-Escape"
     },
     {
       "@type": "ListItem",
       "position": 590,
       "name": "New York Control to Invisible Collar",
-      "url": "https://bjjgraph.org/Transitions/new-york-control-to-invisible-collar"
+      "url": "https://bjjgraph.org/Transitions/New-York-Control-to-Invisible-Collar"
     },
     {
       "@type": "ListItem",
       "position": 591,
       "name": "New York Entry from Rubber Guard",
-      "url": "https://bjjgraph.org/Transitions/new-york-entry-from-rubber-guard"
+      "url": "https://bjjgraph.org/Transitions/New-York-Entry-from-Rubber-Guard"
     },
     {
       "@type": "ListItem",
       "position": 592,
       "name": "New York Pass to Side Control",
-      "url": "https://bjjgraph.org/Transitions/new-york-pass-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/New-York-Pass-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 593,
       "name": "New York to Invisible Collar",
-      "url": "https://bjjgraph.org/Transitions/new-york-to-invisible-collar"
+      "url": "https://bjjgraph.org/Transitions/New-York-to-Invisible-Collar"
     },
     {
       "@type": "ListItem",
       "position": 594,
       "name": "North-South Escape",
-      "url": "https://bjjgraph.org/Transitions/north-south-escape"
+      "url": "https://bjjgraph.org/Transitions/North-South-Escape"
     },
     {
       "@type": "ListItem",
       "position": 595,
       "name": "North-South Recovery from Jailbreak",
-      "url": "https://bjjgraph.org/Transitions/north-south-recovery-from-jailbreak"
+      "url": "https://bjjgraph.org/Transitions/North-South-Recovery-from-Jailbreak"
     },
     {
       "@type": "ListItem",
       "position": 596,
       "name": "North-South to Kimura",
-      "url": "https://bjjgraph.org/Transitions/north-south-to-kimura"
+      "url": "https://bjjgraph.org/Transitions/North-South-to-Kimura"
     },
     {
       "@type": "ListItem",
       "position": 597,
       "name": "Old School Pass",
-      "url": "https://bjjgraph.org/Transitions/old-school-pass"
+      "url": "https://bjjgraph.org/Transitions/Old-School-Pass"
     },
     {
       "@type": "ListItem",
       "position": 598,
       "name": "Old School Position Sweep",
-      "url": "https://bjjgraph.org/Transitions/old-school-position-sweep"
+      "url": "https://bjjgraph.org/Transitions/Old-School-Position-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 599,
       "name": "Old School Sweep",
-      "url": "https://bjjgraph.org/Transitions/old-school-sweep"
+      "url": "https://bjjgraph.org/Transitions/Old-School-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 600,
       "name": "Old School to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/old-school-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Old-School-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 601,
       "name": "Omoplata Sweep",
-      "url": "https://bjjgraph.org/Transitions/omoplata-sweep"
+      "url": "https://bjjgraph.org/Transitions/Omoplata-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 602,
       "name": "Omoplata from Lasso",
-      "url": "https://bjjgraph.org/Transitions/omoplata-from-lasso"
+      "url": "https://bjjgraph.org/Transitions/Omoplata-from-Lasso"
     },
     {
       "@type": "ListItem",
       "position": 603,
       "name": "Omoplata to Back",
-      "url": "https://bjjgraph.org/Transitions/omoplata-to-back"
+      "url": "https://bjjgraph.org/Transitions/Omoplata-to-Back"
     },
     {
       "@type": "ListItem",
       "position": 604,
       "name": "Omoplata to Sweep",
-      "url": "https://bjjgraph.org/Transitions/omoplata-to-sweep"
+      "url": "https://bjjgraph.org/Transitions/Omoplata-to-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 605,
       "name": "Open Guard to Collar Sleeve Guard",
-      "url": "https://bjjgraph.org/Transitions/open-guard-to-collar-sleeve-guard"
+      "url": "https://bjjgraph.org/Transitions/Open-Guard-to-Collar-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 606,
       "name": "Open Guard to De La Riva",
-      "url": "https://bjjgraph.org/Transitions/open-guard-to-de-la-riva"
+      "url": "https://bjjgraph.org/Transitions/Open-Guard-to-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 607,
       "name": "Open Guard to Deep Half",
-      "url": "https://bjjgraph.org/Transitions/open-guard-to-deep-half"
+      "url": "https://bjjgraph.org/Transitions/Open-Guard-to-Deep-Half"
     },
     {
       "@type": "ListItem",
       "position": 608,
       "name": "Open Guard to Demi Guard",
-      "url": "https://bjjgraph.org/Transitions/open-guard-to-demi-guard"
+      "url": "https://bjjgraph.org/Transitions/Open-Guard-to-Demi-Guard"
     },
     {
       "@type": "ListItem",
       "position": 609,
       "name": "Open Guard to Double Sleeve Guard",
-      "url": "https://bjjgraph.org/Transitions/open-guard-to-double-sleeve-guard"
+      "url": "https://bjjgraph.org/Transitions/Open-Guard-to-Double-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 610,
       "name": "Open Guard to Double Unders",
-      "url": "https://bjjgraph.org/Transitions/open-guard-to-double-unders"
+      "url": "https://bjjgraph.org/Transitions/Open-Guard-to-Double-Unders"
     },
     {
       "@type": "ListItem",
       "position": 611,
       "name": "Open Guard to Feet on Hips Guard",
-      "url": "https://bjjgraph.org/Transitions/open-guard-to-feet-on-hips-guard"
+      "url": "https://bjjgraph.org/Transitions/Open-Guard-to-Feet-on-Hips-Guard"
     },
     {
       "@type": "ListItem",
       "position": 612,
       "name": "Osoto Gari",
-      "url": "https://bjjgraph.org/Transitions/osoto-gari"
+      "url": "https://bjjgraph.org/Transitions/Osoto-Gari"
     },
     {
       "@type": "ListItem",
       "position": 613,
       "name": "Ouchi Gari",
-      "url": "https://bjjgraph.org/Transitions/ouchi-gari"
+      "url": "https://bjjgraph.org/Transitions/Ouchi-Gari"
     },
     {
       "@type": "ListItem",
       "position": 614,
       "name": "Outside Ashi Entry",
-      "url": "https://bjjgraph.org/Transitions/outside-ashi-entry"
+      "url": "https://bjjgraph.org/Transitions/Outside-Ashi-Entry"
     },
     {
       "@type": "ListItem",
       "position": 615,
       "name": "Outside Ashi to Inside Ashi",
-      "url": "https://bjjgraph.org/Transitions/outside-ashi-to-inside-ashi"
+      "url": "https://bjjgraph.org/Transitions/Outside-Ashi-to-Inside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 616,
       "name": "Outside Ashi to Leg Knot",
-      "url": "https://bjjgraph.org/Transitions/outside-ashi-to-leg-knot"
+      "url": "https://bjjgraph.org/Transitions/Outside-Ashi-to-Leg-Knot"
     },
     {
       "@type": "ListItem",
       "position": 617,
       "name": "Outside Heel Hook Adjustment",
-      "url": "https://bjjgraph.org/Transitions/outside-heel-hook-adjustment"
+      "url": "https://bjjgraph.org/Transitions/Outside-Heel-Hook-Adjustment"
     },
     {
       "@type": "ListItem",
       "position": 618,
       "name": "Outside to Ushiro Ashi",
-      "url": "https://bjjgraph.org/Transitions/outside-to-ushiro-ashi"
+      "url": "https://bjjgraph.org/Transitions/Outside-to-Ushiro-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 619,
       "name": "Over-Under Pass",
-      "url": "https://bjjgraph.org/Transitions/over-under-pass"
+      "url": "https://bjjgraph.org/Transitions/Over-Under-Pass"
     },
     {
       "@type": "ListItem",
       "position": 620,
       "name": "Overhook Control Sweep",
-      "url": "https://bjjgraph.org/Transitions/overhook-control-sweep"
+      "url": "https://bjjgraph.org/Transitions/Overhook-Control-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 621,
       "name": "Overhook Escape",
-      "url": "https://bjjgraph.org/Transitions/overhook-escape"
+      "url": "https://bjjgraph.org/Transitions/Overhook-Escape"
     },
     {
       "@type": "ListItem",
       "position": 622,
       "name": "Overhook Extraction",
-      "url": "https://bjjgraph.org/Transitions/overhook-extraction"
+      "url": "https://bjjgraph.org/Transitions/Overhook-Extraction"
     },
     {
       "@type": "ListItem",
       "position": 623,
       "name": "Overhook Guard Sweep",
-      "url": "https://bjjgraph.org/Transitions/overhook-guard-sweep"
+      "url": "https://bjjgraph.org/Transitions/Overhook-Guard-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 624,
       "name": "Overhook Pass to Side Control",
-      "url": "https://bjjgraph.org/Transitions/overhook-pass-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Overhook-Pass-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 625,
       "name": "Overhook Strip from Diamond Guard",
-      "url": "https://bjjgraph.org/Transitions/overhook-strip-from-diamond-guard"
+      "url": "https://bjjgraph.org/Transitions/Overhook-Strip-from-Diamond-Guard"
     },
     {
       "@type": "ListItem",
       "position": 626,
       "name": "Overhook Sweep",
-      "url": "https://bjjgraph.org/Transitions/overhook-sweep"
+      "url": "https://bjjgraph.org/Transitions/Overhook-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 627,
       "name": "Overhook to Closed Guard",
-      "url": "https://bjjgraph.org/Transitions/overhook-to-closed-guard"
+      "url": "https://bjjgraph.org/Transitions/Overhook-to-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 628,
       "name": "Overhook to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/overhook-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Overhook-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 629,
       "name": "Pass Butterfly Hook Control",
-      "url": "https://bjjgraph.org/Transitions/pass-butterfly-hook-control"
+      "url": "https://bjjgraph.org/Transitions/Pass-Butterfly-Hook-Control"
     },
     {
       "@type": "ListItem",
       "position": 630,
       "name": "Pass Collar Sleeve Guard",
-      "url": "https://bjjgraph.org/Transitions/pass-collar-sleeve-guard"
+      "url": "https://bjjgraph.org/Transitions/Pass-Collar-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 631,
       "name": "Pass Double Sleeve Guard",
-      "url": "https://bjjgraph.org/Transitions/pass-double-sleeve-guard"
+      "url": "https://bjjgraph.org/Transitions/Pass-Double-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 632,
       "name": "Pass Feet on Hips Guard",
-      "url": "https://bjjgraph.org/Transitions/pass-feet-on-hips-guard"
+      "url": "https://bjjgraph.org/Transitions/Pass-Feet-on-Hips-Guard"
     },
     {
       "@type": "ListItem",
       "position": 633,
       "name": "Pass Half Butterfly",
-      "url": "https://bjjgraph.org/Transitions/pass-half-butterfly"
+      "url": "https://bjjgraph.org/Transitions/Pass-Half-Butterfly"
     },
     {
       "@type": "ListItem",
       "position": 634,
       "name": "Pass Inverted Lasso Guard",
-      "url": "https://bjjgraph.org/Transitions/pass-inverted-lasso-guard"
+      "url": "https://bjjgraph.org/Transitions/Pass-Inverted-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 635,
       "name": "Pass K-Guard",
-      "url": "https://bjjgraph.org/Transitions/pass-k-guard"
+      "url": "https://bjjgraph.org/Transitions/Pass-K-Guard"
     },
     {
       "@type": "ListItem",
       "position": 636,
       "name": "Pass Overhook Guard",
-      "url": "https://bjjgraph.org/Transitions/pass-overhook-guard"
+      "url": "https://bjjgraph.org/Transitions/Pass-Overhook-Guard"
     },
     {
       "@type": "ListItem",
       "position": 637,
       "name": "Pass Piranha Guard",
-      "url": "https://bjjgraph.org/Transitions/pass-piranha-guard"
+      "url": "https://bjjgraph.org/Transitions/Pass-Piranha-Guard"
     },
     {
       "@type": "ListItem",
       "position": 638,
       "name": "Pass Pocket Half",
-      "url": "https://bjjgraph.org/Transitions/pass-pocket-half"
+      "url": "https://bjjgraph.org/Transitions/Pass-Pocket-Half"
     },
     {
       "@type": "ListItem",
       "position": 639,
       "name": "Pass Reverse Half",
-      "url": "https://bjjgraph.org/Transitions/pass-reverse-half"
+      "url": "https://bjjgraph.org/Transitions/Pass-Reverse-Half"
     },
     {
       "@type": "ListItem",
       "position": 640,
       "name": "Pass Russian Leg Lasso",
-      "url": "https://bjjgraph.org/Transitions/pass-russian-leg-lasso"
+      "url": "https://bjjgraph.org/Transitions/Pass-Russian-Leg-Lasso"
     },
     {
       "@type": "ListItem",
       "position": 641,
       "name": "Pass Shin-to-Shin Guard",
-      "url": "https://bjjgraph.org/Transitions/pass-shin-to-shin-guard"
+      "url": "https://bjjgraph.org/Transitions/Pass-Shin-to-Shin-Guard"
     },
     {
       "@type": "ListItem",
       "position": 642,
       "name": "Pass Squid Guard",
-      "url": "https://bjjgraph.org/Transitions/pass-squid-guard"
+      "url": "https://bjjgraph.org/Transitions/Pass-Squid-Guard"
     },
     {
       "@type": "ListItem",
       "position": 643,
       "name": "Pass Vaporizer Position",
-      "url": "https://bjjgraph.org/Transitions/pass-vaporizer-position"
+      "url": "https://bjjgraph.org/Transitions/Pass-Vaporizer-Position"
     },
     {
       "@type": "ListItem",
       "position": 644,
       "name": "Pass Z-Guard",
-      "url": "https://bjjgraph.org/Transitions/pass-z-guard"
+      "url": "https://bjjgraph.org/Transitions/Pass-Z-Guard"
     },
     {
       "@type": "ListItem",
       "position": 645,
       "name": "Pass Z-Lock",
-      "url": "https://bjjgraph.org/Transitions/pass-z-lock"
+      "url": "https://bjjgraph.org/Transitions/Pass-Z-Lock"
     },
     {
       "@type": "ListItem",
       "position": 646,
       "name": "Pass from Demi Guard",
-      "url": "https://bjjgraph.org/Transitions/pass-from-demi-guard"
+      "url": "https://bjjgraph.org/Transitions/Pass-from-Demi-Guard"
     },
     {
       "@type": "ListItem",
       "position": 647,
       "name": "Pass to Side Control",
-      "url": "https://bjjgraph.org/Transitions/pass-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Pass-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 648,
       "name": "Pendulum Sweep",
-      "url": "https://bjjgraph.org/Transitions/pendulum-sweep"
+      "url": "https://bjjgraph.org/Transitions/Pendulum-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 649,
       "name": "Peruvian Necktie Setup",
-      "url": "https://bjjgraph.org/Transitions/peruvian-necktie-setup"
+      "url": "https://bjjgraph.org/Transitions/Peruvian-Necktie-Setup"
     },
     {
       "@type": "ListItem",
       "position": 650,
       "name": "Peterson Roll",
-      "url": "https://bjjgraph.org/Transitions/peterson-roll"
+      "url": "https://bjjgraph.org/Transitions/Peterson-Roll"
     },
     {
       "@type": "ListItem",
       "position": 651,
       "name": "Piranha Guard Sweep",
-      "url": "https://bjjgraph.org/Transitions/piranha-guard-sweep"
+      "url": "https://bjjgraph.org/Transitions/Piranha-Guard-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 652,
       "name": "Piranha to Worm Guard",
-      "url": "https://bjjgraph.org/Transitions/piranha-to-worm-guard"
+      "url": "https://bjjgraph.org/Transitions/Piranha-to-Worm-Guard"
     },
     {
       "@type": "ListItem",
       "position": 653,
       "name": "Pocket Half Pass",
-      "url": "https://bjjgraph.org/Transitions/pocket-half-pass"
+      "url": "https://bjjgraph.org/Transitions/Pocket-Half-Pass"
     },
     {
       "@type": "ListItem",
       "position": 654,
       "name": "Position reversal sweep to top",
-      "url": "https://bjjgraph.org/Transitions/position-reversal-sweep-to-top"
+      "url": "https://bjjgraph.org/Transitions/Position-reversal-sweep-to-top"
     },
     {
       "@type": "ListItem",
       "position": 655,
       "name": "Posture Break from Mission Control",
-      "url": "https://bjjgraph.org/Transitions/posture-break-from-mission-control"
+      "url": "https://bjjgraph.org/Transitions/Posture-Break-from-Mission-Control"
     },
     {
       "@type": "ListItem",
       "position": 656,
       "name": "Posture Defense from Rear Triangle",
-      "url": "https://bjjgraph.org/Transitions/posture-defense-from-rear-triangle"
+      "url": "https://bjjgraph.org/Transitions/Posture-Defense-from-Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 657,
       "name": "Posture Recovery",
-      "url": "https://bjjgraph.org/Transitions/posture-recovery"
+      "url": "https://bjjgraph.org/Transitions/Posture-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 658,
       "name": "Posture Recovery from Carni",
-      "url": "https://bjjgraph.org/Transitions/posture-recovery-from-carni"
+      "url": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Carni"
     },
     {
       "@type": "ListItem",
       "position": 659,
       "name": "Posture Recovery from Diamond Guard",
-      "url": "https://bjjgraph.org/Transitions/posture-recovery-from-diamond-guard"
+      "url": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Diamond-Guard"
     },
     {
       "@type": "ListItem",
       "position": 660,
       "name": "Posture Recovery from Meathook",
-      "url": "https://bjjgraph.org/Transitions/posture-recovery-from-meathook"
+      "url": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Meathook"
     },
     {
       "@type": "ListItem",
       "position": 661,
       "name": "Posture Recovery from Mission Control",
-      "url": "https://bjjgraph.org/Transitions/posture-recovery-from-mission-control"
+      "url": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Mission-Control"
     },
     {
       "@type": "ListItem",
       "position": 662,
       "name": "Posture Recovery from Zombie",
-      "url": "https://bjjgraph.org/Transitions/posture-recovery-from-zombie"
+      "url": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Zombie"
     },
     {
       "@type": "ListItem",
       "position": 663,
       "name": "Posture Recovery to Closed Guard",
-      "url": "https://bjjgraph.org/Transitions/posture-recovery-to-closed-guard"
+      "url": "https://bjjgraph.org/Transitions/Posture-Recovery-to-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 664,
       "name": "Posture Up from Gogoplata",
-      "url": "https://bjjgraph.org/Transitions/posture-up-from-gogoplata"
+      "url": "https://bjjgraph.org/Transitions/Posture-Up-from-Gogoplata"
     },
     {
       "@type": "ListItem",
       "position": 665,
       "name": "Posture Up from Mounted Triangle",
-      "url": "https://bjjgraph.org/Transitions/posture-up-from-mounted-triangle"
+      "url": "https://bjjgraph.org/Transitions/Posture-Up-from-Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 666,
       "name": "Posture Up from Triangle",
-      "url": "https://bjjgraph.org/Transitions/posture-up-from-triangle"
+      "url": "https://bjjgraph.org/Transitions/Posture-Up-from-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 667,
       "name": "Posture from Chill Dog",
-      "url": "https://bjjgraph.org/Transitions/posture-from-chill-dog"
+      "url": "https://bjjgraph.org/Transitions/Posture-from-Chill-Dog"
     },
     {
       "@type": "ListItem",
       "position": 668,
       "name": "Posture from Williams Guard",
-      "url": "https://bjjgraph.org/Transitions/posture-from-williams-guard"
+      "url": "https://bjjgraph.org/Transitions/Posture-from-Williams-Guard"
     },
     {
       "@type": "ListItem",
       "position": 669,
       "name": "Posture in Triangle Escape",
-      "url": "https://bjjgraph.org/Transitions/posture-in-triangle-escape"
+      "url": "https://bjjgraph.org/Transitions/Posture-in-Triangle-Escape"
     },
     {
       "@type": "ListItem",
       "position": 670,
       "name": "Pressure Pass",
-      "url": "https://bjjgraph.org/Transitions/pressure-pass"
+      "url": "https://bjjgraph.org/Transitions/Pressure-Pass"
     },
     {
       "@type": "ListItem",
       "position": 671,
       "name": "Pressure Pass Through Squid",
-      "url": "https://bjjgraph.org/Transitions/pressure-pass-through-squid"
+      "url": "https://bjjgraph.org/Transitions/Pressure-Pass-Through-Squid"
     },
     {
       "@type": "ListItem",
       "position": 672,
       "name": "Pressure Pass from Leg Knot",
-      "url": "https://bjjgraph.org/Transitions/pressure-pass-from-leg-knot"
+      "url": "https://bjjgraph.org/Transitions/Pressure-Pass-from-Leg-Knot"
     },
     {
       "@type": "ListItem",
       "position": 673,
       "name": "Pressure Through Squid Guard",
-      "url": "https://bjjgraph.org/Transitions/pressure-through-squid-guard"
+      "url": "https://bjjgraph.org/Transitions/Pressure-Through-Squid-Guard"
     },
     {
       "@type": "ListItem",
       "position": 674,
       "name": "Pressure from Shin-to-Shin",
-      "url": "https://bjjgraph.org/Transitions/pressure-from-shin-to-shin"
+      "url": "https://bjjgraph.org/Transitions/Pressure-from-Shin-to-Shin"
     },
     {
       "@type": "ListItem",
       "position": 675,
       "name": "Progression to Zombie",
-      "url": "https://bjjgraph.org/Transitions/progression-to-zombie"
+      "url": "https://bjjgraph.org/Transitions/Progression-to-Zombie"
     },
     {
       "@type": "ListItem",
       "position": 676,
       "name": "Pull Guard from Combat Base",
-      "url": "https://bjjgraph.org/Transitions/pull-guard-from-combat-base"
+      "url": "https://bjjgraph.org/Transitions/Pull-Guard-from-Combat-Base"
     },
     {
       "@type": "ListItem",
       "position": 677,
       "name": "Pull Guard from Ground",
-      "url": "https://bjjgraph.org/Transitions/pull-guard-from-ground"
+      "url": "https://bjjgraph.org/Transitions/Pull-Guard-from-Ground"
     },
     {
       "@type": "ListItem",
       "position": 678,
       "name": "Pull Guard from Standing",
-      "url": "https://bjjgraph.org/Transitions/pull-guard-from-standing"
+      "url": "https://bjjgraph.org/Transitions/Pull-Guard-from-Standing"
     },
     {
       "@type": "ListItem",
       "position": 679,
       "name": "Pummeling Escape from Body Lock",
-      "url": "https://bjjgraph.org/Transitions/pummeling-escape-from-body-lock"
+      "url": "https://bjjgraph.org/Transitions/Pummeling-Escape-from-Body-Lock"
     },
     {
       "@type": "ListItem",
       "position": 680,
       "name": "Push Knee and Reguard from Knee on Belly",
-      "url": "https://bjjgraph.org/Transitions/push-knee-and-reguard-from-knee-on-belly"
+      "url": "https://bjjgraph.org/Transitions/Push-Knee-and-Reguard-from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 681,
       "name": "Push Sweep from Feet on Hips",
-      "url": "https://bjjgraph.org/Transitions/push-sweep-from-feet-on-hips"
+      "url": "https://bjjgraph.org/Transitions/Push-Sweep-from-Feet-on-Hips"
     },
     {
       "@type": "ListItem",
       "position": 682,
       "name": "RDLR Backstep Counter",
-      "url": "https://bjjgraph.org/Transitions/rdlr-backstep-counter"
+      "url": "https://bjjgraph.org/Transitions/RDLR-Backstep-Counter"
     },
     {
       "@type": "ListItem",
       "position": 683,
       "name": "RDLR Pass",
-      "url": "https://bjjgraph.org/Transitions/rdlr-pass"
+      "url": "https://bjjgraph.org/Transitions/RDLR-Pass"
     },
     {
       "@type": "ListItem",
       "position": 684,
       "name": "RDLR to Crab Ride",
-      "url": "https://bjjgraph.org/Transitions/rdlr-to-crab-ride"
+      "url": "https://bjjgraph.org/Transitions/RDLR-to-Crab-Ride"
     },
     {
       "@type": "ListItem",
       "position": 685,
       "name": "Re-Guard from Headquarters",
-      "url": "https://bjjgraph.org/Transitions/re-guard-from-headquarters"
+      "url": "https://bjjgraph.org/Transitions/Re-Guard-from-Headquarters"
     },
     {
       "@type": "ListItem",
       "position": 686,
       "name": "Re-flatten from Dogfight",
-      "url": "https://bjjgraph.org/Transitions/re-flatten-from-dogfight"
+      "url": "https://bjjgraph.org/Transitions/Re-flatten-from-Dogfight"
     },
     {
       "@type": "ListItem",
       "position": 687,
       "name": "Re-pull Half Guard from Dogfight",
-      "url": "https://bjjgraph.org/Transitions/re-pull-half-guard-from-dogfight"
+      "url": "https://bjjgraph.org/Transitions/Re-pull-Half-Guard-from-Dogfight"
     },
     {
       "@type": "ListItem",
       "position": 688,
       "name": "Rear Clinch to Body Lock",
-      "url": "https://bjjgraph.org/Transitions/rear-clinch-to-body-lock"
+      "url": "https://bjjgraph.org/Transitions/Rear-Clinch-to-Body-Lock"
     },
     {
       "@type": "ListItem",
       "position": 689,
       "name": "Rear Naked Choke Setup",
-      "url": "https://bjjgraph.org/Transitions/rear-naked-choke-setup"
+      "url": "https://bjjgraph.org/Transitions/Rear-Naked-Choke-Setup"
     },
     {
       "@type": "ListItem",
       "position": 690,
       "name": "Rear Triangle Choke Finish",
-      "url": "https://bjjgraph.org/Transitions/rear-triangle-choke-finish"
+      "url": "https://bjjgraph.org/Transitions/Rear-Triangle-Choke-Finish"
     },
     {
       "@type": "ListItem",
       "position": 691,
       "name": "Rear Triangle to Armbar",
-      "url": "https://bjjgraph.org/Transitions/rear-triangle-to-armbar"
+      "url": "https://bjjgraph.org/Transitions/Rear-Triangle-to-Armbar"
     },
     {
       "@type": "ListItem",
       "position": 692,
       "name": "Recover Full Guard from Quarter Guard",
-      "url": "https://bjjgraph.org/Transitions/recover-full-guard-from-quarter-guard"
+      "url": "https://bjjgraph.org/Transitions/Recover-Full-Guard-from-Quarter-Guard"
     },
     {
       "@type": "ListItem",
       "position": 693,
       "name": "Recover Knee Shield from Flattened Half",
-      "url": "https://bjjgraph.org/Transitions/recover-knee-shield-from-flattened-half"
+      "url": "https://bjjgraph.org/Transitions/Recover-Knee-Shield-from-Flattened-Half"
     },
     {
       "@type": "ListItem",
       "position": 694,
       "name": "Recovery from Failed Sweep",
-      "url": "https://bjjgraph.org/Transitions/recovery-from-failed-sweep"
+      "url": "https://bjjgraph.org/Transitions/Recovery-from-Failed-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 695,
       "name": "Reestablish Side Control from Jailbreak",
-      "url": "https://bjjgraph.org/Transitions/reestablish-side-control-from-jailbreak"
+      "url": "https://bjjgraph.org/Transitions/Reestablish-Side-Control-from-Jailbreak"
     },
     {
       "@type": "ListItem",
       "position": 696,
       "name": "Reguard from Butterfly Half Guard",
-      "url": "https://bjjgraph.org/Transitions/reguard-from-butterfly-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Reguard-from-Butterfly-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 697,
       "name": "Reguard from Double Jump",
-      "url": "https://bjjgraph.org/Transitions/reguard-from-double-jump"
+      "url": "https://bjjgraph.org/Transitions/Reguard-from-Double-Jump"
     },
     {
       "@type": "ListItem",
       "position": 698,
       "name": "Reguard from Half Butterfly",
-      "url": "https://bjjgraph.org/Transitions/reguard-from-half-butterfly"
+      "url": "https://bjjgraph.org/Transitions/Reguard-from-Half-Butterfly"
     },
     {
       "@type": "ListItem",
       "position": 699,
       "name": "Reguard from Pocket Half Guard",
-      "url": "https://bjjgraph.org/Transitions/reguard-from-pocket-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Reguard-from-Pocket-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 700,
       "name": "Reguard to Butterfly Guard",
-      "url": "https://bjjgraph.org/Transitions/reguard-to-butterfly-guard"
+      "url": "https://bjjgraph.org/Transitions/Reguard-to-Butterfly-Guard"
     },
     {
       "@type": "ListItem",
       "position": 701,
       "name": "Restore Back Control",
-      "url": "https://bjjgraph.org/Transitions/restore-back-control"
+      "url": "https://bjjgraph.org/Transitions/Restore-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 702,
       "name": "Return to Outside Ashi",
-      "url": "https://bjjgraph.org/Transitions/return-to-outside-ashi"
+      "url": "https://bjjgraph.org/Transitions/Return-to-Outside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 703,
       "name": "Reversal from Body Lock",
-      "url": "https://bjjgraph.org/Transitions/reversal-from-body-lock"
+      "url": "https://bjjgraph.org/Transitions/Reversal-from-Body-Lock"
     },
     {
       "@type": "ListItem",
       "position": 704,
       "name": "Reversal from Flattened Half Guard",
-      "url": "https://bjjgraph.org/Transitions/reversal-from-flattened-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Reversal-from-Flattened-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 705,
       "name": "Reversal from Kneebar Control",
-      "url": "https://bjjgraph.org/Transitions/reversal-from-kneebar-control"
+      "url": "https://bjjgraph.org/Transitions/Reversal-from-Kneebar-Control"
     },
     {
       "@type": "ListItem",
       "position": 706,
       "name": "Reversal from Leg Knot",
-      "url": "https://bjjgraph.org/Transitions/reversal-from-leg-knot"
+      "url": "https://bjjgraph.org/Transitions/Reversal-from-Leg-Knot"
     },
     {
       "@type": "ListItem",
       "position": 707,
       "name": "Reversal from Triangle Escape",
-      "url": "https://bjjgraph.org/Transitions/reversal-from-triangle-escape"
+      "url": "https://bjjgraph.org/Transitions/Reversal-from-Triangle-Escape"
     },
     {
       "@type": "ListItem",
       "position": 708,
       "name": "Reverse De La Riva Recovery",
-      "url": "https://bjjgraph.org/Transitions/reverse-de-la-riva-recovery"
+      "url": "https://bjjgraph.org/Transitions/Reverse-De-La-Riva-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 709,
       "name": "Reverse Heel Hook Counter",
-      "url": "https://bjjgraph.org/Transitions/reverse-heel-hook-counter"
+      "url": "https://bjjgraph.org/Transitions/Reverse-Heel-Hook-Counter"
     },
     {
       "@type": "ListItem",
       "position": 710,
       "name": "Reverse Mount Transition",
-      "url": "https://bjjgraph.org/Transitions/reverse-mount-transition"
+      "url": "https://bjjgraph.org/Transitions/Reverse-Mount-Transition"
     },
     {
       "@type": "ListItem",
       "position": 711,
       "name": "Reverse Mount to Mount",
-      "url": "https://bjjgraph.org/Transitions/reverse-mount-to-mount"
+      "url": "https://bjjgraph.org/Transitions/Reverse-Mount-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 712,
       "name": "Reverse Mount to Side Control",
-      "url": "https://bjjgraph.org/Transitions/reverse-mount-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Reverse-Mount-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 713,
       "name": "Reverse X to Ashi Garami Entry",
-      "url": "https://bjjgraph.org/Transitions/reverse-x-to-ashi-garami-entry"
+      "url": "https://bjjgraph.org/Transitions/Reverse-X-to-Ashi-Garami-Entry"
     },
     {
       "@type": "ListItem",
       "position": 714,
       "name": "Reverse X to Back Take",
-      "url": "https://bjjgraph.org/Transitions/reverse-x-to-back-take"
+      "url": "https://bjjgraph.org/Transitions/Reverse-X-to-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 715,
       "name": "Reverse X to Single Leg X Entry",
-      "url": "https://bjjgraph.org/Transitions/reverse-x-to-single-leg-x-entry"
+      "url": "https://bjjgraph.org/Transitions/Reverse-X-to-Single-Leg-X-Entry"
     },
     {
       "@type": "ListItem",
       "position": 716,
       "name": "Reverse X-Guard Entry",
-      "url": "https://bjjgraph.org/Transitions/reverse-x-guard-entry"
+      "url": "https://bjjgraph.org/Transitions/Reverse-X-Guard-Entry"
     },
     {
       "@type": "ListItem",
       "position": 717,
       "name": "Reverse X-Guard Sweep",
-      "url": "https://bjjgraph.org/Transitions/reverse-x-guard-sweep"
+      "url": "https://bjjgraph.org/Transitions/Reverse-X-Guard-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 718,
       "name": "Reverse X-Guard to Standard X-Guard",
-      "url": "https://bjjgraph.org/Transitions/reverse-x-guard-to-standard-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Reverse-X-Guard-to-Standard-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 719,
       "name": "Reverse the entanglement to Outside Ashi",
-      "url": "https://bjjgraph.org/Transitions/reverse-the-entanglement-to-outside-ashi"
+      "url": "https://bjjgraph.org/Transitions/Reverse-the-entanglement-to-Outside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 720,
       "name": "Ringworm Guard Entry",
-      "url": "https://bjjgraph.org/Transitions/ringworm-guard-entry"
+      "url": "https://bjjgraph.org/Transitions/Ringworm-Guard-Entry"
     },
     {
       "@type": "ListItem",
       "position": 721,
       "name": "Ringworm Guard to Worm Guard",
-      "url": "https://bjjgraph.org/Transitions/ringworm-guard-to-worm-guard"
+      "url": "https://bjjgraph.org/Transitions/Ringworm-Guard-to-Worm-Guard"
     },
     {
       "@type": "ListItem",
       "position": 722,
       "name": "Ringworm Sweep to Back Control",
-      "url": "https://bjjgraph.org/Transitions/ringworm-sweep-to-back-control"
+      "url": "https://bjjgraph.org/Transitions/Ringworm-Sweep-to-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 723,
       "name": "Ringworm to Spider Guard",
-      "url": "https://bjjgraph.org/Transitions/ringworm-to-spider-guard"
+      "url": "https://bjjgraph.org/Transitions/Ringworm-to-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 724,
       "name": "Rodeo Ride to Back Control",
-      "url": "https://bjjgraph.org/Transitions/rodeo-ride-to-back-control"
+      "url": "https://bjjgraph.org/Transitions/Rodeo-Ride-to-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 725,
       "name": "Rodeo Ride to Turtle",
-      "url": "https://bjjgraph.org/Transitions/rodeo-ride-to-turtle"
+      "url": "https://bjjgraph.org/Transitions/Rodeo-Ride-to-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 726,
       "name": "Roll Defense from Anaconda",
-      "url": "https://bjjgraph.org/Transitions/roll-defense-from-anaconda"
+      "url": "https://bjjgraph.org/Transitions/Roll-Defense-from-Anaconda"
     },
     {
       "@type": "ListItem",
       "position": 727,
       "name": "Roll Escape from Cross Body Ride",
-      "url": "https://bjjgraph.org/Transitions/roll-escape-from-cross-body-ride"
+      "url": "https://bjjgraph.org/Transitions/Roll-Escape-from-Cross-Body-Ride"
     },
     {
       "@type": "ListItem",
       "position": 728,
       "name": "Roll Escape from Russian Cowboy",
-      "url": "https://bjjgraph.org/Transitions/roll-escape-from-russian-cowboy"
+      "url": "https://bjjgraph.org/Transitions/Roll-Escape-from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 729,
       "name": "Roll Forward from Omoplata",
-      "url": "https://bjjgraph.org/Transitions/roll-forward-from-omoplata"
+      "url": "https://bjjgraph.org/Transitions/Roll-Forward-from-Omoplata"
     },
     {
       "@type": "ListItem",
       "position": 730,
       "name": "Roll Through Escape",
-      "url": "https://bjjgraph.org/Transitions/roll-through-escape"
+      "url": "https://bjjgraph.org/Transitions/Roll-Through-Escape"
     },
     {
       "@type": "ListItem",
       "position": 731,
       "name": "Roll Through to Reversal",
-      "url": "https://bjjgraph.org/Transitions/roll-through-to-reversal"
+      "url": "https://bjjgraph.org/Transitions/Roll-Through-to-Reversal"
     },
     {
       "@type": "ListItem",
       "position": 732,
       "name": "Roll from Rodeo Ride",
-      "url": "https://bjjgraph.org/Transitions/roll-from-rodeo-ride"
+      "url": "https://bjjgraph.org/Transitions/Roll-from-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 733,
       "name": "Roll from Vaporizer",
-      "url": "https://bjjgraph.org/Transitions/roll-from-vaporizer"
+      "url": "https://bjjgraph.org/Transitions/Roll-from-Vaporizer"
     },
     {
       "@type": "ListItem",
       "position": 734,
       "name": "Roll to Deep Half Guard",
-      "url": "https://bjjgraph.org/Transitions/roll-to-deep-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Roll-to-Deep-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 735,
       "name": "Roll to Guard",
-      "url": "https://bjjgraph.org/Transitions/roll-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Roll-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 736,
       "name": "Roll to Guard from Truck",
-      "url": "https://bjjgraph.org/Transitions/roll-to-guard-from-truck"
+      "url": "https://bjjgraph.org/Transitions/Roll-to-Guard-from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 737,
       "name": "Roll to Turtle",
-      "url": "https://bjjgraph.org/Transitions/roll-to-turtle"
+      "url": "https://bjjgraph.org/Transitions/Roll-to-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 738,
       "name": "Rolling Back Take",
-      "url": "https://bjjgraph.org/Transitions/rolling-back-take"
+      "url": "https://bjjgraph.org/Transitions/Rolling-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 739,
       "name": "Rolling Back Take Reversal",
-      "url": "https://bjjgraph.org/Transitions/rolling-back-take-reversal"
+      "url": "https://bjjgraph.org/Transitions/Rolling-Back-Take-Reversal"
     },
     {
       "@type": "ListItem",
       "position": 740,
       "name": "Rolling Back Take from Half Butterfly",
-      "url": "https://bjjgraph.org/Transitions/rolling-back-take-from-half-butterfly"
+      "url": "https://bjjgraph.org/Transitions/Rolling-Back-Take-from-Half-Butterfly"
     },
     {
       "@type": "ListItem",
       "position": 741,
       "name": "Rolling Escape from Anaconda",
-      "url": "https://bjjgraph.org/Transitions/rolling-escape-from-anaconda"
+      "url": "https://bjjgraph.org/Transitions/Rolling-Escape-from-Anaconda"
     },
     {
       "@type": "ListItem",
       "position": 742,
       "name": "Rolling Guard Pull",
-      "url": "https://bjjgraph.org/Transitions/rolling-guard-pull"
+      "url": "https://bjjgraph.org/Transitions/Rolling-Guard-Pull"
     },
     {
       "@type": "ListItem",
       "position": 743,
       "name": "Rolling Kimura",
-      "url": "https://bjjgraph.org/Transitions/rolling-kimura"
+      "url": "https://bjjgraph.org/Transitions/Rolling-Kimura"
     },
     {
       "@type": "ListItem",
       "position": 744,
       "name": "Rolling Kimura Escape",
-      "url": "https://bjjgraph.org/Transitions/rolling-kimura-escape"
+      "url": "https://bjjgraph.org/Transitions/Rolling-Kimura-Escape"
     },
     {
       "@type": "ListItem",
       "position": 745,
       "name": "Rolling Kneebar",
-      "url": "https://bjjgraph.org/Transitions/rolling-kneebar"
+      "url": "https://bjjgraph.org/Transitions/Rolling-Kneebar"
     },
     {
       "@type": "ListItem",
       "position": 746,
       "name": "Rolling to Guard",
-      "url": "https://bjjgraph.org/Transitions/rolling-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Rolling-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 747,
       "name": "Rotate to Carni",
-      "url": "https://bjjgraph.org/Transitions/rotate-to-carni"
+      "url": "https://bjjgraph.org/Transitions/Rotate-to-Carni"
     },
     {
       "@type": "ListItem",
       "position": 748,
       "name": "Rubber Guard Clear to Pass",
-      "url": "https://bjjgraph.org/Transitions/rubber-guard-clear-to-pass"
+      "url": "https://bjjgraph.org/Transitions/Rubber-Guard-Clear-to-Pass"
     },
     {
       "@type": "ListItem",
       "position": 749,
       "name": "Rubber Guard Sweep",
-      "url": "https://bjjgraph.org/Transitions/rubber-guard-sweep"
+      "url": "https://bjjgraph.org/Transitions/Rubber-Guard-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 750,
       "name": "Rubber Guard Top Posture Escape",
-      "url": "https://bjjgraph.org/Transitions/rubber-guard-top-posture-escape"
+      "url": "https://bjjgraph.org/Transitions/Rubber-Guard-Top-Posture-Escape"
     },
     {
       "@type": "ListItem",
       "position": 751,
       "name": "Rubber Guard to Closed Guard",
-      "url": "https://bjjgraph.org/Transitions/rubber-guard-to-closed-guard"
+      "url": "https://bjjgraph.org/Transitions/Rubber-Guard-to-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 752,
       "name": "Russian Cowboy to Back Control",
-      "url": "https://bjjgraph.org/Transitions/russian-cowboy-to-back-control"
+      "url": "https://bjjgraph.org/Transitions/Russian-Cowboy-to-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 753,
       "name": "Russian Lasso Sweep",
-      "url": "https://bjjgraph.org/Transitions/russian-lasso-sweep"
+      "url": "https://bjjgraph.org/Transitions/Russian-Lasso-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 754,
       "name": "Russian Lasso to De La Riva",
-      "url": "https://bjjgraph.org/Transitions/russian-lasso-to-de-la-riva"
+      "url": "https://bjjgraph.org/Transitions/Russian-Lasso-to-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 755,
       "name": "Russian Tie to Back Take",
-      "url": "https://bjjgraph.org/Transitions/russian-tie-to-back-take"
+      "url": "https://bjjgraph.org/Transitions/Russian-Tie-to-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 756,
       "name": "S Mount Armbar Setup",
-      "url": "https://bjjgraph.org/Transitions/s-mount-armbar-setup"
+      "url": "https://bjjgraph.org/Transitions/S-Mount-Armbar-Setup"
     },
     {
       "@type": "ListItem",
       "position": 757,
       "name": "S Mount to Mounted Triangle",
-      "url": "https://bjjgraph.org/Transitions/s-mount-to-mounted-triangle"
+      "url": "https://bjjgraph.org/Transitions/S-Mount-to-Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 758,
       "name": "S-Mount Transition",
-      "url": "https://bjjgraph.org/Transitions/s-mount-transition"
+      "url": "https://bjjgraph.org/Transitions/S-Mount-Transition"
     },
     {
       "@type": "ListItem",
       "position": 759,
       "name": "SLX to Ashi Garami",
-      "url": "https://bjjgraph.org/Transitions/slx-to-ashi-garami"
+      "url": "https://bjjgraph.org/Transitions/SLX-to-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 760,
       "name": "SLX to X-Guard",
-      "url": "https://bjjgraph.org/Transitions/slx-to-x-guard"
+      "url": "https://bjjgraph.org/Transitions/SLX-to-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 761,
       "name": "Saddle Entry from Outside Ashi",
-      "url": "https://bjjgraph.org/Transitions/saddle-entry-from-outside-ashi"
+      "url": "https://bjjgraph.org/Transitions/Saddle-Entry-from-Outside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 762,
       "name": "Saddle Entry from Top",
-      "url": "https://bjjgraph.org/Transitions/saddle-entry-from-top"
+      "url": "https://bjjgraph.org/Transitions/Saddle-Entry-from-Top"
     },
     {
       "@type": "ListItem",
       "position": 763,
       "name": "Saddle Fallback to Inside Ashi",
-      "url": "https://bjjgraph.org/Transitions/saddle-fallback-to-inside-ashi"
+      "url": "https://bjjgraph.org/Transitions/Saddle-Fallback-to-Inside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 764,
       "name": "Sasae Tsurikomi Ashi",
-      "url": "https://bjjgraph.org/Transitions/sasae-tsurikomi-ashi"
+      "url": "https://bjjgraph.org/Transitions/Sasae-Tsurikomi-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 765,
       "name": "Scissor Sweep",
-      "url": "https://bjjgraph.org/Transitions/scissor-sweep"
+      "url": "https://bjjgraph.org/Transitions/Scissor-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 766,
       "name": "Scissor Sweep from Open Guard",
-      "url": "https://bjjgraph.org/Transitions/scissor-sweep-from-open-guard"
+      "url": "https://bjjgraph.org/Transitions/Scissor-Sweep-from-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 767,
       "name": "Scoot Hips to Guard from Back",
-      "url": "https://bjjgraph.org/Transitions/scoot-hips-to-guard-from-back"
+      "url": "https://bjjgraph.org/Transitions/Scoot-Hips-to-Guard-from-Back"
     },
     {
       "@type": "ListItem",
       "position": 768,
       "name": "Scramble to Guard",
-      "url": "https://bjjgraph.org/Transitions/scramble-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Scramble-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 769,
       "name": "Seat Belt Control Back",
-      "url": "https://bjjgraph.org/Transitions/seat-belt-control-back"
+      "url": "https://bjjgraph.org/Transitions/Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 770,
       "name": "Seat Belt Peel Escape",
-      "url": "https://bjjgraph.org/Transitions/seat-belt-peel-escape"
+      "url": "https://bjjgraph.org/Transitions/Seat-Belt-Peel-Escape"
     },
     {
       "@type": "ListItem",
       "position": 771,
       "name": "Seat Belt to Body Triangle",
-      "url": "https://bjjgraph.org/Transitions/seat-belt-to-body-triangle"
+      "url": "https://bjjgraph.org/Transitions/Seat-Belt-to-Body-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 772,
       "name": "Seat Belt to Full Back Control",
-      "url": "https://bjjgraph.org/Transitions/seat-belt-to-full-back-control"
+      "url": "https://bjjgraph.org/Transitions/Seat-Belt-to-Full-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 773,
       "name": "Shake Off Rodeo Ride",
-      "url": "https://bjjgraph.org/Transitions/shake-off-rodeo-ride"
+      "url": "https://bjjgraph.org/Transitions/Shake-Off-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 774,
       "name": "Shin Removal to Pass",
-      "url": "https://bjjgraph.org/Transitions/shin-removal-to-pass"
+      "url": "https://bjjgraph.org/Transitions/Shin-Removal-to-Pass"
     },
     {
       "@type": "ListItem",
       "position": 775,
       "name": "Shin Shield Recovery",
-      "url": "https://bjjgraph.org/Transitions/shin-shield-recovery"
+      "url": "https://bjjgraph.org/Transitions/Shin-Shield-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 776,
       "name": "Shin to Shin Pull",
-      "url": "https://bjjgraph.org/Transitions/shin-to-shin-pull"
+      "url": "https://bjjgraph.org/Transitions/Shin-to-Shin-Pull"
     },
     {
       "@type": "ListItem",
       "position": 777,
       "name": "Shin-to-Shin Sweep",
-      "url": "https://bjjgraph.org/Transitions/shin-to-shin-sweep"
+      "url": "https://bjjgraph.org/Transitions/Shin-to-Shin-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 778,
       "name": "Shin-to-Shin from Headquarters",
-      "url": "https://bjjgraph.org/Transitions/shin-to-shin-from-headquarters"
+      "url": "https://bjjgraph.org/Transitions/Shin-to-Shin-from-Headquarters"
     },
     {
       "@type": "ListItem",
       "position": 779,
       "name": "Shin-to-Shin to Single Leg X",
-      "url": "https://bjjgraph.org/Transitions/shin-to-shin-to-single-leg-x"
+      "url": "https://bjjgraph.org/Transitions/Shin-to-Shin-to-Single-Leg-X"
     },
     {
       "@type": "ListItem",
       "position": 780,
       "name": "Short Choke Attack",
-      "url": "https://bjjgraph.org/Transitions/short-choke-attack"
+      "url": "https://bjjgraph.org/Transitions/Short-Choke-Attack"
     },
     {
       "@type": "ListItem",
       "position": 781,
       "name": "Shoulder Walk Escape from Back",
-      "url": "https://bjjgraph.org/Transitions/shoulder-walk-escape-from-back"
+      "url": "https://bjjgraph.org/Transitions/Shoulder-Walk-Escape-from-Back"
     },
     {
       "@type": "ListItem",
       "position": 782,
       "name": "Shoulder of Justice Kimura Setup",
-      "url": "https://bjjgraph.org/Transitions/shoulder-of-justice-kimura-setup"
+      "url": "https://bjjgraph.org/Transitions/Shoulder-of-Justice-Kimura-Setup"
     },
     {
       "@type": "ListItem",
       "position": 783,
       "name": "Shoulder of Justice to Mount",
-      "url": "https://bjjgraph.org/Transitions/shoulder-of-justice-to-mount"
+      "url": "https://bjjgraph.org/Transitions/Shoulder-of-Justice-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 784,
       "name": "Shrimp Escape",
-      "url": "https://bjjgraph.org/Transitions/shrimp-escape"
+      "url": "https://bjjgraph.org/Transitions/Shrimp-Escape"
     },
     {
       "@type": "ListItem",
       "position": 785,
       "name": "Sickle Sweep",
-      "url": "https://bjjgraph.org/Transitions/sickle-sweep"
+      "url": "https://bjjgraph.org/Transitions/Sickle-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 786,
       "name": "Side Control Escape",
-      "url": "https://bjjgraph.org/Transitions/side-control-escape"
+      "url": "https://bjjgraph.org/Transitions/Side-Control-Escape"
     },
     {
       "@type": "ListItem",
       "position": 787,
       "name": "Side Control to Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/side-control-to-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Side-Control-to-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 788,
       "name": "Side Control to Knee on Belly",
-      "url": "https://bjjgraph.org/Transitions/side-control-to-knee-on-belly"
+      "url": "https://bjjgraph.org/Transitions/Side-Control-to-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 789,
       "name": "Side Control to Kuzure Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/side-control-to-kuzure-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Side-Control-to-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 790,
       "name": "Side Control to Mount",
-      "url": "https://bjjgraph.org/Transitions/side-control-to-mount"
+      "url": "https://bjjgraph.org/Transitions/Side-Control-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 791,
       "name": "Side Control to North-South",
-      "url": "https://bjjgraph.org/Transitions/side-control-to-north-south"
+      "url": "https://bjjgraph.org/Transitions/Side-Control-to-North-South"
     },
     {
       "@type": "ListItem",
       "position": 792,
       "name": "Side Control to Shoulder of Justice",
-      "url": "https://bjjgraph.org/Transitions/side-control-to-shoulder-of-justice"
+      "url": "https://bjjgraph.org/Transitions/Side-Control-to-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 793,
       "name": "Single Leg Entry",
-      "url": "https://bjjgraph.org/Transitions/single-leg-entry"
+      "url": "https://bjjgraph.org/Transitions/Single-Leg-Entry"
     },
     {
       "@type": "ListItem",
       "position": 794,
       "name": "Single Leg Takedown",
-      "url": "https://bjjgraph.org/Transitions/single-leg-takedown"
+      "url": "https://bjjgraph.org/Transitions/Single-Leg-Takedown"
     },
     {
       "@type": "ListItem",
       "position": 795,
       "name": "Single Leg X Entry",
-      "url": "https://bjjgraph.org/Transitions/single-leg-x-entry"
+      "url": "https://bjjgraph.org/Transitions/Single-Leg-X-Entry"
     },
     {
       "@type": "ListItem",
       "position": 796,
       "name": "Single Leg X Recovery",
-      "url": "https://bjjgraph.org/Transitions/single-leg-x-recovery"
+      "url": "https://bjjgraph.org/Transitions/Single-Leg-X-Recovery"
     },
     {
       "@type": "ListItem",
       "position": 797,
       "name": "Single Leg X Sweep",
-      "url": "https://bjjgraph.org/Transitions/single-leg-x-sweep"
+      "url": "https://bjjgraph.org/Transitions/Single-Leg-X-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 798,
       "name": "Single Leg X Transition",
-      "url": "https://bjjgraph.org/Transitions/single-leg-x-transition"
+      "url": "https://bjjgraph.org/Transitions/Single-Leg-X-Transition"
     },
     {
       "@type": "ListItem",
       "position": 799,
       "name": "Single Leg X to Estima Lock",
-      "url": "https://bjjgraph.org/Transitions/single-leg-x-to-estima-lock"
+      "url": "https://bjjgraph.org/Transitions/Single-Leg-X-to-Estima-Lock"
     },
     {
       "@type": "ListItem",
       "position": 800,
       "name": "Single Leg X-Guard to Inside Sankaku",
-      "url": "https://bjjgraph.org/Transitions/single-leg-x-guard-to-inside-sankaku"
+      "url": "https://bjjgraph.org/Transitions/Single-Leg-X-Guard-to-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 801,
       "name": "Single Leg to Back Take",
-      "url": "https://bjjgraph.org/Transitions/single-leg-to-back-take"
+      "url": "https://bjjgraph.org/Transitions/Single-Leg-to-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 802,
       "name": "Sit Out from Side Control",
-      "url": "https://bjjgraph.org/Transitions/sit-out-from-side-control"
+      "url": "https://bjjgraph.org/Transitions/Sit-Out-from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 803,
       "name": "Sit Out from Turtle",
-      "url": "https://bjjgraph.org/Transitions/sit-out-from-turtle"
+      "url": "https://bjjgraph.org/Transitions/Sit-Out-from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 804,
       "name": "Sit Through Escape",
-      "url": "https://bjjgraph.org/Transitions/sit-through-escape"
+      "url": "https://bjjgraph.org/Transitions/Sit-Through-Escape"
     },
     {
       "@type": "ListItem",
       "position": 805,
       "name": "Sit Through to Guard",
-      "url": "https://bjjgraph.org/Transitions/sit-through-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Sit-Through-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 806,
       "name": "Sit to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/sit-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Sit-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 807,
       "name": "Sitting Guard Pull",
-      "url": "https://bjjgraph.org/Transitions/sitting-guard-pull"
+      "url": "https://bjjgraph.org/Transitions/Sitting-Guard-Pull"
     },
     {
       "@type": "ListItem",
       "position": 808,
       "name": "Smash Half Butterfly",
-      "url": "https://bjjgraph.org/Transitions/smash-half-butterfly"
+      "url": "https://bjjgraph.org/Transitions/Smash-Half-Butterfly"
     },
     {
       "@type": "ListItem",
       "position": 809,
       "name": "Smash Pass",
-      "url": "https://bjjgraph.org/Transitions/smash-pass"
+      "url": "https://bjjgraph.org/Transitions/Smash-Pass"
     },
     {
       "@type": "ListItem",
       "position": 810,
       "name": "Smash Pass Counter",
-      "url": "https://bjjgraph.org/Transitions/smash-pass-counter"
+      "url": "https://bjjgraph.org/Transitions/Smash-Pass-Counter"
     },
     {
       "@type": "ListItem",
       "position": 811,
       "name": "Smash Pass from Knee Shield",
-      "url": "https://bjjgraph.org/Transitions/smash-pass-from-knee-shield"
+      "url": "https://bjjgraph.org/Transitions/Smash-Pass-from-Knee-Shield"
     },
     {
       "@type": "ListItem",
       "position": 812,
       "name": "Smash Pass from X-Guard",
-      "url": "https://bjjgraph.org/Transitions/smash-pass-from-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Smash-Pass-from-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 813,
       "name": "Smash Pocket Half",
-      "url": "https://bjjgraph.org/Transitions/smash-pocket-half"
+      "url": "https://bjjgraph.org/Transitions/Smash-Pocket-Half"
     },
     {
       "@type": "ListItem",
       "position": 814,
       "name": "Smash from Butterfly Half",
-      "url": "https://bjjgraph.org/Transitions/smash-from-butterfly-half"
+      "url": "https://bjjgraph.org/Transitions/Smash-from-Butterfly-Half"
     },
     {
       "@type": "ListItem",
       "position": 815,
       "name": "Smash from Butterfly Hook Control",
-      "url": "https://bjjgraph.org/Transitions/smash-from-butterfly-hook-control"
+      "url": "https://bjjgraph.org/Transitions/Smash-from-Butterfly-Hook-Control"
     },
     {
       "@type": "ListItem",
       "position": 816,
       "name": "Smash from Knee Shield",
-      "url": "https://bjjgraph.org/Transitions/smash-from-knee-shield"
+      "url": "https://bjjgraph.org/Transitions/Smash-from-Knee-Shield"
     },
     {
       "@type": "ListItem",
       "position": 817,
       "name": "Snap Down from Dogfight",
-      "url": "https://bjjgraph.org/Transitions/snap-down-from-dogfight"
+      "url": "https://bjjgraph.org/Transitions/Snap-Down-from-Dogfight"
     },
     {
       "@type": "ListItem",
       "position": 818,
       "name": "Snap Down from Standing",
-      "url": "https://bjjgraph.org/Transitions/snap-down-from-standing"
+      "url": "https://bjjgraph.org/Transitions/Snap-Down-from-Standing"
     },
     {
       "@type": "ListItem",
       "position": 819,
       "name": "Snap Down to Front Headlock",
-      "url": "https://bjjgraph.org/Transitions/snap-down-to-front-headlock"
+      "url": "https://bjjgraph.org/Transitions/Snap-Down-to-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 820,
       "name": "Spider Guard Pass",
-      "url": "https://bjjgraph.org/Transitions/spider-guard-pass"
+      "url": "https://bjjgraph.org/Transitions/Spider-Guard-Pass"
     },
     {
       "@type": "ListItem",
       "position": 821,
       "name": "Spider Guard to Omoplata",
-      "url": "https://bjjgraph.org/Transitions/spider-guard-to-omoplata"
+      "url": "https://bjjgraph.org/Transitions/Spider-Guard-to-Omoplata"
     },
     {
       "@type": "ListItem",
       "position": 822,
       "name": "Spider Sweep",
-      "url": "https://bjjgraph.org/Transitions/spider-sweep"
+      "url": "https://bjjgraph.org/Transitions/Spider-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 823,
       "name": "Spider to Lasso Guard",
-      "url": "https://bjjgraph.org/Transitions/spider-to-lasso-guard"
+      "url": "https://bjjgraph.org/Transitions/Spider-to-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 824,
       "name": "Sprawl",
-      "url": "https://bjjgraph.org/Transitions/sprawl"
+      "url": "https://bjjgraph.org/Transitions/Sprawl"
     },
     {
       "@type": "ListItem",
       "position": 825,
       "name": "Sprawl Defense",
-      "url": "https://bjjgraph.org/Transitions/sprawl-defense"
+      "url": "https://bjjgraph.org/Transitions/Sprawl-Defense"
     },
     {
       "@type": "ListItem",
       "position": 826,
       "name": "Sprawl and Disengage",
-      "url": "https://bjjgraph.org/Transitions/sprawl-and-disengage"
+      "url": "https://bjjgraph.org/Transitions/Sprawl-and-Disengage"
     },
     {
       "@type": "ListItem",
       "position": 827,
       "name": "Squid Guard Entry",
-      "url": "https://bjjgraph.org/Transitions/squid-guard-entry"
+      "url": "https://bjjgraph.org/Transitions/Squid-Guard-Entry"
     },
     {
       "@type": "ListItem",
       "position": 828,
       "name": "Squid Guard Sweep",
-      "url": "https://bjjgraph.org/Transitions/squid-guard-sweep"
+      "url": "https://bjjgraph.org/Transitions/Squid-Guard-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 829,
       "name": "Squid to Ringworm Guard",
-      "url": "https://bjjgraph.org/Transitions/squid-to-ringworm-guard"
+      "url": "https://bjjgraph.org/Transitions/Squid-to-Ringworm-Guard"
     },
     {
       "@type": "ListItem",
       "position": 830,
       "name": "Stack Defense",
-      "url": "https://bjjgraph.org/Transitions/stack-defense"
+      "url": "https://bjjgraph.org/Transitions/Stack-Defense"
     },
     {
       "@type": "ListItem",
       "position": 831,
       "name": "Stack Defense from Omoplata",
-      "url": "https://bjjgraph.org/Transitions/stack-defense-from-omoplata"
+      "url": "https://bjjgraph.org/Transitions/Stack-Defense-from-Omoplata"
     },
     {
       "@type": "ListItem",
       "position": 832,
       "name": "Stack Escape from Triangle",
-      "url": "https://bjjgraph.org/Transitions/stack-escape-from-triangle"
+      "url": "https://bjjgraph.org/Transitions/Stack-Escape-from-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 833,
       "name": "Stack Pass",
-      "url": "https://bjjgraph.org/Transitions/stack-pass"
+      "url": "https://bjjgraph.org/Transitions/Stack-Pass"
     },
     {
       "@type": "ListItem",
       "position": 834,
       "name": "Stack Pass Over Lapel Barrier",
-      "url": "https://bjjgraph.org/Transitions/stack-pass-over-lapel-barrier"
+      "url": "https://bjjgraph.org/Transitions/Stack-Pass-Over-Lapel-Barrier"
     },
     {
       "@type": "ListItem",
       "position": 835,
       "name": "Stack Pass from Clamp Guard",
-      "url": "https://bjjgraph.org/Transitions/stack-pass-from-clamp-guard"
+      "url": "https://bjjgraph.org/Transitions/Stack-Pass-from-Clamp-Guard"
     },
     {
       "@type": "ListItem",
       "position": 836,
       "name": "Stack Pass from Double Unders",
-      "url": "https://bjjgraph.org/Transitions/stack-pass-from-double-unders"
+      "url": "https://bjjgraph.org/Transitions/Stack-Pass-from-Double-Unders"
     },
     {
       "@type": "ListItem",
       "position": 837,
       "name": "Stack Pass from Inversion",
-      "url": "https://bjjgraph.org/Transitions/stack-pass-from-inversion"
+      "url": "https://bjjgraph.org/Transitions/Stack-Pass-from-Inversion"
     },
     {
       "@type": "ListItem",
       "position": 838,
       "name": "Stack Pass from Meathook",
-      "url": "https://bjjgraph.org/Transitions/stack-pass-from-meathook"
+      "url": "https://bjjgraph.org/Transitions/Stack-Pass-from-Meathook"
     },
     {
       "@type": "ListItem",
       "position": 839,
       "name": "Stack Pass from Mission Control",
-      "url": "https://bjjgraph.org/Transitions/stack-pass-from-mission-control"
+      "url": "https://bjjgraph.org/Transitions/Stack-Pass-from-Mission-Control"
     },
     {
       "@type": "ListItem",
       "position": 840,
       "name": "Stack Pass from Spider",
-      "url": "https://bjjgraph.org/Transitions/stack-pass-from-spider"
+      "url": "https://bjjgraph.org/Transitions/Stack-Pass-from-Spider"
     },
     {
       "@type": "ListItem",
       "position": 841,
       "name": "Stack Pass with Lapel Control Negation",
-      "url": "https://bjjgraph.org/Transitions/stack-pass-with-lapel-control-negation"
+      "url": "https://bjjgraph.org/Transitions/Stack-Pass-with-Lapel-Control-Negation"
     },
     {
       "@type": "ListItem",
       "position": 842,
       "name": "Stack from Chill Dog",
-      "url": "https://bjjgraph.org/Transitions/stack-from-chill-dog"
+      "url": "https://bjjgraph.org/Transitions/Stack-from-Chill-Dog"
     },
     {
       "@type": "ListItem",
       "position": 843,
       "name": "Stack from Inverted",
-      "url": "https://bjjgraph.org/Transitions/stack-from-inverted"
+      "url": "https://bjjgraph.org/Transitions/Stack-from-Inverted"
     },
     {
       "@type": "ListItem",
       "position": 844,
       "name": "Stack from Inverted Lasso",
-      "url": "https://bjjgraph.org/Transitions/stack-from-inverted-lasso"
+      "url": "https://bjjgraph.org/Transitions/Stack-from-Inverted-Lasso"
     },
     {
       "@type": "ListItem",
       "position": 845,
       "name": "Stack from Williams Guard",
-      "url": "https://bjjgraph.org/Transitions/stack-from-williams-guard"
+      "url": "https://bjjgraph.org/Transitions/Stack-from-Williams-Guard"
     },
     {
       "@type": "ListItem",
       "position": 846,
       "name": "Stand Up from Combat Base",
-      "url": "https://bjjgraph.org/Transitions/stand-up-from-combat-base"
+      "url": "https://bjjgraph.org/Transitions/Stand-Up-from-Combat-Base"
     },
     {
       "@type": "ListItem",
       "position": 847,
       "name": "Stand Up in Closed Guard",
-      "url": "https://bjjgraph.org/Transitions/stand-up-in-closed-guard"
+      "url": "https://bjjgraph.org/Transitions/Stand-Up-in-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 848,
       "name": "Stand and Circle Away",
-      "url": "https://bjjgraph.org/Transitions/stand-and-circle-away"
+      "url": "https://bjjgraph.org/Transitions/Stand-and-Circle-Away"
     },
     {
       "@type": "ListItem",
       "position": 849,
       "name": "Standing Back Control Entry",
-      "url": "https://bjjgraph.org/Transitions/standing-back-control-entry"
+      "url": "https://bjjgraph.org/Transitions/Standing-Back-Control-Entry"
     },
     {
       "@type": "ListItem",
       "position": 850,
       "name": "Standing Escape",
-      "url": "https://bjjgraph.org/Transitions/standing-escape"
+      "url": "https://bjjgraph.org/Transitions/Standing-Escape"
     },
     {
       "@type": "ListItem",
       "position": 851,
       "name": "Standing Escape from Reverse X-Guard",
-      "url": "https://bjjgraph.org/Transitions/standing-escape-from-reverse-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Standing-Escape-from-Reverse-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 852,
       "name": "Standing Escape from SLX",
-      "url": "https://bjjgraph.org/Transitions/standing-escape-from-slx"
+      "url": "https://bjjgraph.org/Transitions/Standing-Escape-from-SLX"
     },
     {
       "@type": "ListItem",
       "position": 853,
       "name": "Standing Escape from X-Guard",
-      "url": "https://bjjgraph.org/Transitions/standing-escape-from-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Standing-Escape-from-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 854,
       "name": "Standing Guard Pass with Distance Creation",
-      "url": "https://bjjgraph.org/Transitions/standing-guard-pass-with-distance-creation"
+      "url": "https://bjjgraph.org/Transitions/Standing-Guard-Pass-with-Distance-Creation"
     },
     {
       "@type": "ListItem",
       "position": 855,
       "name": "Standing Guard Pull",
-      "url": "https://bjjgraph.org/Transitions/standing-guard-pull"
+      "url": "https://bjjgraph.org/Transitions/Standing-Guard-Pull"
     },
     {
       "@type": "ListItem",
       "position": 856,
       "name": "Standing Reset to Open Guard",
-      "url": "https://bjjgraph.org/Transitions/standing-reset-to-open-guard"
+      "url": "https://bjjgraph.org/Transitions/Standing-Reset-to-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 857,
       "name": "Standing Switch Defense",
-      "url": "https://bjjgraph.org/Transitions/standing-switch-defense"
+      "url": "https://bjjgraph.org/Transitions/Standing-Switch-Defense"
     },
     {
       "@type": "ListItem",
       "position": 858,
       "name": "Standing Switch from Rear Clinch",
-      "url": "https://bjjgraph.org/Transitions/standing-switch-from-rear-clinch"
+      "url": "https://bjjgraph.org/Transitions/Standing-Switch-from-Rear-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 859,
       "name": "Standing Up from Ashi Garami",
-      "url": "https://bjjgraph.org/Transitions/standing-up-from-ashi-garami"
+      "url": "https://bjjgraph.org/Transitions/Standing-Up-from-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 860,
       "name": "Standing Up from Combat Base",
-      "url": "https://bjjgraph.org/Transitions/standing-up-from-combat-base"
+      "url": "https://bjjgraph.org/Transitions/Standing-Up-from-Combat-Base"
     },
     {
       "@type": "ListItem",
       "position": 861,
       "name": "Standing Up from Inside Ashi",
-      "url": "https://bjjgraph.org/Transitions/standing-up-from-inside-ashi"
+      "url": "https://bjjgraph.org/Transitions/Standing-Up-from-Inside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 862,
       "name": "Standing to Single Leg X",
-      "url": "https://bjjgraph.org/Transitions/standing-to-single-leg-x"
+      "url": "https://bjjgraph.org/Transitions/Standing-to-Single-Leg-X"
     },
     {
       "@type": "ListItem",
       "position": 863,
       "name": "Standing up in Base",
-      "url": "https://bjjgraph.org/Transitions/standing-up-in-base"
+      "url": "https://bjjgraph.org/Transitions/Standing-up-in-Base"
     },
     {
       "@type": "ListItem",
       "position": 864,
       "name": "Step Over Escape",
-      "url": "https://bjjgraph.org/Transitions/step-over-escape"
+      "url": "https://bjjgraph.org/Transitions/Step-Over-Escape"
     },
     {
       "@type": "ListItem",
       "position": 865,
       "name": "Step Over from X-Guard",
-      "url": "https://bjjgraph.org/Transitions/step-over-from-x-guard"
+      "url": "https://bjjgraph.org/Transitions/Step-Over-from-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 866,
       "name": "Step Over to Mount",
-      "url": "https://bjjgraph.org/Transitions/step-over-to-mount"
+      "url": "https://bjjgraph.org/Transitions/Step-Over-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 867,
       "name": "Straight Ankle Lock Entry",
-      "url": "https://bjjgraph.org/Transitions/straight-ankle-lock-entry"
+      "url": "https://bjjgraph.org/Transitions/Straight-Ankle-Lock-Entry"
     },
     {
       "@type": "ListItem",
       "position": 868,
       "name": "Straight Footlock",
-      "url": "https://bjjgraph.org/Transitions/straight-footlock"
+      "url": "https://bjjgraph.org/Transitions/Straight-Footlock"
     },
     {
       "@type": "ListItem",
       "position": 869,
       "name": "Straighten Leg Defense from Electric Chair",
-      "url": "https://bjjgraph.org/Transitions/straighten-leg-defense-from-electric-chair"
+      "url": "https://bjjgraph.org/Transitions/Straighten-Leg-Defense-from-Electric-Chair"
     },
     {
       "@type": "ListItem",
       "position": 870,
       "name": "Straighten Leg Kneebar Defense",
-      "url": "https://bjjgraph.org/Transitions/straighten-leg-kneebar-defense"
+      "url": "https://bjjgraph.org/Transitions/Straighten-Leg-Kneebar-Defense"
     },
     {
       "@type": "ListItem",
       "position": 871,
       "name": "Strip Grip from Zombie",
-      "url": "https://bjjgraph.org/Transitions/strip-grip-from-zombie"
+      "url": "https://bjjgraph.org/Transitions/Strip-Grip-from-Zombie"
     },
     {
       "@type": "ListItem",
       "position": 872,
       "name": "Strip Lapel from Piranha",
-      "url": "https://bjjgraph.org/Transitions/strip-lapel-from-piranha"
+      "url": "https://bjjgraph.org/Transitions/Strip-Lapel-from-Piranha"
     },
     {
       "@type": "ListItem",
       "position": 873,
       "name": "Strip Russian Leg Lasso",
-      "url": "https://bjjgraph.org/Transitions/strip-russian-leg-lasso"
+      "url": "https://bjjgraph.org/Transitions/Strip-Russian-Leg-Lasso"
     },
     {
       "@type": "ListItem",
       "position": 874,
       "name": "Sumi Gaeshi",
-      "url": "https://bjjgraph.org/Transitions/sumi-gaeshi"
+      "url": "https://bjjgraph.org/Transitions/Sumi-Gaeshi"
     },
     {
       "@type": "ListItem",
       "position": 875,
       "name": "Suplex from Rear Clinch",
-      "url": "https://bjjgraph.org/Transitions/suplex-from-rear-clinch"
+      "url": "https://bjjgraph.org/Transitions/Suplex-from-Rear-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 876,
       "name": "Sweep from Chill Dog",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-chill-dog"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Chill-Dog"
     },
     {
       "@type": "ListItem",
       "position": 877,
       "name": "Sweep from Clamp Guard",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-clamp-guard"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Clamp-Guard"
     },
     {
       "@type": "ListItem",
       "position": 878,
       "name": "Sweep from Combat Base",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-combat-base"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Combat-Base"
     },
     {
       "@type": "ListItem",
       "position": 879,
       "name": "Sweep from Cross Ashi-Garami",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-cross-ashi-garami"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 880,
       "name": "Sweep from Diamond Guard",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-diamond-guard"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Diamond-Guard"
     },
     {
       "@type": "ListItem",
       "position": 881,
       "name": "Sweep from Double Jump",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-double-jump"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Double-Jump"
     },
     {
       "@type": "ListItem",
       "position": 882,
       "name": "Sweep from Double Unders",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-double-unders"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Double-Unders"
     },
     {
       "@type": "ListItem",
       "position": 883,
       "name": "Sweep from Electric Chair",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-electric-chair"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Electric-Chair"
     },
     {
       "@type": "ListItem",
       "position": 884,
       "name": "Sweep from Headquarters",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-headquarters"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Headquarters"
     },
     {
       "@type": "ListItem",
       "position": 885,
       "name": "Sweep from Honey Hole",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-honey-hole"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 886,
       "name": "Sweep from Inside Sankaku",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-inside-sankaku"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 887,
       "name": "Sweep from Inverted Guard",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-inverted-guard"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Inverted-Guard"
     },
     {
       "@type": "ListItem",
       "position": 888,
       "name": "Sweep from Knee Shield",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-knee-shield"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Knee-Shield"
     },
     {
       "@type": "ListItem",
       "position": 889,
       "name": "Sweep from Leg Hook",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-leg-hook"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Leg-Hook"
     },
     {
       "@type": "ListItem",
       "position": 890,
       "name": "Sweep from Leg Weave",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-leg-weave"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Leg-Weave"
     },
     {
       "@type": "ListItem",
       "position": 891,
       "name": "Sweep from Matrix",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-matrix"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Matrix"
     },
     {
       "@type": "ListItem",
       "position": 892,
       "name": "Sweep from Meathook",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-meathook"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Meathook"
     },
     {
       "@type": "ListItem",
       "position": 893,
       "name": "Sweep from New York",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-new-york"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-New-York"
     },
     {
       "@type": "ListItem",
       "position": 894,
       "name": "Sweep from Pocket Half Guard",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-pocket-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Pocket-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 895,
       "name": "Sweep from Quarter Guard",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-quarter-guard"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Quarter-Guard"
     },
     {
       "@type": "ListItem",
       "position": 896,
       "name": "Sweep from Reverse Half Guard",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-reverse-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Reverse-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 897,
       "name": "Sweep from Saddle",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-saddle"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 898,
       "name": "Sweep from Standing Guard",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-standing-guard"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Standing-Guard"
     },
     {
       "@type": "ListItem",
       "position": 899,
       "name": "Sweep from Ushiro Ashi-Garami",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-ushiro-ashi-garami"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Ushiro-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 900,
       "name": "Sweep from Z-Guard",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-z-guard"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Z-Guard"
     },
     {
       "@type": "ListItem",
       "position": 901,
       "name": "Sweep from Z-Lock Half Guard",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-z-lock-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Z-Lock-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 902,
       "name": "Sweep from Zombie Guard",
-      "url": "https://bjjgraph.org/Transitions/sweep-from-zombie-guard"
+      "url": "https://bjjgraph.org/Transitions/Sweep-from-Zombie-Guard"
     },
     {
       "@type": "ListItem",
       "position": 903,
       "name": "Switch to Darce Configuration",
-      "url": "https://bjjgraph.org/Transitions/switch-to-darce-configuration"
+      "url": "https://bjjgraph.org/Transitions/Switch-to-Darce-Configuration"
     },
     {
       "@type": "ListItem",
       "position": 904,
       "name": "Switch to Triangle",
-      "url": "https://bjjgraph.org/Transitions/switch-to-triangle"
+      "url": "https://bjjgraph.org/Transitions/Switch-to-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 905,
       "name": "Tai Otoshi",
-      "url": "https://bjjgraph.org/Transitions/tai-otoshi"
+      "url": "https://bjjgraph.org/Transitions/Tai-Otoshi"
     },
     {
       "@type": "ListItem",
       "position": 906,
       "name": "Takedown from Bottom",
-      "url": "https://bjjgraph.org/Transitions/takedown-from-bottom"
+      "url": "https://bjjgraph.org/Transitions/Takedown-from-Bottom"
     },
     {
       "@type": "ListItem",
       "position": 907,
       "name": "Takedown from Standing Guard",
-      "url": "https://bjjgraph.org/Transitions/takedown-from-standing-guard"
+      "url": "https://bjjgraph.org/Transitions/Takedown-from-Standing-Guard"
     },
     {
       "@type": "ListItem",
       "position": 908,
       "name": "Takedown to Grounded Back Control",
-      "url": "https://bjjgraph.org/Transitions/takedown-to-grounded-back-control"
+      "url": "https://bjjgraph.org/Transitions/Takedown-to-Grounded-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 909,
       "name": "Tani Otoshi",
-      "url": "https://bjjgraph.org/Transitions/tani-otoshi"
+      "url": "https://bjjgraph.org/Transitions/Tani-Otoshi"
     },
     {
       "@type": "ListItem",
       "position": 910,
       "name": "Tarikoplata Setup",
-      "url": "https://bjjgraph.org/Transitions/tarikoplata-setup"
+      "url": "https://bjjgraph.org/Transitions/Tarikoplata-Setup"
     },
     {
       "@type": "ListItem",
       "position": 911,
       "name": "Technical Mount to Back Control",
-      "url": "https://bjjgraph.org/Transitions/technical-mount-to-back-control"
+      "url": "https://bjjgraph.org/Transitions/Technical-Mount-to-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 912,
       "name": "Technical Mount to Mount",
-      "url": "https://bjjgraph.org/Transitions/technical-mount-to-mount"
+      "url": "https://bjjgraph.org/Transitions/Technical-Mount-to-Mount"
     },
     {
       "@type": "ListItem",
       "position": 913,
       "name": "Technical Mount to S Mount",
-      "url": "https://bjjgraph.org/Transitions/technical-mount-to-s-mount"
+      "url": "https://bjjgraph.org/Transitions/Technical-Mount-to-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 914,
       "name": "Technical Stand Up from Ground",
-      "url": "https://bjjgraph.org/Transitions/technical-stand-up-from-ground"
+      "url": "https://bjjgraph.org/Transitions/Technical-Stand-Up-from-Ground"
     },
     {
       "@type": "ListItem",
       "position": 915,
       "name": "Technical Stand Up from Open Guard",
-      "url": "https://bjjgraph.org/Transitions/technical-stand-up-from-open-guard"
+      "url": "https://bjjgraph.org/Transitions/Technical-Stand-Up-from-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 916,
       "name": "Technical Stand Up to Single Leg",
-      "url": "https://bjjgraph.org/Transitions/technical-stand-up-to-single-leg"
+      "url": "https://bjjgraph.org/Transitions/Technical-Stand-Up-to-Single-Leg"
     },
     {
       "@type": "ListItem",
       "position": 917,
       "name": "Technical Stand-up",
-      "url": "https://bjjgraph.org/Transitions/technical-stand-up"
+      "url": "https://bjjgraph.org/Transitions/Technical-Stand-up"
     },
     {
       "@type": "ListItem",
       "position": 918,
       "name": "Ten Finger Guillotine Variation",
-      "url": "https://bjjgraph.org/Transitions/ten-finger-guillotine-variation"
+      "url": "https://bjjgraph.org/Transitions/Ten-Finger-Guillotine-Variation"
     },
     {
       "@type": "ListItem",
       "position": 919,
       "name": "Toe Hold to Ashi Garami",
-      "url": "https://bjjgraph.org/Transitions/toe-hold-to-ashi-garami"
+      "url": "https://bjjgraph.org/Transitions/Toe-Hold-to-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 920,
       "name": "Toe Hold to Straight Ankle Lock",
-      "url": "https://bjjgraph.org/Transitions/toe-hold-to-straight-ankle-lock"
+      "url": "https://bjjgraph.org/Transitions/Toe-Hold-to-Straight-Ankle-Lock"
     },
     {
       "@type": "ListItem",
       "position": 921,
       "name": "Tomahawk Sweep",
-      "url": "https://bjjgraph.org/Transitions/tomahawk-sweep"
+      "url": "https://bjjgraph.org/Transitions/Tomahawk-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 922,
       "name": "Tomoe Nage",
-      "url": "https://bjjgraph.org/Transitions/tomoe-nage"
+      "url": "https://bjjgraph.org/Transitions/Tomoe-Nage"
     },
     {
       "@type": "ListItem",
       "position": 923,
       "name": "Toreando Pass",
-      "url": "https://bjjgraph.org/Transitions/toreando-pass"
+      "url": "https://bjjgraph.org/Transitions/Toreando-Pass"
     },
     {
       "@type": "ListItem",
       "position": 924,
       "name": "Toreando Pass from De La Riva",
-      "url": "https://bjjgraph.org/Transitions/toreando-pass-from-de-la-riva"
+      "url": "https://bjjgraph.org/Transitions/Toreando-Pass-from-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 925,
       "name": "Toreando Pass from Seated Guard",
-      "url": "https://bjjgraph.org/Transitions/toreando-pass-from-seated-guard"
+      "url": "https://bjjgraph.org/Transitions/Toreando-Pass-from-Seated-Guard"
     },
     {
       "@type": "ListItem",
       "position": 926,
       "name": "Toreando from Double Sleeve",
-      "url": "https://bjjgraph.org/Transitions/toreando-from-double-sleeve"
+      "url": "https://bjjgraph.org/Transitions/Toreando-from-Double-Sleeve"
     },
     {
       "@type": "ListItem",
       "position": 927,
       "name": "Toreando from Headquarters",
-      "url": "https://bjjgraph.org/Transitions/toreando-from-headquarters"
+      "url": "https://bjjgraph.org/Transitions/Toreando-from-Headquarters"
     },
     {
       "@type": "ListItem",
       "position": 928,
       "name": "Toss Pass from Double Unders",
-      "url": "https://bjjgraph.org/Transitions/toss-pass-from-double-unders"
+      "url": "https://bjjgraph.org/Transitions/Toss-Pass-from-Double-Unders"
     },
     {
       "@type": "ListItem",
       "position": 929,
       "name": "Transition to Clamp Guard",
-      "url": "https://bjjgraph.org/Transitions/transition-to-clamp-guard"
+      "url": "https://bjjgraph.org/Transitions/Transition-to-Clamp-Guard"
     },
     {
       "@type": "ListItem",
       "position": 930,
       "name": "Transition to Diamond Guard",
-      "url": "https://bjjgraph.org/Transitions/transition-to-diamond-guard"
+      "url": "https://bjjgraph.org/Transitions/Transition-to-Diamond-Guard"
     },
     {
       "@type": "ListItem",
       "position": 931,
       "name": "Trap and Roll from High Mount",
-      "url": "https://bjjgraph.org/Transitions/trap-and-roll-from-high-mount"
+      "url": "https://bjjgraph.org/Transitions/Trap-and-Roll-from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 932,
       "name": "Trap and Roll from Mount",
-      "url": "https://bjjgraph.org/Transitions/trap-and-roll-from-mount"
+      "url": "https://bjjgraph.org/Transitions/Trap-and-Roll-from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 933,
       "name": "Trap and Roll from S Mount",
-      "url": "https://bjjgraph.org/Transitions/trap-and-roll-from-s-mount"
+      "url": "https://bjjgraph.org/Transitions/Trap-and-Roll-from-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 934,
       "name": "Triangle Clear to Side",
-      "url": "https://bjjgraph.org/Transitions/triangle-clear-to-side"
+      "url": "https://bjjgraph.org/Transitions/Triangle-Clear-to-Side"
     },
     {
       "@type": "ListItem",
       "position": 935,
       "name": "Triangle Escape",
-      "url": "https://bjjgraph.org/Transitions/triangle-escape"
+      "url": "https://bjjgraph.org/Transitions/Triangle-Escape"
     },
     {
       "@type": "ListItem",
       "position": 936,
       "name": "Triangle Setup",
-      "url": "https://bjjgraph.org/Transitions/triangle-setup"
+      "url": "https://bjjgraph.org/Transitions/Triangle-Setup"
     },
     {
       "@type": "ListItem",
       "position": 937,
       "name": "Triangle Setup from De La Riva",
-      "url": "https://bjjgraph.org/Transitions/triangle-setup-from-de-la-riva"
+      "url": "https://bjjgraph.org/Transitions/Triangle-Setup-from-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 938,
       "name": "Triangle from Armbar",
-      "url": "https://bjjgraph.org/Transitions/triangle-from-armbar"
+      "url": "https://bjjgraph.org/Transitions/Triangle-from-Armbar"
     },
     {
       "@type": "ListItem",
       "position": 939,
       "name": "Triangle from Back",
-      "url": "https://bjjgraph.org/Transitions/triangle-from-back"
+      "url": "https://bjjgraph.org/Transitions/Triangle-from-Back"
     },
     {
       "@type": "ListItem",
       "position": 940,
       "name": "Triangle from Clamp Guard",
-      "url": "https://bjjgraph.org/Transitions/triangle-from-clamp-guard"
+      "url": "https://bjjgraph.org/Transitions/Triangle-from-Clamp-Guard"
     },
     {
       "@type": "ListItem",
       "position": 941,
       "name": "Triangle from Diamond Guard",
-      "url": "https://bjjgraph.org/Transitions/triangle-from-diamond-guard"
+      "url": "https://bjjgraph.org/Transitions/Triangle-from-Diamond-Guard"
     },
     {
       "@type": "ListItem",
       "position": 942,
       "name": "Triangle from Guard",
-      "url": "https://bjjgraph.org/Transitions/triangle-from-guard"
+      "url": "https://bjjgraph.org/Transitions/Triangle-from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 943,
       "name": "Triangle from Mount",
-      "url": "https://bjjgraph.org/Transitions/triangle-from-mount"
+      "url": "https://bjjgraph.org/Transitions/Triangle-from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 944,
       "name": "Triangle from Spider Guard",
-      "url": "https://bjjgraph.org/Transitions/triangle-from-spider-guard"
+      "url": "https://bjjgraph.org/Transitions/Triangle-from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 945,
       "name": "Triangle to Armbar",
-      "url": "https://bjjgraph.org/Transitions/triangle-to-armbar"
+      "url": "https://bjjgraph.org/Transitions/Triangle-to-Armbar"
     },
     {
       "@type": "ListItem",
       "position": 946,
       "name": "Triangle to Back",
-      "url": "https://bjjgraph.org/Transitions/triangle-to-back"
+      "url": "https://bjjgraph.org/Transitions/Triangle-to-Back"
     },
     {
       "@type": "ListItem",
       "position": 947,
       "name": "Triangle to Omoplata",
-      "url": "https://bjjgraph.org/Transitions/triangle-to-omoplata"
+      "url": "https://bjjgraph.org/Transitions/Triangle-to-Omoplata"
     },
     {
       "@type": "ListItem",
       "position": 948,
       "name": "Tripod Sweep",
-      "url": "https://bjjgraph.org/Transitions/tripod-sweep"
+      "url": "https://bjjgraph.org/Transitions/Tripod-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 949,
       "name": "Truck Entry",
-      "url": "https://bjjgraph.org/Transitions/truck-entry"
+      "url": "https://bjjgraph.org/Transitions/Truck-Entry"
     },
     {
       "@type": "ListItem",
       "position": 950,
       "name": "Truck Maintenance",
-      "url": "https://bjjgraph.org/Transitions/truck-maintenance"
+      "url": "https://bjjgraph.org/Transitions/Truck-Maintenance"
     },
     {
       "@type": "ListItem",
       "position": 951,
       "name": "Truck Position Entry",
-      "url": "https://bjjgraph.org/Transitions/truck-position-entry"
+      "url": "https://bjjgraph.org/Transitions/Truck-Position-Entry"
     },
     {
       "@type": "ListItem",
       "position": 952,
       "name": "Truck to Back Control",
-      "url": "https://bjjgraph.org/Transitions/truck-to-back-control"
+      "url": "https://bjjgraph.org/Transitions/Truck-to-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 953,
       "name": "Truck to Twister Side Control",
-      "url": "https://bjjgraph.org/Transitions/truck-to-twister-side-control"
+      "url": "https://bjjgraph.org/Transitions/Truck-to-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 954,
       "name": "Turn In and Face",
-      "url": "https://bjjgraph.org/Transitions/turn-in-and-face"
+      "url": "https://bjjgraph.org/Transitions/Turn-In-and-Face"
     },
     {
       "@type": "ListItem",
       "position": 955,
       "name": "Turn In from Twister Side Control",
-      "url": "https://bjjgraph.org/Transitions/turn-in-from-twister-side-control"
+      "url": "https://bjjgraph.org/Transitions/Turn-In-from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 956,
       "name": "Turn In from Ushiro Kesa Gatame",
-      "url": "https://bjjgraph.org/Transitions/turn-in-from-ushiro-kesa-gatame"
+      "url": "https://bjjgraph.org/Transitions/Turn-In-from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 957,
       "name": "Turn and Extract from Kneebar",
-      "url": "https://bjjgraph.org/Transitions/turn-and-extract-from-kneebar"
+      "url": "https://bjjgraph.org/Transitions/Turn-and-Extract-from-Kneebar"
     },
     {
       "@type": "ListItem",
       "position": 958,
       "name": "Turn into Opponent from Back",
-      "url": "https://bjjgraph.org/Transitions/turn-into-opponent-from-back"
+      "url": "https://bjjgraph.org/Transitions/Turn-into-Opponent-from-Back"
     },
     {
       "@type": "ListItem",
       "position": 959,
       "name": "Turn to Turtle from Knee on Belly",
-      "url": "https://bjjgraph.org/Transitions/turn-to-turtle-from-knee-on-belly"
+      "url": "https://bjjgraph.org/Transitions/Turn-to-Turtle-from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 960,
       "name": "Turtle Attack Sequence",
-      "url": "https://bjjgraph.org/Transitions/turtle-attack-sequence"
+      "url": "https://bjjgraph.org/Transitions/Turtle-Attack-Sequence"
     },
     {
       "@type": "ListItem",
       "position": 961,
       "name": "Turtle Flatten to Side Control",
-      "url": "https://bjjgraph.org/Transitions/turtle-flatten-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Turtle-Flatten-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 962,
       "name": "Turtle from Back Control",
-      "url": "https://bjjgraph.org/Transitions/turtle-from-back-control"
+      "url": "https://bjjgraph.org/Transitions/Turtle-from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 963,
       "name": "Turtle from Side Control Bottom",
-      "url": "https://bjjgraph.org/Transitions/turtle-from-side-control-bottom"
+      "url": "https://bjjgraph.org/Transitions/Turtle-from-Side-Control-Bottom"
     },
     {
       "@type": "ListItem",
       "position": 964,
       "name": "Turtle to Back Control",
-      "url": "https://bjjgraph.org/Transitions/turtle-to-back-control"
+      "url": "https://bjjgraph.org/Transitions/Turtle-to-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 965,
       "name": "Turtle to Back Take",
-      "url": "https://bjjgraph.org/Transitions/turtle-to-back-take"
+      "url": "https://bjjgraph.org/Transitions/Turtle-to-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 966,
       "name": "Turtle to Guard",
-      "url": "https://bjjgraph.org/Transitions/turtle-to-guard"
+      "url": "https://bjjgraph.org/Transitions/Turtle-to-Guard"
     },
     {
       "@type": "ListItem",
       "position": 967,
       "name": "Turtle to Matrix",
-      "url": "https://bjjgraph.org/Transitions/turtle-to-matrix"
+      "url": "https://bjjgraph.org/Transitions/Turtle-to-Matrix"
     },
     {
       "@type": "ListItem",
       "position": 968,
       "name": "Turtle to Rodeo Ride",
-      "url": "https://bjjgraph.org/Transitions/turtle-to-rodeo-ride"
+      "url": "https://bjjgraph.org/Transitions/Turtle-to-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 969,
       "name": "Turtle to Russian Cowboy",
-      "url": "https://bjjgraph.org/Transitions/turtle-to-russian-cowboy"
+      "url": "https://bjjgraph.org/Transitions/Turtle-to-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 970,
       "name": "Turtle to Standing",
-      "url": "https://bjjgraph.org/Transitions/turtle-to-standing"
+      "url": "https://bjjgraph.org/Transitions/Turtle-to-Standing"
     },
     {
       "@type": "ListItem",
       "position": 971,
       "name": "Turtle to Truck",
-      "url": "https://bjjgraph.org/Transitions/turtle-to-truck"
+      "url": "https://bjjgraph.org/Transitions/Turtle-to-Truck"
     },
     {
       "@type": "ListItem",
       "position": 972,
       "name": "Turtle to Truck Entry",
-      "url": "https://bjjgraph.org/Transitions/turtle-to-truck-entry"
+      "url": "https://bjjgraph.org/Transitions/Turtle-to-Truck-Entry"
     },
     {
       "@type": "ListItem",
       "position": 973,
       "name": "Twister Entry",
-      "url": "https://bjjgraph.org/Transitions/twister-entry"
+      "url": "https://bjjgraph.org/Transitions/Twister-Entry"
     },
     {
       "@type": "ListItem",
       "position": 974,
       "name": "Twister SC to Back Take",
-      "url": "https://bjjgraph.org/Transitions/twister-sc-to-back-take"
+      "url": "https://bjjgraph.org/Transitions/Twister-SC-to-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 975,
       "name": "Twister SC to Truck",
-      "url": "https://bjjgraph.org/Transitions/twister-sc-to-truck"
+      "url": "https://bjjgraph.org/Transitions/Twister-SC-to-Truck"
     },
     {
       "@type": "ListItem",
       "position": 976,
       "name": "Two-on-One to Back Take",
-      "url": "https://bjjgraph.org/Transitions/two-on-one-to-back-take"
+      "url": "https://bjjgraph.org/Transitions/Two-on-One-to-Back-Take"
     },
     {
       "@type": "ListItem",
       "position": 977,
       "name": "Uchi Mata",
-      "url": "https://bjjgraph.org/Transitions/uchi-mata"
+      "url": "https://bjjgraph.org/Transitions/Uchi-Mata"
     },
     {
       "@type": "ListItem",
       "position": 978,
       "name": "Underhook Pass",
-      "url": "https://bjjgraph.org/Transitions/underhook-pass"
+      "url": "https://bjjgraph.org/Transitions/Underhook-Pass"
     },
     {
       "@type": "ListItem",
       "position": 979,
       "name": "Underhook Pummeling from Clinch",
-      "url": "https://bjjgraph.org/Transitions/underhook-pummeling-from-clinch"
+      "url": "https://bjjgraph.org/Transitions/Underhook-Pummeling-from-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 980,
       "name": "Underhook Recovery from Flattened",
-      "url": "https://bjjgraph.org/Transitions/underhook-recovery-from-flattened"
+      "url": "https://bjjgraph.org/Transitions/Underhook-Recovery-from-Flattened"
     },
     {
       "@type": "ListItem",
       "position": 981,
       "name": "Underhook Sweep",
-      "url": "https://bjjgraph.org/Transitions/underhook-sweep"
+      "url": "https://bjjgraph.org/Transitions/Underhook-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 982,
       "name": "Underhook Sweep from Dogfight",
-      "url": "https://bjjgraph.org/Transitions/underhook-sweep-from-dogfight"
+      "url": "https://bjjgraph.org/Transitions/Underhook-Sweep-from-Dogfight"
     },
     {
       "@type": "ListItem",
       "position": 983,
       "name": "Underhook Sweep from Half",
-      "url": "https://bjjgraph.org/Transitions/underhook-sweep-from-half"
+      "url": "https://bjjgraph.org/Transitions/Underhook-Sweep-from-Half"
     },
     {
       "@type": "ListItem",
       "position": 984,
       "name": "Underhook Sweep from Pocket Half",
-      "url": "https://bjjgraph.org/Transitions/underhook-sweep-from-pocket-half"
+      "url": "https://bjjgraph.org/Transitions/Underhook-Sweep-from-Pocket-Half"
     },
     {
       "@type": "ListItem",
       "position": 985,
       "name": "Underhook from Knee Shield",
-      "url": "https://bjjgraph.org/Transitions/underhook-from-knee-shield"
+      "url": "https://bjjgraph.org/Transitions/Underhook-from-Knee-Shield"
     },
     {
       "@type": "ListItem",
       "position": 986,
       "name": "Upa Escape",
-      "url": "https://bjjgraph.org/Transitions/upa-escape"
+      "url": "https://bjjgraph.org/Transitions/Upa-Escape"
     },
     {
       "@type": "ListItem",
       "position": 987,
       "name": "Ushiro Ashi-Garami Escape",
-      "url": "https://bjjgraph.org/Transitions/ushiro-ashi-garami-escape"
+      "url": "https://bjjgraph.org/Transitions/Ushiro-Ashi-Garami-Escape"
     },
     {
       "@type": "ListItem",
       "position": 988,
       "name": "Ushiro Ashi-Garami to Deep Half",
-      "url": "https://bjjgraph.org/Transitions/ushiro-ashi-garami-to-deep-half"
+      "url": "https://bjjgraph.org/Transitions/Ushiro-Ashi-Garami-to-Deep-Half"
     },
     {
       "@type": "ListItem",
       "position": 989,
       "name": "Ushiro Kesa Gatame to North-South",
-      "url": "https://bjjgraph.org/Transitions/ushiro-kesa-gatame-to-north-south"
+      "url": "https://bjjgraph.org/Transitions/Ushiro-Kesa-Gatame-to-North-South"
     },
     {
       "@type": "ListItem",
       "position": 990,
       "name": "Ushiro Kesa Gatame to Side Control",
-      "url": "https://bjjgraph.org/Transitions/ushiro-kesa-gatame-to-side-control"
+      "url": "https://bjjgraph.org/Transitions/Ushiro-Kesa-Gatame-to-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 991,
       "name": "Waiter Sweep",
-      "url": "https://bjjgraph.org/Transitions/waiter-sweep"
+      "url": "https://bjjgraph.org/Transitions/Waiter-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 992,
       "name": "Whip-up Sweep",
-      "url": "https://bjjgraph.org/Transitions/whip-up-sweep"
+      "url": "https://bjjgraph.org/Transitions/Whip-up-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 993,
       "name": "Whizzer",
-      "url": "https://bjjgraph.org/Transitions/whizzer"
+      "url": "https://bjjgraph.org/Transitions/Whizzer"
     },
     {
       "@type": "ListItem",
       "position": 994,
       "name": "Whizzer from Deep Half",
-      "url": "https://bjjgraph.org/Transitions/whizzer-from-deep-half"
+      "url": "https://bjjgraph.org/Transitions/Whizzer-from-Deep-Half"
     },
     {
       "@type": "ListItem",
       "position": 995,
       "name": "Williams Guard Sweep",
-      "url": "https://bjjgraph.org/Transitions/williams-guard-sweep"
+      "url": "https://bjjgraph.org/Transitions/Williams-Guard-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 996,
       "name": "Worm Guard Entry",
-      "url": "https://bjjgraph.org/Transitions/worm-guard-entry"
+      "url": "https://bjjgraph.org/Transitions/Worm-Guard-Entry"
     },
     {
       "@type": "ListItem",
       "position": 997,
       "name": "Worm Guard Sweep",
-      "url": "https://bjjgraph.org/Transitions/worm-guard-sweep"
+      "url": "https://bjjgraph.org/Transitions/Worm-Guard-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 998,
       "name": "Worm Guard to Demi Guard",
-      "url": "https://bjjgraph.org/Transitions/worm-guard-to-demi-guard"
+      "url": "https://bjjgraph.org/Transitions/Worm-Guard-to-Demi-Guard"
     },
     {
       "@type": "ListItem",
       "position": 999,
       "name": "Worm Wrestling Pressure Counter",
-      "url": "https://bjjgraph.org/Transitions/worm-wrestling-pressure-counter"
+      "url": "https://bjjgraph.org/Transitions/Worm-Wrestling-Pressure-Counter"
     },
     {
       "@type": "ListItem",
       "position": 1000,
       "name": "Worm to Squid Guard",
-      "url": "https://bjjgraph.org/Transitions/worm-to-squid-guard"
+      "url": "https://bjjgraph.org/Transitions/Worm-to-Squid-Guard"
     },
     {
       "@type": "ListItem",
       "position": 1001,
       "name": "X Pass",
-      "url": "https://bjjgraph.org/Transitions/x-pass"
+      "url": "https://bjjgraph.org/Transitions/X-Pass"
     },
     {
       "@type": "ListItem",
       "position": 1002,
       "name": "X-Guard Elevation Sweep",
-      "url": "https://bjjgraph.org/Transitions/x-guard-elevation-sweep"
+      "url": "https://bjjgraph.org/Transitions/X-Guard-Elevation-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 1003,
       "name": "X-Guard Sweep",
-      "url": "https://bjjgraph.org/Transitions/x-guard-sweep"
+      "url": "https://bjjgraph.org/Transitions/X-Guard-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 1004,
       "name": "X-Guard Technical Stand Up",
-      "url": "https://bjjgraph.org/Transitions/x-guard-technical-stand-up"
+      "url": "https://bjjgraph.org/Transitions/X-Guard-Technical-Stand-Up"
     },
     {
       "@type": "ListItem",
       "position": 1005,
       "name": "X-Guard to Ashi Garami",
-      "url": "https://bjjgraph.org/Transitions/x-guard-to-ashi-garami"
+      "url": "https://bjjgraph.org/Transitions/X-Guard-to-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 1006,
       "name": "X-Guard to Single Leg X",
-      "url": "https://bjjgraph.org/Transitions/x-guard-to-single-leg-x"
+      "url": "https://bjjgraph.org/Transitions/X-Guard-to-Single-Leg-X"
     },
     {
       "@type": "ListItem",
       "position": 1007,
       "name": "Z Guard to Carni",
-      "url": "https://bjjgraph.org/Transitions/z-guard-to-carni"
+      "url": "https://bjjgraph.org/Transitions/Z-Guard-to-Carni"
     },
     {
       "@type": "ListItem",
       "position": 1008,
       "name": "Z-Guard Pass",
-      "url": "https://bjjgraph.org/Transitions/z-guard-pass"
+      "url": "https://bjjgraph.org/Transitions/Z-Guard-Pass"
     },
     {
       "@type": "ListItem",
       "position": 1009,
       "name": "Z-Guard Sweep",
-      "url": "https://bjjgraph.org/Transitions/z-guard-sweep"
+      "url": "https://bjjgraph.org/Transitions/Z-Guard-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 1010,
       "name": "Z-Guard to Half Guard",
-      "url": "https://bjjgraph.org/Transitions/z-guard-to-half-guard"
+      "url": "https://bjjgraph.org/Transitions/Z-Guard-to-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 1011,
       "name": "Zombie to New York",
-      "url": "https://bjjgraph.org/Transitions/zombie-to-new-york"
+      "url": "https://bjjgraph.org/Transitions/Zombie-to-New-York"
     }
   ]
 }
@@ -6111,7 +6111,7 @@ description: "BJJ transitions are the moves between positions: sweeps, guard pas
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/transitions"
+      "item": "https://bjjgraph.org/Transitions"
     }
   ]
 }

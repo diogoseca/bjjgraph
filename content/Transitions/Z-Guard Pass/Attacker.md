@@ -155,7 +155,7 @@ description: "The Z-Guard Pass beats the high knee shield with control first. An
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Turn into Opponent from Back protects your neck, holds their choki
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn into Opponent from Back", "item": "https://bjjgraph.org/Transitions/Turn-into-Opponent-from-Back" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Turn into Opponent from Back protects your neck, holds their choki
   "@type": "DefinedTerm",
   "name": "Turn into Opponent from Back",
   "description": "Turn into Opponent from Back is a back-control escape where the bottom player strips the seatbelt, clears the bottom hook, and rotates toward the underhook side to face the opponent and recover closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

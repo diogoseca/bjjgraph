@@ -27,7 +27,7 @@ description: "The Backstep from Single Leg X strips their grips and hip hook, th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from Single Leg X", "item": "https://bjjgraph.org/Transitions/Backstep-from-Single-Leg-X" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Backstep from Single Leg X strips their grips and hip hook, th
   "@type": "DefinedTerm",
   "name": "Backstep from Single Leg X",
   "description": "The Backstep from Single Leg X-Guard is a rotational guard pass where the top player pivots their hips away from the bottom player's sweeping axis, spiraling the trapped leg free of the SLX hooks to land in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

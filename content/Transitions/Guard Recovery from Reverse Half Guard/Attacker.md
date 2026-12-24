@@ -155,7 +155,7 @@ description: "Guard Recovery from Reverse Half Guard keeps your leg hook and far
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

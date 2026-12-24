@@ -27,7 +27,7 @@ description: "Arm Recovery from Crucifix protects your neck before anything else
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Recovery from Crucifix", "item": "https://bjjgraph.org/Transitions/Arm-Recovery-from-Crucifix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Arm Recovery from Crucifix protects your neck before anything else
   "@type": "DefinedTerm",
   "name": "Arm Recovery from Crucifix",
   "description": "Arm Recovery from Crucifix is a bottom-player escape that frees the leg-trapped arm through hip-escape angle changes rather than direct pulling, then chains frames into hip movement to recover closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

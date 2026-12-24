@@ -27,7 +27,7 @@ description: "The Complete Triangle Escape stacks forward and circles toward you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Complete Triangle Escape", "item": "https://bjjgraph.org/Transitions/Complete-Triangle-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Complete Triangle Escape stacks forward and circles toward you
   "@type": "DefinedTerm",
   "name": "Complete Triangle Escape",
   "description": "The Complete Triangle Escape is the finishing sequence of triangle defense in which the trapped grappler stacks forward, circles toward the trapped-arm side, and rotates the arm free to break the lock and settle into closed guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

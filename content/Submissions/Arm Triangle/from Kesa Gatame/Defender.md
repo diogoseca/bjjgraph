@@ -129,19 +129,19 @@ description: "The Arm Triangle from Kesa Gatame threatens you once they push you
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Kesa-Gatame/Defender"
     }
   ]
 }

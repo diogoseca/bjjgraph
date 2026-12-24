@@ -27,8 +27,8 @@ description: "The Loop Choke from Half Guard is set from on top: as they shrimp,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Half Guard", "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Half Guard", "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Half-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Loop Choke from Half Guard is set from on top: as they shrimp,
   "@type": "DefinedTerm",
   "name": "Loop Choke from Half Guard",
   "description": "The Loop Choke from Half Guard is a gi blood choke by the top player who threads a deep collar under the chin and sprawls to cinch a self-tightening loop around the carotids, weaponizing the bottom player's underhook and shrimp attempts.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -123,7 +123,7 @@ description: "The Sit Through Escape threatens your Crab Ride from below. Drive 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

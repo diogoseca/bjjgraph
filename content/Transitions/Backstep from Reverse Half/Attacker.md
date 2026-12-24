@@ -161,7 +161,7 @@ description: "Backstep from Reverse Half locks your seat belt before the leg mov
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

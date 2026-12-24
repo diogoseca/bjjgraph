@@ -27,7 +27,7 @@ description: "The Leg Drag Pass beats Open Guard by the near leg. Hold it with b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag Pass", "item": "https://bjjgraph.org/Transitions/Leg-Drag-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Leg Drag Pass beats Open Guard by the near leg. Hold it with b
   "@type": "DefinedTerm",
   "name": "Leg Drag Pass",
   "description": "The Leg Drag Pass is an open-guard pass where the top player drags an opponent's leg across their centerline and pins it with chest pressure, collapsing guard retention and opening a direct path to side control or the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

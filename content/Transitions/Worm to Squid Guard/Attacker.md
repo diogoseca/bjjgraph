@@ -155,7 +155,7 @@ description: "For Worm to Squid Guard, first take a sleeve or collar grip and tu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

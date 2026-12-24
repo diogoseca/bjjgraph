@@ -155,19 +155,19 @@ description: "In Ushiro Ashi, the Heel Hook needs a compact grip because their h
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Ushiro Ashi",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ushiro-Ashi"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ushiro-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ushiro-Ashi/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ushiro-Ashi/Attacker"
     }
   ]
 }

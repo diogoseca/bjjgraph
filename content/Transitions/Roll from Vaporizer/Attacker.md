@@ -155,7 +155,7 @@ description: "The Roll from Vaporizer suits a stalled attack. Thread your underh
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

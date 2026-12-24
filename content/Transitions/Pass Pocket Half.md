@@ -27,7 +27,7 @@ description: "Pass Pocket Half comes after you have won the underhook. Deepen it
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Pocket Half", "item": "https://bjjgraph.org/Transitions/Pass-Pocket-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Pass Pocket Half comes after you have won the underhook. Deepen it
   "@type": "DefinedTerm",
   "name": "Pass Pocket Half",
   "description": "Pass Pocket Half is a pressure-based half guard pass in which the top player, having already won the underhook battle, collapses the pocket space and methodically extracts the trapped leg to advance from Pocket Half Guard top to Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

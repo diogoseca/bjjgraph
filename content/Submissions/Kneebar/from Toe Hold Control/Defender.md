@@ -129,19 +129,19 @@ description: "Defending the Kneebar from Toe Hold Control starts as they release
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Toe Hold Control",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Toe-Hold-Control"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Toe-Hold-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Toe-Hold-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Toe-Hold-Control/Defender"
     }
   ]
 }

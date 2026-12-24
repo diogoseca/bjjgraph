@@ -121,7 +121,7 @@ description: "Stopping the Sweep from Reverse Half Guard, ease your forward pres
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

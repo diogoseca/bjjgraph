@@ -27,7 +27,7 @@ description: "The Rolling Back Take sends you from top Turtle over their shoulde
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling Back Take", "item": "https://bjjgraph.org/Transitions/Rolling-Back-Take" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Rolling Back Take sends you from top Turtle over their shoulde
   "@type": "DefinedTerm",
   "name": "Rolling Back Take",
   "description": "The Rolling Back Take is a momentum-driven transition from top turtle in which the attacker rolls over the opponent's shoulder to bypass their defensive frames and land directly in back control with hooks inserted.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

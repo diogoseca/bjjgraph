@@ -161,7 +161,7 @@ description: "High Guard to Rubber Guard turns your Closed Guard into Rubber Gua
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "The Kneebar from Top starts in Side Control, Mount or a similar pi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Top", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Top" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Top", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Top" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kneebar from Top starts in Side Control, Mount or a similar pi
   "@type": "DefinedTerm",
   "name": "Kneebar from Top",
   "description": "The Kneebar from Top is a leg-lock submission applied from dominant positions such as side control, mount, or knee-on-belly, hyperextending the opponent's knee by trapping their leg and driving the hips into the back of the joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

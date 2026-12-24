@@ -27,7 +27,7 @@ description: "Long Step Around Ringworm goes around the lapel wraps instead of c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Long Step Around Ringworm", "item": "https://bjjgraph.org/Transitions/Long-Step-Around-Ringworm" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Long Step Around Ringworm goes around the lapel wraps instead of c
   "@type": "DefinedTerm",
   "name": "Long Step Around Ringworm",
   "description": "Long Step Around Ringworm is a gi guard pass that uses an exaggerated wide arcing step to travel completely around a ringworm lapel configuration—bypassing its blocked passing lanes instead of clearing the fabric—to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

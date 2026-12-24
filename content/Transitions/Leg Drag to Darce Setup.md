@@ -27,7 +27,7 @@ description: "The Leg Drag to Darce Setup starts as the opponent turtles out of 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to Darce Setup", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-Darce-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Leg Drag to Darce Setup starts as the opponent turtles out of 
   "@type": "DefinedTerm",
   "name": "Leg Drag to Darce Setup",
   "description": "Leg Drag to Darce Setup is a transitional attack that exploits an opponent's turtle escape from leg drag control, threading the choking arm under their near armpit and across the neck to establish Darce Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -140,13 +140,13 @@ description: "Old School Top is the answer when a lockdown traps your leg. Set a
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Old School Top",
-      "item": "https://bjjgraph.org/Positions/Old-School-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Old-School/Top"
     }
   ]
 }

@@ -155,19 +155,19 @@ description: "For a Kimura from Kesa Gatame, keep your chest pressure heavy whil
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kesa-Gatame/Attacker"
     }
   ]
 }

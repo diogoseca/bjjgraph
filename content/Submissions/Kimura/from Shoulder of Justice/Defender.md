@@ -123,19 +123,19 @@ description: "Defend the Kimura from Shoulder of Justice in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Shoulder of Justice",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Shoulder-of-Justice"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Shoulder-of-Justice/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Shoulder-of-Justice/Defender"
     }
   ]
 }

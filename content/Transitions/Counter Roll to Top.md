@@ -27,7 +27,7 @@ description: "The Counter Roll to Top grips the arm wrapping you in Gift Wrap an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Roll to Top", "item": "https://bjjgraph.org/Transitions/Counter-Roll-to-Top" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Counter Roll to Top grips the arm wrapping you in Gift Wrap an
   "@type": "DefinedTerm",
   "name": "Counter Roll to Top",
   "description": "Counter Roll to Top is a high-variance Gift Wrap Bottom reversal where the bottom player grips the controlling arm and bridges explosively toward the trapped-arm side, riding the opponent's committed weight over into Gift Wrap Top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

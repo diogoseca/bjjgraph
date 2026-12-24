@@ -27,8 +27,8 @@ description: "The Darce Choke from Leg Drag catches them turning in to recover g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Leg Drag", "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Leg-Drag" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Darce Choke from Leg Drag", "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Leg-Drag" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "The Darce Choke from Leg Drag catches them turning in to recover g
   "@type": "DefinedTerm",
   "name": "Darce Choke from Leg Drag",
   "description": "The Darce Choke from Leg Drag is an arm-triangle blood choke applied during guard passing — the attacker threads the choking arm under the opponent's neck and far armpit when they turn into the passer, compressing both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Loop Choke is a gi strangle that looks like a plain collar tie
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Loop Choke", "item": "https://bjjgraph.org/Submissions/Loop-Choke" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Loop Choke is a gi strangle that looks like a plain collar tie
   "@type": "DefinedTerm",
   "name": "Loop Choke",
   "description": "The Loop Choke is a deceptive gi strangle that loops the lapel and your forearm around the opponent's neck like a noose, disguised as a harmless collar tie until you snap their head down to finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -113,7 +113,7 @@ description: "When Defend Vaporizer Sweep shuts down your first attempt, you swi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

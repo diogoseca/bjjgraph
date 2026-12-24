@@ -123,19 +123,19 @@ description: "The Reverse Armbar from Mount changes the direction of the force o
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Armbar from Mount",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Armbar-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Reverse-Armbar-from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Armbar-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Reverse-Armbar-from-Mount/Defender"
     }
   ]
 }

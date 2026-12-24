@@ -27,7 +27,7 @@ description: "The Guard Opening Sequence sets your posture, strips their grips a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Opening Sequence", "item": "https://bjjgraph.org/Transitions/Guard-Opening-Sequence" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Guard Opening Sequence sets your posture, strips their grips a
   "@type": "DefinedTerm",
   "name": "Guard Opening Sequence",
   "description": "Guard Opening Sequence is the top player's systematic method of breaking a locked closed guard, chaining posture, grip fighting, distance creation, and leverage-based pressure to force the guard open and enter a passing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

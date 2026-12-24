@@ -129,7 +129,7 @@ description: "On top against the Underhook Sweep from Pocket Half, never lean in
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

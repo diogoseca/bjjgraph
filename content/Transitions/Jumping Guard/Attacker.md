@@ -155,7 +155,7 @@ description: "With Jumping Guard, you take a collar grip, sink your hips, push o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

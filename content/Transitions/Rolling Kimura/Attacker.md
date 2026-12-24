@@ -155,7 +155,7 @@ description: "The Rolling Kimura waits for them to drive forward. Turn to your s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

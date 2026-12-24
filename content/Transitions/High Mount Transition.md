@@ -27,7 +27,7 @@ description: "The High Mount Transition leaves Gogoplata Control when they drive
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "High Mount Transition", "item": "https://bjjgraph.org/Transitions/High-Mount-Transition" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The High Mount Transition leaves Gogoplata Control when they drive
   "@type": "DefinedTerm",
   "name": "High Mount Transition",
   "description": "The High Mount Transition is a positional advance from bottom Gogoplata Control in which, as the opponent defends the choke by driving forward, the attacker releases the foot-behind-head lock and swings a leg over to establish knees-in-armpits high mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

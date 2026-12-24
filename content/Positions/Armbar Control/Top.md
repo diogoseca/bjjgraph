@@ -140,13 +140,13 @@ description: "Armbar Control Top means you hold their arm isolated with your leg
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar Control Top",
-      "item": "https://bjjgraph.org/Positions/Armbar-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Armbar-Control/Top"
     }
   ]
 }

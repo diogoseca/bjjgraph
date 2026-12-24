@@ -155,7 +155,7 @@ description: "On the Backstep Pass from Reverse X-Guard, take their collar, slee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

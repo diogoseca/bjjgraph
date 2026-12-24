@@ -27,8 +27,8 @@ description: "From Closed Guard top, the Ezekiel Choke attacks from inside their
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Closed Guard", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Closed Guard", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Closed-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "From Closed Guard top, the Ezekiel Choke attacks from inside their
   "@type": "DefinedTerm",
   "name": "Ezekiel Choke from Closed Guard",
   "description": "The Ezekiel Choke from Closed Guard is a surprise gi choke the top player applies from inside the opponent's closed guard, threading one hand into the opposite sleeve and dragging the forearm blade across the throat to compress the carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

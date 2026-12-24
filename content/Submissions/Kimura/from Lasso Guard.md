@@ -27,8 +27,8 @@ description: "The Kimura from Lasso Guard is the top player's answer to the free
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Lasso Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Lasso Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Kimura from Lasso Guard is the top player's answer to the free
   "@type": "DefinedTerm",
   "name": "Kimura from Lasso Guard",
   "description": "The Kimura from Lasso Guard is a figure-four shoulder lock the top player applies to the bottom player's exposed non-lasso arm, using internal rotation to attack the shoulder while simultaneously threatening to clear the lasso and pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

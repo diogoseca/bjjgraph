@@ -27,7 +27,7 @@ description: "The Elbow Escape from Back guards your neck first, then frames an 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Elbow Escape from Back", "item": "https://bjjgraph.org/Transitions/Elbow-Escape-from-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Elbow Escape from Back guards your neck first, then frames an 
   "@type": "DefinedTerm",
   "name": "Elbow Escape from Back",
   "description": "The Elbow Escape from Back is a methodical back-control escape where the bottom player frames their elbows against the opponent's hooks and hip-escapes downward to clear the legs and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

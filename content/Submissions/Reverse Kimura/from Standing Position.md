@@ -27,8 +27,8 @@ description: "The Reverse Kimura from Standing Position changes the grip, and wi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Reverse Kimura from Standing Position", "item": "https://bjjgraph.org/Submissions/Reverse-Kimura-from-Standing-Position" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Reverse Kimura from Standing Position", "item": "https://bjjgraph.org/Submissions/Reverse-Kimura/from-Standing-Position" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Reverse Kimura from Standing Position changes the grip, and wi
   "@type": "DefinedTerm",
   "name": "Reverse Kimura from Standing Position",
   "description": "The Reverse Kimura from Standing Position is a shoulder lock that traps the opponent's arm in a reversed figure-four grip—forearm in front rather than behind—to drive internal rotation, entered from standing clinches, front headlocks, and turtle scrambles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

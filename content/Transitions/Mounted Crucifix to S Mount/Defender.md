@@ -129,7 +129,7 @@ description: "Mounted Crucifix to S Mount gives you an escape window while their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

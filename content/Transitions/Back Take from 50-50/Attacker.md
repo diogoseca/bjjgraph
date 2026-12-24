@@ -149,7 +149,7 @@ description: "With the Back Take from 50-50, reach over for an upper body hold a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

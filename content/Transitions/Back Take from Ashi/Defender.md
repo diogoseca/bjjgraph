@@ -129,7 +129,7 @@ description: "Stay low and compact to deny the Back Take from Ashi. Once they le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

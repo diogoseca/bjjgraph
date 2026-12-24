@@ -27,7 +27,7 @@ description: "Gift Wrap from Back lets go of the seat belt on one side, threads 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap from Back", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-from-Back" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Gift Wrap from Back lets go of the seat belt on one side, threads 
   "@type": "DefinedTerm",
   "name": "Gift Wrap from Back",
   "description": "Gift Wrap from Back is a back-control transition where the attacker threads one arm under the defender's armpit and pins their captured arm high across the chest, upgrading standard back control into a position with roughly half the defensive resistance.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "With the Guard Pull from Clinch, you grip collar and sleeve, step 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pull from Clinch", "item": "https://bjjgraph.org/Transitions/Guard-Pull-from-Clinch" }
   ]
 }
@@ -88,7 +88,7 @@ description: "With the Guard Pull from Clinch, you grip collar and sleeve, step 
   "@type": "DefinedTerm",
   "name": "Guard Pull from Clinch",
   "description": "The guard pull from clinch is a deliberate standing-to-ground transition where the bottom player uses established collar and sleeve grips to sit directly into closed guard, bypassing the wrestling exchange to engage on their strongest terrain.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

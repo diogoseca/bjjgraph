@@ -27,7 +27,7 @@ description: "The Gogoplata is a shin choke from the rubber guard. The shin lies
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Gogoplata", "item": "https://bjjgraph.org/Submissions/Gogoplata" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Gogoplata is a shin choke from the rubber guard. The shin lies
   "@type": "DefinedTerm",
   "name": "Gogoplata",
   "description": "The Gogoplata is an advanced shin choke—most associated with the 10th Planet rubber guard system—in which the attacker threads a shin bone across the opponent's throat while pulling the head forward to compress the trachea.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

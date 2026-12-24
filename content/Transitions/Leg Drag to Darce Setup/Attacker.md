@@ -149,7 +149,7 @@ description: "The Leg Drag to Darce Setup runs your arm under their near armpit 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

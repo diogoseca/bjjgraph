@@ -129,7 +129,7 @@ description: "To counter Butterfly Guard to X-Guard, step the threatened leg bac
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "From Leg Drag Control to North-South: when the frames stop you, do
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to North-South", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-North-South" }
   ]
 }
@@ -77,7 +77,7 @@ description: "From Leg Drag Control to North-South: when the frames stop you, do
   "@type": "DefinedTerm",
   "name": "Leg Drag to North-South",
   "description": "Leg Drag to North-South is a guard-passing consolidation where the top player circles around to the opponent's head when frames block mount or side control, establishing crushing perpendicular pressure with immediate kimura and choke threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

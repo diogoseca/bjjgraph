@@ -27,7 +27,7 @@ description: "Knee Extraction escapes Straight Ankle Lock Control. Pull your kne
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Extraction", "item": "https://bjjgraph.org/Transitions/Knee-Extraction" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Knee Extraction escapes Straight Ankle Lock Control. Pull your kne
   "@type": "DefinedTerm",
   "name": "Knee Extraction",
   "description": "Knee Extraction is a leg-lock escape from straight ankle lock control where the trapped player bends the knee toward the chest, breaks the heel grip, and clears the leg before the attacker consolidates the entanglement, recovering to standing or open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -140,13 +140,13 @@ description: "Worm Guard Top has a lapel wrapped around your leg. Strip that lap
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Worm Guard Top",
-      "item": "https://bjjgraph.org/Positions/Worm-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Worm-Guard/Top"
     }
   ]
 }

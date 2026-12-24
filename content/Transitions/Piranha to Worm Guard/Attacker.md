@@ -161,7 +161,7 @@ description: "Piranha to Worm Guard starts with a De La Riva hook on their lead 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

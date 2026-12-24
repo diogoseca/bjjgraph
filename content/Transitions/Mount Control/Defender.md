@@ -129,7 +129,7 @@ description: "Escaping Mount Control takes small gains chained together. Guard n
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

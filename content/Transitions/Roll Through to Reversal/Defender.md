@@ -121,7 +121,7 @@ description: "When they try the Roll Through to Reversal on your Front Headlock,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,7 +149,7 @@ description: "The Armbar on Free Arm plays neck against arm. Put your calf over 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

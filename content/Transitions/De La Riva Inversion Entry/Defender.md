@@ -114,7 +114,7 @@ description: "Passing against the De La Riva Inversion Entry, clear their hook b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

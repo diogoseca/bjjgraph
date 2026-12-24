@@ -27,7 +27,7 @@ description: "The Sweep from Meathook drives them over the arm your shin has hoo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Meathook", "item": "https://bjjgraph.org/Transitions/Sweep-from-Meathook" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Sweep from Meathook drives them over the arm your shin has hoo
   "@type": "DefinedTerm",
   "name": "Sweep from Meathook",
   "description": "The Sweep from Meathook is a 10th Planet Rubber Guard reversal where the bottom player drives the opponent over their shin-hooked, unposting arm to topple them and finish in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

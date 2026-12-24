@@ -27,7 +27,7 @@ description: "Back Control to Seat Belt Control Back upgrades your grip. One arm
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Control to Seat Belt Control Back", "item": "https://bjjgraph.org/Transitions/Back-Control-to-Seat-Belt-Control-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Back Control to Seat Belt Control Back upgrades your grip. One arm
   "@type": "DefinedTerm",
   "name": "Back Control to Seat Belt Control Back",
   "description": "Back Control to Seat Belt is the grip upgrade from general back control to the over-under harness—one arm over the shoulder, the other under the far armpit, hands joined—that locks the opponent's torso against rotation and unlocks the systematic back-attack system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

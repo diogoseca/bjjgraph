@@ -149,7 +149,7 @@ description: "The Half Guard Pass handles the knee shield after you win the unde
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

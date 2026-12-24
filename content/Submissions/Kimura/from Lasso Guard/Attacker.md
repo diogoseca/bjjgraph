@@ -149,19 +149,19 @@ description: "The Kimura from Lasso Guard takes the arm they are not using for t
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Lasso Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard/Attacker"
     }
   ]
 }

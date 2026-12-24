@@ -27,7 +27,7 @@ description: "Stand and Circle Away escapes a front headlock. With your chin tuc
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stand and Circle Away", "item": "https://bjjgraph.org/Transitions/Stand-and-Circle-Away" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Stand and Circle Away escapes a front headlock. With your chin tuc
   "@type": "DefinedTerm",
   "name": "Stand and Circle Away",
   "description": "Stand and Circle Away is a front headlock escape where the bottom player rebuilds posture, drives to standing while keeping the chin tucked, then circles away from the choking arm to strip the grip and reach neutral standing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

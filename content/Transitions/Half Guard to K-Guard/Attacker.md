@@ -161,7 +161,7 @@ description: "Half Guard to K-Guard loads their weight on the trapped leg, relea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

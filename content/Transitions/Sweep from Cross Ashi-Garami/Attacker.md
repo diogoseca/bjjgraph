@@ -155,7 +155,7 @@ description: "From the bottom of Cross Ashi-Garami, this sweep hits as they chan
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

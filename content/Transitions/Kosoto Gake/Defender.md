@@ -130,7 +130,7 @@ description: "To stop Kosoto Gake, keep your weight off the rear leg. Step it ba
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,19 +149,19 @@ description: "The Toe Hold from Ashi Garami uses brief chances when the bottom p
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Ashi Garami",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Ashi-Garami/Attacker"
     }
   ]
 }

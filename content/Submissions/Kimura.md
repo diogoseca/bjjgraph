@@ -28,7 +28,7 @@ description: "The Kimura locks their arm with a figure four and turns it behind 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura", "item": "https://bjjgraph.org/Submissions/Kimura" }
   ]
 }
@@ -89,7 +89,7 @@ description: "The Kimura locks their arm with a figure four and turns it behind 
   "@type": "DefinedTerm",
   "name": "Kimura",
   "description": "The Kimura is a figure-four shoulder lock that rotates the opponent's arm behind their back to attack the rotator cuff and shoulder capsule, usable as both a finish and a controlling grip from nearly every position in grappling.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

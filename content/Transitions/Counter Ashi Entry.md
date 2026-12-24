@@ -27,7 +27,7 @@ description: "Counter Ashi Entry answers Ashi Garami on your leg. Keep weight on
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Ashi Entry", "item": "https://bjjgraph.org/Transitions/Counter-Ashi-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Counter Ashi Entry answers Ashi Garami on your leg. Keep weight on
   "@type": "DefinedTerm",
   "name": "Counter Ashi Entry",
   "description": "Counter Ashi Entry is a counter-offensive leg-lock technique where, while an opponent holds your leg in Ashi Garami, you thread your own free leg into a reciprocal entanglement to seize positional advantage in the resulting bilateral exchange.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

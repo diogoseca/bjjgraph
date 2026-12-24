@@ -27,7 +27,7 @@ description: "From Butterfly Guard to X-Guard: lift with the hooks until the opp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Guard to X-Guard", "item": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-X-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "From Butterfly Guard to X-Guard: lift with the hooks until the opp
   "@type": "DefinedTerm",
   "name": "Butterfly Guard to X-Guard",
   "description": "Butterfly Guard to X-Guard is a bottom-player transition that uses butterfly-hook elevation to force the opponent to post a leg forward, then slides the hips underneath to capture that posted leg in an X-Guard leg entanglement for high-percentage sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

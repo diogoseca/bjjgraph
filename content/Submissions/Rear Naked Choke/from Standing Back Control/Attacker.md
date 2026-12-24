@@ -149,19 +149,19 @@ description: "Your Rear Naked Choke from Standing Back Control needs chest on ba
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Standing Back Control",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Standing-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Standing-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Standing-Back-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Standing-Back-Control/Attacker"
     }
   ]
 }

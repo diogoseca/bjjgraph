@@ -27,7 +27,7 @@ description: "Lasso Guard to Russian Leg Lasso adds a second lasso. With the fir
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lasso Guard to Russian Leg Lasso", "item": "https://bjjgraph.org/Transitions/Lasso-Guard-to-Russian-Leg-Lasso" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lasso Guard to Russian Leg Lasso adds a second lasso. With the fir
   "@type": "DefinedTerm",
   "name": "Lasso Guard to Russian Leg Lasso",
   "description": "Lasso Guard to Russian Leg Lasso is a gi guard transition in which the bottom player threads a second leg behind the opponent's free arm, upgrading single-leg lasso control into a bilateral double-lasso bind that powers rotational sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

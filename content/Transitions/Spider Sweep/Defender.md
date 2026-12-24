@@ -129,7 +129,7 @@ description: "Stopping a Spider Sweep starts when their hips shift to angle. Pos
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,7 +155,7 @@ description: "Half Guard to Pocket Half Guard puts your underhook in the space b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

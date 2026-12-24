@@ -129,19 +129,19 @@ description: "Defend the cross collar choke from closed guard with early grip re
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Closed-Guard/Defender"
     }
   ]
 }

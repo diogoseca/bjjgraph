@@ -27,7 +27,7 @@ description: "Pulling guard from standing puts the fight on the mat without a ta
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pull Guard from Standing", "item": "https://bjjgraph.org/Transitions/Pull-Guard-from-Standing" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Pulling guard from standing puts the fight on the mat without a ta
   "@type": "DefinedTerm",
   "name": "Pull Guard from Standing",
   "description": "Pulling guard from standing is a deliberate transition where a grappler uses controlling collar and sleeve grips to sit to the mat and draw a standing opponent into closed guard, choosing bottom-position grappling over a takedown battle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

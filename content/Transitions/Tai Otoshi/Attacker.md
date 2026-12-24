@@ -155,7 +155,7 @@ description: "For Tai Otoshi, pull them forward toward their weak corner and ste
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

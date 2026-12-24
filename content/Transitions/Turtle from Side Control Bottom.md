@@ -27,7 +27,7 @@ description: "Turtle from Side Control Bottom gets you off your back to hands an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle from Side Control Bottom", "item": "https://bjjgraph.org/Transitions/Turtle-from-Side-Control-Bottom" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Turtle from Side Control Bottom gets you off your back to hands an
   "@type": "DefinedTerm",
   "name": "Turtle from Side Control Bottom",
   "description": "Turtle from Side Control Bottom is a defensive escape in which the pinned bottom player frames, bridges, and rotates to hands and knees, trading the flat side-control pin for a transitional turtle from which to recover guard or stand.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

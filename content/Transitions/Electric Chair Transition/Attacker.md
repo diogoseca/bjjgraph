@@ -155,7 +155,7 @@ description: "The Electric Chair Transition lengthens your Lockdown into a lift.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Standing Guard Pull grips first, breaks their posture forward 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Guard Pull", "item": "https://bjjgraph.org/Transitions/Standing-Guard-Pull" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Standing Guard Pull grips first, breaks their posture forward 
   "@type": "DefinedTerm",
   "name": "Standing Guard Pull",
   "description": "The Standing Guard Pull is a foundational BJJ transition where a guard-oriented player establishes grips, breaks the opponent's posture, and deliberately sits to the mat to enter open guard rather than contesting a takedown.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

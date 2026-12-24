@@ -142,13 +142,13 @@ description: "North-South Top keeps your hips low and base wide against bridge a
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Top",
-      "item": "https://bjjgraph.org/Positions/North-South-Top"
+      "item": "https://bjjgraph.org/Positions/North-South/Top"
     }
   ]
 }

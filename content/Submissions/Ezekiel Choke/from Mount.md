@@ -27,8 +27,8 @@ description: "The Ezekiel Choke from Mount threads a grip into your own sleeve, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Mount", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Mount", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Ezekiel Choke from Mount threads a grip into your own sleeve, 
   "@type": "DefinedTerm",
   "name": "Ezekiel Choke from Mount",
   "description": "The Ezekiel Choke from Mount is a gi blood choke where the top player threads a sleeve grip and drives the blade of the free forearm across the opponent's throat, using mount's gravity to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

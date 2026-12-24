@@ -149,7 +149,7 @@ description: "The Complete Leg Weave Pass is made from on top in Leg Weave. Use 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

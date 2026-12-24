@@ -27,8 +27,8 @@ description: "The Kneebar from Inside Sankaku is there when they hide their heel
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Sankaku" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Sankaku" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kneebar from Inside Sankaku is there when they hide their heel
   "@type": "DefinedTerm",
   "name": "Kneebar from Inside Sankaku",
   "description": "The kneebar from Inside Sankaku is a secondary leg attack that exploits the entanglement's leg isolation to hyperextend the opponent's knee via hip extension, capitalizing on the heel-hiding defense to the inside heel hook.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

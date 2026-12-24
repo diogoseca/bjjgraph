@@ -27,7 +27,7 @@ description: "Cross Face Pass from Flattened Half turns their head with your sho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Face Pass from Flattened Half", "item": "https://bjjgraph.org/Transitions/Cross-Face-Pass-from-Flattened-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Cross Face Pass from Flattened Half turns their head with your sho
   "@type": "DefinedTerm",
   "name": "Cross Face Pass from Flattened Half",
   "description": "The Cross Face Pass from Flattened Half is a pressure guard pass where the top player drives a crossface across the opponent's jaw to turn their head, create an extraction angle, and free the trapped leg into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

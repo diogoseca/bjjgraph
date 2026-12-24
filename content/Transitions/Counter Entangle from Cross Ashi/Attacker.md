@@ -155,7 +155,7 @@ description: "Execute Counter Entangle from Cross Ashi-Garami bottom. Threading 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

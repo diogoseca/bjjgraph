@@ -129,7 +129,7 @@ description: "To counter Technical Stand Up to Single Leg, collapse their postin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

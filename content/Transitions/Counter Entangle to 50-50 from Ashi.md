@@ -27,7 +27,7 @@ description: "From Inside Ashi-Garami, the Counter Entangle to 50-50 from Ashi p
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Entangle to 50-50 from Ashi", "item": "https://bjjgraph.org/Transitions/Counter-Entangle-to-50-50-from-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "From Inside Ashi-Garami, the Counter Entangle to 50-50 from Ashi p
   "@type": "DefinedTerm",
   "name": "Counter Entangle to 50-50 from Ashi",
   "description": "The counter entangle to 50-50 from ashi is a leg-lock system change in which the bottom player in Inside Ashi-Garami threads their free leg over the opponent's near thigh to build the symmetrical 50-50 entanglement, unlocking fresh heel hook angles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

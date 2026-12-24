@@ -27,7 +27,7 @@ description: "The 3-4 Mount to S Mount takes the near arm with both hands and pi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "3-4 Mount to S Mount", "item": "https://bjjgraph.org/Transitions/3-4-Mount-to-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The 3-4 Mount to S Mount takes the near arm with both hands and pi
   "@type": "DefinedTerm",
   "name": "3-4 Mount to S Mount",
   "description": "The 3-4 Mount to S Mount transition is a perpendicular repositioning from asymmetric mount where the top player swings the posted leg over the opponent's head and isolates the near arm, converting positional control into a high-percentage armbar platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

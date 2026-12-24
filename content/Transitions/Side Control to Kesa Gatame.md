@@ -27,7 +27,7 @@ description: "Side Control to Kesa Gatame wraps their head and traps the near ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Side-Control-to-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Side Control to Kesa Gatame wraps their head and traps the near ar
   "@type": "DefinedTerm",
   "name": "Side Control to Kesa Gatame",
   "description": "Side Control to Kesa Gatame is a top-game positional transition where the player rotates roughly 90 degrees from chest-to-chest side control into the judo scarf hold, wrapping the head and trapping the near arm for crushing upper-body control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

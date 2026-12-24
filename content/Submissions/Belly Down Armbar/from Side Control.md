@@ -27,8 +27,8 @@ description: "From Side Control, the Belly Down Armbar scoops their near arm up 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Side-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "From Side Control, the Belly Down Armbar scoops their near arm up 
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Side Control",
   "description": "The belly down armbar from side control is a prone elbow lock where the attacker isolates an arm, steps over the opponent's head, and rotates face-down to hyperextend the elbow while eliminating the stacking and hitchhiker escapes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

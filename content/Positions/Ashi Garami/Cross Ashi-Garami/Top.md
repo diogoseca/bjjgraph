@@ -140,13 +140,13 @@ description: "Cross Ashi-Garami Top sits facing the opponent with their leg acro
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Ashi-Garami Top",
-      "item": "https://bjjgraph.org/Positions/Cross-Ashi-Garami-Top"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Cross-Ashi-Garami/Top"
     }
   ]
 }

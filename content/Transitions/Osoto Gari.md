@@ -28,7 +28,7 @@ description: "Osoto Gari is a throw from standing. You take collar and sleeve, l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Osoto Gari", "item": "https://bjjgraph.org/Transitions/Osoto-Gari" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Osoto Gari is a throw from standing. You take collar and sleeve, l
   "@type": "DefinedTerm",
   "name": "Osoto Gari",
   "description": "Osoto Gari (Major Outer Reap) is a foundational judo throw where you reap your opponent's weight-bearing leg from the outside while driving their upper body backward, off-balancing them straight into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

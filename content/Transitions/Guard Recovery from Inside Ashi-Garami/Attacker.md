@@ -155,7 +155,7 @@ description: "Guard Recovery from Inside Ashi-Garami grips their leg first, unho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

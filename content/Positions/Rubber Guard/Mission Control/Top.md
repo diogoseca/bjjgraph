@@ -134,13 +134,13 @@ description: "Mission Control Top calls for patience: protect your neck before y
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mission Control Top",
-      "item": "https://bjjgraph.org/Positions/Mission-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Mission-Control/Top"
     }
   ]
 }

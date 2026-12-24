@@ -155,7 +155,7 @@ description: "Saddle Fallback to Inside Ashi is a choice to make early. Grip the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

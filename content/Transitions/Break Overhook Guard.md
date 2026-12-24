@@ -27,7 +27,7 @@ description: "Break Overhook Guard frees your overhooked arm when you are on top
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Break Overhook Guard", "item": "https://bjjgraph.org/Transitions/Break-Overhook-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Break Overhook Guard frees your overhooked arm when you are on top
   "@type": "DefinedTerm",
   "name": "Break Overhook Guard",
   "description": "Break Overhook Guard is the top player's grip-stripping sequence that peels an opponent's overhook (whizzer) control off the shoulder—using posture, wrist control, and circular elbow mechanics—to recover neutral closed guard top and unlock the passing game.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

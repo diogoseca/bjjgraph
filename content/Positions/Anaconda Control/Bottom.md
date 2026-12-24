@@ -140,13 +140,13 @@ description: "Anaconda Control Bottom is a bad place: the choke grip is already 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Anaconda Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Anaconda-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Anaconda-Control/Bottom"
     }
   ]
 }

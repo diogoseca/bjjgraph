@@ -155,7 +155,7 @@ description: "Lapel to De La Riva from Lapel Guard: angle your hips toward their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

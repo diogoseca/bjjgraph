@@ -28,7 +28,7 @@ description: "Knee on Belly is a top control with one knee across the torso and 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Knee on Belly", "item": "https://bjjgraph.org/Positions/Knee-on-Belly" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Knee on Belly is a top control with one knee across the torso and 
   "@type": "DefinedTerm",
   "name": "Knee on Belly",
   "description": "Knee on Belly is a mobile top control position where one practitioner drives a knee across the opponent's torso while posting the other leg wide, trading static stability for rapid transitions, point-scoring pressure, and submission threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

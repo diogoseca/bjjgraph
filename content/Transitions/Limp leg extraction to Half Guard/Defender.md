@@ -129,7 +129,7 @@ description: "Against the Limp leg extraction to Half Guard, move with their hip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

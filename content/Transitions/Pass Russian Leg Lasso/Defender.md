@@ -129,7 +129,7 @@ description: "Defending Pass Russian Leg Lasso, take the collar grip back whenev
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

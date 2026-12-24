@@ -27,7 +27,7 @@ description: "The Back Take from Ashi waits for them to sit up or reach to guard
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from Ashi", "item": "https://bjjgraph.org/Transitions/Back-Take-from-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Back Take from Ashi waits for them to sit up or reach to guard
   "@type": "DefinedTerm",
   "name": "Back Take from Ashi",
   "description": "Back Take from Ashi is a leg-entanglement transition where the attacker converts Inside Ashi-Garami control into back control by exploiting the opponent's forward weight commitment when they sit up or reach to defend leg attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

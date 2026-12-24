@@ -27,7 +27,7 @@ description: "The Shin to Shin Pull takes you from standing to Shin-to-Shin Guar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shin to Shin Pull", "item": "https://bjjgraph.org/Transitions/Shin-to-Shin-Pull" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Shin to Shin Pull takes you from standing to Shin-to-Shin Guar
   "@type": "DefinedTerm",
   "name": "Shin to Shin Pull",
   "description": "The Shin to Shin Pull is a standing guard-pull entry where you sit to seated guard and press your shin across the opponent's same-side shin, off-balancing their base and establishing Shin-to-Shin Guard with immediate single-leg X and sweep threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

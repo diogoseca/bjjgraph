@@ -121,7 +121,7 @@ description: "Facing Guillotine Defense, pull closed guard as their hips back of
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -107,19 +107,19 @@ description: "On top in Half Guard, stop the Kneebar before they turn square. Cr
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Half-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Half-Guard/Defender"
     }
   ]
 }

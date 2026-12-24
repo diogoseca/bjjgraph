@@ -27,7 +27,7 @@ description: "Back Control Maintenance is the work of staying on their back. Kee
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Control Maintenance", "item": "https://bjjgraph.org/Transitions/Back-Control-Maintenance" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Back Control Maintenance is the work of staying on their back. Kee
   "@type": "DefinedTerm",
   "name": "Back Control Maintenance",
   "description": "Back Control Maintenance is the systematic preservation of back control achieved through continuous hook adjustments, cycling between seatbelt and collar grips, and constant submission threats that keep the opponent reactive and unable to establish any escape rhythm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

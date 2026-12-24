@@ -150,7 +150,7 @@ description: "For Butterfly Guard to Williams Guard, overhook from seated, let t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

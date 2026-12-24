@@ -149,7 +149,7 @@ description: "The Short Choke Attack needs their arm high across the chest. Push
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

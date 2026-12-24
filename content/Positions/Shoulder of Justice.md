@@ -28,7 +28,7 @@ description: "Shoulder of Justice is a side control that drives the shoulder bla
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Shoulder of Justice", "item": "https://bjjgraph.org/Positions/Shoulder-of-Justice" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Shoulder of Justice is a side control that drives the shoulder bla
   "@type": "DefinedTerm",
   "name": "Shoulder of Justice",
   "description": "Shoulder of Justice is a high-pressure side control variation in which the top player drives their shoulder blade into the opponent's jaw and face, concentrating crushing pressure at a single point to break posture and force submission-exposing reactions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

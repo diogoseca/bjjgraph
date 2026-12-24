@@ -27,7 +27,7 @@ description: "Gogoplata to Armbar is for when they posture and reach out. You ca
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gogoplata to Armbar", "item": "https://bjjgraph.org/Transitions/Gogoplata-to-Armbar" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Gogoplata to Armbar is for when they posture and reach out. You ca
   "@type": "DefinedTerm",
   "name": "Gogoplata to Armbar",
   "description": "Gogoplata to Armbar is a rubber-guard chain attack where the bottom player abandons the shin-across-throat gogoplata to secure wrist control, pivot the hips ninety degrees, and isolate the opponent's extended arm for an armbar finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

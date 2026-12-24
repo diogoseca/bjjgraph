@@ -27,7 +27,7 @@ description: "The Berimbolo Entry inverts from De La Riva Guard. You spin undern
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Berimbolo Entry", "item": "https://bjjgraph.org/Transitions/Berimbolo-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Berimbolo Entry inverts from De La Riva Guard. You spin undern
   "@type": "DefinedTerm",
   "name": "Berimbolo Entry",
   "description": "The Berimbolo Entry is a De La Riva guard inversion in which the bottom player spins underneath the opponent—driven by the De La Riva hook and a far-hip grip—to emerge behind them and take the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

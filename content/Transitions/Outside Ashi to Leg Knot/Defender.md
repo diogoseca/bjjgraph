@@ -108,7 +108,7 @@ description: "Defending Outside Ashi to Leg Knot means stopping the over-step. K
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

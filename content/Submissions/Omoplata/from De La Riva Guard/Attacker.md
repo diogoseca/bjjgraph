@@ -161,19 +161,19 @@ description: "The Omoplata from De La Riva Guard uses your cross grip to hold th
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from De La Riva Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-De-La-Riva-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-De-La-Riva-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-De-La-Riva-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-De-La-Riva-Guard/Attacker"
     }
   ]
 }

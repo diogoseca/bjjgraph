@@ -155,19 +155,19 @@ description: "The Kneebar from Toe Hold Control opens when they straighten or tu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Toe Hold Control",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Toe-Hold-Control"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Toe-Hold-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Toe-Hold-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Toe-Hold-Control/Attacker"
     }
   ]
 }

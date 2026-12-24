@@ -27,7 +27,7 @@ description: "The Ghost Escape from Side Control turns your hips away with the c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ghost Escape from Side Control", "item": "https://bjjgraph.org/Transitions/Ghost-Escape-from-Side-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Ghost Escape from Side Control turns your hips away with the c
   "@type": "DefinedTerm",
   "name": "Ghost Escape from Side Control",
   "description": "The Ghost Escape from Side Control is a turn-away escape where the bottom player rotates with the crossface and threads the near knee through during the turn to recover directly to open guard, bypassing turtle exposure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

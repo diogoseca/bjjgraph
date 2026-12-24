@@ -27,7 +27,7 @@ description: "The Lapel Strip from Worm Guard starts with a wide base. Trace the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Strip from Worm Guard", "item": "https://bjjgraph.org/Transitions/Lapel-Strip-from-Worm-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Lapel Strip from Worm Guard starts with a wide base. Trace the
   "@type": "DefinedTerm",
   "name": "Lapel Strip from Worm Guard",
   "description": "The Lapel Strip from Worm Guard is a top-position grip-fighting sequence that systematically peels the bottom player's lapel grip and extracts the trapped leg, collapsing worm guard's lapel control into a passable open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

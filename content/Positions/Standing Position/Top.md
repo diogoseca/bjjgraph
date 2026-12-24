@@ -140,13 +140,13 @@ description: "Standing Position Top works from a ready stance with bent knees. M
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Standing Position Top",
-      "item": "https://bjjgraph.org/Positions/Standing-Position-Top"
+      "item": "https://bjjgraph.org/Positions/Standing-Position/Top"
     }
   ]
 }

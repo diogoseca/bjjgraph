@@ -27,7 +27,7 @@ description: "Outside to Ushiro Ashi follows their inversion instead of losing t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Outside to Ushiro Ashi", "item": "https://bjjgraph.org/Transitions/Outside-to-Ushiro-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Outside to Ushiro Ashi follows their inversion instead of losing t
   "@type": "DefinedTerm",
   "name": "Outside to Ushiro Ashi",
   "description": "Outside to Ushiro Ashi is a leg-lock transition where the attacker follows an opponent's hip-inversion escape from Outside Ashi-Garami, rotating their own hips to preserve the figure-four and arrive in the reversed Ushiro Ashi-Garami entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

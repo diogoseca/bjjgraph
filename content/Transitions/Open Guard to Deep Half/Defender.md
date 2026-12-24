@@ -129,7 +129,7 @@ description: "Stopping Open Guard to Deep Half is about denying the path under y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

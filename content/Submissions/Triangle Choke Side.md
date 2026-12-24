@@ -27,7 +27,7 @@ description: "The Triangle Choke Side is a triangle from on top, as in Side Cont
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Choke Side", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Triangle Choke Side is a triangle from on top, as in Side Cont
   "@type": "DefinedTerm",
   "name": "Triangle Choke Side",
   "description": "The Triangle Choke Side is a blood choke applied from a top position like side control or north-south, trapping one of the opponent's arms across their neck while the attacker's legs form a perpendicular triangle to compress the carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

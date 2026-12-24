@@ -161,7 +161,7 @@ description: "The Inverted Triangle answers a turned shoulder in your triangle. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Frame Escape from High Mount sets short forearm frames in thei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame Escape from High Mount", "item": "https://bjjgraph.org/Transitions/Frame-Escape-from-High-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Frame Escape from High Mount sets short forearm frames in thei
   "@type": "DefinedTerm",
   "name": "Frame Escape from High Mount",
   "description": "Frame Escape from High Mount is a defensive transition where the bottom player uses short forearm frames and timed hip movement to walk a knees-to-armpits high mount back down to standard mount, where conventional escapes become viable.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

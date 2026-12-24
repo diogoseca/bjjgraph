@@ -121,7 +121,7 @@ description: "Against Body Lock to Standing, attack while the grip opens. Shoot 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,19 +155,19 @@ description: "For a Kneebar from 50-50, trap their foot under your armpit, squee
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from 50-50",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-50-50"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-50-50/Attacker"
     }
   ]
 }

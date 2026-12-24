@@ -129,7 +129,7 @@ description: "Defending the Arm Triangle Setup, keep your near elbow on your rib
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

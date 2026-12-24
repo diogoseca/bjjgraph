@@ -155,7 +155,7 @@ description: "Pass Butterfly Hook Control begins with a collar grip and broken p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

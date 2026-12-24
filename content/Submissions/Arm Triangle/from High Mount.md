@@ -27,8 +27,8 @@ description: "The Arm Triangle from High Mount pushes their near arm across thei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from High Mount", "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-High-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from High Mount", "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-High-Mount" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Arm Triangle from High Mount pushes their near arm across thei
   "@type": "DefinedTerm",
   "name": "Arm Triangle from High Mount",
   "description": "The arm triangle from high mount is a head-and-arm blood choke that traps the defender's own arm across their neck and compresses both carotids—their trapped shoulder on one side, your forearm on the other—to finish from grappling's most dominant mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

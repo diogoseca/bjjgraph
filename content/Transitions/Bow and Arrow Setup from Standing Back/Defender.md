@@ -137,7 +137,7 @@ description: "Watch for the released seat belt in the Bow and Arrow Setup from S
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

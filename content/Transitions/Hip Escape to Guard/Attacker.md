@@ -155,7 +155,7 @@ description: "In Hip Escape to Guard, you begin with one arm trapped by the Gift
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

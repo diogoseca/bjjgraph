@@ -27,8 +27,8 @@ description: "The Triangle Choke from Spider Guard uses the feet on the biceps t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Spider Guard", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Spider-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Spider Guard", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Spider-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Triangle Choke from Spider Guard uses the feet on the biceps t
   "@type": "DefinedTerm",
   "name": "Triangle Choke from Spider Guard",
   "description": "The Triangle Choke from Spider Guard is a gi blood choke where the bottom player uses sleeve and feet-on-biceps control to isolate an arm, throw a leg over the shoulder, and compress the carotid arteries until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -140,13 +140,13 @@ description: "Williams Guard Top means passing with your shoulder under threat. 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Williams Guard Top",
-      "item": "https://bjjgraph.org/Positions/Williams-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Williams-Guard/Top"
     }
   ]
 }

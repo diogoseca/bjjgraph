@@ -155,7 +155,7 @@ description: "Step Over to Mount starts from the top of Inverted Guard. Pin the 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

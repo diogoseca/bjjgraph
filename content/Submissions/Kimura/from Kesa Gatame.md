@@ -27,8 +27,8 @@ description: "The Kimura from Kesa Gatame begins with their near arm held under 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura-from-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura/from-Kesa-Gatame" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kimura from Kesa Gatame begins with their near arm held under 
   "@type": "DefinedTerm",
   "name": "Kimura from Kesa Gatame",
   "description": "The Kimura from Kesa Gatame is a figure-four shoulder lock executed from the scarf hold, using the pre-trapped near arm to force internal rotation of the opponent's shoulder while crushing body pressure maintains the pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Lapel to Spider Guard starts as they strip your lapel grip. You se
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel to Spider Guard", "item": "https://bjjgraph.org/Transitions/Lapel-to-Spider-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lapel to Spider Guard starts as they strip your lapel grip. You se
   "@type": "DefinedTerm",
   "name": "Lapel to Spider Guard",
   "description": "The Lapel to Spider Guard transition is a gi guard-recovery technique where the bottom player, as their lapel grip is being stripped, abandons it to plant both feet in the opponent's biceps and establish spider guard before the pass develops.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

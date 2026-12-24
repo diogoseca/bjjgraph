@@ -129,7 +129,7 @@ description: "Defending the Snap Down to Front Headlock starts with posture. Str
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

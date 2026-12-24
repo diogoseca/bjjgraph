@@ -27,8 +27,8 @@ description: "The North-South Choke from Shoulder of Justice trades jaw pressure
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Shoulder of Justice", "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Shoulder-of-Justice" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Shoulder of Justice", "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Shoulder-of-Justice" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The North-South Choke from Shoulder of Justice trades jaw pressure
   "@type": "DefinedTerm",
   "name": "North-South Choke from Shoulder of Justice",
   "description": "The North-South Choke from Shoulder of Justice is a high-percentage blood choke that threads the choking arm under the neck during the transition out of crushing jaw pressure, compressing both carotid arteries with a gable grip and hip sprawl.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

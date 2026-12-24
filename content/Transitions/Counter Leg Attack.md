@@ -27,7 +27,7 @@ description: "The Counter Leg Attack from Inside Sankaku hides your trapped heel
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Leg Attack", "item": "https://bjjgraph.org/Transitions/Counter-Leg-Attack" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Counter Leg Attack from Inside Sankaku hides your trapped heel
   "@type": "DefinedTerm",
   "name": "Counter Leg Attack",
   "description": "The Counter Leg Attack is a leg-lock counter from Inside Sankaku bottom where you entangle the opponent's free leg to neutralize their heel-hook control, reaching a mutual 50-50 Guard or your own Ashi Garami.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

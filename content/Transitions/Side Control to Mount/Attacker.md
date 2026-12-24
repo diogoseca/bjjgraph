@@ -149,7 +149,7 @@ description: "Side Control to Mount depends on timing. Hold their near arm, move
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

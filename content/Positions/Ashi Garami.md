@@ -27,7 +27,7 @@ description: "Ashi Garami is the family of positions that trap a leg between you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Ashi Garami", "item": "https://bjjgraph.org/Positions/Ashi-Garami" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Ashi Garami is the family of positions that trap a leg between you
   "@type": "DefinedTerm",
   "name": "Ashi Garami",
   "description": "Ashi Garami is a family of leg-entanglement positions where you trap and isolate an opponent's leg between your own to control their hip, advance through a control hierarchy, and threaten heel hooks, kneebars, and ankle locks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

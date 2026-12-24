@@ -27,7 +27,7 @@ description: "The Explosive Bridge to Turtle is an emergency exit from Mounted C
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Explosive Bridge to Turtle", "item": "https://bjjgraph.org/Transitions/Explosive-Bridge-to-Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Explosive Bridge to Turtle is an emergency exit from Mounted C
   "@type": "DefinedTerm",
   "name": "Explosive Bridge to Turtle",
   "description": "The Explosive Bridge to Turtle is an emergency escape from the mounted crucifix that uses an explosive hip bridge to disrupt the opponent's base, free a trapped arm, and turn to turtle—trading a near-inescapable position for a recoverable one.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

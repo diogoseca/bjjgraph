@@ -27,8 +27,8 @@ description: "With your own leg caught, the Toe Hold from Outside Ashi attacks f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Outside Ashi", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Outside-Ashi" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Outside Ashi", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Outside-Ashi" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "With your own leg caught, the Toe Hold from Outside Ashi attacks f
   "@type": "DefinedTerm",
   "name": "Toe Hold from Outside Ashi",
   "description": "The Toe Hold from Outside Ashi-Garami is a rotational foot lock applied as a counter from the top of an outside leg entanglement, where the attacker figure-fours the opponent's trapped foot and twists it inward to attack the ankle, foot, and knee.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

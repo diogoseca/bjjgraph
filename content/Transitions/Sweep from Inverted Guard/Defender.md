@@ -129,7 +129,7 @@ description: "Facing the Sweep from Inverted Guard from the top, deny grips on y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

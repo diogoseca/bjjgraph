@@ -149,7 +149,7 @@ description: "Mounted Crucifix Entry turns S Mount into control of both their ar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

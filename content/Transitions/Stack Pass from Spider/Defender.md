@@ -129,7 +129,7 @@ description: "Each attack from Spider Guard can open you to a Stack Pass from Sp
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

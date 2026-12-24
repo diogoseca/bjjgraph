@@ -27,7 +27,7 @@ description: "The Electric Chair splits the trapped leg away from the body and s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Electric Chair", "item": "https://bjjgraph.org/Submissions/Electric-Chair" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Electric Chair splits the trapped leg away from the body and s
   "@type": "DefinedTerm",
   "name": "Electric Chair",
   "description": "The Electric Chair is a 10th Planet compression submission from the lockdown in half guard that splits the opponent's trapped leg away from their body, hyperabducting the hip to tear the adductors and groin while doubling as a powerful sweep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

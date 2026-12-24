@@ -161,7 +161,7 @@ description: "The Ankle Lock Escape to Standing takes you out of a leg lock and 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

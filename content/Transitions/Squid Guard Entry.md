@@ -27,7 +27,7 @@ description: "A Squid Guard Entry threads their own lapel around their posting a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Squid Guard Entry", "item": "https://bjjgraph.org/Transitions/Squid-Guard-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "A Squid Guard Entry threads their own lapel around their posting a
   "@type": "DefinedTerm",
   "name": "Squid Guard Entry",
   "description": "Squid Guard Entry is a gi-specific lapel guard transition where the bottom player threads the opponent's own lapel around their posting arm, trapping it to neutralize pressure passing and open sweeps, back takes, and omoplatas.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

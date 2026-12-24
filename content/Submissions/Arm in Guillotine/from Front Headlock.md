@@ -27,8 +27,8 @@ description: "The Arm in Guillotine from Front Headlock keeps their arm inside y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Front-Headlock" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Arm in Guillotine from Front Headlock keeps their arm inside y
   "@type": "DefinedTerm",
   "name": "Arm in Guillotine from Front Headlock",
   "description": "The arm-in guillotine from front headlock is a blood choke that traps the opponent's arm inside the guillotine grip, using their own limb as a wedge against the far carotid while your forearm compresses the near side for bilateral occlusion.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

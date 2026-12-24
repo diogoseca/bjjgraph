@@ -161,7 +161,7 @@ description: "Rear Naked Choke Setup starts with a seatbelt grip. Peel off their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

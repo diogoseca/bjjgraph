@@ -155,7 +155,7 @@ description: "Invert from Reverse Half Guard rolls you out of a bad angle. Time 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

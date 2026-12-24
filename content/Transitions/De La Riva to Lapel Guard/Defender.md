@@ -108,7 +108,7 @@ description: "Defending De La Riva to Lapel Guard, protect your own lapel. Strip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

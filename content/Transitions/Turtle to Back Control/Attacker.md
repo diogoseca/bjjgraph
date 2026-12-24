@@ -155,7 +155,7 @@ description: "Turtle to Back Control puts your chest on their back, then a seatb
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

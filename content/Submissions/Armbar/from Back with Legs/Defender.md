@@ -129,19 +129,19 @@ description: "Defending the Armbar from Back with Legs, read the warnings: a hoo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Back with Legs",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back-with-Legs"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back-with-Legs"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back-with-Legs/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back-with-Legs/Defender"
     }
   ]
 }

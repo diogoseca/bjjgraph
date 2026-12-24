@@ -27,7 +27,7 @@ description: "The Reversal from Triangle Escape turns stacking into a pass. Hold
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reversal from Triangle Escape", "item": "https://bjjgraph.org/Transitions/Reversal-from-Triangle-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Reversal from Triangle Escape turns stacking into a pass. Hold
   "@type": "DefinedTerm",
   "name": "Reversal from Triangle Escape",
   "description": "The Reversal from Triangle Escape is a transition where the grappler defending a triangle choke redirects stacking pressure into a lateral guard pass, clearing the legs to land directly in side control instead of returning to neutral.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

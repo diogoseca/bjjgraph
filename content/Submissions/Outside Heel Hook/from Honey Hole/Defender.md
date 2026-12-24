@@ -129,19 +129,19 @@ description: "Defending the Outside Heel Hook from Honey Hole hinges on their ch
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Honey-Hole/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Honey-Hole/Defender"
     }
   ]
 }

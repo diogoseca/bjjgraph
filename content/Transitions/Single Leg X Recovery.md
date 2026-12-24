@@ -27,7 +27,7 @@ description: "The Single Leg X Recovery turns a bad entanglement into an attacki
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg X Recovery", "item": "https://bjjgraph.org/Transitions/Single-Leg-X-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Single Leg X Recovery turns a bad entanglement into an attacki
   "@type": "DefinedTerm",
   "name": "Single Leg X Recovery",
   "description": "Single Leg X Recovery is a defensive-to-offensive transition from Ushiro Ashi-Garami in which the bottom player threads their trapped leg free and establishes Single Leg X-Guard, converting a compromised leg entanglement into an attacking platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

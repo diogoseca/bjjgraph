@@ -131,19 +131,19 @@ description: "Against a Kimura from Kimura Trap, keep your elbow on your ribs an
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Kimura Trap",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kimura-Trap"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kimura-Trap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kimura-Trap/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kimura-Trap/Defender"
     }
   ]
 }

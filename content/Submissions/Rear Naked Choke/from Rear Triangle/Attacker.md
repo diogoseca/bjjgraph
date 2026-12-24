@@ -149,19 +149,19 @@ description: "The Rear Naked Choke from Rear Triangle leaves both your hands fre
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Rear Triangle",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rear-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rear-Triangle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rear-Triangle/Attacker"
     }
   ]
 }

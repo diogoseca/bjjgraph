@@ -27,7 +27,7 @@ description: "Kuzure Kesa Gatame to Kesa Gatame changes your pin. Thread your ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kuzure Kesa Gatame to Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Kuzure-Kesa-Gatame-to-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Kuzure Kesa Gatame to Kesa Gatame changes your pin. Thread your ar
   "@type": "DefinedTerm",
   "name": "Kuzure Kesa Gatame to Kesa Gatame",
   "description": "Kuzure Kesa Gatame to Kesa Gatame is a side-control-family positional switch in which the top player rotates from a chest-to-chest modified scarf hold into a perpendicular scarf pin, threading the head and trapping the near arm to open americana and armbar attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -140,13 +140,13 @@ description: "Inverted Lasso Guard Bottom means rolling on your shoulders, never
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inverted Lasso Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Inverted-Lasso-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Lasso-Guard/Inverted-Lasso-Guard/Bottom"
     }
   ]
 }

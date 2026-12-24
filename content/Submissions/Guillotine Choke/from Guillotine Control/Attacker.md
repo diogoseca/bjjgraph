@@ -155,19 +155,19 @@ description: "Finishing a Guillotine Choke from Guillotine Control means leaving
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Guillotine Control",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Guillotine-Control"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Guillotine-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Guillotine-Control/Attacker"
     }
   ]
 }

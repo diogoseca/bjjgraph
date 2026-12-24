@@ -27,8 +27,8 @@ description: "The Heel Hook from Ushiro Ashi is finished with their hips inverte
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Ushiro Ashi", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ushiro-Ashi" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Ushiro Ashi", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ushiro-Ashi" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Heel Hook from Ushiro Ashi is finished with their hips inverte
   "@type": "DefinedTerm",
   "name": "Heel Hook from Ushiro Ashi",
   "description": "The Heel Hook from Ushiro Ashi-Garami is a rotational knee submission finished from the reversed leg entanglement, where the opponent's inverted hips force a compact grip and body-driven rotation to attack the knee ligaments through the heel.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

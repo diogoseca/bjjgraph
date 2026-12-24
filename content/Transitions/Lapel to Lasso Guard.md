@@ -27,7 +27,7 @@ description: "Lapel to Lasso Guard is for a lapel hold that is failing. You keep
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel to Lasso Guard", "item": "https://bjjgraph.org/Transitions/Lapel-to-Lasso-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lapel to Lasso Guard is for a lapel hold that is failing. You keep
   "@type": "DefinedTerm",
   "name": "Lapel to Lasso Guard",
   "description": "Lapel to Lasso Guard is a gi guard-retention transition where the bottom player abandons a failing lapel configuration and threads a shin across the opponent's arm—keeping the sleeve grip—to establish lasso control instead of being passed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

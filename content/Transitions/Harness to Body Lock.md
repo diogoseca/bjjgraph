@@ -27,7 +27,7 @@ description: "Harness to Body Lock is for when they stand to shed your hooks. St
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Harness to Body Lock", "item": "https://bjjgraph.org/Transitions/Harness-to-Body-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Harness to Body Lock is for when they stand to shed your hooks. St
   "@type": "DefinedTerm",
   "name": "Harness to Body Lock",
   "description": "Harness to Body Lock is a transition that converts a seated or grounded seat belt (harness) grip into a standing body lock around the opponent's waist, preserving chest-to-back connection as they stand to unlock mat returns, throws, and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

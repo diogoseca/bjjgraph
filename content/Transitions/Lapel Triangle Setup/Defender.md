@@ -129,7 +129,7 @@ description: "Defending the Lapel Triangle Setup, you deal with the lapel first.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

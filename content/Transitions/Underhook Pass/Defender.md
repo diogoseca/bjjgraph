@@ -135,7 +135,7 @@ description: "Against the Underhook Pass, you are below in Half Guard. Stay on y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

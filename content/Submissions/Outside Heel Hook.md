@@ -27,7 +27,7 @@ description: "The Outside Heel Hook twists the heel sideways to torque the knee 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Outside Heel Hook twists the heel sideways to torque the knee 
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook",
   "description": "The Outside Heel Hook is a rotational leg-lock that twists the heel laterally to torque the knee, attacked from outside leg entanglements like outside ashi-garami, saddle, and 50-50 and threatening the ACL, MCL, and meniscus within seconds.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

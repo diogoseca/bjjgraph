@@ -27,7 +27,7 @@ description: "Hip Escape to Guard is a way out of the Gift Wrap. Cover your neck
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape to Guard", "item": "https://bjjgraph.org/Transitions/Hip-Escape-to-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Hip Escape to Guard is a way out of the Gift Wrap. Cover your neck
   "@type": "DefinedTerm",
   "name": "Hip Escape to Guard",
   "description": "Hip Escape to Guard is the primary escape from Gift Wrap Bottom, chaining sequential shrimps and knee-shield frames to create space, extract the trapped arm, and recover open guard while never abandoning neck defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

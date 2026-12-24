@@ -27,7 +27,7 @@ description: "The Paper Cutter Choke is a gi choke from Side Control and other t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Paper Cutter Choke", "item": "https://bjjgraph.org/Submissions/Paper-Cutter-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Paper Cutter Choke is a gi choke from Side Control and other t
   "@type": "DefinedTerm",
   "name": "Paper Cutter Choke",
   "description": "The Paper Cutter Choke is a gi blood choke from side control and other top pins, where the attacker feeds a deep cross-collar grip and saws the forearm across the far carotid to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

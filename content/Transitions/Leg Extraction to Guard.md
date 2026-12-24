@@ -27,7 +27,7 @@ description: "Leg Extraction to Guard is your exit from Ushiro Ashi-Garami. Pull
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction to Guard", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-to-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Extraction to Guard is your exit from Ushiro Ashi-Garami. Pull
   "@type": "DefinedTerm",
   "name": "Leg Extraction to Guard",
   "description": "Leg Extraction to Guard is the leg-lock escape from ushiro ashi-garami bottom that systematically clears the opponent's controlling legs while keeping the heel dorsiflexed, recovering an active guard instead of conceding turtle or top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

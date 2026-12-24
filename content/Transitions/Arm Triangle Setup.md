@@ -27,7 +27,7 @@ description: "The Arm Triangle Setup begins in North-South. You fold their near 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Triangle Setup", "item": "https://bjjgraph.org/Transitions/Arm-Triangle-Setup" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Arm Triangle Setup begins in North-South. You fold their near 
   "@type": "DefinedTerm",
   "name": "Arm Triangle Setup",
   "description": "The Arm Triangle Setup is a North-South top attack that isolates the opponent's near-side arm across their own neck, threads the choking arm underneath, then walks the hips to side control where the head-and-arm choke finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

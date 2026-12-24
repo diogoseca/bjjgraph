@@ -27,8 +27,8 @@ description: "The Heel Hook from Inverted Guard starts up on your shoulders. Thr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inverted Guard", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inverted-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inverted Guard", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inverted-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Heel Hook from Inverted Guard starts up on your shoulders. Thr
   "@type": "DefinedTerm",
   "name": "Heel Hook from Inverted Guard",
   "description": "The Heel Hook from Inverted Guard is an inverted leg-lock entry where the bottom player threads their legs around a standing passer's lead leg, secures heel control, and rotates into ashi garami to attack the knee ligaments through lateral rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

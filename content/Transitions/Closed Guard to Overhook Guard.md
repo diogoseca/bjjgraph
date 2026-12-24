@@ -27,7 +27,7 @@ description: "Closed Guard to Overhook Guard starts by breaking their posture. W
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Closed Guard to Overhook Guard", "item": "https://bjjgraph.org/Transitions/Closed-Guard-to-Overhook-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Closed Guard to Overhook Guard starts by breaking their posture. W
   "@type": "DefinedTerm",
   "name": "Closed Guard to Overhook Guard",
   "description": "Closed Guard to Overhook Guard is a grip-change transition where the bottom player threads a deep overhook over one of the top player's arms, converting a neutral closed guard into an asymmetric offensive platform for sweeps, back takes, and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

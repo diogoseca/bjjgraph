@@ -129,7 +129,7 @@ description: "Defend against the Squid Guard Sweep effectively. Learn recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

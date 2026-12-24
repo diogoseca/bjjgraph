@@ -121,7 +121,7 @@ description: "When their feet start circling from Kimura Trap toward Ushiro Kesa
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

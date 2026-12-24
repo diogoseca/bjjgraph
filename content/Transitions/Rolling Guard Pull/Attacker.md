@@ -155,7 +155,7 @@ description: "The Rolling Guard Pull lands you in Closed or De La Riva Guard. Ho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

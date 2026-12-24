@@ -129,19 +129,19 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Mounted Triangle",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Mounted-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Mounted-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Mounted-Triangle/Defender"
     }
   ]
 }

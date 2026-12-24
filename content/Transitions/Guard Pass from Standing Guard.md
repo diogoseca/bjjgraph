@@ -27,7 +27,7 @@ description: "Guard Pass from Standing Guard strips their grips, takes hold of b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pass from Standing Guard", "item": "https://bjjgraph.org/Transitions/Guard-Pass-from-Standing-Guard" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Guard Pass from Standing Guard strips their grips, takes hold of b
   "@type": "DefinedTerm",
   "name": "Guard Pass from Standing Guard",
   "description": "Guard Pass from Standing Guard is the general upright-passing framework in which the top player strips grips, secures bilateral control of the legs or hips, and commits to a directional pass to clear the guard and reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

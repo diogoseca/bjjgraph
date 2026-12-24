@@ -155,19 +155,19 @@ description: "The Calf Slicer from Rodeo Ride slides your shin behind a turtled 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Rodeo Ride",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Rodeo-Ride"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Rodeo-Ride/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Rodeo-Ride/Attacker"
     }
   ]
 }

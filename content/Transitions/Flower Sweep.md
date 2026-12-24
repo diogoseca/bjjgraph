@@ -27,7 +27,7 @@ description: "The Flower Sweep grips a sleeve in Closed Guard, angles your hips 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Flower Sweep", "item": "https://bjjgraph.org/Transitions/Flower-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Flower Sweep grips a sleeve in Closed Guard, angles your hips 
   "@type": "DefinedTerm",
   "name": "Flower Sweep",
   "description": "The Flower Sweep is a high-percentage closed guard sweep where the bottom player uses a same-side sleeve grip, hip angle, and a lifting hook to off-balance the opponent diagonally and reverse them straight into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

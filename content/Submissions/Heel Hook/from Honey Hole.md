@@ -27,8 +27,8 @@ description: "The Heel Hook from Honey Hole starts by tightening the inside leg 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Honey Hole", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Honey Hole", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Honey-Hole" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Heel Hook from Honey Hole starts by tightening the inside leg 
   "@type": "DefinedTerm",
   "name": "Heel Hook from Honey Hole",
   "description": "The Heel Hook from Honey Hole is a rotational knee submission finished from the inside leg triangle: you cup the exposed heel and rotate it toward the little toe, twisting the knee ligaments while the entanglement blocks the defensive rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -137,19 +137,19 @@ description: "Defending the Toe Hold from 50-50 starts with breaking their figur
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from 50-50",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-50-50"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-50-50/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-50-50/Defender"
     }
   ]
 }

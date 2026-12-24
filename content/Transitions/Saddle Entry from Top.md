@@ -27,7 +27,7 @@ description: "Saddle Entry from Top captures their near leg from a passing posit
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Saddle Entry from Top", "item": "https://bjjgraph.org/Transitions/Saddle-Entry-from-Top" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Saddle Entry from Top captures their near leg from a passing posit
   "@type": "DefinedTerm",
   "name": "Saddle Entry from Top",
   "description": "Saddle Entry from Top is a leg-entanglement transition where the top player captures the opponent's near leg from a passing position and threads through to lock the Saddle (Inside Sankaku), establishing perpendicular inside-heel-hook control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

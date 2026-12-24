@@ -27,8 +27,8 @@ description: "The North-South Choke from North-South feeds your near arm palm up
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "North-South Choke from North-South", "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-North-South" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "North-South Choke from North-South", "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-North-South" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The North-South Choke from North-South feeds your near arm palm up
   "@type": "DefinedTerm",
   "name": "North-South Choke from North-South",
   "description": "The North-South Choke from North-South is a bilateral blood choke applied from the top pin, threading one arm under the opponent's neck while driving the shoulder into the near carotid to compress both arteries and force a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

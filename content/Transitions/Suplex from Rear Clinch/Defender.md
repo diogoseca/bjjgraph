@@ -121,7 +121,7 @@ description: "Stopping the Suplex from Rear Clinch starts before the lift: drop 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

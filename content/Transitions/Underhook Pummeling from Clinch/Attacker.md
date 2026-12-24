@@ -155,7 +155,7 @@ description: "Underhook Pummeling from Clinch reads their grips first, then uses
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

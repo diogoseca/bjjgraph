@@ -27,7 +27,7 @@ description: "Lasso Guard is a sleeve-based gi open guard. A shin wraps outside 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Lasso Guard", "item": "https://bjjgraph.org/Positions/Lasso-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lasso Guard is a sleeve-based gi open guard. A shin wraps outside 
   "@type": "DefinedTerm",
   "name": "Lasso Guard",
   "description": "Lasso Guard is a gi open guard in which the bottom player wraps a shin around the outside of the opponent's arm and grips the same-side sleeve, trapping the limb to manage distance and set up sweeps and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

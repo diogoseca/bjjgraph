@@ -121,7 +121,7 @@ description: "Against the Level Change Takedown, watch for dropping eyes and hip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

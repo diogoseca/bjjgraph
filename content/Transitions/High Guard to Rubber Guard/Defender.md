@@ -129,7 +129,7 @@ description: "Stopping High Guard to Rubber Guard from inside their Closed Guard
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

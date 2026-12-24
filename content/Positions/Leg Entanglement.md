@@ -27,7 +27,7 @@ description: "Leg Entanglement is the family of positions where your legs wrap, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Entanglement", "item": "https://bjjgraph.org/Positions/Leg-Entanglement" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Entanglement is the family of positions where your legs wrap, 
   "@type": "DefinedTerm",
   "name": "Leg Entanglement",
   "description": "Leg Entanglement is a family of leg-control positions in Brazilian Jiu-Jitsu where one or both legs wrap, hook, or triangle an opponent's leg to isolate the ankle, knee, or hip and open systematic leg-lock attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

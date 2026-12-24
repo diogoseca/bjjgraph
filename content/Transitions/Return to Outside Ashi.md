@@ -27,7 +27,7 @@ description: "Return to Outside Ashi answers an opponent who inverts into Ushiro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Return to Outside Ashi", "item": "https://bjjgraph.org/Transitions/Return-to-Outside-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Return to Outside Ashi answers an opponent who inverts into Ushiro
   "@type": "DefinedTerm",
   "name": "Return to Outside Ashi",
   "description": "Return to Outside Ashi is a positional recapture transition in which the top leg-locker reverses an opponent's inversion out of ushiro ashi-garami, driving the trapped knee back to re-establish the mechanically superior outside ashi-garami for heel hook finishing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

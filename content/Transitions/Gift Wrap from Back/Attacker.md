@@ -155,7 +155,7 @@ description: "Gift Wrap from Back picks the easiest arm and takes its wrist. Ope
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

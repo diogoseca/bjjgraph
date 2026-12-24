@@ -128,13 +128,13 @@ description: "Standing Guard Bottom is a standing defense built on distance and 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Standing Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Standing-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Standing-Guard/Bottom"
     }
   ]
 }

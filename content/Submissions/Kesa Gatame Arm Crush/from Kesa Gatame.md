@@ -27,8 +27,8 @@ description: "The Kesa Gatame Arm Crush from Kesa Gatame first frees your head a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kesa Gatame Arm Crush from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kesa-Gatame-Arm-Crush-from-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kesa Gatame Arm Crush from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kesa-Gatame-Arm-Crush/from-Kesa-Gatame" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "The Kesa Gatame Arm Crush from Kesa Gatame first frees your head a
   "@type": "DefinedTerm",
   "name": "Kesa Gatame Arm Crush from Kesa Gatame",
   "description": "The Kesa Gatame Arm Crush is a grip-independent compression lock that traps the opponent's near arm across the torso and drives the hips forward to hyperextend the elbow over the attacker's hip-bone fulcrum without ever leaving the scarf-hold pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

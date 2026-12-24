@@ -27,7 +27,7 @@ description: "Butterfly Hook Recovery answers Double Unders. Frame and hip escap
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Hook Recovery", "item": "https://bjjgraph.org/Transitions/Butterfly-Hook-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Butterfly Hook Recovery answers Double Unders. Frame and hip escap
   "@type": "DefinedTerm",
   "name": "Butterfly Hook Recovery",
   "description": "Butterfly Hook Recovery is a defensive guard-recovery transition where the bottom player under Double Unders frames, hip-escapes, and threads a butterfly hook between the bodies to convert a crushing pressure pass back into an offensive Butterfly Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

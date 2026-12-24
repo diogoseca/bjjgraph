@@ -27,7 +27,7 @@ description: "The S Mount Armbar Setup gives up S Mount to fall back with their 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "S Mount Armbar Setup", "item": "https://bjjgraph.org/Transitions/S-Mount-Armbar-Setup" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The S Mount Armbar Setup gives up S Mount to fall back with their 
   "@type": "DefinedTerm",
   "name": "S Mount Armbar Setup",
   "description": "The S Mount Armbar Setup is the committing fall-back transition where the top player drops from perpendicular S Mount control into armbar control, converting isolated near-arm trapping into direct elbow-hyperextension leverage.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

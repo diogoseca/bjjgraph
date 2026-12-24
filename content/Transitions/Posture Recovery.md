@@ -27,7 +27,7 @@ description: "Posture Recovery gets you upright inside Closed Guard. Spread the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Recovery", "item": "https://bjjgraph.org/Transitions/Posture-Recovery" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Posture Recovery gets you upright inside Closed Guard. Spread the 
   "@type": "DefinedTerm",
   "name": "Posture Recovery",
   "description": "Posture Recovery is a defensive top-game transition in which a player whose posture has been broken inside the guard rebuilds an upright, structurally sound base—typically combat base—to neutralize the guard player's attacks and resume passing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

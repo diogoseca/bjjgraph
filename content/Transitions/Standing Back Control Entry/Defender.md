@@ -121,7 +121,7 @@ description: "Standing Back Control Entry is weakest mid-rise. Straighten your l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

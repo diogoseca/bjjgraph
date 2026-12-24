@@ -27,7 +27,7 @@ description: "Turtle to Back Control starts with your chest on their upper back 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Back Control", "item": "https://bjjgraph.org/Transitions/Turtle-to-Back-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Turtle to Back Control starts with your chest on their upper back 
   "@type": "DefinedTerm",
   "name": "Turtle to Back Control",
   "description": "Turtle to Back Control is a top-turtle back take where the attacker secures a seatbelt grip and blocks the near hip before sequentially inserting hooks, converting an opponent's defensive turtle into the dominant back position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

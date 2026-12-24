@@ -27,8 +27,8 @@ description: "The Belly Down Armbar from Open Guard catches an arm a passer exte
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Open Guard", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Open Guard", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Belly Down Armbar from Open Guard catches an arm a passer exte
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Open Guard",
   "description": "The Belly Down Armbar from Open Guard isolates a passing opponent's extended arm, swings a leg over their head to lock the armbar, then rotates belly-down so gravity and a hip bridge force a high-percentage elbow hyperextension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

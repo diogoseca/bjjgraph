@@ -149,7 +149,7 @@ description: "The Cartwheel Pass is for you on top of Inverted Guard: step to th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

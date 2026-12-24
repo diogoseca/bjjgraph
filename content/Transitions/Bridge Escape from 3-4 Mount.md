@@ -27,7 +27,7 @@ description: "The Bridge Escape from 3-4 Mount attacks an uneven base. Trap thei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge Escape from 3-4 Mount", "item": "https://bjjgraph.org/Transitions/Bridge-Escape-from-3-4-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Bridge Escape from 3-4 Mount attacks an uneven base. Trap thei
   "@type": "DefinedTerm",
   "name": "Bridge Escape from 3-4 Mount",
   "description": "The Bridge Escape from 3-4 Mount is a mount-bottom reversal that exploits the asymmetric base of three-quarter mount, bridging toward the posted-leg side to roll the top player over their compromised support point and recover top position or guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Scissor Sweep starts by breaking their posture in Closed Guard
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Scissor Sweep", "item": "https://bjjgraph.org/Transitions/Scissor-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Scissor Sweep starts by breaking their posture in Closed Guard
   "@type": "DefinedTerm",
   "name": "Scissor Sweep",
   "description": "The Scissor Sweep is a fundamental closed-guard reversal where the bottom player breaks posture, angles off, and scissors the legs—one shin driving the hips back, the other knee chopping behind the shoulder—to topple the opponent into Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

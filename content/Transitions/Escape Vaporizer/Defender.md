@@ -121,7 +121,7 @@ description: "You were caught in the Vaporizer and they are unhooking. Against E
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

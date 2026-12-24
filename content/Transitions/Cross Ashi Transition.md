@@ -27,7 +27,7 @@ description: "The Cross Ashi Transition moves your outside leg from Ushiro Ashi-
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Ashi Transition", "item": "https://bjjgraph.org/Transitions/Cross-Ashi-Transition" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Cross Ashi Transition moves your outside leg from Ushiro Ashi-
   "@type": "DefinedTerm",
   "name": "Cross Ashi Transition",
   "description": "The Cross Ashi Transition is a leg-entanglement repositioning that shifts the attacker from Ushiro Ashi-Garami to Cross Ashi-Garami, reconfiguring the figure-four to recover stronger heel-hook angles and control when the reverse-ashi attack stalls.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

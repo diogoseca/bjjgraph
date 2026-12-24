@@ -129,19 +129,19 @@ description: "To survive the Armbar from Mount, keep your elbows tight and clasp
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Mount",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Mount/Defender"
     }
   ]
 }

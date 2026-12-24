@@ -155,7 +155,7 @@ description: "Leg Extraction from Lapel Wrap begins by reading how the cloth run
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

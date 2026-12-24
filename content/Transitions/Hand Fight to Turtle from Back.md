@@ -27,7 +27,7 @@ description: "Hand Fight to Turtle from Back starts with your chin down. Strip a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hand Fight to Turtle from Back", "item": "https://bjjgraph.org/Transitions/Hand-Fight-to-Turtle-from-Back" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Hand Fight to Turtle from Back starts with your chin down. Strip a
   "@type": "DefinedTerm",
   "name": "Hand Fight to Turtle from Back",
   "description": "Hand Fight to Turtle from Back is a back-control escape where the bottom player strips the opponent's harness grip through two-on-one hand fighting, then rotates out to the turtle position to regain vision and recovery options.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

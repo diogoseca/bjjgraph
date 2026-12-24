@@ -27,7 +27,7 @@ description: "The Single Leg Takedown captures one leg from the Clinch and contr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg Takedown", "item": "https://bjjgraph.org/Transitions/Single-Leg-Takedown" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Single Leg Takedown captures one leg from the Clinch and contr
   "@type": "DefinedTerm",
   "name": "Single Leg Takedown",
   "description": "The Single Leg Takedown is a wrestling-based takedown where you capture one of the opponent's legs while controlling their upper body, off-balancing them onto one foot to drive, trip, or dump them to the mat and establish top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

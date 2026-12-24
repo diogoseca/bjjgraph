@@ -155,7 +155,7 @@ description: "With Hand Control to Extract, you turn your chin toward the chokin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

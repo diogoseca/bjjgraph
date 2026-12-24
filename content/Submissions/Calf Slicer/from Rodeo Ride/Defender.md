@@ -121,19 +121,19 @@ description: "Defend the Calf Slicer from Rodeo Ride in BJJ. Recognition cues, e
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Rodeo Ride",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Rodeo-Ride"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Rodeo-Ride/Defender"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Rodeo-Ride/Defender"
     }
   ]
 }

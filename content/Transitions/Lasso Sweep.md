@@ -27,7 +27,7 @@ description: "The Lasso Sweep from Lasso Guard traps their posting arm with your
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lasso Sweep", "item": "https://bjjgraph.org/Transitions/Lasso-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Lasso Sweep from Lasso Guard traps their posting arm with your
   "@type": "DefinedTerm",
   "name": "Lasso Sweep",
   "description": "The Lasso Sweep is a gi reversal from lasso guard that extends the lasso leg and pulls a collar or pants grip to topple the opponent over their trapped, non-posting arm and come up on top inside their guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

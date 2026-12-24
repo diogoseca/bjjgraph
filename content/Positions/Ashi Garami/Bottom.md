@@ -140,13 +140,13 @@ description: "Playing Ashi Garami from the bottom, you control their leg, protec
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ashi Garami Bottom",
-      "item": "https://bjjgraph.org/Positions/Ashi-Garami-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Bottom"
     }
   ]
 }

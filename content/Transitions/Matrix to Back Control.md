@@ -27,7 +27,7 @@ description: "Matrix to Back Control answers their rolling back take by followin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Matrix to Back Control", "item": "https://bjjgraph.org/Transitions/Matrix-to-Back-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Matrix to Back Control answers their rolling back take by followin
   "@type": "DefinedTerm",
   "name": "Matrix to Back Control",
   "description": "Matrix to Back Control is a top-position counter where, instead of resisting your opponent's Matrix rolling back take, you follow their rotation and ride its momentum to their exposed back, arriving with hooks and seatbelt control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

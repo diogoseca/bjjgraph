@@ -27,7 +27,7 @@ description: "The Stack Pass with Lapel Control Negation folds Ringworm Guard fo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass with Lapel Control Negation", "item": "https://bjjgraph.org/Transitions/Stack-Pass-with-Lapel-Control-Negation" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Stack Pass with Lapel Control Negation folds Ringworm Guard fo
   "@type": "DefinedTerm",
   "name": "Stack Pass with Lapel Control Negation",
   "description": "The Stack Pass with Lapel Control Negation is a Ringworm Guard counter that uses forward stacking pressure to fold the bottom player, slackening their lapel wrap so you can strip the grip, extract your trapped leg, and pass to Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

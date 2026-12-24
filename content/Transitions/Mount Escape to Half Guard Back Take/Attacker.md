@@ -155,7 +155,7 @@ description: "Mount Escape to Half Guard Back Take starts by trapping their foot
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

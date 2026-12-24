@@ -27,7 +27,7 @@ description: "Inversion from Headquarters uses a granby roll under the passer to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inversion from Headquarters", "item": "https://bjjgraph.org/Transitions/Inversion-from-Headquarters" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Inversion from Headquarters uses a granby roll under the passer to
   "@type": "DefinedTerm",
   "name": "Inversion from Headquarters",
   "description": "Inversion from Headquarters is a bottom-player guard recovery in which the trapped grappler executes a granby-style shoulder roll underneath the passer's base, threading a leg through to establish De La Riva Guard from the dominant headquarters control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

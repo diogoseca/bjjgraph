@@ -140,13 +140,13 @@ description: "Combat Base Top rests on a triangle of knee, foot and hips. Keep t
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Combat Base Top",
-      "item": "https://bjjgraph.org/Positions/Combat-Base-Top"
+      "item": "https://bjjgraph.org/Positions/Combat-Base/Top"
     }
   ]
 }

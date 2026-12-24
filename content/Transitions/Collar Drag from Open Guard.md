@@ -27,7 +27,7 @@ description: "Collar Drag from Open Guard baits them forward, then sits up and p
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Collar Drag from Open Guard", "item": "https://bjjgraph.org/Transitions/Collar-Drag-from-Open-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Collar Drag from Open Guard baits them forward, then sits up and p
   "@type": "DefinedTerm",
   "name": "Collar Drag from Open Guard",
   "description": "The collar drag from open guard is a bottom-player off-balancing technique that uses a deep collar grip to redirect a forward-leaning passer's momentum downward, collapsing their posture into a front headlock for the guard player.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

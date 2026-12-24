@@ -155,7 +155,7 @@ description: "Turn In from Ushiro Kesa Gatame plants your far foot and bridges t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

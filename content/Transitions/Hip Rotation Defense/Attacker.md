@@ -149,7 +149,7 @@ description: "Hip Rotation Defense gets you out of an ankle lock. Read where the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

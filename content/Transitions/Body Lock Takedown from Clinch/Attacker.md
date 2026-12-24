@@ -155,7 +155,7 @@ description: "In the Body Lock Takedown from Clinch, pummel for inside position,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

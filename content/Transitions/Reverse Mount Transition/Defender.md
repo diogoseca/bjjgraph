@@ -137,7 +137,7 @@ description: "Stopping the Reverse Mount Transition is a matter of timing. As th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

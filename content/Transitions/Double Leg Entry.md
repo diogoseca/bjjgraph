@@ -27,7 +27,7 @@ description: "The Double Leg Entry changes level, steps deep between their feet 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Leg Entry", "item": "https://bjjgraph.org/Transitions/Double-Leg-Entry" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Double Leg Entry changes level, steps deep between their feet 
   "@type": "DefinedTerm",
   "name": "Double Leg Entry",
   "description": "The Double Leg Entry is a wrestling-based takedown setup where you level-change, drive a deep penetration step between your opponent's legs, and capture both legs simultaneously to break their base and convert a standing exchange into top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

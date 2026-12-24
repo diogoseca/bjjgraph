@@ -149,7 +149,7 @@ description: "The Sickle Sweep swings your De La Riva hook in a wide arc as you 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

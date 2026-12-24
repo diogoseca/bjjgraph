@@ -79,7 +79,7 @@ description: "Use arm and leg hooks to maintain contact, redirect weight, and su
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Hooks", "item": "https://bjjgraph.org/Principles/Hooks"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Use arm and leg hooks to maintain contact, redirect weight, and su
   "@type": "DefinedTerm",
   "name": "Hooks",
   "description": "Hooks are curved arm or leg attachments that connect to an opponent’s limbs, helping you follow movement, lift, or restrict an escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

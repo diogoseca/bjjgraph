@@ -129,7 +129,7 @@ description: "Shut down Omoplata to Sweep by posting your free hand wide and kee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

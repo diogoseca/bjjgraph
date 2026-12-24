@@ -27,7 +27,7 @@ description: "The Smash Pass flattens them in Half Guard with a crossface and he
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash Pass", "item": "https://bjjgraph.org/Transitions/Smash-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Smash Pass flattens them in Half Guard with a crossface and he
   "@type": "DefinedTerm",
   "name": "Smash Pass",
   "description": "The Smash Pass is a pressure-based half guard pass in which the top player uses crossface and heavy shoulder pressure to flatten the opponent, clear the trapped inside leg, and methodically advance from Half Guard Top to Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

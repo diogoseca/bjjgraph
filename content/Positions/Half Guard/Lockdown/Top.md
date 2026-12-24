@@ -140,13 +140,13 @@ description: "Lockdown Top is the job of pulling your leg out of a figure-four l
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Lockdown Top",
-      "item": "https://bjjgraph.org/Positions/Lockdown-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Lockdown/Top"
     }
   ]
 }

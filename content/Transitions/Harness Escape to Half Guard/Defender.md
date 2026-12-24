@@ -121,7 +121,7 @@ description: "When they try the Harness Escape to Half Guard, keep your chest on
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

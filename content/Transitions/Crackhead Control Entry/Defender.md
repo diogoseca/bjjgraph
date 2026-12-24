@@ -129,7 +129,7 @@ description: "Crackhead Control Entry (defender): Avoid extending an arm between
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

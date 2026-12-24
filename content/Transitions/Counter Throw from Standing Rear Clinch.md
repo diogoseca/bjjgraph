@@ -27,7 +27,7 @@ description: "The Counter Throw from Standing Rear Clinch starts with the arm th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Throw from Standing Rear Clinch", "item": "https://bjjgraph.org/Transitions/Counter-Throw-from-Standing-Rear-Clinch" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Counter Throw from Standing Rear Clinch starts with the arm th
   "@type": "DefinedTerm",
   "name": "Counter Throw from Standing Rear Clinch",
   "description": "The Counter Throw from Standing Rear Clinch is a high-risk reversal in which the bottom player redirects the controlling opponent's forward pressure and locked grip into a throwing arc, dumping them onto their back to ideally land in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

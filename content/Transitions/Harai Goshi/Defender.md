@@ -135,7 +135,7 @@ description: "Stopping Harai Goshi starts before the hips come in. Strip the col
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

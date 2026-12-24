@@ -149,7 +149,7 @@ description: "Position comes before the Choke from Crucifix: trap both arms, kee
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

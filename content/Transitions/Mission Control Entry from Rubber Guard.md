@@ -27,7 +27,7 @@ description: "Mission Control Entry from Rubber Guard breaks posture, then threa
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mission Control Entry from Rubber Guard", "item": "https://bjjgraph.org/Transitions/Mission-Control-Entry-from-Rubber-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Mission Control Entry from Rubber Guard breaks posture, then threa
   "@type": "DefinedTerm",
   "name": "Mission Control Entry from Rubber Guard",
   "description": "Mission Control Entry from Rubber Guard is the 10th Planet transition where the bottom player threads the overhook arm under their own elevated shin and locks the grip, converting basic rubber guard into the shoulder-isolating Mission Control control position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

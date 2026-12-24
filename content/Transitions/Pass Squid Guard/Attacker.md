@@ -161,7 +161,7 @@ description: "Pass Squid Guard starts upright with their free hand controlled. S
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

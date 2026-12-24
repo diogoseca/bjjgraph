@@ -27,7 +27,7 @@ description: "Rodeo Ride is a moving ride on a turtled opponent, borrowed from w
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Rodeo Ride", "item": "https://bjjgraph.org/Positions/Rodeo-Ride" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Rodeo Ride is a moving ride on a turtled opponent, borrowed from w
   "@type": "DefinedTerm",
   "name": "Rodeo Ride",
   "description": "Rodeo Ride is an advanced turtle-attack position where the top player rides a turtled opponent with asymmetric grips and dynamic, shifting pressure, using constant micro-adjustments to flow between back takes, the truck, and submissions while denying escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

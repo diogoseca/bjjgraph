@@ -27,7 +27,7 @@ description: "On your knees in Dogfight, this Underhook Sweep takes away their f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook Sweep from Dogfight", "item": "https://bjjgraph.org/Transitions/Underhook-Sweep-from-Dogfight" }
   ]
 }
@@ -77,7 +77,7 @@ description: "On your knees in Dogfight, this Underhook Sweep takes away their f
   "@type": "DefinedTerm",
   "name": "Underhook Sweep from Dogfight",
   "description": "The Underhook Sweep from Dogfight is a half-guard reversal where the bottom player levers a deep underhook to topple the top opponent over their trapped knee, landing in side control or mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

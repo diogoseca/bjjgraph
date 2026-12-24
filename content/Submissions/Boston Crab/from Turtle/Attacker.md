@@ -155,19 +155,19 @@ description: "A compression hold on the lower back, the Boston Crab from Turtle 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Boston Crab from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Boston-Crab-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Boston-Crab/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Boston-Crab-from-Turtle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Boston-Crab/from-Turtle/Attacker"
     }
   ]
 }

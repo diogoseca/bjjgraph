@@ -27,7 +27,7 @@ description: "The Roll Through to Reversal escapes a Front Headlock as they lean
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll Through to Reversal", "item": "https://bjjgraph.org/Transitions/Roll-Through-to-Reversal" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Roll Through to Reversal escapes a Front Headlock as they lean
   "@type": "DefinedTerm",
   "name": "Roll Through to Reversal",
   "description": "The Roll Through to Reversal is a momentum-based front headlock escape in which the bottom player redirects an over-committed opponent's forward pressure into a forward shoulder roll, inverting the position to land on top in front headlock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

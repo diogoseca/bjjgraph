@@ -27,7 +27,7 @@ description: "Half Guard to Back Take starts under your partner. Use a deep far 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Back Take", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Back-Take" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Half Guard to Back Take starts under your partner. Use a deep far 
   "@type": "DefinedTerm",
   "name": "Half Guard to Back Take",
   "description": "Half Guard to Back Take is a bottom half guard transition that uses a deep far-side underhook to create a perpendicular angle, block the opponent's hip, and climb onto their back to establish dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

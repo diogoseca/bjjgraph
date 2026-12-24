@@ -129,7 +129,7 @@ description: "Stop the Mounted Crucifix Entry by keeping your far arm tight and 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

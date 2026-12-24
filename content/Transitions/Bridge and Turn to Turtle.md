@@ -27,7 +27,7 @@ description: "Bridge and Turn to Turtle answers North-South. Bridge as their wei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge and Turn to Turtle", "item": "https://bjjgraph.org/Transitions/Bridge-and-Turn-to-Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Bridge and Turn to Turtle answers North-South. Bridge as their wei
   "@type": "DefinedTerm",
   "name": "Bridge and Turn to Turtle",
   "description": "Bridge and Turn to Turtle is a North-South bottom escape in which the pinned player times an angled bridge to a weight shift, then rotates toward the opponent to surface on hands and knees in turtle rather than stay crushed under the pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

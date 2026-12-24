@@ -129,7 +129,7 @@ description: "On top of Turtle, you meet the Forward Roll by sprawling on their 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

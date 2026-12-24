@@ -155,19 +155,19 @@ description: "The Calf Slicer from Backside 50-50 starts when they bend the knee
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Backside-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Backside-50-50/Attacker"
     }
   ]
 }

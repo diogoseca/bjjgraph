@@ -155,7 +155,7 @@ description: "Hip Rotation Escape from Electric Chair starts with a deep underho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

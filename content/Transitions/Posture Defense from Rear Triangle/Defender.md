@@ -129,7 +129,7 @@ description: "When they use Posture Defense from Rear Triangle, squeeze your kne
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

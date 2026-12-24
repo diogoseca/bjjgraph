@@ -129,7 +129,7 @@ description: "Hip Rotation Defense tries to beat your ankle lock. Stay perpendic
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

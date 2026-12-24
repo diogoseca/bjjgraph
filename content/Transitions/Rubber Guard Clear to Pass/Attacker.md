@@ -161,7 +161,7 @@ description: "The Rubber Guard Clear to Pass starts with your free hand on their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Escaping S Mount with the Trap and Roll means guarding your near a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Trap and Roll from S Mount", "item": "https://bjjgraph.org/Transitions/Trap-and-Roll-from-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Escaping S Mount with the Trap and Roll means guarding your near a
   "@type": "DefinedTerm",
   "name": "Trap and Roll from S Mount",
   "description": "The Trap and Roll from S Mount is an explosive bottom escape that traps the opponent's controlling arm and bridges diagonally toward their posted foot to off-balance the perpendicular S Mount and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

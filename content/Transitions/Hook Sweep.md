@@ -27,7 +27,7 @@ description: "For the Hook Sweep, angle your hips in Butterfly Guard, load one h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hook Sweep", "item": "https://bjjgraph.org/Transitions/Hook-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "For the Hook Sweep, angle your hips in Butterfly Guard, load one h
   "@type": "DefinedTerm",
   "name": "Hook Sweep",
   "description": "The Hook Sweep is a high-percentage butterfly guard sweep where the bottom player creates a 45-degree angle, loads a deep hook under the opponent's thigh, and pairs an upward lift with an upper-body pull to topple them into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Bow and Arrow Setup from Standing Back takes a deep collar grip wh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Setup from Standing Back", "item": "https://bjjgraph.org/Transitions/Bow-and-Arrow-Setup-from-Standing-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Bow and Arrow Setup from Standing Back takes a deep collar grip wh
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Setup from Standing Back",
   "description": "Bow and Arrow Setup from Standing Back is a gi transition where the attacker secures a deep collar grip from standing back control and sits to the hip, landing in grounded back control already configured for the bow and arrow choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "The Kimura from Lockdown stretches the top player with your legs t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Lockdown", "item": "https://bjjgraph.org/Submissions/Kimura-from-Lockdown" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Lockdown", "item": "https://bjjgraph.org/Submissions/Kimura/from-Lockdown" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Kimura from Lockdown stretches the top player with your legs t
   "@type": "DefinedTerm",
   "name": "Kimura from Lockdown",
   "description": "The Kimura from Lockdown is a 10th Planet half guard shoulder lock where the bottom player uses the figure-four leg entanglement to break the opponent's posture and isolate the near arm for a rotational shoulder submission.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

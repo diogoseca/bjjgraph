@@ -27,7 +27,7 @@ description: "The Body Triangle Squeeze turns your figure four into the finish. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Body Triangle Squeeze", "item": "https://bjjgraph.org/Transitions/Body-Triangle-Squeeze" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Body Triangle Squeeze turns your figure four into the finish. 
   "@type": "DefinedTerm",
   "name": "Body Triangle Squeeze",
   "description": "The Body Triangle Squeeze is a back-control compression finish that turns the figure-four leg lock into a submission, crushing the opponent's floating ribs and diaphragm to restrict breathing and force a tap from accumulated pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

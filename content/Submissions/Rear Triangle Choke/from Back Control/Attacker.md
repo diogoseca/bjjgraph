@@ -149,19 +149,19 @@ description: "The Rear Triangle Choke from Back Control punishes both hands defe
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Triangle Choke from Back Control",
-      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Back-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Back-Control/Attacker"
     }
   ]
 }

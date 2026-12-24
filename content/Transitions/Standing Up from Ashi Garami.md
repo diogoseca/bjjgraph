@@ -27,7 +27,7 @@ description: "Standing Up from Ashi Garami releases your lesser hooks, frames on
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Up from Ashi Garami", "item": "https://bjjgraph.org/Transitions/Standing-Up-from-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Standing Up from Ashi Garami releases your lesser hooks, frames on
   "@type": "DefinedTerm",
   "name": "Standing Up from Ashi Garami",
   "description": "Standing Up from Ashi Garami is a disengagement transition where the bottom leg-entanglement player systematically clears hooks, frames against the opponent, and drives the hips up and back to escape the leg-lock exchange and return to neutral standing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

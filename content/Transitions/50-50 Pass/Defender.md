@@ -129,7 +129,7 @@ description: "Defending the 50-50 Pass means keeping the tangle. Sit up into the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

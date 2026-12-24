@@ -27,8 +27,8 @@ description: "The 100% Sweep starts in Closed Guard: trap one arm across your bo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
-    { "@type": "ListItem", "position": 3, "name": "100% Sweep", "item": "https://bjjgraph.org/Transitions/100%-Sweep" }
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
+    { "@type": "ListItem", "position": 3, "name": "100% Sweep", "item": "https://bjjgraph.org/Transitions/100-percent-Sweep" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The 100% Sweep starts in Closed Guard: trap one arm across your bo
   "@type": "DefinedTerm",
   "name": "100% Sweep",
   "description": "The 100% Sweep is an advanced closed guard reversal that traps one of the opponent's arms across your body and uses a hip-driven roll over their trapped shoulder to sweep them from bottom to mounted top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

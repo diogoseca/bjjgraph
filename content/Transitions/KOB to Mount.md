@@ -27,7 +27,7 @@ description: "KOB to Mount goes from Knee on Belly to full Mount. Keep the drivi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "KOB to Mount", "item": "https://bjjgraph.org/Transitions/KOB-to-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "KOB to Mount goes from Knee on Belly to full Mount. Keep the drivi
   "@type": "DefinedTerm",
   "name": "KOB to Mount",
   "description": "KOB to Mount is a top-side positional advance in BJJ that converts the 2-point Knee on Belly into the 4-point mount by stepping the base leg over the opponent while the driving knee maintains pressure through the weight transfer.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

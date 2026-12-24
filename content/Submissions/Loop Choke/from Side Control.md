@@ -27,8 +27,8 @@ description: "The Loop Choke from Side Control turns your crossface into a grip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Loop Choke from Side Control turns your crossface into a grip 
   "@type": "DefinedTerm",
   "name": "Loop Choke from Side Control",
   "description": "The Loop Choke from Side Control is a gi blood choke that converts the attacker's crossface into a deep far-collar grip, then sprawls the hips back to draw the lapel tight across both carotid arteries for the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

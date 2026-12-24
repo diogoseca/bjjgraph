@@ -27,7 +27,7 @@ description: "Frame and Extract to Half Guard pins your heel to your own hip, fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Extract to Half Guard", "item": "https://bjjgraph.org/Transitions/Frame-and-Extract-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Frame and Extract to Half Guard pins your heel to your own hip, fr
   "@type": "DefinedTerm",
   "name": "Frame and Extract to Half Guard",
   "description": "Frame and Extract to Half Guard is a defensive escape from Inside Sankaku that frames the opponent's hips and knee line to create separation, then extracts the trapped leg into Half Guard while hiding the heel from inside heel hook attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

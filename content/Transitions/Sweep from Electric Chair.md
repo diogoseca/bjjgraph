@@ -27,7 +27,7 @@ description: "In the Sweep from Electric Chair you hold the lockdown, an underho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Electric Chair", "item": "https://bjjgraph.org/Transitions/Sweep-from-Electric-Chair" }
   ]
 }
@@ -66,7 +66,7 @@ description: "In the Sweep from Electric Chair you hold the lockdown, an underho
   "@type": "DefinedTerm",
   "name": "Sweep from Electric Chair",
   "description": "The Sweep from Electric Chair is a high-percentage lockdown half-guard reversal that exploits the position's split-or-be-swept dilemma to roll the top player over their trapped leg and arrive in dominant mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

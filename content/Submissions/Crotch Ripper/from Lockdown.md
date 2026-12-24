@@ -27,8 +27,8 @@ description: "The Crotch Ripper from Lockdown needs a secure lockdown and a deep
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Crotch Ripper from Lockdown", "item": "https://bjjgraph.org/Submissions/Crotch-Ripper-from-Lockdown" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Crotch Ripper from Lockdown", "item": "https://bjjgraph.org/Submissions/Crotch-Ripper/from-Lockdown" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Crotch Ripper from Lockdown needs a secure lockdown and a deep
   "@type": "DefinedTerm",
   "name": "Crotch Ripper from Lockdown",
   "description": "The Crotch Ripper is a 10th Planet compression submission from Lockdown half guard that wedges the attacker's knee into the opponent's groin and inner-thigh adductors, forcing a tap through muscular compression rather than joint damage.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

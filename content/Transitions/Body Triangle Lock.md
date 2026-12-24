@@ -27,7 +27,7 @@ description: "From Gift Wrap, the Body Triangle Lock drops your bottom hook, thr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Body Triangle Lock", "item": "https://bjjgraph.org/Transitions/Body-Triangle-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "From Gift Wrap, the Body Triangle Lock drops your bottom hook, thr
   "@type": "DefinedTerm",
   "name": "Body Triangle Lock",
   "description": "Body Triangle Lock is a back-control transition from Gift Wrap where the attacker threads one leg across the opponent's midsection and figure-fours it behind the knee, converting hooks into a mechanical lock that eliminates hip escapes while keeping the arm trapped.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

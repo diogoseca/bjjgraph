@@ -27,7 +27,7 @@ description: "The Roll from Vaporizer lets go of the lockdown to roll underneath
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll from Vaporizer", "item": "https://bjjgraph.org/Transitions/Roll-from-Vaporizer" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Roll from Vaporizer lets go of the lockdown to roll underneath
   "@type": "DefinedTerm",
   "name": "Roll from Vaporizer",
   "description": "The Roll from Vaporizer is a 10th Planet transition where the bottom player releases the lockdown and forward-rolls underneath a defending opponent to reach an active turtle, keeping the back-attack chain alive toward truck and crab ride.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

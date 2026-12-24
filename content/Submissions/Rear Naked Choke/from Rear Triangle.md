@@ -27,8 +27,8 @@ description: "The Rear Naked Choke from Rear Triangle lets your legs hold one ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rear-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rear-Triangle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Rear Naked Choke from Rear Triangle lets your legs hold one ar
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Rear Triangle",
   "description": "The Rear Naked Choke from Rear Triangle is a back-attack finish where the triangled legs trap one arm and control the neck, freeing both of the attacker's hands to thread the choking forearm across the carotid arteries for a high-percentage blood choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

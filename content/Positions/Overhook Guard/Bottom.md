@@ -140,13 +140,13 @@ description: "Overhook Guard Bottom holds an arm with a deep overhook, elbow tig
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Overhook Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Overhook-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Overhook-Guard/Bottom"
     }
   ]
 }

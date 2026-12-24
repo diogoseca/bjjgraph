@@ -27,7 +27,7 @@ description: "With Double Sleeve to Spider Guard, you yank both cuffs until thei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Sleeve to Spider Guard", "item": "https://bjjgraph.org/Transitions/Double-Sleeve-to-Spider-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "With Double Sleeve to Spider Guard, you yank both cuffs until thei
   "@type": "DefinedTerm",
   "name": "Double Sleeve to Spider Guard",
   "description": "Double Sleeve to Spider Guard is a gi guard transition where the bottom player shifts both feet from the opponent's hips to their biceps while keeping both sleeve cuff grips, upgrading passive distance control into spider guard's posture-breaking attack frames.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

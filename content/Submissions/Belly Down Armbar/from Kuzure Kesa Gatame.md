@@ -27,8 +27,8 @@ description: "The Belly Down Armbar from Kuzure Kesa Gatame moves your armpit tr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Kuzure-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Kuzure-Kesa-Gatame" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Belly Down Armbar from Kuzure Kesa Gatame moves your armpit tr
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Kuzure Kesa Gatame",
   "description": "The belly down armbar from Kuzure Kesa Gatame is a prone elbow-hyperextension finish that converts the modified scarf hold's pre-trapped arm into a submission by switching to two-on-one wrist control, stepping over the head, and rotating face-down to lever the elbow with hip drive.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

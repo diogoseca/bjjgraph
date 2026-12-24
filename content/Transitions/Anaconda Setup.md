@@ -27,7 +27,7 @@ description: "The Anaconda Setup traps their near arm against their neck from a 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda Setup", "item": "https://bjjgraph.org/Transitions/Anaconda-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Anaconda Setup traps their near arm against their neck from a 
   "@type": "DefinedTerm",
   "name": "Anaconda Setup",
   "description": "The Anaconda Setup is a front-headlock attack from turtle top where the attacker threads a choking arm under the opponent's neck to trap their near arm against it, locking the arm-in anaconda grip that threatens the choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

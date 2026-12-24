@@ -155,7 +155,7 @@ description: "Counter Ashi Entry has you, with a leg caught, hold your base, sli
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

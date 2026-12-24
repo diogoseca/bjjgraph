@@ -161,7 +161,7 @@ description: "The Triangle from Spider Guard keeps a sleeve grip as one foot lea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

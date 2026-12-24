@@ -140,13 +140,13 @@ description: "Worm Guard Bottom weaves the opponent's lapel under their leg and 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Worm Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Worm-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Worm-Guard/Bottom"
     }
   ]
 }

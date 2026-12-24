@@ -129,19 +129,19 @@ description: "Escaping a Kneebar from 50-50, keep your foot out of their armpit 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from 50-50",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-50-50"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-50-50/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-50-50/Defender"
     }
   ]
 }

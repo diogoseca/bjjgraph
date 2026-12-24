@@ -121,7 +121,7 @@ description: "Stop the Knee Slide from Combat Base before the knee crosses your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

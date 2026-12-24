@@ -161,7 +161,7 @@ description: "To Defend Old School Sweep, you thread a deep whizzer, crossface w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

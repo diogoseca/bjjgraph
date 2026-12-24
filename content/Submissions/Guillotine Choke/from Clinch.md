@@ -27,8 +27,8 @@ description: "The Guillotine Choke from Clinch takes a head that drops while you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Clinch", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Clinch" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Clinch", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Clinch" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Guillotine Choke from Clinch takes a head that drops while you
   "@type": "DefinedTerm",
   "name": "Guillotine Choke from Clinch",
   "description": "The Guillotine Choke from Clinch is a standing front-headlock blood choke applied when an opponent's head drops during clinch exchanges, wrapping the forearm under the chin to compress the carotid arteries while chest pressure folds their posture downward.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

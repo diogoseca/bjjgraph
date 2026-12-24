@@ -27,7 +27,7 @@ description: "Bridge from Ushiro Kesa Gatame drives your hips toward your trappe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Bridge-from-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Bridge from Ushiro Kesa Gatame drives your hips toward your trappe
   "@type": "DefinedTerm",
   "name": "Bridge from Ushiro Kesa Gatame",
   "description": "The bridge from Ushiro Kesa Gatame is an explosive bottom escape that plants both feet and drives the hips upward toward the trapped-arm side, displacing the top player's weight to turn to turtle or recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

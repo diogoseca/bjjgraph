@@ -155,7 +155,7 @@ description: "With Inverted Lasso to Lasso Guard, your hips drive the return and
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

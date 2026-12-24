@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "game-planning", "weakness-exploitation", "asymmetry",
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Choose the exchange", "item": "https://bjjgraph.org/Learning/Asymmetric-Warfare"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "strategy", "game-planning", "weakness-exploitation", "asymmetry",
   "@type": "DefinedTerm",
   "name": "Choose the exchange",
   "description": "Choose exchanges where your practiced skills fit the position instead of assuming you must match an opponent at their preferred game.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

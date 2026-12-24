@@ -155,7 +155,7 @@ description: "A Guard Pass from Standing Guard needs grips stripped first. Hold 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

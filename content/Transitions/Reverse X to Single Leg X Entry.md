@@ -27,7 +27,7 @@ description: "Reverse X to Single Leg X Entry is for when they step back or go a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse X to Single Leg X Entry", "item": "https://bjjgraph.org/Transitions/Reverse-X-to-Single-Leg-X-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Reverse X to Single Leg X Entry is for when they step back or go a
   "@type": "DefinedTerm",
   "name": "Reverse X to Single Leg X Entry",
   "description": "Reverse X to Single Leg X Entry reconfigures the bottom player's stacked inverted hooks from Reverse X-Guard into a Single Leg X-Guard, trading explosive lifting control for the linear leg isolation that powers sweeps and modern leg-lock entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

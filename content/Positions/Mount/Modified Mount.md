@@ -27,8 +27,8 @@ description: "Modified Mount posts one leg out wide and keeps the other knee acr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Modified Mount", "item": "https://bjjgraph.org/Positions/Modified-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Modified Mount", "item": "https://bjjgraph.org/Positions/Mount/Modified-Mount" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Modified Mount posts one leg out wide and keeps the other knee acr
   "@type": "DefinedTerm",
   "name": "Modified Mount",
   "description": "Modified Mount is an asymmetric top-mount variation in which one leg posts wide for base while the opposite knee stays across the torso, trading some pinning control for bridge-resistant stability and direct armbar and triangle entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -161,7 +161,7 @@ description: "With the Bow and Arrow Setup from Standing Back, threaten a rear n
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

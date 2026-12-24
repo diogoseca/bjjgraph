@@ -27,8 +27,8 @@ description: "The Kneebar from Straight Ankle Lock Control catches a leg that st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Straight Ankle Lock Control", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Straight-Ankle-Lock-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Straight Ankle Lock Control", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Straight-Ankle-Lock-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kneebar from Straight Ankle Lock Control catches a leg that st
   "@type": "DefinedTerm",
   "name": "Kneebar from Straight Ankle Lock Control",
   "description": "The kneebar from straight ankle lock control is a chain leg-lock submission that hyperextends the opponent's knee when their defense against the ankle lock—straightening the leg, standing, or rotating in—exposes the joint over the attacker's hip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

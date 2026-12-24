@@ -129,7 +129,7 @@ description: "Stopping Worm Guard Entry means keeping your lapel tucked. Once it
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

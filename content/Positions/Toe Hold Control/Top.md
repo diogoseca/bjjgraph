@@ -140,13 +140,13 @@ description: "Toe Hold Control Top locks a tight grip on the ankle with your elb
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold Control Top",
-      "item": "https://bjjgraph.org/Positions/Toe-Hold-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Toe-Hold-Control/Top"
     }
   ]
 }

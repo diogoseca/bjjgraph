@@ -155,19 +155,19 @@ description: "For the Kimura from Lockdown, extend your legs to pull their postu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Lockdown",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lockdown"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lockdown"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lockdown/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lockdown/Attacker"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "Triangle Control locks the legs around the neck and one arm. Knees
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Control", "item": "https://bjjgraph.org/Positions/Triangle-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Triangle Control locks the legs around the neck and one arm. Knees
   "@type": "DefinedTerm",
   "name": "Triangle Control",
   "description": "Triangle Control is a guard-based submission position where one leg traps the opponent's neck and the other locks over it in a figure-four, isolating one arm to compress the carotids and anchor a chain of chokes, armbars, and omoplatas.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

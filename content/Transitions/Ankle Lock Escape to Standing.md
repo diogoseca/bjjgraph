@@ -27,7 +27,7 @@ description: "The Ankle Lock Escape to Standing fights their grip and legs toget
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ankle Lock Escape to Standing", "item": "https://bjjgraph.org/Transitions/Ankle-Lock-Escape-to-Standing" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Ankle Lock Escape to Standing fights their grip and legs toget
   "@type": "DefinedTerm",
   "name": "Ankle Lock Escape to Standing",
   "description": "The ankle lock escape to standing is a defensive leg-lock counter in which the trapped player breaks the ankle grip, clears the leg entanglement, and drives upward to fully disengage into a neutral standing position rather than trading into another entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

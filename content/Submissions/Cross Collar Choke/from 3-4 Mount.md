@@ -27,8 +27,8 @@ description: "The Cross Collar Choke from 3-4 Mount uses your posted leg as a st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from 3-4 Mount", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-3-4-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from 3-4 Mount", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-3-4-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Cross Collar Choke from 3-4 Mount uses your posted leg as a st
   "@type": "DefinedTerm",
   "name": "Cross Collar Choke from 3-4 Mount",
   "description": "The cross collar choke from 3-4 mount is a gi blood choke where the asymmetric mount's posted-leg base lets the attacker commit both hands to deep cross-collar grips, compressing both carotid arteries to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

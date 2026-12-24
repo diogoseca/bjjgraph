@@ -28,7 +28,7 @@ description: "The Wrist Lock, or mão de vaca, bends a planted hand toward the f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Wrist Lock", "item": "https://bjjgraph.org/Submissions/Wrist-Lock" }
   ]
 }
@@ -89,7 +89,7 @@ description: "The Wrist Lock, or mão de vaca, bends a planted hand toward the f
   "@type": "DefinedTerm",
   "name": "Wrist Lock",
   "description": "The Wrist Lock (mão de vaca) is a joint lock that forces the opponent's hand into hyperflexion against the inner forearm, attacking the small wrist joint to force a fast tap; it is most accessible from closed guard bottom against an opponent's posting, planted hands.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -155,7 +155,7 @@ description: "Rear Clinch to Body Lock changes your grip behind a standing oppon
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

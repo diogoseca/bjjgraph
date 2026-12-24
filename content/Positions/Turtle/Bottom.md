@@ -140,13 +140,13 @@ description: "Turtle Bottom is on hands and knees with the elbows tight to the k
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Turtle Bottom",
-      "item": "https://bjjgraph.org/Positions/Turtle-Bottom"
+      "item": "https://bjjgraph.org/Positions/Turtle/Bottom"
     }
   ]
 }

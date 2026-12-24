@@ -27,7 +27,7 @@ description: "From Kesa Gatame to Mount, you pin with hip pressure, take hold of
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kesa Gatame to Mount", "item": "https://bjjgraph.org/Transitions/Kesa-Gatame-to-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "From Kesa Gatame to Mount, you pin with hip pressure, take hold of
   "@type": "DefinedTerm",
   "name": "Kesa Gatame to Mount",
   "description": "Kesa Gatame to Mount is a top-position advancement where you step or slide a leg across a supine opponent to move from the perpendicular scarf hold (kesa gatame) directly into full mount, the highest-scoring control in BJJ.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

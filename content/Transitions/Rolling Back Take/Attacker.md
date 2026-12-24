@@ -155,7 +155,7 @@ description: "The Rolling Back Take loads your weight onto a turtled opponent an
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

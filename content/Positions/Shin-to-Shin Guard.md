@@ -27,7 +27,7 @@ description: "Shin-to-Shin Guard is a seated guard with your shin across the opp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Shin-to-Shin Guard", "item": "https://bjjgraph.org/Positions/Shin-to-Shin-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Shin-to-Shin Guard is a seated guard with your shin across the opp
   "@type": "DefinedTerm",
   "name": "Shin-to-Shin Guard",
   "description": "Shin-to-Shin Guard is a seated open guard where the bottom player presses one shin across the opponent's same-side shin, forming a perpendicular lever that off-balances their base and opens entries to Single Leg X, X-Guard, and leg entanglements.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

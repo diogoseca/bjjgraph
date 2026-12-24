@@ -155,7 +155,7 @@ description: "The Upa Escape, or bridge and roll, traps one arm and the foot on 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

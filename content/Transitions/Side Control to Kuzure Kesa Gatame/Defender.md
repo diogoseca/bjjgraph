@@ -121,7 +121,7 @@ description: "Side Control to Kuzure Kesa Gatame hunts your near arm. Pin that e
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

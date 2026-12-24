@@ -27,7 +27,7 @@ description: "Matrix to Side Control punishes a stopped Matrix roll. You break t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Matrix to Side Control", "item": "https://bjjgraph.org/Transitions/Matrix-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Matrix to Side Control punishes a stopped Matrix roll. You break t
   "@type": "DefinedTerm",
   "name": "Matrix to Side Control",
   "description": "Matrix to Side Control is a top-player transition that converts a successfully defended Matrix back-take attempt into dominant side control by stripping the opponent's grips, establishing a crossface, and flattening their off-balanced structure before they can reset.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

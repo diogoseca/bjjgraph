@@ -161,7 +161,7 @@ description: "The Leg Extraction Pass drives your trapped knee to the mat, which
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

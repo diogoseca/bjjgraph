@@ -155,19 +155,19 @@ description: "The Short Choke from Gift Wrap leaves one hand to fight you. When 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Gift-Wrap/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Gift-Wrap/Attacker"
     }
   ]
 }

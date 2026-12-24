@@ -149,19 +149,19 @@ description: "Your butterfly hooks drive their head down for the Guillotine Chok
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Butterfly Guard",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Butterfly-Guard"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Butterfly-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Butterfly-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Butterfly-Guard/Attacker"
     }
   ]
 }

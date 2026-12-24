@@ -27,7 +27,7 @@ description: "Arm Recovery to Guard answers Kuzure Kesa Gatame. Turn the shoulde
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Recovery to Guard", "item": "https://bjjgraph.org/Transitions/Arm-Recovery-to-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Arm Recovery to Guard answers Kuzure Kesa Gatame. Turn the shoulde
   "@type": "DefinedTerm",
   "name": "Arm Recovery to Guard",
   "description": "Arm Recovery to Guard is a defensive transition from Kuzure Kesa Gatame bottom that extracts the trapped arm through internal shoulder rotation, a frame, and a perpendicular bridge to recover Closed Guard or Half Guard with both arms free.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

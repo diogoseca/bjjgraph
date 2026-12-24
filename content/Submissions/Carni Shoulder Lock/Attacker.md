@@ -149,7 +149,7 @@ description: "Carni is a leg-assisted shoulder lock in which the bottom player r
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

@@ -150,7 +150,7 @@ description: "Tani Otoshi is a sacrifice throw with roots in Judo. Block at or b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

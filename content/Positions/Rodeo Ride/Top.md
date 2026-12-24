@@ -140,13 +140,13 @@ description: "Rodeo Ride Top keeps hip pressure on a turtled opponent while you 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rodeo Ride Top",
-      "item": "https://bjjgraph.org/Positions/Rodeo-Ride-Top"
+      "item": "https://bjjgraph.org/Positions/Rodeo-Ride/Top"
     }
   ]
 }

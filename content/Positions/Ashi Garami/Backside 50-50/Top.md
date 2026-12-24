@@ -140,13 +140,13 @@ description: "Backside 50-50 Top puts you on a hip behind their trapped leg as t
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Backside 50-50 Top",
-      "item": "https://bjjgraph.org/Positions/Backside-50-50-Top"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Backside-50-50/Top"
     }
   ]
 }

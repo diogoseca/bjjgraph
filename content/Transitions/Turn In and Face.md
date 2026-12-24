@@ -27,7 +27,7 @@ description: "Turn In and Face answers the Buggy Choke. Turn toward the choking 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn In and Face", "item": "https://bjjgraph.org/Transitions/Turn-In-and-Face" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Turn In and Face answers the Buggy Choke. Turn toward the choking 
   "@type": "DefinedTerm",
   "name": "Turn In and Face",
   "description": "Turn In and Face is a Buggy Choke escape where the bottom player rotates toward the threading arm to square up and face the opponent, collapsing the choking angle and recovering open or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

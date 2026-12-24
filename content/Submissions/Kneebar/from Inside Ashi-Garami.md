@@ -27,8 +27,8 @@ description: "The Kneebar from Inside Ashi-Garami comes when they straighten the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Kneebar from Inside Ashi-Garami comes when they straighten the
   "@type": "DefinedTerm",
   "name": "Kneebar from Inside Ashi-Garami",
   "description": "The kneebar from inside ashi-garami is a leg lock that hyperextends the opponent's knee by trapping their foot against your chest and driving your hips over their knee line while your inside leg pins their hip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

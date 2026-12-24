@@ -27,7 +27,7 @@ description: "The Re-flatten from Dogfight puts a kneeling opponent flat in Half
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Re-flatten from Dogfight", "item": "https://bjjgraph.org/Transitions/Re-flatten-from-Dogfight" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Re-flatten from Dogfight puts a kneeling opponent flat in Half
   "@type": "DefinedTerm",
   "name": "Re-flatten from Dogfight",
   "description": "The Re-flatten from Dogfight is the top player's technique for collapsing an elevated, kneeling dogfight opponent back to flat half guard, using crossface pressure, whizzer torque, and forward hip drive to break their underhook posture.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

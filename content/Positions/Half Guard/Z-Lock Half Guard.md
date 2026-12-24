@@ -27,8 +27,8 @@ description: "Z-Lock Half Guard bends your legs into a Z around the trapped leg,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Z-Lock Half Guard", "item": "https://bjjgraph.org/Positions/Z-Lock-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Z-Lock Half Guard", "item": "https://bjjgraph.org/Positions/Half-Guard/Z-Lock-Half-Guard" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Z-Lock Half Guard bends your legs into a Z around the trapped leg,
   "@type": "DefinedTerm",
   "name": "Z-Lock Half Guard",
   "description": "Z-Lock Half Guard is an advanced 10th Planet lockdown variation where the bottom player forms a 'Z' with their legs - one securing the lockdown, the other a butterfly hook - creating simultaneous sweep, back-take, and Electric Chair threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

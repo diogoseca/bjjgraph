@@ -129,7 +129,7 @@ description: "Stopping the Ringworm Sweep to Back Control means killing the lape
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Triangle from Guard starts in Mission Control. Wait until the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle from Guard", "item": "https://bjjgraph.org/Transitions/Triangle-from-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Triangle from Guard starts in Mission Control. Wait until the 
   "@type": "DefinedTerm",
   "name": "Triangle from Guard",
   "description": "Triangle from Guard is a high-guard submission entry that swings one leg across the opponent's neck while their arm stays trapped inside, converting broken posture into a figure-four triangle that compresses the carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

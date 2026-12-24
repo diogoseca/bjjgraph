@@ -27,7 +27,7 @@ description: "The Belly Down Armbar finishes face down, stretching an exposed ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Belly Down Armbar finishes face down, stretching an exposed ar
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar",
   "description": "The Belly Down Armbar is a face-down (prone) armbar that isolates and hyperextends an exposed arm against the mat, finishing turtled or scrambling opponents when traditional leg-controlled armbars from guard or mount are unavailable.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

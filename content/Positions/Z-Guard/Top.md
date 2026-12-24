@@ -141,13 +141,13 @@ description: "Z-Guard Top presses into the knee shield with low hips and a wide 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Z-Guard Top",
-      "item": "https://bjjgraph.org/Positions/Z-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Z-Guard/Top"
     }
   ]
 }

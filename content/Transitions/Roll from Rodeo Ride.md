@@ -27,7 +27,7 @@ description: "Roll from Rodeo Ride uses the rider's forward weight from Turtle. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll from Rodeo Ride", "item": "https://bjjgraph.org/Transitions/Roll-from-Rodeo-Ride" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Roll from Rodeo Ride uses the rider's forward weight from Turtle. 
   "@type": "DefinedTerm",
   "name": "Roll from Rodeo Ride",
   "description": "Roll from Rodeo Ride is a defensive rolling escape from bottom turtle that uses explosive hip-driven rotation to exploit the rider's forward weight commitment, recovering half or open guard before the opponent can advance to back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

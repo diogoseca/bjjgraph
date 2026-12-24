@@ -27,7 +27,7 @@ description: "Pass Russian Leg Lasso works through the grips in order. You hold 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Russian Leg Lasso", "item": "https://bjjgraph.org/Transitions/Pass-Russian-Leg-Lasso" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Pass Russian Leg Lasso works through the grips in order. You hold 
   "@type": "DefinedTerm",
   "name": "Pass Russian Leg Lasso",
   "description": "Pass Russian Leg Lasso is a systematic gi guard pass that dismantles the Russian leg lasso's collar and sleeve grips in sequence before clearing the trapped-arm lasso and driving forward to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

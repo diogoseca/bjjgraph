@@ -155,19 +155,19 @@ description: "The North-South Choke from Shoulder of Justice keeps your chest on
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Shoulder of Justice",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Shoulder-of-Justice"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Shoulder-of-Justice/Attacker"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Shoulder-of-Justice/Attacker"
     }
   ]
 }

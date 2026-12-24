@@ -143,7 +143,7 @@ description: "Defending the Ringworm Guard Entry is about your posting arm. With
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

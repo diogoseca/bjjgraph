@@ -79,7 +79,7 @@ description: "Recognize submission setups early, protect the controls they need,
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Submission Defense", "item": "https://bjjgraph.org/Principles/Submission-Defense"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Recognize submission setups early, protect the controls they need,
   "@type": "DefinedTerm",
   "name": "Submission Defense",
   "description": "Submission defense means preventing or recognizing an attack early, removing its required controls when possible, and tapping when you are caught.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

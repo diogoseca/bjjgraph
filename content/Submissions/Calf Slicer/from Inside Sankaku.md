@@ -27,8 +27,8 @@ description: "The Calf Slicer from Inside Sankaku punishes a hidden heel. Put yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Inside-Sankaku" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Inside-Sankaku" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Calf Slicer from Inside Sankaku punishes a hidden heel. Put yo
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Inside Sankaku",
   "description": "The calf slicer from inside sankaku is a leg compression submission that wedges your shin behind the opponent's knee and drives their ankle toward you, crushing the calf against bone — a secondary attack that punishes heel hook defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

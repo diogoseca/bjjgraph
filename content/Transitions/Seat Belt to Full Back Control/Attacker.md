@@ -155,7 +155,7 @@ description: "Seat Belt to Full Back Control is built leg by leg. Keep your ches
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

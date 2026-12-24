@@ -155,7 +155,7 @@ description: "With the Turn and Extract from Kneebar, post your free hand and tu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

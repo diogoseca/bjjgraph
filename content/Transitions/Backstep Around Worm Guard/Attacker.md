@@ -149,7 +149,7 @@ description: "For Backstep Around Worm Guard, grab their collar and far sleeve, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

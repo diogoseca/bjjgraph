@@ -155,19 +155,19 @@ description: "The Tarikoplata from Closed Guard adds a second lever to the Omopl
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Tarikoplata from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Tarikoplata-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Tarikoplata/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Tarikoplata-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Tarikoplata/from-Closed-Guard/Attacker"
     }
   ]
 }

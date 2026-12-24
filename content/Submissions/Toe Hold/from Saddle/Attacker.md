@@ -155,19 +155,19 @@ description: "The Toe Hold from Saddle is a second threat behind the Heel Hook. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Saddle/Attacker"
     }
   ]
 }

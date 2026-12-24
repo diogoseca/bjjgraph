@@ -129,7 +129,7 @@ description: "Caught under the Triangle from Mount, pull your targeted elbow to 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

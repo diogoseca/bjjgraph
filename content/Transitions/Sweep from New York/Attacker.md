@@ -155,7 +155,7 @@ description: "Execute the Sweep from New York to reach mount. Step-by-step hip b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "On top facing Ushiro Ashi-Garami to Deep Half, keep your weight ov
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

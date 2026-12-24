@@ -27,7 +27,7 @@ description: "Hip Escape from Back Control guards the neck, strips the seatbelt 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape from Back Control", "item": "https://bjjgraph.org/Transitions/Hip-Escape-from-Back-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Hip Escape from Back Control guards the neck, strips the seatbelt 
   "@type": "DefinedTerm",
   "name": "Hip Escape from Back Control",
   "description": "The hip escape from back control is a systematic BJJ escape where the bottom player defends the neck, strips the seatbelt, then scoots the hips below the hooks and rotates toward the underhook side to recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

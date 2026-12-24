@@ -108,7 +108,7 @@ description: "Single Leg X to Estima Lock targets your foot. The moment your hee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Kneebar from Backside 50-50 traps their leg against your hips.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar", "item": "https://bjjgraph.org/Transitions/Kneebar" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Kneebar from Backside 50-50 traps their leg against your hips.
   "@type": "DefinedTerm",
   "name": "Kneebar",
   "description": "The Kneebar is a leg-lock submission attacked from Backside 50-50 Top that hyperextends the opponent's knee by trapping their leg against your hips and arching to drive straight-line breaking pressure against the joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

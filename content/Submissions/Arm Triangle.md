@@ -28,7 +28,7 @@ description: "The Arm Triangle, or Kata Gatame, is a blood choke from top positi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Triangle", "item": "https://bjjgraph.org/Submissions/Arm-Triangle" }
   ]
 }
@@ -100,7 +100,7 @@ description: "The Arm Triangle, or Kata Gatame, is a blood choke from top positi
   "@type": "DefinedTerm",
   "name": "Arm Triangle",
   "description": "The Arm Triangle, or Kata Gatame, is a head-and-arm blood choke applied from dominant top positions such as side control, mount, and north-south, converting an opponent's defensive arm into the lever that cuts off blood flow to the brain.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

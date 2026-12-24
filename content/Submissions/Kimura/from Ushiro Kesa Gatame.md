@@ -27,8 +27,8 @@ description: "The Kimura from Ushiro Kesa Gatame has you facing their legs with 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura-from-Ushiro-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura/from-Ushiro-Kesa-Gatame" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Kimura from Ushiro Kesa Gatame has you facing their legs with 
   "@type": "DefinedTerm",
   "name": "Kimura from Ushiro Kesa Gatame",
   "description": "The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to force the shoulder past its internal-rotation limit.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

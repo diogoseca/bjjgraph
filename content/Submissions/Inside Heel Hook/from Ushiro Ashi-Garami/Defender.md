@@ -129,19 +129,19 @@ description: "Defend against the inside heel hook from ushiro ashi-garami. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Heel Hook from Ushiro Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Ushiro-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Ushiro-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Ushiro-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Ushiro-Ashi-Garami/Defender"
     }
   ]
 }

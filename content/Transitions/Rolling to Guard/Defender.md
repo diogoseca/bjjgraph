@@ -129,7 +129,7 @@ description: "As the top player facing Rolling to Guard, sprawl onto their lower
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

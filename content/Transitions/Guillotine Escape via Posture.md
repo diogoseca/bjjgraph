@@ -27,7 +27,7 @@ description: "The Guillotine Escape via Posture tucks your chin, holds the choki
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Escape via Posture", "item": "https://bjjgraph.org/Transitions/Guillotine-Escape-via-Posture" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Guillotine Escape via Posture tucks your chin, holds the choki
   "@type": "DefinedTerm",
   "name": "Guillotine Escape via Posture",
   "description": "Guillotine Escape via Posture is a defensive transition where the trapped top player walks the knees past the opponent's hips and extends the spine to strip the choking grip and free the head into a top passing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

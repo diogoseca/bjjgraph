@@ -129,7 +129,7 @@ description: "When they try the Rolling Back Take Reversal, you hold the body tr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

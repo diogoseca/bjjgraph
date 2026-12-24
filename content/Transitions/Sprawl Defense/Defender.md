@@ -137,7 +137,7 @@ description: "When your shot runs into the Sprawl Defense, protect your neck. Sw
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Smash Pocket Half collapses their hip frame before removing th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash Pocket Half", "item": "https://bjjgraph.org/Transitions/Smash-Pocket-Half" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Smash Pocket Half collapses their hip frame before removing th
   "@type": "DefinedTerm",
   "name": "Smash Pocket Half",
   "description": "The Smash Pocket Half is a pressure-passing technique from Pocket Half Guard Top that progressively collapses the bottom player's deep underhook and hip-frame pocket, flattening them into Flattened Half Guard where conventional passes open up.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

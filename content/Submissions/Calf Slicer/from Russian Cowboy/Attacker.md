@@ -149,19 +149,19 @@ description: "For the Calf Slicer from Russian Cowboy, your hook leg is already 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Russian-Cowboy/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Russian-Cowboy/Attacker"
     }
   ]
 }

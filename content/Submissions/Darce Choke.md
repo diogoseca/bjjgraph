@@ -27,7 +27,7 @@ description: "The Darce Choke threads one arm under their near armpit and across
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Darce Choke", "item": "https://bjjgraph.org/Submissions/Darce-Choke" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Darce Choke threads one arm under their near armpit and across
   "@type": "DefinedTerm",
   "name": "Darce Choke",
   "description": "The Darce is a no-gi arm-triangle blood choke that threads one arm under the opponent's near armpit and across their neck, then closes a figure-four to compress both carotids using their own trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

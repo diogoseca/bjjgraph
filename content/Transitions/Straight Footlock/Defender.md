@@ -129,7 +129,7 @@ description: "Defending the Straight Footlock, turn your hip out if they are alr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

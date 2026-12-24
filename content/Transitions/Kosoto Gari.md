@@ -28,7 +28,7 @@ description: "Kosoto Gari is a minor outer reap from standing. Holding collar an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kosoto Gari", "item": "https://bjjgraph.org/Transitions/Kosoto-Gari" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Kosoto Gari is a minor outer reap from standing. Holding collar an
   "@type": "DefinedTerm",
   "name": "Kosoto Gari",
   "description": "Kosoto Gari is a judo-derived minor outer reap that sweeps the opponent's weight-bearing heel backward while pulling their upper body to the rear corner, dropping them flat for an immediate pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

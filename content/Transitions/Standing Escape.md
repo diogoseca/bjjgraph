@@ -27,7 +27,7 @@ description: "Standing Escape starts on top in Invisible Collar. Clear the high 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Escape", "item": "https://bjjgraph.org/Transitions/Standing-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Standing Escape starts on top in Invisible Collar. Clear the high 
   "@type": "DefinedTerm",
   "name": "Standing Escape",
   "description": "Standing Escape frees the top player's head and arm from Invisible Collar before they recover posture and rise to face the opponent's open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

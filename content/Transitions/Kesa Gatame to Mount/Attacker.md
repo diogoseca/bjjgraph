@@ -155,7 +155,7 @@ description: "Kesa Gatame to Mount is your step from the scarf hold to sitting o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

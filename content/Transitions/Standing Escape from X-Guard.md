@@ -27,7 +27,7 @@ description: "The Standing Escape from X-Guard peels the grip off your ankle, pu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Escape from X-Guard", "item": "https://bjjgraph.org/Transitions/Standing-Escape-from-X-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Standing Escape from X-Guard peels the grip off your ankle, pu
   "@type": "DefinedTerm",
   "name": "Standing Escape from X-Guard",
   "description": "The Standing Escape from X-Guard is the top player's sequential disengagement from an established X-Guard — stripping the ankle grip, collapsing the outside leg frame, then extracting the inside hook to return safely to neutral standing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

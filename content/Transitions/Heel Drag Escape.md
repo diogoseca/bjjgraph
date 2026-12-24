@@ -27,7 +27,7 @@ description: "The Heel Drag Escape gets you out from under Mount. Bump your hips
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Heel Drag Escape", "item": "https://bjjgraph.org/Transitions/Heel-Drag-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Heel Drag Escape gets you out from under Mount. Bump your hips
   "@type": "DefinedTerm",
   "name": "Heel Drag Escape",
   "description": "The Heel Drag Escape is a low-energy mount escape where the bottom player hooks the top player's planted foot with their heel and drags it across the centerline to recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

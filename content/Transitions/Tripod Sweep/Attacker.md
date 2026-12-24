@@ -149,7 +149,7 @@ description: "For the Tripod Sweep, grip the collar and a sleeve, take one foot 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

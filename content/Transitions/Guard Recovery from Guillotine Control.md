@@ -27,7 +27,7 @@ description: "Guard Recovery from Guillotine Control gives up a failing choke. Y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Guillotine Control", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Guillotine-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Guard Recovery from Guillotine Control gives up a failing choke. Y
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Guillotine Control",
   "description": "Guard Recovery from Guillotine Control is a defensive transition where the bottom player releases a failing guillotine and converts choking grips into leg frames and guard structure before the opponent can capitalize on the freed head to pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

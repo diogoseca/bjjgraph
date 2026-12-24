@@ -161,7 +161,7 @@ description: "For the Bridge Escape from 3-4 Mount, hold their arm on the posted
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

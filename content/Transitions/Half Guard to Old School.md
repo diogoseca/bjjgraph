@@ -27,7 +27,7 @@ description: "Half Guard to Old School starts from the bottom with the lockdown.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Old School", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Old-School" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Half Guard to Old School starts from the bottom with the lockdown.
   "@type": "DefinedTerm",
   "name": "Half Guard to Old School",
   "description": "Half Guard to Old School is a lockdown half guard bottom entry where the bottom player chains the lockdown figure-four, a deep underhook, and head control to establish the Old School position and threaten its signature sweep to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

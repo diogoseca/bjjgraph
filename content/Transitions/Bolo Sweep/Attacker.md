@@ -149,7 +149,7 @@ description: "For the Bolo Sweep, pull their shoulders forward at an angle, then
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

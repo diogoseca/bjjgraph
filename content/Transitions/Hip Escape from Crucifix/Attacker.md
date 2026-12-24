@@ -161,7 +161,7 @@ description: "The Hip Escape from Crucifix shrimps away from the trapped arm unt
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

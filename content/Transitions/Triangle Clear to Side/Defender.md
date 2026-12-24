@@ -129,7 +129,7 @@ description: "Keeping your Body Triangle means pulling the ankle deeper behind y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,7 +155,7 @@ description: "Execute the Feet on Hips Sickle Sweep with precision. Step-by-step
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -137,7 +137,7 @@ description: "Countering the Back Step Pass from Inverted Guard, chase the leavi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

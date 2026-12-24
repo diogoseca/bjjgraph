@@ -27,7 +27,7 @@ description: "Escape Twister Side Control deals with your spine first: grab your
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Twister Side Control", "item": "https://bjjgraph.org/Transitions/Escape-Twister-Side-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Escape Twister Side Control deals with your spine first: grab your
   "@type": "DefinedTerm",
   "name": "Escape Twister Side Control",
   "description": "Escape Twister Side Control is a systematic bottom-player escape from the 10th Planet twister side pin that prioritizes spinal protection, then upper-body frames, then leg extraction to reach turtle or recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Double Sleeve to Spider moves your feet from their hips to their b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Sleeve to Spider", "item": "https://bjjgraph.org/Transitions/Double-Sleeve-to-Spider" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Double Sleeve to Spider moves your feet from their hips to their b
   "@type": "DefinedTerm",
   "name": "Double Sleeve to Spider",
   "description": "Double Sleeve to Spider is a gi guard transition where the bottom player slides their feet from the opponent's hips to the biceps one foot at a time, keeping both sleeve grips to upgrade distance control into spider guard's stronger leg-against-arm leverage.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

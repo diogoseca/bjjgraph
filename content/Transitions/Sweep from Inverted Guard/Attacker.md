@@ -155,7 +155,7 @@ description: "With the Sweep from Inverted Guard, you roll onto your shoulders a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Under the Twister Entry, clamp your knees and drive your hips away
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

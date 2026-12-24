@@ -155,19 +155,19 @@ description: "The Rear Naked Choke from Mounted Crucifix meets little hand defen
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Mounted-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Mounted-Crucifix/Attacker"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The Knee Slice from Half flattens them with a crossface and underh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Half", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Knee Slice from Half flattens them with a crossface and underh
   "@type": "DefinedTerm",
   "name": "Knee Slice from Half",
   "description": "The Knee Slice from Half Guard is a top-position guard pass where the passer cuts the inside knee diagonally across the opponent's trapped leg while pinning them with a crossface and underhook, slicing through to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

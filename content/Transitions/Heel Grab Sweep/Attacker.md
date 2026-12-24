@@ -155,7 +155,7 @@ description: "For the Heel Grab Sweep, you set your inside leg deep, shift your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

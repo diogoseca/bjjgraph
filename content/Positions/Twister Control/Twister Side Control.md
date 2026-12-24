@@ -27,8 +27,8 @@ description: "Twister Side Control is a side pin where the top player tangles th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Twister Side Control", "item": "https://bjjgraph.org/Positions/Twister-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Twister Side Control", "item": "https://bjjgraph.org/Positions/Twister-Control/Twister-Side-Control" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Twister Side Control is a side pin where the top player tangles th
   "@type": "DefinedTerm",
   "name": "Twister Side Control",
   "description": "Twister Side Control is a 10th Planet lateral pin where the top player entangles the legs and drives shoulder pressure to rotate the spine, prioritizing twister and spinal submission threats over conventional positional stability.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

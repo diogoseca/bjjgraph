@@ -149,7 +149,7 @@ description: "The 50-50 Guard to Outside Ashi takes you to the bottom of an unev
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

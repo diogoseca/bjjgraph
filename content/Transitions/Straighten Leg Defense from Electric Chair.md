@@ -27,7 +27,7 @@ description: "The Straighten Leg Defense answers the Electric Chair. You secure 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Straighten Leg Defense from Electric Chair", "item": "https://bjjgraph.org/Transitions/Straighten-Leg-Defense-from-Electric-Chair" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Straighten Leg Defense answers the Electric Chair. You secure 
   "@type": "DefinedTerm",
   "name": "Straighten Leg Defense from Electric Chair",
   "description": "The Straighten Leg Defense is the top player's primary escape from the Electric Chair, extending the trapped leg against the lockdown's bending pressure to neutralize the figure-four entanglement and return to half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Arm Extraction from Clamp Guard starts by sitting tall and strippi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Extraction from Clamp Guard", "item": "https://bjjgraph.org/Transitions/Arm-Extraction-from-Clamp-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Arm Extraction from Clamp Guard starts by sitting tall and strippi
   "@type": "DefinedTerm",
   "name": "Arm Extraction from Clamp Guard",
   "description": "Arm Extraction from Clamp Guard is the top player's escape from clamp guard, freeing the trapped arm with internal rotation and a knee wedge while avoiding the armbar, triangle, and sweep that every linear escape path feeds.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

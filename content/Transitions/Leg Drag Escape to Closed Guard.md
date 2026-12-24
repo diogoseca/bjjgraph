@@ -27,7 +27,7 @@ description: "Leg Drag Escape to Closed Guard frames on their shoulder and hip. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag Escape to Closed Guard", "item": "https://bjjgraph.org/Transitions/Leg-Drag-Escape-to-Closed-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Drag Escape to Closed Guard frames on their shoulder and hip. 
   "@type": "DefinedTerm",
   "name": "Leg Drag Escape to Closed Guard",
   "description": "The Leg Drag Escape to Closed Guard is a bottom-player recovery that frames the opponent's upper body, hip-escapes to create an extraction angle, and frees the trapped leg to re-establish closed guard and neutralize the leg drag pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

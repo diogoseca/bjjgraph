@@ -155,7 +155,7 @@ description: "Push Knee and Reguard from Knee on Belly takes three actions at on
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -140,13 +140,13 @@ description: "Turtle Top attacks an opponent on hands and knees. Get your grips 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Turtle Top",
-      "item": "https://bjjgraph.org/Positions/Turtle-Top"
+      "item": "https://bjjgraph.org/Positions/Turtle/Top"
     }
   ]
 }

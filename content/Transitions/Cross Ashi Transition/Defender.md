@@ -129,7 +129,7 @@ description: "As the Cross Ashi Transition loosens their legs for a moment, pull
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

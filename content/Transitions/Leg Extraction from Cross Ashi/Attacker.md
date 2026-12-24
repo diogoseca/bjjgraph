@@ -161,7 +161,7 @@ description: "Leg Extraction from Cross Ashi undoes their crossed legs from outs
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

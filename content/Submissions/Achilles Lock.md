@@ -27,7 +27,7 @@ description: "The Achilles Lock wedges your forearm or wrist bone across their A
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Achilles Lock", "item": "https://bjjgraph.org/Submissions/Achilles-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Achilles Lock wedges your forearm or wrist bone across their A
   "@type": "DefinedTerm",
   "name": "Achilles Lock",
   "description": "The Achilles Lock is a straight-ankle leg lock that wedges the forearm or wrist bone across the Achilles tendon and extends the hips, compressing the tendon and hyperextending the ankle to force a tap from Ashi Garami positions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "Against Leg Drag While Clearing Lapel, frame on their shoulder and
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,7 +155,7 @@ description: "Pass Double Sleeve Guard stands on a wide base and turns a wrist f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

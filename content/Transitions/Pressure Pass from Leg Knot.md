@@ -27,7 +27,7 @@ description: "The Pressure Pass from Leg Knot gives up the leg locks to pass. Yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pressure Pass from Leg Knot", "item": "https://bjjgraph.org/Transitions/Pressure-Pass-from-Leg-Knot" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Pressure Pass from Leg Knot gives up the leg locks to pass. Yo
   "@type": "DefinedTerm",
   "name": "Pressure Pass from Leg Knot",
   "description": "Pressure Pass from Leg Knot is a top-side guard pass in which the entangled player abandons leg-lock exchanges, drives a crossface and forward chest weight, then methodically extracts the trapped leg to advance into half guard or side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

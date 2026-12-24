@@ -161,7 +161,7 @@ description: "A Stand Up in Closed Guard begins with posture and hands on their 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

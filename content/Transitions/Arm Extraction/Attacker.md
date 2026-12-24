@@ -149,7 +149,7 @@ description: "Arm Extraction is a Side Control escape for the arm under their cr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

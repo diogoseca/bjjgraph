@@ -129,19 +129,19 @@ description: "Defend the belly down armbar from New York rubber guard. Recognize
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from New York",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-New-York"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-New-York"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-New-York/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-New-York/Defender"
     }
   ]
 }

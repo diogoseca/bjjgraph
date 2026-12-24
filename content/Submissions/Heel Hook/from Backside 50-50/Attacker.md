@@ -155,19 +155,19 @@ description: "Backside 50-50 bottom leaves you turned away, so your Heel Hook is
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Backside-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Backside-50-50/Attacker"
     }
   ]
 }

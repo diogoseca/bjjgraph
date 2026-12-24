@@ -123,7 +123,7 @@ description: "Stopping the Leg Drag Counter to Half Guard as the passer: press y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

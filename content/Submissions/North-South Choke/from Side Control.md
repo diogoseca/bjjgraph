@@ -27,8 +27,8 @@ description: "The North-South Choke from Side Control clears their near arm, sli
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Side Control", "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Side Control", "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The North-South Choke from Side Control clears their near arm, sli
   "@type": "DefinedTerm",
   "name": "North-South Choke from Side Control",
   "description": "The North-South Choke from Side Control is a blood choke that threads the choking arm under the opponent's near-side neck during the transition toward north-south, occluding both carotid arteries with the bicep and the attacker's shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "To defend the Underhook Sweep from Half Guard, whizzer their arm, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

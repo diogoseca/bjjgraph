@@ -27,7 +27,7 @@ description: "Turtle to Rodeo Ride trades level chest pressure for your hip acro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Rodeo Ride", "item": "https://bjjgraph.org/Transitions/Turtle-to-Rodeo-Ride" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Turtle to Rodeo Ride trades level chest pressure for your hip acro
   "@type": "DefinedTerm",
   "name": "Turtle to Rodeo Ride",
   "description": "Turtle to Rodeo Ride is an advanced turtle-top transition where the attacker abandons symmetric chest-to-back pressure to load their hips perpendicular across a turtled opponent's torso, unlocking back takes, clock chokes, and crucifix entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

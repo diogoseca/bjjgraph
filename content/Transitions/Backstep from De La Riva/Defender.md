@@ -123,7 +123,7 @@ description: "As the Backstep from De La Riva pulls at your hook, chase it with 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Caught by the Kneebar from Ushiro, bend your leg as their hips piv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

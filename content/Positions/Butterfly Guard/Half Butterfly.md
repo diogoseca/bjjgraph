@@ -27,8 +27,8 @@ description: "Half Butterfly mixes two guards: one hook lifts the free thigh of 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Half Butterfly", "item": "https://bjjgraph.org/Positions/Half-Butterfly" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Half Butterfly", "item": "https://bjjgraph.org/Positions/Butterfly-Guard/Half-Butterfly" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Half Butterfly mixes two guards: one hook lifts the free thigh of 
   "@type": "DefinedTerm",
   "name": "Half Butterfly",
   "description": "Half Butterfly is a hybrid bottom guard where one butterfly hook elevates the opponent's free-side thigh while the other leg keeps half-guard control of the trapped leg, fusing butterfly's lifting sweeps with half guard's passing resistance.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

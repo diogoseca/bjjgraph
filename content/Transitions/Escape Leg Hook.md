@@ -27,7 +27,7 @@ description: "Escape Leg Hook frees your leg when a passer has hooked it. Frame 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Leg Hook", "item": "https://bjjgraph.org/Transitions/Escape-Leg-Hook" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Escape Leg Hook frees your leg when a passer has hooked it. Frame 
   "@type": "DefinedTerm",
   "name": "Escape Leg Hook",
   "description": "Escape Leg Hook is a methodical guard-recovery sequence from leg-hook bottom that chains defensive frames, incremental hip escapes, and controlled leg extraction to free the trapped leg and restore standard half guard before the top player completes the pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

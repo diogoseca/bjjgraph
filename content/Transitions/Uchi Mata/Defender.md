@@ -130,7 +130,7 @@ description: "Stopping Uchi Mata begins with hand fighting and low hips. When th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

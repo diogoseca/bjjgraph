@@ -155,7 +155,7 @@ description: "Smash from Butterfly Hook Control secures the head or collar, pick
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

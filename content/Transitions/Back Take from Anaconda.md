@@ -27,7 +27,7 @@ description: "The Back Take from Anaconda gives up the choke when they turn away
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from Anaconda", "item": "https://bjjgraph.org/Transitions/Back-Take-from-Anaconda" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Back Take from Anaconda gives up the choke when they turn away
   "@type": "DefinedTerm",
   "name": "Back Take from Anaconda",
   "description": "The Back Take from Anaconda is a positional transition where the top player abandons the anaconda choke and converts the opponent's defensive turning into dominant back control via a rapid anaconda-to-seatbelt grip exchange and hook insertion.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

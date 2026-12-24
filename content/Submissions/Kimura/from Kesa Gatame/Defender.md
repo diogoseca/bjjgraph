@@ -115,19 +115,19 @@ description: "Pinned in Kesa Gatame, expect the Kimura when they drop head contr
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kesa-Gatame/Defender"
     }
   ]
 }

@@ -129,7 +129,7 @@ description: "Keep them flat when they try to Recover Knee Shield from Flattened
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

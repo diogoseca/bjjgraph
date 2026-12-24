@@ -155,7 +155,7 @@ description: "For KOB to Side Control, you set the collar grip or crossface befo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

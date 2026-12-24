@@ -27,8 +27,8 @@ description: "The Kimura from Standing catches the wrist and locks the figure-fo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Standing", "item": "https://bjjgraph.org/Submissions/Kimura-from-Standing" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Standing", "item": "https://bjjgraph.org/Submissions/Kimura/from-Standing" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kimura from Standing catches the wrist and locks the figure-fo
   "@type": "DefinedTerm",
   "name": "Kimura from Standing",
   "description": "The Kimura from Standing is an upright shoulder lock that traps the opponent's extended arm in a figure-four grip and rotates it behind their back, forcing a tap or funneling them into a takedown or back take.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

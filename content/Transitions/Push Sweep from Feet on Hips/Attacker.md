@@ -161,7 +161,7 @@ description: "Push Sweep from Feet on Hips starts with your feet on their hip bo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

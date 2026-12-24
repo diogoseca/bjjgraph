@@ -115,7 +115,7 @@ description: "Against the Counter Leg Hook, you on top deepen the hook and take 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

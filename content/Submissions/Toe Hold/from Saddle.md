@@ -27,8 +27,8 @@ description: "The Toe Hold from Saddle catches the foot as they turn their knee 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Saddle", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Saddle", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Saddle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Toe Hold from Saddle catches the foot as they turn their knee 
   "@type": "DefinedTerm",
   "name": "Toe Hold from Saddle",
   "description": "The toe hold from saddle is a rotational ankle lock attacked from the saddle leg entanglement, twisting the opponent's foot toward their centerline to punish a hidden heel while threatening the ankle ligaments and midfoot joints.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

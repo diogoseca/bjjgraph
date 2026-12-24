@@ -140,13 +140,13 @@ description: "Reverse X-Guard Top has a leg held from below. Keep your hips abov
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse X-Guard Top",
-      "item": "https://bjjgraph.org/Positions/Reverse-X-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/X-Guard/Reverse-X-Guard/Top"
     }
   ]
 }

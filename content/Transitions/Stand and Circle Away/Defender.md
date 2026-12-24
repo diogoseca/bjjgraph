@@ -129,7 +129,7 @@ description: "As they try Stand and Circle Away from your front headlock, sprawl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

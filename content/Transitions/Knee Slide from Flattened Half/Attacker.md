@@ -155,7 +155,7 @@ description: "The Knee Slide from Flattened Half Guard passes a flattened oppone
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

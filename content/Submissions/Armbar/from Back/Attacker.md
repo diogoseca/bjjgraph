@@ -149,19 +149,19 @@ description: "The Armbar from Back grows out of choke defense. Take the arm they
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Back",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back/Attacker"
     }
   ]
 }

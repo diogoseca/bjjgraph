@@ -27,7 +27,7 @@ description: "The Body Lock is a standing clinch with both arms clasped around t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Body Lock", "item": "https://bjjgraph.org/Positions/Body-Lock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Body Lock is a standing clinch with both arms clasped around t
   "@type": "DefinedTerm",
   "name": "Body Lock",
   "description": "The body lock is a standing clinch control in which both arms encircle and clasp around the opponent's torso, fusing chest-to-back pressure into a single unit that threatens mat returns to the back, throws, and takedowns.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

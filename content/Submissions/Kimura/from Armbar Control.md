@@ -27,8 +27,8 @@ description: "The Kimura from Armbar Control answers a bent arm. Keep your legs 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Armbar Control", "item": "https://bjjgraph.org/Submissions/Kimura-from-Armbar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Armbar Control", "item": "https://bjjgraph.org/Submissions/Kimura/from-Armbar-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kimura from Armbar Control answers a bent arm. Keep your legs 
   "@type": "DefinedTerm",
   "name": "Kimura from Armbar Control",
   "description": "The Kimura from Armbar Control is a shoulder-lock chain attack where the top player, facing an opponent who bends their arm to defend the armbar, secures a figure-four grip and internally rotates the trapped forearm, driving the wrist toward the lower back to threaten the shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

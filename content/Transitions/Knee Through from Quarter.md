@@ -27,7 +27,7 @@ description: "Knee Through from Quarter takes you from Quarter Guard to Mount. H
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Through from Quarter", "item": "https://bjjgraph.org/Transitions/Knee-Through-from-Quarter" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Knee Through from Quarter takes you from Quarter Guard to Mount. H
   "@type": "DefinedTerm",
   "name": "Knee Through from Quarter",
   "description": "Knee Through from Quarter is the mount-completing pass where the top player drives the passing knee fully across the opponent's remaining leg control to convert quarter guard top into full mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -155,19 +155,19 @@ description: "The Toe Hold from Toe Hold Control checks every control point befo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Toe Hold Control",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Toe-Hold-Control"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Toe-Hold-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Toe-Hold-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Toe-Hold-Control/Attacker"
     }
   ]
 }

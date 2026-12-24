@@ -155,7 +155,7 @@ description: "Standing Reset to Open Guard posts your free leg, stands you up, s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

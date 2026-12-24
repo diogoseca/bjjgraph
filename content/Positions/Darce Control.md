@@ -27,7 +27,7 @@ description: "Darce Control threads an arm under the near armpit and across the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Darce Control", "item": "https://bjjgraph.org/Positions/Darce-Control" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Darce Control threads an arm under the near armpit and across the 
   "@type": "DefinedTerm",
   "name": "Darce Control",
   "description": "Darce Control is a dominant front-headlock position where the attacker threads one arm under the opponent's near armpit and across the neck, locking a figure-four grip that threatens a blood choke while pinning the trapped arm and upper body.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

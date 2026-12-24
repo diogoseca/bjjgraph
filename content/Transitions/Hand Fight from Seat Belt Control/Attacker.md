@@ -161,7 +161,7 @@ description: "Hand Fight from Seat Belt Control starts underneath with your chin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

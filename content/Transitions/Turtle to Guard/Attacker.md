@@ -149,7 +149,7 @@ description: "Turtle to Guard is your way back to closed or half guard. With kne
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Z-Guard Pass gets a crossface or underhook, controls their far
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Z-Guard Pass", "item": "https://bjjgraph.org/Transitions/Z-Guard-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Z-Guard Pass gets a crossface or underhook, controls their far
   "@type": "DefinedTerm",
   "name": "Z-Guard Pass",
   "description": "The Z-Guard Pass is a top-position guard pass that defeats the bottom player's high knee shield by combining an angled crossface and knee-line control to collapse the shield, then sliding through to establish side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

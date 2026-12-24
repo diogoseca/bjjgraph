@@ -138,19 +138,19 @@ description: "Suloev Stretch from Rear Tripod (defender): A hand reaching from y
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Suloev Stretch from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch-from-Half-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch/from-Half-Guard/Defender"
     }
   ]
 }

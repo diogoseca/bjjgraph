@@ -129,7 +129,7 @@ description: "Defending the Armbar from Reverse Mount, you cannot see them, so r
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

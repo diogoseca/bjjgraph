@@ -149,7 +149,7 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

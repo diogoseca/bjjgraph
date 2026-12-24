@@ -113,7 +113,7 @@ description: "From Russian Cowboy, stop their Hip Escape by pressing your chest 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,19 +149,19 @@ description: "For the Armbar from Back with Legs, keep the seatbelt while you pi
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Back with Legs",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back-with-Legs"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back-with-Legs"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back-with-Legs/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back-with-Legs/Attacker"
     }
   ]
 }

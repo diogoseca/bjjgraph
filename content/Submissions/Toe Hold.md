@@ -28,7 +28,7 @@ description: "The Toe Hold is a twisting foot lock. Grip the toes and forefoot, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Toe Hold", "item": "https://bjjgraph.org/Submissions/Toe-Hold" }
   ]
 }
@@ -100,7 +100,7 @@ description: "The Toe Hold is a twisting foot lock. Grip the toes and forefoot, 
   "@type": "DefinedTerm",
   "name": "Toe Hold",
   "description": "The Toe Hold is a rotational ankle lock in which you grip the opponent's toes and forefoot while bracing their heel, twisting the foot inward to torque the ankle and midfoot joints into a fast, low-warning tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

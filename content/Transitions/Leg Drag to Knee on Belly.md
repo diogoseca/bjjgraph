@@ -27,7 +27,7 @@ description: "From Leg Drag Control to Knee on Belly: hold the shoulder or the h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to Knee on Belly", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-Knee-on-Belly" }
   ]
 }
@@ -77,7 +77,7 @@ description: "From Leg Drag Control to Knee on Belly: hold the shoulder or the h
   "@type": "DefinedTerm",
   "name": "Leg Drag to Knee on Belly",
   "description": "Leg Drag to Knee on Belly is a guard-passing transition where the top player abandons the dragged leg to drive a knee across the opponent's torso, converting hip control into immediate knee-on-belly pressure and scoring.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

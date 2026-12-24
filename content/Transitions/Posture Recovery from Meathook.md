@@ -27,7 +27,7 @@ description: "Posture Recovery from Meathook puts freeing the trapped arm first.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Recovery from Meathook", "item": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Meathook" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Posture Recovery from Meathook puts freeing the trapped arm first.
   "@type": "DefinedTerm",
   "name": "Posture Recovery from Meathook",
   "description": "Posture Recovery from Meathook is the top player's systematic escape from 10th Planet Rubber Guard's Meathook control, using rotational arm extraction and free-arm base widening to free the trapped arm and restore upright posture in Closed Guard before passing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

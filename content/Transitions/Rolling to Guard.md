@@ -27,7 +27,7 @@ description: "Rolling to Guard takes you from bottom Turtle back to facing them.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling to Guard", "item": "https://bjjgraph.org/Transitions/Rolling-to-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Rolling to Guard takes you from bottom Turtle back to facing them.
   "@type": "DefinedTerm",
   "name": "Rolling to Guard",
   "description": "Rolling to Guard is a turtle-bottom escape where the practitioner frames for space, then rolls diagonally over one shoulder while driving the hips overhead to reorient facing the opponent and reestablish a guard barrier.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

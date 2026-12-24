@@ -27,7 +27,7 @@ description: "The Back Take from 50-50 starts as they defend your leg attacks. S
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from 50-50", "item": "https://bjjgraph.org/Transitions/Back-Take-from-50-50" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Back Take from 50-50 starts as they defend your leg attacks. S
   "@type": "DefinedTerm",
   "name": "Back Take from 50-50",
   "description": "The Back Take from 50-50 is a transition that abandons the symmetrical leg entanglement to circle behind the opponent and secure Back Control, converting a neutral leg-lock stalemate into the highest-scoring dominant position when heel attacks are defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

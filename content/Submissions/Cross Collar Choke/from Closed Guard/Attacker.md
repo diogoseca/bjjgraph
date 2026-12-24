@@ -155,19 +155,19 @@ description: "The Cross Collar Choke from Closed Guard begins with their posture
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Closed-Guard/Attacker"
     }
   ]
 }

@@ -129,7 +129,7 @@ description: "Staying still in Meathook invites the Tarikoplata Setup. Posture u
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

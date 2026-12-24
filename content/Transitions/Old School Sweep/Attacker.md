@@ -155,7 +155,7 @@ description: "The Old School Sweep needs Lockdown, a deep underhook and their he
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

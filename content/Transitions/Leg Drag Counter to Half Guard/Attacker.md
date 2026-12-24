@@ -149,7 +149,7 @@ description: "The Leg Drag Counter to Half Guard protects your back first. Time 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

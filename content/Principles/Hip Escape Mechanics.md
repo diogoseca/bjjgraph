@@ -79,7 +79,7 @@ description: "Use frames and coordinated hip movement to make space under a pin 
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Hip Escape Mechanics", "item": "https://bjjgraph.org/Principles/Hip-Escape-Mechanics"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Use frames and coordinated hip movement to make space under a pin 
   "@type": "DefinedTerm",
   "name": "Hip Escape Mechanics",
   "description": "Hip escape mechanics coordinate frames, hip movement, and turning onto your side to create space for guard recovery beneath an opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Armbar on Free Arm comes from Gift Wrap, where one arm is alre
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar on Free Arm", "item": "https://bjjgraph.org/Transitions/Armbar-on-Free-Arm" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Armbar on Free Arm comes from Gift Wrap, where one arm is alre
   "@type": "DefinedTerm",
   "name": "Armbar on Free Arm",
   "description": "Armbar on Free Arm is a back-attack submission setup from Gift Wrap top where the attacker isolates the opponent's lone untrapped arm and swings into an armbar, exploiting the dilemma between defending the neck and protecting the arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

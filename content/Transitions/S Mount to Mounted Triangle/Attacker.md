@@ -155,7 +155,7 @@ description: "Execute the S Mount to Mounted Triangle transition with precision.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

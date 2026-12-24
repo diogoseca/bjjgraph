@@ -155,7 +155,7 @@ description: "The Shin-to-Shin Sweep is timed to their forward weight. Sit up to
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

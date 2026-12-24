@@ -27,7 +27,7 @@ description: "Leg Recovery to De La Riva gets you out of leg drag control. Frame
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Recovery to De La Riva", "item": "https://bjjgraph.org/Transitions/Leg-Recovery-to-De-La-Riva" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Recovery to De La Riva gets you out of leg drag control. Frame
   "@type": "DefinedTerm",
   "name": "Leg Recovery to De La Riva",
   "description": "Leg Recovery to De La Riva is a guard-recovery transition from leg drag bottom in which you extract your trapped leg through a hip-escape angle and immediately insert a De La Riva hook to re-establish an offensive guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

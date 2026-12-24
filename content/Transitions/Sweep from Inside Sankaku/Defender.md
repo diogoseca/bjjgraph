@@ -121,7 +121,7 @@ description: "Defending the Sweep from Inside Sankaku, you are on top. Post your
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

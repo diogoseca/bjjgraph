@@ -115,7 +115,7 @@ description: "Stop the Bridge Escape from Kuzure Kesa Gatame by watching their f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

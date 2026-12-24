@@ -149,19 +149,19 @@ description: "With one hook already in from Russian Cowboy, the Bow and Arrow Ch
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Russian-Cowboy/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Russian-Cowboy/Attacker"
     }
   ]
 }

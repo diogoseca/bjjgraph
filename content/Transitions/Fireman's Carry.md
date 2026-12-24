@@ -28,7 +28,7 @@ description: "The Fireman's Carry traps one of their arms, drops you under their
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Fireman\u0027s Carry", "item": "https://bjjgraph.org/Transitions/Fireman\u0027s-Carry" }
   ]
 }
@@ -78,7 +78,7 @@ description: "The Fireman's Carry traps one of their arms, drops you under their
   "@type": "DefinedTerm",
   "name": "Fireman's Carry",
   "description": "The Fireman's Carry (Kata Guruma) is a standing wrestling takedown where you trap an opponent's arm, change levels to drop beneath their hips, load them across your shoulders, then rotate them to the mat and follow into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

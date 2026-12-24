@@ -129,7 +129,7 @@ description: "Running an Electric Chair, you meet the Back Take from Lockdown De
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

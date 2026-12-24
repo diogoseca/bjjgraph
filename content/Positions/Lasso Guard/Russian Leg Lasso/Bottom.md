@@ -140,13 +140,13 @@ description: "Russian Leg Lasso Bottom sets your leg high with a collar grip to 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Russian Leg Lasso Bottom",
-      "item": "https://bjjgraph.org/Positions/Russian-Leg-Lasso-Bottom"
+      "item": "https://bjjgraph.org/Positions/Lasso-Guard/Russian-Leg-Lasso/Bottom"
     }
   ]
 }

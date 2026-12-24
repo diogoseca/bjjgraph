@@ -27,7 +27,7 @@ description: "Armbar Defense starts as soon as they pivot for the arm. Clasp you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar Defense", "item": "https://bjjgraph.org/Transitions/Armbar-Defense" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Armbar Defense starts as soon as they pivot for the arm. Clasp you
   "@type": "DefinedTerm",
   "name": "Armbar Defense",
   "description": "Armbar Defense is the systematic escape from armbar control, combining a bent-elbow defensive grip, rotation toward the opponent's head, and hip stacking to neutralize the joint lock and recover to a top or guard position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

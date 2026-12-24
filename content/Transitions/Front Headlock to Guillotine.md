@@ -27,7 +27,7 @@ description: "Front Headlock to Guillotine waits for them to move, then slides y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Front Headlock to Guillotine", "item": "https://bjjgraph.org/Transitions/Front-Headlock-to-Guillotine" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Front Headlock to Guillotine waits for them to move, then slides y
   "@type": "DefinedTerm",
   "name": "Front Headlock to Guillotine",
   "description": "Front Headlock to Guillotine is a no-gi submission entry where the attacker, controlling a bent-forward opponent from front headlock, slides the choking arm under the chin and locks a guillotine grip to convert head control into an immediate choke threat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

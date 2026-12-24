@@ -121,7 +121,7 @@ description: "As Side Control to Shoulder of Justice comes, frame your forearm o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

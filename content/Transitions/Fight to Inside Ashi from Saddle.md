@@ -27,7 +27,7 @@ description: "Fight to Inside Ashi from Saddle hides your heel, frames with your
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Fight to Inside Ashi from Saddle", "item": "https://bjjgraph.org/Transitions/Fight-to-Inside-Ashi-from-Saddle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Fight to Inside Ashi from Saddle hides your heel, frames with your
   "@type": "DefinedTerm",
   "name": "Fight to Inside Ashi from Saddle",
   "description": "Fight to Inside Ashi from Saddle is a defensive leg-entanglement transition where the trapped bottom player systematically degrades the opponent's dominant Saddle control into the far less threatening Inside Ashi-Garami through heel protection, grip stripping, and inside leg pummeling.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

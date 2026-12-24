@@ -149,7 +149,7 @@ description: "The Leg Drag to Technical Mount accepts that they are on their sid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

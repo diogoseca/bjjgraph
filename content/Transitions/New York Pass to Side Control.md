@@ -27,7 +27,7 @@ description: "New York Pass to Side Control rebuilds from a folded posture. Wide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "New York Pass to Side Control", "item": "https://bjjgraph.org/Transitions/New-York-Pass-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "New York Pass to Side Control rebuilds from a folded posture. Wide
   "@type": "DefinedTerm",
   "name": "New York Pass to Side Control",
   "description": "New York Pass to Side Control is a methodical escape-to-pass from the trapped top position in 10th Planet's New York rubber guard, recovering posture, extracting the overhooked arm, and driving through to dominant side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

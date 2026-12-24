@@ -27,7 +27,7 @@ description: "The Cartwheel Escape from Omoplata follows your shoulder's rotatio
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cartwheel Escape from Omoplata", "item": "https://bjjgraph.org/Transitions/Cartwheel-Escape-from-Omoplata" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Cartwheel Escape from Omoplata follows your shoulder's rotatio
   "@type": "DefinedTerm",
   "name": "Cartwheel Escape from Omoplata",
   "description": "The Cartwheel Escape from Omoplata is a defensive forward-roll escape where the trapped player follows the direction of shoulder rotation, somersaulting over their posting hand to clear the opponent's controlling legs and land in open guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

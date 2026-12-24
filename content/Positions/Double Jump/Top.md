@@ -140,13 +140,13 @@ description: "Double Jump Top puts both legs inside the thighs of a turtled oppo
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Double Jump Top",
-      "item": "https://bjjgraph.org/Positions/Double-Jump-Top"
+      "item": "https://bjjgraph.org/Positions/Double-Jump/Top"
     }
   ]
 }

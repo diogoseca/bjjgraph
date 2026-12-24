@@ -161,7 +161,7 @@ description: "With Double Sleeve to Lasso, you hold both cuffs, pick an arm, lif
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -140,13 +140,13 @@ description: "Inverted Lasso Guard Top asks for quick recognition. Keep forward 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inverted Lasso Guard Top",
-      "item": "https://bjjgraph.org/Positions/Inverted-Lasso-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Lasso-Guard/Inverted-Lasso-Guard/Top"
     }
   ]
 }

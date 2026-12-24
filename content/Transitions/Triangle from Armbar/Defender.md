@@ -129,7 +129,7 @@ description: "Facing a Triangle from Armbar, move as their legs start to open. P
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

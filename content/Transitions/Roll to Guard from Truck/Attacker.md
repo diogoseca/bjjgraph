@@ -161,7 +161,7 @@ description: "Roll to Guard from Truck asks you to tuck your chin, push their bo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

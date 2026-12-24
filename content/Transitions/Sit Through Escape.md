@@ -27,7 +27,7 @@ description: "The Sit Through Escape leaves Crab Ride. Put your weight on the ha
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sit Through Escape", "item": "https://bjjgraph.org/Transitions/Sit-Through-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Sit Through Escape leaves Crab Ride. Put your weight on the ha
   "@type": "DefinedTerm",
   "name": "Sit Through Escape",
   "description": "The Sit Through Escape is a wrestling-based guard recovery from Crab Ride bottom where you load your base, drop the near-side hip, and swing the trapped leg through the opponent's hook to arrive face-to-face in open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

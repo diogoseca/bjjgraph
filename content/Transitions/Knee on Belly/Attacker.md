@@ -149,7 +149,7 @@ description: "The Knee on Belly transition lifts your chest off them for a momen
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

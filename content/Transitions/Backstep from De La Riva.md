@@ -27,7 +27,7 @@ description: "The Backstep from De La Riva answers their hook by stepping that l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from De La Riva", "item": "https://bjjgraph.org/Transitions/Backstep-from-De-La-Riva" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Backstep from De La Riva answers their hook by stepping that l
   "@type": "DefinedTerm",
   "name": "Backstep from De La Riva",
   "description": "The backstep from De La Riva is a rotational guard pass in which the top player steps the hooked leg backward in a wide arc and rotates the hips to disengage the De La Riva hook, entering headquarters position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

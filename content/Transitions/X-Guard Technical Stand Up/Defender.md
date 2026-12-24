@@ -121,7 +121,7 @@ description: "To stop the X-Guard Technical Stand Up, drive forward and take awa
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

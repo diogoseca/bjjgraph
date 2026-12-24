@@ -27,8 +27,8 @@ description: "The Rear Naked Choke from Mounted Crucifix is done from mount. You
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Mounted-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Mounted-Crucifix" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "The Rear Naked Choke from Mounted Crucifix is done from mount. You
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Mounted Crucifix",
   "description": "The rear naked choke from mounted crucifix is a blood choke finished from the mount with the opponent's arms trapped by the legs, threading the choking arm under the chin to compress both carotid arteries against minimal defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

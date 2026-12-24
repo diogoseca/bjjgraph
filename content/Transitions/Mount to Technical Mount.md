@@ -27,7 +27,7 @@ description: "Mount to Technical Mount follows them as they turn away. You get u
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount to Technical Mount", "item": "https://bjjgraph.org/Transitions/Mount-to-Technical-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Mount to Technical Mount follows them as they turn away. You get u
   "@type": "DefinedTerm",
   "name": "Mount to Technical Mount",
   "description": "Mount to Technical Mount is a positional advancement where the top player posts one leg out and inserts the opposite hook as the opponent turns away, converting symmetric mount into an asymmetric platform optimized for armbars and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

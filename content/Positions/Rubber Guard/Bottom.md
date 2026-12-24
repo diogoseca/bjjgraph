@@ -140,13 +140,13 @@ description: "Rubber Guard Bottom asks for very flexible hips. Keep posture brok
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rubber Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Rubber-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Bottom"
     }
   ]
 }

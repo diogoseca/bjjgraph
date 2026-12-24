@@ -27,7 +27,7 @@ description: "From Rear Triangle, the Kimura from Back takes the trapped wrist, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura from Back", "item": "https://bjjgraph.org/Transitions/Kimura-from-Back" }
   ]
 }
@@ -77,7 +77,7 @@ description: "From Rear Triangle, the Kimura from Back takes the trapped wrist, 
   "@type": "DefinedTerm",
   "name": "Kimura from Back",
   "description": "Kimura from Back is a figure-four shoulder lock attacked from the rear triangle, isolating the opponent's already-trapped arm and rotating it toward their spine while the triangle structure denies the torso rotation and self-grips that normally defend a kimura.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

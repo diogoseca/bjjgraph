@@ -155,7 +155,7 @@ description: "Use the Back Turn from Technical Mount when you cannot escape the 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

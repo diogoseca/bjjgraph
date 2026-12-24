@@ -27,7 +27,7 @@ description: "The Arm Triangle from Top starts with a crossface in Side Control.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Top", "item": "https://bjjgraph.org/Transitions/Arm-Triangle-from-Top" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Arm Triangle from Top starts with a crossface in Side Control.
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Top",
   "description": "The Arm Triangle from Top is a head-and-arm blood choke that drives the opponent's own arm across their neck so their bicep occludes one carotid while your shoulder compresses the other, finished by walking around and sprawling low to the opposite side.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

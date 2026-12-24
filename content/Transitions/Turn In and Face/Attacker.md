@@ -155,7 +155,7 @@ description: "Turn In and Face escapes the Buggy Choke from the bottom. Grip the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

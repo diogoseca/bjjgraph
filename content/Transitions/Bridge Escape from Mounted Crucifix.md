@@ -27,7 +27,7 @@ description: "In a Bridge Escape from Mounted Crucifix you protect your neck, br
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge Escape from Mounted Crucifix", "item": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Mounted-Crucifix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "In a Bridge Escape from Mounted Crucifix you protect your neck, br
   "@type": "DefinedTerm",
   "name": "Bridge Escape from Mounted Crucifix",
   "description": "The Bridge Escape from Mounted Crucifix is an emergency bottom escape that uses an explosive directional bridge toward the trapped-arm side to disrupt the opponent's leg-based arm control, free the trapped arm, and recover to half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

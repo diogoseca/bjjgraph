@@ -27,7 +27,7 @@ description: "The Triangle from Mount starts in 3-4 Mount. Isolate an arm first,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle from Mount", "item": "https://bjjgraph.org/Transitions/Triangle-from-Mount" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Triangle from Mount starts in 3-4 Mount. Isolate an arm first,
   "@type": "DefinedTerm",
   "name": "Triangle from Mount",
   "description": "Triangle from Mount is a submission setup that swings the top player's posted leg over the opponent's shoulder from 3-4 Mount, threading a triangle around their head and trapped arm to reach Mounted Triangle control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

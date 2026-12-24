@@ -27,7 +27,7 @@ description: "Transition to Clamp Guard catches a reaching arm. Grip the wrist, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Transition to Clamp Guard", "item": "https://bjjgraph.org/Transitions/Transition-to-Clamp-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Transition to Clamp Guard catches a reaching arm. Grip the wrist, 
   "@type": "DefinedTerm",
   "name": "Transition to Clamp Guard",
   "description": "The Transition to Clamp Guard is an open-guard entry where the bottom player intercepts the opponent's reaching arm and traps it between the legs with a shin across the bicep, isolating the limb to set up armbars, triangles, and sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

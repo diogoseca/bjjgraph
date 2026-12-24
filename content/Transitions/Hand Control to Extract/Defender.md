@@ -129,7 +129,7 @@ description: "Hand Control to Extract attacks your gogoplata grip. Set your foot
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -134,13 +134,13 @@ description: "Triangle Control Top means you are caught. Keep calm, tuck your ch
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Control Top",
-      "item": "https://bjjgraph.org/Positions/Triangle-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Triangle-Control/Top"
     }
   ]
 }

@@ -155,7 +155,7 @@ description: "The Arm Drag Sweep has two endings from the bottom. Grip the wrist
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

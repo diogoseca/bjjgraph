@@ -140,13 +140,13 @@ description: "Overhook Control Top is the whizzer from wrestling. Seal the armpi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Overhook Control Top",
-      "item": "https://bjjgraph.org/Positions/Overhook-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Overhook-Control/Top"
     }
   ]
 }

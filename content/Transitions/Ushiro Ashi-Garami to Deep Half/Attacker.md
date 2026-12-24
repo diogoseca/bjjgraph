@@ -149,7 +149,7 @@ description: "Ushiro Ashi-Garami to Deep Half starts inverted. Push their inside
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

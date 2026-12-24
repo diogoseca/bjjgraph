@@ -27,8 +27,8 @@ description: "The Belly Down Armbar from Mission Control begins with your leg hi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mission Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mission-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mission Control", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mission-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Belly Down Armbar from Mission Control begins with your leg hi
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Mission Control",
   "description": "The belly down armbar from Mission Control is a rubber guard arm-lock finish where the bottom player isolates the opponent's arm via high-guard shoulder control, then rotates belly-down to hyperextend the elbow against their hip line.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

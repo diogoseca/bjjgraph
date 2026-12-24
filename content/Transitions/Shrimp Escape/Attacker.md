@@ -149,7 +149,7 @@ description: "The Shrimp Escape needs a small bridge before the hips move. Push 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

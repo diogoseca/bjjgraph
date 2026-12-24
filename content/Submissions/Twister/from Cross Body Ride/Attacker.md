@@ -155,19 +155,19 @@ description: "The Twister from Cross Body Ride is a spinal lock. Check your leg 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Twister from Cross Body Ride",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Cross-Body-Ride"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Cross-Body-Ride"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Cross-Body-Ride/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Cross-Body-Ride/Attacker"
     }
   ]
 }

@@ -121,7 +121,7 @@ description: "Against the Straighten Leg Kneebar Defense, you hold the leg. Pull
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

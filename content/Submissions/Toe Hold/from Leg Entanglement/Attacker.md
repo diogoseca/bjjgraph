@@ -149,19 +149,19 @@ description: "The Toe Hold from Leg Entanglement starts with your near hand cupp
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Leg Entanglement",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Leg-Entanglement"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Leg-Entanglement/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Leg-Entanglement/Attacker"
     }
   ]
 }

@@ -129,19 +129,19 @@ description: "In Kuzure Kesa Gatame your arm is already isolated, so the Arm Tri
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Kuzure Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Kuzure-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Kuzure-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Kuzure-Kesa-Gatame/Defender"
     }
   ]
 }

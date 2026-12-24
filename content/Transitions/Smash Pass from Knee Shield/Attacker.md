@@ -155,7 +155,7 @@ description: "With the Smash Pass from Knee Shield you set a crossface, angle yo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

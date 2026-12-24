@@ -27,8 +27,8 @@ description: "The Bow and Arrow Choke from Russian Cowboy uses your single leg h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Russian-Cowboy" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Russian-Cowboy" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Bow and Arrow Choke from Russian Cowboy uses your single leg h
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Russian Cowboy",
   "description": "The Bow and Arrow Choke from Russian Cowboy is a gi collar choke that uses the position's single leg hook as a fixed anchor while a deep cross-collar grip stretches the opponent's body, compressing both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

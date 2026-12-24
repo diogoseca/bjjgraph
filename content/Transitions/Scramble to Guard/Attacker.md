@@ -155,7 +155,7 @@ description: "Scramble to Guard out of Twister Control waits for their adjustmen
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

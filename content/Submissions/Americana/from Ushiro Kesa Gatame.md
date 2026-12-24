@@ -27,8 +27,8 @@ description: "The Americana from Ushiro Kesa Gatame attacks their far arm. Pin t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Americana-from-Ushiro-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Americana/from-Ushiro-Kesa-Gatame" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Americana from Ushiro Kesa Gatame attacks their far arm. Pin t
   "@type": "DefinedTerm",
   "name": "Americana from Ushiro Kesa Gatame",
   "description": "The Americana from Ushiro Kesa Gatame is a figure-four shoulder lock applied from the reverse scarf-hold pin, where the top player isolates the far arm and rotates the shoulder against the mat for a high-percentage finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

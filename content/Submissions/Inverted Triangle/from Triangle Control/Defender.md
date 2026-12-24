@@ -129,19 +129,19 @@ description: "Stopping the Inverted Triangle from Triangle Control hinges on the
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inverted Triangle from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle-from-Triangle-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle/from-Triangle-Control/Defender"
     }
   ]
 }

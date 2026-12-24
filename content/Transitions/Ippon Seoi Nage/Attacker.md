@@ -150,7 +150,7 @@ description: "For Ippon Seoi Nage, you grip the sleeve and lapel, step your lead
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

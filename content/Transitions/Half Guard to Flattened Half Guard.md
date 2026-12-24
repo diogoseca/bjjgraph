@@ -27,7 +27,7 @@ description: "With Half Guard to Flattened Half Guard you crossface, deny their 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Flattened Half Guard", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Flattened-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "With Half Guard to Flattened Half Guard you crossface, deny their 
   "@type": "DefinedTerm",
   "name": "Half Guard to Flattened Half Guard",
   "description": "Half Guard to Flattened Half Guard is a top-side pressure transition that uses crossface control, underhook denial, and progressive hip pressure to collapse the bottom player's frames and pin them chest-to-chest with the leg still trapped.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

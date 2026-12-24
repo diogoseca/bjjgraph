@@ -155,7 +155,7 @@ description: "Ashi Garami Maintenance ranks your inside hook above the other con
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

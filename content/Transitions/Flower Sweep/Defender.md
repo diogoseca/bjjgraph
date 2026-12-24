@@ -129,7 +129,7 @@ description: "To stop the Flower Sweep, post a free hand on the falling side, dr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

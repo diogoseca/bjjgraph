@@ -155,7 +155,7 @@ description: "For the Balloon Sweep, grip the collar, uncross your ankles and sl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

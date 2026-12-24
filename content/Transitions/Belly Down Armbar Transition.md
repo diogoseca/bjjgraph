@@ -27,7 +27,7 @@ description: "The Belly Down Armbar Transition chases their roll. When they turn
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar Transition", "item": "https://bjjgraph.org/Transitions/Belly-Down-Armbar-Transition" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Belly Down Armbar Transition chases their roll. When they turn
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar Transition",
   "description": "The Belly Down Armbar Transition is a follow-the-roll finish where the attacker chases an opponent escaping the supine armbar by turning to their stomach, maintaining arm isolation to complete the submission from a gravity-assisted prone position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

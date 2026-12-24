@@ -161,7 +161,7 @@ description: "With the Backstep from Deep Half, you crossface, post a hand on th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -135,7 +135,7 @@ description: "To beat Knee Shield Retention, angle in at the shield instead of d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

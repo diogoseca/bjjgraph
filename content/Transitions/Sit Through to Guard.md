@@ -27,7 +27,7 @@ description: "The Sit Through to Guard posts your near hand, frames with the far
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sit Through to Guard", "item": "https://bjjgraph.org/Transitions/Sit-Through-to-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Sit Through to Guard posts your near hand, frames with the far
   "@type": "DefinedTerm",
   "name": "Sit Through to Guard",
   "description": "The Sit Through to Guard is a turtle-bottom escape where the bottom player posts an arm, frames against the opponent's forward pressure, and threads the near leg through to rotate from a four-point base into half guard or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Standing Position is the neutral start of a match, both player
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Position", "item": "https://bjjgraph.org/Positions/Standing-Position" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Standing Position is the neutral start of a match, both player
   "@type": "DefinedTerm",
   "name": "Standing Position",
   "description": "The Standing Position is the neutral, upright starting state of a BJJ match where both grapplers contest grips and balance, choosing between takedown entries and tactical guard pulls to dictate how the fight reaches the ground.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

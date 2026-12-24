@@ -149,7 +149,7 @@ description: "Estima Lock to Ashi Garami changes attacks while you still grip: s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

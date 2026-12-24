@@ -123,19 +123,19 @@ description: "Stuck in Guillotine Control with your arm inside, act before they 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm in Guillotine from Guillotine Control",
-      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Guillotine-Control"
+      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Guillotine-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Guillotine-Control/Defender"
     }
   ]
 }

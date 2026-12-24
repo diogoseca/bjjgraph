@@ -27,7 +27,7 @@ description: "For the Knee Slice from Z-Guard, the high shield must fold first. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Z-Guard", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Z-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "For the Knee Slice from Z-Guard, the high shield must fold first. 
   "@type": "DefinedTerm",
   "name": "Knee Slice from Z-Guard",
   "description": "The Knee Slice from Z-Guard is a guard pass where the top player collapses the elevated knee shield, then drives a knee diagonally across the trapped thigh to clear the legs and settle into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

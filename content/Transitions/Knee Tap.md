@@ -27,7 +27,7 @@ description: "The Knee Tap is a takedown from standing. You hold a collar tie, s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Tap", "item": "https://bjjgraph.org/Transitions/Knee-Tap" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Knee Tap is a takedown from standing. You hold a collar tie, s
   "@type": "DefinedTerm",
   "name": "Knee Tap",
   "description": "The Knee Tap is a wrestling-based takedown where you control the opponent's upper body with a collar tie while sweeping their near knee forward, collapsing their base to land directly in a dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

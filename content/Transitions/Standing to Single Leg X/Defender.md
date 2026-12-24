@@ -129,7 +129,7 @@ description: "Against Standing to Single Leg X, you stay upright and fight the g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

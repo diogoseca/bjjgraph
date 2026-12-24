@@ -27,8 +27,8 @@ description: "The Kimura from Knee Shield Half Guard uses the shield to hold spa
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Knee Shield Half Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Knee-Shield-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Knee Shield Half Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Knee-Shield-Half-Guard" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "The Kimura from Knee Shield Half Guard uses the shield to hold spa
   "@type": "DefinedTerm",
   "name": "Kimura from Knee Shield Half Guard",
   "description": "The Kimura from Knee Shield Half Guard is a bottom-position figure-four shoulder lock that traps the opponent's posting or reaching arm and rotates it internally behind their back to force a tap or open sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

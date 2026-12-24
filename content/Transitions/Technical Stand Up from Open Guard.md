@@ -27,7 +27,7 @@ description: "The Technical Stand Up from Open Guard frames with your feet on th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Technical Stand Up from Open Guard", "item": "https://bjjgraph.org/Transitions/Technical-Stand-Up-from-Open-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Technical Stand Up from Open Guard frames with your feet on th
   "@type": "DefinedTerm",
   "name": "Technical Stand Up from Open Guard",
   "description": "The Technical Stand Up from Open Guard is a defensive reset in which the bottom player posts a hand and same-side foot into a tripod base, then rises to their feet behind leg frames that block the opponent from re-engaging.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

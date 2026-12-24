@@ -123,19 +123,19 @@ description: "Defend the Twister spinal lock from Twister Side Control with reco
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Twister from Twister Side Control",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Twister-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Twister-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Twister-Side-Control/Defender"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The Breadcutter Choke is a gi choke that draws their own collar ti
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Breadcutter Choke", "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Breadcutter Choke is a gi choke that draws their own collar ti
   "@type": "DefinedTerm",
   "name": "Breadcutter Choke",
   "description": "A gi-only blood choke, the Breadcutter draws a blade of the opponent's own collar tight across both carotid arteries from turtle, back control, and side-control-family pins, finishing with bodyweight rather than arm strength.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

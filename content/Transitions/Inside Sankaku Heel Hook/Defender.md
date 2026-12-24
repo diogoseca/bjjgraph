@@ -129,7 +129,7 @@ description: "Defending the Inside Sankaku Heel Hook begins with hiding your hee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

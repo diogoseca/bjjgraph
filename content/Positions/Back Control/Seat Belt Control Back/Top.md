@@ -140,13 +140,13 @@ description: "Seat Belt Control Top keeps the hands joined, the chest on the bac
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Seat Belt Control Back Top",
-      "item": "https://bjjgraph.org/Positions/Seat-Belt-Control-Back-Top"
+      "item": "https://bjjgraph.org/Positions/Back-Control/Seat-Belt-Control-Back/Top"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The Shoulder of Justice Kimura Setup presses their jaw until the n
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shoulder of Justice Kimura Setup", "item": "https://bjjgraph.org/Transitions/Shoulder-of-Justice-Kimura-Setup" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Shoulder of Justice Kimura Setup presses their jaw until the n
   "@type": "DefinedTerm",
   "name": "Shoulder of Justice Kimura Setup",
   "description": "The Shoulder of Justice Kimura Setup is a top-side-control transition that weaponizes crushing shoulder-to-jaw pressure to bait the opponent's near arm into extending, then threads a figure-four grip to capture Kimura Trap control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

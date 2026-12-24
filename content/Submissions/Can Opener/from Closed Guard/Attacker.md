@@ -149,19 +149,19 @@ description: "The Can Opener is banned in most rule sets for the harm it can do 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Can Opener from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Can-Opener-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Can-Opener/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Can-Opener-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Can-Opener/from-Closed-Guard/Attacker"
     }
   ]
 }

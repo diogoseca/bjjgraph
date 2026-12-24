@@ -129,7 +129,7 @@ description: "Against the Leg Drag to Darce Setup, keep elbows on your ribs and 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

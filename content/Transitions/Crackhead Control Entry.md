@@ -27,7 +27,7 @@ description: "Crackhead Control Entry reinforces the Mission Control clinch by r
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crackhead Control Entry", "item": "https://bjjgraph.org/Transitions/Crackhead-Control-Entry" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Crackhead Control Entry reinforces the Mission Control clinch by r
   "@type": "DefinedTerm",
   "name": "Crackhead Control Entry",
   "description": "Crackhead Control Entry reinforces the Mission Control clinch by raising the second leg behind the opponent's head while the bottom player keeps the high-leg connection.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Escape Matrix Position is your way out when the back take roll
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Matrix Position", "item": "https://bjjgraph.org/Transitions/Escape-Matrix-Position" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Escape Matrix Position is your way out when the back take roll
   "@type": "DefinedTerm",
   "name": "Escape Matrix Position",
   "description": "The Escape Matrix Position is the defensive bail-out from a stalled or defended Matrix back-take rotation, redirecting the failed inversion into turtle or guard recovery before the opponent capitalizes on the exposed back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "From High Mount, the Armbar starts with both your hands on one arm
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from High Mount", "item": "https://bjjgraph.org/Submissions/Armbar-from-High-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from High Mount", "item": "https://bjjgraph.org/Submissions/Armbar/from-High-Mount" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "From High Mount, the Armbar starts with both your hands on one arm
   "@type": "DefinedTerm",
   "name": "Armbar from High Mount",
   "description": "The Armbar from High Mount is an elbow-hyperextension joint lock executed by isolating one of the opponent's arms and rotating perpendicular from the elevated mount, where their bridge escape is already neutralized before the attack begins.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

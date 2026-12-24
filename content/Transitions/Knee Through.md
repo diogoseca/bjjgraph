@@ -27,7 +27,7 @@ description: "Knee Through passes Shin-to-Shin Guard. With a crossface and their
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Through", "item": "https://bjjgraph.org/Transitions/Knee-Through" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Knee Through passes Shin-to-Shin Guard. With a crossface and their
   "@type": "DefinedTerm",
   "name": "Knee Through",
   "description": "Knee Through is a pressure-based guard pass where the top player drives their trapped knee in a straight line through the opponent's leg entanglement while maintaining crossface and shoulder pressure, clearing the legs to establish side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

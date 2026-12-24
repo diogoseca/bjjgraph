@@ -140,13 +140,13 @@ description: "Crucifix Top holds one arm with a leg triangle and controls the ot
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crucifix Top",
-      "item": "https://bjjgraph.org/Positions/Crucifix-Top"
+      "item": "https://bjjgraph.org/Positions/Crucifix/Top"
     }
   ]
 }

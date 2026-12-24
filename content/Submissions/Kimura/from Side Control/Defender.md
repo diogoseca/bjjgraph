@@ -129,19 +129,19 @@ description: "Under a Side Control Kimura, glue your near elbow to your ribs. Ho
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Side-Control/Defender"
     }
   ]
 }

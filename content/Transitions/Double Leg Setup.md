@@ -27,7 +27,7 @@ description: "The Double Leg Setup is your standing entry: take a collar tie, st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Leg Setup", "item": "https://bjjgraph.org/Transitions/Double-Leg-Setup" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Double Leg Setup is your standing entry: take a collar tie, st
   "@type": "DefinedTerm",
   "name": "Double Leg Setup",
   "description": "The Double Leg Setup is the standing entry sequence of grip fighting, level changes, and angle creation that breaks an opponent's posture and manufactures the range and reaction needed to shoot a clean double leg takedown.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

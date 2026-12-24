@@ -27,7 +27,7 @@ description: "The Snap Down from Dogfight lets go of the whizzer to grab their h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Snap Down from Dogfight", "item": "https://bjjgraph.org/Transitions/Snap-Down-from-Dogfight" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Snap Down from Dogfight lets go of the whizzer to grab their h
   "@type": "DefinedTerm",
   "name": "Snap Down from Dogfight",
   "description": "The Snap Down from Dogfight is a top-player attack that converts the kneeling underhook battle into front headlock control by sharply pulling the opponent's head down while sprawling the hips, weaponizing their own forward drive against them.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -155,19 +155,19 @@ description: "Your crossface and underhook set up the Belly Down Armbar from Sid
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Side-Control/Attacker"
     }
   ]
 }

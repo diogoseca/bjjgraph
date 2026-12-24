@@ -27,8 +27,8 @@ description: "The Flying Armbar from Closed Guard attacks a standing opponent. C
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Flying Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Flying Armbar from Closed Guard", "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Flying Armbar from Closed Guard attacks a standing opponent. C
   "@type": "DefinedTerm",
   "name": "Flying Armbar from Closed Guard",
   "description": "Flying Armbar from Closed Guard is a high-risk aerial submission where you trap the standing opponent's arm, swing your hips upward, and rotate into an armbar mid-flight to hyperextend their elbow as you land.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

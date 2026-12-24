@@ -27,7 +27,7 @@ description: "The Flying Kneebar leaps onto the leg of a standing or kneeling op
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Flying Kneebar", "item": "https://bjjgraph.org/Submissions/Flying-Kneebar" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Flying Kneebar leaps onto the leg of a standing or kneeling op
   "@type": "DefinedTerm",
   "name": "Flying Kneebar",
   "description": "A Flying Kneebar is a dynamic leg-lock submission in which the attacker leaps onto a standing or kneeling opponent's leg and rotates backward into a kneebar entanglement, hyperextending the knee to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

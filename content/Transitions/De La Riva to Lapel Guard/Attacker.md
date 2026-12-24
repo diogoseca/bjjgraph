@@ -142,7 +142,7 @@ description: "De La Riva to Lapel Guard is a gi change from the bottom: free the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

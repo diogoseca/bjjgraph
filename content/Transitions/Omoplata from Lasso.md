@@ -27,7 +27,7 @@ description: "Omoplata from Lasso starts with a deep lasso and sleeve grip. Brea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Omoplata from Lasso", "item": "https://bjjgraph.org/Transitions/Omoplata-from-Lasso" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Omoplata from Lasso starts with a deep lasso and sleeve grip. Brea
   "@type": "DefinedTerm",
   "name": "Omoplata from Lasso",
   "description": "Omoplata from Lasso is a gi guard transition in which the bottom player swings the lasso leg over the opponent's trapped shoulder, converting an established sleeve-and-shin arm trap directly into omoplata shoulder-lock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Straight Footlock finishes from Straight Ankle Lock Control. A
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Straight Footlock", "item": "https://bjjgraph.org/Transitions/Straight-Footlock" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Straight Footlock finishes from Straight Ankle Lock Control. A
   "@type": "DefinedTerm",
   "name": "Straight Footlock",
   "description": "The Straight Footlock is the committed finishing sequence from Straight Ankle Lock Control that breaks the ankle by driving hip extension and a back arch through a forearm blade seated behind the Achilles while the trapped heel is pinned to the chest.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

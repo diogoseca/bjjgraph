@@ -113,7 +113,7 @@ description: "Against Hand Fight to Turtle from Back, you have their back. Regri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

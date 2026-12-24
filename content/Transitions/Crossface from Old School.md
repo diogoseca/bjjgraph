@@ -27,7 +27,7 @@ description: "The Crossface from Old School anchors a whizzer, grinds your shoul
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crossface from Old School", "item": "https://bjjgraph.org/Transitions/Crossface-from-Old-School" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Crossface from Old School anchors a whizzer, grinds your shoul
   "@type": "DefinedTerm",
   "name": "Crossface from Old School",
   "description": "The Crossface from Old School is a pressure-based half guard pass where the top player drives shoulder pressure across the trapped opponent's jaw to turn their head, flatten their posture, and break the lockdown en route to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

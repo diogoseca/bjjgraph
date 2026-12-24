@@ -27,7 +27,7 @@ description: "High Mount to S Mount isolates one arm, loads your weight forward 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "High Mount to S Mount", "item": "https://bjjgraph.org/Transitions/High-Mount-to-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "High Mount to S Mount isolates one arm, loads your weight forward 
   "@type": "DefinedTerm",
   "name": "High Mount to S Mount",
   "description": "High Mount to S Mount is a top-side positional advance where the mounted player swings one leg over the opponent's head while isolating the near arm, converting broad high-mount control into a perpendicular S Mount armbar platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

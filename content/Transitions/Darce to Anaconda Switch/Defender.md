@@ -129,7 +129,7 @@ description: "When they attempt the Darce to Anaconda Switch, move as the grip o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

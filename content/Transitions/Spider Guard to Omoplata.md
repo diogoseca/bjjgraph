@@ -27,7 +27,7 @@ description: "Spider Guard to Omoplata controls a sleeve, uses your feet to stre
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Spider Guard to Omoplata", "item": "https://bjjgraph.org/Transitions/Spider-Guard-to-Omoplata" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Spider Guard to Omoplata controls a sleeve, uses your feet to stre
   "@type": "DefinedTerm",
   "name": "Spider Guard to Omoplata",
   "description": "Spider Guard to Omoplata is a gi attacking transition where the bottom player uses sleeve and bicep control to isolate an extended arm, then swings a leg over the opponent's shoulder into omoplata control to threaten the shoulder lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

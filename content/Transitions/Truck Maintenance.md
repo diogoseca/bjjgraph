@@ -27,7 +27,7 @@ description: "Truck Maintenance keeps your foot pressing their hip and the figur
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Truck Maintenance", "item": "https://bjjgraph.org/Transitions/Truck-Maintenance" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Truck Maintenance keeps your foot pressing their hip and the figur
   "@type": "DefinedTerm",
   "name": "Truck Maintenance",
   "description": "Truck Maintenance is the active retention of the Truck position from the top, coordinating boot pressure on the hip, figure-four leg entanglement, and upper-body connection to deny escapes while keeping twister and leg-lock finishes live.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

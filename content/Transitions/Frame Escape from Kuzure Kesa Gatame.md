@@ -27,7 +27,7 @@ description: "The Frame Escape from Kuzure Kesa Gatame braces your free forearm 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame Escape from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Frame-Escape-from-Kuzure-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Frame Escape from Kuzure Kesa Gatame braces your free forearm 
   "@type": "DefinedTerm",
   "name": "Frame Escape from Kuzure Kesa Gatame",
   "description": "The Frame Escape from Kuzure Kesa Gatame-Gatame is an energy-efficient bottom escape that uses forearm frames against the top player's hip and chained hip escapes to manufacture space, insert a knee shield, and recover half guard from modified scarf hold.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

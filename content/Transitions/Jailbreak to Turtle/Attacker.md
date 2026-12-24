@@ -149,7 +149,7 @@ description: "With Jailbreak to Turtle, you wait for the passer to push forward,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Against the Lumberjack Sweep as the passer, crossface them flat be
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

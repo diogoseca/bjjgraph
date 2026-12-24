@@ -27,7 +27,7 @@ description: "The Estima Lock bends the trapped foot up, with the back of the kn
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Estima Lock", "item": "https://bjjgraph.org/Submissions/Estima-Lock" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Estima Lock bends the trapped foot up, with the back of the kn
   "@type": "DefinedTerm",
   "name": "Estima Lock",
   "description": "The Estima Lock is a foot-lock submission that dorsiflexes an opponent's trapped foot against a knee-line fulcrum, rather than rotating it like a toe hold, compressing the ankle and foot from 50-50 guard and related leg entanglements.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

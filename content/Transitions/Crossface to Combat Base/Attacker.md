@@ -155,7 +155,7 @@ description: "Crossface to Combat Base starts in Half Guard with you on top: tak
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

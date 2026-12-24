@@ -27,7 +27,7 @@ description: "Restore Back Control wins the position back while they escape. Glu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Restore Back Control", "item": "https://bjjgraph.org/Transitions/Restore-Back-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Restore Back Control wins the position back while they escape. Glu
   "@type": "DefinedTerm",
   "name": "Restore Back Control",
   "description": "Restore Back Control is the recovery transition where an attacker re-establishes full back control—re-inserting hooks, recovering grips, and tightening chest connection—after an opponent partially escapes by clearing a hook or stripping the seat belt.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

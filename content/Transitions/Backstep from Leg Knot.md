@@ -27,7 +27,7 @@ description: "The Backstep from Leg Knot gives up the leg lock battle for side c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from Leg Knot", "item": "https://bjjgraph.org/Transitions/Backstep-from-Leg-Knot" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Backstep from Leg Knot gives up the leg lock battle for side c
   "@type": "DefinedTerm",
   "name": "Backstep from Leg Knot",
   "description": "The Backstep from Leg Knot is a guard-passing transition in which the top player switches their hips, extracts their trapped leg from the mutual leg entanglement, and steps over the opponent's legs to establish dominant side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

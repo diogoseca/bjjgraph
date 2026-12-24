@@ -27,7 +27,7 @@ description: "Invert from Reverse Half Guard granby rolls you away from the pass
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Invert from Reverse Half Guard", "item": "https://bjjgraph.org/Transitions/Invert-from-Reverse-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Invert from Reverse Half Guard granby rolls you away from the pass
   "@type": "DefinedTerm",
   "name": "Invert from Reverse Half Guard",
   "description": "Invert from Reverse Half Guard is a rotational guard recovery in which the bottom player granby-rolls under and away from the passer, turning the compromised reverse orientation into momentum that re-establishes open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -161,7 +161,7 @@ description: "Pull Guard from Ground turns a seated or kneeling start into Close
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

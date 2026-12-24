@@ -29,7 +29,7 @@ description: "The Guillotine Choke wraps your forearm under their chin to press 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Choke", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke" }
   ]
 }
@@ -101,7 +101,7 @@ description: "The Guillotine Choke wraps your forearm under their chin to press 
   "@type": "DefinedTerm",
   "name": "Guillotine Choke",
   "description": "The Guillotine Choke is a front-headlock blood choke that wraps the attacker's forearm under the opponent's chin to compress the carotid arteries and windpipe, finishable from guard, standing, the clinch, or broken-posture scrambles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

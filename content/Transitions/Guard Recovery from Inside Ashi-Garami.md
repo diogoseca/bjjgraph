@@ -27,7 +27,7 @@ description: "Guard Recovery from Inside Ashi-Garami drops a defended leg lock: 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Inside Ashi-Garami", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Inside-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Guard Recovery from Inside Ashi-Garami drops a defended leg lock: 
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Inside Ashi-Garami",
   "description": "Guard Recovery from Inside Ashi-Garami is the bottom player's escape from a failed leg entanglement—sequentially releasing the leg controls, framing on the opponent's hips, and rotating to recompose an active open guard before the opponent can pass or counter-entangle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

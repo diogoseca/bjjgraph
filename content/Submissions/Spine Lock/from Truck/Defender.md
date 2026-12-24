@@ -129,19 +129,19 @@ description: "Defending the Spine Lock from Truck starts with the leg hold that 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Spine Lock from Truck",
-      "item": "https://bjjgraph.org/Submissions/Spine-Lock-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Spine-Lock/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Spine-Lock-from-Truck/Defender"
+      "item": "https://bjjgraph.org/Submissions/Spine-Lock/from-Truck/Defender"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "Butterfly Guard to Butterfly Half Guard is a move for the top play
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Guard to Butterfly Half Guard", "item": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-Butterfly-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Butterfly Guard to Butterfly Half Guard is a move for the top play
   "@type": "DefinedTerm",
   "name": "Butterfly Guard to Butterfly Half Guard",
   "description": "Butterfly Guard to Butterfly Half Guard is a top-game transition where the passer clears one of the opponent's butterfly hooks and traps the remaining leg in half guard, downgrading the symmetric double-hook sweep threat into a more controllable asymmetric position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

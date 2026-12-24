@@ -27,7 +27,7 @@ description: "The Short Choke is a hidden gi lapel choke with a short grip behin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Short Choke", "item": "https://bjjgraph.org/Submissions/Short-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Short Choke is a hidden gi lapel choke with a short grip behin
   "@type": "DefinedTerm",
   "name": "Short Choke",
   "description": "The Short Choke is a concealed gi lapel blood choke that compresses the carotid arteries with a short grip threaded behind the opponent's neck, finishing from dominant top and back control where space is too tight for deeper collar attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

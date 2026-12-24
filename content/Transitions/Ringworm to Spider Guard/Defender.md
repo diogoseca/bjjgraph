@@ -121,7 +121,7 @@ description: "Defend against the Ringworm to Spider Guard transition. Learn to r
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

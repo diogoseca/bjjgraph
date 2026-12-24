@@ -27,8 +27,8 @@ description: "The Omoplata from Armbar Control answers a bent arm. Keep the wris
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Armbar Control", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Armbar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Armbar Control", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Armbar-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Omoplata from Armbar Control answers a bent arm. Keep the wris
   "@type": "DefinedTerm",
   "name": "Omoplata from Armbar Control",
   "description": "The Omoplata from Armbar Control is a chain shoulder lock where the attacker exploits the opponent's bent-arm armbar defense by swinging a leg over their head to trap and internally rotate the shoulder for the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Sweep from Double Jump grips their near arm while both your le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Double Jump", "item": "https://bjjgraph.org/Transitions/Sweep-from-Double-Jump" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Sweep from Double Jump grips their near arm while both your le
   "@type": "DefinedTerm",
   "name": "Sweep from Double Jump",
   "description": "Sweep from Double Jump is an explosive bottom reversal that elevates a forward-committed passer off their compromised base via bilateral leg insertion and near-arm control, rolling them directly to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

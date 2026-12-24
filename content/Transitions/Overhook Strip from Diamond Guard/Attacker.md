@@ -155,7 +155,7 @@ description: "Overhook Strip from Diamond Guard starts with a wide base and hips
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

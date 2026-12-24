@@ -155,7 +155,7 @@ description: "Morote Seoi Nage is a shoulder throw that keeps both sleeves all t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

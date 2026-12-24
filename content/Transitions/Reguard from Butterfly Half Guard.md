@@ -27,7 +27,7 @@ description: "Reguard from Butterfly Half Guard frees your trapped leg to make a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reguard from Butterfly Half Guard", "item": "https://bjjgraph.org/Transitions/Reguard-from-Butterfly-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Reguard from Butterfly Half Guard frees your trapped leg to make a
   "@type": "DefinedTerm",
   "name": "Reguard from Butterfly Half Guard",
   "description": "Reguard from Butterfly Half Guard is a guard-recovery transition where the bottom player frees their trapped half-guard leg and reinserts it as a second butterfly hook, upgrading from butterfly half guard to full butterfly guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

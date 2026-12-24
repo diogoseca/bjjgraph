@@ -27,7 +27,7 @@ description: "The Outside Heel Hook Adjustment restores the finish once they inv
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook Adjustment", "item": "https://bjjgraph.org/Transitions/Outside-Heel-Hook-Adjustment" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Outside Heel Hook Adjustment restores the finish once they inv
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook Adjustment",
   "description": "The Outside Heel Hook Adjustment is a grip-and-hip repositioning sequence from Ushiro Ashi-Garami that restores effective outside heel hook finishing leverage after an opponent inverts their hips to escape standard ashi-garami.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

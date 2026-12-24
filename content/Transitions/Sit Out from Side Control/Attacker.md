@@ -155,7 +155,7 @@ description: "Sit Out from Side Control begins with a forearm frame and a near k
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

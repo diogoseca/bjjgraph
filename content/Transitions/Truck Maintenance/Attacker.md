@@ -161,7 +161,7 @@ description: "Truck Maintenance holds you on top through boot pressure, a figure
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

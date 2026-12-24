@@ -155,7 +155,7 @@ description: "Combat Base to Headquarters is your advance on top: grip a leg, st
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

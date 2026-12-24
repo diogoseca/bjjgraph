@@ -27,7 +27,7 @@ description: "The Ashi Garami Escape frees your leg in order: protect the heel, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ashi Garami Escape", "item": "https://bjjgraph.org/Transitions/Ashi-Garami-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Ashi Garami Escape frees your leg in order: protect the heel, 
   "@type": "DefinedTerm",
   "name": "Ashi Garami Escape",
   "description": "The Ashi Garami Escape is a systematic leg-extraction sequence that frees a trapped leg from an opponent's leg entanglement by fighting grips, creating hip angle, and clearing both legs in order before extracting and creating distance.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

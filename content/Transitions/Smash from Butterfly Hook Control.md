@@ -27,7 +27,7 @@ description: "Smash from Butterfly Hook Control loads your weight onto one hook 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash from Butterfly Hook Control", "item": "https://bjjgraph.org/Transitions/Smash-from-Butterfly-Hook-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Smash from Butterfly Hook Control loads your weight onto one hook 
   "@type": "DefinedTerm",
   "name": "Smash from Butterfly Hook Control",
   "description": "Smash from Butterfly Hook Control is a pressure-passing transition where the top player drives diagonal weight and one knee through a single butterfly hook to collapse it, halving the guard's elevation power and entering Half Guard Top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

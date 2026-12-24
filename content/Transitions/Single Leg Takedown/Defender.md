@@ -129,7 +129,7 @@ description: "When a Single Leg Takedown catches you, sprawl with a whizzer and 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

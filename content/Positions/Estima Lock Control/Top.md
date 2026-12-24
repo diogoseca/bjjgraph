@@ -134,13 +134,13 @@ description: "Estima Lock Control Top twists the opponent's foot with the heel h
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Estima Lock Control Top",
-      "item": "https://bjjgraph.org/Positions/Estima-Lock-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Estima-Lock-Control/Top"
     }
   ]
 }

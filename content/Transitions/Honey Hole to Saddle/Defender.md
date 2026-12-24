@@ -129,7 +129,7 @@ description: "Against Honey Hole to Saddle, you act while their hips go light. F
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

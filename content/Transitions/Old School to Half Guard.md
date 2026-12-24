@@ -27,7 +27,7 @@ description: "Old School to Half Guard gives up a stalled Lockdown. You set a fo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Old School to Half Guard", "item": "https://bjjgraph.org/Transitions/Old-School-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Old School to Half Guard gives up a stalled Lockdown. You set a fo
   "@type": "DefinedTerm",
   "name": "Old School to Half Guard",
   "description": "Old School to Half Guard is a positional reset where the bottom player releases a stalled lockdown and re-establishes standard half guard frames, trading lockdown-specific sweeps for the broader offensive toolkit of knee shield, deep half, and underhook attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

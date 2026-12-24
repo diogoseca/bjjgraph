@@ -161,7 +161,7 @@ description: "Reguard to Butterfly Guard starts once you notice your hooks faili
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

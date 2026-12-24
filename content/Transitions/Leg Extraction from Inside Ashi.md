@@ -27,7 +27,7 @@ description: "Leg Extraction from Inside Ashi gets you out in order: turn your k
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction from Inside Ashi", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Inside-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Leg Extraction from Inside Ashi gets you out in order: turn your k
   "@type": "DefinedTerm",
   "name": "Leg Extraction from Inside Ashi",
   "description": "Leg Extraction from Inside Ashi is the fundamental defensive escape that frees a trapped leg from Inside Ashi-Garami by first stripping the opponent's heel control, then clearing their inside and outside leg hooks to recover a safe Open Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

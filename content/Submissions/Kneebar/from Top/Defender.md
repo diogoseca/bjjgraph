@@ -123,19 +123,19 @@ description: "Defending the Kneebar from Top is easiest during their step over. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Top",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Top"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Top"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Top/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Top/Defender"
     }
   ]
 }

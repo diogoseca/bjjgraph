@@ -129,7 +129,7 @@ description: "Defensive guide for surviving and escaping the Gift Wrap from Back
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

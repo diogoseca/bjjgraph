@@ -27,8 +27,8 @@ description: "The Toe Hold from Cross Ashi-Garami swaps your heel grip for the f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Cross Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Cross-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Cross Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Cross-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Toe Hold from Cross Ashi-Garami swaps your heel grip for the f
   "@type": "DefinedTerm",
   "name": "Toe Hold from Cross Ashi-Garami",
   "description": "The toe hold from cross ashi-garami is a rotational ankle lock that traps the foot in a figure-four grip across the forefoot and twists it toward the buttock, exploiting the crossed-leg entanglement's superior hip control to prevent foot retraction.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

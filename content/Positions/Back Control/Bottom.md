@@ -141,13 +141,13 @@ description: "Back Control Bottom means an opponent is behind you with hooks and
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Back Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Back-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Back-Control/Bottom"
     }
   ]
 }

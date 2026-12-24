@@ -155,7 +155,7 @@ description: "The Ten Finger Guillotine Variation means letting go of a grip to 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

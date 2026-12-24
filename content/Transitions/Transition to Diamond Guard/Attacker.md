@@ -155,7 +155,7 @@ description: "Transition to Diamond Guard builds a frame for triangles and omopl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,7 +155,7 @@ description: "A Standing Guard Pull takes a collar grip, draws their posture for
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

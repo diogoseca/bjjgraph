@@ -129,19 +129,19 @@ description: "Defend against the Kimura from Crucifix in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Crucifix/Defender"
     }
   ]
 }

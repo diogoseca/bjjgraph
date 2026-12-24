@@ -27,7 +27,7 @@ description: "When pressing forward keeps failing against K-Guard, the Backstep 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from K-Guard", "item": "https://bjjgraph.org/Transitions/Backstep-from-K-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "When pressing forward keeps failing against K-Guard, the Backstep 
   "@type": "DefinedTerm",
   "name": "Backstep from K-Guard",
   "description": "Backstep from K-Guard is a guard-passing technique where the top player extracts their trapped leg in a circular backward arc around the bottom player's inverted hook system, clearing K-Guard to advance into half guard or headquarters passing positions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

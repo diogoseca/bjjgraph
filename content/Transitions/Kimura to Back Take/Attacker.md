@@ -149,7 +149,7 @@ description: "For the Kimura to Back Take, lock the figure four on the bent arm 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Counter Entry to Opponent's Leg is for a leg caught in an ankle lo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Entry to Opponent\u0027s Leg", "item": "https://bjjgraph.org/Transitions/Counter-Entry-to-Opponent\u0027s-Leg" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Counter Entry to Opponent's Leg is for a leg caught in an ankle lo
   "@type": "DefinedTerm",
   "name": "Counter Entry to Opponent's Leg",
   "description": "Counter Entry to Opponent's Leg is a defensive-to-offensive leg-lock transition in which a defender trapped in straight ankle lock control threads through to attack the opponent's far leg, establishing 50-50 Guard and equalizing the exchange.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

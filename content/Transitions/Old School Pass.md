@@ -27,7 +27,7 @@ description: "The Old School Pass starts with a deep whizzer and crossface. Flat
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Old School Pass", "item": "https://bjjgraph.org/Transitions/Old-School-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Old School Pass starts with a deep whizzer and crossface. Flat
   "@type": "DefinedTerm",
   "name": "Old School Pass",
   "description": "The Old School Pass is the top player's systematic method for passing the 10th Planet Old School half guard, neutralizing the lockdown, underhook, and head control with whizzer and crossface pressure to extract the trapped leg and reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

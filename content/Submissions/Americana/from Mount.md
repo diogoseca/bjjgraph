@@ -27,8 +27,8 @@ description: "The Americana from Mount turns the shoulder through a bent arm. Co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Mount", "item": "https://bjjgraph.org/Submissions/Americana-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Mount", "item": "https://bjjgraph.org/Submissions/Americana/from-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Americana from Mount turns the shoulder through a bent arm. Co
   "@type": "DefinedTerm",
   "name": "Americana from Mount",
   "description": "Americana from Mount is a high-percentage shoulder lock executed from top mount, pinning the opponent's wrist and shoulder blade to the mat while a figure-four grip forces the arm into external rotation until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "To stop a Single Leg X Entry, deny the ankle grip. Backstep your l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

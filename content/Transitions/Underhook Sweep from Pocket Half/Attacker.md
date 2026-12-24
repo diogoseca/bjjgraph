@@ -161,7 +161,7 @@ description: "The Underhook Sweep from Pocket Half needs a deep grip across thei
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

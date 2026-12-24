@@ -129,7 +129,7 @@ description: "Stopping Inversion from Headquarters as the passer: crossface them
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

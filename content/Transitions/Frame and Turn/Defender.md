@@ -129,7 +129,7 @@ description: "Keeping Twister Control against Frame and Turn starts with your le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

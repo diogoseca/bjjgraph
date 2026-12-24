@@ -129,19 +129,19 @@ description: "Stopping a Standing Kimura, pinch your elbow to your ribs and pull
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Standing",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Standing"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Standing"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Standing/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Standing/Defender"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The Knee Cut from Headquarters starts with a leg already trapped. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Cut from Headquarters", "item": "https://bjjgraph.org/Transitions/Knee-Cut-from-Headquarters" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Knee Cut from Headquarters starts with a leg already trapped. 
   "@type": "DefinedTerm",
   "name": "Knee Cut from Headquarters",
   "description": "The Knee Cut from Headquarters is a top guard pass in which the passer drives a knee diagonally across the trapped opponent's thigh, slicing through to side control while crossface and hip pressure block guard recovery.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "On top in Outside Ashi-Garami, stop the Kneebar Setup by bending y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Arm Drag pulls their arm across their body with a wrist and tr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Drag", "item": "https://bjjgraph.org/Transitions/Arm-Drag" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Arm Drag pulls their arm across their body with a wrist and tr
   "@type": "DefinedTerm",
   "name": "Arm Drag",
   "description": "The Arm Drag is a grip-fighting transition that pulls an opponent's arm across their centerline while you circle behind their shoulder line, creating the angular access needed to take the back or chain into other attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

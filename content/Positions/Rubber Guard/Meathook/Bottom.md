@@ -140,13 +140,13 @@ description: "Meathook Bottom presses your shin hook against their tricep to iso
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Meathook Bottom",
-      "item": "https://bjjgraph.org/Positions/Meathook-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Meathook/Bottom"
     }
   ]
 }

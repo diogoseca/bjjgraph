@@ -129,7 +129,7 @@ description: "On top against Kiss of the Dragon from RDLR, drop your hips and we
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

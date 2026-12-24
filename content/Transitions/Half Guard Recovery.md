@@ -27,7 +27,7 @@ description: "Half Guard Recovery rebuilds your guard from under Leg Drag Contro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard Recovery", "item": "https://bjjgraph.org/Transitions/Half-Guard-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Half Guard Recovery rebuilds your guard from under Leg Drag Contro
   "@type": "DefinedTerm",
   "name": "Half Guard Recovery",
   "description": "Half Guard Recovery is a defensive transition from leg drag bottom where the trapped player builds frames, times the passer's movement, and inserts a knee shield to rebuild half guard before the pass consolidates.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

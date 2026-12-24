@@ -149,7 +149,7 @@ description: "The Pressure Pass Through Squid lets the lapel stay on your arm fo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

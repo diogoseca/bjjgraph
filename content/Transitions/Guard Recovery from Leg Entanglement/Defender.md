@@ -113,7 +113,7 @@ description: "When they work Guard Recovery from Leg Entanglement, win back the 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

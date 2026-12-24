@@ -155,19 +155,19 @@ description: "A Heel Hook from Kneebar Control keeps real kneebar pressure until
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Kneebar Control",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Kneebar-Control"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Kneebar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Kneebar-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Kneebar-Control/Attacker"
     }
   ]
 }

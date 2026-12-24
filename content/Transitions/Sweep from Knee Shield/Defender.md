@@ -129,7 +129,7 @@ description: "Against the Sweep from Knee Shield, the underhook is the thing to 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

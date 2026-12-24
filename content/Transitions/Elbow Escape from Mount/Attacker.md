@@ -155,7 +155,7 @@ description: "Execute the Elbow Escape from Mount with systematic hip movement, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

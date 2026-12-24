@@ -123,19 +123,19 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ezekiel Choke from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Closed-Guard/Defender"
     }
   ]
 }

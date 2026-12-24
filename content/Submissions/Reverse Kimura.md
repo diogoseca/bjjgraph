@@ -27,7 +27,7 @@ description: "The Reverse Kimura takes its figure-four grip in front of the arm,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse Kimura", "item": "https://bjjgraph.org/Submissions/Reverse-Kimura" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Reverse Kimura takes its figure-four grip in front of the arm,
   "@type": "DefinedTerm",
   "name": "Reverse Kimura",
   "description": "The Reverse Kimura is a shoulder lock that applies the Kimura's rotational shoulder pressure through a reversed figure-four grip taken in front of the opponent's arm, enabling high-percentage finishes from standing, front headlock, turtle, and crucifix scrambles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

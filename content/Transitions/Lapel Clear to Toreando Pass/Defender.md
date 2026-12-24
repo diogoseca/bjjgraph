@@ -129,7 +129,7 @@ description: "Defending the Lapel Clear to Toreando Pass, re-grip the lapel from
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

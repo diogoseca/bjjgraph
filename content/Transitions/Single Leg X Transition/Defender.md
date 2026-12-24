@@ -129,7 +129,7 @@ description: "When an inverted player tries the Single Leg X Transition, sprawl 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

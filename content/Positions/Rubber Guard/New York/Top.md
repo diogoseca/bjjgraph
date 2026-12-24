@@ -140,13 +140,13 @@ description: "Defend and escape New York control from top position. Master postu
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "New York Top",
-      "item": "https://bjjgraph.org/Positions/New-York-Top"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/New-York/Top"
     }
   ]
 }

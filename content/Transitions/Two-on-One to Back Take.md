@@ -27,7 +27,7 @@ description: "Two-on-One to Back Take traps one arm with both your hands. Drag i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Two-on-One to Back Take", "item": "https://bjjgraph.org/Transitions/Two-on-One-to-Back-Take" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Two-on-One to Back Take traps one arm with both your hands. Drag i
   "@type": "DefinedTerm",
   "name": "Two-on-One to Back Take",
   "description": "The Two-on-One to Back Take is a standing wrestling transition where you trap one of the opponent's arms with both hands (a Russian tie), break their posture across their centerline, and circle behind to seat-belt back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

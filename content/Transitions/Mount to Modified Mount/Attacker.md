@@ -155,7 +155,7 @@ description: "From standard Mount, Mount to Modified Mount walks your knees towa
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

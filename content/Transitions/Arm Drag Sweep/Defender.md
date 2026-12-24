@@ -121,7 +121,7 @@ description: "Defending the Arm Drag Sweep, pull your elbow back to your ribs an
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Rear Triangle Choke wraps your legs in a figure-four around th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Rear Triangle Choke wraps your legs in a figure-four around th
   "@type": "DefinedTerm",
   "name": "Rear Triangle Choke",
   "description": "The Rear Triangle Choke is a back-attack blood choke in which the attacker figure-fours their legs around the opponent's neck and one trapped arm from behind, sealing both carotid arteries at a posterior angle that defeats standard chin defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

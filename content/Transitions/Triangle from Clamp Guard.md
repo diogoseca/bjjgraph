@@ -27,7 +27,7 @@ description: "Triangle from Clamp Guard strikes while they circle the trapped ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle from Clamp Guard", "item": "https://bjjgraph.org/Transitions/Triangle-from-Clamp-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Triangle from Clamp Guard strikes while they circle the trapped ar
   "@type": "DefinedTerm",
   "name": "Triangle from Clamp Guard",
   "description": "Triangle from Clamp Guard is a high-percentage submission entry that converts the clamp's shin-on-bicep arm isolation into a triangle — as the opponent circles their trapped arm free, the bottom player shoots the choking leg over the shoulder to reach Triangle Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

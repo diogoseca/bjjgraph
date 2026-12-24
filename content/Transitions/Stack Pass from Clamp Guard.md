@@ -27,7 +27,7 @@ description: "The Stack Pass from Clamp Guard moves your head away from the trap
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass from Clamp Guard", "item": "https://bjjgraph.org/Transitions/Stack-Pass-from-Clamp-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Stack Pass from Clamp Guard moves your head away from the trap
   "@type": "DefinedTerm",
   "name": "Stack Pass from Clamp Guard",
   "description": "The Stack Pass from Clamp Guard is a pressure pass where the trapped-arm top player folds the opponent's hips over their shoulders, compressing the spine to neutralize shin-on-bicep control and clear to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

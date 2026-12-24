@@ -149,19 +149,19 @@ description: "The Calf Slicer from Honey Hole opens up when they defend the heel
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Honey-Hole/Attacker"
     }
   ]
 }

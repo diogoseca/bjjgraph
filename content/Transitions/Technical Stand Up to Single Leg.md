@@ -27,7 +27,7 @@ description: "Technical Stand Up to Single Leg takes you from Turtle or seated t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Technical Stand Up to Single Leg", "item": "https://bjjgraph.org/Transitions/Technical-Stand-Up-to-Single-Leg" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Technical Stand Up to Single Leg takes you from Turtle or seated t
   "@type": "DefinedTerm",
   "name": "Technical Stand Up to Single Leg",
   "description": "Technical Stand Up to Single Leg is a defensive-to-offensive chain where the bottom player technical-stands up from turtle or seated guard and immediately level-changes into a single leg takedown as the top player adjusts to standing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

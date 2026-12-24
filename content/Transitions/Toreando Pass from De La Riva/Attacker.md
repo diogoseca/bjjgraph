@@ -155,7 +155,7 @@ description: "Toreando Pass from De La Riva runs in three parts: clear the hook 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

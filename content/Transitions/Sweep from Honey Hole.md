@@ -27,7 +27,7 @@ description: "From the Honey Hole, protect your heel, grip their far arm and pos
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Honey Hole", "item": "https://bjjgraph.org/Transitions/Sweep-from-Honey-Hole" }
   ]
 }
@@ -44,7 +44,7 @@ description: "From the Honey Hole, protect your heel, grip their far arm and pos
   "@type": "DefinedTerm",
   "name": "Sweep from Honey Hole",
   "description": "The Sweep from Honey Hole is a high-risk reversal in which the trapped bottom player turns the inside leg entanglement itself into a lever, combining an explosive bridge, free-leg pendulum, and upper-body control to off-balance the top player and recover to Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

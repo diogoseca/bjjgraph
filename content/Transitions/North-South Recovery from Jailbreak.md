@@ -27,7 +27,7 @@ description: "North-South Recovery from Jailbreak stops pushing into their legs.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "North-South Recovery from Jailbreak", "item": "https://bjjgraph.org/Transitions/North-South-Recovery-from-Jailbreak" }
   ]
 }
@@ -44,7 +44,7 @@ description: "North-South Recovery from Jailbreak stops pushing into their legs.
   "@type": "DefinedTerm",
   "name": "North-South Recovery from Jailbreak",
   "description": "The North-South Recovery from Jailbreak is a top-game consolidation where a passer stalled against extended leg defense abandons forward pressure and walks circularly around the opponent's head to establish the crushing perpendicular pin of North-South control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

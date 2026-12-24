@@ -149,7 +149,7 @@ description: "From Inverted Guard, the Kneebar Entry sends your outside leg behi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

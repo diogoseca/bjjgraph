@@ -123,7 +123,7 @@ description: "Facing the Roll Through Escape, you hold Twister Control. Deepen t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

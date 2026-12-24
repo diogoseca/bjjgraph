@@ -155,19 +155,19 @@ description: "The Triangle Choke Side from Side Control is a blood choke with yo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke Side from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side/from-Side-Control/Attacker"
     }
   ]
 }

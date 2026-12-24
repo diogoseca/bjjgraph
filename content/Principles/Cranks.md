@@ -79,7 +79,7 @@ description: "Cranks load the neck or spine through bending or twisting; recogni
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Cranks", "item": "https://bjjgraph.org/Principles/Cranks"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Cranks load the neck or spine through bending or twisting; recogni
   "@type": "DefinedTerm",
   "name": "Cranks",
   "description": "Cranks apply bending, twisting, or compressive force to the neck or spine, including when a choke attempt turns into head pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

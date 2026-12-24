@@ -27,7 +27,7 @@ description: "The Elbow Escape to Guard wedges your near elbow between your neck
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Elbow Escape to Guard", "item": "https://bjjgraph.org/Transitions/Elbow-Escape-to-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Elbow Escape to Guard wedges your near elbow between your neck
   "@type": "DefinedTerm",
   "name": "Elbow Escape to Guard",
   "description": "The Elbow Escape to Guard is a defensive transition from the bottom of a Buggy Choke where you wedge your near elbow against the choking forearm and hip-escape diagonally to clear space and recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

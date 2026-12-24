@@ -115,7 +115,7 @@ description: "Holding the Kimura Trap against Kimura Defense, keep the grip deep
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

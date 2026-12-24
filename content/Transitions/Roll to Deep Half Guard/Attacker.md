@@ -155,7 +155,7 @@ description: "Roll to Deep Half Guard starts with a frame from your near arm in 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

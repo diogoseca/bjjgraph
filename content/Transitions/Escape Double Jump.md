@@ -27,7 +27,7 @@ description: "Escape Double Jump backs out of a stalled entry. You frame first, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Double Jump", "item": "https://bjjgraph.org/Transitions/Escape-Double-Jump" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Escape Double Jump backs out of a stalled entry. You frame first, 
   "@type": "DefinedTerm",
   "name": "Escape Double Jump",
   "description": "Escape Double Jump is a bottom-player bailout that retreats from a failed double jump entry back to half guard, using sequential leg extraction and defensive frames to avoid being flattened or passed to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

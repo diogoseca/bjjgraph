@@ -27,7 +27,7 @@ description: "The 50-50 Entry from Standing takes the opponent's lead leg and si
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "50-50 Entry from Standing", "item": "https://bjjgraph.org/Transitions/50-50-Entry-from-Standing" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The 50-50 Entry from Standing takes the opponent's lead leg and si
   "@type": "DefinedTerm",
   "name": "50-50 Entry from Standing",
   "description": "The 50-50 Entry from Standing is a leg-entanglement guard pull in which you trap an opponent's lead leg and sit directly into the symmetrical 50-50 Guard, bypassing conventional guard pulls to open immediate heel hook and leg-lock attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "When they Stand Up from Combat Base, strike while their base is ch
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

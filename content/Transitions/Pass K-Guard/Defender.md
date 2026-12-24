@@ -121,7 +121,7 @@ description: "Defend against Pass K-Guard by keeping both hooks tense and your h
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

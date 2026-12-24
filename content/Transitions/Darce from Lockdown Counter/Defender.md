@@ -129,7 +129,7 @@ description: "Attacking with the Electric Chair exposes you to a Darce from Lock
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

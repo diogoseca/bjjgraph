@@ -27,7 +27,7 @@ description: "The Triangle Escape starts with posture. Keep the trapped arm tigh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Escape", "item": "https://bjjgraph.org/Transitions/Triangle-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Triangle Escape starts with posture. Keep the trapped arm tigh
   "@type": "DefinedTerm",
   "name": "Triangle Escape",
   "description": "The Triangle Escape is the trapped player's defensive sequence for breaking out of a triangle choke by recovering posture, pinning the trapped arm, stacking the opponent's hips, and circling toward the trapped-arm side to free the head.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

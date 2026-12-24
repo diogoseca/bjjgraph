@@ -149,7 +149,7 @@ description: "Back Control to Cross Body Ride rescues a slipping position. Clamp
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

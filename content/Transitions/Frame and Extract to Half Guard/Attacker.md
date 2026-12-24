@@ -149,7 +149,7 @@ description: "Frame and Extract to Half Guard escapes Inside Sankaku. Press your
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

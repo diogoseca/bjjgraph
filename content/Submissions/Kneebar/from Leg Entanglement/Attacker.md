@@ -155,19 +155,19 @@ description: "From Leg Entanglement, switch to the Kneebar by releasing the foot
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Leg Entanglement",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Leg-Entanglement"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Leg-Entanglement/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Leg-Entanglement/Attacker"
     }
   ]
 }

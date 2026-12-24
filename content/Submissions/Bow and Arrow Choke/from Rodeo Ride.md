@@ -27,8 +27,8 @@ description: "From Rodeo Ride, the Bow and Arrow Choke takes a deep cross collar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Rodeo Ride", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rodeo-Ride" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Rodeo Ride", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rodeo-Ride" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "From Rodeo Ride, the Bow and Arrow Choke takes a deep cross collar
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Rodeo Ride",
   "description": "The Bow and Arrow Choke from Rodeo Ride is a gi blood choke that converts dynamic turtle-attack control into a deep cross-collar lapel grip, then uses opposing collar-pull and far-leg tension to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

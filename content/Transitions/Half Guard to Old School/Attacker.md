@@ -149,7 +149,7 @@ description: "Half Guard to Old School builds three controls: a lockdown figure 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

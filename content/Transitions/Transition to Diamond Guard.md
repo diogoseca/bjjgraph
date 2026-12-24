@@ -27,7 +27,7 @@ description: "The Transition to Diamond Guard breaks their posture in Closed Gua
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Transition to Diamond Guard", "item": "https://bjjgraph.org/Transitions/Transition-to-Diamond-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Transition to Diamond Guard breaks their posture in Closed Gua
   "@type": "DefinedTerm",
   "name": "Transition to Diamond Guard",
   "description": "Transition to Diamond Guard is a closed-guard entry where the bottom player swims an overhook on one of the opponent's arms then adds head control, building a posture-breaking diamond frame that opens triangle, omoplata, and kimura chains.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

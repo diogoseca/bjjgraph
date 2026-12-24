@@ -155,19 +155,19 @@ description: "Finishing the Heel Hook from Saddle means position first. Confirm 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Saddle/Attacker"
     }
   ]
 }

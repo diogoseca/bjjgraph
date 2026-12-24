@@ -27,7 +27,7 @@ description: "The Backstep from Reverse Half takes a seat belt grip while one le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from Reverse Half", "item": "https://bjjgraph.org/Transitions/Backstep-from-Reverse-Half" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Backstep from Reverse Half takes a seat belt grip while one le
   "@type": "DefinedTerm",
   "name": "Backstep from Reverse Half",
   "description": "Backstep from Reverse Half is a top-position back take where the passer swings the free leg behind an opponent caught in reverse half guard, then locks a seatbelt and inserts both hooks to finish in back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

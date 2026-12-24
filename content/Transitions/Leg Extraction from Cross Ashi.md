@@ -27,7 +27,7 @@ description: "Leg Extraction from Cross Ashi starts by straightening your trappe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction from Cross Ashi", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-from-Cross-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Leg Extraction from Cross Ashi starts by straightening your trappe
   "@type": "DefinedTerm",
   "name": "Leg Extraction from Cross Ashi",
   "description": "Leg Extraction from Cross Ashi is a bottom escape that defeats cross ashi-garami by clearing the opponent's outside leg cross to collapse the wedge, stripping the heel grip, then withdrawing the trapped leg to recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

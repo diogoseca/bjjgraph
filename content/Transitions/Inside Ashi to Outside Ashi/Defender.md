@@ -121,7 +121,7 @@ description: "Countering Inside Ashi to Outside Ashi, you use the moment their l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

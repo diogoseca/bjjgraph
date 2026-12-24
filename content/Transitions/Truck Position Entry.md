@@ -27,7 +27,7 @@ description: "The Truck Position Entry starts in Standing Back Control. When the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Truck Position Entry", "item": "https://bjjgraph.org/Transitions/Truck-Position-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Truck Position Entry starts in Standing Back Control. When the
   "@type": "DefinedTerm",
   "name": "Truck Position Entry",
   "description": "Truck Position Entry from standing back control is a no-gi transition where the top player threads a leg hook during the opponent's defensive descent to enter the Truck, bypassing turtle and opening the Twister system of spine and leg attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

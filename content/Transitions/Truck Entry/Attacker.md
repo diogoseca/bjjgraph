@@ -155,7 +155,7 @@ description: "The Truck Entry, from Turtle Top, builds a butterfly hook on their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

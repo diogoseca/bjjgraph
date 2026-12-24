@@ -27,7 +27,7 @@ description: "The Roll Escape from Russian Cowboy always rolls toward the leg wi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll Escape from Russian Cowboy", "item": "https://bjjgraph.org/Transitions/Roll-Escape-from-Russian-Cowboy" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Roll Escape from Russian Cowboy always rolls toward the leg wi
   "@type": "DefinedTerm",
   "name": "Roll Escape from Russian Cowboy",
   "description": "The Roll Escape from Russian Cowboy is a bottom-player escape that uses an explosive rotation toward the opponent's hook-free leg to dislodge single-hook back control and recover turtle, while risking a truck transition if rolled the wrong way.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

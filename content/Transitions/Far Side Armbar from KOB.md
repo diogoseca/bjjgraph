@@ -27,7 +27,7 @@ description: "The Far Side Armbar from KOB starts when their far arm pushes agai
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Far Side Armbar from KOB", "item": "https://bjjgraph.org/Transitions/Far-Side-Armbar-from-KOB" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Far Side Armbar from KOB starts when their far arm pushes agai
   "@type": "DefinedTerm",
   "name": "Far Side Armbar from KOB",
   "description": "The far side armbar from knee on belly is a top-position arm attack that isolates the opponent's far arm — exposed when they frame against knee pressure — and swings a leg over the head to enter armbar control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Half Guard to Double Jump catches a bottom player turning to turtl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Double Jump", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Double-Jump" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Half Guard to Double Jump catches a bottom player turning to turtl
   "@type": "DefinedTerm",
   "name": "Half Guard to Double Jump",
   "description": "Half Guard to Double Jump is a top-side transition that intercepts the opponent's turtle escape from half guard bottom, inserting bilateral leg hooks to seize Double Jump control and open immediate back-take attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

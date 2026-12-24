@@ -27,7 +27,7 @@ description: "Hip Escape to Turtle gets you out of a Body Triangle. Turn toward 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape to Turtle", "item": "https://bjjgraph.org/Transitions/Hip-Escape-to-Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Hip Escape to Turtle gets you out of a Body Triangle. Turn toward 
   "@type": "DefinedTerm",
   "name": "Hip Escape to Turtle",
   "description": "Hip Escape to Turtle is a body-triangle escape in which the trapped player turns toward the locked leg, shrimps to make space, pops the figure-four foot free, and frames into turtle before the lock can reset.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

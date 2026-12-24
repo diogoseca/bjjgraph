@@ -155,7 +155,7 @@ description: "Counter Sweep from Leg Entanglement starts on the bottom: as they 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

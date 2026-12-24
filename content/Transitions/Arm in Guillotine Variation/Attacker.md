@@ -155,7 +155,7 @@ description: "The Arm in Guillotine Variation changes your wrist angle once thei
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

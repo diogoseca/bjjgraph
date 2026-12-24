@@ -129,7 +129,7 @@ description: "Against Inside Sankaku to Saddle, you act as their legs open. Fram
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

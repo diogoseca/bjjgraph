@@ -129,7 +129,7 @@ description: "To stop a Shin to Shin Pull as they sit, pull your lead leg back a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

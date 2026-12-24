@@ -129,7 +129,7 @@ description: "Defending the Ankle Lock Finish, strip their grip before the forea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

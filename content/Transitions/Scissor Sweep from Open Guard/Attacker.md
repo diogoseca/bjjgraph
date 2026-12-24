@@ -155,7 +155,7 @@ description: "Scissor Sweep from Open Guard sets your top shin across their mids
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

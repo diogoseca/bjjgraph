@@ -129,19 +129,19 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Seat Belt Control Back",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Seat-Belt-Control-Back"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Seat-Belt-Control-Back/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Seat-Belt-Control-Back/Defender"
     }
   ]
 }

@@ -149,7 +149,7 @@ description: "Kneebar from Ushiro punishes a leg straightened to hide the heel. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

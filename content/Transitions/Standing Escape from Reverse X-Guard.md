@@ -27,7 +27,7 @@ description: "The Standing Escape from Reverse X-Guard controls their arms, wide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Escape from Reverse X-Guard", "item": "https://bjjgraph.org/Transitions/Standing-Escape-from-Reverse-X-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Standing Escape from Reverse X-Guard controls their arms, wide
   "@type": "DefinedTerm",
   "name": "Standing Escape from Reverse X-Guard",
   "description": "The Standing Escape from Reverse X-Guard is a top-player disengagement that breaks the bottom player's grips, strips both hooks in sequence, and extracts the trapped leg to return safely to neutral standing rather than risk a sweep or leg-lock entry.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -134,13 +134,13 @@ description: "Dogfight Position Bottom is won with the underhook and a steady fo
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Dogfight Position Bottom",
-      "item": "https://bjjgraph.org/Positions/Dogfight-Position-Bottom"
+      "item": "https://bjjgraph.org/Positions/Dogfight-Position/Bottom"
     }
   ]
 }

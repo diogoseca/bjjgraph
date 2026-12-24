@@ -27,7 +27,7 @@ description: "Hip Escape from Cross Body Ride frames on their hip before anythin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape from Cross Body Ride", "item": "https://bjjgraph.org/Transitions/Hip-Escape-from-Cross-Body-Ride" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Hip Escape from Cross Body Ride frames on their hip before anythin
   "@type": "DefinedTerm",
   "name": "Hip Escape from Cross Body Ride",
   "description": "The Hip Escape from Cross Body Ride is a bottom-turtle escape that uses an explosive lateral shrimp against a frame on the rider's hip to create space and recover turtle or half guard before the back take completes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

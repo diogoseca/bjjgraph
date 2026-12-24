@@ -141,13 +141,13 @@ description: "Half Guard Top has a leg caught, but the weight is on your side. W
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Half Guard Top",
-      "item": "https://bjjgraph.org/Positions/Half-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Top"
     }
   ]
 }

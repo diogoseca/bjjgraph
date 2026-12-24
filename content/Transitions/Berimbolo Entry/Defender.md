@@ -135,7 +135,7 @@ description: "Against the Berimbolo Entry, keep your hips square and weight cent
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

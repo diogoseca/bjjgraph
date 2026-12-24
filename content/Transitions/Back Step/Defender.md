@@ -129,7 +129,7 @@ description: "Holding Outside Ashi-Garami against the Back Step, tighten your le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

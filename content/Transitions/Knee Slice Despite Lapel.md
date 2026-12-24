@@ -27,7 +27,7 @@ description: "Knee Slice Despite Lapel passes a lapel guard without stripping it
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice Despite Lapel", "item": "https://bjjgraph.org/Transitions/Knee-Slice-Despite-Lapel" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Knee Slice Despite Lapel passes a lapel guard without stripping it
   "@type": "DefinedTerm",
   "name": "Knee Slice Despite Lapel",
   "description": "Knee Slice Despite Lapel is a gi guard pass that completes a knee cut through worm, squid, or hybrid lapel configurations by partially clearing the fabric, then slicing tangent to the remaining restriction rather than fighting straight through it.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -149,7 +149,7 @@ description: "Re-Guard from Headquarters rebuilds Open Guard from under their pa
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

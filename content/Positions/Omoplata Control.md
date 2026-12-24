@@ -27,7 +27,7 @@ description: "Omoplata Control threads one leg over a trapped shoulder and acros
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Omoplata Control", "item": "https://bjjgraph.org/Positions/Omoplata-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Omoplata Control threads one leg over a trapped shoulder and acros
   "@type": "DefinedTerm",
   "name": "Omoplata Control",
   "description": "Omoplata Control is a leg-based shoulder-lock position where one leg threads over the opponent's trapped shoulder and across their back, isolating the arm to threaten the omoplata submission while opening sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

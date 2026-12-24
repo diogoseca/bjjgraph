@@ -155,7 +155,7 @@ description: "With Stack Defense from Omoplata, you answer their forward drive f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

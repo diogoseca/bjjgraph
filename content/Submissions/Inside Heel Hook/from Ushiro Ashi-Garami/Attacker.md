@@ -155,19 +155,19 @@ description: "When they spin out of Ashi Garami, follow into the Inside Heel Hoo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Heel Hook from Ushiro Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Ushiro-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Ushiro-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Ushiro-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Ushiro-Ashi-Garami/Attacker"
     }
   ]
 }

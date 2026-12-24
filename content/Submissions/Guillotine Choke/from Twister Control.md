@@ -27,8 +27,8 @@ description: "The Guillotine Choke from Twister Control waits for them to turn i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Twister Control", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Twister-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Twister Control", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Twister-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Guillotine Choke from Twister Control waits for them to turn i
   "@type": "DefinedTerm",
   "name": "Guillotine Choke from Twister Control",
   "description": "The Guillotine Choke from Twister Control is a 10th Planet blood choke that catches the opponent's neck as they turn into you to escape the spinal twist, threading a forearm under the chin to compress the carotids while leg entanglement denies their posture defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

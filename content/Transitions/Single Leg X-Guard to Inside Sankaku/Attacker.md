@@ -142,7 +142,7 @@ description: "Single Leg X-Guard to Inside Sankaku asks you to lift them off the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

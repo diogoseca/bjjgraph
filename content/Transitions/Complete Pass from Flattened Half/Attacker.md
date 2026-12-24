@@ -155,7 +155,7 @@ description: "The Complete Pass from Flattened Half asks you, on top, to check t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

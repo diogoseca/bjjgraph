@@ -27,7 +27,7 @@ description: "Kimura Defense starts at the wrist, with your elbow tight to your 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura Defense", "item": "https://bjjgraph.org/Transitions/Kimura-Defense" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Kimura Defense starts at the wrist, with your elbow tight to your 
   "@type": "DefinedTerm",
   "name": "Kimura Defense",
   "description": "Kimura Defense is the systematic set of escapes and counters against the figure-four shoulder lock, layering early grip fighting, arm-circling with the lock, and base-attacking rolls to free the trapped arm or reverse the Kimura Trap into your own offense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Toe Hold Control isolates the opponent's foot in a figure four gri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Toe Hold Control", "item": "https://bjjgraph.org/Positions/Toe-Hold-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Toe Hold Control isolates the opponent's foot in a figure four gri
   "@type": "DefinedTerm",
   "name": "Toe Hold Control",
   "description": "Toe Hold Control is a leg entanglement position where the attacker figure-fours and isolates the opponent's foot to apply rotational pressure on the ankle, threatening a toe hold finish while chaining to other leg locks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Rodeo Ride to Back Control moves you from a sideways ride to chest
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rodeo Ride to Back Control", "item": "https://bjjgraph.org/Transitions/Rodeo-Ride-to-Back-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Rodeo Ride to Back Control moves you from a sideways ride to chest
   "@type": "DefinedTerm",
   "name": "Rodeo Ride to Back Control",
   "description": "Rodeo Ride to Back Control is a turtle-attack transition in which the top player converts dynamic riding pressure into full back control by sequentially inserting both hooks and locking a seat belt grip behind a turtled opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

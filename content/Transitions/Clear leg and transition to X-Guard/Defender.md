@@ -129,7 +129,7 @@ description: "From the top of Leg Knot, you stop Clear leg and transition to X-G
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

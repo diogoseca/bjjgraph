@@ -27,8 +27,8 @@ description: "The Toe Hold from Toe Hold Control starts with the hold already se
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Toe Hold Control", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Toe-Hold-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Toe Hold Control", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Toe-Hold-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Toe Hold from Toe Hold Control starts with the hold already se
   "@type": "DefinedTerm",
   "name": "Toe Hold from Toe Hold Control",
   "description": "The toe hold from Toe Hold Control is a rotational ankle lock finished from an established leg entanglement by figure-fouring the opponent's trapped foot and turning it inward while chest pressure pins the shin against escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

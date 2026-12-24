@@ -27,8 +27,8 @@ description: "The North-South Choke from Kuzure Kesa Gatame keeps your chest on 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Kuzure-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "North-South Choke from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Kuzure-Kesa-Gatame" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The North-South Choke from Kuzure Kesa Gatame keeps your chest on 
   "@type": "DefinedTerm",
   "name": "North-South Choke from Kuzure Kesa Gatame",
   "description": "The North-South Choke from Kuzure Kesa Gatame is a high-percentage blood choke entered directly from the scarf-hold pin, using the already-trapped near arm and pre-loaded shoulder to compress both carotid arteries as you slide to north-south.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

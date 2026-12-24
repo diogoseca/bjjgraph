@@ -27,7 +27,7 @@ description: "Frame and Shrimp from S Mount first hides your threatened arm by g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Shrimp from S Mount", "item": "https://bjjgraph.org/Transitions/Frame-and-Shrimp-from-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Frame and Shrimp from S Mount first hides your threatened arm by g
   "@type": "DefinedTerm",
   "name": "Frame and Shrimp from S Mount",
   "description": "Frame and Shrimp from S Mount is a fundamental bottom escape that uses forearm frames against the opponent's hips combined with lateral shrimping to create space, insert a knee, and recover half guard from this armbar-threatening position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

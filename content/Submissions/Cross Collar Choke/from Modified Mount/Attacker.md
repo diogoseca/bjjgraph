@@ -149,19 +149,19 @@ description: "The Cross Collar Choke from Modified Mount has you feed one collar
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Modified Mount",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Modified-Mount"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Modified-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Modified-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Modified-Mount/Attacker"
     }
   ]
 }

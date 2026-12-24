@@ -155,19 +155,19 @@ description: "The Gift Wrap Armbar asks you to hold their trapped arm while your
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Gift Wrap Armbar from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap/Attacker"
     }
   ]
 }

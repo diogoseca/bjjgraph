@@ -27,7 +27,7 @@ description: "The Stack Pass from Mission Control drives your hips forward with 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass from Mission Control", "item": "https://bjjgraph.org/Transitions/Stack-Pass-from-Mission-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Stack Pass from Mission Control drives your hips forward with 
   "@type": "DefinedTerm",
   "name": "Stack Pass from Mission Control",
   "description": "The Stack Pass from Mission Control is a top-player escape that drives forward stacking pressure to fold the bottom player's hips over their shoulders, collapsing the rubber guard's high-guard structure and advancing into half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Kimura Sweep holds a figure four from Closed Guard. Pull the e
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura Sweep", "item": "https://bjjgraph.org/Transitions/Kimura-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Kimura Sweep holds a figure four from Closed Guard. Pull the e
   "@type": "DefinedTerm",
   "name": "Kimura Sweep",
   "description": "The Kimura Sweep is a Closed Guard reversal that traps the opponent's arm in a figure-four grip and uses it as a lever to roll them over into Mount, forcing a sweep-or-submit dilemma.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

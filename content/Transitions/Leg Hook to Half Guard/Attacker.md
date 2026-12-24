@@ -155,7 +155,7 @@ description: "Leg Hook to Half Guard moves your weight off the hooked leg a litt
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

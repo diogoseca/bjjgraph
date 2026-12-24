@@ -155,7 +155,7 @@ description: "Pass Vaporizer Position takes you out of the Vaporizer from on top
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

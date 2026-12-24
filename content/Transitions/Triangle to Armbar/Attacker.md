@@ -155,7 +155,7 @@ description: "Triangle to Armbar turns a defended choke into an arm attack. Take
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

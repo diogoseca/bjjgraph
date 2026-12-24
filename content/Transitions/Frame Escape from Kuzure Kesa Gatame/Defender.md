@@ -121,7 +121,7 @@ description: "Holding Kuzure Kesa Gatame against the Frame Escape, you stay low 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

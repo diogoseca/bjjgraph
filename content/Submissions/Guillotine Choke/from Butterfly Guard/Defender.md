@@ -129,19 +129,19 @@ description: "Defend the Guillotine Choke from Butterfly Guard. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Butterfly Guard",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Butterfly-Guard"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Butterfly-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Butterfly-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Butterfly-Guard/Defender"
     }
   ]
 }

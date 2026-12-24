@@ -140,13 +140,13 @@ description: "Z-Lock Half Guard Bottom pulls both ways: the lockdown drags the a
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Z-Lock Half Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Z-Lock-Half-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Z-Lock-Half-Guard/Bottom"
     }
   ]
 }

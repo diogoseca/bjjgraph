@@ -128,13 +128,13 @@ description: "Twister Control Top begins with the leg trap; hold that above all.
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Twister Control Top",
-      "item": "https://bjjgraph.org/Positions/Twister-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Twister-Control/Top"
     }
   ]
 }

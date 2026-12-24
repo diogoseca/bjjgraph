@@ -27,7 +27,7 @@ description: "A Body Lock Takedown from Clinch clasps your hands around their ri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Body Lock Takedown from Clinch", "item": "https://bjjgraph.org/Transitions/Body-Lock-Takedown-from-Clinch" }
   ]
 }
@@ -77,7 +77,7 @@ description: "A Body Lock Takedown from Clinch clasps your hands around their ri
   "@type": "DefinedTerm",
   "name": "Body Lock Takedown from Clinch",
   "description": "The Body Lock Takedown from Clinch is a chest-to-chest wrestling takedown where you clasp your hands around the opponent's torso at rib level and drive at a 45-degree angle to collapse their base, landing in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The RDLR Pass clears the Reverse De La Riva hook and shuts down th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "RDLR Pass", "item": "https://bjjgraph.org/Transitions/RDLR-Pass" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The RDLR Pass clears the Reverse De La Riva hook and shuts down th
   "@type": "DefinedTerm",
   "name": "RDLR Pass",
   "description": "The RDLR Pass is a top-side guard pass against Reverse De La Riva that breaks the ankle grip, clears the inverted hook, and circles into side control while neutralizing berimbolo and kiss-of-the-dragon back-take threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

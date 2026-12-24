@@ -121,19 +121,19 @@ description: "Defend and escape the belly down armbar from mounted crucifix. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Crucifix/Defender"
     }
   ]
 }

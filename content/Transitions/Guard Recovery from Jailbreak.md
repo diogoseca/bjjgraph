@@ -27,7 +27,7 @@ description: "Guard Recovery from Jailbreak is for a stalled roll. Check where y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Jailbreak", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Jailbreak" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Guard Recovery from Jailbreak is for a stalled roll. Check where y
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Jailbreak",
   "description": "Guard Recovery from Jailbreak is a defensive transition where the bottom player, after a stalled Jailbreak escape, uses post-inversion framing and hip escapes to reinsert legs and rebuild open guard before the passer consolidates side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

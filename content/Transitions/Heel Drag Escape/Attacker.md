@@ -155,7 +155,7 @@ description: "For the Heel Drag Escape, you frame on their hips under Mount, bum
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

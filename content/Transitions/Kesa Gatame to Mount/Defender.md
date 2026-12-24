@@ -129,7 +129,7 @@ description: "Defending Kesa Gatame to Mount, you watch for their head control l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

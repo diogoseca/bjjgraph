@@ -27,7 +27,7 @@ description: "Triangle from Spider Guard pushes one arm away with your foot whil
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle from Spider Guard", "item": "https://bjjgraph.org/Transitions/Triangle-from-Spider-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Triangle from Spider Guard pushes one arm away with your foot whil
   "@type": "DefinedTerm",
   "name": "Triangle from Spider Guard",
   "description": "Triangle from Spider Guard is a gi guard attack that converts double-sleeve and bicep control into a triangle choke by pushing one arm away, pulling the other across your centerline, and swinging a leg over the opponent's shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

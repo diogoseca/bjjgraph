@@ -149,19 +149,19 @@ description: "Your cross face and hip control come first in the Side Control Ame
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Side-Control/Attacker"
     }
   ]
 }

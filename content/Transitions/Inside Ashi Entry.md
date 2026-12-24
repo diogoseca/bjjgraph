@@ -27,7 +27,7 @@ description: "Inside Ashi Entry threads your inside leg across their near hip fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Ashi Entry", "item": "https://bjjgraph.org/Transitions/Inside-Ashi-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Inside Ashi Entry threads your inside leg across their near hip fr
   "@type": "DefinedTerm",
   "name": "Inside Ashi Entry",
   "description": "Inside Ashi Entry is a leg-entanglement entry from open guard where you thread your inside leg across the opponent's near hip to establish Inside Ashi-Garami, opening direct access to straight ankle locks and inside heel hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

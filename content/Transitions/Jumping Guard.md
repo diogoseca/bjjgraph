@@ -27,7 +27,7 @@ description: "Jumping Guard goes from standing to Closed Guard in one leap. Grip
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Jumping Guard", "item": "https://bjjgraph.org/Transitions/Jumping-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Jumping Guard goes from standing to Closed Guard in one leap. Grip
   "@type": "DefinedTerm",
   "name": "Jumping Guard",
   "description": "Jumping Guard is an explosive standing guard pull in which the attacker jumps onto an upright opponent and wraps both legs around their torso, locking closed guard in a single committed motion to instantly close distance and force ground engagement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

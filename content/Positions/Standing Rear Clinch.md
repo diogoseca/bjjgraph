@@ -27,7 +27,7 @@ description: "Standing Rear Clinch is back control on the feet, chest to back. O
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Rear Clinch", "item": "https://bjjgraph.org/Positions/Standing-Rear-Clinch" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Standing Rear Clinch is back control on the feet, chest to back. O
   "@type": "DefinedTerm",
   "name": "Standing Rear Clinch",
   "description": "Standing Rear Clinch is a dominant standing control position in which one grappler attaches chest-to-back behind a standing opponent—via seatbelt, body lock, or collar ties—to set up rear takedowns, back control, and standing chokes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

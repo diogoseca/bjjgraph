@@ -115,7 +115,7 @@ description: "Against the Roll from Vaporizer, you are the top player. Sprawl to
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

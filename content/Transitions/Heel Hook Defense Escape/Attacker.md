@@ -161,7 +161,7 @@ description: "The Heel Hook Defense Escape works from under Cross Ashi-Garami. C
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

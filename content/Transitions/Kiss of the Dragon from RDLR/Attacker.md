@@ -155,7 +155,7 @@ description: "Kiss of the Dragon from RDLR angles your hips under them before yo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

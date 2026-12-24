@@ -155,7 +155,7 @@ description: "Snap Down to Front Headlock takes the back of the head and a secon
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

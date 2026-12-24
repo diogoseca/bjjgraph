@@ -27,7 +27,7 @@ description: "Mat Return from Standing Rear Clinch takes a standing opponent dow
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mat Return from Standing Rear Clinch", "item": "https://bjjgraph.org/Transitions/Mat-Return-from-Standing-Rear-Clinch" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Mat Return from Standing Rear Clinch takes a standing opponent dow
   "@type": "DefinedTerm",
   "name": "Mat Return from Standing Rear Clinch",
   "description": "The mat return from standing rear clinch is a wrestling-based takedown that drags a standing opponent to the mat while preserving chest-to-back rear control, turning a low-scoring standing clinch into ground back control with hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

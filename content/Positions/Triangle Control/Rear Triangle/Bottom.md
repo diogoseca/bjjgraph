@@ -134,13 +134,13 @@ description: "Rear Triangle Bottom is an emergency: the choke is nearly on. Fix 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Triangle Bottom",
-      "item": "https://bjjgraph.org/Positions/Rear-Triangle-Bottom"
+      "item": "https://bjjgraph.org/Positions/Triangle-Control/Rear-Triangle/Bottom"
     }
   ]
 }

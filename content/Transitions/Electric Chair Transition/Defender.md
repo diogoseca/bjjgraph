@@ -137,7 +137,7 @@ description: "On top in Lockdown, you block the Electric Chair Transition with a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

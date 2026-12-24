@@ -122,13 +122,13 @@ description: "Zombie bottom perspective: Maintain posture control while freeing 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Zombie Bottom",
-      "item": "https://bjjgraph.org/Positions/Zombie-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Zombie/Bottom"
     }
   ]
 }

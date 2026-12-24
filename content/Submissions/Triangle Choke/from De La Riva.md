@@ -27,8 +27,8 @@ description: "The Triangle Choke from De La Riva uses the hook to tip the oppone
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from De La Riva", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-De-La-Riva" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from De La Riva", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-De-La-Riva" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Triangle Choke from De La Riva uses the hook to tip the oppone
   "@type": "DefinedTerm",
   "name": "Triangle Choke from De La Riva",
   "description": "The Triangle Choke from De La Riva is a blood choke that uses the De La Riva hook to off-balance the opponent and swing a leg over their shoulder, trapping the head and one arm to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

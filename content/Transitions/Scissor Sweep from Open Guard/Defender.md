@@ -121,7 +121,7 @@ description: "When you feel their shin on your middle, the Scissor Sweep from Op
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

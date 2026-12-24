@@ -27,7 +27,7 @@ description: "The X-Guard Elevation Sweep goes from Inverted Guard to Mount. The
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "X-Guard Elevation Sweep", "item": "https://bjjgraph.org/Transitions/X-Guard-Elevation-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The X-Guard Elevation Sweep goes from Inverted Guard to Mount. The
   "@type": "DefinedTerm",
   "name": "X-Guard Elevation Sweep",
   "description": "X-Guard Elevation Sweep is a high-amplitude reversal from Inverted Guard where the bottom player threads X-Guard hooks beneath a standing opponent and explosively extends the hips to topple them backward, landing directly in Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

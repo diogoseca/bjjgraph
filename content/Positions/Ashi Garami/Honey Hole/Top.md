@@ -140,13 +140,13 @@ description: "Honey Hole Top means you face the opponent with their leg held bet
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Honey Hole Top",
-      "item": "https://bjjgraph.org/Positions/Honey-Hole-Top"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Honey-Hole/Top"
     }
   ]
 }

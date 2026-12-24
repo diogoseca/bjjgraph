@@ -155,7 +155,7 @@ description: "Standing Up from Inside Ashi is a reset from the bottom. Time it w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

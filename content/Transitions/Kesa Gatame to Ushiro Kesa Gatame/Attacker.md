@@ -155,7 +155,7 @@ description: "Kesa Gatame to Ushiro Kesa Gatame begins as you release the head. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

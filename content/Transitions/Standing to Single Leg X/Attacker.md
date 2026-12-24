@@ -149,7 +149,7 @@ description: "Standing to Single Leg X is a guard pull. Take their sleeve or wri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,7 +155,7 @@ description: "In Heel Strip from Ashi Garami, you find the hand that holds your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

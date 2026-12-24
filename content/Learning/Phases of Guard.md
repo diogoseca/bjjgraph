@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "guard", "guard-retention", "guard-maintenance", "enga
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Know what your guard needs", "item": "https://bjjgraph.org/Learning/Phases-of-Guard"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "strategy", "guard", "guard-retention", "guard-maintenance", "enga
   "@type": "DefinedTerm",
   "name": "Know what your guard needs",
   "description": "Guard play shifts between making connections, using them to attack, and recovering them when a pass threatens.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

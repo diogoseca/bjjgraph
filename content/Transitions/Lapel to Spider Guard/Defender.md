@@ -129,7 +129,7 @@ description: "Lapel to Spider Guard comes right after you strip their lapel. Pas
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

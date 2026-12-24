@@ -129,7 +129,7 @@ description: "On top, defend the Lapel Omoplata Entry by pulling your posting ar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

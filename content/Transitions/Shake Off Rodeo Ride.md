@@ -27,7 +27,7 @@ description: "The Shake Off Rodeo Ride waits for light pressure, then pops your 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shake Off Rodeo Ride", "item": "https://bjjgraph.org/Transitions/Shake-Off-Rodeo-Ride" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Shake Off Rodeo Ride waits for light pressure, then pops your 
   "@type": "DefinedTerm",
   "name": "Shake Off Rodeo Ride",
   "description": "The Shake Off Rodeo Ride is a low-commitment turtle escape where the bottom player generates an explosive upward-and-lateral hip pop to dislodge the rider's dynamic control and reset to a clean, neutral turtle position for guard recovery.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

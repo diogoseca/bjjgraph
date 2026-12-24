@@ -129,7 +129,7 @@ description: "Against Lasso Guard to Russian Leg Lasso, watch for them letting g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

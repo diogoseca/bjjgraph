@@ -140,13 +140,13 @@ description: "Butterfly Hook Control Bottom wedges your feet inside their thighs
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Butterfly Hook Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Butterfly-Hook-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Butterfly-Guard/Butterfly-Hook-Control/Bottom"
     }
   ]
 }

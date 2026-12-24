@@ -149,7 +149,7 @@ description: "Reverse the entanglement to Outside Ashi turns Leg Knot defense in
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

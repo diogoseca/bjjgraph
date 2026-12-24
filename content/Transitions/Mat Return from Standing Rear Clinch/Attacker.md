@@ -155,7 +155,7 @@ description: "The Mat Return from Standing Rear Clinch lands with your chest on 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

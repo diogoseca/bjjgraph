@@ -121,7 +121,7 @@ description: "As the Butterfly Pass comes at your guard, sit upright and keep li
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

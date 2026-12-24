@@ -129,7 +129,7 @@ description: "As they go from SLX to Ashi Garami on your leg, strip the heel gri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

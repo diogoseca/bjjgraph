@@ -155,7 +155,7 @@ description: "Side Control to Kuzure Kesa Gatame hinges on the arm. Free it, lif
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

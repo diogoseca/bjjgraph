@@ -141,13 +141,13 @@ description: "Inside Sankaku Top holds their leg in your figure-four with the hi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Sankaku Top",
-      "item": "https://bjjgraph.org/Positions/Inside-Sankaku-Top"
+      "item": "https://bjjgraph.org/Positions/Inside-Sankaku/Top"
     }
   ]
 }

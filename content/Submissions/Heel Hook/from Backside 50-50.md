@@ -27,8 +27,8 @@ description: "The Heel Hook from Backside 50-50 is a counter from underneath. Wh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Backside-50-50" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Heel Hook from Backside 50-50 is a counter from underneath. Wh
   "@type": "DefinedTerm",
   "name": "Heel Hook from Backside 50-50",
   "description": "The heel hook from Backside 50-50 is an opportunistic inside heel hook attacked from the disadvantaged bottom of the entanglement, exploiting moments when the top player commits to passing or back control to rotationally break the knee.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

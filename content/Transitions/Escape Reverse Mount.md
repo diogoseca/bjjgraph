@@ -27,7 +27,7 @@ description: "Escape Reverse Mount starts by guarding your collar. You shrimp to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Reverse Mount", "item": "https://bjjgraph.org/Transitions/Escape-Reverse-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Escape Reverse Mount starts by guarding your collar. You shrimp to
   "@type": "DefinedTerm",
   "name": "Escape Reverse Mount",
   "description": "Escape Reverse Mount is a bottom-position guard recovery where you protect your neck, hip-escape to build an angle, then turn to face the opponent and trap a leg—recovering half guard out of the reverse-facing mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

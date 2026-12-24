@@ -161,7 +161,7 @@ description: "The Foot Grab Sweep pairs a sleeve grip with a quick hand to their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

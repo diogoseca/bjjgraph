@@ -155,7 +155,7 @@ description: "Open Guard to Feet on Hips Guard lifts your hips first, then sets 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

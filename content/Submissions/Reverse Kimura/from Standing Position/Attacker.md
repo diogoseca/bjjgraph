@@ -149,19 +149,19 @@ description: "The Reverse Kimura from Standing Position grips your wrist in fron
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Kimura from Standing Position",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura-from-Standing-Position"
+      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura/from-Standing-Position"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura-from-Standing-Position/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura/from-Standing-Position/Attacker"
     }
   ]
 }

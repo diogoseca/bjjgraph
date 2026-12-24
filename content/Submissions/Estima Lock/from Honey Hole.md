@@ -27,8 +27,8 @@ description: "The Estima Lock from Honey Hole catches the foot when the heel is 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Estima Lock from Honey Hole", "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Estima Lock from Honey Hole", "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Honey-Hole" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Estima Lock from Honey Hole catches the foot when the heel is 
   "@type": "DefinedTerm",
   "name": "Estima Lock from Honey Hole",
   "description": "The Estima Lock from Honey Hole is a foot lock that forces the trapped foot into extreme dorsiflexion using the forearm as a fulcrum across the front of the ankle, punishing opponents who commit fully to hiding their heel.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

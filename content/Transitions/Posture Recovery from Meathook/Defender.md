@@ -121,7 +121,7 @@ description: "When the top player tries Posture Recovery from Meathook, tighten 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

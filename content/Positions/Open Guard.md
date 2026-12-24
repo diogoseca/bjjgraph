@@ -27,7 +27,7 @@ description: "Open Guard is a bottom guard with the legs unlocked. Feet, shins a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard", "item": "https://bjjgraph.org/Positions/Open-Guard" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Open Guard is a bottom guard with the legs unlocked. Feet, shins a
   "@type": "DefinedTerm",
   "name": "Open Guard",
   "description": "Open Guard is any bottom guard where the legs stay unlocked and active, using feet, shins, and knees as frames to manage distance, create angles, and launch sweeps or submissions while denying the pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

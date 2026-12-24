@@ -27,7 +27,7 @@ description: "The Boston Crab comes from catch wrestling. Both legs are trapped 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Boston Crab", "item": "https://bjjgraph.org/Submissions/Boston-Crab" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Boston Crab comes from catch wrestling. Both legs are trapped 
   "@type": "DefinedTerm",
   "name": "Boston Crab",
   "description": "The Boston Crab is a catch-wrestling spinal compression submission in which the attacker traps both of an opponent's legs from behind and sits back, bowing their lumbar spine and hip flexors into a forced, painful arch until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

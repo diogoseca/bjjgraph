@@ -27,7 +27,7 @@ description: "Guard Pass from Leg Entanglement leaves the leg locks behind. You 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pass from Leg Entanglement", "item": "https://bjjgraph.org/Transitions/Guard-Pass-from-Leg-Entanglement" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Guard Pass from Leg Entanglement leaves the leg locks behind. You 
   "@type": "DefinedTerm",
   "name": "Guard Pass from Leg Entanglement",
   "description": "The Guard Pass from Leg Entanglement is a top-position transition in which the passer safely extracts their trapped leg, clears the opponent's hooks, and advances to side control rather than trading leg-lock attacks from the entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Bridge from Technical Mount aims at their inside leg, never th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge from Technical Mount", "item": "https://bjjgraph.org/Transitions/Bridge-from-Technical-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Bridge from Technical Mount aims at their inside leg, never th
   "@type": "DefinedTerm",
   "name": "Bridge from Technical Mount",
   "description": "The Bridge from Technical Mount is a bottom-player escape that drives explosive hip extension toward the opponent's weaker inside-leg side—timed to their forward weight shifts during submission attempts—to create space for recovering half guard or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The North-South Choke looks like a heavy pin. Your bicep and shoul
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "North-South Choke", "item": "https://bjjgraph.org/Submissions/North-South-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The North-South Choke looks like a heavy pin. Your bicep and shoul
   "@type": "DefinedTerm",
   "name": "North-South Choke",
   "description": "The North-South Choke is a body-pressure blood choke finished from North-South and related top pins, burying the attacker's bicep and shoulder into both carotid arteries with bodyweight rather than a visible arm wrap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

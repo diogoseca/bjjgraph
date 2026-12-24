@@ -155,7 +155,7 @@ description: "For Side Control to Kesa Gatame, slide your crossface into a head 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

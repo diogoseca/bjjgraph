@@ -27,7 +27,7 @@ description: "Defense from Standing Rear Clinch fights their clasped hands first
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Defense from Standing Rear Clinch", "item": "https://bjjgraph.org/Transitions/Defense-from-Standing-Rear-Clinch" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Defense from Standing Rear Clinch fights their clasped hands first
   "@type": "DefinedTerm",
   "name": "Defense from Standing Rear Clinch",
   "description": "Defense from Standing Rear Clinch is the escape sequence a grappler uses to break an opponent's standing chest-to-back control by fighting the grip, lowering the base, and creating hip angle to turn, throw, or disengage before a takedown or standing choke lands.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

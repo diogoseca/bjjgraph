@@ -27,7 +27,7 @@ description: "Twister Control is a no-gi position that traps one leg and twists 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Twister Control", "item": "https://bjjgraph.org/Positions/Twister-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Twister Control is a no-gi position that traps one leg and twists 
   "@type": "DefinedTerm",
   "name": "Twister Control",
   "description": "Twister Control is a 10th Planet no-gi position that traps one of the opponent's legs while torquing their spine into rotation, simultaneously exposing the back and opening the twister, leg locks, and neck attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -140,13 +140,13 @@ description: "Deep Half Guard Bottom gets you right under the hips with a deep u
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Deep Half Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Deep-Half-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Deep-Half-Guard/Bottom"
     }
   ]
 }

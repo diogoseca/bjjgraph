@@ -155,7 +155,7 @@ description: "The Ashi Garami Escape is worked from on top. Sit up, keep your to
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

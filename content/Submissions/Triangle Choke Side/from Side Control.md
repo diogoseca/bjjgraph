@@ -27,8 +27,8 @@ description: "The Triangle Choke Side from Side Control traps their near arm acr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke Side from Side Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke Side from Side Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-Side/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Triangle Choke Side from Side Control traps their near arm acr
   "@type": "DefinedTerm",
   "name": "Triangle Choke Side from Side Control",
   "description": "The Triangle Choke Side from Side Control is a blood choke where the top player traps the opponent's near arm across their neck and locks a figure-four from a perpendicular angle, compressing both carotid arteries to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

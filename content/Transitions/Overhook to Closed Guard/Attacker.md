@@ -155,7 +155,7 @@ description: "Overhook to Closed Guard keeps the whizzer while you hold their fr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

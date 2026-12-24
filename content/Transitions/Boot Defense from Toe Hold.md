@@ -27,7 +27,7 @@ description: "Boot Defense from Toe Hold points your toes and turns the foot inw
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Boot Defense from Toe Hold", "item": "https://bjjgraph.org/Transitions/Boot-Defense-from-Toe-Hold" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Boot Defense from Toe Hold points your toes and turns the foot inw
   "@type": "DefinedTerm",
   "name": "Boot Defense from Toe Hold",
   "description": "Boot Defense from Toe Hold is a leg-lock escape where the trapped player plantarflexes and internally rotates the foot into a rigid, boot-like structure that resists the toe hold's rotational torque, buying time to grip-fight and extract the leg.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

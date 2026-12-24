@@ -27,7 +27,7 @@ description: "The Escape from Rodeo Ride fights their grip on your near arm, kno
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape from Rodeo Ride", "item": "https://bjjgraph.org/Transitions/Escape-from-Rodeo-Ride" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Escape from Rodeo Ride fights their grip on your near arm, kno
   "@type": "DefinedTerm",
   "name": "Escape from Rodeo Ride",
   "description": "The Escape from Rodeo Ride is a dynamic turtle-defense transition where the bottom player strips the rider's near-arm control and exploits weight shifts to collapse their base, rotating underneath into side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

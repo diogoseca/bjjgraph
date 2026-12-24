@@ -27,8 +27,8 @@ description: "The Outside Heel Hook from Leg Entanglement sets your angle to the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Leg Entanglement", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Leg-Entanglement" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Leg Entanglement", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Leg-Entanglement" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Outside Heel Hook from Leg Entanglement sets your angle to the
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook from Leg Entanglement",
   "description": "The Outside Heel Hook from Leg Entanglement is a rotational knee submission applied from ashi garami, cupping the opponent's heel and rotating it laterally to torque the knee ligaments while hip extension and full-body rotation generate the finishing force.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

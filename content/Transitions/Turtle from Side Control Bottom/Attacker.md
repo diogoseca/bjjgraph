@@ -155,7 +155,7 @@ description: "With Turtle from Side Control Bottom, your frame makes space befor
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

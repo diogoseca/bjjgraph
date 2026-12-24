@@ -129,19 +129,19 @@ description: "Caught in the Estima Lock from Estima Lock Control, turn your ankl
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Estima Lock from Estima Lock Control",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Estima-Lock-Control"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Estima-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Estima-Lock-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Estima-Lock-Control/Defender"
     }
   ]
 }

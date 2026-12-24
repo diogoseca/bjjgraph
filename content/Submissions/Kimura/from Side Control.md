@@ -27,8 +27,8 @@ description: "The Kimura from Side Control goes for the near arm under chest pre
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Side Control", "item": "https://bjjgraph.org/Submissions/Kimura-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Side Control", "item": "https://bjjgraph.org/Submissions/Kimura/from-Side-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kimura from Side Control goes for the near arm under chest pre
   "@type": "DefinedTerm",
   "name": "Kimura from Side Control",
   "description": "The Kimura from Side Control is a figure-four shoulder lock from the dominant side-control pin, isolating the opponent's near arm and combining elbow elevation with rotation of the forearm behind the back to torque the shoulder and force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "Honey Hole, also called Inside Sankaku or the Saddle, traps a leg 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Honey Hole", "item": "https://bjjgraph.org/Positions/Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Honey Hole", "item": "https://bjjgraph.org/Positions/Ashi-Garami/Honey-Hole" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Honey Hole, also called Inside Sankaku or the Saddle, traps a leg 
   "@type": "DefinedTerm",
   "name": "Honey Hole",
   "description": "Honey Hole is a dominant inside leg entanglement (inside sankaku) where one player traps the opponent's leg in an inside leg triangle, pinning the hip and unlocking direct heel hook, kneebar, and toe hold attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

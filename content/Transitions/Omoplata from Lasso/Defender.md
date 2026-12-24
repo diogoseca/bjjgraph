@@ -129,7 +129,7 @@ description: "Stop the Omoplata from Lasso as their hips begin to turn. Posture 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

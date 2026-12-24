@@ -149,7 +149,7 @@ description: "Leg Weave Pass (attacker): Thread the arm through the available le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

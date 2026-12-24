@@ -149,7 +149,7 @@ description: "The Kneebar from Backside 50-50 pins their hip first. Lock your le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

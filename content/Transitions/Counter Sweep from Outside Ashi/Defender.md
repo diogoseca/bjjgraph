@@ -129,7 +129,7 @@ description: "Defend and prevent the counter sweep from outside ashi-garami. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

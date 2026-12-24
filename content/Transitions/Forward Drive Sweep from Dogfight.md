@@ -27,7 +27,7 @@ description: "The Forward Drive Sweep from Dogfight needs a deep underhook and t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Forward Drive Sweep from Dogfight", "item": "https://bjjgraph.org/Transitions/Forward-Drive-Sweep-from-Dogfight" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Forward Drive Sweep from Dogfight needs a deep underhook and t
   "@type": "DefinedTerm",
   "name": "Forward Drive Sweep from Dogfight",
   "description": "The Forward Drive Sweep from Dogfight is a power half guard sweep where the bottom player uses a deep underhook and explosive forward leg drive to topple the top player backward and follow through to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

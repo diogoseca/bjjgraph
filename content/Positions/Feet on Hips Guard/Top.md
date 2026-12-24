@@ -140,13 +140,13 @@ description: "Feet on Hips Guard Top meets two feet that push you away. Take gri
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Feet on Hips Guard Top",
-      "item": "https://bjjgraph.org/Positions/Feet-on-Hips-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Feet-on-Hips-Guard/Top"
     }
   ]
 }

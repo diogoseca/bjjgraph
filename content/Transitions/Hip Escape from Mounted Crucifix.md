@@ -27,7 +27,7 @@ description: "Hip Escape from Mounted Crucifix bridges toward your trapped arms,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape from Mounted Crucifix", "item": "https://bjjgraph.org/Transitions/Hip-Escape-from-Mounted-Crucifix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Hip Escape from Mounted Crucifix bridges toward your trapped arms,
   "@type": "DefinedTerm",
   "name": "Hip Escape from Mounted Crucifix",
   "description": "The Hip Escape from Mounted Crucifix is a bottom escape that pairs an explosive directional bridge with a sharp lateral hip shift to free the leg-trapped arms and downgrade the position back to standard mount bottom.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

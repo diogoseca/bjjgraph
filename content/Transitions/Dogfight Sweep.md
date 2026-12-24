@@ -27,7 +27,7 @@ description: "The Dogfight Sweep comes from your knees with a deep underhook. Ho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Dogfight Sweep", "item": "https://bjjgraph.org/Transitions/Dogfight-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Dogfight Sweep comes from your knees with a deep underhook. Ho
   "@type": "DefinedTerm",
   "name": "Dogfight Sweep",
   "description": "The Dogfight Sweep is an underhook-powered half guard reversal in which the kneeling bottom player traps and controls the opponent's far leg, then drives diagonally through the underhook to topple them and land in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Piranha Guard Sweep uses their lapel, fed through your legs, a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Piranha Guard Sweep", "item": "https://bjjgraph.org/Transitions/Piranha-Guard-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Piranha Guard Sweep uses their lapel, fed through your legs, a
   "@type": "DefinedTerm",
   "name": "Piranha Guard Sweep",
   "description": "The Piranha Guard Sweep is a lapel-based reversal from Piranha Guard bottom that threads the opponent's collar through the legs to create pulley leverage, combining collar tension, hip drive, and a hook to topple them into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

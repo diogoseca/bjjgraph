@@ -27,7 +27,7 @@ description: "Half Guard to Quarter Guard inches your trapped leg past their hip
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Quarter Guard", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Quarter-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Half Guard to Quarter Guard inches your trapped leg past their hip
   "@type": "DefinedTerm",
   "name": "Half Guard to Quarter Guard",
   "description": "Half Guard to Quarter Guard is a top-side passing transition where the half guard passer incrementally extracts their trapped leg past the bottom player's hip line, reducing the leg entanglement to roughly a quarter and setting up pass completion.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

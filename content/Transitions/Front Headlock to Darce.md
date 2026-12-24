@@ -27,7 +27,7 @@ description: "Front Headlock to Darce threads your arm under their near arm and 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Front Headlock to Darce", "item": "https://bjjgraph.org/Transitions/Front-Headlock-to-Darce" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Front Headlock to Darce threads your arm under their near arm and 
   "@type": "DefinedTerm",
   "name": "Front Headlock to Darce",
   "description": "Front Headlock to Darce is a no-gi submission setup from front headlock top where you insert a deep underhook under the opponent's near arm and lock a figure-four around their head and trapped arm to establish Darce Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

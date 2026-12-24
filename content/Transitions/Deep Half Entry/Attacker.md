@@ -155,7 +155,7 @@ description: "The Deep Half Entry starts with your frame and a hip escape. You u
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

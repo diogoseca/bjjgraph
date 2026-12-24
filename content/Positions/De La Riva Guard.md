@@ -28,7 +28,7 @@ description: "De La Riva Guard hooks the opponent's lead leg from outside with y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "De La Riva Guard", "item": "https://bjjgraph.org/Positions/De-La-Riva-Guard" }
   ]
 }
@@ -45,7 +45,7 @@ description: "De La Riva Guard hooks the opponent's lead leg from outside with y
   "@type": "DefinedTerm",
   "name": "De La Riva Guard",
   "description": "De La Riva Guard is a hook-based open guard in which the bottom player wraps a foot around the opponent's lead leg to off-balance them, opening sweeps, berimbolo back-takes, and entries to X-Guard and leg locks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

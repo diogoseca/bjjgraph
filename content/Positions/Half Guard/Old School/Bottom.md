@@ -140,13 +140,13 @@ description: "Old School Bottom pulls their head toward your underhook side whil
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Old School Bottom",
-      "item": "https://bjjgraph.org/Positions/Old-School-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Old-School/Bottom"
     }
   ]
 }

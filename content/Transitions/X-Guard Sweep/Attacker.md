@@ -149,7 +149,7 @@ description: "The X-Guard Sweep works on both legs: the top hook stops them post
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

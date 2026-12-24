@@ -135,7 +135,7 @@ description: "Stopping the Saddle Entry from Top, pull your knee to your chest a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

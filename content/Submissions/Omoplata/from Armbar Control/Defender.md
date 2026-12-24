@@ -123,19 +123,19 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Armbar Control",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Armbar-Control"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Armbar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Armbar-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Armbar-Control/Defender"
     }
   ]
 }

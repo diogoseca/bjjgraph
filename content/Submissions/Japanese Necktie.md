@@ -27,7 +27,7 @@ description: "The Japanese Necktie is a blood choke from the front headlock or t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Japanese Necktie", "item": "https://bjjgraph.org/Submissions/Japanese-Necktie" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Japanese Necktie is a blood choke from the front headlock or t
   "@type": "DefinedTerm",
   "name": "Japanese Necktie",
   "description": "The Japanese Necktie is a front-headlock blood choke that traps the opponent's near arm and drives your choking forearm across both carotid arteries, tightening as you rotate and drop your weight to force a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

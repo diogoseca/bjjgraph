@@ -155,7 +155,7 @@ description: "The Omoplata to Sweep secures their free arm first. Then raise you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

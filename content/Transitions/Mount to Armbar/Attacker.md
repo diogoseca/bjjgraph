@@ -155,7 +155,7 @@ description: "Mount to Armbar starts high on their chest. When they push, you is
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

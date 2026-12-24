@@ -27,7 +27,7 @@ description: "Mounted Crucifix to S Mount turns your hips toward the arm you kee
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mounted Crucifix to S Mount", "item": "https://bjjgraph.org/Transitions/Mounted-Crucifix-to-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Mounted Crucifix to S Mount turns your hips toward the arm you kee
   "@type": "DefinedTerm",
   "name": "Mounted Crucifix to S Mount",
   "description": "The Mounted Crucifix to S Mount transition reconfigures the top player's legs from the crucifix arm-trap into the perpendicular S Mount, preserving isolation of the opponent's trapped arm while opening high-percentage armbar and triangle finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

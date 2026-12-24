@@ -123,19 +123,19 @@ description: "In Single Leg X-Guard, a Kneebar starts with them grabbing your fo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Single Leg X-Guard",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Single-Leg-X-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Single-Leg-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Single-Leg-X-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Single-Leg-X-Guard/Defender"
     }
   ]
 }

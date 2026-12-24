@@ -27,7 +27,7 @@ description: "The Sweep from Inverted Guard grips their pants, threads your leg 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Inverted Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Inverted-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Sweep from Inverted Guard grips their pants, threads your leg 
   "@type": "DefinedTerm",
   "name": "Sweep from Inverted Guard",
   "description": "The Sweep from Inverted Guard is a dynamic bottom-game transition where the inverted player uses hip rotation and a deep leg hook to off-balance a passing or kneeling opponent and rotate directly into back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Honey Hole to Saddle tightens a loose leg catch. Grip their far le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Honey Hole to Saddle", "item": "https://bjjgraph.org/Transitions/Honey-Hole-to-Saddle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Honey Hole to Saddle tightens a loose leg catch. Grip their far le
   "@type": "DefinedTerm",
   "name": "Honey Hole to Saddle",
   "description": "The Honey Hole to Saddle transition is an intra-system leg-entanglement upgrade where the attacker reconfigures hip angle, inside leg triangle, and perpendicular alignment to convert a loose inside-sankaku catch into the fully optimized Saddle finishing platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -155,7 +155,7 @@ description: "Posture Recovery rebuilds your base after the guard player pulls y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

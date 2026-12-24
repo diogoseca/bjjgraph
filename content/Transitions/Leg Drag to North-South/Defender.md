@@ -123,7 +123,7 @@ description: "As Leg Drag to North-South begins, their hold on your leg loosens.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

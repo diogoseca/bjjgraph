@@ -149,7 +149,7 @@ description: "Meathook to Gogoplata Control needs their forward drive, never a r
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

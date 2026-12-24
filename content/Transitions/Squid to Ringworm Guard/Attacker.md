@@ -161,7 +161,7 @@ description: "Squid to Ringworm Guard moves the lapel step by step: hold a secon
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "The Armbar from Technical Mount swings your leg over a flattened o
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Technical Mount", "item": "https://bjjgraph.org/Submissions/Armbar-from-Technical-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Technical Mount", "item": "https://bjjgraph.org/Submissions/Armbar/from-Technical-Mount" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Armbar from Technical Mount swings your leg over a flattened o
   "@type": "DefinedTerm",
   "name": "Armbar from Technical Mount",
   "description": "The Armbar from Technical Mount is an elbow-hyperextension joint lock executed by swinging the posted leg over a flattened opponent's head, isolating the near arm, and sitting back to lever the trapped elbow against the hips.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

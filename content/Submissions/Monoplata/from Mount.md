@@ -27,8 +27,8 @@ description: "The Monoplata from Mount starts in a high mount with an isolated a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Monoplata from Mount", "item": "https://bjjgraph.org/Submissions/Monoplata-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Monoplata from Mount", "item": "https://bjjgraph.org/Submissions/Monoplata/from-Mount" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Monoplata from Mount starts in a high mount with an isolated a
   "@type": "DefinedTerm",
   "name": "Monoplata from Mount",
   "description": "The Monoplata from Mount is an advanced shoulder lock that isolates one arm and uses a leg-based figure-four from the dominant mount to torque the shoulder joint, forcing a tap while closing off common omoplata escape routes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

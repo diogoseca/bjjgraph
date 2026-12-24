@@ -27,7 +27,7 @@ description: "Knee Shield from Quarter Guard saves a nearly passed guard. Frame,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Shield from Quarter Guard", "item": "https://bjjgraph.org/Transitions/Knee-Shield-from-Quarter-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Knee Shield from Quarter Guard saves a nearly passed guard. Frame,
   "@type": "DefinedTerm",
   "name": "Knee Shield from Quarter Guard",
   "description": "Knee Shield from Quarter Guard is a defensive guard-recovery transition where the bottom player frames, hip-escapes, and drives the near-side knee across the opponent's torso to rebuild Knee Shield Half Guard before the pass is completed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

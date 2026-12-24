@@ -129,7 +129,7 @@ description: "When X-Guard to Ashi Garami begins, free your trapped leg or drop 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

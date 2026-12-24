@@ -27,7 +27,7 @@ description: "The Escape Shoulder of Justice keeps a small forearm frame near yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Shoulder of Justice", "item": "https://bjjgraph.org/Transitions/Escape-Shoulder-of-Justice" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Escape Shoulder of Justice keeps a small forearm frame near yo
   "@type": "DefinedTerm",
   "name": "Escape Shoulder of Justice",
   "description": "The Escape from Shoulder of Justice is a defensive sequence from under this high-pressure side control pin, using forearm micro-frames and timed hip escapes to relieve jaw pressure and recover half guard while shielding the near arm from kimura attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Ringworm Guard is a lapel guard from the Worm Guard system. The to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Ringworm Guard", "item": "https://bjjgraph.org/Positions/Ringworm-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Ringworm Guard is a lapel guard from the Worm Guard system. The to
   "@type": "DefinedTerm",
   "name": "Ringworm Guard",
   "description": "Ringworm Guard is an advanced gi-based lapel guard in which the bottom player threads the opponent's own lapel around the opponent's leg, tethering it to restrict mobility and generate high-percentage sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -149,7 +149,7 @@ description: "From Gift Wrap, Kimura on Trapped Arm adds a figure four to an arm
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

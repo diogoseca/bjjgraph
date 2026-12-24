@@ -129,7 +129,7 @@ description: "Defending Gift Wrap to Back under S Mount: do not turn away. Keep 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

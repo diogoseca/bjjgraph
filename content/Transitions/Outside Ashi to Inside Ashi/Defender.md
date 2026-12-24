@@ -121,7 +121,7 @@ description: "Against Outside Ashi to Inside Ashi, you hold their leg and they w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

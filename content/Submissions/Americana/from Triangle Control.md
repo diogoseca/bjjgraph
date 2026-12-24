@@ -27,8 +27,8 @@ description: "From Triangle Control, the Americana keeps your triangle locked wh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Triangle Control", "item": "https://bjjgraph.org/Submissions/Americana-from-Triangle-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Triangle Control", "item": "https://bjjgraph.org/Submissions/Americana/from-Triangle-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "From Triangle Control, the Americana keeps your triangle locked wh
   "@type": "DefinedTerm",
   "name": "Americana from Triangle Control",
   "description": "A bent arm with external shoulder rotation attack from the bottom player’s established triangle entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

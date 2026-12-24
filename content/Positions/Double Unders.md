@@ -27,7 +27,7 @@ description: "Double Unders is a passing control: the top player threads both ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Double Unders", "item": "https://bjjgraph.org/Positions/Double-Unders" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Double Unders is a passing control: the top player threads both ar
   "@type": "DefinedTerm",
   "name": "Double Unders",
   "description": "Double Unders is a guard-passing control where the top player threads both arms under the opponent's legs and clasps behind their back, stacking the hips to kill frames and force the pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

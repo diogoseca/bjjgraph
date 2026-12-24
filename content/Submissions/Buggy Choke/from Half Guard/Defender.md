@@ -137,19 +137,19 @@ description: "On top in Half Guard, leaning forward opens you to the Buggy Choke
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Buggy Choke from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard/Defender"
     }
   ]
 }

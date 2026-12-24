@@ -27,7 +27,7 @@ description: "In the Sweep from Pocket Half Guard your foot frames their near hi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Pocket Half Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Pocket-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "In the Sweep from Pocket Half Guard your foot frames their near hi
   "@type": "DefinedTerm",
   "name": "Sweep from Pocket Half Guard",
   "description": "The Sweep from Pocket Half Guard is a bottom half-guard reversal that levers a deep underhook against an angled hip bridge and near-hip pocket frame to tip the top player laterally and arrive in side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

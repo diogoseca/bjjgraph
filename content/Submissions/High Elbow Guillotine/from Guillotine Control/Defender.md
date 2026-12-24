@@ -129,19 +129,19 @@ description: "Defend against the High Elbow Guillotine from Guillotine Control. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "High Elbow Guillotine from Guillotine Control",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Guillotine-Control"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Guillotine-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Guillotine-Control/Defender"
     }
   ]
 }

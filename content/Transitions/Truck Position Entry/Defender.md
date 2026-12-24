@@ -129,7 +129,7 @@ description: "Defending the Truck Position Entry, stay standing on a wide base o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

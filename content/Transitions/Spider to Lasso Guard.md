@@ -27,7 +27,7 @@ description: "Spider to Lasso Guard keeps the sleeve grip, takes your foot off t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Spider to Lasso Guard", "item": "https://bjjgraph.org/Transitions/Spider-to-Lasso-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Spider to Lasso Guard keeps the sleeve grip, takes your foot off t
   "@type": "DefinedTerm",
   "name": "Spider to Lasso Guard",
   "description": "Spider to Lasso Guard is a gi open-guard transition where the bottom player threads one shin under and across the opponent's sleeve-controlled arm, upgrading foot-on-bicep spider pressure into a deep lasso lever that traps the limb.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

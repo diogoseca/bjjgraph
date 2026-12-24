@@ -149,19 +149,19 @@ description: "The Buggy Choke from Half Guard suits moments when they try to fla
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Buggy Choke from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard/Attacker"
     }
   ]
 }

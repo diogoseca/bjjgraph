@@ -149,7 +149,7 @@ description: "For the Lapel Sweep to Back, control their far sleeve and load a r
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

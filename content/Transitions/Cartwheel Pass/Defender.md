@@ -129,7 +129,7 @@ description: "Facing the Cartwheel Pass while inverted, you keep turning to trac
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

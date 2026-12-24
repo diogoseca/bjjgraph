@@ -121,7 +121,7 @@ description: "Against the Roll Forward from Omoplata, your arm is already caught
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

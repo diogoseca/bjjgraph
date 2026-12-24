@@ -142,13 +142,13 @@ description: "Under Side Control you are on your back with their chest across yo
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Side Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Side-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Side-Control/Bottom"
     }
   ]
 }

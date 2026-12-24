@@ -155,7 +155,7 @@ description: "Turtle to Rodeo Ride starts with control of their near arm. Take a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

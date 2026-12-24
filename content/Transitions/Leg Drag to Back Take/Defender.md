@@ -129,7 +129,7 @@ description: "Stopping the Leg Drag to Back Take starts with not turning away. F
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

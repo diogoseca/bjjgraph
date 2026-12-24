@@ -155,19 +155,19 @@ description: "The Toe Hold from Inside Ashi-Garami places your inside elbow agai
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Inside Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Ashi-Garami/Attacker"
     }
   ]
 }

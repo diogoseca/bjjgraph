@@ -140,13 +140,13 @@ description: "Triangle Escape Position Top is the caught side. Straighten up, ma
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Escape Position Top",
-      "item": "https://bjjgraph.org/Positions/Triangle-Escape-Position-Top"
+      "item": "https://bjjgraph.org/Positions/Triangle-Escape-Position/Top"
     }
   ]
 }

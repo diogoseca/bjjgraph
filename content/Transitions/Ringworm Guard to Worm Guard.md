@@ -27,7 +27,7 @@ description: "Ringworm Guard to Worm Guard rebuilds a failing wrap. Secure anoth
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ringworm Guard to Worm Guard", "item": "https://bjjgraph.org/Transitions/Ringworm-Guard-to-Worm-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Ringworm Guard to Worm Guard rebuilds a failing wrap. Secure anoth
   "@type": "DefinedTerm",
   "name": "Ringworm Guard to Worm Guard",
   "description": "Ringworm Guard to Worm Guard is a gi lapel-guard reconfiguration in which the bottom player rethreads the opponent's lapel from around their leg to deep underneath it, upgrading into Worm Guard's tighter control and higher-percentage sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

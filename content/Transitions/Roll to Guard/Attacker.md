@@ -155,7 +155,7 @@ description: "Roll to Guard out of Harness begins by pushing their choking arm t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

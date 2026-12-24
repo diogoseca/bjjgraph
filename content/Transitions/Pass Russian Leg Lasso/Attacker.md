@@ -161,7 +161,7 @@ description: "Pass Russian Leg Lasso starts from a wide stance, holding their fr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

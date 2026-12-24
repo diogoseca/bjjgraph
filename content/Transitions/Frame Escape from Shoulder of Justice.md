@@ -27,7 +27,7 @@ description: "The Frame Escape from Shoulder of Justice puts one forearm on thei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame Escape from Shoulder of Justice", "item": "https://bjjgraph.org/Transitions/Frame-Escape-from-Shoulder-of-Justice" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Frame Escape from Shoulder of Justice puts one forearm on thei
   "@type": "DefinedTerm",
   "name": "Frame Escape from Shoulder of Justice",
   "description": "The Frame Escape from Shoulder of Justice is a systematic escape in which the bottom player uses skeletal forearm and knee-shield frames, timed to the top player's weight shifts, to create space and recover half guard from under crushing shoulder-to-jaw pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

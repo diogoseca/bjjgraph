@@ -149,7 +149,7 @@ description: "The 50-50 Entry rolls from guard into a mirrored leg tangle. After
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Gift Wrap Transition picks an exposed arm from High Mount, thr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap Transition", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-Transition" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Gift Wrap Transition picks an exposed arm from High Mount, thr
   "@type": "DefinedTerm",
   "name": "Gift Wrap Transition",
   "description": "The Gift Wrap Transition is a High Mount arm-isolation technique where the top player threads an arm under the opponent's armpit and pins it high across their chest, stripping away half their defensive capability en route to back takes and chokes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

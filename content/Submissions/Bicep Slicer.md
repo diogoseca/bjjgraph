@@ -28,7 +28,7 @@ description: "The Bicep Slicer drives a shin or forearm into the crook of a bent
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Bicep Slicer", "item": "https://bjjgraph.org/Submissions/Bicep-Slicer" }
   ]
 }
@@ -89,7 +89,7 @@ description: "The Bicep Slicer drives a shin or forearm into the crook of a bent
   "@type": "DefinedTerm",
   "name": "Bicep Slicer",
   "description": "The Bicep Slicer is a compression lock that drives your shin or forearm into the crook of the opponent's bent arm, crushing the bicep against the bone while levering the elbow toward hyperextension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

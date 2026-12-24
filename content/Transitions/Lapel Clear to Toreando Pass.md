@@ -27,7 +27,7 @@ description: "The Lapel Clear to Toreando Pass starts in Lapel Guard. Unwind the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Clear to Toreando Pass", "item": "https://bjjgraph.org/Transitions/Lapel-Clear-to-Toreando-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Lapel Clear to Toreando Pass starts in Lapel Guard. Unwind the
   "@type": "DefinedTerm",
   "name": "Lapel Clear to Toreando Pass",
   "description": "The Lapel Clear to Toreando Pass is a gi guard-pass in which the top player strips the opponent's lapel grips and unwinds the trapped fabric, then immediately executes a bullfighter-style toreando to drive the legs aside and reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

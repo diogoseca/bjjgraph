@@ -27,8 +27,8 @@ description: "The Short Choke from Back Control starts with a Rear Naked Choke t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Back-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Back-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Short Choke from Back Control starts with a Rear Naked Choke t
   "@type": "DefinedTerm",
   "name": "Short Choke from Back Control",
   "description": "The Short Choke from Back Control is a gi blood choke that closes two cross-collar grips a short distance apart behind the opponent's neck, occluding both carotid arteries through chest expansion to force a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

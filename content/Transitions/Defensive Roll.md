@@ -27,7 +27,7 @@ description: "The Defensive Roll gets you out of Twister Control. Guard the neck
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Defensive Roll", "item": "https://bjjgraph.org/Transitions/Defensive-Roll" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Defensive Roll gets you out of Twister Control. Guard the neck
   "@type": "DefinedTerm",
   "name": "Defensive Roll",
   "description": "The Defensive Roll is an explosive escape from Twister Control in which the bottom player redirects the opponent's spinal rotation into a forward roll, freeing the trapped leg and surfacing in Turtle or Half Guard before the twister can finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

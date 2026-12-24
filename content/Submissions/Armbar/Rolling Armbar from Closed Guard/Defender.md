@@ -129,19 +129,19 @@ description: "Facing a Rolling Armbar from Closed Guard, spot the two hands on o
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rolling Armbar from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Rolling-Armbar-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Rolling-Armbar-from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rolling-Armbar-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Rolling-Armbar-from-Closed-Guard/Defender"
     }
   ]
 }

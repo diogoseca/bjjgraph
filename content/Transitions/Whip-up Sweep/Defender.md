@@ -129,7 +129,7 @@ description: "Caught in Lockdown against the Whip-up Sweep, keep your weight bac
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

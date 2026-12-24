@@ -121,7 +121,7 @@ description: "Against Bridge to Mount from High Mount, keep your knees at their 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

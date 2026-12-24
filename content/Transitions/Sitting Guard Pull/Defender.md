@@ -129,7 +129,7 @@ description: "Against a Sitting Guard Pull, the moment they start down is yours.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

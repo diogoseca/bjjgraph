@@ -27,7 +27,7 @@ description: "Escaping Kesa Gatame means bridging up at an angle and turning, no
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Escape-Kesa-Gatame" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Escaping Kesa Gatame means bridging up at an angle and turning, no
   "@type": "DefinedTerm",
   "name": "Escape Kesa Gatame",
   "description": "Escape Kesa Gatame is the bottom player's system for breaking free of kesa gatame, using frames, base disruption, and a 45-degree bridge-and-turn rather than lateral shrimping to recover half guard or reach turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

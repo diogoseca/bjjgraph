@@ -108,7 +108,7 @@ description: "To stop Open Guard to Double Unders, react once your feet are clea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

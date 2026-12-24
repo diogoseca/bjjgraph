@@ -27,7 +27,7 @@ description: "Frame and Distance Creation answers Straight Ankle Lock Control. F
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Distance Creation", "item": "https://bjjgraph.org/Transitions/Frame-and-Distance-Creation" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Frame and Distance Creation answers Straight Ankle Lock Control. F
   "@type": "DefinedTerm",
   "name": "Frame and Distance Creation",
   "description": "Frame and Distance Creation is a defensive escape from straight ankle lock control where the trapped player plants structural frames on the attacker's upper body to break proximity, loosen the grips, and extract the foot back to open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

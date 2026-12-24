@@ -149,7 +149,7 @@ description: "For the S-Mount Transition, take their near wrist, load your hands
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "The Short Choke from Gift Wrap waits until their one free hand is 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Gift-Wrap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Gift-Wrap" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Short Choke from Gift Wrap waits until their one free hand is 
   "@type": "DefinedTerm",
   "name": "Short Choke from Gift Wrap",
   "description": "The Short Choke from Gift Wrap is a high-percentage blood choke that exploits the Gift Wrap arm trap, threading the choking forearm beneath the chin to compress both carotid arteries while the defender has only one free hand left to resist.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

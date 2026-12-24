@@ -27,7 +27,7 @@ description: "The New York Control Entry from Rubber Guard keeps a deep overhook
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "New York Control Entry from Rubber Guard", "item": "https://bjjgraph.org/Transitions/New-York-Control-Entry-from-Rubber-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The New York Control Entry from Rubber Guard keeps a deep overhook
   "@type": "DefinedTerm",
   "name": "New York Control Entry from Rubber Guard",
   "description": "New York Control Entry from Rubber Guard is a 10th Planet no-gi transition where the bottom player walks the high controlling leg from across the back up onto the opponent's shoulder and locks a deep overhook, establishing the submission-ready New York Control configuration.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

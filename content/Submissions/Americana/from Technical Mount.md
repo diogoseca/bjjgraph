@@ -27,8 +27,8 @@ description: "The Americana from Technical Mount is the partner to the armbar wh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Technical Mount", "item": "https://bjjgraph.org/Submissions/Americana-from-Technical-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Technical Mount", "item": "https://bjjgraph.org/Submissions/Americana/from-Technical-Mount" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Americana from Technical Mount is the partner to the armbar wh
   "@type": "DefinedTerm",
   "name": "Americana from Technical Mount",
   "description": "The Americana from Technical Mount is a figure-four shoulder lock that pins the opponent's bent near arm and forces external shoulder rotation, opening as the natural counterpart to the armbar when the defender tucks the elbow defensively.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

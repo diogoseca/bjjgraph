@@ -27,7 +27,7 @@ description: "Feet on Hips to De La Riva takes one foot off their hip and circle
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Feet on Hips to De La Riva", "item": "https://bjjgraph.org/Transitions/Feet-on-Hips-to-De-La-Riva" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Feet on Hips to De La Riva takes one foot off their hip and circle
   "@type": "DefinedTerm",
   "name": "Feet on Hips to De La Riva",
   "description": "Feet on Hips to De La Riva is an open-guard transition where the bottom player threads one foot off the opponent's hip into a De La Riva hook behind their lead leg, converting distance management into an angular, sweep-ready control system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

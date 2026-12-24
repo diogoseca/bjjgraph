@@ -27,7 +27,7 @@ description: "Estima Lock Control is an inverted footlock hold that twists the f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Estima Lock Control", "item": "https://bjjgraph.org/Positions/Estima-Lock-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Estima Lock Control is an inverted footlock hold that twists the f
   "@type": "DefinedTerm",
   "name": "Estima Lock Control",
   "description": "Estima Lock Control is an inverted footlock entanglement in which one grappler traps and twists the opponent's foot heel-high, attacking the ankle joint and Achilles tendon through rotational rather than straight-line pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -149,7 +149,7 @@ description: "Gift Wrap Control takes their far wrist, pins the elbow with your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

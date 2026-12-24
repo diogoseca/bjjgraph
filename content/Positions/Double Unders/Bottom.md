@@ -140,13 +140,13 @@ description: "Double Unders Bottom is under heavy pressure with both legs scoope
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Double Unders Bottom",
-      "item": "https://bjjgraph.org/Positions/Double-Unders-Bottom"
+      "item": "https://bjjgraph.org/Positions/Double-Unders/Bottom"
     }
   ]
 }

@@ -27,8 +27,8 @@ description: "S Mount sits you sideways across a flattened opponent, one leg ove
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "S Mount", "item": "https://bjjgraph.org/Positions/S-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "S Mount", "item": "https://bjjgraph.org/Positions/Mount/S-Mount" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "S Mount sits you sideways across a flattened opponent, one leg ove
   "@type": "DefinedTerm",
   "name": "S Mount",
   "description": "S Mount is a dominant mount variation where the top player sits perpendicular to a flattened opponent, one leg over the head and one across the torso, isolating the near arm to create a near-inescapable armbar threat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

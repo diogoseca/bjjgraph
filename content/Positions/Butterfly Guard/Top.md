@@ -140,13 +140,13 @@ description: "Butterfly Guard Top is about not being lifted. Stay low and wide w
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Butterfly Guard Top",
-      "item": "https://bjjgraph.org/Positions/Butterfly-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Butterfly-Guard/Top"
     }
   ]
 }

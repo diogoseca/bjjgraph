@@ -149,7 +149,7 @@ description: "Darce from Turtle starts on top. Thread your arm under their near 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

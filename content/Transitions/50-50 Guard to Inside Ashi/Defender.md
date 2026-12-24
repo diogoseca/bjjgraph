@@ -129,7 +129,7 @@ description: "Defending the 50-50 Guard to Inside Ashi, follow their hip escape 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

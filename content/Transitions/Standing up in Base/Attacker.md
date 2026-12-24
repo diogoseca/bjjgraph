@@ -155,7 +155,7 @@ description: "Standing up in Base gets you out of Turtle. Post a hand, frame wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

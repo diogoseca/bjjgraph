@@ -27,7 +27,7 @@ description: "The Heel Hook Defense Escape hides your heel first. Fight their gr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Heel Hook Defense Escape", "item": "https://bjjgraph.org/Transitions/Heel-Hook-Defense-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Heel Hook Defense Escape hides your heel first. Fight their gr
   "@type": "DefinedTerm",
   "name": "Heel Hook Defense Escape",
   "description": "The Heel Hook Defense Escape is an emergency survival sequence from a bottom leg entanglement where you protect the exposed heel, strip grips, and rotate into the heel hook's direction to extract your trapped leg and recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

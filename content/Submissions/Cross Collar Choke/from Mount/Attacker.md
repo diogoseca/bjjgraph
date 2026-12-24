@@ -155,19 +155,19 @@ description: "With the Cross Collar Choke from Mount, gravity helps you. Your hi
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Mount",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Mount/Attacker"
     }
   ]
 }

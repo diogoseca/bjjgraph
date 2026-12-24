@@ -27,7 +27,7 @@ description: "The Straight Ankle Lock pins their foot against your chest while y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Straight Ankle Lock", "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Straight Ankle Lock pins their foot against your chest while y
   "@type": "DefinedTerm",
   "name": "Straight Ankle Lock",
   "description": "The Straight Ankle Lock is a foundational leg submission that hyperextends the ankle by pinning the opponent's foot against your chest and bridging your hips forward, finishing from Ashi Garami and legal at every IBJJF belt level.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

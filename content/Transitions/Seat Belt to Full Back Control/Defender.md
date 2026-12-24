@@ -121,7 +121,7 @@ description: "Denying Seat Belt to Full Back Control means knees together and fe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

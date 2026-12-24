@@ -27,7 +27,7 @@ description: "Mount Escape to Half Guard Back Take recovers Half Guard with an u
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount Escape to Half Guard Back Take", "item": "https://bjjgraph.org/Transitions/Mount-Escape-to-Half-Guard-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Mount Escape to Half Guard Back Take recovers Half Guard with an u
   "@type": "DefinedTerm",
   "name": "Mount Escape to Half Guard Back Take",
   "description": "Mount Escape to Half Guard Back Take is a chained counter from mount bottom where you recover half guard with an underhook, then exploit the opponent's leg-extraction attempt to climb onto their back and lock in seat-belt control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

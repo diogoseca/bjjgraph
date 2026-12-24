@@ -129,7 +129,7 @@ description: "To block Side Control to Mount, turn your hips in and bring a knee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

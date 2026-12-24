@@ -161,7 +161,7 @@ description: "Recover Knee Shield from Flattened Half is built in small hip esca
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

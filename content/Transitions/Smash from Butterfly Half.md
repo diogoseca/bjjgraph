@@ -27,7 +27,7 @@ description: "Smash from Butterfly Half breaks their posture, pins the butterfly
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash from Butterfly Half", "item": "https://bjjgraph.org/Transitions/Smash-from-Butterfly-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Smash from Butterfly Half breaks their posture, pins the butterfly
   "@type": "DefinedTerm",
   "name": "Smash from Butterfly Half",
   "description": "Smash from Butterfly Half is a pressure-based guard pass in which the top player pins and kills the opponent's butterfly hook with heavy hip and chest weight, then extracts the trapped leg to advance into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

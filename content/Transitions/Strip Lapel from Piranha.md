@@ -27,7 +27,7 @@ description: "Strip Lapel from Piranha takes hip control, breaks their main grip
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Strip Lapel from Piranha", "item": "https://bjjgraph.org/Transitions/Strip-Lapel-from-Piranha" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Strip Lapel from Piranha takes hip control, breaks their main grip
   "@type": "DefinedTerm",
   "name": "Strip Lapel from Piranha",
   "description": "Strip Lapel from Piranha is a top-player grip-fighting sequence that breaks the bottom player's lapel grips and extracts the collar threaded through their legs, dismantling Piranha Guard's pulley leverage to reset into standard open-guard passing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

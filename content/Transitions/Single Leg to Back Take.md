@@ -27,7 +27,7 @@ description: "The Single Leg to Back Take waits for them to turn away from your 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg to Back Take", "item": "https://bjjgraph.org/Transitions/Single-Leg-to-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Single Leg to Back Take waits for them to turn away from your 
   "@type": "DefinedTerm",
   "name": "Single Leg to Back Take",
   "description": "The Single Leg to Back Take is a chain-wrestling transition that converts a defended single leg into back control by exploiting the opponent's defensive turn-away, releasing the leg to climb onto their back the instant they rotate to escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Triangle to Armbar is for when their arm posts to defend the choke
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle to Armbar", "item": "https://bjjgraph.org/Transitions/Triangle-to-Armbar" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Triangle to Armbar is for when their arm posts to defend the choke
   "@type": "DefinedTerm",
   "name": "Triangle to Armbar",
   "description": "Triangle to Armbar is a guard submission chain where the attacker, holding a triangle that traps one arm and the head, isolates that trapped arm and pivots perpendicular to finish an armbar when the opponent defends the choke by posturing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

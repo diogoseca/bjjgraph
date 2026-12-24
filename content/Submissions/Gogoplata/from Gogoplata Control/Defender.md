@@ -129,19 +129,19 @@ description: "When a Gogoplata from Gogoplata Control threatens, get your postur
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Gogoplata from Gogoplata Control",
-      "item": "https://bjjgraph.org/Submissions/Gogoplata-from-Gogoplata-Control"
+      "item": "https://bjjgraph.org/Submissions/Gogoplata/from-Gogoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Gogoplata-from-Gogoplata-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Gogoplata/from-Gogoplata-Control/Defender"
     }
   ]
 }

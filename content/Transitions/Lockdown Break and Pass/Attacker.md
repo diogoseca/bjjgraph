@@ -149,7 +149,7 @@ description: "The Lockdown Break and Pass goes straight past the guard instead o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

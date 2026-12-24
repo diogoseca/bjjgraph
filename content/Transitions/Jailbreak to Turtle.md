@@ -27,7 +27,7 @@ description: "Jailbreak to Turtle rolls out of a tight half guard. Take a deep u
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Jailbreak to Turtle", "item": "https://bjjgraph.org/Transitions/Jailbreak-to-Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Jailbreak to Turtle rolls out of a tight half guard. Take a deep u
   "@type": "DefinedTerm",
   "name": "Jailbreak to Turtle",
   "description": "Jailbreak to Turtle is a 10th Planet half guard bottom escape where the bottom player explosively inverts off a deep underhook, converting the passer's forward pressure into rotational momentum to roll through to turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

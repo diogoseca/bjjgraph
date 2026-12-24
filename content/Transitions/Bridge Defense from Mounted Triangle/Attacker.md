@@ -161,7 +161,7 @@ description: "In Bridge Defense from Mounted Triangle, tuck your chin, set your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

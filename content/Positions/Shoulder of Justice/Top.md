@@ -141,13 +141,13 @@ description: "Shoulder of Justice Top is side control with your shoulder driven 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Shoulder of Justice Top",
-      "item": "https://bjjgraph.org/Positions/Shoulder-of-Justice-Top"
+      "item": "https://bjjgraph.org/Positions/Shoulder-of-Justice/Top"
     }
   ]
 }

@@ -155,7 +155,7 @@ description: "The Matrix Back Take gets past a tight turtle without forcing it. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

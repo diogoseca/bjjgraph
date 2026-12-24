@@ -27,7 +27,7 @@ description: "Reverse De La Riva Recovery saves a guard that is about to be pass
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse De La Riva Recovery", "item": "https://bjjgraph.org/Transitions/Reverse-De-La-Riva-Recovery" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Reverse De La Riva Recovery saves a guard that is about to be pass
   "@type": "DefinedTerm",
   "name": "Reverse De La Riva Recovery",
   "description": "Reverse De La Riva Recovery is a guard-retention transition where the bottom player uses emergency frames, a hip escape, and hook reinsertion to rebuild a compromised RDLR structure before the opponent completes their pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

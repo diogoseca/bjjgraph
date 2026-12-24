@@ -129,7 +129,7 @@ description: "Stopping a Sit Through to Guard from turtle top means sprawling to
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

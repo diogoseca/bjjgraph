@@ -129,7 +129,7 @@ description: "Against the Leg Drag from Headquarters, bend your knee and pull th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

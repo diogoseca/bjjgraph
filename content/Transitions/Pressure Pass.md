@@ -27,7 +27,7 @@ description: "The Pressure Pass works from Combat Base by weight, not speed. You
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pressure Pass", "item": "https://bjjgraph.org/Transitions/Pressure-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Pressure Pass works from Combat Base by weight, not speed. You
   "@type": "DefinedTerm",
   "name": "Pressure Pass",
   "description": "The Pressure Pass is a guard pass in which the top player uses heavy, methodical weight distribution with crossface and hip control to flatten the opponent and incrementally advance from Combat Base to Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

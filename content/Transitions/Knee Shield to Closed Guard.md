@@ -27,7 +27,7 @@ description: "Knee Shield to Closed Guard uses the frame to make room. Hip escap
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Shield to Closed Guard", "item": "https://bjjgraph.org/Transitions/Knee-Shield-to-Closed-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Knee Shield to Closed Guard uses the frame to make room. Hip escap
   "@type": "DefinedTerm",
   "name": "Knee Shield to Closed Guard",
   "description": "Knee Shield to Closed Guard is a bottom-player half guard recovery in which the knee shield frame creates the distance to thread the trapped leg free and lock full closed guard, upgrading from a defensive frame to an offensive sweep-and-submission platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

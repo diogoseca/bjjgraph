@@ -161,7 +161,7 @@ description: "In Hand Fight to Turtle from Back, your grip work goes in order: t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

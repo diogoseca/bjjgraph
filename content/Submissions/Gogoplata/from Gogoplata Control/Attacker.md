@@ -155,19 +155,19 @@ description: "A Gogoplata from Gogoplata Control needs flexible hips to bring yo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Gogoplata from Gogoplata Control",
-      "item": "https://bjjgraph.org/Submissions/Gogoplata-from-Gogoplata-Control"
+      "item": "https://bjjgraph.org/Submissions/Gogoplata/from-Gogoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Gogoplata-from-Gogoplata-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Gogoplata/from-Gogoplata-Control/Attacker"
     }
   ]
 }

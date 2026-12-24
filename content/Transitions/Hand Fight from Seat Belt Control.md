@@ -27,7 +27,7 @@ description: "Hand Fight from Seat Belt Control works on their over-shoulder arm
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hand Fight from Seat Belt Control", "item": "https://bjjgraph.org/Transitions/Hand-Fight-from-Seat-Belt-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Hand Fight from Seat Belt Control works on their over-shoulder arm
   "@type": "DefinedTerm",
   "name": "Hand Fight from Seat Belt Control",
   "description": "Hand Fight from Seat Belt Control is the bottom player's foundational back-escape action: disciplined two-on-one grip fighting that strips the opponent's diagonal over-under seat belt grip, downgrading their control and opening pathways to escape toward turtle or back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

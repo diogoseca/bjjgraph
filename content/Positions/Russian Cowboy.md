@@ -27,7 +27,7 @@ description: "Russian Cowboy rides the back with one leg hook under the opponent
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Russian Cowboy", "item": "https://bjjgraph.org/Positions/Russian-Cowboy" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Russian Cowboy rides the back with one leg hook under the opponent
   "@type": "DefinedTerm",
   "name": "Russian Cowboy",
   "description": "Russian Cowboy is an asymmetric back-control variant where the top player rides with a single leg hook threaded under the opponent's near leg, bridging traditional back mount and the truck to open twister, calf slicer, and choke attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

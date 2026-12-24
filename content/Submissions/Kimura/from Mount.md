@@ -27,8 +27,8 @@ description: "The Kimura from Mount isolates a bent arm with a figure four. Lean
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Mount", "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Mount", "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kimura from Mount isolates a bent arm with a figure four. Lean
   "@type": "DefinedTerm",
   "name": "Kimura from Mount",
   "description": "The Kimura from Mount is a high-percentage shoulder lock applied from the mount that uses a figure-four double-wrist grip to isolate the opponent's bent arm and internally rotate it behind their back until the shoulder joint forces a tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

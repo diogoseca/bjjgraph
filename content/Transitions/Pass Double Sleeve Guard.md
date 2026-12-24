@@ -27,7 +27,7 @@ description: "Pass Double Sleeve Guard breaks the shallower sleeve grip first. G
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Double Sleeve Guard", "item": "https://bjjgraph.org/Transitions/Pass-Double-Sleeve-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Pass Double Sleeve Guard breaks the shallower sleeve grip first. G
   "@type": "DefinedTerm",
   "name": "Pass Double Sleeve Guard",
   "description": "Passing Double Sleeve Guard is the top player's systematic dismantling of an opponent's bilateral sleeve grips and foot frames — breaking grips, securing leg control, creating a lateral angle, and clearing the legs to complete the pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

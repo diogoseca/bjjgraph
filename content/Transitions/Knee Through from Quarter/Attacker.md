@@ -161,7 +161,7 @@ description: "With Knee Through from Quarter, clear their frames and add crossfa
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

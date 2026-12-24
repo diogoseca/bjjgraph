@@ -27,7 +27,7 @@ description: "The Omoplata Sweep from Closed Guard threatens the shoulder lock f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Omoplata Sweep", "item": "https://bjjgraph.org/Transitions/Omoplata-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Omoplata Sweep from Closed Guard threatens the shoulder lock f
   "@type": "DefinedTerm",
   "name": "Omoplata Sweep",
   "description": "The Omoplata Sweep is a closed-guard reversal that weaponizes the omoplata shoulder-lock threat, redirecting the opponent's defensive reaction into a forward roll that delivers the bottom player to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

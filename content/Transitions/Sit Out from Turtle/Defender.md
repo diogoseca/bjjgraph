@@ -121,7 +121,7 @@ description: "On top against a Sit Out from Turtle, keep your chest on their bac
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

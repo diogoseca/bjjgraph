@@ -27,7 +27,7 @@ description: "The Counter Leg Hook strips their hook before the pass is complete
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Leg Hook", "item": "https://bjjgraph.org/Transitions/Counter-Leg-Hook" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Counter Leg Hook strips their hook before the pass is complete
   "@type": "DefinedTerm",
   "name": "Counter Leg Hook",
   "description": "The Counter Leg Hook is a defensive transition from leg hook bottom where the bottom player strips the top player's controlling hook using hip movement and frames to escape to turtle or recover half guard before the pass completes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

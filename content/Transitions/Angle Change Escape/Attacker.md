@@ -155,7 +155,7 @@ description: "The Angle Change Escape frees you from a gogoplata. Turn your chin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "The Straight Ankle Lock from Straight Ankle Lock Control sets your
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Straight Ankle Lock from Straight Ankle Lock Control", "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock-from-Straight-Ankle-Lock-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Straight Ankle Lock from Straight Ankle Lock Control", "item": "https://bjjgraph.org/Submissions/Straight-Ankle-Lock/from-Straight-Ankle-Lock-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Straight Ankle Lock from Straight Ankle Lock Control sets your
   "@type": "DefinedTerm",
   "name": "Straight Ankle Lock from Straight Ankle Lock Control",
   "description": "The straight ankle lock from straight ankle lock control is a leg-lock finish that hyperextends the ankle and compresses the Achilles tendon by clamping the trapped foot tight and bridging with hip extension from an already-established leg entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

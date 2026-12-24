@@ -27,7 +27,7 @@ description: "Stuck attacking from a bottom Hindulotine? The Back Take from Bott
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from Bottom", "item": "https://bjjgraph.org/Transitions/Back-Take-from-Bottom" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Stuck attacking from a bottom Hindulotine? The Back Take from Bott
   "@type": "DefinedTerm",
   "name": "Back Take from Bottom",
   "description": "Back Take from Bottom Hindulotine is a transition that converts a stalling guillotine into dominant back control by releasing the choke to establish a seatbelt and insert hooks the instant the opponent turns away to escape neck pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

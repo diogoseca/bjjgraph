@@ -27,7 +27,7 @@ description: "Pass Vaporizer Position fights the underhook and the lockdown toge
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Vaporizer Position", "item": "https://bjjgraph.org/Transitions/Pass-Vaporizer-Position" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Pass Vaporizer Position fights the underhook and the lockdown toge
   "@type": "DefinedTerm",
   "name": "Pass Vaporizer Position",
   "description": "Pass Vaporizer Position is the top player's escape from the 10th Planet Vaporizer, neutralizing the underhook and degrading the lockdown through controlled leg circulation to extract the trapped leg and establish side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

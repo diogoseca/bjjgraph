@@ -27,7 +27,7 @@ description: "Russian Cowboy to Back Control keeps your seatbelt and deep hook, 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Russian Cowboy to Back Control", "item": "https://bjjgraph.org/Transitions/Russian-Cowboy-to-Back-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Russian Cowboy to Back Control keeps your seatbelt and deep hook, 
   "@type": "DefinedTerm",
   "name": "Russian Cowboy to Back Control",
   "description": "Russian Cowboy to Back Control is a positional transition where the top player threads their free leg across the opponent's body to insert a second hook, upgrading asymmetric single-hook control into full four-point back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "In 50-50 Guard, an opponent who hides the heel leaves the knee ben
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from 50-50 Guard", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-50-50-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from 50-50 Guard", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-50-50-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "In 50-50 Guard, an opponent who hides the heel leaves the knee ben
   "@type": "DefinedTerm",
   "name": "Calf Slicer from 50-50 Guard",
   "description": "The calf slicer from 50-50 Guard is a compression submission that wedges your shin behind the opponent's bent knee and drives your hips forward, crushing their calf against their own femur when they tuck the heel to defend leg locks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

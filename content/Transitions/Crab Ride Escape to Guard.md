@@ -27,7 +27,7 @@ description: "The Crab Ride Escape to Guard protects your neck, strips the hook 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crab Ride Escape to Guard", "item": "https://bjjgraph.org/Transitions/Crab-Ride-Escape-to-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Crab Ride Escape to Guard protects your neck, strips the hook 
   "@type": "DefinedTerm",
   "name": "Crab Ride Escape to Guard",
   "description": "Crab Ride Escape to Guard is a controlled defensive transition where the bottom player trapped under a crab ride strips the single hook, rotates their hips into the opponent, and recovers closed or half guard before the back take can be completed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "The Armbar from Guard starts with posture: break it first, or the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Guard", "item": "https://bjjgraph.org/Submissions/Armbar-from-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Guard", "item": "https://bjjgraph.org/Submissions/Armbar/from-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Armbar from Guard starts with posture: break it first, or the 
   "@type": "DefinedTerm",
   "name": "Armbar from Guard",
   "description": "The Armbar from Guard is a joint lock attacked from the bottom, where you isolate one arm, break the opponent's posture, swing a leg across their head to create a perpendicular angle, and extend your hips to hyperextend their elbow.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

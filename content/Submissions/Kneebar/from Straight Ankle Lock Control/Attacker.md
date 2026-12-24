@@ -155,19 +155,19 @@ description: "The Kneebar from Straight Ankle Lock Control answers someone who s
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Straight Ankle Lock Control",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Straight-Ankle-Lock-Control"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Straight-Ankle-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Straight-Ankle-Lock-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Straight-Ankle-Lock-Control/Attacker"
     }
   ]
 }

@@ -161,7 +161,7 @@ description: "The Lasso Guard Stack Pass answers the lasso with pressure, not gr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Controlled Descent answers standing back control. Instead of being
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Controlled Descent", "item": "https://bjjgraph.org/Transitions/Controlled-Descent" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Controlled Descent answers standing back control. Instead of being
   "@type": "DefinedTerm",
   "name": "Controlled Descent",
   "description": "Controlled Descent is a defensive transition from standing back control where the bottom player deliberately drops to the mat on their own terms, choosing the angle and timing to reach turtle or guard rather than being thrown or slammed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

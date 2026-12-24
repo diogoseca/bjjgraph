@@ -27,7 +27,7 @@ description: "The Snap Down from Standing cups the back of their head, waits for
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Snap Down from Standing", "item": "https://bjjgraph.org/Transitions/Snap-Down-from-Standing" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Snap Down from Standing cups the back of their head, waits for
   "@type": "DefinedTerm",
   "name": "Snap Down from Standing",
   "description": "The Snap Down from Standing is a standing technique that converts an opponent's forward weight into a sharp downward pull on their head and neck, collapsing their posture to secure front headlock control and its submission chains.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

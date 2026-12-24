@@ -27,7 +27,7 @@ description: "Lockdown to Vaporizer adds a deep underhook to your Lockdown. Pull
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown to Vaporizer", "item": "https://bjjgraph.org/Transitions/Lockdown-to-Vaporizer" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Lockdown to Vaporizer adds a deep underhook to your Lockdown. Pull
   "@type": "DefinedTerm",
   "name": "Lockdown to Vaporizer",
   "description": "Lockdown to Vaporizer is a 10th Planet half-guard transition where the bottom player layers a deep underhook and a hip-driven whip-up onto an established lockdown to break the top player's base and advance into the Vaporizer attacking platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

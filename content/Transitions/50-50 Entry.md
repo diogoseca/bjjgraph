@@ -27,7 +27,7 @@ description: "The 50-50 Entry starts in Inverted Guard. Your outside leg goes be
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "50-50 Entry", "item": "https://bjjgraph.org/Transitions/50-50-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The 50-50 Entry starts in Inverted Guard. Your outside leg goes be
   "@type": "DefinedTerm",
   "name": "50-50 Entry",
   "description": "The 50-50 Entry is a leg-entanglement transition from inverted or open guard in which you thread your legs around the opponent's single leg while rolling or inverting, locking up the symmetrical 50-50 Guard and its heel-hook attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

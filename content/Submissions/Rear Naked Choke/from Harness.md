@@ -27,8 +27,8 @@ description: "The Rear Naked Choke from Harness walks your choking arm toward th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Harness", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Harness" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Harness", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Harness" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Rear Naked Choke from Harness walks your choking arm toward th
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Harness",
   "description": "The Rear Naked Choke from Harness is a blood choke finished from back control, threading the seatbelt's over-the-shoulder arm under the opponent's chin to compress both carotid arteries and force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

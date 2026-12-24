@@ -149,7 +149,7 @@ description: "Knee Slice Despite Lapel works through worm, squid or hybrid lapel
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -140,13 +140,13 @@ description: "Leg Entanglement Top keeps your hips close to the foot, ankle or k
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Entanglement Top",
-      "item": "https://bjjgraph.org/Positions/Leg-Entanglement-Top"
+      "item": "https://bjjgraph.org/Positions/Leg-Entanglement/Top"
     }
   ]
 }

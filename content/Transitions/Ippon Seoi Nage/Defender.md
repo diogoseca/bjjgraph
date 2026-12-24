@@ -130,7 +130,7 @@ description: "Stopping Ippon Seoi Nage happens before the turn is done. Post on 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

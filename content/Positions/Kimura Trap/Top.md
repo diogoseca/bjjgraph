@@ -140,13 +140,13 @@ description: "Kimura Trap Top adds a figure-four grip on the arm to the weight o
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura Trap Top",
-      "item": "https://bjjgraph.org/Positions/Kimura-Trap-Top"
+      "item": "https://bjjgraph.org/Positions/Kimura-Trap/Top"
     }
   ]
 }

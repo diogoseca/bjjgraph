@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "strategy", "double-down-on-strengths"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Build around a reliable game", "item": "https://bjjgraph.org/Learning/Double-Down-on-Strengths"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "strategy", "double-down-on-strengths"]
   "@type": "DefinedTerm",
   "name": "Build around a reliable game",
   "description": "A useful specialty includes a position you can reach, an attack you trust, and an answer when the opponent denies it.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

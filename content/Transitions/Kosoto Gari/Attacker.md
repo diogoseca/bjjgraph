@@ -156,7 +156,7 @@ description: "Kosoto Gari relies on timing more than force. Step outside their f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,7 +155,7 @@ description: "Crossface from Dogfight is your tool on top: clamp the underhookin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

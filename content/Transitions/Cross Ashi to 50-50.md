@@ -27,7 +27,7 @@ description: "Cross Ashi to 50-50 uncrosses your outside leg and hooks it into t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Ashi to 50-50", "item": "https://bjjgraph.org/Transitions/Cross-Ashi-to-50-50" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Cross Ashi to 50-50 uncrosses your outside leg and hooks it into t
   "@type": "DefinedTerm",
   "name": "Cross Ashi to 50-50",
   "description": "Cross Ashi to 50-50 is a leg-lock transition where the top player uncrosses their outside leg from cross ashi-garami and threads it into the mirrored 50-50 entanglement, trading rotational heel-hook pressure for symmetric control and fresh attack angles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

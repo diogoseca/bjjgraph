@@ -27,7 +27,7 @@ description: "The Step Over Escape answers Darce Control. Turn in with the chin 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Step Over Escape", "item": "https://bjjgraph.org/Transitions/Step-Over-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Step Over Escape answers Darce Control. Turn in with the chin 
   "@type": "DefinedTerm",
   "name": "Step Over Escape",
   "description": "The Step Over Escape is a Darce Control defense where the bottom player swings their far leg over the opponent's head to rotate their torso perpendicular to the choking arm, breaking the choke angle and recovering open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

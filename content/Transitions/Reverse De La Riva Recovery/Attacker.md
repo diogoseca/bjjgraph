@@ -149,7 +149,7 @@ description: "Reverse De La Riva Recovery keeps at least a hook or grip on them 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

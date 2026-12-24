@@ -27,8 +27,8 @@ description: "The Americana from 3-4 Mount puts a figure four on their near arm.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from 3-4 Mount", "item": "https://bjjgraph.org/Submissions/Americana-from-3-4-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from 3-4 Mount", "item": "https://bjjgraph.org/Submissions/Americana/from-3-4-Mount" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Americana from 3-4 Mount puts a figure four on their near arm.
   "@type": "DefinedTerm",
   "name": "Americana from 3-4 Mount",
   "description": "The Americana from 3-4 Mount is a figure-four shoulder lock that forces external rotation of the near-side shoulder, using the asymmetric mount's posted-leg base and chest pressure to pin the shoulder flat while painting the wrist toward the hip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

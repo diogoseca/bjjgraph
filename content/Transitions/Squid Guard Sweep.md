@@ -27,7 +27,7 @@ description: "The Squid Guard Sweep joins lapel tension with your threading hook
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Squid Guard Sweep", "item": "https://bjjgraph.org/Transitions/Squid-Guard-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Squid Guard Sweep joins lapel tension with your threading hook
   "@type": "DefinedTerm",
   "name": "Squid Guard Sweep",
   "description": "The Squid Guard Sweep is a lapel-based off-balancing technique from bottom Squid Guard that combines lapel tension with a threading-leg hook to collapse the top player's base and sweep them into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Kesa Gatame to Ushiro Kesa Gatame turns you around to face their l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kesa Gatame to Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Kesa-Gatame-to-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Kesa Gatame to Ushiro Kesa Gatame turns you around to face their l
   "@type": "DefinedTerm",
   "name": "Kesa Gatame to Ushiro Kesa Gatame",
   "description": "Kesa Gatame to Ushiro Kesa Gatame is a 180-degree top-side rotation that swings the hips from beside the opponent's head toward their legs, trapping the far arm under the armpit and erasing the frames the bottom player built against standard scarf hold.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

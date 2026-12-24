@@ -155,19 +155,19 @@ description: "With the Kimura Trap grip underneath, your legs anchor the Kimura.
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Kimura Trap",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kimura-Trap"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kimura-Trap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kimura-Trap/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kimura-Trap/Attacker"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The Escape Ushiro Kesa Gatame frames with your far arm, turns you 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Escape-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Escape Ushiro Kesa Gatame frames with your far arm, turns you 
   "@type": "DefinedTerm",
   "name": "Escape Ushiro Kesa Gatame",
   "description": "The Escape from Ushiro Kesa Gatame is an incremental hip-escape sequence that frames against the pin, chains shrimps to create space, and inserts the near knee to recover half guard from the reverse scarf-hold position where face frames are unavailable.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

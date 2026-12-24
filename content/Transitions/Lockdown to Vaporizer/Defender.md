@@ -121,7 +121,7 @@ description: "Against Lockdown to Vaporizer from the top, you deny the underhook
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

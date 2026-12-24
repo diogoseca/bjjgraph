@@ -155,19 +155,19 @@ description: "From Honey Hole, the Estima Lock is your answer to heel hook defen
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Estima Lock from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Honey-Hole/Attacker"
     }
   ]
 }

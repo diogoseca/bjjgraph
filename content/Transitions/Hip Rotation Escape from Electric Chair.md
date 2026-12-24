@@ -27,7 +27,7 @@ description: "The Hip Rotation Escape from Electric Chair gives up a stalled att
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Rotation Escape from Electric Chair", "item": "https://bjjgraph.org/Transitions/Hip-Rotation-Escape-from-Electric-Chair" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Hip Rotation Escape from Electric Chair gives up a stalled att
   "@type": "DefinedTerm",
   "name": "Hip Rotation Escape from Electric Chair",
   "description": "The hip rotation escape from Electric Chair is a bail-out where the bottom player abandons a failing lockdown attack, pivots on the deep underhook, and spins their hips underneath into turtle to access guard recovery and standups.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

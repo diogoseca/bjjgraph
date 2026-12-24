@@ -155,7 +155,7 @@ description: "Half Guard to Double Jump reads their turn to Turtle. Secure the u
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

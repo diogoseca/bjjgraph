@@ -155,7 +155,7 @@ description: "In Frame and Shrimp from Knee on Belly you frame, turn onto your s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

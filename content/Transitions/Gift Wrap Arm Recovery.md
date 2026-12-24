@@ -27,7 +27,7 @@ description: "Gift Wrap Arm Recovery lets your trapped arm go loose, then shrimp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap Arm Recovery", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-Arm-Recovery" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Gift Wrap Arm Recovery lets your trapped arm go loose, then shrimp
   "@type": "DefinedTerm",
   "name": "Gift Wrap Arm Recovery",
   "description": "Gift Wrap Arm Recovery is a defensive escape from the Gift Wrap back-control variation in which the bottom player frees the trapped arm using coordinated hip escape and shoulder rotation to restore full defensive capability.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Mounted Triangle starts in Modified Mount. You isolate one arm
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mounted Triangle", "item": "https://bjjgraph.org/Transitions/Mounted-Triangle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Mounted Triangle starts in Modified Mount. You isolate one arm
   "@type": "DefinedTerm",
   "name": "Mounted Triangle",
   "description": "The Mounted Triangle is a mount-attack transition in which you isolate the opponent's head and one arm from Modified Mount, then swing a leg over to lock a figure-four triangle, fusing top control with an immediate strangle and armbar threat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -129,19 +129,19 @@ description: "Caught in Shoulder of Justice, do not let your far arm cross your 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Shoulder of Justice",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Shoulder-of-Justice"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Shoulder-of-Justice/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Shoulder-of-Justice/Defender"
     }
   ]
 }

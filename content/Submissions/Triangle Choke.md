@@ -29,7 +29,7 @@ description: "The Triangle Choke holds the head and one arm inside your legs. Th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Choke", "item": "https://bjjgraph.org/Submissions/Triangle-Choke" }
   ]
 }
@@ -97,7 +97,7 @@ description: "The Triangle Choke holds the head and one arm inside your legs. Th
   "@type": "DefinedTerm",
   "name": "Triangle Choke",
   "description": "The Triangle Choke is a blood choke in which the attacker traps the opponent's head and one arm inside a figure-four leg configuration, driving their own shin across the neck so the opponent's trapped shoulder becomes the fulcrum that compresses both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

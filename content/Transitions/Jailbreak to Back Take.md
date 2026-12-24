@@ -27,7 +27,7 @@ description: "Jailbreak to Back Take punishes a top player who chases your roll.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Jailbreak to Back Take", "item": "https://bjjgraph.org/Transitions/Jailbreak-to-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Jailbreak to Back Take punishes a top player who chases your roll.
   "@type": "DefinedTerm",
   "name": "Jailbreak to Back Take",
   "description": "The Jailbreak to Back Take is an advanced 10th Planet half guard escape that converts a defensive jailbreak roll into back control by riding the chasing top player's momentum with a maintained underhook.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

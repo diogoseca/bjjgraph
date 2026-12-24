@@ -123,19 +123,19 @@ description: "Defend the toe hold from kneebar control in BJJ. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Kneebar Control",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Kneebar-Control"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Kneebar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Kneebar-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Kneebar-Control/Defender"
     }
   ]
 }

@@ -121,7 +121,7 @@ description: "Stopping the Frame Escape from High Mount means keeping your weigh
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

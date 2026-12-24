@@ -129,7 +129,7 @@ description: "As the Ringworm Guard player facing Leg Extraction from Lapel Wrap
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

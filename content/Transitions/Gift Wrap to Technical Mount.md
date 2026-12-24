@@ -27,7 +27,7 @@ description: "Gift Wrap to Technical Mount rides their turn toward you: drop the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap to Technical Mount", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-to-Technical-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Gift Wrap to Technical Mount rides their turn toward you: drop the
   "@type": "DefinedTerm",
   "name": "Gift Wrap to Technical Mount",
   "description": "Gift Wrap to Technical Mount is a back-control advancement where the attacker rides the defender's defensive hip rotation into technical mount while keeping one arm trapped, preserving the arm-isolation advantage for higher-percentage mounted submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "Facing the Counter Leg Attack from your Inside Sankaku, pull your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

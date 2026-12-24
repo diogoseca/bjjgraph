@@ -149,7 +149,7 @@ description: "For the Inversion Escape, you are caught in the Honey Hole. Go as 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

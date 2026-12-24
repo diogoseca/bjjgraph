@@ -27,7 +27,7 @@ description: "The Arm Drag Sweep from Closed Guard pulls their arm across and mo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Drag Sweep", "item": "https://bjjgraph.org/Transitions/Arm-Drag-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Arm Drag Sweep from Closed Guard pulls their arm across and mo
   "@type": "DefinedTerm",
   "name": "Arm Drag Sweep",
   "description": "The Arm Drag Sweep is a closed-guard technique where the bottom player drags an opponent's arm across their centerline to break their base, sweeping them over or taking the back when they post to defend.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

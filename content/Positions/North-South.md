@@ -29,7 +29,7 @@ description: "North-South lays your chest over the opponent's head and upper che
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "North-South", "item": "https://bjjgraph.org/Positions/North-South" }
   ]
 }
@@ -68,7 +68,7 @@ description: "North-South lays your chest over the opponent's head and upper che
   "@type": "DefinedTerm",
   "name": "North-South",
   "description": "North-South is a dominant top pin where the controlling player drapes their chest over the opponent's head and upper chest, bodies aligned head-to-head in opposite directions, generating crushing perpendicular pressure for control and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -155,7 +155,7 @@ description: "The Defensive Roll is your way out of Twister Control: tuck your c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

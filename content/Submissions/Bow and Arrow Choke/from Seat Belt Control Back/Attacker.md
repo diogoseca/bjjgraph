@@ -155,19 +155,19 @@ description: "Seat Belt Control Back becomes a Bow and Arrow Choke when your top
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Seat Belt Control Back",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Seat-Belt-Control-Back"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Seat-Belt-Control-Back/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Seat-Belt-Control-Back/Attacker"
     }
   ]
 }

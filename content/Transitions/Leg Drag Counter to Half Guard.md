@@ -27,7 +27,7 @@ description: "The Leg Drag Counter to Half Guard starts with frames on the passe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag Counter to Half Guard", "item": "https://bjjgraph.org/Transitions/Leg-Drag-Counter-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Leg Drag Counter to Half Guard starts with frames on the passe
   "@type": "DefinedTerm",
   "name": "Leg Drag Counter to Half Guard",
   "description": "The Leg Drag Counter to Half Guard is a bottom-player escape from leg drag control: you frame, time your hip escape to the passer's weight shifts, free the trapped knee, and thread your outside leg to recapture half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -123,7 +123,7 @@ description: "Worm Guard players meeting Backstep Around Worm Guard should hold 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

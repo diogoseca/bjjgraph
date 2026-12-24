@@ -140,13 +140,13 @@ description: "Backside 50-50 Bottom has you facing away with your leg clamped at
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Backside 50-50 Bottom",
-      "item": "https://bjjgraph.org/Positions/Backside-50-50-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Backside-50-50/Bottom"
     }
   ]
 }

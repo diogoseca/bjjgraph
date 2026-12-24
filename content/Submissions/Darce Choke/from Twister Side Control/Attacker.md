@@ -149,19 +149,19 @@ description: "In Twister Side Control, the Darce Choke slides your near arm palm
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Twister Side Control",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Twister-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Twister-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Twister-Side-Control/Attacker"
     }
   ]
 }

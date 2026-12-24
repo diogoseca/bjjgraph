@@ -27,7 +27,7 @@ description: "The Whip-up Sweep starts in Lockdown with an underhook. Stretch th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Whip-up Sweep", "item": "https://bjjgraph.org/Transitions/Whip-up-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Whip-up Sweep starts in Lockdown with an underhook. Stretch th
   "@type": "DefinedTerm",
   "name": "Whip-up Sweep",
   "description": "The Whip-up Sweep is 10th Planet's primary lockdown reversal, where the bottom player coordinates a figure-four leg extension with an underhook-driven upward whip to off-balance a forward-pressuring opponent and rise into the dogfight position or top control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

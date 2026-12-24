@@ -140,13 +140,13 @@ description: "Truck Bottom leaves a leg trapped and the back partly open. Guard 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Truck Bottom",
-      "item": "https://bjjgraph.org/Positions/Truck-Bottom"
+      "item": "https://bjjgraph.org/Positions/Twister-Control/Truck/Bottom"
     }
   ]
 }

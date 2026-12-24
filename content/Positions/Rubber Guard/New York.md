@@ -27,8 +27,8 @@ description: "New York is a Rubber Guard step past Mission Control, pairing an o
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "New York", "item": "https://bjjgraph.org/Positions/New-York" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "New York", "item": "https://bjjgraph.org/Positions/Rubber-Guard/New-York" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "New York is a Rubber Guard step past Mission Control, pairing an o
   "@type": "DefinedTerm",
   "name": "New York",
   "description": "New York is a deep Rubber Guard control in the 10th Planet system where the bottom player pairs an overhook with a shin across the opponent's back to break posture and chain into chokes, gogoplata, and omoplata attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

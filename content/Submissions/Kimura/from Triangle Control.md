@@ -27,8 +27,8 @@ description: "The Kimura from Triangle Control switches the threat to a bent arm
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Triangle Control", "item": "https://bjjgraph.org/Submissions/Kimura-from-Triangle-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Triangle Control", "item": "https://bjjgraph.org/Submissions/Kimura/from-Triangle-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Kimura from Triangle Control switches the threat to a bent arm
   "@type": "DefinedTerm",
   "name": "Kimura from Triangle Control",
   "description": "A bent arm with internal shoulder rotation attack from the bottom player’s established triangle entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

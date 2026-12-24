@@ -156,7 +156,7 @@ description: "Ouchi Gari starts with collar and sleeve grips that pull them off 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

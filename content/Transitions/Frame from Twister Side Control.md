@@ -27,7 +27,7 @@ description: "Frame from Twister Side Control grips your own leg to stop the spi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame from Twister Side Control", "item": "https://bjjgraph.org/Transitions/Frame-from-Twister-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Frame from Twister Side Control grips your own leg to stop the spi
   "@type": "DefinedTerm",
   "name": "Frame from Twister Side Control",
   "description": "Frame from Twister Side Control is a bottom-player escape that builds structural shoulder and hip frames to create separation, dismantle the leg entanglement, and systematically recover half guard against 10th Planet twister attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

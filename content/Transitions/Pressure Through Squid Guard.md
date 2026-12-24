@@ -27,7 +27,7 @@ description: "Pressure Through Squid Guard loosens the lapel wrap gradually. Bas
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pressure Through Squid Guard", "item": "https://bjjgraph.org/Transitions/Pressure-Through-Squid-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Pressure Through Squid Guard loosens the lapel wrap gradually. Bas
   "@type": "DefinedTerm",
   "name": "Pressure Through Squid Guard",
   "description": "Pressure Through Squid Guard is a top-player guard pass that aligns weight behind the bottom player's lapel tension and drives sustained shoulder compression to collapse the Squid Guard's hook-and-lapel structure into half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

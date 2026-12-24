@@ -129,7 +129,7 @@ description: "Holding Straight Ankle Lock Control against Knee Extraction, cross
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

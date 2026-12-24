@@ -140,13 +140,13 @@ description: "Reverse Half Guard Top means you have circled behind the legs. Pre
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Half Guard Top",
-      "item": "https://bjjgraph.org/Positions/Reverse-Half-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Reverse-Half-Guard/Top"
     }
   ]
 }

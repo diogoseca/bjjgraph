@@ -155,7 +155,7 @@ description: "Escape Kuzure Kesa Gatame begins with turning your head from their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

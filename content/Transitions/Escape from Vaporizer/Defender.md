@@ -121,7 +121,7 @@ description: "From the bottom, you stop the Escape from Vaporizer by tightening 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,7 +149,7 @@ description: "The Sit Through Escape breaks out of Crab Ride with momentum. Time
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

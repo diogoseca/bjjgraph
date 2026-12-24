@@ -27,7 +27,7 @@ description: "The Posture Break from Mission Control strips their head control f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Break from Mission Control", "item": "https://bjjgraph.org/Transitions/Posture-Break-from-Mission-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Posture Break from Mission Control strips their head control f
   "@type": "DefinedTerm",
   "name": "Posture Break from Mission Control",
   "description": "The Posture Break from Mission Control is a top-player escape from 10th Planet rubber guard that strips head control, posts on the hip, and drives posture upward to collapse the shoulder-isolation structure and recover neutral closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Passing Seated Guard with the Toreando means winning grips on both
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toreando Pass from Seated Guard", "item": "https://bjjgraph.org/Transitions/Toreando-Pass-from-Seated-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Passing Seated Guard with the Toreando means winning grips on both
   "@type": "DefinedTerm",
   "name": "Toreando Pass from Seated Guard",
   "description": "The Toreando Pass from Seated Guard is a double-leg-control guard pass where the top player pins both of the seated opponent's extended legs to one side and circles to the opposite side to land in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

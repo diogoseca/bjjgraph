@@ -27,7 +27,7 @@ description: "The Double Sleeve Sweep grips both sleeves with your feet on their
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Sleeve Sweep", "item": "https://bjjgraph.org/Transitions/Double-Sleeve-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Double Sleeve Sweep grips both sleeves with your feet on their
   "@type": "DefinedTerm",
   "name": "Double Sleeve Sweep",
   "description": "The Double Sleeve Sweep is a gi open-guard reversal that uses bilateral sleeve control and feet-on-hips frames to off-balance the top player with asymmetric push-pull force, toppling them sideways into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

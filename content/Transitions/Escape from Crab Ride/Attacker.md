@@ -161,7 +161,7 @@ description: "Escape from Crab Ride has you tuck in, find which side is hooked, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

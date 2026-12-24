@@ -27,8 +27,8 @@ description: "Butterfly Hook Control is a seated guard with both insteps inside 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Butterfly Hook Control", "item": "https://bjjgraph.org/Positions/Butterfly-Hook-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Butterfly Hook Control", "item": "https://bjjgraph.org/Positions/Butterfly-Guard/Butterfly-Hook-Control" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Butterfly Hook Control is a seated guard with both insteps inside 
   "@type": "DefinedTerm",
   "name": "Butterfly Hook Control",
   "description": "Butterfly Hook Control is a dynamic seated guard where the bottom player wedges both insteps inside the opponent's thighs as active elevation hooks, creating off-balancing leverage for sweeps and back takes while the top player fights to flatten the hooks and pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

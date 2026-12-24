@@ -27,7 +27,7 @@ description: "A Counter heel hook in 50-50 Guard hides your own heel behind a tu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter heel hook", "item": "https://bjjgraph.org/Transitions/Counter-heel-hook" }
   ]
 }
@@ -66,7 +66,7 @@ description: "A Counter heel hook in 50-50 Guard hides your own heel behind a tu
   "@type": "DefinedTerm",
   "name": "Counter heel hook",
   "description": "The Counter Heel Hook is a defensive leg attack from 50-50 Guard Bottom that turns the tables on an attacking opponent: instead of escaping their heel hook, you attack their exposed heel and race them to the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

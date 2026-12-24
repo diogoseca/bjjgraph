@@ -27,7 +27,7 @@ description: "Pass Feet on Hips Guard starts with both pant legs gripped at the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Feet on Hips Guard", "item": "https://bjjgraph.org/Transitions/Pass-Feet-on-Hips-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Pass Feet on Hips Guard starts with both pant legs gripped at the 
   "@type": "DefinedTerm",
   "name": "Pass Feet on Hips Guard",
   "description": "Pass Feet on Hips Guard is the top player's systematic dismantling of an open-guard player's bilateral foot frames, controlling the knees with pants grips, breaking one frame at a time to create asymmetry, then driving through to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -149,7 +149,7 @@ description: "The Lapel Grip Break and Posture Recovery starts with a wide base 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

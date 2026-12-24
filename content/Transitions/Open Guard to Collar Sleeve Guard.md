@@ -27,7 +27,7 @@ description: "Open Guard to Collar Sleeve Guard is a grip sequence from bottom: 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard to Collar Sleeve Guard", "item": "https://bjjgraph.org/Transitions/Open-Guard-to-Collar-Sleeve-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Open Guard to Collar Sleeve Guard is a grip sequence from bottom: 
   "@type": "DefinedTerm",
   "name": "Open Guard to Collar Sleeve Guard",
   "description": "Open Guard to Collar Sleeve Guard is the bottom-player grip sequence — cross-collar grip first, then same-side sleeve grip — that converts an undefined open guard into the structured, sweep- and triangle-ready collar sleeve guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

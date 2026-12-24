@@ -27,7 +27,7 @@ description: "The Sweep from Standing Guard sets both feet on their hips and gri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Standing Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Standing-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Sweep from Standing Guard sets both feet on their hips and gri
   "@type": "DefinedTerm",
   "name": "Sweep from Standing Guard",
   "description": "The Sweep from Standing Guard is a bottom-player reversal that off-balances a standing passer by pushing their hips with the feet while pulling their ankles or upper body, toppling them and coming up into top control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

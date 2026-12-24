@@ -27,8 +27,8 @@ description: "The Kneebar from Backside 50-50 swaps the heel threat for the stra
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Backside-50-50" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Kneebar from Backside 50-50 swaps the heel threat for the stra
   "@type": "DefinedTerm",
   "name": "Kneebar from Backside 50-50",
   "description": "The kneebar from Backside 50-50 is a leg-lock submission where the top player isolates the opponent's trapped leg, pivots perpendicular, and hyperextends the knee against the hips as a fulcrum to attack the cruciate ligaments.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

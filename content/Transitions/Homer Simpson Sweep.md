@@ -27,7 +27,7 @@ description: "The Homer Simpson Sweep comes up from Deep Half Guard. Keep the de
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Homer Simpson Sweep", "item": "https://bjjgraph.org/Transitions/Homer-Simpson-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Homer Simpson Sweep comes up from Deep Half Guard. Keep the de
   "@type": "DefinedTerm",
   "name": "Homer Simpson Sweep",
   "description": "The Homer Simpson Sweep is a forward-driving come-up sweep from deep half guard bottom that uses a deep underhook and an over-the-back grip to topple the top player straight backward through the centerline into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

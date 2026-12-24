@@ -27,7 +27,7 @@ description: "Darce Control Maintenance holds the choke position as they fight i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Darce Control Maintenance", "item": "https://bjjgraph.org/Transitions/Darce-Control-Maintenance" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Darce Control Maintenance holds the choke position as they fight i
   "@type": "DefinedTerm",
   "name": "Darce Control Maintenance",
   "description": "Darce Control Maintenance is the systematic retention of the arm-in darce grip and top position—through grip-depth management, shoulder-to-head pressure, and perpendicular hip angles—while the trapped opponent works to extract their arm and escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -115,7 +115,7 @@ description: "Defending your choke against a Guillotine Escape via Posture: lock
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,19 +149,19 @@ description: "The Brabo Choke from Front Headlock is a cousin of the Darce and A
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Brabo Choke from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Brabo-Choke-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Brabo-Choke/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Brabo-Choke-from-Front-Headlock/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Brabo-Choke/from-Front-Headlock/Attacker"
     }
   ]
 }

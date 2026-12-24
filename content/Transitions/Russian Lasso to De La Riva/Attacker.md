@@ -155,7 +155,7 @@ description: "Russian Lasso to De La Riva changes guards as they commit to clear
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

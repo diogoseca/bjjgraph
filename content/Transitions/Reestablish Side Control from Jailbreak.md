@@ -27,7 +27,7 @@ description: "Reestablishing Side Control from Jailbreak stops their roll early.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reestablish Side Control from Jailbreak", "item": "https://bjjgraph.org/Transitions/Reestablish-Side-Control-from-Jailbreak" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Reestablishing Side Control from Jailbreak stops their roll early.
   "@type": "DefinedTerm",
   "name": "Reestablish Side Control from Jailbreak",
   "description": "Reestablishing Side Control from Jailbreak is the top player's counter to the 10th Planet jailbreak escape, killing the bottom player's underhook-driven inversion with crossface pressure and underhook neutralization to walk the hips back to a perpendicular side-control pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

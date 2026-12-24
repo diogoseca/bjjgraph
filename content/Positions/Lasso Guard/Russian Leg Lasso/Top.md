@@ -140,13 +140,13 @@ description: "Russian Leg Lasso Top is a passing problem with their leg threaded
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Russian Leg Lasso Top",
-      "item": "https://bjjgraph.org/Positions/Russian-Leg-Lasso-Top"
+      "item": "https://bjjgraph.org/Positions/Lasso-Guard/Russian-Leg-Lasso/Top"
     }
   ]
 }

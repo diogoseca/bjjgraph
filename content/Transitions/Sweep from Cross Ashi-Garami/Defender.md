@@ -129,7 +129,7 @@ description: "Stopping the Sweep from Cross Ashi-Garami, you hold the legs on to
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

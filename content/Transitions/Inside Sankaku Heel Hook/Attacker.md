@@ -161,7 +161,7 @@ description: "For the Inside Sankaku Heel Hook, set your wrist blade on their Ac
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

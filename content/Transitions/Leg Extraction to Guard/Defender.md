@@ -129,7 +129,7 @@ description: "As the top player in Ushiro Ashi-Garami facing Leg Extraction to G
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

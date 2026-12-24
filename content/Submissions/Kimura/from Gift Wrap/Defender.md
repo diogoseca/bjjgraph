@@ -129,19 +129,19 @@ description: "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap/Defender"
     }
   ]
 }

@@ -121,7 +121,7 @@ description: "Defending the Arm Drag to Back from Butterfly Guard, pull your elb
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

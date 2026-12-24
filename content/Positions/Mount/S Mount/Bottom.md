@@ -128,13 +128,13 @@ description: "Defend against S Mount attacks in BJJ. Critical escape techniques,
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "S Mount Bottom",
-      "item": "https://bjjgraph.org/Positions/S-Mount-Bottom"
+      "item": "https://bjjgraph.org/Positions/Mount/S-Mount/Bottom"
     }
   ]
 }

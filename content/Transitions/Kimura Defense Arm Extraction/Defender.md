@@ -121,7 +121,7 @@ description: "Against the Kimura Defense Arm Extraction, your figure four is und
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

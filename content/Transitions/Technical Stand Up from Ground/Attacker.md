@@ -155,7 +155,7 @@ description: "With the Technical Stand Up from Ground, post a hand behind your h
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

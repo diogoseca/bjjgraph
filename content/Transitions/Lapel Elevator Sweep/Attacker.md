@@ -149,7 +149,7 @@ description: "The Lapel Elevator Sweep sets a butterfly hook inside their lead t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

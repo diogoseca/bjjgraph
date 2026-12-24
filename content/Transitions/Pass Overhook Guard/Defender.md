@@ -121,7 +121,7 @@ description: "Against Pass Overhook Guard, you hold the overhook from the bottom
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

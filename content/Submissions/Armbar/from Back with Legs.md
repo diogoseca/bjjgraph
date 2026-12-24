@@ -27,8 +27,8 @@ description: "The Armbar from Back with Legs starts in Back Control. A leg goes 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Back with Legs", "item": "https://bjjgraph.org/Submissions/Armbar-from-Back-with-Legs" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Back with Legs", "item": "https://bjjgraph.org/Submissions/Armbar/from-Back-with-Legs" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Armbar from Back with Legs starts in Back Control. A leg goes 
   "@type": "DefinedTerm",
   "name": "Armbar from Back with Legs",
   "description": "The Armbar from Back with Legs is a back-control arm lock where the attacker swings one leg over the opponent's head to trap the upper body between the thighs, hyperextending the isolated elbow across the hips without surrendering back position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

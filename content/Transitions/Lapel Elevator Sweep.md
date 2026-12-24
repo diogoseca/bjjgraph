@@ -27,7 +27,7 @@ description: "The Lapel Elevator Sweep from Lapel Guard uses their own lapel and
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Elevator Sweep", "item": "https://bjjgraph.org/Transitions/Lapel-Elevator-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Lapel Elevator Sweep from Lapel Guard uses their own lapel and
   "@type": "DefinedTerm",
   "name": "Lapel Elevator Sweep",
   "description": "The Lapel Elevator Sweep is a gi-specific reversal from lapel guard bottom that uses the opponent's own trapped lapel as a lever combined with a butterfly hook to off-balance them directly into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

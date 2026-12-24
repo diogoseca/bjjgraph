@@ -27,7 +27,7 @@ description: "Whizzer from Deep Half stops the sweep threat: overhook the arm un
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Whizzer from Deep Half", "item": "https://bjjgraph.org/Transitions/Whizzer-from-Deep-Half" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Whizzer from Deep Half stops the sweep threat: overhook the arm un
   "@type": "DefinedTerm",
   "name": "Whizzer from Deep Half",
   "description": "The Whizzer from Deep Half is a top-game counter where the trapped player overhooks the bottom player's deep underhooking arm and sprawls, jamming their sweep leverage to flatten them, free the trapped leg, and pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

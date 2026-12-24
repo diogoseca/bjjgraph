@@ -27,7 +27,7 @@ description: "Ringworm to Spider Guard trades the lapel wrap for both sleeves an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ringworm to Spider Guard", "item": "https://bjjgraph.org/Transitions/Ringworm-to-Spider-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Ringworm to Spider Guard trades the lapel wrap for both sleeves an
   "@type": "DefinedTerm",
   "name": "Ringworm to Spider Guard",
   "description": "Ringworm to Spider Guard is a gi guard transition in which the bottom player abandons the lapel wrap to secure both sleeve grips and plant the feet on the opponent's biceps, converting specialized lapel control into Spider Guard's distance-managing offense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

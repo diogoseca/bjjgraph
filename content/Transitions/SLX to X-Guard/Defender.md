@@ -121,7 +121,7 @@ description: "To deny SLX to X-Guard as the top player, step your free leg back,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

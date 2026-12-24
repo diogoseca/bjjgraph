@@ -27,7 +27,7 @@ description: "The Reversal from Flattened Half Guard needs the far underhook fir
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reversal from Flattened Half Guard", "item": "https://bjjgraph.org/Transitions/Reversal-from-Flattened-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Reversal from Flattened Half Guard needs the far underhook fir
   "@type": "DefinedTerm",
   "name": "Reversal from Flattened Half Guard",
   "description": "The Reversal from Flattened Half Guard is a bottom-game sweep in which the pinned half guard player wins a deep far-side underhook, then bridges diagonally off the trapped-leg hook to overturn the top player and land directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

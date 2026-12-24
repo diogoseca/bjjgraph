@@ -129,7 +129,7 @@ description: "Once you have bent your knee, the Kneebar to 50-50 Transition is t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

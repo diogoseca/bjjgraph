@@ -27,7 +27,7 @@ description: "The Arm Crush is a family of shoulder locks from pins like Side Co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Crush", "item": "https://bjjgraph.org/Submissions/Arm-Crush" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Arm Crush is a family of shoulder locks from pins like Side Co
   "@type": "DefinedTerm",
   "name": "Arm Crush",
   "description": "The Arm Crush is a shoulder-lock submission family applied from side-control-based pins, using bodyweight compression and rotational torque through a figure-four grip to crush the trapped shoulder joint and force a tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

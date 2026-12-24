@@ -155,19 +155,19 @@ description: "The Mir Lock from Side Control holds the near wrist in a figure fo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mir Lock from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Mir-Lock-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Mir-Lock/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Mir-Lock-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Mir-Lock/from-Side-Control/Attacker"
     }
   ]
 }

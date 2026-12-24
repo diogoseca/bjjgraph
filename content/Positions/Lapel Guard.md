@@ -27,7 +27,7 @@ description: "Lapel Guard is a gi open guard that feeds the opponent's own lapel
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Guard", "item": "https://bjjgraph.org/Positions/Lapel-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lapel Guard is a gi open guard that feeds the opponent's own lapel
   "@type": "DefinedTerm",
   "name": "Lapel Guard",
   "description": "Lapel guard is a gi-specific open guard where the bottom player feeds the opponent's own lapel around their leg, arm, or torso to build persistent fabric-based control points for sweeps, back takes, and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Counter from Ankle Lock starts with boot defense and two hands on 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter from Ankle Lock", "item": "https://bjjgraph.org/Transitions/Counter-from-Ankle-Lock" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Counter from Ankle Lock starts with boot defense and two hands on 
   "@type": "DefinedTerm",
   "name": "Counter from Ankle Lock",
   "description": "The counter from ankle lock is a defensive escape from straight ankle lock control that nullifies the submission with boot defense and two-on-one grip stripping, then drives forward to pass the attacker's guard into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

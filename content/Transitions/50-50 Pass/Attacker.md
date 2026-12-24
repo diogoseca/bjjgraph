@@ -155,7 +155,7 @@ description: "The 50-50 Pass goes from top to Side Control. After the bottom leg
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

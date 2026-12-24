@@ -27,7 +27,7 @@ description: "The Short Choke Attack starts in Gift Wrap. The opponent's own tra
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Short Choke Attack", "item": "https://bjjgraph.org/Transitions/Short-Choke-Attack" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Short Choke Attack starts in Gift Wrap. The opponent's own tra
   "@type": "DefinedTerm",
   "name": "Short Choke Attack",
   "description": "Short Choke Attack is a high-percentage strangle from the Gift Wrap where the attacker slides their free arm under the chin and links it to the opponent's already-trapped arm, forming a figure-four that crushes both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

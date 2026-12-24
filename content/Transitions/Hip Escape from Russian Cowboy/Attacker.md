@@ -161,7 +161,7 @@ description: "Your Hip Escape from Russian Cowboy starts with the neck protected
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

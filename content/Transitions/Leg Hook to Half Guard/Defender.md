@@ -121,7 +121,7 @@ description: "When they reset with Leg Hook to Half Guard, their base is weak. F
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

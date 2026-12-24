@@ -27,7 +27,7 @@ description: "Collar Sleeve Guard is a gi open guard pairing a cross-collar grip
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Collar Sleeve Guard", "item": "https://bjjgraph.org/Positions/Collar-Sleeve-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Collar Sleeve Guard is a gi open guard pairing a cross-collar grip
   "@type": "DefinedTerm",
   "name": "Collar Sleeve Guard",
   "description": "Collar sleeve guard is a gi open guard where the bottom player pairs a cross-collar grip with a same-side sleeve grip, using the asymmetric grip structure to break posture, control distance, and chain sweeps with triangle attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

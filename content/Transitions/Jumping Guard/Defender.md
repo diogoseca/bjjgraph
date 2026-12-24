@@ -121,7 +121,7 @@ description: "Stopping Jumping Guard means managing distance while standing. Fee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

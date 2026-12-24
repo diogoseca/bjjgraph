@@ -27,7 +27,7 @@ description: "The Sweep from Z-Guard drives your high knee shield into their sho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Z-Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Z-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Sweep from Z-Guard drives your high knee shield into their sho
   "@type": "DefinedTerm",
   "name": "Sweep from Z-Guard",
   "description": "The Sweep from Z-Guard is a half-guard reversal in which the bottom player extends the high knee shield into the opponent's shoulder while pulling an underhook, tipping them over the trapped leg to land in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Mounted Crucifix Armbar attacks an arm your legs have already 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Mounted Crucifix Armbar", "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Mounted Crucifix Armbar attacks an arm your legs have already 
   "@type": "DefinedTerm",
   "name": "Mounted Crucifix Armbar",
   "description": "An elbow-hyperextension submission that capitalizes on the mounted crucifix's leg-trapped arm, the Mounted Crucifix Armbar finishes the pre-isolated limb directly while the defender's compromised frames make standard armbar escapes unavailable.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

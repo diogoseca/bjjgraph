@@ -27,7 +27,7 @@ description: "The Cartwheel Pass goes over Inverted Guard into Side Control. Pla
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cartwheel Pass", "item": "https://bjjgraph.org/Transitions/Cartwheel-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Cartwheel Pass goes over Inverted Guard into Side Control. Pla
   "@type": "DefinedTerm",
   "name": "Cartwheel Pass",
   "description": "The Cartwheel Pass is an athletic guard pass against inverted guards like Inverted Guard, where the top player plants their hands beside the opponent's hips and cartwheels over the elevated legs to land directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -123,7 +123,7 @@ description: "Your chance against the Body Triangle Lock is when they drop a hoo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

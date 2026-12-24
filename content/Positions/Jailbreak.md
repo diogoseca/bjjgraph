@@ -27,7 +27,7 @@ description: "The Jailbreak is a moment in half guard, not a place to stay. The 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Jailbreak", "item": "https://bjjgraph.org/Positions/Jailbreak" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Jailbreak is a moment in half guard, not a place to stay. The 
   "@type": "DefinedTerm",
   "name": "Jailbreak",
   "description": "The Jailbreak is a dynamic half guard junction where the bottom player explosively inverts off an underhook to escape crushing pressure while the top player navigates extended leg frames to finish the pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

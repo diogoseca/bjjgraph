@@ -27,7 +27,7 @@ description: "The Reverse X to Ashi Garami Entry keeps the main hook behind the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse X to Ashi Garami Entry", "item": "https://bjjgraph.org/Transitions/Reverse-X-to-Ashi-Garami-Entry" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Reverse X to Ashi Garami Entry keeps the main hook behind the 
   "@type": "DefinedTerm",
   "name": "Reverse X to Ashi Garami Entry",
   "description": "Reverse X to Ashi Garami Entry is a bottom-game transition that reconfigures the hooks of Reverse X-Guard into an Ashi Garami leg entanglement, converting a defended sweep into a heel-hook-threatening leg attack.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

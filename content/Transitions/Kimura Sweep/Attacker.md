@@ -155,7 +155,7 @@ description: "The Kimura Sweep starts by gripping their wrist from Closed Guard.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

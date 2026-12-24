@@ -27,7 +27,7 @@ description: "The Step Over from X-Guard breaks their grip on your ankle, drives
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Step Over from X-Guard", "item": "https://bjjgraph.org/Transitions/Step-Over-from-X-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Step Over from X-Guard breaks their grip on your ankle, drives
   "@type": "DefinedTerm",
   "name": "Step Over from X-Guard",
   "description": "Step Over from X-Guard is a timing-based guard pass in which the top player lifts their free leg over the bottom player's X-Guard structure in one committed arc, clearing the legs to land directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "Butterfly Half Guard traps one leg in half guard and puts a butter
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Butterfly Half Guard", "item": "https://bjjgraph.org/Positions/Butterfly-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Butterfly Half Guard", "item": "https://bjjgraph.org/Positions/Half-Guard/Butterfly-Half-Guard" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Butterfly Half Guard traps one leg in half guard and puts a butter
   "@type": "DefinedTerm",
   "name": "Butterfly Half Guard",
   "description": "Butterfly Half Guard is a hybrid bottom guard that traps one of the opponent's legs in half guard while inserting a butterfly hook under their free leg, creating sweep leverage and quick transitions to deep half, X-guard, and back attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

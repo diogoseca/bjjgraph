@@ -161,7 +161,7 @@ description: "Kuzure Kesa Gatame to Mount swings your free leg over the pinned o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

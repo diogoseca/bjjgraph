@@ -129,7 +129,7 @@ description: "Holding Gift Wrap against the Counter Roll to Top, drop your hips 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Against the Knee Slice from Z-Guard, load your shield into their s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

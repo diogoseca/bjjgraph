@@ -155,19 +155,19 @@ description: "The Triangle Choke from Triangle Control is finished from the bott
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Triangle-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Triangle-Control/Attacker"
     }
   ]
 }

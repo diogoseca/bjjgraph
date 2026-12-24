@@ -27,7 +27,7 @@ description: "The Frame Escape from Darce works before the choke is tight: frame
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame Escape from Darce", "item": "https://bjjgraph.org/Transitions/Frame-Escape-from-Darce" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Frame Escape from Darce works before the choke is tight: frame
   "@type": "DefinedTerm",
   "name": "Frame Escape from Darce",
   "description": "The Frame Escape from Darce is a defensive escape from bottom Darce Control in which the trapped player wedges structural forearm frames against the attacker's hip or shoulder, then hip-escapes and extracts the trapped arm to recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Escape Z-Lock Half Guard is a reset for a stalling position: frame
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Z-Lock Half Guard", "item": "https://bjjgraph.org/Transitions/Escape-Z-Lock-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Escape Z-Lock Half Guard is a reset for a stalling position: frame
   "@type": "DefinedTerm",
   "name": "Escape Z-Lock Half Guard",
   "description": "Escape Z-Lock Half Guard is a controlled bottom-player reset that systematically disengages the Z-Lock's butterfly hook and lockdown to recover standard Half Guard when the specialized position is being neutralized.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

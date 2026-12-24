@@ -27,7 +27,7 @@ description: "The Pocket Half Pass finishes what a deep underhook and chest pres
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pocket Half Pass", "item": "https://bjjgraph.org/Transitions/Pocket-Half-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Pocket Half Pass finishes what a deep underhook and chest pres
   "@type": "DefinedTerm",
   "name": "Pocket Half Pass",
   "description": "The Pocket Half Pass is the leg-extraction finish that converts a flattened, deep-underhook pocket half guard top position into side control by isolating and clearing the trapped leg while preserving underhook and crossface pressure throughout.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

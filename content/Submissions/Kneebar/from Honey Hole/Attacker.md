@@ -155,19 +155,19 @@ description: "The Honey Hole Kneebar keeps the inside leg triangle, which alread
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Honey-Hole/Attacker"
     }
   ]
 }

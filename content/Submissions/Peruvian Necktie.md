@@ -27,7 +27,7 @@ description: "The Peruvian Necktie is a choke from Front Headlock, often on some
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Peruvian Necktie", "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Peruvian Necktie is a choke from Front Headlock, often on some
   "@type": "DefinedTerm",
   "name": "Peruvian Necktie",
   "description": "The Peruvian Necktie is a front-headlock blood choke where the attacker threads a leg over the bent-forward opponent's back to create a fulcrum, levering the choking forearm into both carotid arteries for a fast tap from turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

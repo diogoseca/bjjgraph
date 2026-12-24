@@ -27,7 +27,7 @@ description: "Kimura Trap to Ushiro Kesa Gatame keeps the grip as a pivot. Walk 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura Trap to Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Kimura-Trap-to-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Kimura Trap to Ushiro Kesa Gatame keeps the grip as a pivot. Walk 
   "@type": "DefinedTerm",
   "name": "Kimura Trap to Ushiro Kesa Gatame",
   "description": "Kimura Trap to Ushiro Kesa Gatame is a top-position transition that converts a defended figure-four arm lock into the chest-crushing Ushiro Kesa Gatame pin by pivoting the hips 180 degrees around the grip while retaining arm control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -140,13 +140,13 @@ description: "Vaporizer Bottom is built on a deep lockdown. Keep stretching the 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Vaporizer Bottom",
-      "item": "https://bjjgraph.org/Positions/Vaporizer-Bottom"
+      "item": "https://bjjgraph.org/Positions/Vaporizer/Bottom"
     }
   ]
 }

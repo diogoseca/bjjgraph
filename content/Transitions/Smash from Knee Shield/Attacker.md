@@ -161,7 +161,7 @@ description: "Smash from Knee Shield starts with a crossface and a grip on their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

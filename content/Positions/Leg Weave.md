@@ -27,7 +27,7 @@ description: "Leg Weave is a passing control in which the top player threads an 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Weave", "item": "https://bjjgraph.org/Positions/Leg-Weave" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Weave is a passing control in which the top player threads an 
   "@type": "DefinedTerm",
   "name": "Leg Weave",
   "description": "Leg Weave is a passing control in which the top player threads an arm between the guard player's legs and controls the lower thigh or knee, bringing the knees together to clear the guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

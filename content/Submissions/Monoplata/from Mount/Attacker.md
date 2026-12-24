@@ -149,19 +149,19 @@ description: "The Monoplata from Mount climbs high toward their head. Hold one a
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Monoplata from Mount",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Mount/Attacker"
     }
   ]
 }

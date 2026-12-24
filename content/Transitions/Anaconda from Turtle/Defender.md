@@ -129,7 +129,7 @@ description: "Defending the Anaconda from Turtle, tuck your elbow to your knee b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

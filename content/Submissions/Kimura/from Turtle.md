@@ -27,8 +27,8 @@ description: "The Kimura from Turtle threads your arm in to lock the figure-four
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Turtle", "item": "https://bjjgraph.org/Submissions/Kimura-from-Turtle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Turtle", "item": "https://bjjgraph.org/Submissions/Kimura/from-Turtle" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "The Kimura from Turtle threads your arm in to lock the figure-four
   "@type": "DefinedTerm",
   "name": "Kimura from Turtle",
   "description": "The Kimura from Turtle is a figure-four shoulder lock applied from top turtle control that isolates the opponent's exposed arm to torque the shoulder for a tap, while doubling as a control grip to break the turtle, take the back, or roll to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Williams Guard holds one arm in a shoulder lock from an open botto
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Williams Guard", "item": "https://bjjgraph.org/Positions/Williams-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Williams Guard holds one arm in a shoulder lock from an open botto
   "@type": "DefinedTerm",
   "name": "Williams Guard",
   "description": "Williams Guard is a bottom open guard that traps one of the opponent's arms in a shoulder-lock grip, weaponizing the joint threat to break posture, deny posts, and force reactions that open sweeps, omoplatas, and back-takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Escape from Vaporizer is for the top player: sprawl your free 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape from Vaporizer", "item": "https://bjjgraph.org/Transitions/Escape-from-Vaporizer" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Escape from Vaporizer is for the top player: sprawl your free 
   "@type": "DefinedTerm",
   "name": "Escape from Vaporizer",
   "description": "The Escape from Vaporizer is a top-player defensive sequence that dismantles the 10th Planet lockdown by stabilizing base against the whip-up, neutralizing the underhook with a whizzer, and circulating the trapped leg free to recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

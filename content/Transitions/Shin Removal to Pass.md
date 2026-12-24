@@ -27,7 +27,7 @@ description: "Shin Removal to Pass gets your head out of Gogoplata Control. You 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shin Removal to Pass", "item": "https://bjjgraph.org/Transitions/Shin-Removal-to-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Shin Removal to Pass gets your head out of Gogoplata Control. You 
   "@type": "DefinedTerm",
   "name": "Shin Removal to Pass",
   "description": "Shin Removal to Pass is the top player's escape from gogoplata control, extracting the trapped head from the shin-across-throat lock via lateral movement and foot control before immediately driving forward to complete a pass into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

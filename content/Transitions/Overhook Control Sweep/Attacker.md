@@ -161,7 +161,7 @@ description: "Overhook Control Sweep seals your armpit over their arm. Control t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

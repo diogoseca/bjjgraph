@@ -134,13 +134,13 @@ description: "Electric Chair Bottom keeps the lockdown tight, reaches a deep und
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Electric Chair Bottom",
-      "item": "https://bjjgraph.org/Positions/Electric-Chair-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Electric-Chair/Bottom"
     }
   ]
 }

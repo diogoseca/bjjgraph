@@ -149,19 +149,19 @@ description: "With the Kneebar already held in Kneebar Control, you first beat t
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Kneebar Control",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Kneebar-Control"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Kneebar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Kneebar-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Kneebar-Control/Attacker"
     }
   ]
 }

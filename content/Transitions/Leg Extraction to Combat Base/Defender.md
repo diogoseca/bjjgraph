@@ -137,7 +137,7 @@ description: "Stopping Leg Extraction to Combat Base, you pull their heel to you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "The Bow and Arrow Choke from Rear Triangle keeps your legs locked 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rear-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rear-Triangle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Bow and Arrow Choke from Rear Triangle keeps your legs locked 
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Rear Triangle",
   "description": "The Bow and Arrow Choke from Rear Triangle is a gi blood choke that fuses rear-triangle control of the neck and trapped arm with a deep cross-collar grip and body extension to shear both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "Facing the Step Over Escape, you hold the Darce from the top. Spra
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The North-South Escape starts with frames, before the chest settle
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "North-South Escape", "item": "https://bjjgraph.org/Transitions/North-South-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The North-South Escape starts with frames, before the chest settle
   "@type": "DefinedTerm",
   "name": "North-South Escape",
   "description": "The North-South Escape is a bottom-player guard-recovery sequence that uses forearm frames, an explosive bridge, and a knee-shield insertion to create space beneath a north-south pin and reclaim half or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

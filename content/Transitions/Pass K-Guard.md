@@ -27,7 +27,7 @@ description: "Pass K-Guard takes apart both hooks before moving on. Win the grip
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass K-Guard", "item": "https://bjjgraph.org/Transitions/Pass-K-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Pass K-Guard takes apart both hooks before moving on. Win the grip
   "@type": "DefinedTerm",
   "name": "Pass K-Guard",
   "description": "Pass K-Guard is a systematic top-game sequence that neutralizes the bottom player's inverted inside hook and butterfly hook through pressure and angle changes, clearing the leg entanglement to advance from K-Guard to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -155,7 +155,7 @@ description: "For the Back Door Escape from Half Guard, frame their hip with you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

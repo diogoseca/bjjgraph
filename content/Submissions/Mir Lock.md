@@ -27,7 +27,7 @@ description: "The Mir Lock is a shoulder lock on a straightened arm, applied fro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Mir Lock", "item": "https://bjjgraph.org/Submissions/Mir-Lock" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Mir Lock is a shoulder lock on a straightened arm, applied fro
   "@type": "DefinedTerm",
   "name": "Mir Lock",
   "description": "The Mir Lock is a straight-arm shoulder lock applied from top control that drives an isolated arm into shoulder hyperextension and external rotation using body weight, named after Frank Mir's UFC 48 finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

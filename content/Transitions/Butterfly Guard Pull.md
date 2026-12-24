@@ -27,7 +27,7 @@ description: "With the Butterfly Guard Pull you grip first, then sit between the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Guard Pull", "item": "https://bjjgraph.org/Transitions/Butterfly-Guard-Pull" }
   ]
 }
@@ -66,7 +66,7 @@ description: "With the Butterfly Guard Pull you grip first, then sit between the
   "@type": "DefinedTerm",
   "name": "Butterfly Guard Pull",
   "description": "The Butterfly Guard Pull is a standing-to-ground transition where the bottom player sits directly into butterfly guard, inserting both hooks under the opponent's thighs during the descent to land in an immediate offensive sweeping platform rather than a passive guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

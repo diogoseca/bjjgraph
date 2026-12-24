@@ -149,7 +149,7 @@ description: "Reverse Mount Transition swaps North-South chest pressure for a se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

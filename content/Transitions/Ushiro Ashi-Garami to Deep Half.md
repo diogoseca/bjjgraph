@@ -27,7 +27,7 @@ description: "From Ushiro Ashi-Garami to Deep Half Guard: send the turn down tow
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ushiro Ashi-Garami to Deep Half", "item": "https://bjjgraph.org/Transitions/Ushiro-Ashi-Garami-to-Deep-Half" }
   ]
 }
@@ -44,7 +44,7 @@ description: "From Ushiro Ashi-Garami to Deep Half Guard: send the turn down tow
   "@type": "DefinedTerm",
   "name": "Ushiro Ashi-Garami to Deep Half",
   "description": "Ushiro Ashi-Garami to Deep Half is a bottom escape that redirects the inversion of a reversed leg entanglement downward, threading beneath the opponent's hips to clear the trapped leg and consolidate a sweeping deep half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Bridge to Mount from High Mount drives their high knees back with 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge to Mount from High Mount", "item": "https://bjjgraph.org/Transitions/Bridge-to-Mount-from-High-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Bridge to Mount from High Mount drives their high knees back with 
   "@type": "DefinedTerm",
   "name": "Bridge to Mount from High Mount",
   "description": "Bridge to Mount from High Mount is a bottom-player escape that uses an explosive, well-timed hip bridge to dislodge the opponent's elevated knees, regressing the worst mount variation back to standard mount where conventional escapes reopen.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

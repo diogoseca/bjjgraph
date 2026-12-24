@@ -27,8 +27,8 @@ description: "Inverted Lasso Guard keeps one leg laced through the opponent's ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Inverted Lasso Guard", "item": "https://bjjgraph.org/Positions/Inverted-Lasso-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Inverted Lasso Guard", "item": "https://bjjgraph.org/Positions/Lasso-Guard/Inverted-Lasso-Guard" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Inverted Lasso Guard keeps one leg laced through the opponent's ar
   "@type": "DefinedTerm",
   "name": "Inverted Lasso Guard",
   "description": "Inverted Lasso Guard is an advanced open-guard variation where the bottom player keeps a lasso hook threaded through the opponent's arm while rolling onto their shoulders, creating inverted angles for berimbolo back-takes, overhead sweeps, and kiss-of-the-dragon entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

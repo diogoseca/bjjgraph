@@ -27,7 +27,7 @@ description: "Knee Slice from Closed Guard never pauses at open guard. As their 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Closed Guard", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Closed-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Knee Slice from Closed Guard never pauses at open guard. As their 
   "@type": "DefinedTerm",
   "name": "Knee Slice from Closed Guard",
   "description": "Knee Slice from Closed Guard is a compound guard pass that chains the guard break directly into a diagonal knee-cut across the opponent's thigh, advancing to half guard top before they can recover an open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

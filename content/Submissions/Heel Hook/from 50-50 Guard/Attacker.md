@@ -155,19 +155,19 @@ description: "For the Heel Hook from 50-50 Guard, you first win inside position 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from 50-50 Guard",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-50-50-Guard"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-50-50-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-50-50-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-50-50-Guard/Attacker"
     }
   ]
 }

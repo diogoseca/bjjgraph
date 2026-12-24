@@ -121,7 +121,7 @@ description: "Against Half Guard to Triangle Escape Position, you hold the trian
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

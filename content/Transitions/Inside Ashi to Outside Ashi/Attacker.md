@@ -161,7 +161,7 @@ description: "Inside Ashi to Outside Ashi is your answer when their knee turns o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

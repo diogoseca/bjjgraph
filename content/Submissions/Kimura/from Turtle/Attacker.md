@@ -155,19 +155,19 @@ description: "On top of Turtle, the Kimura also opens the back. Thread your arm 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Turtle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Turtle/Attacker"
     }
   ]
 }

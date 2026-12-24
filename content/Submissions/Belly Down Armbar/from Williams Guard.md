@@ -27,8 +27,8 @@ description: "The Belly Down Armbar from Williams Guard grows out of your figure
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Williams Guard", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Williams-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Williams Guard", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Williams-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Belly Down Armbar from Williams Guard grows out of your figure
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Williams Guard",
   "description": "The belly down armbar from Williams Guard converts the shoulder-lock figure-four grip into a prone armbar by rotating belly-down over the trapped arm, finishing with hip extension that neutralizes the stack defense common to guard armbars.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

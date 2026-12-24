@@ -27,7 +27,7 @@ description: "The Back Door Escape leaves Darce Control from behind. Move toward
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Door Escape", "item": "https://bjjgraph.org/Transitions/Back-Door-Escape" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Back Door Escape leaves Darce Control from behind. Move toward
   "@type": "DefinedTerm",
   "name": "Back Door Escape",
   "description": "The Back Door Escape is a Darce Control escape in which the trapped defender frames on the attacker's hip and rotates backward through the gap behind the choking arm, exiting toward the attacker's back to recover open guard or turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -121,7 +121,7 @@ description: "Defending Pass Vaporizer Position means keeping the lockdown and u
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

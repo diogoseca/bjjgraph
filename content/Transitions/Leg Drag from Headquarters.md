@@ -27,7 +27,7 @@ description: "Leg Drag from Headquarters starts with their leg held between your
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag from Headquarters", "item": "https://bjjgraph.org/Transitions/Leg-Drag-from-Headquarters" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Leg Drag from Headquarters starts with their leg held between your
   "@type": "DefinedTerm",
   "name": "Leg Drag from Headquarters",
   "description": "The leg drag from headquarters is a guard pass where the top player drags the opponent's controlled leg across their centerline and pins it, killing guard recovery and opening direct paths to side control and the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

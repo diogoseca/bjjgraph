@@ -27,8 +27,8 @@ description: "The Bicep Slicer from Crucifix uses your shin as the wedge behind 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bicep Slicer from Crucifix", "item": "https://bjjgraph.org/Submissions/Bicep-Slicer-from-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bicep Slicer from Crucifix", "item": "https://bjjgraph.org/Submissions/Bicep-Slicer/from-Crucifix" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Bicep Slicer from Crucifix uses your shin as the wedge behind 
   "@type": "DefinedTerm",
   "name": "Bicep Slicer from Crucifix",
   "description": "The Bicep Slicer from Crucifix is a compression lock applied from the crucifix's bilateral arm trap, wedging the shin behind the opponent's elbow to crush the bicep against the humerus while hyperextending the joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

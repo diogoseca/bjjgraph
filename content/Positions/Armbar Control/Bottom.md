@@ -140,13 +140,13 @@ description: "Armbar Control Bottom means your arm is under attack. Keep it bent
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Armbar-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Armbar-Control/Bottom"
     }
   ]
 }

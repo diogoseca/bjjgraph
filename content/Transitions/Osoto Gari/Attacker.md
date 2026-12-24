@@ -150,7 +150,7 @@ description: "Osoto Gari loads their weight onto a leg with your collar and slee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

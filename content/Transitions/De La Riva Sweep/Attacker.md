@@ -149,7 +149,7 @@ description: "The De La Riva Sweep starts underneath: drive your hooking leg str
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Standing up in Base posts a hand in Turtle, frames on their chest,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing up in Base", "item": "https://bjjgraph.org/Transitions/Standing-up-in-Base" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Standing up in Base posts a hand in Turtle, frames on their chest,
   "@type": "DefinedTerm",
   "name": "Standing up in Base",
   "description": "Standing up in Base is a fundamental turtle-bottom escape where the bottom player posts a hand, frames for distance, and sequentially builds base to rise into standing guard while defending the back take.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

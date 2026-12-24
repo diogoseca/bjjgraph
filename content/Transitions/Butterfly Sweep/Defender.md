@@ -129,7 +129,7 @@ description: "Against the Butterfly Sweep, you on top post a hand on the sweep s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -121,7 +121,7 @@ description: "Defending the Switch to Triangle, watch their hips shift sideways.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

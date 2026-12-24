@@ -123,7 +123,7 @@ description: "Mount Escape to Half Guard Back Take is aimed at your back. Once y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

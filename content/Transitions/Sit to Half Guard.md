@@ -27,7 +27,7 @@ description: "Sit to Half Guard escapes the Buggy Choke. You post, drop your nea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sit to Half Guard", "item": "https://bjjgraph.org/Transitions/Sit-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Sit to Half Guard escapes the Buggy Choke. You post, drop your nea
   "@type": "DefinedTerm",
   "name": "Sit to Half Guard",
   "description": "Sit to Half Guard is a defensive escape from the Buggy Choke where the bottom player sits through from turtle to recover a leg entanglement, exchanging a collapsing turtle for the stronger framing and offense of Half Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

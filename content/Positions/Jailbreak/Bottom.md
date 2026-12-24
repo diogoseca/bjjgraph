@@ -140,13 +140,13 @@ description: "Jailbreak Bottom escapes half guard with an underhook that you kee
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Jailbreak Bottom",
-      "item": "https://bjjgraph.org/Positions/Jailbreak-Bottom"
+      "item": "https://bjjgraph.org/Positions/Jailbreak/Bottom"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The Guard Pull trades top position for your own guard: you take gr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pull", "item": "https://bjjgraph.org/Transitions/Guard-Pull" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Guard Pull trades top position for your own guard: you take gr
   "@type": "DefinedTerm",
   "name": "Guard Pull",
   "description": "The Guard Pull is a Brazilian Jiu-Jitsu transition where a standing grappler uses grips to sit down and pull their opponent into a chosen bottom guard, deliberately conceding top position to start the fight from their preferred guard game.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

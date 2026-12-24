@@ -27,7 +27,7 @@ description: "The Ten Finger Guillotine Variation swaps your grip for interlaced
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine Variation", "item": "https://bjjgraph.org/Transitions/Ten-Finger-Guillotine-Variation" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Ten Finger Guillotine Variation swaps your grip for interlaced
   "@type": "DefinedTerm",
   "name": "Ten Finger Guillotine Variation",
   "description": "The Ten Finger Guillotine Variation is a front-headlock choke finish that locks both hands in a fully interlaced ten-finger grip around the opponent's neck, producing cage-like compression that resists hand-fighting defenses far better than standard palm-to-palm or gable grips.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

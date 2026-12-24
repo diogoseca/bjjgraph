@@ -27,7 +27,7 @@ description: "The Double Under Pass threads both your arms under their thighs. Y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Under Pass", "item": "https://bjjgraph.org/Transitions/Double-Under-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Double Under Pass threads both your arms under their thighs. Y
   "@type": "DefinedTerm",
   "name": "Double Under Pass",
   "description": "The Double Under Pass is a pressure-based guard pass where the top player threads both arms under the opponent's thighs, stacks the hips toward the head, and rides chest-to-chest weight around the legs to land in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

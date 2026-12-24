@@ -27,7 +27,7 @@ description: "The Williams Guard Sweep holds their arm in a shoulder lock so the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Williams Guard Sweep", "item": "https://bjjgraph.org/Transitions/Williams-Guard-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Williams Guard Sweep holds their arm in a shoulder lock so the
   "@type": "DefinedTerm",
   "name": "Williams Guard Sweep",
   "description": "The Williams Guard Sweep is a bottom open-guard reversal that pairs butterfly-hook elevation with forward shoulder-lock pressure to deny the opponent a post and topple them directly into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

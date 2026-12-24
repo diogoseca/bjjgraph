@@ -27,7 +27,7 @@ description: "Double Sleeve to De La Riva starts when their leg steps forward. Y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Sleeve to De La Riva", "item": "https://bjjgraph.org/Transitions/Double-Sleeve-to-De-La-Riva" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Double Sleeve to De La Riva starts when their leg steps forward. Y
   "@type": "DefinedTerm",
   "name": "Double Sleeve to De La Riva",
   "description": "Double Sleeve to De La Riva is a gi guard transition that converts one sleeve grip into an ankle grip and threads a De La Riva hook around the opponent's lead leg, flowing from bilateral sleeve control into the dynamic DLR attack system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

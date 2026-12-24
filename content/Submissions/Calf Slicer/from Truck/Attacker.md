@@ -155,19 +155,19 @@ description: "The Calf Slicer from Truck crushes the calf and strains the knee. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Truck",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Truck/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Truck/Attacker"
     }
   ]
 }

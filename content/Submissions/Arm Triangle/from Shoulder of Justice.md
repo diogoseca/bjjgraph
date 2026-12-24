@@ -27,8 +27,8 @@ description: "The Arm Triangle from Shoulder of Justice waits for their far arm 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Shoulder of Justice", "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Shoulder-of-Justice" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Shoulder of Justice", "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Shoulder-of-Justice" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "The Arm Triangle from Shoulder of Justice waits for their far arm 
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Shoulder of Justice",
   "description": "The Arm Triangle from Shoulder of Justice is a head-and-arm blood choke that weaponizes the position's jaw pressure: the crushing shoulder forces the defender's far arm across their own neck, and you trap it to compress both carotids.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

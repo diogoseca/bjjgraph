@@ -137,19 +137,19 @@ description: "Defend against the toe hold from Inside Ashi-Garami with recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Inside Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Ashi-Garami/Defender"
     }
   ]
 }

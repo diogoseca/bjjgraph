@@ -155,19 +155,19 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Crucifix/Attacker"
     }
   ]
 }

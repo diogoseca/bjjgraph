@@ -115,19 +115,19 @@ description: "Passing Open Guard with straight arms invites the Belly Down Armba
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Open Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard/Defender"
     }
   ]
 }

@@ -149,7 +149,7 @@ description: "The High Crotch is your wrestling shot from the Clinch. Drop your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "The Heel Hook from Kneebar Control is for when they bend the knee 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Kneebar Control", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Kneebar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Kneebar Control", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Kneebar-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Heel Hook from Kneebar Control is for when they bend the knee 
   "@type": "DefinedTerm",
   "name": "Heel Hook from Kneebar Control",
   "description": "The Heel Hook from Kneebar Control is a leg-lock transition that converts a defended kneebar into a rotational heel hook, attacking the knee's ACL, MCL, and LCL once the defender bends their knee to escape the straight-line extension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

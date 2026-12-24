@@ -129,7 +129,7 @@ description: "Facing Seat Belt Control Back from their crucifix, keep your elbow
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

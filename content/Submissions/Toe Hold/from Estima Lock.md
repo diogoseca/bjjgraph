@@ -27,8 +27,8 @@ description: "The Toe Hold from Estima Lock waits for their defence. As they tur
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Estima Lock", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Estima-Lock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Estima Lock", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Estima-Lock" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Toe Hold from Estima Lock waits for their defence. As they tur
   "@type": "DefinedTerm",
   "name": "Toe Hold from Estima Lock",
   "description": "The toe hold from Estima Lock is a chained footlock in which the attacker abandons the inverted Estima grip for a figure-four around the forefoot, twisting the ankle and small foot joints when the opponent's Estima defense exposes their toes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

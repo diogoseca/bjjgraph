@@ -142,7 +142,7 @@ description: "Turtle to Russian Cowboy rides their back on a single hook. Hold t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

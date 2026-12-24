@@ -27,7 +27,7 @@ description: "The Knee Slide from Jailbreak passes by driving your angled knee a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slide from Jailbreak", "item": "https://bjjgraph.org/Transitions/Knee-Slide-from-Jailbreak" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Knee Slide from Jailbreak passes by driving your angled knee a
   "@type": "DefinedTerm",
   "name": "Knee Slide from Jailbreak",
   "description": "The Knee Slide from Jailbreak is a half-guard pass where the top player threads a diagonally-angled knee through the bottom player's extended-leg Jailbreak configuration to clear the legs and consolidate side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

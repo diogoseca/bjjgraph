@@ -155,7 +155,7 @@ description: "For the Shoulder of Justice Kimura Setup, drive your shoulder in h
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

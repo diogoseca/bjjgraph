@@ -129,7 +129,7 @@ description: "Kill the Balloon Sweep early by keeping your head over your hips. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,19 +149,19 @@ description: "For a Heel Hook from Inside Ashi-Garami, your inside leg stays acr
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Inside Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Ashi-Garami/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Ashi-Garami/Attacker"
     }
   ]
 }

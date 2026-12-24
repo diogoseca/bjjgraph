@@ -27,7 +27,7 @@ description: "Recovery from Failed Sweep turns a stuffed attempt into a scramble
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Recovery from Failed Sweep", "item": "https://bjjgraph.org/Transitions/Recovery-from-Failed-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Recovery from Failed Sweep turns a stuffed attempt into a scramble
   "@type": "DefinedTerm",
   "name": "Recovery from Failed Sweep",
   "description": "Recovery from Failed Sweep is the transitional skill of converting a stuffed open-guard sweep into an immediate scramble, using residual momentum and retained grips to fight back toward a standing or top position instead of resettling into guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Overhook to Closed Guard trades a threatened overhook for locked l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook to Closed Guard", "item": "https://bjjgraph.org/Transitions/Overhook-to-Closed-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Overhook to Closed Guard trades a threatened overhook for locked l
   "@type": "DefinedTerm",
   "name": "Overhook to Closed Guard",
   "description": "Overhook to Closed Guard is a bottom-player guard consolidation that converts deep overhook (whizzer) arm control into a locked closed guard by breaking the opponent's posture, walking the hips in, and crossing the ankles behind their back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Mat Return to Back Mount takes your standing back control to the f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mat Return to Back Mount", "item": "https://bjjgraph.org/Transitions/Mat-Return-to-Back-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Mat Return to Back Mount takes your standing back control to the f
   "@type": "DefinedTerm",
   "name": "Mat Return to Back Mount",
   "description": "The Mat Return to Back Mount is a transition from standing back control to grounded back control, using a locked harness grip and lower-body base breaks to bring a standing opponent to the mat while preserving back exposure for the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

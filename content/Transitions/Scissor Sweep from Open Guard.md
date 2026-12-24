@@ -27,7 +27,7 @@ description: "A Scissor Sweep from Open Guard uses a cross-collar grip and sleev
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Scissor Sweep from Open Guard", "item": "https://bjjgraph.org/Transitions/Scissor-Sweep-from-Open-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "A Scissor Sweep from Open Guard uses a cross-collar grip and sleev
   "@type": "DefinedTerm",
   "name": "Scissor Sweep from Open Guard",
   "description": "The Scissor Sweep from Open Guard is a high-percentage gi sweep in which the bottom player uses a cross-collar and sleeve grip to break posture, then scissors the shins against the opponent's torso and near knee to topple them directly into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

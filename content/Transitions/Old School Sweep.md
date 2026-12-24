@@ -27,7 +27,7 @@ description: "The Old School Sweep reverses them from Half Guard. Lock their leg
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Old School Sweep", "item": "https://bjjgraph.org/Transitions/Old-School-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Old School Sweep reverses them from Half Guard. Lock their leg
   "@type": "DefinedTerm",
   "name": "Old School Sweep",
   "description": "The Old School Sweep is a 10th Planet half-guard reversal where the bottom player combines lockdown leg control, a deep underhook, and head control to rotate the top player over and land directly in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

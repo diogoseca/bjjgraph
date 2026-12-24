@@ -161,7 +161,7 @@ description: "While they reach for your heel, the Sweep from Inside Sankaku uses
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

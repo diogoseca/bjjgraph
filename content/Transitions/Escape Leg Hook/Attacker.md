@@ -161,7 +161,7 @@ description: "With Escape Leg Hook, you set a forearm frame, work out how their 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

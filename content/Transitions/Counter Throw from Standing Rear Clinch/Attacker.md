@@ -155,7 +155,7 @@ description: "The Counter Throw from Standing Rear Clinch uses their forward dri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

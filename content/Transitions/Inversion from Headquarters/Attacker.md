@@ -155,7 +155,7 @@ description: "For Inversion from Headquarters, you frame on the passer, angle yo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

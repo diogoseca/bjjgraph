@@ -27,7 +27,7 @@ description: "The Foot Grab Sweep catches one of their feet from your open guard
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Foot Grab Sweep", "item": "https://bjjgraph.org/Transitions/Foot-Grab-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Foot Grab Sweep catches one of their feet from your open guard
   "@type": "DefinedTerm",
   "name": "Foot Grab Sweep",
   "description": "The Foot Grab Sweep is an open-guard reversal where the bottom player captures one of a standing or kneeling opponent's feet while breaking their posture, removing a base point to topple them and advance to a dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

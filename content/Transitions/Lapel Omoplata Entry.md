@@ -27,7 +27,7 @@ description: "The Lapel Omoplata Entry starts in Lapel Guard. Trap the arm they 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Omoplata Entry", "item": "https://bjjgraph.org/Transitions/Lapel-Omoplata-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Lapel Omoplata Entry starts in Lapel Guard. Trap the arm they 
   "@type": "DefinedTerm",
   "name": "Lapel Omoplata Entry",
   "description": "Lapel Omoplata Entry is a gi-specific attack from lapel guard bottom that traps the opponent's posting arm and rotates the hips beneath it to thread a leg over their shoulder, securing omoplata control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

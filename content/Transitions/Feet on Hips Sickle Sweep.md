@@ -27,7 +27,7 @@ description: "The Feet on Hips Sickle Sweep pushes one hip with your foot while 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Feet on Hips Sickle Sweep", "item": "https://bjjgraph.org/Transitions/Feet-on-Hips-Sickle-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Feet on Hips Sickle Sweep pushes one hip with your foot while 
   "@type": "DefinedTerm",
   "name": "Feet on Hips Sickle Sweep",
   "description": "The Feet on Hips Sickle Sweep is an open guard sweep where the bottom player pushes one foot into the opponent's hip while reaping their far ankle with a sickle-shaped hooking leg, toppling them laterally into side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

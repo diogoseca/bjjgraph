@@ -121,7 +121,7 @@ description: "Stopping the Hook Sweep means keeping your hips back and posture u
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

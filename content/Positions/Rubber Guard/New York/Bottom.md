@@ -140,13 +140,13 @@ description: "Establish New York control from bottom position with overhook and 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "New York Bottom",
-      "item": "https://bjjgraph.org/Positions/New-York-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/New-York/Bottom"
     }
   ]
 }

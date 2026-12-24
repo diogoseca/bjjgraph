@@ -27,8 +27,8 @@ description: "The 3-4 Mount crosses one leg over the opponent's torso and posts 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "3-4 Mount", "item": "https://bjjgraph.org/Positions/3-4-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "3-4 Mount", "item": "https://bjjgraph.org/Positions/Mount/3-4-Mount" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "The 3-4 Mount crosses one leg over the opponent's torso and posts 
   "@type": "DefinedTerm",
   "name": "3-4 Mount",
   "description": "The 3-4 Mount is an asymmetric mount variation where the top player crosses one leg over the opponent's torso while posting the other leg outside, trading symmetric stability for faster transitions to S-mount, technical mount, and armbar attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

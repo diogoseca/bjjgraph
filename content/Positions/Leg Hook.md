@@ -27,7 +27,7 @@ description: "The Leg Hook is a half guard control with an active hook on one le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Hook", "item": "https://bjjgraph.org/Positions/Leg-Hook" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Leg Hook is a half guard control with an active hook on one le
   "@type": "DefinedTerm",
   "name": "Leg Hook",
   "description": "Leg Hook is a dynamic half guard control where one player entangles an opponent's leg with an active hook, creating a transitional decision point for sweeps, guard recovery, and leg attacks from bottom or pass completion from top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

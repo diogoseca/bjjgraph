@@ -155,7 +155,7 @@ description: "Reverse Mount to Mount trades a backward seat for a forward one. K
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

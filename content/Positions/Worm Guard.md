@@ -27,7 +27,7 @@ description: "Worm Guard is a gi lapel guard: your partner's own lapel goes unde
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Worm Guard", "item": "https://bjjgraph.org/Positions/Worm-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Worm Guard is a gi lapel guard: your partner's own lapel goes unde
   "@type": "DefinedTerm",
   "name": "Worm Guard",
   "description": "Worm Guard is a gi-only lapel guard in which you thread the opponent's own lapel under their leg and wrap it around your shin, immobilizing that leg to create high-percentage sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

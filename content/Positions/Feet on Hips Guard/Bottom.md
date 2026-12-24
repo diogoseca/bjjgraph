@@ -140,13 +140,13 @@ description: "Feet on Hips Guard Bottom keeps the opponent away with both feet o
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Feet on Hips Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Feet-on-Hips-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Feet-on-Hips-Guard/Bottom"
     }
   ]
 }

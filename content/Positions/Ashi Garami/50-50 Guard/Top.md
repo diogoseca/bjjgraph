@@ -140,13 +140,13 @@ description: "50-50 Guard Top is the upper half of a mirrored leg entanglement. 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "50-50 Guard Top",
-      "item": "https://bjjgraph.org/Positions/50-50-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/50-50-Guard/Top"
     }
   ]
 }

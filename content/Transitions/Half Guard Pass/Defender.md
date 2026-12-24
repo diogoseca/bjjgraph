@@ -135,7 +135,7 @@ description: "Defending the Half Guard Pass: stay off your back and fight for th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "The Triangle Choke from Triangle Control finishes a lock that is a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Triangle Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Triangle-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Triangle Control", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Triangle-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Triangle Choke from Triangle Control finishes a lock that is a
   "@type": "DefinedTerm",
   "name": "Triangle Choke from Triangle Control",
   "description": "The triangle choke from triangle control is a blood choke finished by squeezing the legs around the opponent's neck and one trapped arm at a 30-45 degree angle, compressing both carotid arteries to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

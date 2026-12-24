@@ -27,7 +27,7 @@ description: "Frame and Posture from Anaconda wedges your free forearm into thei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Posture from Anaconda", "item": "https://bjjgraph.org/Transitions/Frame-and-Posture-from-Anaconda" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Frame and Posture from Anaconda wedges your free forearm into thei
   "@type": "DefinedTerm",
   "name": "Frame and Posture from Anaconda",
   "description": "Frame and Posture from Anaconda is a defensive escape from anaconda control bottom that wedges a forearm frame against the opponent's body to break the chest-on-shoulder compression powering the choke, then recovers posture to extract the head into front headlock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Gift Wrap Maintenance keeps their trapped arm high across the ches
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap Maintenance", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-Maintenance" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Gift Wrap Maintenance keeps their trapped arm high across the ches
   "@type": "DefinedTerm",
   "name": "Gift Wrap Maintenance",
   "description": "Gift Wrap Maintenance is the back-control retention transition where the attacker continuously readjusts the trapped-arm wrap, hooks, and chest connection to deny limb recovery and keep the dominant Gift Wrap position alive between submission attempts.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

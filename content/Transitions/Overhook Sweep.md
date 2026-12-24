@@ -27,7 +27,7 @@ description: "The Overhook Sweep catches the arm they post on the mat in Closed 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Sweep", "item": "https://bjjgraph.org/Transitions/Overhook-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Overhook Sweep catches the arm they post on the mat in Closed 
   "@type": "DefinedTerm",
   "name": "Overhook Sweep",
   "description": "The Overhook Sweep is a closed-guard bottom sweep that traps an opponent's posted arm with a deep overhook, then creates a 45-degree angle and uses leg leverage to roll them over and arrive in top mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Side Control to North-South walks your feet around their head whil
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to North-South", "item": "https://bjjgraph.org/Transitions/Side-Control-to-North-South" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Side Control to North-South walks your feet around their head whil
   "@type": "DefinedTerm",
   "name": "Side Control to North-South",
   "description": "Side Control to North-South is a top-position transition where you walk your feet around a pinned opponent's head while keeping chest pressure, rotating from a perpendicular side pin to a head-to-head pin that opens kimuras, chokes, and armbars.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

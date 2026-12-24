@@ -27,7 +27,7 @@ description: "Guard Pass from Williams Guard circles your trapped arm out of the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pass from Williams Guard", "item": "https://bjjgraph.org/Transitions/Guard-Pass-from-Williams-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Guard Pass from Williams Guard circles your trapped arm out of the
   "@type": "DefinedTerm",
   "name": "Guard Pass from Williams Guard",
   "description": "The guard pass from Williams Guard is a top-position passing sequence that first neutralizes the bottom player's shoulder-lock arm trap through circular extraction, then immediately drives into a stack or pressure pass to side control before guard recovery.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

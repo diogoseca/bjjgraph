@@ -161,7 +161,7 @@ description: "A Sit Out from Turtle depends on where their weight is. As it shif
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

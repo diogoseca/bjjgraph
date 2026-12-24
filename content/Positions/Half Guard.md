@@ -28,7 +28,7 @@ description: "Half Guard is the position where one player traps a single leg bet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard", "item": "https://bjjgraph.org/Positions/Half-Guard" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Half Guard is the position where one player traps a single leg bet
   "@type": "DefinedTerm",
   "name": "Half Guard",
   "description": "Half Guard is an asymmetric BJJ position where one player traps a single leg of their opponent between both of their own legs, creating a contested platform for sweeps, passes, submissions, and back takes from either top or bottom.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

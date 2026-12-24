@@ -155,7 +155,7 @@ description: "Execute the Hitchhiker Escape from Armbar in BJJ. Step-by-step rot
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

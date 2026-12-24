@@ -27,7 +27,7 @@ description: "The Sweep from Z-Lock Half Guard waits for their weight to come fo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Z-Lock Half Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Z-Lock-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Sweep from Z-Lock Half Guard waits for their weight to come fo
   "@type": "DefinedTerm",
   "name": "Sweep from Z-Lock Half Guard",
   "description": "The Sweep from Z-Lock Half Guard is an advanced lockdown sweep where the bottom player combines lockdown tension with butterfly-hook elevation to off-balance a pressuring opponent along two vectors at once and come up to side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

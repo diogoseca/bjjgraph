@@ -27,7 +27,7 @@ description: "Lapel to De La Riva keeps your lapel grip while you angle your hip
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel to De La Riva", "item": "https://bjjgraph.org/Transitions/Lapel-to-De-La-Riva" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lapel to De La Riva keeps your lapel grip while you angle your hip
   "@type": "DefinedTerm",
   "name": "Lapel to De La Riva",
   "description": "Lapel to De La Riva is a gi guard transition in which the bottom player uses an established lapel grip as an anchor to thread a De La Riva hook behind the opponent's near leg, converting persistent fabric control into DLR sweeps, berimbolo entries, and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

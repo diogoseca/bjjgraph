@@ -27,8 +27,8 @@ description: "The Saddle, also called Honey Hole, has you sit at a right angle t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Saddle", "item": "https://bjjgraph.org/Positions/Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Saddle", "item": "https://bjjgraph.org/Positions/Ashi-Garami/Saddle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Saddle, also called Honey Hole, has you sit at a right angle t
   "@type": "DefinedTerm",
   "name": "Saddle",
   "description": "The Saddle (Honey Hole) is a dominant leg entanglement in which you sit perpendicular to your opponent with their leg trapped in a figure-four, isolating the hip, knee, and ankle to attack inside heel hooks and auxiliary leg locks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

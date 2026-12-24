@@ -27,7 +27,7 @@ description: "Bridge Escape from Kesa Gatame controls their posting arm, bridges
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge Escape from Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Bridge Escape from Kesa Gatame controls their posting arm, bridges
   "@type": "DefinedTerm",
   "name": "Bridge Escape from Kesa Gatame",
   "description": "The Bridge Escape from Kesa Gatame is a base-attack scarf-hold escape where the bottom player controls the opponent's posting arm and bridges explosively at a 45-degree angle into their weak base line, displacing their weight to insert a knee and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Roll Escape from Cross Body Ride rolls into the rider's weight
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll Escape from Cross Body Ride", "item": "https://bjjgraph.org/Transitions/Roll-Escape-from-Cross-Body-Ride" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Roll Escape from Cross Body Ride rolls into the rider's weight
   "@type": "DefinedTerm",
   "name": "Roll Escape from Cross Body Ride",
   "description": "The Roll Escape from Cross Body Ride is a high-commitment, momentum-based turtle-bottom escape where the trapped player rolls into the rider's committed weight to displace it and recover half guard before the back can be taken.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

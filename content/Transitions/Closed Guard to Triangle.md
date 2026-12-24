@@ -27,7 +27,7 @@ description: "From Closed Guard to Triangle, pull one of their arms across your 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Closed Guard to Triangle", "item": "https://bjjgraph.org/Transitions/Closed-Guard-to-Triangle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "From Closed Guard to Triangle, pull one of their arms across your 
   "@type": "DefinedTerm",
   "name": "Closed Guard to Triangle",
   "description": "Closed Guard to Triangle is a high-percentage guard attack where the bottom player isolates one of the opponent's arms across the centerline, creates a 45-degree angle, and threads a leg over the shoulder to lock the triangle choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

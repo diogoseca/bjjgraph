@@ -137,7 +137,7 @@ description: "Defending the Anaconda Setup, keep your chin tucked and elbow tigh
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

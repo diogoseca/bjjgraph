@@ -121,7 +121,7 @@ description: "Against Double Sleeve to Lasso, you are on top. Pull the targeted 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -161,7 +161,7 @@ description: "Execute the Double Sleeve to Spider Guard transition in BJJ. Step-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

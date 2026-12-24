@@ -129,7 +129,7 @@ description: "Surviving the Rear Naked Choke Setup starts with both your hands o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

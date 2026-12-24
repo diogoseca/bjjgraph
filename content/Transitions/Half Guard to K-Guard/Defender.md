@@ -129,7 +129,7 @@ description: "Facing Half Guard to K-Guard, keep your chest and crossface on the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

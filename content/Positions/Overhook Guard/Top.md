@@ -140,13 +140,13 @@ description: "Overhook Guard Top traps an arm with an overhook while you deal wi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Overhook Guard Top",
-      "item": "https://bjjgraph.org/Positions/Overhook-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Overhook-Guard/Top"
     }
   ]
 }

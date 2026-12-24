@@ -155,7 +155,7 @@ description: "The Mount to 3-4 Mount shift begins with a grip on the side you ke
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

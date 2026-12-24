@@ -161,7 +161,7 @@ description: "The Tarikoplata Setup adds wrist rotation to an omoplata. Keep you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

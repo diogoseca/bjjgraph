@@ -149,7 +149,7 @@ description: "The Explosive Forward Roll begins with a grip on the choking wrist
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

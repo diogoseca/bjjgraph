@@ -129,19 +129,19 @@ description: "Defending the Short Choke from Cross Body, tuck your chin, put bot
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Cross Body",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Cross-Body"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Cross-Body"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Cross-Body/Defender"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Cross-Body/Defender"
     }
   ]
 }

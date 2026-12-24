@@ -129,7 +129,7 @@ description: "Standing in Reverse X-Guard, you defeat the Elevation Sweep to Mou
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

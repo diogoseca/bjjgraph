@@ -129,7 +129,7 @@ description: "Stopping the Technical Stand Up from Open Guard means closing in a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

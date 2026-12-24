@@ -27,8 +27,8 @@ description: "From Side Control, the Arm Triangle uses your crossface to get the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Side Control", "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Side Control", "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "From Side Control, the Arm Triangle uses your crossface to get the
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Side Control",
   "description": "The arm triangle from side control is a head-and-arm blood choke that pins the defender's own shoulder against one carotid while the attacker's forearm compresses the other, finished by walking to a perpendicular angle and dropping chest weight.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

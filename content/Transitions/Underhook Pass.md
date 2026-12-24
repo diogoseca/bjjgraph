@@ -27,7 +27,7 @@ description: "For the Underhook Pass, dig under their far arm, put your head on 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook Pass", "item": "https://bjjgraph.org/Transitions/Underhook-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "For the Underhook Pass, dig under their far arm, put your head on 
   "@type": "DefinedTerm",
   "name": "Underhook Pass",
   "description": "The Underhook Pass is a half-guard top guard pass in which the top player secures a deep far-side underhook and crossface to flatten the bottom player, then clears the trapped leg to advance to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

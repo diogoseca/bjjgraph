@@ -27,7 +27,7 @@ description: "The Half Butterfly Sweep loads their weight with your underhook, l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Butterfly Sweep", "item": "https://bjjgraph.org/Transitions/Half-Butterfly-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Half Butterfly Sweep loads their weight with your underhook, l
   "@type": "DefinedTerm",
   "name": "Half Butterfly Sweep",
   "description": "The Half Butterfly Sweep is a bottom-game reversal from half butterfly guard where you elevate the opponent's free-side thigh with a butterfly hook while anchoring their trapped leg in half guard, toppling them diagonally into side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

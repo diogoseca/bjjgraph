@@ -149,19 +149,19 @@ description: "The Spinning Armbar from Closed Guard answers a stalled armbar ent
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Spinning Armbar from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar/from-Closed-Guard/Attacker"
     }
   ]
 }

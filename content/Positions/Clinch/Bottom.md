@@ -140,13 +140,13 @@ description: "Clinch Bottom means fighting for position while standing close. Us
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Clinch Bottom",
-      "item": "https://bjjgraph.org/Positions/Clinch-Bottom"
+      "item": "https://bjjgraph.org/Positions/Clinch/Bottom"
     }
   ]
 }

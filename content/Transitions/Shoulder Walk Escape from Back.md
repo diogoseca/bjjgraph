@@ -27,7 +27,7 @@ description: "The shoulder walk escape inches your torso down by driving off eac
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shoulder Walk Escape from Back", "item": "https://bjjgraph.org/Transitions/Shoulder-Walk-Escape-from-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The shoulder walk escape inches your torso down by driving off eac
   "@type": "DefinedTerm",
   "name": "Shoulder Walk Escape from Back",
   "description": "The shoulder walk escape is a grinding back-control escape in which the bottom player drives off alternating shoulders to slide their torso downward inch by inch, progressively shallowing the opponent's hooks until a single hip escape clears them.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

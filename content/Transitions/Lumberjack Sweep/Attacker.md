@@ -149,7 +149,7 @@ description: "The Lumberjack Sweep uses a chopping hip lift on an opponent who l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

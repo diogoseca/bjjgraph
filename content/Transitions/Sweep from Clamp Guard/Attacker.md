@@ -155,7 +155,7 @@ description: "The Sweep from Clamp Guard waits until they drive forward or try t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

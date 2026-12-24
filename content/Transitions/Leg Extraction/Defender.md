@@ -129,7 +129,7 @@ description: "Holding the Estima Lock against Leg Extraction, drive your hips in
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

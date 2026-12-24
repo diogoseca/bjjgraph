@@ -129,7 +129,7 @@ description: "Caught by the Two-on-One to Back Take, peel their hand off your wr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

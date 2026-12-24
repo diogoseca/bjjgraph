@@ -155,7 +155,7 @@ description: "Strip Lapel from Piranha is grip fighting from the top. Clear neck
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -121,7 +121,7 @@ description: "Passing on top, you meet the Elbow Escape from Flattened Half by d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

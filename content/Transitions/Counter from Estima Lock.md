@@ -27,7 +27,7 @@ description: "The Counter from Estima Lock turns the trapped ankle against the t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter from Estima Lock", "item": "https://bjjgraph.org/Transitions/Counter-from-Estima-Lock" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Counter from Estima Lock turns the trapped ankle against the t
   "@type": "DefinedTerm",
   "name": "Counter from Estima Lock",
   "description": "The Counter from Estima Lock is a defensive escape from the bottom of an inverted footlock that counter-rotates the trapped ankle, breaks the figure-four grip, and recovers open guard before the ankle and Achilles tendon are compromised.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

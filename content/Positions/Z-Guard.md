@@ -28,7 +28,7 @@ description: "Z-Guard is a half guard with a high knee shield on the opponent's 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Z-Guard", "item": "https://bjjgraph.org/Positions/Z-Guard" }
   ]
 }
@@ -45,7 +45,7 @@ description: "Z-Guard is a half guard with a high knee shield on the opponent's 
   "@type": "DefinedTerm",
   "name": "Z-Guard",
   "description": "Z-Guard is an advanced half guard variation where the bottom player wedges a high knee shield against the opponent's shoulder or upper chest, forming a 'Z' shape that denies pressure passing while loading sweeps, back takes, and deep half entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

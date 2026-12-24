@@ -149,7 +149,7 @@ description: "For the Pendulum Sweep you open Closed Guard and swing your outsid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

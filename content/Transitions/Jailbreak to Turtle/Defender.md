@@ -129,7 +129,7 @@ description: "Against Jailbreak to Turtle, you keep your hips behind your should
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

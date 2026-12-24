@@ -27,7 +27,7 @@ description: "The Underhook Sweep from Half Guard shifts your hips out, grips th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook Sweep from Half", "item": "https://bjjgraph.org/Transitions/Underhook-Sweep-from-Half" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Underhook Sweep from Half Guard shifts your hips out, grips th
   "@type": "DefinedTerm",
   "name": "Underhook Sweep from Half",
   "description": "The Underhook Sweep from Half Guard is a high-percentage bottom-game reversal in which the bottom player uses a deep underhook on the trapped-leg side, creates an angle, and bridges to off-balance the top player and come up into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

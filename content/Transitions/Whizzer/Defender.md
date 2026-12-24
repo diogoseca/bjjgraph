@@ -129,7 +129,7 @@ description: "Escaping a Whizzer, keep your head up and your elbow tight. Circle
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

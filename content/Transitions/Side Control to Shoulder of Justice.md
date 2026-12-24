@@ -27,7 +27,7 @@ description: "Side Control to Shoulder of Justice walks your chest forward and a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to Shoulder of Justice", "item": "https://bjjgraph.org/Transitions/Side-Control-to-Shoulder-of-Justice" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Side Control to Shoulder of Justice walks your chest forward and a
   "@type": "DefinedTerm",
   "name": "Side Control to Shoulder of Justice",
   "description": "Side Control to Shoulder of Justice is a top-side transition that redirects flat crossface pressure into a concentrated, angled shoulder-blade drive into the opponent's jaw, escalating standard side control into a high-pressure submission-and-advancement platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

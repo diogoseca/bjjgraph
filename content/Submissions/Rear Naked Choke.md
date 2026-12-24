@@ -29,7 +29,7 @@ description: "The Rear Naked Choke comes from behind, with the forearm around th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke" }
   ]
 }
@@ -101,7 +101,7 @@ description: "The Rear Naked Choke comes from behind, with the forearm around th
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke",
   "description": "The Rear Naked Choke is a blood choke applied from behind that wraps a forearm across the throat to compress both carotid arteries, cutting blood flow to the brain and forcing a tap or unconsciousness within seconds.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

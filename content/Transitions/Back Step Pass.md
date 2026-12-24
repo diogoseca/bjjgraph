@@ -27,7 +27,7 @@ description: "The Back Step Pass takes your threatened leg out of Inverted Guard
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Step Pass", "item": "https://bjjgraph.org/Transitions/Back-Step-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Back Step Pass takes your threatened leg out of Inverted Guard
   "@type": "DefinedTerm",
   "name": "Back Step Pass",
   "description": "The Back Step Pass is a guard-passing technique where the top player steps the endangered leg backward at an angle to extract it from an inverted guard's leg entanglement, or to switch when the pass stalls from half guard or headquarters, then drives forward into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

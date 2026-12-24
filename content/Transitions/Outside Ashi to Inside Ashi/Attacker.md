@@ -155,7 +155,7 @@ description: "Outside Ashi to Inside Ashi turns defense into your own leg contro
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

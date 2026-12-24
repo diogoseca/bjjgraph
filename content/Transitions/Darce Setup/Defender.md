@@ -123,7 +123,7 @@ description: "Against the Darce Setup, swim your trapped arm free before the thr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

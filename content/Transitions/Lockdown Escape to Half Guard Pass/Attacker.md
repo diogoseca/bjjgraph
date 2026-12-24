@@ -149,7 +149,7 @@ description: "The Lockdown Escape to Half Guard Pass frees you from the figure f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

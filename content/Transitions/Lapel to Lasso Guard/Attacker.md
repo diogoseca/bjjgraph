@@ -149,7 +149,7 @@ description: "Lapel to Lasso Guard turns a dying lapel grip into a lasso. Act as
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

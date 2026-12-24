@@ -27,8 +27,8 @@ description: "In the Toe Hold from Backside 50-50, you sit on your hip behind th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Backside-50-50" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "In the Toe Hold from Backside 50-50, you sit on your hip behind th
   "@type": "DefinedTerm",
   "name": "Toe Hold from Backside 50-50",
   "description": "The toe hold from Backside 50-50 is a rotational foot lock where the top player figure-fours the opponent's trapped toes and twists inward, attacking the ankle and midfoot while knee-line and hip control prevents escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

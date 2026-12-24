@@ -161,7 +161,7 @@ description: "Pass Feet on Hips Guard grips both pants legs at the knees and dri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

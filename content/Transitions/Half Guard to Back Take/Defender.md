@@ -129,7 +129,7 @@ description: "Shutting down Half Guard to Back Take: flatten them with a crossfa
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Overhook Guard is a guard built around one deep overhook. Holding 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Guard", "item": "https://bjjgraph.org/Positions/Overhook-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Overhook Guard is a guard built around one deep overhook. Holding 
   "@type": "DefinedTerm",
   "name": "Overhook Guard",
   "description": "Overhook Guard traps one of the opponent's arms with a deep overhook (whizzer) from a guard structure, using that asymmetric control to break posture and open direct routes to sweeps, back takes, and submissions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

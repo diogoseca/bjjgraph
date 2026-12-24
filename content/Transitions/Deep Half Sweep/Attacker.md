@@ -155,7 +155,7 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

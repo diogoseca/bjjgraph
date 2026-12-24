@@ -121,7 +121,7 @@ description: "Meet the Re-flatten from Dogfight with a deeper underhook and your
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

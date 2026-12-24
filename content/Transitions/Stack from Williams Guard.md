@@ -27,7 +27,7 @@ description: "The Stack from Williams Guard guards your trapped shoulder while y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack from Williams Guard", "item": "https://bjjgraph.org/Transitions/Stack-from-Williams-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Stack from Williams Guard guards your trapped shoulder while y
   "@type": "DefinedTerm",
   "name": "Stack from Williams Guard",
   "description": "The Stack from Williams Guard is a top-side guard pass that drives forward pressure to fold the bottom player's hips over their shoulders, collapsing the guard structure and neutralizing the shoulder lock without grip fighting.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

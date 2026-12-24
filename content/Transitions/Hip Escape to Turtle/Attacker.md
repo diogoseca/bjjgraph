@@ -155,7 +155,7 @@ description: "With Hip Escape to Turtle, you breathe shallow under the Body Tria
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

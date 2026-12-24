@@ -140,13 +140,13 @@ description: "Williams Guard Bottom keeps pressure on the shoulder lock and angl
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Williams Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Williams-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Williams-Guard/Bottom"
     }
   ]
 }

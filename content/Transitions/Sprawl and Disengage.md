@@ -27,7 +27,7 @@ description: "Sprawl and Disengage is for when they invert under you. Post on th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sprawl and Disengage", "item": "https://bjjgraph.org/Transitions/Sprawl-and-Disengage" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Sprawl and Disengage is for when they invert under you. Post on th
   "@type": "DefinedTerm",
   "name": "Sprawl and Disengage",
   "description": "Sprawl and Disengage is a defensive guard-passing reaction where the top player drives their hips back and down to strip their legs out of an inverting opponent's inverted guard, resetting to a standing base rather than risking leg entanglements.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

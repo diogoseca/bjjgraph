@@ -161,7 +161,7 @@ description: "Posture Up from Gogoplata starts by judging how tight the choke is
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

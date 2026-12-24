@@ -149,19 +149,19 @@ description: "The Armbar from Knee on Belly punishes a push on your knee: catch 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Knee-on-Belly/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Knee-on-Belly/Attacker"
     }
   ]
 }

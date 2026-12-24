@@ -27,7 +27,7 @@ description: "The Seat Belt Peel Escape takes the arm over your shoulder with bo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Seat Belt Peel Escape", "item": "https://bjjgraph.org/Transitions/Seat-Belt-Peel-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Seat Belt Peel Escape takes the arm over your shoulder with bo
   "@type": "DefinedTerm",
   "name": "Seat Belt Peel Escape",
   "description": "The Seat Belt Peel Escape is a back-control escape in which the bottom player uses two-on-one grip-breaking mechanics to strip the opponent's clasped seat belt hands apart, destroying the diagonal control structure and recovering half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

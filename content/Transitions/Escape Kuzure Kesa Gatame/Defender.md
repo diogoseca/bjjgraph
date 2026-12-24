@@ -113,7 +113,7 @@ description: "Stopping the Kuzure Kesa Gatame escape means collapsing the frame 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

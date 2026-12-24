@@ -27,7 +27,7 @@ description: "The Old School Position Sweep is done from your side with Lockdown
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Old School Position Sweep", "item": "https://bjjgraph.org/Transitions/Old-School-Position-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Old School Position Sweep is done from your side with Lockdown
   "@type": "DefinedTerm",
   "name": "Old School Position Sweep",
   "description": "The Old School Position Sweep is the 10th Planet half guard's signature reversal, where the bottom player chains lockdown leg control, a deep underhook, and head control to rotate the opponent over and land directly in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

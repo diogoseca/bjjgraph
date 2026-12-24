@@ -155,7 +155,7 @@ description: "Butterfly Smash is your pass from on top: grip their collar or sle
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

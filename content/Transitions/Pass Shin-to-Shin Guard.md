@@ -27,7 +27,7 @@ description: "Pass Shin-to-Shin Guard starts with the grip fight. Then circle aw
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Shin-to-Shin Guard", "item": "https://bjjgraph.org/Transitions/Pass-Shin-to-Shin-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Pass Shin-to-Shin Guard starts with the grip fight. Then circle aw
   "@type": "DefinedTerm",
   "name": "Pass Shin-to-Shin Guard",
   "description": "Pass Shin-to-Shin Guard is the top-game sequence for defeating a perpendicular shin connection: win the upper-body grip battle, clear the shin through lateral angle changes rather than forward pressure, then advance immediately into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

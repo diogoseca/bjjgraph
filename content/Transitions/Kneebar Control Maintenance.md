@@ -27,7 +27,7 @@ description: "Kneebar Control Maintenance keeps their leg yours while they fight
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar Control Maintenance", "item": "https://bjjgraph.org/Transitions/Kneebar-Control-Maintenance" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Kneebar Control Maintenance keeps their leg yours while they fight
   "@type": "DefinedTerm",
   "name": "Kneebar Control Maintenance",
   "description": "Kneebar Control Maintenance is the top-position skill of retaining an isolated-leg kneebar against active escapes by constantly re-closing the hip-to-knee gap, re-tightening grips, and cycling between extension pressure and consolidation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

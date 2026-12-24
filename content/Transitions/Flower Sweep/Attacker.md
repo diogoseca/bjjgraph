@@ -149,7 +149,7 @@ description: "The Flower Sweep asks you to open your ankles, turn your hips off 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

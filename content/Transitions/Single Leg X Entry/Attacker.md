@@ -149,7 +149,7 @@ description: "A Single Leg X Entry begins seated with your hips up. Grip their a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

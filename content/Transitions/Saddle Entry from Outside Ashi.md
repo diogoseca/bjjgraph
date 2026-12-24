@@ -27,7 +27,7 @@ description: "A Saddle Entry from Outside Ashi turns their leg lock around. You 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Saddle Entry from Outside Ashi", "item": "https://bjjgraph.org/Transitions/Saddle-Entry-from-Outside-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "A Saddle Entry from Outside Ashi turns their leg lock around. You 
   "@type": "DefinedTerm",
   "name": "Saddle Entry from Outside Ashi",
   "description": "The Saddle Entry from Outside Ashi is a counter-entanglement transition where a practitioner whose leg is trapped in an opponent's outside ashi-garami backsteps over their body to establish their own dominant saddle control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

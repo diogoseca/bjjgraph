@@ -149,7 +149,7 @@ description: "Reverse X to Back Take follows an opponent who widens or pulls awa
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

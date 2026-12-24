@@ -129,19 +129,19 @@ description: "Defending the Triangle Choke from De La Riva begins before the leg
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from De La Riva",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-De-La-Riva"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-De-La-Riva"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-De-La-Riva/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-De-La-Riva/Defender"
     }
   ]
 }

@@ -28,7 +28,7 @@ description: "The Cross Collar Choke crosses your two grips on their lapels and 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke" }
   ]
 }
@@ -100,7 +100,7 @@ description: "The Cross Collar Choke crosses your two grips on their lapels and 
   "@type": "DefinedTerm",
   "name": "Cross Collar Choke",
   "description": "The Cross Collar Choke is a fundamental gi blood choke that crosses both lapel grips and rotates the forearms to compress the carotid arteries, finishing from positions such as closed guard, mount, side control, and back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

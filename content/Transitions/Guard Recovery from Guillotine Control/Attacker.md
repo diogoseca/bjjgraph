@@ -155,7 +155,7 @@ description: "Guard Recovery from Guillotine Control sets your feet or hooks bef
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

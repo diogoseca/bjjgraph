@@ -161,7 +161,7 @@ description: "In K-Guard to Single Leg X, you trade the inverted hook for an ank
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

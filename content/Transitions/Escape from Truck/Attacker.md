@@ -155,7 +155,7 @@ description: "The Escape from Truck opens with your chin tucked and a near hand 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

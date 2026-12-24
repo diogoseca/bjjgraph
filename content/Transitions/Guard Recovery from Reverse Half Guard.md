@@ -27,7 +27,7 @@ description: "Guard Recovery from Reverse Half Guard keeps your leg hook while y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Reverse Half Guard", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Reverse-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Guard Recovery from Reverse Half Guard keeps your leg hook while y
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Reverse Half Guard",
   "description": "Guard Recovery from Reverse Half Guard is a defensive transition in which the bottom player rotates to face the opponent—protecting the exposed back, keeping the half guard hook engaged, and securing an underhook and knee shield—to reclaim standard half guard from the compromised inverted position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

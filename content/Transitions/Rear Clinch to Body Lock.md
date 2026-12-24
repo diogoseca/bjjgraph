@@ -27,7 +27,7 @@ description: "Rear Clinch to Body Lock swaps a seatbelt or collar tie for both a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rear Clinch to Body Lock", "item": "https://bjjgraph.org/Transitions/Rear-Clinch-to-Body-Lock" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Rear Clinch to Body Lock swaps a seatbelt or collar tie for both a
   "@type": "DefinedTerm",
   "name": "Rear Clinch to Body Lock",
   "description": "Rear Clinch to Body Lock is a standing grip conversion in which the controlling grappler trades seatbelt or collar-tie control behind a standing opponent for both arms clasped around the waist, unlocking mat returns, lifts, and takedown finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

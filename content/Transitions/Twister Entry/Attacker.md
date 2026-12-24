@@ -155,7 +155,7 @@ description: "The Twister Entry turns Cross Body Ride into Twister Control. Deep
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

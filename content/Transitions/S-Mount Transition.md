@@ -27,7 +27,7 @@ description: "The S-Mount Transition leaves Modified Mount by sliding one leg un
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "S-Mount Transition", "item": "https://bjjgraph.org/Transitions/S-Mount-Transition" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The S-Mount Transition leaves Modified Mount by sliding one leg un
   "@type": "DefinedTerm",
   "name": "S-Mount Transition",
   "description": "S-Mount Transition advances from Modified Mount by sliding one leg under the opponent's far shoulder and swinging the other over their head, rotating perpendicular into S-Mount to isolate the near arm for a high-percentage armbar finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

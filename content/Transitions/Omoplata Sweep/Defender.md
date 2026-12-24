@@ -121,7 +121,7 @@ description: "Defending the Omoplata Sweep starts with calm, since your reaction
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

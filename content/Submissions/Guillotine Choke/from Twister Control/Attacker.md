@@ -155,19 +155,19 @@ description: "A Guillotine Choke from Twister Control is timed to the turn. Drop
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Twister Control",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Twister-Control"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Twister-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Twister-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Twister-Control/Attacker"
     }
   ]
 }

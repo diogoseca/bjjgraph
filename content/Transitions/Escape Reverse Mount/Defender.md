@@ -121,7 +121,7 @@ description: "Against the Escape Reverse Mount, you are on top. Sprawl your hips
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

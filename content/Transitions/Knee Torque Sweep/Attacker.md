@@ -155,7 +155,7 @@ description: "The Knee Torque Sweep puts you on your side with an underhook. As 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

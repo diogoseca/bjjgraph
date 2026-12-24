@@ -155,19 +155,19 @@ description: "The Outside Heel Hook from Honey Hole keeps your inside triangle t
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Honey-Hole/Attacker"
     }
   ]
 }

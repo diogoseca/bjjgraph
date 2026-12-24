@@ -27,7 +27,7 @@ description: "Hip Rotation Defense answers Straight Ankle Lock Control. Bend the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Rotation Defense", "item": "https://bjjgraph.org/Transitions/Hip-Rotation-Defense" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Hip Rotation Defense answers Straight Ankle Lock Control. Bend the
   "@type": "DefinedTerm",
   "name": "Hip Rotation Defense",
   "description": "Hip Rotation Defense is the foundational escape from straight ankle lock control, rotating the hips in the direction that complicates the attacker's transition to break perpendicular alignment, relieve Achilles pressure, and open knee extraction or guard recovery.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -123,7 +123,7 @@ description: "Against Estima Lock to Ashi Garami, move as their hips shift. Pull
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -121,7 +121,7 @@ description: "Defending the Guard Pull: strip their grips and step back, drive i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

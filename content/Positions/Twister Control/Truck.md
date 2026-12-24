@@ -27,8 +27,8 @@ description: "The Truck traps one of the opponent's legs in a figure four with a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Truck", "item": "https://bjjgraph.org/Positions/Truck" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Truck", "item": "https://bjjgraph.org/Positions/Twister-Control/Truck" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Truck traps one of the opponent's legs in a figure four with a
   "@type": "DefinedTerm",
   "name": "Truck",
   "description": "The Truck is a 10th Planet back-attack position where the top player traps one of the opponent's legs in a figure-four and presses a boot against their hip, generating simultaneous twister, calf slicer, and back-control threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

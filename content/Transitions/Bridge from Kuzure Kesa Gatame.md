@@ -27,7 +27,7 @@ description: "From Kuzure Kesa Gatame, the bridge drives your hips up and toward
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Bridge-from-Kuzure-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "From Kuzure Kesa Gatame, the bridge drives your hips up and toward
   "@type": "DefinedTerm",
   "name": "Bridge from Kuzure Kesa Gatame",
   "description": "The Bridge from Kuzure Kesa Gatame is a bottom escape that drives explosive posterior-chain hip extension, timed to the top player's weight shift, to reverse the pin into Closed Guard top or open space for guard recovery.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

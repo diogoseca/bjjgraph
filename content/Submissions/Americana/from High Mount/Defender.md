@@ -129,19 +129,19 @@ description: "Defend the Americana shoulder lock from High Mount. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-High-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-High-Mount/Defender"
     }
   ]
 }

@@ -155,19 +155,19 @@ description: "The Heel Hook from Honey Hole blocks their escape spin with the in
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Honey-Hole/Attacker"
     }
   ]
 }

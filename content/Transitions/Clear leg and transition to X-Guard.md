@@ -27,7 +27,7 @@ description: "From Leg Knot to X-Guard: hold the ankle and turn your hips to fre
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Clear leg and transition to X-Guard", "item": "https://bjjgraph.org/Transitions/Clear-leg-and-transition-to-X-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "From Leg Knot to X-Guard: hold the ankle and turn your hips to fre
   "@type": "DefinedTerm",
   "name": "Clear leg and transition to X-Guard",
   "description": "Clear Leg and Transition to X-Guard is a leg-entanglement escape in which the bottom player uses hip rotation to extract the trapped leg from Leg Knot while inserting hooks to establish X-Guard, converting defense into an attacking sweep position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "Facing a Sweep from Standing Guard, bend your knees, keep your che
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

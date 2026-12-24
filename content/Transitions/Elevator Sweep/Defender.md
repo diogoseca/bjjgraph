@@ -129,7 +129,7 @@ description: "Defending the Elevator Sweep from on top, you post your far hand o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

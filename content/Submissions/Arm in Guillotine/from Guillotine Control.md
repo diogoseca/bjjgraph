@@ -27,8 +27,8 @@ description: "From Guillotine Control, the Arm in Guillotine starts with their a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Guillotine-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Guillotine-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "From Guillotine Control, the Arm in Guillotine starts with their a
   "@type": "DefinedTerm",
   "name": "Arm in Guillotine from Guillotine Control",
   "description": "The arm-in guillotine from guillotine control finishes by trapping the opponent's arm inside an established front-headlock grip, so their own shoulder compresses the far carotid while your forearm blade attacks the near side for rapid bilateral occlusion.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

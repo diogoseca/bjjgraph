@@ -27,7 +27,7 @@ description: "Kimura Defense Arm Extraction straightens your caught arm toward t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura Defense Arm Extraction", "item": "https://bjjgraph.org/Transitions/Kimura-Defense-Arm-Extraction" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Kimura Defense Arm Extraction straightens your caught arm toward t
   "@type": "DefinedTerm",
   "name": "Kimura Defense Arm Extraction",
   "description": "The Kimura Defense Arm Extraction is a defensive escape where the trapped player straightens and drives the captured arm toward the mat to break the opponent's figure-four Kimura grip and recover to half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

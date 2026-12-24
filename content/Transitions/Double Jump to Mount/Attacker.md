@@ -161,7 +161,7 @@ description: "Double Jump to Mount trades your turtle hooks for Mount. Keep hold
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

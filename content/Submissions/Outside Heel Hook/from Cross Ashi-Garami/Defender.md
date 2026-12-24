@@ -123,19 +123,19 @@ description: "Defending the Outside Heel Hook from Cross Ashi-Garami, flex your 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Cross Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Cross-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Cross-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Cross-Ashi-Garami/Defender"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The Spider Sweep pulls one of their sleeves across your body as th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Spider Sweep", "item": "https://bjjgraph.org/Transitions/Spider-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Spider Sweep pulls one of their sleeves across your body as th
   "@type": "DefinedTerm",
   "name": "Spider Sweep",
   "description": "The Spider Sweep is a gi sweep from Spider Guard Bottom that pairs a cross-body sleeve pull with opposite-foot bicep pressure to scissor the opponent's base along a diagonal axis and reverse them to Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

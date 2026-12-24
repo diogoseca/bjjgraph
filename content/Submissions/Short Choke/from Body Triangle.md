@@ -27,8 +27,8 @@ description: "With the Short Choke from Body Triangle, your legs hold their tors
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Body Triangle", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Body-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Body Triangle", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Body-Triangle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "With the Short Choke from Body Triangle, your legs hold their tors
   "@type": "DefinedTerm",
   "name": "Short Choke from Body Triangle",
   "description": "The short choke from body triangle is a high-percentage gi blood choke from back control in which the attacker feeds the opponent's own lapel diagonally across both carotid arteries while a figure-four leg lock restricts breathing and prevents escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

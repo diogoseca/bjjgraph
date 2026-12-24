@@ -28,7 +28,7 @@ description: "Sumi Gaeshi is a sacrifice throw from Judo. Grip, step offline, br
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sumi Gaeshi", "item": "https://bjjgraph.org/Transitions/Sumi-Gaeshi" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Sumi Gaeshi is a sacrifice throw from Judo. Grip, step offline, br
   "@type": "DefinedTerm",
   "name": "Sumi Gaeshi",
   "description": "Sumi Gaeshi is a Judo-derived sacrifice throw in which you drop to your back and drive a lifting leg into the opponent's hip to wheel them overhead, turning a standing engagement or seated guard into a dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

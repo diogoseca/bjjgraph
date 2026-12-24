@@ -27,7 +27,7 @@ description: "Reverse the entanglement to Outside Ashi starts by gripping their 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse the entanglement to Outside Ashi", "item": "https://bjjgraph.org/Transitions/Reverse-the-entanglement-to-Outside-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Reverse the entanglement to Outside Ashi starts by gripping their 
   "@type": "DefinedTerm",
   "name": "Reverse the entanglement to Outside Ashi",
   "description": "Reverse the entanglement to Outside Ashi is a leg-lock counter from Leg Knot Bottom that controls the opponent's far leg and uses a hip-switch rotation to clear the trapped leg, establishing a dominant Outside Ashi-Garami and turning defense into a heel-hook attack.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

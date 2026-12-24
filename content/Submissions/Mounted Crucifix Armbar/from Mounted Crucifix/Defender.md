@@ -129,19 +129,19 @@ description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mounted Crucifix Armbar from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar-from-Mounted-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar/from-Mounted-Crucifix/Defender"
     }
   ]
 }

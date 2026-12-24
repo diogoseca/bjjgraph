@@ -129,7 +129,7 @@ description: "Pressure Pass Through Squid gives you a link to their wrapped arm.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Hindulotine control is the rubber-guard Hindu configuration in whi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Hindulotine", "item": "https://bjjgraph.org/Positions/Hindulotine" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Hindulotine control is the rubber-guard Hindu configuration in whi
   "@type": "DefinedTerm",
   "name": "Hindulotine",
   "description": "Hindulotine control is the rubber-guard Hindu configuration in which the bottom player loops an arm over the raised foot and around the opponent's shoulder to set a leg-in guillotine.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

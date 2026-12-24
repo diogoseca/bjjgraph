@@ -155,7 +155,7 @@ description: "Deep Half to X-Guard answers a top player pulling their leg out. R
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

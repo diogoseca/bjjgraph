@@ -155,7 +155,7 @@ description: "On the Backstep from De La Riva, grip both of their legs, free you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

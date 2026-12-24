@@ -27,7 +27,7 @@ description: "The Ankle Pick Sweep works from Seated Guard on a standing passer.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ankle Pick Sweep", "item": "https://bjjgraph.org/Transitions/Ankle-Pick-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Ankle Pick Sweep works from Seated Guard on a standing passer.
   "@type": "DefinedTerm",
   "name": "Ankle Pick Sweep",
   "description": "The Ankle Pick Sweep is a seated-guard reversal where the bottom player traps a standing opponent's ankle while pulling their upper body diagonally, removing the supporting leg's base to dump them to the mat and come up on top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

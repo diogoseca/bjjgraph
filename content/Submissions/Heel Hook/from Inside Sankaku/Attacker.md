@@ -145,7 +145,7 @@ description: "The Inside Sankaku Heel Hook is built in layers: lock the legs, cl
   "mainEntityOfPage": {
     "@type": "CollectionPage",
     "name": "Heel Hook",
-    "url": "https://bjjgraph.org/Families/heel-hook"
+    "url": "https://bjjgraph.org/Submissions/Heel-Hook"
   }
 }
 </script>
@@ -166,19 +166,19 @@ description: "The Inside Sankaku Heel Hook is built in layers: lock the legs, cl
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Inside Sankaku",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Sankaku"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Sankaku/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Sankaku/Attacker"
     }
   ]
 }

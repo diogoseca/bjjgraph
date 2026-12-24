@@ -27,7 +27,7 @@ description: "Arm Extraction frees a trapped arm under Side Control. Frames go i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Extraction", "item": "https://bjjgraph.org/Transitions/Arm-Extraction" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Arm Extraction frees a trapped arm under Side Control. Frames go i
   "@type": "DefinedTerm",
   "name": "Arm Extraction",
   "description": "Arm Extraction is a Side Control escape in which the bottom player frees their trapped arm from the opponent's crossface or underhook, then uses the resulting shoulder-rotation and framing space to recover half guard or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

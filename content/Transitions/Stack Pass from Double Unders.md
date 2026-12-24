@@ -27,7 +27,7 @@ description: "A Stack Pass from Double Unders keeps both underhooks locked and w
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass from Double Unders", "item": "https://bjjgraph.org/Transitions/Stack-Pass-from-Double-Unders" }
   ]
 }
@@ -77,7 +77,7 @@ description: "A Stack Pass from Double Unders keeps both underhooks locked and w
   "@type": "DefinedTerm",
   "name": "Stack Pass from Double Unders",
   "description": "The Stack Pass from Double Unders is a pressure-passing finish where the top player, having secured both underhooks, walks their knees forward to fold the opponent onto their shoulders and clears the legs into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

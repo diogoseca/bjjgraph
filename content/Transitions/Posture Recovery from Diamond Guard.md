@@ -27,7 +27,7 @@ description: "Posture Recovery from Diamond Guard breaks the head control before
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Recovery from Diamond Guard", "item": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Diamond-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Posture Recovery from Diamond Guard breaks the head control before
   "@type": "DefinedTerm",
   "name": "Posture Recovery from Diamond Guard",
   "description": "Posture Recovery from Diamond Guard is the top player's defensive sequence to break the overhook and head-control frame, restore upright posture, and escape the diamond's converging pulls back to closed guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "A Crossface from Dogfight tightens your whizzer and drives your sh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crossface from Dogfight", "item": "https://bjjgraph.org/Transitions/Crossface-from-Dogfight" }
   ]
 }
@@ -44,7 +44,7 @@ description: "A Crossface from Dogfight tightens your whizzer and drives your sh
   "@type": "DefinedTerm",
   "name": "Crossface from Dogfight",
   "description": "The Crossface from Dogfight is a top-player passing technique that drives shoulder and forearm pressure across the opponent's face to turn their head, break their kneeling posture, and flatten the dogfight back into a side-control pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

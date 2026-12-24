@@ -130,7 +130,7 @@ description: "Defending Tani Otoshi, keep your weight centered or back. As they 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

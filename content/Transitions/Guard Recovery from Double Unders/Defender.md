@@ -121,7 +121,7 @@ description: "Against Guard Recovery from Double Unders you keep both underhooks
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

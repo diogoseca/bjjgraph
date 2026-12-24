@@ -27,7 +27,7 @@ description: "Leg Extraction frees your foot from the Estima Lock. You turn your
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction", "item": "https://bjjgraph.org/Transitions/Leg-Extraction" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Leg Extraction frees your foot from the Estima Lock. You turn your
   "@type": "DefinedTerm",
   "name": "Leg Extraction",
   "description": "Leg Extraction is the bottom-player escape from Estima Lock Control that frees the trapped foot by counter-rotating the ankle, framing on the opponent's hips, and using the free leg as a lever to recover guard before the inverted footlock finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

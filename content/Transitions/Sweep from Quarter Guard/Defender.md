@@ -121,7 +121,7 @@ description: "Facing the Sweep from Quarter Guard with your pass nearly done, sp
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

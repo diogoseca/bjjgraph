@@ -129,19 +129,19 @@ description: "Defending the Spinning Armbar from Closed Guard means acting befor
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Spinning Armbar from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Spinning-Armbar/from-Closed-Guard/Defender"
     }
   ]
 }

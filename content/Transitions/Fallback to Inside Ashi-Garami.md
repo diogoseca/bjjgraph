@@ -27,7 +27,7 @@ description: "The Fallback to Inside Ashi-Garami gives up a failing Saddle on pu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Fallback to Inside Ashi-Garami", "item": "https://bjjgraph.org/Transitions/Fallback-to-Inside-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Fallback to Inside Ashi-Garami gives up a failing Saddle on pu
   "@type": "DefinedTerm",
   "name": "Fallback to Inside Ashi-Garami",
   "description": "The Fallback to Inside Ashi-Garami is a deliberate positional retreat from the Saddle to Inside Ashi-Garami, trading positional dominance for sustainable leg control when saddle pressure, perpendicular alignment, or inside position is compromised.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

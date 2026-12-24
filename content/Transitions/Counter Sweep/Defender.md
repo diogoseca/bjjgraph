@@ -123,7 +123,7 @@ description: "When a Counter Sweep reads your attack from guard, drop the sweep 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

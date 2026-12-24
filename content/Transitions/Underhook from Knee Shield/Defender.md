@@ -115,7 +115,7 @@ description: "Stop the Underhook from Knee Shield by pinning their near arm befo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

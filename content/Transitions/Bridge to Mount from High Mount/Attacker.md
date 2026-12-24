@@ -161,7 +161,7 @@ description: "Bridge to Mount from High Mount calls for feet close and elbows in
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

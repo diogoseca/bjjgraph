@@ -155,7 +155,7 @@ description: "Escape Z-Lock Half Guard is done in order: forearm frames, butterf
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

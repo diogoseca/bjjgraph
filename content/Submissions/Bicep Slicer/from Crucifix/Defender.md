@@ -129,19 +129,19 @@ description: "Spot the shin going behind your elbow: that is the Bicep Slicer. S
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bicep Slicer from Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer-from-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer/from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer-from-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer/from-Crucifix/Defender"
     }
   ]
 }

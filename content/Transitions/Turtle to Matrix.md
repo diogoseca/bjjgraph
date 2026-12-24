@@ -27,7 +27,7 @@ description: "Turtle to Matrix walks your knees toward the far side, threads you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Matrix", "item": "https://bjjgraph.org/Transitions/Turtle-to-Matrix" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Turtle to Matrix walks your knees toward the far side, threads you
   "@type": "DefinedTerm",
   "name": "Turtle to Matrix",
   "description": "Turtle to Matrix is a turtle-top entry where the attacker threads perpendicular to a turtled opponent and establishes the angular Matrix platform, the launching point for back takes, truck entries, and crucifix attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

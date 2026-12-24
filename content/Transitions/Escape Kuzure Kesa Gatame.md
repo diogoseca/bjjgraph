@@ -27,7 +27,7 @@ description: "Escape Kuzure Kesa Gatame keeps a forearm frame on their near hip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Escape-Kuzure-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Escape Kuzure Kesa Gatame keeps a forearm frame on their near hip 
   "@type": "DefinedTerm",
   "name": "Escape Kuzure Kesa Gatame",
   "description": "Escape Kuzure Kesa Gatame is a frame-and-shrimp escape sequence where the bottom player uses structural forearm frames and incremental hip escapes to create cumulative space, free the trapped arm, and recover half or open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

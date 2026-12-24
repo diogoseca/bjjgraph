@@ -149,7 +149,7 @@ description: "The Two-on-One to Back Take starts on a wrist in the Clinch. Pull 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

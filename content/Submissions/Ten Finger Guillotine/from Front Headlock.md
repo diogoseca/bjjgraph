@@ -27,8 +27,8 @@ description: "The Ten Finger Guillotine from Front Headlock needs the choking ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine/from-Front-Headlock" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Ten Finger Guillotine from Front Headlock needs the choking ar
   "@type": "DefinedTerm",
   "name": "Ten Finger Guillotine from Front Headlock",
   "description": "The Ten Finger Guillotine from Front Headlock is a no-gi blood choke that interlaces all ten fingers in a palm-to-palm grip around a bent-forward opponent's neck, compressing both carotid arteries from the dominant front headlock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -129,19 +129,19 @@ description: "Defend the North-South Choke from North-South position. Recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from North-South",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-North-South"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-North-South"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-North-South/Defender"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-North-South/Defender"
     }
   ]
 }

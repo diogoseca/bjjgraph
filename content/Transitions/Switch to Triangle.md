@@ -27,7 +27,7 @@ description: "Switch to Triangle turns their defense of your armbar, kimura, omo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Switch to Triangle", "item": "https://bjjgraph.org/Transitions/Switch-to-Triangle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Switch to Triangle turns their defense of your armbar, kimura, omo
   "@type": "DefinedTerm",
   "name": "Switch to Triangle",
   "description": "Switch to Triangle is a closed-guard submission chain that turns an opponent's defense of a failed attack—armbar, kimura, omoplata, or sweep—into a high-percentage triangle choke entry by exploiting the arm isolation and broken posture their defense creates.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

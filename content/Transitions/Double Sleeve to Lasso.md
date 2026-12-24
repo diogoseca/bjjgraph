@@ -27,7 +27,7 @@ description: "Double Sleeve to Lasso threads your shin across the tricep of a tr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Sleeve to Lasso", "item": "https://bjjgraph.org/Transitions/Double-Sleeve-to-Lasso" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Double Sleeve to Lasso threads your shin across the tricep of a tr
   "@type": "DefinedTerm",
   "name": "Double Sleeve to Lasso",
   "description": "Double Sleeve to Lasso is a gi guard transition where the bottom player threads one shin across the opponent's trapped sleeve arm, converting balanced double-sleeve control into the asymmetric shoulder-loading leverage of lasso guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

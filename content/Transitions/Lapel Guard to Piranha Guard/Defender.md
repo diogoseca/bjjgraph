@@ -129,7 +129,7 @@ description: "As they move from Lapel Guard to Piranha Guard, one grip comes off
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

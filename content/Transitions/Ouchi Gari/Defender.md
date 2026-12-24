@@ -130,7 +130,7 @@ description: "Stopping Ouchi Gari takes upright posture and light feet. When the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

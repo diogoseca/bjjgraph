@@ -155,19 +155,19 @@ description: "The Heel Hook from Inverted Guard depends on holding the heel befo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Inverted Guard",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inverted-Guard"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inverted-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inverted-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inverted-Guard/Attacker"
     }
   ]
 }

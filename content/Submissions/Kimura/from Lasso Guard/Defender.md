@@ -129,19 +129,19 @@ description: "Playing Lasso Guard, your free arm is the Kimura target. Keep that
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Lasso Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard/Defender"
     }
   ]
 }

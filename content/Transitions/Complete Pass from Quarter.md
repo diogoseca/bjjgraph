@@ -27,7 +27,7 @@ description: "A Complete Pass from Quarter keeps the crossface on while you free
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Complete Pass from Quarter", "item": "https://bjjgraph.org/Transitions/Complete-Pass-from-Quarter" }
   ]
 }
@@ -77,7 +77,7 @@ description: "A Complete Pass from Quarter keeps the crossface on while you free
   "@type": "DefinedTerm",
   "name": "Complete Pass from Quarter",
   "description": "The Complete Pass from Quarter Guard is the final guard-passing action in which the top player extracts their trapped leg from a deteriorated quarter guard while maintaining continuous crossface pressure to establish dominant side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -155,19 +155,19 @@ description: "A Standing Kimura can start from a collar tie or clinch. Keep a wi
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Standing",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Standing"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Standing"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Standing/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Standing/Attacker"
     }
   ]
 }

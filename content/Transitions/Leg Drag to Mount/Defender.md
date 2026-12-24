@@ -129,7 +129,7 @@ description: "Stopping Leg Drag to Mount happens during the step over. Put your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

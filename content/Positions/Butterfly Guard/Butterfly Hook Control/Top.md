@@ -140,13 +140,13 @@ description: "Butterfly Hook Control Top faces two feet inside your thighs. Spre
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Butterfly Hook Control Top",
-      "item": "https://bjjgraph.org/Positions/Butterfly-Hook-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Butterfly-Guard/Butterfly-Hook-Control/Top"
     }
   ]
 }

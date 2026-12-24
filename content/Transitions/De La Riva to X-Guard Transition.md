@@ -27,7 +27,7 @@ description: "De La Riva to X-Guard Transition is for a passer standing upright:
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "De La Riva to X-Guard Transition", "item": "https://bjjgraph.org/Transitions/De-La-Riva-to-X-Guard-Transition" }
   ]
 }
@@ -66,7 +66,7 @@ description: "De La Riva to X-Guard Transition is for a passer standing upright:
   "@type": "DefinedTerm",
   "name": "De La Riva to X-Guard Transition",
   "description": "The De La Riva to X-Guard transition is a bottom-player sequence that swaps a De La Riva hook for an X-Guard leg entanglement beneath a standing opponent, trading horizontal off-balancing for vertical elevation sweeps and leg-lock entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

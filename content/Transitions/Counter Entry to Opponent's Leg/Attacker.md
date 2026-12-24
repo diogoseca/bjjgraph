@@ -149,7 +149,7 @@ description: "Counter Entry to Opponent's Leg answers an ankle lock on you: push
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

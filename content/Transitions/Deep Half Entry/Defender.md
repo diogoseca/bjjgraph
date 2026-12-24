@@ -137,7 +137,7 @@ description: "Against the Deep Half Entry, you are on top. Keep your hips heavy,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

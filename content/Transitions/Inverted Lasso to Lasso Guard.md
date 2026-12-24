@@ -27,7 +27,7 @@ description: "Inverted Lasso to Lasso Guard is a calm way back upright. Tighten 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inverted Lasso to Lasso Guard", "item": "https://bjjgraph.org/Transitions/Inverted-Lasso-to-Lasso-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Inverted Lasso to Lasso Guard is a calm way back upright. Tighten 
   "@type": "DefinedTerm",
   "name": "Inverted Lasso to Lasso Guard",
   "description": "Inverted Lasso to Lasso Guard is a gi guard-recovery transition where the bottom player rolls from the inverted lasso back to upright standard lasso guard, preserving the shin hook and sleeve grip to reset into fresh sweep and submission angles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

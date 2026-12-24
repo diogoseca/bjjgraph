@@ -27,7 +27,7 @@ description: "Pass to Side Control starts in 50-50 Guard. Strip the grip on your
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass to Side Control", "item": "https://bjjgraph.org/Transitions/Pass-to-Side-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Pass to Side Control starts in 50-50 Guard. Strip the grip on your
   "@type": "DefinedTerm",
   "name": "Pass to Side Control",
   "description": "Pass to Side Control is a transition from the top of 50-50 Guard in which you strip ankle control, sequentially extract both legs from the symmetrical entanglement, and settle into a perpendicular side-control pin worth 3 points.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

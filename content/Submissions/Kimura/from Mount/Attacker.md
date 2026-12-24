@@ -149,19 +149,19 @@ description: "A Mount Kimura starts from High Mount. Once your figure four is on
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Mount",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount/Attacker"
     }
   ]
 }

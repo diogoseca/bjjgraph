@@ -27,7 +27,7 @@ description: "From 50-50 Guard to Inside Ashi-Garami: hold the heel, wait until 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "50-50 Guard to Inside Ashi", "item": "https://bjjgraph.org/Transitions/50-50-Guard-to-Inside-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "From 50-50 Guard to Inside Ashi-Garami: hold the heel, wait until 
   "@type": "DefinedTerm",
   "name": "50-50 Guard to Inside Ashi",
   "description": "The 50-50 Guard to Inside Ashi transition extracts your inside leg from the symmetrical 50-50 entanglement and drives it across the opponent's near hip to establish dominant inside ashi-garami with superior heel control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

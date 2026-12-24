@@ -27,7 +27,7 @@ description: "Mount to Modified Mount climbs your hips high, posts one leg out w
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount to Modified Mount", "item": "https://bjjgraph.org/Transitions/Mount-to-Modified-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Mount to Modified Mount climbs your hips high, posts one leg out w
   "@type": "DefinedTerm",
   "name": "Mount to Modified Mount",
   "description": "Mount to Modified Mount is a deliberate positional adjustment where the top player posts one leg wide and shifts the hips high, converting symmetric mount into an asymmetric, bridge-resistant platform optimized for armbars and triangles.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -129,19 +129,19 @@ description: "Defending the Reverse Kimura from Standing Position starts before 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Kimura from Standing Position",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura-from-Standing-Position"
+      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura/from-Standing-Position"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura-from-Standing-Position/Defender"
+      "item": "https://bjjgraph.org/Submissions/Reverse-Kimura/from-Standing-Position/Defender"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The sit-out from side control posts a hand once you have framed an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sit Out from Side Control", "item": "https://bjjgraph.org/Transitions/Sit-Out-from-Side-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The sit-out from side control posts a hand once you have framed an
   "@type": "DefinedTerm",
   "name": "Sit Out from Side Control",
   "description": "The sit-out from side control is a wrestling-derived bottom escape that rotates the body 180 degrees around a posted hand to swing the legs free of the pin and emerge facing the opponent in a neutral scramble.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Posture Defense from Rear Triangle starts with a tucked chin. Push
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Defense from Rear Triangle", "item": "https://bjjgraph.org/Transitions/Posture-Defense-from-Rear-Triangle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Posture Defense from Rear Triangle starts with a tucked chin. Push
   "@type": "DefinedTerm",
   "name": "Posture Defense from Rear Triangle",
   "description": "Posture Defense from Rear Triangle is the bottom player's foundational escape sequence that recovers spinal posture by stripping the locking ankle and driving the shoulders back, relieving carotid pressure and unlocking arm extraction from this dangerous back-mounted choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

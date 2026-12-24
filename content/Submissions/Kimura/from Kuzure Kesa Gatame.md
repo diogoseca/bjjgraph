@@ -27,8 +27,8 @@ description: "The Kimura from Kuzure Kesa Gatame turns an arm caught across your
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura-from-Kuzure-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura/from-Kuzure-Kesa-Gatame" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kimura from Kuzure Kesa Gatame turns an arm caught across your
   "@type": "DefinedTerm",
   "name": "Kimura from Kuzure Kesa Gatame",
   "description": "The Kimura from Kuzure Kesa Gatame is a figure-four shoulder lock that exploits the position's already-trapped near arm, rotating the opponent's wrist behind their back to attack the shoulder's internal-rotation limit while hip pressure denies escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -155,7 +155,7 @@ description: "From the bottom of a Body Triangle, Triangle Clear to Side guards 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

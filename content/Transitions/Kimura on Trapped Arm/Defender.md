@@ -123,7 +123,7 @@ description: "Defending Kimura on Trapped Arm means acting before their figure f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

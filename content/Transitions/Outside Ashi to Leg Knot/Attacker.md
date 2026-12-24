@@ -142,7 +142,7 @@ description: "Outside Ashi to Leg Knot starts with your hips settled and their l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

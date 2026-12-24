@@ -155,7 +155,7 @@ description: "For the Inverted Guard Elevation Sweep, you turn upside down from 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

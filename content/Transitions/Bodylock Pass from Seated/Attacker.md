@@ -155,7 +155,7 @@ description: "The Bodylock Pass from Seated needs a sharp level change, shoulder
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

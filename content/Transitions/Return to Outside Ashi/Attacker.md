@@ -149,7 +149,7 @@ description: "Return to Outside Ashi needs firm inside leg control. Release your
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

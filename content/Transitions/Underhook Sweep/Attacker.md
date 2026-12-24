@@ -149,7 +149,7 @@ description: "The Underhook Sweep from Butterfly Guard ties your shoulder line t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

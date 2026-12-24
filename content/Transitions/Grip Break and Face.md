@@ -27,7 +27,7 @@ description: "Grip Break and Face gets you out of Standing Back Control. Both ha
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Grip Break and Face", "item": "https://bjjgraph.org/Transitions/Grip-Break-and-Face" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Grip Break and Face gets you out of Standing Back Control. Both ha
   "@type": "DefinedTerm",
   "name": "Grip Break and Face",
   "description": "Grip Break and Face is a standing back control escape where the bottom player strips the opponent's harness grip with two-on-one control, then explosively rotates their hips to turn and face them in a neutral clinch.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

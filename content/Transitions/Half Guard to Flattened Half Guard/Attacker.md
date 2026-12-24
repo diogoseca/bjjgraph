@@ -155,7 +155,7 @@ description: "Half Guard to Flattened Half Guard takes a crossface and their nea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

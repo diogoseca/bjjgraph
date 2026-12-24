@@ -161,7 +161,7 @@ description: "Overhook to Half Guard replaces a fading whizzer with a leg hook. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

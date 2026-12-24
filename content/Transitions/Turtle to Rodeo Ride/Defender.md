@@ -121,7 +121,7 @@ description: "Facing Turtle to Rodeo Ride, deny the near arm first. When they st
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

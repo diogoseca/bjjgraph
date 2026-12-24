@@ -121,7 +121,7 @@ description: "Defend against Leg Extraction from your Cross Ashi-Garami control.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

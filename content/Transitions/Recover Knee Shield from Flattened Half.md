@@ -27,7 +27,7 @@ description: "Recover Knee Shield from Flattened Half starts with calm breathing
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Recover Knee Shield from Flattened Half", "item": "https://bjjgraph.org/Transitions/Recover-Knee-Shield-from-Flattened-Half" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Recover Knee Shield from Flattened Half starts with calm breathing
   "@type": "DefinedTerm",
   "name": "Recover Knee Shield from Flattened Half",
   "description": "Recovering Knee Shield from Flattened Half is the bottom-player half-guard transition that fights for an underhook, hip-escapes in increments, and drives the top-leg shin across the opponent's hip line to rebuild the knee shield frame and escape pinning pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

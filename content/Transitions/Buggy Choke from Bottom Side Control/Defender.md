@@ -108,7 +108,7 @@ description: "Deny the Buggy Choke from Bottom Side Control with your head high 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

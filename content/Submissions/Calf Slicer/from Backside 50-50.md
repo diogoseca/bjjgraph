@@ -27,8 +27,8 @@ description: "A bent knee is the cue for the Calf Slicer from Backside 50-50. Yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Backside-50-50" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "A bent knee is the cue for the Calf Slicer from Backside 50-50. Yo
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Backside 50-50",
   "description": "The calf slicer from backside 50-50 is a leg-compression submission that folds the opponent's bent knee over the attacker's shin, crushing the calf muscle and Achilles tendon when they curl the leg to hide their heel from a heel hook.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

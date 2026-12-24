@@ -27,8 +27,8 @@ description: "The Breadcutter Choke from Side Control uses the gi collar. One gr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Breadcutter Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Breadcutter Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke/from-Side-Control" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "The Breadcutter Choke from Side Control uses the gi collar. One gr
   "@type": "DefinedTerm",
   "name": "Breadcutter Choke from Side Control",
   "description": "The Breadcutter Choke from Side Control is a gi blood choke where the top player feeds a collar deep behind the opponent's neck and drives the forearm across the throat, scissoring both carotid arteries to force a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

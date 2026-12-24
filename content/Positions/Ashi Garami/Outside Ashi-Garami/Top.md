@@ -140,13 +140,13 @@ description: "Outside Ashi-Garami Top has one of your legs caught while you stay
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Ashi-Garami Top",
-      "item": "https://bjjgraph.org/Positions/Outside-Ashi-Garami-Top"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Outside-Ashi-Garami/Top"
     }
   ]
 }

@@ -129,7 +129,7 @@ description: "Defending the Gift Wrap from the bottom of Mount: keep your elbows
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

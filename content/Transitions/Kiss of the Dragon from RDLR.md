@@ -27,7 +27,7 @@ description: "Kiss of the Dragon from RDLR inverts you under a standing opponent
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kiss of the Dragon from RDLR", "item": "https://bjjgraph.org/Transitions/Kiss-of-the-Dragon-from-RDLR" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Kiss of the Dragon from RDLR inverts you under a standing opponent
   "@type": "DefinedTerm",
   "name": "Kiss of the Dragon from RDLR",
   "description": "Kiss of the Dragon from RDLR is an inversion-based back take in which the bottom player rotates underneath a standing opponent from the Reverse De La Riva hook, threading through their legs to emerge behind them and secure back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

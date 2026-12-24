@@ -27,7 +27,7 @@ description: "The Straighten Leg Kneebar Defense turns your hips toward them, po
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Straighten Leg Kneebar Defense", "item": "https://bjjgraph.org/Transitions/Straighten-Leg-Kneebar-Defense" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Straighten Leg Kneebar Defense turns your hips toward them, po
   "@type": "DefinedTerm",
   "name": "Straighten Leg Kneebar Defense",
   "description": "The Straighten Leg Kneebar Defense is a bottom-position escape where the defender forcibly extends their trapped knee against kneebar pressure, denying the bent-leg fulcrum required for hyperextension and creating space to extract the leg to half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

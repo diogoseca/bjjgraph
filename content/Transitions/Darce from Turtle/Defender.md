@@ -129,7 +129,7 @@ description: "Facing a Darce from Turtle, tuck your chin and turn into the choki
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

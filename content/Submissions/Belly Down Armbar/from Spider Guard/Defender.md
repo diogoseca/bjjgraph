@@ -115,19 +115,19 @@ description: "Defend and escape the belly down armbar finish from Spider Guard. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Spider Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Spider-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Spider-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Spider-Guard/Defender"
     }
   ]
 }

@@ -27,8 +27,8 @@ description: "The Cross Collar Choke from Mount sets one grip deep behind the ne
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Mount", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Mount", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Mount" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Cross Collar Choke from Mount sets one grip deep behind the ne
   "@type": "DefinedTerm",
   "name": "Cross Collar Choke from Mount",
   "description": "The Cross Collar Choke from Mount is a high-percentage gi blood choke where the top player threads crossed deep-collar grips to scissor both carotid arteries, using mount's gravity to drive finishing pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

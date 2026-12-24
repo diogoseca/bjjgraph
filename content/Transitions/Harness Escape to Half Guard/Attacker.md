@@ -161,7 +161,7 @@ description: "The Harness Escape to Half Guard starts with both hands on the cho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

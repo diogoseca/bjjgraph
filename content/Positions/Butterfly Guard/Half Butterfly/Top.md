@@ -140,13 +140,13 @@ description: "Half Butterfly Top faces one butterfly hook. Keep your weight forw
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Half Butterfly Top",
-      "item": "https://bjjgraph.org/Positions/Half-Butterfly-Top"
+      "item": "https://bjjgraph.org/Positions/Butterfly-Guard/Half-Butterfly/Top"
     }
   ]
 }

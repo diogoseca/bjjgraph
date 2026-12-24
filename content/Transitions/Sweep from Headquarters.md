@@ -27,7 +27,7 @@ description: "The Sweep from Headquarters starts with frames and a moving free l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Headquarters", "item": "https://bjjgraph.org/Transitions/Sweep-from-Headquarters" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Sweep from Headquarters starts with frames and a moving free l
   "@type": "DefinedTerm",
   "name": "Sweep from Headquarters",
   "description": "The Sweep from Headquarters is a bottom-player reversal that exploits the passer's committed weight and triangulated base, combining an underhook or shin contact with a free-leg hook to topple them diagonally past their support and recover top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

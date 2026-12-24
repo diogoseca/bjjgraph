@@ -27,7 +27,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Buggy Choke to Triangle Control", "item": "https://bjjgraph.org/Transitions/Buggy-Choke-to-Triangle-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
   "@type": "DefinedTerm",
   "name": "Buggy Choke to Triangle Control",
   "description": "The bottom Buggy holder exchanges the arm-and-leg loop for a leg triangle around the neck and one arm, preserving the bottom actor through a continuous control transition.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

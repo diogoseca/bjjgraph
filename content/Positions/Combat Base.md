@@ -27,7 +27,7 @@ description: "In Combat Base the passer kneels inside an open guard, one knee do
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Combat Base", "item": "https://bjjgraph.org/Positions/Combat-Base" }
   ]
 }
@@ -66,7 +66,7 @@ description: "In Combat Base the passer kneels inside an open guard, one knee do
   "@type": "DefinedTerm",
   "name": "Combat Base",
   "description": "Combat Base is a neutral guard-passing position where the top player kneels inside the opponent's open guard with one knee posted and the opposite foot planted, forming a mobile, sweep-resistant platform for initiating passes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

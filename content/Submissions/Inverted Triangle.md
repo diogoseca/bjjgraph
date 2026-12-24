@@ -27,7 +27,7 @@ description: "The Inverted Triangle is a choke from a reversed angle. Your legs 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Inverted Triangle", "item": "https://bjjgraph.org/Submissions/Inverted-Triangle" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Inverted Triangle is a choke from a reversed angle. Your legs 
   "@type": "DefinedTerm",
   "name": "Inverted Triangle",
   "description": "The Inverted Triangle is a figure-four blood choke applied from a reversed, perpendicular body angle — often off a failed armbar, turtle, or scramble — that traps one of the opponent's own arms across their neck to compress the carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

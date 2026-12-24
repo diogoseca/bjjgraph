@@ -155,7 +155,7 @@ description: "Pass Z-Lock takes the two hooks one at a time. Block their far hip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

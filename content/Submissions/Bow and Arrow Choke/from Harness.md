@@ -27,8 +27,8 @@ description: "From Harness, the Bow and Arrow Choke sends your choking hand deep
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Harness", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Harness" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Harness", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Harness" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "From Harness, the Bow and Arrow Choke sends your choking hand deep
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Harness",
   "description": "The Bow and Arrow Choke from Harness is a gi collar choke from back control where the attacker feeds a deep cross-collar grip, hooks the far leg, and falls to one side to stretch the body and compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

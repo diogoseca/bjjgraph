@@ -129,7 +129,7 @@ description: "Defending Arm Recovery to Guard, clamp their upper arm in your arm
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

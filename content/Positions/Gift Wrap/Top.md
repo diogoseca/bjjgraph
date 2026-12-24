@@ -140,13 +140,13 @@ description: "Gift Wrap Top adds an arm trap to back control. Keep hooks and che
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Gift Wrap Top",
-      "item": "https://bjjgraph.org/Positions/Gift-Wrap-Top"
+      "item": "https://bjjgraph.org/Positions/Gift-Wrap/Top"
     }
   ]
 }

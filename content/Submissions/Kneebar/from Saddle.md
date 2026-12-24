@@ -27,8 +27,8 @@ description: "The Kneebar from Saddle lets go of the heel hook, sets their knee 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Saddle", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Saddle", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Saddle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Kneebar from Saddle lets go of the heel hook, sets their knee 
   "@type": "DefinedTerm",
   "name": "Kneebar from Saddle",
   "description": "The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips to break the joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

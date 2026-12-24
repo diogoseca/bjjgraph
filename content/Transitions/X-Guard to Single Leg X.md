@@ -27,7 +27,7 @@ description: "X-Guard to Single Leg X swaps a double hook for a wrap round one a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "X-Guard to Single Leg X", "item": "https://bjjgraph.org/Transitions/X-Guard-to-Single-Leg-X" }
   ]
 }
@@ -44,7 +44,7 @@ description: "X-Guard to Single Leg X swaps a double hook for a wrap round one a
   "@type": "DefinedTerm",
   "name": "X-Guard to Single Leg X",
   "description": "X-Guard to Single Leg X is a bottom-position reconfiguration that trades the X-Guard's bilateral leg hooks for a single-leg ankle wrap plus an active hip hook, opening direct pathways to sweeps and modern leg-lock entanglements.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -149,7 +149,7 @@ description: "A Grip Break starts by picking the most dangerous grip. Put two ha
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Guard Recovery from Triangle Control pushes your trapped arm past 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Triangle Control", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Triangle-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Guard Recovery from Triangle Control pushes your trapped arm past 
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Triangle Control",
   "description": "Guard Recovery from Triangle Control is the trapped top player's escape from an opponent's triangle, extracting the trapped arm across the centerline and clearing the head to reset in closed guard top rather than tapping.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

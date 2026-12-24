@@ -129,7 +129,7 @@ description: "Holding Mount against the Trap and Roll, never leave an arm restin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

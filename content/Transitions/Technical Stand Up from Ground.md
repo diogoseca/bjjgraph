@@ -27,7 +27,7 @@ description: "The Technical Stand Up from Ground begins with frames for distance
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Technical Stand Up from Ground", "item": "https://bjjgraph.org/Transitions/Technical-Stand-Up-from-Ground" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Technical Stand Up from Ground begins with frames for distance
   "@type": "DefinedTerm",
   "name": "Technical Stand Up from Ground",
   "description": "The Technical Stand Up from Ground is BJJ's foundational method for safely returning to standing from the ground, posting a hand behind the hip and kicking a leg through while maintaining a defensive frame against the opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

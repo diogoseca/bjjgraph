@@ -149,7 +149,7 @@ description: "The Japanese Necktie Setup is your choke on a turtled opponent. Ke
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

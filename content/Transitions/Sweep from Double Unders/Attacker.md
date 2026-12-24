@@ -161,7 +161,7 @@ description: "The Sweep from Double Unders can go overhead, by a side bridge or 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

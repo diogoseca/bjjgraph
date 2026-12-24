@@ -134,13 +134,13 @@ description: "Electric Chair Top has a leg caught in the lockdown while the oppo
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Electric Chair Top",
-      "item": "https://bjjgraph.org/Positions/Electric-Chair-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Electric-Chair/Top"
     }
   ]
 }

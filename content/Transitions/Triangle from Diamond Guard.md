@@ -27,7 +27,7 @@ description: "For the Triangle from Diamond Guard, trade the hand on their head 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle from Diamond Guard", "item": "https://bjjgraph.org/Transitions/Triangle-from-Diamond-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "For the Triangle from Diamond Guard, trade the hand on their head 
   "@type": "DefinedTerm",
   "name": "Triangle from Diamond Guard",
   "description": "Triangle from Diamond Guard is a bottom-player submission entry that converts the diamond's overhook and head control into a locked triangle by switching to wrist control and shooting the choking leg over the opponent's neck.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

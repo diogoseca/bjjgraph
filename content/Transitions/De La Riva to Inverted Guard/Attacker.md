@@ -150,7 +150,7 @@ description: "De La Riva to Inverted Guard is your route to the hips and back: p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

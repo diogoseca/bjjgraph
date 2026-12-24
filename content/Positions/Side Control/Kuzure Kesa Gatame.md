@@ -28,8 +28,8 @@ description: "Kuzure Kesa Gatame, the Modified Scarf Hold, swaps head control fo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Positions/Kuzure-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Positions/Side-Control/Kuzure-Kesa-Gatame" }
   ]
 }
 </script>
@@ -100,7 +100,7 @@ description: "Kuzure Kesa Gatame, the Modified Scarf Hold, swaps head control fo
   "@type": "DefinedTerm",
   "name": "Kuzure Kesa Gatame",
   "description": "Kuzure Kesa Gatame (Modified Scarf Hold) is a side control variation where the top player traps one of the opponent's arms across their torso while pinning with hip pressure, converting positional control into immediate armlock and choke threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

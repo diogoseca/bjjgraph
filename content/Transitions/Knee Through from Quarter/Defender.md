@@ -129,7 +129,7 @@ description: "Defend the Knee Through from Quarter before the knee drives. Put y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -155,19 +155,19 @@ description: "The Inside Heel Hook from Inside Sankaku comes after hip and knee 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Heel Hook from Inside Sankaku",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Inside-Sankaku"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Inside-Sankaku/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Inside-Sankaku/Attacker"
     }
   ]
 }

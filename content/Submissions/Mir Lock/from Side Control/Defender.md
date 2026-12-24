@@ -129,19 +129,19 @@ description: "Defending the Mir Lock from Side Control means keeping your elbows
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mir Lock from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Mir-Lock-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Mir-Lock/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Mir-Lock-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Mir-Lock/from-Side-Control/Defender"
     }
   ]
 }

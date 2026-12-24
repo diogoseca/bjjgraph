@@ -79,7 +79,7 @@ description: "Use timing, control handoffs, and fallback positions to move betwe
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Transition Management", "item": "https://bjjgraph.org/Principles/Transition-Management"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Use timing, control handoffs, and fallback positions to move betwe
   "@type": "DefinedTerm",
   "name": "Transition Management",
   "description": "Transition management is choosing when and how to change positions while preserving useful controls and a fallback if the opponent blocks the move.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

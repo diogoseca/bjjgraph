@@ -149,19 +149,19 @@ description: "The Inside Sankaku Kneebar turns a hidden heel into a chance. Keep
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Inside Sankaku",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Sankaku"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Sankaku/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Sankaku/Attacker"
     }
   ]
 }

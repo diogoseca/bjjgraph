@@ -27,8 +27,8 @@ description: "The Rear Naked Choke from Gift Wrap leaves them with a single hand
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Gift-Wrap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Gift-Wrap" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Rear Naked Choke from Gift Wrap leaves them with a single hand
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Gift Wrap",
   "description": "Rear Naked Choke from Gift Wrap is a blood choke finished from back control where the defender's pre-trapped arm removes their two-handed neck defense, converting a normally contested strangle into a high-percentage, methodical finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

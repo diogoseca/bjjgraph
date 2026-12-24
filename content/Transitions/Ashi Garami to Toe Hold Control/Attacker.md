@@ -142,7 +142,7 @@ description: "The Ashi Garami to Toe Hold Control switches grips while your legs
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

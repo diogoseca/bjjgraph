@@ -161,7 +161,7 @@ description: "Kneebar to 50-50 Transition suits a kneebar they defend well. Set 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

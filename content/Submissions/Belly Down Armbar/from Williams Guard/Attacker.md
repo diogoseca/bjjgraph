@@ -155,19 +155,19 @@ description: "Your shoulder lock grip in Williams Guard feeds straight into the 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Williams Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Williams-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Williams-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Williams-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Williams-Guard/Attacker"
     }
   ]
 }

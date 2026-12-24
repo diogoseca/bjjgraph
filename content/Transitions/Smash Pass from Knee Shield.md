@@ -27,7 +27,7 @@ description: "A Smash Pass from Knee Shield angles your torso, drives their shin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash Pass from Knee Shield", "item": "https://bjjgraph.org/Transitions/Smash-Pass-from-Knee-Shield" }
   ]
 }
@@ -66,7 +66,7 @@ description: "A Smash Pass from Knee Shield angles your torso, drives their shin
   "@type": "DefinedTerm",
   "name": "Smash Pass from Knee Shield",
   "description": "The Smash Pass from Knee Shield is a pressure-based half guard pass where the top player drives the bottom player's shin shield laterally across their body, pins it with a hip switch, and clears the legs to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

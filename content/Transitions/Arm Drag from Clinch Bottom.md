@@ -27,7 +27,7 @@ description: "With worse grips in the Clinch, the Arm Drag from Clinch Bottom dr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Drag from Clinch Bottom", "item": "https://bjjgraph.org/Transitions/Arm-Drag-from-Clinch-Bottom" }
   ]
 }
@@ -66,7 +66,7 @@ description: "With worse grips in the Clinch, the Arm Drag from Clinch Bottom dr
   "@type": "DefinedTerm",
   "name": "Arm Drag from Clinch Bottom",
   "description": "The arm drag from clinch bottom is a wrestling-based back-take entry where you trap an opponent's extended arm two-on-one, drag it across your centerline, and step offline to expose their back from a disadvantaged standing clinch.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

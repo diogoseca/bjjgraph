@@ -155,7 +155,7 @@ description: "Lockdown to Vaporizer turns a holding position into an attack. Squ
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

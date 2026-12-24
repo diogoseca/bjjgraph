@@ -27,7 +27,7 @@ description: "Shoulder of Justice to Mount pins their near arm and keeps your sh
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shoulder of Justice to Mount", "item": "https://bjjgraph.org/Transitions/Shoulder-of-Justice-to-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Shoulder of Justice to Mount pins their near arm and keeps your sh
   "@type": "DefinedTerm",
   "name": "Shoulder of Justice to Mount",
   "description": "Shoulder of Justice to Mount is a top side-control transition in which the attacker steps the far leg over the supine opponent's torso to secure full mount, exploiting shoulder-pressure-induced defensive collapse to advance into jiu-jitsu's highest-scoring position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "A Counter Sweep reads their sweep from guard early, widens your ba
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Sweep", "item": "https://bjjgraph.org/Transitions/Counter-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "A Counter Sweep reads their sweep from guard early, widens your ba
   "@type": "DefinedTerm",
   "name": "Counter Sweep",
   "description": "Counter Sweep is the top player's skill of reading and neutralizing an opponent's sweep attempt from guard, then exploiting their committed weight and momentum to pass or advance to a dominant position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

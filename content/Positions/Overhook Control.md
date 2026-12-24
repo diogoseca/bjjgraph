@@ -27,7 +27,7 @@ description: "Overhook Control wraps your arm over the opponent's reaching arm a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Control", "item": "https://bjjgraph.org/Positions/Overhook-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Overhook Control wraps your arm over the opponent's reaching arm a
   "@type": "DefinedTerm",
   "name": "Overhook Control",
   "description": "Overhook Control, also called the whizzer, is a grappling position where you wrap your arm over the opponent's extended arm from above and seal your armpit over their shoulder, neutralizing that arm while opening submissions and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Limp leg extraction to Half Guard starts in the Leg Knot. You fram
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Limp leg extraction to Half Guard", "item": "https://bjjgraph.org/Transitions/Limp-leg-extraction-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Limp leg extraction to Half Guard starts in the Leg Knot. You fram
   "@type": "DefinedTerm",
   "name": "Limp leg extraction to Half Guard",
   "description": "The Limp Leg Extraction to Half Guard is a defensive leg-entanglement escape in which the bottom player deliberately relaxes the trapped leg, then hip escapes and frames to slide the limp limb free and recover the safety of Half Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

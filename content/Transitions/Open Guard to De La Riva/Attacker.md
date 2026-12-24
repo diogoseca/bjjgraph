@@ -161,7 +161,7 @@ description: "Open Guard to De La Riva begins with a grip on the lead ankle or p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

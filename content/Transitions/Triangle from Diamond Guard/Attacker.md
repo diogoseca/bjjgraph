@@ -155,7 +155,7 @@ description: "Execute the triangle setup from Diamond Guard. Step-by-step guide 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "The Omoplata from Butterfly Guard overhooks an arm and lifts them 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Butterfly Guard", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Butterfly-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Butterfly Guard", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Butterfly-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Omoplata from Butterfly Guard overhooks an arm and lifts them 
   "@type": "DefinedTerm",
   "name": "Omoplata from Butterfly Guard",
   "description": "The Omoplata from Butterfly Guard is a shoulder lock launched from the seated bottom position, using butterfly-hook elevation and an overhook to clear a leg over the opponent's trapped shoulder and apply rotational pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

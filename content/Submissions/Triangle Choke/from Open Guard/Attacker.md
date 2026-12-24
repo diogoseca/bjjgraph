@@ -155,19 +155,19 @@ description: "The Triangle Choke from Open Guard needs the angle before the lock
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Open Guard",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Open-Guard"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Open-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Open-Guard/Attacker"
     }
   ]
 }

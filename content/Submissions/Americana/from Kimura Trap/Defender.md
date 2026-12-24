@@ -123,19 +123,19 @@ description: "Facing the Americana from Kimura Trap, watch for your wrist going 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Kimura Trap",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kimura-Trap"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kimura-Trap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kimura-Trap/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kimura-Trap/Defender"
     }
   ]
 }

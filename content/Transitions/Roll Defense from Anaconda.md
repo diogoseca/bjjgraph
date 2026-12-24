@@ -27,7 +27,7 @@ description: "The Roll Defense from Anaconda stops the finishing roll as it star
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll Defense from Anaconda", "item": "https://bjjgraph.org/Transitions/Roll-Defense-from-Anaconda" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Roll Defense from Anaconda stops the finishing roll as it star
   "@type": "DefinedTerm",
   "name": "Roll Defense from Anaconda",
   "description": "The Roll Defense from Anaconda is a bottom escape that counters the opponent's anaconda roll-through by posting the free hand, widening the base, and driving the hips against the rotation to deny the finish and recover turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

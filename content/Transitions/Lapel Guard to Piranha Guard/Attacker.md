@@ -155,7 +155,7 @@ description: "Lapel Guard to Piranha Guard turns an outside wrap into one betwee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,19 +149,19 @@ description: "The Triangle Choke from Closed Guard presses your thigh and their 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Closed-Guard/Attacker"
     }
   ]
 }

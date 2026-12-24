@@ -27,7 +27,7 @@ description: "The Sweep from Ushiro Ashi-Garami catches a top player leaning for
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Transitions/Sweep-from-Ushiro-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Sweep from Ushiro Ashi-Garami catches a top player leaning for
   "@type": "DefinedTerm",
   "name": "Sweep from Ushiro Ashi-Garami",
   "description": "The Sweep from Ushiro Ashi-Garami is a bottom-position reversal that exploits a leg-lock attacker's forward weight commitment during heel hook finishes, using posting-hand control and hip drive to rotate through the reversed entanglement into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

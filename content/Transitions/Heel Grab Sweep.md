@@ -27,7 +27,7 @@ description: "With the Heel Grab Sweep you cup their heel in both hands from Sin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Heel Grab Sweep", "item": "https://bjjgraph.org/Transitions/Heel-Grab-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "With the Heel Grab Sweep you cup their heel in both hands from Sin
   "@type": "DefinedTerm",
   "name": "Heel Grab Sweep",
   "description": "The Heel Grab Sweep is an off-balancing sweep from Single Leg X-Guard where the bottom player cups the opponent's trapped heel with both hands and scissors their legs to topple a standing opponent backward into a Side Control finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

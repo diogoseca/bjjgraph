@@ -27,7 +27,7 @@ description: "When the back will not open, Double Jump to Side Control takes out
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Jump to Side Control", "item": "https://bjjgraph.org/Transitions/Double-Jump-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "When the back will not open, Double Jump to Side Control takes out
   "@type": "DefinedTerm",
   "name": "Double Jump to Side Control",
   "description": "Double Jump to Side Control is a positional consolidation transition where the top player abandons bilateral leg hooks and walks their hips laterally around a sealed turtle defender to establish dominant side control when the back-take is defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

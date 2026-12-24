@@ -129,7 +129,7 @@ description: "Against Jailbreak to Back Take, you choose early: kill the underho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

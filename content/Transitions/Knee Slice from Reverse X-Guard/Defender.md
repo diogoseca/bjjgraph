@@ -121,7 +121,7 @@ description: "Defending the Knee Slice from Reverse X-Guard, you keep the hooks 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

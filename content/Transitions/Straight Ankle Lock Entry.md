@@ -27,7 +27,7 @@ description: "The Straight Ankle Lock Entry starts in Inverted Guard. High hips 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Straight Ankle Lock Entry", "item": "https://bjjgraph.org/Transitions/Straight-Ankle-Lock-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Straight Ankle Lock Entry starts in Inverted Guard. High hips 
   "@type": "DefinedTerm",
   "name": "Straight Ankle Lock Entry",
   "description": "The Straight Ankle Lock Entry is a leg-lock transition from Inverted Guard bottom where the inverted player threads their legs around a standing opponent's lead leg, isolates the ankle, and establishes straight ankle lock control for an Achilles-tendon finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

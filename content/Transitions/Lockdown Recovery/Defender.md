@@ -129,7 +129,7 @@ description: "Against Lockdown Recovery from Modified Mount, watch their hips tu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

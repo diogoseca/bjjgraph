@@ -140,13 +140,13 @@ description: "Standing Back Control Top holds the back on the feet with a harnes
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Standing Back Control Top",
-      "item": "https://bjjgraph.org/Positions/Standing-Back-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Back-Control/Standing-Back-Control/Top"
     }
   ]
 }

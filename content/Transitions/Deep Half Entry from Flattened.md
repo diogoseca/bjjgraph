@@ -27,7 +27,7 @@ description: "Deep Half Entry from Flattened waits for their weight to shift, th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Deep Half Entry from Flattened", "item": "https://bjjgraph.org/Transitions/Deep-Half-Entry-from-Flattened" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Deep Half Entry from Flattened waits for their weight to shift, th
   "@type": "DefinedTerm",
   "name": "Deep Half Entry from Flattened",
   "description": "Deep Half Entry from Flattened is a bottom half-guard escape where the pinned player times the top player's weight shift to dive beneath their hips, securing a deep underhook on the far leg to convert crushing pressure into offensive deep half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

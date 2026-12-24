@@ -27,8 +27,8 @@ description: "The High Elbow Guillotine from Guillotine Control sends your choki
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "High Elbow Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Guillotine-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "High Elbow Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Guillotine-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The High Elbow Guillotine from Guillotine Control sends your choki
   "@type": "DefinedTerm",
   "name": "High Elbow Guillotine from Guillotine Control",
   "description": "The High Elbow Guillotine from Guillotine Control is a blood-choke finish that drives the choking elbow skyward to clamp both carotid arteries beneath the jawline, bypassing the chin-tuck defense that neutralizes the standard guillotine.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

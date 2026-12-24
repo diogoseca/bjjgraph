@@ -27,7 +27,7 @@ description: "The Back Turn from Technical Mount trades your back for safety whe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Turn from Technical Mount", "item": "https://bjjgraph.org/Transitions/Back-Turn-from-Technical-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Back Turn from Technical Mount trades your back for safety whe
   "@type": "DefinedTerm",
   "name": "Back Turn from Technical Mount",
   "description": "Back Turn from Technical Mount is a deliberate defensive transition where the bottom player, facing an imminent armbar, rotates away to concede back control as a calculated trade rather than be submitted on the spot.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

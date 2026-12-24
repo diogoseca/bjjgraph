@@ -129,7 +129,7 @@ description: "Countering Mission Control Recovery, act as the shin leaves your t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Against the Overhook Sweep, keep your elbows in and posture tall. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

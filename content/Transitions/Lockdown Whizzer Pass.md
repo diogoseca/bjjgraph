@@ -27,7 +27,7 @@ description: "The Lockdown Whizzer Pass lets the bottom player take the underhoo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown Whizzer Pass", "item": "https://bjjgraph.org/Transitions/Lockdown-Whizzer-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Lockdown Whizzer Pass lets the bottom player take the underhoo
   "@type": "DefinedTerm",
   "name": "Lockdown Whizzer Pass",
   "description": "The Lockdown Whizzer Pass is a half guard pass where the top player accepts the bottom player's underhook, counters it with an overhook (whizzer), drives shoulder pressure to flatten them, and frees the trapped leg to complete the pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

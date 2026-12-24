@@ -129,7 +129,7 @@ description: "Against Side Control to Kesa Gatame, shrug and tuck your chin to s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

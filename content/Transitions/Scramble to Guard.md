@@ -27,7 +27,7 @@ description: "Scramble to Guard is an early way out of Twister Control. Guard th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Scramble to Guard", "item": "https://bjjgraph.org/Transitions/Scramble-to-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Scramble to Guard is an early way out of Twister Control. Guard th
   "@type": "DefinedTerm",
   "name": "Scramble to Guard",
   "description": "Scramble to Guard is a Twister Control escape in which the bottom player times the top player's transitional adjustments to break leg and upper-body control, reduce spinal rotation, and recover closed or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

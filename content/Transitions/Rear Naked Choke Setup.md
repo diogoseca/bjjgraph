@@ -27,7 +27,7 @@ description: "The Rear Naked Choke Setup clears the way to their neck from Back 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke Setup", "item": "https://bjjgraph.org/Transitions/Rear-Naked-Choke-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Rear Naked Choke Setup clears the way to their neck from Back 
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke Setup",
   "description": "The Rear Naked Choke Setup is the back-control sequence of stripping defensive grips, threading the choking arm beneath the chin, and locking the figure-four to expose the neck for the sport's highest-percentage finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Lockdown Break and Pass gets you out of the Electric Chair. Dr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown Break and Pass", "item": "https://bjjgraph.org/Transitions/Lockdown-Break-and-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Lockdown Break and Pass gets you out of the Electric Chair. Dr
   "@type": "DefinedTerm",
   "name": "Lockdown Break and Pass",
   "description": "The Lockdown Break and Pass is a top-player escape-to-pass from the Electric Chair where you limp the trapped leg, break the opponent's foot triangle, and drive straight into a guard pass rather than settling back in half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

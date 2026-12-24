@@ -135,7 +135,7 @@ description: "As the guard player facing Pass Feet on Hips Guard, strip the grip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

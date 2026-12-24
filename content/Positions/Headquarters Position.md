@@ -28,7 +28,7 @@ description: "In Headquarters Position the passer holds one leg between the knee
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Headquarters Position", "item": "https://bjjgraph.org/Positions/Headquarters-Position" }
   ]
 }
@@ -45,7 +45,7 @@ description: "In Headquarters Position the passer holds one leg between the knee
   "@type": "DefinedTerm",
   "name": "Headquarters Position",
   "description": "Headquarters Position is a top guard-passing control where the passer traps one of the opponent's legs between their knees, forming a stable hub from which to launch knee cuts, toreandos, and leg drags based on the defender's reactions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

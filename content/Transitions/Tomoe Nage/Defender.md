@@ -130,7 +130,7 @@ description: "Facing Tomoe Nage, keep your hips behind your feet and fight the g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

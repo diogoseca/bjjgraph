@@ -27,7 +27,7 @@ description: "A Grip Break puts both your hands on one of theirs and pushes towa
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Grip Break", "item": "https://bjjgraph.org/Transitions/Grip-Break" }
   ]
 }
@@ -66,7 +66,7 @@ description: "A Grip Break puts both your hands on one of theirs and pushes towa
   "@type": "DefinedTerm",
   "name": "Grip Break",
   "description": "A grip break is the systematic stripping of an opponent's collar, sleeve, or pant grip using two-on-one control and directional force, freeing your movement to retain guard, pass, or launch attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

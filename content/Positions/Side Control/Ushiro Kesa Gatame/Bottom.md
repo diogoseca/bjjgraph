@@ -141,13 +141,13 @@ description: "Ushiro Kesa Gatame Bottom calls for early frames with your free ar
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ushiro Kesa Gatame Bottom",
-      "item": "https://bjjgraph.org/Positions/Ushiro-Kesa-Gatame-Bottom"
+      "item": "https://bjjgraph.org/Positions/Side-Control/Ushiro-Kesa-Gatame/Bottom"
     }
   ]
 }

@@ -155,7 +155,7 @@ description: "Worm Guard Entry threads their pulled-out lapel under their lead t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

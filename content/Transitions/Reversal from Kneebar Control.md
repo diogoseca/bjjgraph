@@ -27,7 +27,7 @@ description: "The reversal from kneebar control uses your grip on their leg as a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reversal from Kneebar Control", "item": "https://bjjgraph.org/Transitions/Reversal-from-Kneebar-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The reversal from kneebar control uses your grip on their leg as a
   "@type": "DefinedTerm",
   "name": "Reversal from Kneebar Control",
   "description": "The reversal from kneebar control is a bottom-position sweep where the leg-entangled player redirects their kneebar grips and hooks into off-balancing leverage, coming on top to establish side control instead of forcing the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

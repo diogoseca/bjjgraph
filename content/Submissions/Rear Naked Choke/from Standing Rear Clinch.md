@@ -27,8 +27,8 @@ description: "The Rear Naked Choke from Standing Rear Clinch pulls their upper b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Standing Rear Clinch", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Standing-Rear-Clinch" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Standing Rear Clinch", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Standing-Rear-Clinch" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Rear Naked Choke from Standing Rear Clinch pulls their upper b
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Standing Rear Clinch",
   "description": "The Rear Naked Choke from Standing Rear Clinch is a bilateral carotid blood choke finished on the feet, sliding the seatbelt arm under the opponent's chin while chest-to-back pressure denies the space needed to escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

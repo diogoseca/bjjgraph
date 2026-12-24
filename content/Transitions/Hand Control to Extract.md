@@ -27,7 +27,7 @@ description: "Hand Control to Extract escapes the gogoplata from the top. Strip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hand Control to Extract", "item": "https://bjjgraph.org/Transitions/Hand-Control-to-Extract" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Hand Control to Extract escapes the gogoplata from the top. Strip 
   "@type": "DefinedTerm",
   "name": "Hand Control to Extract",
   "description": "Hand Control to Extract is a gogoplata escape where the trapped top player first strips the opponent's grips on their own foot to break the closed-loop structure, then extracts the head laterally to recover guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Lockdown to Z-Lock Half Guard is for the player on top. Circle you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lockdown to Z-Lock Half Guard", "item": "https://bjjgraph.org/Transitions/Lockdown-to-Z-Lock-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lockdown to Z-Lock Half Guard is for the player on top. Circle you
   "@type": "DefinedTerm",
   "name": "Lockdown to Z-Lock Half Guard",
   "description": "Lockdown to Z-Lock Half Guard is a top-side leg reconfiguration that escapes the 10th Planet lockdown by circling the trapped knee inward and driving it across the opponent's hip to establish dominant Z-Lock control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

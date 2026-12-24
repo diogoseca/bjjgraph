@@ -155,7 +155,7 @@ description: "Double Sleeve to Spider builds on your cuff grips: pull their arms
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

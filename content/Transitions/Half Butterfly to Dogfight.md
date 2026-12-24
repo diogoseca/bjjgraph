@@ -27,7 +27,7 @@ description: "Half Butterfly to Dogfight rises from the bottom. Dig a deep under
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Butterfly to Dogfight", "item": "https://bjjgraph.org/Transitions/Half-Butterfly-to-Dogfight" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Half Butterfly to Dogfight rises from the bottom. Dig a deep under
   "@type": "DefinedTerm",
   "name": "Half Butterfly to Dogfight",
   "description": "Half Butterfly to Dogfight is a bottom-half-guard transition where the player coordinates a deep underhook with butterfly-hook elevation to rise from half butterfly onto their knees into the dynamic dogfight position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Lapel Sweep to Back starts as a sweep threat from Lapel Guard. Whe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Sweep to Back", "item": "https://bjjgraph.org/Transitions/Lapel-Sweep-to-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Lapel Sweep to Back starts as a sweep threat from Lapel Guard. Whe
   "@type": "DefinedTerm",
   "name": "Lapel Sweep to Back",
   "description": "Lapel Sweep to Back is a gi-specific attack from lapel guard where the bottom player uses a sweep threat to force a defensive rotation, then follows the opponent's turn—anchored by the lapel grip—to take the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

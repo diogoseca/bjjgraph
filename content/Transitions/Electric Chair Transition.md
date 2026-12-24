@@ -27,7 +27,7 @@ description: "The Electric Chair Transition starts in Lockdown. Keep it tight al
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Electric Chair Transition", "item": "https://bjjgraph.org/Transitions/Electric-Chair-Transition" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Electric Chair Transition starts in Lockdown. Keep it tight al
   "@type": "DefinedTerm",
   "name": "Electric Chair Transition",
   "description": "The Electric Chair Transition is the 10th Planet sequence that converts lockdown half-guard control into the Electric Chair attacking position, using hip extension and a deep underhook to elevate the opponent's trapped leg and threaten a simultaneous sweep and submission.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

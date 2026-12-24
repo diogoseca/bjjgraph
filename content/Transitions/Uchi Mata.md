@@ -28,7 +28,7 @@ description: "Uchi Mata is a judo throw: pull them forward off balance, step in 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Uchi Mata", "item": "https://bjjgraph.org/Transitions/Uchi-Mata" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Uchi Mata is a judo throw: pull them forward off balance, step in 
   "@type": "DefinedTerm",
   "name": "Uchi Mata",
   "description": "Uchi Mata is a judo-derived standing throw where the attacker off-balances the opponent forward, loads them onto the hip, and sweeps the inside of their supporting thigh to rotate them to the mat into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

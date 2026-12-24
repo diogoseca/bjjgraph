@@ -27,7 +27,7 @@ description: "Guard Recovery from Combat Base frames on their collarbone, shrimp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Combat Base", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Combat-Base" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Guard Recovery from Combat Base frames on their collarbone, shrimp
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Combat Base",
   "description": "Guard Recovery from Combat Base is a defensive transition where the bottom player chains frames, hip escapes, and leg reattachment to rebuild closed guard against a passer kneeling in combat base inside their legs.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

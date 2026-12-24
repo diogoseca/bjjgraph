@@ -161,7 +161,7 @@ description: "Cross Body to Side Control has you hold their far hip, collapse th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

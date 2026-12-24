@@ -27,7 +27,7 @@ description: "Ashi Garami Maintenance keeps you on their leg from the bottom. St
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ashi Garami Maintenance", "item": "https://bjjgraph.org/Transitions/Ashi-Garami-Maintenance" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Ashi Garami Maintenance keeps you on their leg from the bottom. St
   "@type": "DefinedTerm",
   "name": "Ashi Garami Maintenance",
   "description": "Ashi Garami Maintenance is the skill of retaining bottom leg-entanglement control by managing connection points, following the opponent's hips, and re-hooking cleared grips to deny extraction before advancing the leg-lock hierarchy.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

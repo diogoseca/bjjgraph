@@ -155,19 +155,19 @@ description: "The Toe Hold from Honey Hole starts as a heel attack, so keep thre
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Honey-Hole/Attacker"
     }
   ]
 }

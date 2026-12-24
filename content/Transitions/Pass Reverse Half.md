@@ -27,7 +27,7 @@ description: "Pass Reverse Half finishes a pass begun by circling behind their g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Reverse Half", "item": "https://bjjgraph.org/Transitions/Pass-Reverse-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Pass Reverse Half finishes a pass begun by circling behind their g
   "@type": "DefinedTerm",
   "name": "Pass Reverse Half",
   "description": "Pass Reverse Half is the top-game transition that completes a guard pass from Reverse Half Guard, extracting the trapped leg with hip-switch mechanics and chest pressure to consolidate Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -155,19 +155,19 @@ description: "The Omoplata from Spider Guard takes one foot off their bicep so t
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Spider Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Spider-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Spider-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Spider-Guard/Attacker"
     }
   ]
 }

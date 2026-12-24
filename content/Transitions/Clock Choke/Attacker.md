@@ -149,7 +149,7 @@ description: "The Clock Choke starts on top of Turtle with your thumb inside the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

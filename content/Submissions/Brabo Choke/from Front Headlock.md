@@ -27,8 +27,8 @@ description: "The Brabo Choke from Front Headlock threads your arm under the nea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Brabo Choke from Front Headlock", "item": "https://bjjgraph.org/Submissions/Brabo-Choke-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Brabo Choke from Front Headlock", "item": "https://bjjgraph.org/Submissions/Brabo-Choke/from-Front-Headlock" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "The Brabo Choke from Front Headlock threads your arm under the nea
   "@type": "DefinedTerm",
   "name": "Brabo Choke from Front Headlock",
   "description": "The Brabo Choke from Front Headlock is a blood choke where you thread your free arm under the opponent's near arm and across their neck, then grip your own bicep to compress both carotid arteries against their trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

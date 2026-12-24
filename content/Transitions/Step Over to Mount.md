@@ -27,7 +27,7 @@ description: "Step Over to Mount beats Inverted Guard while the legs are moving.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Step Over to Mount", "item": "https://bjjgraph.org/Transitions/Step-Over-to-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Step Over to Mount beats Inverted Guard while the legs are moving.
   "@type": "DefinedTerm",
   "name": "Step Over to Mount",
   "description": "Step Over to Mount is a guard pass in which the top player, facing the inverted Inverted Guard, clears the bottom player's transitioning leg and steps directly over the torso to establish Mount, the most dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

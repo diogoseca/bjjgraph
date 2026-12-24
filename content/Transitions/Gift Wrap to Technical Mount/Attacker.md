@@ -149,7 +149,7 @@ description: "Gift Wrap to Technical Mount waits for their hips to turn toward y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

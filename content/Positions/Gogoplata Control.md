@@ -27,7 +27,7 @@ description: "Gogoplata Control presses the bottom player's shin across the thro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Gogoplata Control", "item": "https://bjjgraph.org/Positions/Gogoplata-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Gogoplata Control presses the bottom player's shin across the thro
   "@type": "DefinedTerm",
   "name": "Gogoplata Control",
   "description": "Gogoplata Control is a submission-control hybrid where the bottom player presses a shin across the opponent's throat while hooking that same foot behind their head, simultaneously controlling and choking from rubber guard or high-guard positions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

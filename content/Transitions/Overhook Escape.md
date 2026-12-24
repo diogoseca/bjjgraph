@@ -27,7 +27,7 @@ description: "The Overhook Escape frees your arm from New York Control. Widen yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Escape", "item": "https://bjjgraph.org/Transitions/Overhook-Escape" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Overhook Escape frees your arm from New York Control. Widen yo
   "@type": "DefinedTerm",
   "name": "Overhook Escape",
   "description": "Overhook Escape is the top player's primary defense against New York Control, freeing the trapped arm from the rubber-guard overhook through a forward shoulder rotation and elbow-to-hip spiral before clearing the leg and recovering position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -121,7 +121,7 @@ description: "Defend against the Kuzure Kesa Gatame to Kesa Gatame transition. R
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Crab Ride to Back builds on a single hook. Get a seat belt, keep t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crab Ride to Back", "item": "https://bjjgraph.org/Transitions/Crab-Ride-to-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Crab Ride to Back builds on a single hook. Get a seat belt, keep t
   "@type": "DefinedTerm",
   "name": "Crab Ride to Back",
   "description": "Crab Ride to Back is a turtle-attack transition where the top player converts a single perpendicular hook and seat belt grip into full back control by inserting the second hook and rolling or sliding in behind the opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

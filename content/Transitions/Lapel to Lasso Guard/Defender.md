@@ -129,7 +129,7 @@ description: "When Lapel to Lasso Guard comes as you clear the wrap, step over t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

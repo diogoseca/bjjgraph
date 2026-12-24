@@ -27,7 +27,7 @@ description: "Back Control to Cross Body Ride suits an opponent who turtles and 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Control to Cross Body Ride", "item": "https://bjjgraph.org/Transitions/Back-Control-to-Cross-Body-Ride" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Back Control to Cross Body Ride suits an opponent who turtles and 
   "@type": "DefinedTerm",
   "name": "Back Control to Cross Body Ride",
   "description": "Back Control to Cross Body Ride is a positional transition where the top player, facing hook compromise from a turtling opponent, rotates from parallel back control into a perpendicular chest-across-back orientation while retaining harness control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

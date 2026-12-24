@@ -27,7 +27,7 @@ description: "Toreando from Headquarters answers a bottom player who makes dista
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toreando from Headquarters", "item": "https://bjjgraph.org/Transitions/Toreando-from-Headquarters" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Toreando from Headquarters answers a bottom player who makes dista
   "@type": "DefinedTerm",
   "name": "Toreando from Headquarters",
   "description": "Toreando from Headquarters is a speed-based bullfighter pass where the passer, already controlling one leg from Headquarters, grips both of the opponent's legs and redirects them laterally while stepping around to the opposite side into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

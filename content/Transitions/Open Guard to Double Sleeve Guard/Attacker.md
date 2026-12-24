@@ -155,7 +155,7 @@ description: "Open Guard to Double Sleeve Guard frames your feet on their hips. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

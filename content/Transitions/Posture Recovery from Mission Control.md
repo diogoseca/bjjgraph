@@ -27,7 +27,7 @@ description: "Posture Recovery from Mission Control goes by small steps. You str
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Recovery from Mission Control", "item": "https://bjjgraph.org/Transitions/Posture-Recovery-from-Mission-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Posture Recovery from Mission Control goes by small steps. You str
   "@type": "DefinedTerm",
   "name": "Posture Recovery from Mission Control",
   "description": "Posture Recovery from Mission Control is the top player's systematic escape from 10th Planet rubber guard, using grip fighting, weight redistribution, and progressive space creation to break the shoulder isolation and return to closed guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

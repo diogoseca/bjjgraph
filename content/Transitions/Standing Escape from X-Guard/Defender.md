@@ -137,7 +137,7 @@ description: "From the bottom, a Standing Escape from X-Guard can be swept. Lift
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

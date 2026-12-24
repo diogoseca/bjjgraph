@@ -155,7 +155,7 @@ description: "Shin Shield Recovery is for a half guard being passed. Frame on th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

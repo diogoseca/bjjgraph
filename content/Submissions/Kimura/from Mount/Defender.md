@@ -129,19 +129,19 @@ description: "Under a Mount Kimura, hold your belt, pants or other wrist so the 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Mount",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount/Defender"
     }
   ]
 }

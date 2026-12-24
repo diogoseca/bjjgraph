@@ -27,7 +27,7 @@ description: "The Spinning Armbar is a family of armbars where you turn your who
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Spinning Armbar", "item": "https://bjjgraph.org/Submissions/Spinning-Armbar" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Spinning Armbar is a family of armbars where you turn your who
   "@type": "DefinedTerm",
   "name": "Spinning Armbar",
   "description": "Spinning Armbar is a family of dynamic armbar submissions in which the attacker spins their body around the opponent's trapped arm to hyperextend the elbow, creating finishing angles from positions such as closed guard, mount, turtle, and a defended triangle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

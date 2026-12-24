@@ -79,7 +79,7 @@ description: "Compression locks fold a limb around a wedge, creating pressure in
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Compression Locks", "item": "https://bjjgraph.org/Principles/Compression-Locks"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Compression locks fold a limb around a wedge, creating pressure in
   "@type": "DefinedTerm",
   "name": "Compression Locks",
   "description": "Compression locks fold a limb around a hard wedge, such as a forearm or shin, to create pressure in the tissue and joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

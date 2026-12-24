@@ -27,7 +27,7 @@ description: "Reverse X to Back Take punishes a backstep or retreat. Keep their 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse X to Back Take", "item": "https://bjjgraph.org/Transitions/Reverse-X-to-Back-Take" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Reverse X to Back Take punishes a backstep or retreat. Keep their 
   "@type": "DefinedTerm",
   "name": "Reverse X to Back Take",
   "description": "Reverse X to Back Take is an inverting transition from Reverse X-Guard bottom where the guard player follows the opponent's defensive backstep, spins underneath while keeping hook connection, and emerges on their back to establish seatbelt control and hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -129,19 +129,19 @@ description: "Stopping the Americana from Mount is about your wrist: keep your e
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Mount/Defender"
     }
   ]
 }

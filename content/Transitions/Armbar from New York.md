@@ -27,7 +27,7 @@ description: "The Armbar from New York builds on the overhook in Rubber Guard. Y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar from New York", "item": "https://bjjgraph.org/Transitions/Armbar-from-New-York" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Armbar from New York builds on the overhook in Rubber Guard. Y
   "@type": "DefinedTerm",
   "name": "Armbar from New York",
   "description": "The armbar from New York is a bottom-player submission entry in the 10th Planet Rubber Guard where you pivot your hips and swing the shin-control leg over the opponent's head, converting an established overhook into armbar control on the isolated arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

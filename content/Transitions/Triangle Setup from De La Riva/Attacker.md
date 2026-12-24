@@ -155,7 +155,7 @@ description: "Triangle Setup from De La Riva keeps the hook holding them in rang
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

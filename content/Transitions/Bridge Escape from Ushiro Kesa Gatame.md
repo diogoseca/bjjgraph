@@ -27,7 +27,7 @@ description: "Bridge Escape from Ushiro Kesa Gatame answers a reverse scarf hold
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge Escape from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Bridge Escape from Ushiro Kesa Gatame answers a reverse scarf hold
   "@type": "DefinedTerm",
   "name": "Bridge Escape from Ushiro Kesa Gatame",
   "description": "The Bridge Escape from Ushiro Kesa Gatame is a bottom pin escape that drives an explosive angled bridge into the top player's weak reverse-orientation base, creating space to insert a knee and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -123,19 +123,19 @@ description: "Defending the Monoplata from Mount centers on the leg swinging ove
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Monoplata from Mount",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Mount/Defender"
     }
   ]
 }

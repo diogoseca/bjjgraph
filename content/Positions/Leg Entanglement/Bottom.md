@@ -140,13 +140,13 @@ description: "Leg Entanglement Bottom starts with knowing your variant, since it
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Entanglement Bottom",
-      "item": "https://bjjgraph.org/Positions/Leg-Entanglement-Bottom"
+      "item": "https://bjjgraph.org/Positions/Leg-Entanglement/Bottom"
     }
   ]
 }

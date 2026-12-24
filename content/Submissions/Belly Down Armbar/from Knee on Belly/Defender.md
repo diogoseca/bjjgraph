@@ -123,19 +123,19 @@ description: "Defend the belly down armbar finish from knee on belly with proven
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Knee-on-Belly/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Knee-on-Belly/Defender"
     }
   ]
 }

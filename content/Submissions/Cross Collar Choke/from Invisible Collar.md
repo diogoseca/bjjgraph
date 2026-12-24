@@ -27,8 +27,8 @@ description: "Cross Collar Choke from Invisible Collar requires jacket grips. Es
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Invisible Collar", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Invisible-Collar" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Invisible Collar", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Invisible-Collar" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Cross Collar Choke from Invisible Collar requires jacket grips. Es
   "@type": "DefinedTerm",
   "name": "Cross Collar Choke from Invisible Collar",
   "description": "The Cross Collar Choke uses crossed grips in the opponent's jacket collar so the forearms and tightened cloth close space on both sides of the neck.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

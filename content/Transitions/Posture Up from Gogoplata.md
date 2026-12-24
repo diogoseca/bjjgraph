@@ -27,7 +27,7 @@ description: "Posture Up from Gogoplata gets you out from under a shin across th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture Up from Gogoplata", "item": "https://bjjgraph.org/Transitions/Posture-Up-from-Gogoplata" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Posture Up from Gogoplata gets you out from under a shin across th
   "@type": "DefinedTerm",
   "name": "Posture Up from Gogoplata",
   "description": "Posture Up from Gogoplata is the trapped top player's structured escape from gogoplata control, displacing the foot anchored behind the head and driving the hips back to relieve shin pressure and recover open guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

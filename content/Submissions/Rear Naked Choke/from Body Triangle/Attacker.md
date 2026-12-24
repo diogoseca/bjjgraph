@@ -155,19 +155,19 @@ description: "Finish the Rear Naked Choke from Body Triangle with systematic han
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Body Triangle",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Body-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Body-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Body-Triangle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Body-Triangle/Attacker"
     }
   ]
 }

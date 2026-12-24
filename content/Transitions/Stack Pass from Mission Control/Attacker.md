@@ -155,7 +155,7 @@ description: "Stack Pass from Mission Control has you grip their hips, tuck your
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

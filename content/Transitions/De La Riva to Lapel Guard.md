@@ -28,7 +28,7 @@ description: "The De La Riva to Lapel Guard change pulls their lapel out of the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "De La Riva to Lapel Guard", "item": "https://bjjgraph.org/Transitions/De-La-Riva-to-Lapel-Guard" }
   ]
 }
@@ -67,7 +67,7 @@ description: "The De La Riva to Lapel Guard change pulls their lapel out of the 
   "@type": "DefinedTerm",
   "name": "De La Riva to Lapel Guard",
   "description": "The De La Riva to Lapel Guard entry is a gi-specific guard transition where the bottom player, controlling a De La Riva hook, extracts the opponent's same-side lapel and feeds it behind their hooked knee to establish worm-style lapel control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

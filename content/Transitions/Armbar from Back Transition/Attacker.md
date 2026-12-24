@@ -155,7 +155,7 @@ description: "The Armbar from Back Transition trades a choke for an elbow lock. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

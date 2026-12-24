@@ -27,7 +27,7 @@ description: "Chair Sit to Back wedges your shin across their near thigh. Sit be
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Chair Sit to Back", "item": "https://bjjgraph.org/Transitions/Chair-Sit-to-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Chair Sit to Back wedges your shin across their near thigh. Sit be
   "@type": "DefinedTerm",
   "name": "Chair Sit to Back",
   "description": "Chair Sit to Back is a turtle-attack transition where you wedge your shin across the opponent's near thigh, sit beside them to block rotation, secure a seatbelt grip, and climb to dominant back control with hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

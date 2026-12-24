@@ -155,7 +155,7 @@ description: "For Butterfly Guard to Butterfly Half Guard, crossface, squeeze th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

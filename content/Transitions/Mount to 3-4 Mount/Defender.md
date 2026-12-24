@@ -113,7 +113,7 @@ description: "Stopping Mount to 3-4 Mount starts when you feel their weight load
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

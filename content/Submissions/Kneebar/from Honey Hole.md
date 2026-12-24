@@ -27,8 +27,8 @@ description: "The Kneebar from Honey Hole is for when they hide the heel. Let go
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Honey Hole", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Honey Hole", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Honey-Hole" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kneebar from Honey Hole is for when they hide the heel. Let go
   "@type": "DefinedTerm",
   "name": "Kneebar from Honey Hole",
   "description": "The kneebar from Honey Hole is a high-percentage secondary leg attack that hyperextends the opponent's knee through progressive hip extension, exploiting the inside leg triangle's hip control when the heel hook is defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

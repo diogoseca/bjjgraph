@@ -129,7 +129,7 @@ description: "To defend the Outside Ashi Entry, stay upright and fight the ankle
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

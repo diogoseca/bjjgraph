@@ -27,8 +27,8 @@ description: "The Bow and Arrow Choke from Body Triangle locks your legs round t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Body Triangle", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Body-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Body Triangle", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Body-Triangle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Bow and Arrow Choke from Body Triangle locks your legs round t
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Body Triangle",
   "description": "The Bow and Arrow Choke from Body Triangle is a high-percentage gi blood choke from back control where the figure-four leg lock prevents rotational escape while a deep cross-collar grip and body extension compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "From Cross Body Ride, the Twister Entry slides your near leg betwe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Twister Entry", "item": "https://bjjgraph.org/Transitions/Twister-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "From Cross Body Ride, the Twister Entry slides your near leg betwe
   "@type": "DefinedTerm",
   "name": "Twister Entry",
   "description": "Twister Entry is a no-gi transition from Cross Body Ride that threads the near-side leg between the opponent's thighs to lock the figure-four of Twister Control, unlocking the twister, calf slicer, and banana split.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

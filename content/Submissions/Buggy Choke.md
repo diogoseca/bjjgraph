@@ -27,7 +27,7 @@ description: "With the Buggy Choke, a flattened Half Guard player attacks the pa
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Buggy Choke", "item": "https://bjjgraph.org/Submissions/Buggy-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "With the Buggy Choke, a flattened Half Guard player attacks the pa
   "@type": "DefinedTerm",
   "name": "Buggy Choke",
   "description": "The Buggy Choke is a deceptive bottom-position blood choke from half guard where the attacker traps the opponent's near arm and head, then closes a loop with their own same-side leg to compress the carotid arteries while seemingly being passed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -155,7 +155,7 @@ description: "With the Seat Belt Peel Escape, you guard your neck first, then us
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

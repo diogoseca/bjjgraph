@@ -155,7 +155,7 @@ description: "The Lasso Sweep from Lasso Guard: thread your shin across their ar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

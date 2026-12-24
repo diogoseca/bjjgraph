@@ -137,19 +137,19 @@ description: "To stop a Flying Armbar from Closed Guard, pull your arm back when
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Flying Armbar from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Flying-Armbar-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Flying-Armbar/from-Closed-Guard/Defender"
     }
   ]
 }

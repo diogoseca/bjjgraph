@@ -27,7 +27,7 @@ description: "Rodeo Ride to Turtle gives up sharp attack angles for a steadier b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rodeo Ride to Turtle", "item": "https://bjjgraph.org/Transitions/Rodeo-Ride-to-Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Rodeo Ride to Turtle gives up sharp attack angles for a steadier b
   "@type": "DefinedTerm",
   "name": "Rodeo Ride to Turtle",
   "description": "Rodeo Ride to Turtle is a top-position transition where the attacker abandons dynamic asymmetric ride control to settle into standard turtle top, trading explosive attack angles for a stable seatbelt-to-hooks back-attack platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

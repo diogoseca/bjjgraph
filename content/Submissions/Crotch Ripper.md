@@ -27,7 +27,7 @@ description: "The Crotch Ripper turns the lockdown into an attack: it pries the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Crotch Ripper", "item": "https://bjjgraph.org/Submissions/Crotch-Ripper" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Crotch Ripper turns the lockdown into an attack: it pries the 
   "@type": "DefinedTerm",
   "name": "Crotch Ripper",
   "description": "The Crotch Ripper is a 10th Planet compression submission applied from the lockdown, prying the opponent's trapped leg open to wrench the groin, hip flexors, and inner-thigh adductors until muscular strain forces the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

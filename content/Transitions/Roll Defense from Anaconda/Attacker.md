@@ -161,7 +161,7 @@ description: "Roll Defense from Anaconda starts as their weight shifts to roll y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

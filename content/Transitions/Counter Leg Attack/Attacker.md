@@ -149,7 +149,7 @@ description: "The Counter Leg Attack starts at the bottom of Inside Sankaku: pre
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

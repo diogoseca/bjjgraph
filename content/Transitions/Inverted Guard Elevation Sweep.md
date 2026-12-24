@@ -27,7 +27,7 @@ description: "The Inverted Guard Elevation Sweep bases on your shoulders, hooks 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inverted Guard Elevation Sweep", "item": "https://bjjgraph.org/Transitions/Inverted-Guard-Elevation-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Inverted Guard Elevation Sweep bases on your shoulders, hooks 
   "@type": "DefinedTerm",
   "name": "Inverted Guard Elevation Sweep",
   "description": "The Inverted Guard Elevation Sweep is an inverted-guard elevation sweep where the bottom player bases on their shoulders, hooks behind the opponent's knees, and drives the hips upward to lift and dump them backward, landing directly in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

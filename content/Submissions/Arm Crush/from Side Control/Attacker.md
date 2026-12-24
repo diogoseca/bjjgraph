@@ -149,19 +149,19 @@ description: "The Arm Crush uses your weight to press their shoulder while it tu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Crush from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Arm-Crush-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Arm-Crush/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Arm-Crush-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Arm-Crush/from-Side-Control/Attacker"
     }
   ]
 }

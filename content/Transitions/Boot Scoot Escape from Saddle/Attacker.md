@@ -161,7 +161,7 @@ description: "For the Boot Scoot Escape from Saddle, cup your heel and turn the 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

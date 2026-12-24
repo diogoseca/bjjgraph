@@ -121,7 +121,7 @@ description: "Deny Reverse De La Riva Recovery while their guard is partly clear
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

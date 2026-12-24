@@ -27,7 +27,7 @@ description: "Standing Up from Inside Ashi posts a free hand, lifts your hips an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Up from Inside Ashi", "item": "https://bjjgraph.org/Transitions/Standing-Up-from-Inside-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Standing Up from Inside Ashi posts a free hand, lifts your hips an
   "@type": "DefinedTerm",
   "name": "Standing Up from Inside Ashi",
   "description": "Standing Up from Inside Ashi is a positional reset where the bottom leg-entanglement player posts a hand, rebuilds base, and rises to their feet to escape a stalled ashi garami or convert into a standing ankle lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

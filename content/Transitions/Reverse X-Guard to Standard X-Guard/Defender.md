@@ -129,7 +129,7 @@ description: "As they switch from Reverse X-Guard to Standard X-Guard, their hoo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

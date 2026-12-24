@@ -129,7 +129,7 @@ description: "When they attempt a Grip Break on you, dig your grip deeper, switc
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

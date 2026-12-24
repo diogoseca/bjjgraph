@@ -27,7 +27,7 @@ description: "Knee Slice from Seated Guard pins the near leg to the mat, steps b
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Seated Guard", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Seated-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Knee Slice from Seated Guard pins the near leg to the mat, steps b
   "@type": "DefinedTerm",
   "name": "Knee Slice from Seated Guard",
   "description": "The Knee Slice from Seated Guard is a guard pass in which the top player drives their lead knee diagonally across a seated opponent's near thigh while securing a crossface, splitting the legs to advance into half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

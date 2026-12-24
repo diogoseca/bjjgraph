@@ -155,7 +155,7 @@ description: "Outside Ashi Entry drops your level while you hold their leg. Pull
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

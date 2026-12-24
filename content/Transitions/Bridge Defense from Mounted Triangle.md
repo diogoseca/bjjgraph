@@ -27,7 +27,7 @@ description: "Bridge Defense from Mounted Triangle times an angled bridge at the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge Defense from Mounted Triangle", "item": "https://bjjgraph.org/Transitions/Bridge-Defense-from-Mounted-Triangle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Bridge Defense from Mounted Triangle times an angled bridge at the
   "@type": "DefinedTerm",
   "name": "Bridge Defense from Mounted Triangle",
   "description": "Bridge Defense from Mounted Triangle is a bottom escape that uses an explosively timed angled bridge into the attacker's weak base to disrupt the triangle lock, extract the trapped arm, and recover toward mount bottom or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

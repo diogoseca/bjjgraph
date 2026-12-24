@@ -27,7 +27,7 @@ description: "Guard Pass from Diamond Guard goes in order: circle your head free
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Pass from Diamond Guard", "item": "https://bjjgraph.org/Transitions/Guard-Pass-from-Diamond-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Guard Pass from Diamond Guard goes in order: circle your head free
   "@type": "DefinedTerm",
   "name": "Guard Pass from Diamond Guard",
   "description": "Guard Pass from Diamond Guard is a sequential top passing method that neutralizes the overhook-and-head-control frame in order — circling the head free, stripping the overhook, then opening the closed guard — to advance into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

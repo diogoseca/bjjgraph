@@ -155,7 +155,7 @@ description: "Lasso Guard to Inverted Lasso Guard: roll diagonally over your sho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

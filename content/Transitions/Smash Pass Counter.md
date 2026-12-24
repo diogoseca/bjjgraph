@@ -27,7 +27,7 @@ description: "The Smash Pass Counter drops your weight into Ringworm Guard. You 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Smash Pass Counter", "item": "https://bjjgraph.org/Transitions/Smash-Pass-Counter" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Smash Pass Counter drops your weight into Ringworm Guard. You 
   "@type": "DefinedTerm",
   "name": "Smash Pass Counter",
   "description": "Smash Pass Counter is a pressure-based guard pass from the top of Ringworm Guard in which you collapse forward into the lapel wrap, strip the grip, and extract the trapped leg to advance into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

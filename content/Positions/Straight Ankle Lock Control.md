@@ -27,7 +27,7 @@ description: "Straight ankle lock control traps an opponent's ankle across your 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Straight Ankle Lock Control", "item": "https://bjjgraph.org/Positions/Straight-Ankle-Lock-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Straight ankle lock control traps an opponent's ankle across your 
   "@type": "DefinedTerm",
   "name": "Straight Ankle Lock Control",
   "description": "Straight ankle lock control is a foundational leg entanglement in which one practitioner isolates and traps a single ankle across their hip, threatening an Achilles-tendon submission while using it as a hub into more dominant leg-lock systems.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

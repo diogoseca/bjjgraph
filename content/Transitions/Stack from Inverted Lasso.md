@@ -27,7 +27,7 @@ description: "Stack from Inverted Lasso folds them on their own spine to slacken
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack from Inverted Lasso", "item": "https://bjjgraph.org/Transitions/Stack-from-Inverted-Lasso" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Stack from Inverted Lasso folds them on their own spine to slacken
   "@type": "DefinedTerm",
   "name": "Stack from Inverted Lasso",
   "description": "Stack from Inverted Lasso is a pressure-based top guard pass that folds the inverted bottom player over their own spine, collapsing their hip elevation and lasso hook to clear the legs into half guard or side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

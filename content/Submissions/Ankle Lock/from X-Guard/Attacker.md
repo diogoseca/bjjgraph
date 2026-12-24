@@ -161,19 +161,19 @@ description: "The Ankle Lock from X-Guard starts as their weight shifts. Wrap th
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ankle Lock from X-Guard",
-      "item": "https://bjjgraph.org/Submissions/Ankle-Lock-from-X-Guard"
+      "item": "https://bjjgraph.org/Submissions/Ankle-Lock/from-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Ankle-Lock-from-X-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Ankle-Lock/from-X-Guard/Attacker"
     }
   ]
 }

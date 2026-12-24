@@ -27,7 +27,7 @@ description: "Overhook Strip from Diamond Guard takes away the arm trap. Hold th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Strip from Diamond Guard", "item": "https://bjjgraph.org/Transitions/Overhook-Strip-from-Diamond-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Overhook Strip from Diamond Guard takes away the arm trap. Hold th
   "@type": "DefinedTerm",
   "name": "Overhook Strip from Diamond Guard",
   "description": "The Overhook Strip from Diamond Guard is a top-player grip-stripping transition that uses wrist control and circular elbow extraction to peel the overhook off one arm, degrading the diamond frame back to a passable closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

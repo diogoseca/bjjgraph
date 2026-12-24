@@ -27,7 +27,7 @@ description: "Technical Mount to Mount brings your posted leg back once the armb
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Technical Mount to Mount", "item": "https://bjjgraph.org/Transitions/Technical-Mount-to-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Technical Mount to Mount brings your posted leg back once the armb
   "@type": "DefinedTerm",
   "name": "Technical Mount to Mount",
   "description": "Technical Mount to Mount is a positional consolidation that retracts the posted leg back into a symmetric full-mount base, preserving top dominance when armbar and back-take threats from the asymmetric technical mount have been defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

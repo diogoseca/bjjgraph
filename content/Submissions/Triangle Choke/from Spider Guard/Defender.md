@@ -129,19 +129,19 @@ description: "Defending the Triangle Choke from Spider Guard means never giving 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Spider Guard",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Spider-Guard"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Spider-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Spider-Guard/Defender"
     }
   ]
 }

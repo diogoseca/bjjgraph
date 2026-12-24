@@ -27,7 +27,7 @@ description: "Butterfly Guard is an open guard played seated, with both hooks in
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Guard", "item": "https://bjjgraph.org/Positions/Butterfly-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Butterfly Guard is an open guard played seated, with both hooks in
   "@type": "DefinedTerm",
   "name": "Butterfly Guard",
   "description": "Butterfly Guard is a dynamic open guard where the seated bottom player inserts both feet as active elevation hooks inside the opponent's thighs, generating leverage for explosive sweeps, back takes, and leg-entanglement entries while threatening constant off-balancing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

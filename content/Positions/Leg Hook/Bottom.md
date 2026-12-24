@@ -140,13 +140,13 @@ description: "Leg Hook Bottom keeps one leg on your hook while you rebuild the g
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Hook Bottom",
-      "item": "https://bjjgraph.org/Positions/Leg-Hook-Bottom"
+      "item": "https://bjjgraph.org/Positions/Leg-Hook/Bottom"
     }
   ]
 }

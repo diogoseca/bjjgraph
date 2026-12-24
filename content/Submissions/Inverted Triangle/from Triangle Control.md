@@ -27,8 +27,8 @@ description: "The Inverted Triangle from Triangle Control answers a defended tri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Inverted Triangle from Triangle Control", "item": "https://bjjgraph.org/Submissions/Inverted-Triangle-from-Triangle-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Inverted Triangle from Triangle Control", "item": "https://bjjgraph.org/Submissions/Inverted-Triangle/from-Triangle-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Inverted Triangle from Triangle Control answers a defended tri
   "@type": "DefinedTerm",
   "name": "Inverted Triangle from Triangle Control",
   "description": "The inverted triangle from triangle control is a blood-choke variation reached by swinging the hips to the opposite side and switching the choking leg, attacking the carotids from the reverse angle to punish a defended standard triangle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

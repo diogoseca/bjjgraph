@@ -141,7 +141,7 @@ description: "Execute Demi Guard Elevation Sweep with the right starting control
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

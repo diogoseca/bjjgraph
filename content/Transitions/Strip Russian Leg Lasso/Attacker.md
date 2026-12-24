@@ -155,7 +155,7 @@ description: "Strip Russian Leg Lasso is patient work from the top: secure your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

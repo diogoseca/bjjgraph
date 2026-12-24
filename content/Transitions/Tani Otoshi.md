@@ -28,7 +28,7 @@ description: "Tani Otoshi, or Valley Drop, steps to the side, drops you to a sea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Tani Otoshi", "item": "https://bjjgraph.org/Transitions/Tani-Otoshi" }
   ]
 }
@@ -78,7 +78,7 @@ description: "Tani Otoshi, or Valley Drop, steps to the side, drops you to a sea
   "@type": "DefinedTerm",
   "name": "Tani Otoshi",
   "description": "Tani Otoshi (Valley Drop) is a Judo-derived sacrifice throw where you drop to a seated hip position while blocking the opponent's leg and pulling their upper body across it to land directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

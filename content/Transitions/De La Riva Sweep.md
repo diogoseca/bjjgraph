@@ -27,7 +27,7 @@ description: "The De La Riva Sweep starts with the hook deep behind the opponent
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "De La Riva Sweep", "item": "https://bjjgraph.org/Transitions/De-La-Riva-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The De La Riva Sweep starts with the hook deep behind the opponent
   "@type": "DefinedTerm",
   "name": "De La Riva Sweep",
   "description": "The De La Riva Sweep is a hook-based off-balancing sweep from De La Riva Guard where the bottom player extends the DLR hook while pulling the sleeve and collar to topple a posturing passer and come up to top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

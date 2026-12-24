@@ -27,7 +27,7 @@ description: "The Outside Ashi Entry goes from standing to the mat. Grip, drop y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Outside Ashi Entry", "item": "https://bjjgraph.org/Transitions/Outside-Ashi-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Outside Ashi Entry goes from standing to the mat. Grip, drop y
   "@type": "DefinedTerm",
   "name": "Outside Ashi Entry",
   "description": "The Outside Ashi Entry is a standing-to-ground leg attack where you trap an opponent's lead leg from the outside angle and rotate down to the mat, establishing Outside Ashi-Garami with immediate straight ankle lock and heel hook threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

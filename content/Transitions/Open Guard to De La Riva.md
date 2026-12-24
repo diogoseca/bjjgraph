@@ -27,7 +27,7 @@ description: "Open Guard to De La Riva threads your outside foot around their le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Open Guard to De La Riva", "item": "https://bjjgraph.org/Transitions/Open-Guard-to-De-La-Riva" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Open Guard to De La Riva threads your outside foot around their le
   "@type": "DefinedTerm",
   "name": "Open Guard to De La Riva",
   "description": "Open Guard to De La Riva is a guard-upgrade transition where the bottom player threads their outside foot around the opponent's lead leg to establish the De La Riva hook, turning a neutral open guard into an attacking platform for sweeps, back takes, and leg entanglements.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

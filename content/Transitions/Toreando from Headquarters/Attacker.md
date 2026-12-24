@@ -155,7 +155,7 @@ description: "Toreando from Headquarters adds a grip on their other leg to the o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Against the Lasso Guard Pass, you keep the lasso stretched and you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

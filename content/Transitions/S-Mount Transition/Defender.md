@@ -137,7 +137,7 @@ description: "Stop the S-Mount Transition before the leg clears your head. Keep 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

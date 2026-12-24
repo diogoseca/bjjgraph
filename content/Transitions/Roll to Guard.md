@@ -27,7 +27,7 @@ description: "Roll to Guard escapes Harness in one diagonal forward roll. Hold t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll to Guard", "item": "https://bjjgraph.org/Transitions/Roll-to-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Roll to Guard escapes Harness in one diagonal forward roll. Hold t
   "@type": "DefinedTerm",
   "name": "Roll to Guard",
   "description": "Roll to Guard is an explosive back escape from Harness Bottom in which the defender secures the choking arm and commits to a diagonal forward roll, reversing the position to recover closed or open guard facing the opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -137,7 +137,7 @@ description: "Turtled under a Crab Ride, stop the Kimura from Crab Ride by pulli
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

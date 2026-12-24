@@ -27,7 +27,7 @@ description: "Tai Otoshi, or body drop, is a forward throw over your extended le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Tai Otoshi", "item": "https://bjjgraph.org/Transitions/Tai-Otoshi" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Tai Otoshi, or body drop, is a forward throw over your extended le
   "@type": "DefinedTerm",
   "name": "Tai Otoshi",
   "description": "Tai Otoshi (body drop) is a forward judo throw adapted for BJJ in which the attacker breaks the opponent's balance forward and projects them over an extended, near-straight blocking leg, landing in a dominant top position such as side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

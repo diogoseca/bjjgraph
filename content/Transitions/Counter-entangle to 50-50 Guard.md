@@ -27,7 +27,7 @@ description: "Counter-entangle to 50-50 Guard escapes a Leg Knot. Wait for their
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter-entangle to 50-50 Guard", "item": "https://bjjgraph.org/Transitions/Counter-entangle-to-50-50-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Counter-entangle to 50-50 Guard escapes a Leg Knot. Wait for their
   "@type": "DefinedTerm",
   "name": "Counter-entangle to 50-50 Guard",
   "description": "Counter-entangle to 50-50 Guard is a defensive leg reversal from Leg Knot Bottom in which you thread your free leg through your opponent's legs to reach the symmetric 50-50 position, neutralizing their dominant entanglement and equalizing leg-lock threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

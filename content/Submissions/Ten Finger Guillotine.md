@@ -27,7 +27,7 @@ description: "The Ten Finger Guillotine is a no-gi choke from the front headlock
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Ten Finger Guillotine is a no-gi choke from the front headlock
   "@type": "DefinedTerm",
   "name": "Ten Finger Guillotine",
   "description": "The Ten Finger Guillotine is a no-gi front-headlock choke in which both hands clasp with all ten fingers interlaced behind the opponent's neck, driving maximal carotid and tracheal compression through shoulder and lat engagement rather than arm strength.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

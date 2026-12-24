@@ -27,7 +27,7 @@ description: "The Sitting Guard Pull takes your grips first, then lowers you und
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sitting Guard Pull", "item": "https://bjjgraph.org/Transitions/Sitting-Guard-Pull" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Sitting Guard Pull takes your grips first, then lowers you und
   "@type": "DefinedTerm",
   "name": "Sitting Guard Pull",
   "description": "The Sitting Guard Pull is a controlled transition from standing to seated open guard in which you secure grips first, then sit with active feet to reliably establish guard while minimizing the injury and passing risks of dynamic guard pulls.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

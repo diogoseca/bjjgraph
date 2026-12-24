@@ -27,8 +27,8 @@ description: "The Achilles Lock from Inside Ashi-Garami lays the forearm edge ac
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Achilles Lock from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Achilles-Lock-from-Inside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Achilles Lock from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Achilles-Lock/from-Inside-Ashi-Garami" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Achilles Lock from Inside Ashi-Garami lays the forearm edge ac
   "@type": "DefinedTerm",
   "name": "Achilles Lock from Inside Ashi-Garami",
   "description": "The Achilles Lock from Ashi Garami wedges the forearm blade across the Achilles tendon of the trapped leg and extends the hips, compressing the tendon and hyperextending the ankle to force the tap from the entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

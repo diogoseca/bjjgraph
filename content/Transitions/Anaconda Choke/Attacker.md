@@ -149,7 +149,7 @@ description: "The Anaconda Choke is a no-gi strangle that squeezes their neck ag
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

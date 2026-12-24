@@ -27,7 +27,7 @@ description: "The Complete Leg Weave Pass threads your arm between their legs to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Complete Leg Weave Pass", "item": "https://bjjgraph.org/Transitions/Complete-Leg-Weave-Pass" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Complete Leg Weave Pass threads your arm between their legs to
   "@type": "DefinedTerm",
   "name": "Complete Leg Weave Pass",
   "description": "The leg-weave pass uses an arm threaded between the legs to bring the knees together, then clears the remaining foot or half-guard hook before settling into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

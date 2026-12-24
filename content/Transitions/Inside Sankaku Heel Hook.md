@@ -27,7 +27,7 @@ description: "The Inside Sankaku Heel Hook sets the pinky side of your wrist on 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Sankaku Heel Hook", "item": "https://bjjgraph.org/Transitions/Inside-Sankaku-Heel-Hook" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Inside Sankaku Heel Hook sets the pinky side of your wrist on 
   "@type": "DefinedTerm",
   "name": "Inside Sankaku Heel Hook",
   "description": "Executed from the Inside Sankaku (Honey Hole) leg entanglement, the Inside Sankaku Heel Hook isolates the opponent's exposed inside heel with a two-on-one blade grip and applies rotational torque to the knee, making it one of no-gi grappling's highest-percentage finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

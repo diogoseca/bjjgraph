@@ -155,7 +155,7 @@ description: "The Knee Slide from Combat Base starts with a crossface, not the k
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -137,7 +137,7 @@ description: "Facing a Double Leg Setup, you stand tall at range and win the gri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

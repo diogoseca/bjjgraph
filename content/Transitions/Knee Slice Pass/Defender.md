@@ -150,7 +150,7 @@ description: "Against the Knee Slice Pass, stay on your side. Get a shin across 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

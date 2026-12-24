@@ -27,7 +27,7 @@ description: "With one of their arms clamped between your legs, the Sweep from C
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Clamp Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Clamp-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "With one of their arms clamped between your legs, the Sweep from C
   "@type": "DefinedTerm",
   "name": "Sweep from Clamp Guard",
   "description": "Sweep from Clamp Guard exploits the opponent's single-arm base — with one arm trapped between your legs, directional hip elevation toward the clamped side topples them undefended, advancing you from bottom clamp guard to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

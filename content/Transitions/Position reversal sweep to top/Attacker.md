@@ -149,7 +149,7 @@ description: "Position reversal sweep to top starts under them in 50-50 Guard. G
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

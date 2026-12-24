@@ -28,7 +28,7 @@ description: "K-Guard is a half guard form with an inverted hook across the trap
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "K-Guard", "item": "https://bjjgraph.org/Positions/K-Guard" }
   ]
 }
@@ -45,7 +45,7 @@ description: "K-Guard is a half guard form with an inverted hook across the trap
   "@type": "DefinedTerm",
   "name": "K-Guard",
   "description": "K-Guard is a dynamic half-guard variation where the bottom player threads an inverted inside hook across the opponent's trapped leg while a butterfly hook elevates, forming a 'K' shape that powers sweeps and back-takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

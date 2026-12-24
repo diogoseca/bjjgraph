@@ -115,7 +115,7 @@ description: "Holding the Saddle, you stop the Forward Roll from Saddle by block
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

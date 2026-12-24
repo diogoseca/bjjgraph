@@ -161,7 +161,7 @@ description: "Ashi Entry from Leg Entanglement turns a loose tangle into Inside 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

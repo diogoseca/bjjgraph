@@ -149,19 +149,19 @@ description: "The Twister from Twister Control is a no-gi spinal lock. Pin their
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Twister from Twister Control",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Twister-Control"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Twister-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Twister-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Twister-Control/Attacker"
     }
   ]
 }

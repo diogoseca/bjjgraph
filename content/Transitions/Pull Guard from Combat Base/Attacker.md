@@ -155,7 +155,7 @@ description: "Pulling guard from Combat Base starts with grips on the kneeling p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

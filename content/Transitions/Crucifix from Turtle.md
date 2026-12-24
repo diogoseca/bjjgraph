@@ -27,7 +27,7 @@ description: "Crucifix from Turtle traps their near arm first and adds a hook, t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crucifix from Turtle", "item": "https://bjjgraph.org/Transitions/Crucifix-from-Turtle" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Crucifix from Turtle traps their near arm first and adds a hook, t
   "@type": "DefinedTerm",
   "name": "Crucifix from Turtle",
   "description": "The Crucifix from Turtle is a turtle-top back-attack transition that isolates both of the opponent's arms—threading one over the shoulder with the leg while the hands pin the other—to advance into the dominant crucifix control position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

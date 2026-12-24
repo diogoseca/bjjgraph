@@ -27,7 +27,7 @@ description: "The Ushiro Ashi-Garami Escape guards your heel by flexing your foo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ushiro Ashi-Garami Escape", "item": "https://bjjgraph.org/Transitions/Ushiro-Ashi-Garami-Escape" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Ushiro Ashi-Garami Escape guards your heel by flexing your foo
   "@type": "DefinedTerm",
   "name": "Ushiro Ashi-Garami Escape",
   "description": "The Ushiro Ashi-Garami Escape is a systematic leg-clearing sequence that frees the trapped leg from a reversed figure-four entanglement, protecting the heel through constant dorsiflexion while sequentially clearing the attacker's legs to recover open guard or turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

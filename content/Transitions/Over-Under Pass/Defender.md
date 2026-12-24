@@ -129,7 +129,7 @@ description: "Stopping the Over-Under Pass means acting before both of their arm
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

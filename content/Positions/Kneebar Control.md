@@ -27,7 +27,7 @@ description: "Kneebar Control traps one of the opponent's legs across your torso
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar Control", "item": "https://bjjgraph.org/Positions/Kneebar-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Kneebar Control traps one of the opponent's legs across your torso
   "@type": "DefinedTerm",
   "name": "Kneebar Control",
   "description": "Kneebar Control is a leg-attack position in which one practitioner traps and isolates an opponent's leg, aligning the knee joint against their hip to threaten a straight-line hyperextension finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

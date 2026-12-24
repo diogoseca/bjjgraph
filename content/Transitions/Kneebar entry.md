@@ -27,7 +27,7 @@ description: "The Kneebar entry starts in 50-50 Guard. Angle your hips, thread t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar entry", "item": "https://bjjgraph.org/Transitions/Kneebar-entry" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Kneebar entry starts in 50-50 Guard. Angle your hips, thread t
   "@type": "DefinedTerm",
   "name": "Kneebar entry",
   "description": "Kneebar entry from 50-50 Guard is a leg-attack transition in which the top player isolates and hyperextends the opponent's knee joint, redirecting offense to Kneebar Control when heel hooks are defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

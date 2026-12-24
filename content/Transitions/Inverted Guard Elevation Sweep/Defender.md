@@ -129,7 +129,7 @@ description: "Against the Inverted Guard Elevation Sweep, you keep your weight b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

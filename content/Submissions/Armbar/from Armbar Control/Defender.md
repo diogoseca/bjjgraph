@@ -137,19 +137,19 @@ description: "Caught in Armbar Control, keep the arm bent and hold your own hand
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Armbar Control",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Armbar-Control"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Armbar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Armbar-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Armbar-Control/Defender"
     }
   ]
 }

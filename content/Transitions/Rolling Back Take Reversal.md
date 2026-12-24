@@ -27,7 +27,7 @@ description: "The Rolling Back Take Reversal answers a body triangle. Hold the c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling Back Take Reversal", "item": "https://bjjgraph.org/Transitions/Rolling-Back-Take-Reversal" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Rolling Back Take Reversal answers a body triangle. Hold the c
   "@type": "DefinedTerm",
   "name": "Rolling Back Take Reversal",
   "description": "The Rolling Back Take Reversal is an escape from a body triangle in which the trapped defender controls the choking arm, creates a hip angle, and rolls over their own shoulder to reverse the position and take their opponent's back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

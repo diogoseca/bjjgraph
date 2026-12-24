@@ -129,7 +129,7 @@ description: "When Spider Guard to Omoplata threatens your shoulder, pull the el
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

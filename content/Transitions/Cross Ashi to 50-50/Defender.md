@@ -129,7 +129,7 @@ description: "Against Cross Ashi to 50-50, use the moment their outside leg uncr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -121,19 +121,19 @@ description: "Defending the Rear Naked Choke from Rear Triangle means stopping t
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Rear Triangle",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rear-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rear-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rear-Triangle/Defender"
     }
   ]
 }

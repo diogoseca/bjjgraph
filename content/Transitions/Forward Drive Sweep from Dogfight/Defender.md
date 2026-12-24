@@ -121,7 +121,7 @@ description: "The Forward Drive Sweep from Dogfight stalls when you sprawl on a 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

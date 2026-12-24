@@ -149,19 +149,19 @@ description: "On top of Single Leg X-Guard, your Kneebar turns their hooks into 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Single Leg X-Guard",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Single-Leg-X-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Single-Leg-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Single-Leg-X-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Single-Leg-X-Guard/Attacker"
     }
   ]
 }

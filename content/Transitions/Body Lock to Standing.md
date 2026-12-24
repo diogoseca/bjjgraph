@@ -27,7 +27,7 @@ description: "Body Lock to Standing is a deliberate reset. You swap the locked g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Body Lock to Standing", "item": "https://bjjgraph.org/Transitions/Body-Lock-to-Standing" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Body Lock to Standing is a deliberate reset. You swap the locked g
   "@type": "DefinedTerm",
   "name": "Body Lock to Standing",
   "description": "Body Lock to Standing is a tactical reset in which the top player in a body lock clinch deliberately swaps their locked grip for hip frames and pushes off to disengage cleanly back to neutral standing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

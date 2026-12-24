@@ -161,7 +161,7 @@ description: "Arm Recovery to Guard takes you from under Kuzure Kesa Gatame to g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

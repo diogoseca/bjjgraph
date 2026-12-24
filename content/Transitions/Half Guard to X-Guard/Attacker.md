@@ -155,7 +155,7 @@ description: "For Half Guard to X-Guard, you first hip escape toward the trapped
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

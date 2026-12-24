@@ -27,7 +27,7 @@ description: "The Escape from Truck protects your neck, pushes their boot foot o
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape from Truck", "item": "https://bjjgraph.org/Transitions/Escape-from-Truck" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Escape from Truck protects your neck, pushes their boot foot o
   "@type": "DefinedTerm",
   "name": "Escape from Truck",
   "description": "The Escape from Truck is a defensive sequence from truck bottom that systematically clears boot pressure, extracts the trapped leg, and uses a granby roll to recover guard or reverse to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

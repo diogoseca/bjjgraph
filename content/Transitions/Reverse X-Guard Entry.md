@@ -27,7 +27,7 @@ description: "The Reverse X-Guard Entry starts in Inverted Guard. Keep your hips
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse X-Guard Entry", "item": "https://bjjgraph.org/Transitions/Reverse-X-Guard-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Reverse X-Guard Entry starts in Inverted Guard. Keep your hips
   "@type": "DefinedTerm",
   "name": "Reverse X-Guard Entry",
   "description": "Reverse X-Guard Entry is a leg-entanglement transition from inverted guard in which the bottom player threads a leg beneath the opponent and stacks both hooks on one leg to establish the explosive, face-away Reverse X-Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

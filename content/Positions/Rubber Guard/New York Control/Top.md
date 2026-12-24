@@ -140,13 +140,13 @@ description: "New York Control Top starts with getting out of the overhook, and 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "New York Control Top",
-      "item": "https://bjjgraph.org/Positions/New-York-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/New-York-Control/Top"
     }
   ]
 }

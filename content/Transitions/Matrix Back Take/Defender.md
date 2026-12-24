@@ -129,7 +129,7 @@ description: "Against the Matrix Back Take, you sit back on your heels with elbo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

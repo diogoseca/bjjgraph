@@ -129,7 +129,7 @@ description: "Defending the Triangle Setup from De La Riva, keep your elbows ins
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -28,7 +28,7 @@ description: "Ouchi Gari, the major inner reap, sweeps their leg out from the in
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ouchi Gari", "item": "https://bjjgraph.org/Transitions/Ouchi-Gari" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Ouchi Gari, the major inner reap, sweeps their leg out from the in
   "@type": "DefinedTerm",
   "name": "Ouchi Gari",
   "description": "Ouchi Gari (major inner reap) is a standing takedown in which you sweep the opponent's inside leg out from under them while breaking their posture to the rear corner, typically landing in side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

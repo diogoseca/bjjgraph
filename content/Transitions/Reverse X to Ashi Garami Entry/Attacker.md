@@ -149,7 +149,7 @@ description: "Reverse X to Ashi Garami Entry turns a stuffed sweep into a leg at
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

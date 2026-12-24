@@ -27,7 +27,7 @@ description: "Harai Goshi loads your partner onto your hip and sweeps away their
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Harai Goshi", "item": "https://bjjgraph.org/Transitions/Harai-Goshi" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Harai Goshi loads your partner onto your hip and sweeps away their
   "@type": "DefinedTerm",
   "name": "Harai Goshi",
   "description": "Harai Goshi, the sweeping hip throw, is a standing judo throw where you load the opponent onto your hip and reap their weight-bearing leg with a sweeping action, rotating them over your hip to follow into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

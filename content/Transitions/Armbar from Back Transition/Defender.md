@@ -135,7 +135,7 @@ description: "Defending the Armbar from Back Transition, keep your elbows in. If
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

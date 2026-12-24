@@ -149,19 +149,19 @@ description: "The Americana from Mount waits for a hand on your chest or hip. Ta
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Mount/Attacker"
     }
   ]
 }

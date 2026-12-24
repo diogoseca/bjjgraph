@@ -129,7 +129,7 @@ description: "Your shot has met a Sprawl. Tuck your chin, keep knees under your 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

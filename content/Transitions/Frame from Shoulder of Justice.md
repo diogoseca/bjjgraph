@@ -27,7 +27,7 @@ description: "Frame from Shoulder of Justice only takes away the jaw pressure: y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame from Shoulder of Justice", "item": "https://bjjgraph.org/Transitions/Frame-from-Shoulder-of-Justice" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Frame from Shoulder of Justice only takes away the jaw pressure: y
   "@type": "DefinedTerm",
   "name": "Frame from Shoulder of Justice",
   "description": "Frame from Shoulder of Justice is a defensive transition in which the bottom player inserts skeletal forearm wedges to disrupt the concentrated 45-degree jaw pressure, degrading the position into standard side control bottom where broader escape options open up.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

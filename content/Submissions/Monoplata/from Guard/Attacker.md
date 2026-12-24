@@ -149,19 +149,19 @@ description: "The Monoplata from Guard traps one arm between your legs. Swing yo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Monoplata from Guard",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Guard/Attacker"
     }
   ]
 }

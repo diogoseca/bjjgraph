@@ -27,7 +27,7 @@ description: "Going from Butterfly Guard to Half Butterfly, you drive your knee 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Guard to Half Butterfly", "item": "https://bjjgraph.org/Transitions/Butterfly-Guard-to-Half-Butterfly" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Going from Butterfly Guard to Half Butterfly, you drive your knee 
   "@type": "DefinedTerm",
   "name": "Butterfly Guard to Half Butterfly",
   "description": "Butterfly Guard to Half Butterfly is a guard-passing transition in which the top player neutralizes and clears one of the bottom player's two butterfly hooks, reaching a dominant half-butterfly top position from which higher-percentage passes open up.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

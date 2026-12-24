@@ -27,7 +27,7 @@ description: "The Sweep from Cross Ashi-Garami starts with upper body control. P
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Cross Ashi-Garami", "item": "https://bjjgraph.org/Transitions/Sweep-from-Cross-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Sweep from Cross Ashi-Garami starts with upper body control. P
   "@type": "DefinedTerm",
   "name": "Sweep from Cross Ashi-Garami",
   "description": "The Sweep from Cross Ashi-Garami is a bottom-player reversal that exploits the seated top player's narrow base and occupied hands, using upper-body control plus a timed bridge or sit-up to topple them and come up into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

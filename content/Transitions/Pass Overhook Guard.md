@@ -27,7 +27,7 @@ description: "Passing Overhook Guard means dealing with the overhook first: stri
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Overhook Guard", "item": "https://bjjgraph.org/Transitions/Pass-Overhook-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Passing Overhook Guard means dealing with the overhook first: stri
   "@type": "DefinedTerm",
   "name": "Pass Overhook Guard",
   "description": "Pass Overhook Guard is a top-game passing sequence that defeats the bottom player's overhook (whizzer) by stripping the grip or smashing through it with shoulder pressure, then clears the legs to consolidate side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

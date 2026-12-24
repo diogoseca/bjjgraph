@@ -149,7 +149,7 @@ description: "Butterfly Hook Recovery starts under Double Unders: you frame your
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

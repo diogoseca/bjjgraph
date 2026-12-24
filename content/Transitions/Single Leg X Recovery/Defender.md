@@ -129,7 +129,7 @@ description: "Single Leg X Recovery is their try to free a leg from your Ushiro 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

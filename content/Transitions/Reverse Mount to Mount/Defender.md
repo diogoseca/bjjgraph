@@ -129,7 +129,7 @@ description: "Reverse Mount to Mount leaves a gap mid spin. From below, slide in
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

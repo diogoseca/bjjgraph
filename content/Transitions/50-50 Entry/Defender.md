@@ -129,7 +129,7 @@ description: "Defending the 50-50 Entry, move your lead leg before the roller ca
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

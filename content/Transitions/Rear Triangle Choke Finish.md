@@ -27,7 +27,7 @@ description: "The Rear Triangle Choke Finish squeezes with the legs, not the han
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke Finish", "item": "https://bjjgraph.org/Transitions/Rear-Triangle-Choke-Finish" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Rear Triangle Choke Finish squeezes with the legs, not the han
   "@type": "DefinedTerm",
   "name": "Rear Triangle Choke Finish",
   "description": "The Rear Triangle Choke Finish is the culminating blood choke from the rear triangle position, where the attacker squeezes a figure-four leg lock and angles the hips toward the trapped arm to compress both carotid arteries simultaneously.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

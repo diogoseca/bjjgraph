@@ -27,7 +27,7 @@ description: "Caught in Leg Drag Control, use Inside Position Recovery: push off
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Position Recovery", "item": "https://bjjgraph.org/Transitions/Inside-Position-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Caught in Leg Drag Control, use Inside Position Recovery: push off
   "@type": "DefinedTerm",
   "name": "Inside Position Recovery",
   "description": "Inside Position Recovery is a bottom-player escape from leg drag control that uses framing and a precisely timed hip escape to extract the trapped leg and insert a butterfly hook, converting a passing-defense crisis into an offensive butterfly guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

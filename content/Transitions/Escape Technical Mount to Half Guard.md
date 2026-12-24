@@ -27,7 +27,7 @@ description: "The Escape Technical Mount to Half Guard tucks the arm nearest the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Technical Mount to Half Guard", "item": "https://bjjgraph.org/Transitions/Escape-Technical-Mount-to-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Escape Technical Mount to Half Guard tucks the arm nearest the
   "@type": "DefinedTerm",
   "name": "Escape Technical Mount to Half Guard",
   "description": "Escape Technical Mount to Half Guard is the primary guard-recovery pathway from technical mount bottom, chaining disciplined arm protection, a timed bridge-and-hip-escape, and aggressive knee insertion to trade a submission-heavy pin for the offensive options of half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

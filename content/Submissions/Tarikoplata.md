@@ -27,7 +27,7 @@ description: "The Tarikoplata is a shoulder lock from guard that grows out of th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Tarikoplata", "item": "https://bjjgraph.org/Submissions/Tarikoplata" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Tarikoplata is a shoulder lock from guard that grows out of th
   "@type": "DefinedTerm",
   "name": "Tarikoplata",
   "description": "The Tarikoplata is an advanced compound shoulder lock from guard that fuses omoplata mechanics with a wrist-control lever, torquing the shoulder joint and rotator cuff simultaneously to defeat the posture and roll escapes that beat a standard omoplata.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

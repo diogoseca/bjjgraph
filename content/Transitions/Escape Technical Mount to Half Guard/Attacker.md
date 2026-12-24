@@ -161,7 +161,7 @@ description: "To Escape Technical Mount to Half Guard, frame on their hip with y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

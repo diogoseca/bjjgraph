@@ -155,7 +155,7 @@ description: "The Arm Drag from Clinch Bottom is a back take for when their grip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

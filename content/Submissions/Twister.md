@@ -27,7 +27,7 @@ description: "The Twister is a spinal lock from the Truck position. Their lower 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Twister", "item": "https://bjjgraph.org/Submissions/Twister" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Twister is a spinal lock from the Truck position. Their lower 
   "@type": "DefinedTerm",
   "name": "Twister",
   "description": "The Twister is a 10th Planet spinal-lock submission that corkscrews the opponent's spine by driving their upper body one direction while a trapped leg pins their lower body the other, finished from the Truck position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

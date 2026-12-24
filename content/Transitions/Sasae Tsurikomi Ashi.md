@@ -27,7 +27,7 @@ description: "Sasae Tsurikomi Ashi is a judo throw. Your foot blocks their stepp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sasae Tsurikomi Ashi", "item": "https://bjjgraph.org/Transitions/Sasae-Tsurikomi-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Sasae Tsurikomi Ashi is a judo throw. Your foot blocks their stepp
   "@type": "DefinedTerm",
   "name": "Sasae Tsurikomi Ashi",
   "description": "Sasae Tsurikomi Ashi is a judo propping-drawing ankle throw adapted for BJJ in which the attacker blocks the opponent's advancing ankle with the foot sole while lifting and rotating their upper body, toppling them over that fixed point into top control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

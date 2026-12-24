@@ -135,7 +135,7 @@ description: "Beat the Bridge and Roll from Mount by keeping one arm ready to po
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

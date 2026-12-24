@@ -27,7 +27,7 @@ description: "Z-Guard to Half Guard secures an underhook, hip escapes and pulls 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Z-Guard to Half Guard", "item": "https://bjjgraph.org/Transitions/Z-Guard-to-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Z-Guard to Half Guard secures an underhook, hip escapes and pulls 
   "@type": "DefinedTerm",
   "name": "Z-Guard to Half Guard",
   "description": "Z-Guard to Half Guard is a bottom-player transition that withdraws the elevated knee shield and re-establishes an underhook-based half guard, trading defensive distance for the close-range offense of old school sweeps, back takes, and deep half entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

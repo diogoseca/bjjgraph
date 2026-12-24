@@ -155,7 +155,7 @@ description: "Set up the Sweep from Diamond Guard by angling your hips to the ov
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

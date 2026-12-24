@@ -27,8 +27,8 @@ description: "From Knee on Belly, the Belly Down Armbar takes the arm that pushe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Knee-on-Belly" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Knee-on-Belly" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "From Knee on Belly, the Belly Down Armbar takes the arm that pushe
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Knee on Belly",
   "description": "The belly down armbar from knee on belly is a prone elbow-hyperextension finish where the top player isolates the arm exposed by knee pressure, steps over the head, and rotates face-down to lock the elbow with hip drive and bilateral knee squeeze.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

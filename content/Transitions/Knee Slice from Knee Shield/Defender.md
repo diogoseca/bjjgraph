@@ -129,7 +129,7 @@ description: "Keep your shield up against the Knee Slice from Knee Shield. Prote
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

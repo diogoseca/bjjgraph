@@ -123,7 +123,7 @@ description: "Stopping the Roll to Deep Half Guard falls to you, the choke holde
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

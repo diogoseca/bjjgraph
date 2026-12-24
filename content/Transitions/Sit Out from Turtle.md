@@ -27,7 +27,7 @@ description: "A Sit Out from Turtle posts your near hand, kicks your far leg thr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sit Out from Turtle", "item": "https://bjjgraph.org/Transitions/Sit-Out-from-Turtle" }
   ]
 }
@@ -88,7 +88,7 @@ description: "A Sit Out from Turtle posts your near hand, kicks your far leg thr
   "@type": "DefinedTerm",
   "name": "Sit Out from Turtle",
   "description": "The Sit Out from Turtle is a wrestling-derived escape where the bottom player posts a hand and rotates the hips 180 degrees to thread a leg through and face the opponent, recovering guard from turtle bottom.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

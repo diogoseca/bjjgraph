@@ -140,13 +140,13 @@ description: "Open Guard Bottom covers Butterfly, Spider, Lasso, De La Riva and 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Open Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Open-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Open-Guard/Bottom"
     }
   ]
 }

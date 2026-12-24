@@ -155,7 +155,7 @@ description: "The Armbar from Reverse Mount reads their arm by touch. After the 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

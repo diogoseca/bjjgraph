@@ -27,7 +27,7 @@ description: "Bridge Escape from S Mount hides your trapped arm, then bridges to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge Escape from S Mount", "item": "https://bjjgraph.org/Transitions/Bridge-Escape-from-S-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Bridge Escape from S Mount hides your trapped arm, then bridges to
   "@type": "DefinedTerm",
   "name": "Bridge Escape from S Mount",
   "description": "The Bridge Escape from S Mount is a defensive escape where the bottom player explosively bridges toward the opponent's posted leg to disrupt their perpendicular base, retract the trapped arm, and recover guard before the armbar finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

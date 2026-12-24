@@ -27,8 +27,8 @@ description: "The Rear Naked Choke from Russian Cowboy uses a single leg hook to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Russian-Cowboy" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Russian-Cowboy" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Rear Naked Choke from Russian Cowboy uses a single leg hook to
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Russian Cowboy",
   "description": "The Rear Naked Choke from Russian Cowboy is a blood strangle applied from asymmetric single-hook back control, using the leg hook's diagonal stretch to expose the neck while the choking arm closes both carotid arteries for the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

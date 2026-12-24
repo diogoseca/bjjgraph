@@ -140,13 +140,13 @@ description: "Toe Hold Control Bottom puts the ankle first: control their wrists
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Toe-Hold-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Toe-Hold-Control/Bottom"
     }
   ]
 }

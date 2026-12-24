@@ -129,7 +129,7 @@ description: "Defending Inside Ashi Entry, you act on the first grip at your ank
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

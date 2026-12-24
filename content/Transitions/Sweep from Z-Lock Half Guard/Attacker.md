@@ -161,7 +161,7 @@ description: "Set up the Sweep from Z-Lock Half Guard with a deep far arm underh
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

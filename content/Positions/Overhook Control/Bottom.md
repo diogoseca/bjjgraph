@@ -140,13 +140,13 @@ description: "Overhook Control Bottom uses the whizzer from your guard. It stops
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Overhook Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Overhook-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Overhook-Control/Bottom"
     }
   ]
 }

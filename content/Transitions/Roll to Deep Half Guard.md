@@ -27,7 +27,7 @@ description: "Roll to Deep Half Guard escapes a buggy choke by rolling toward th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Roll to Deep Half Guard", "item": "https://bjjgraph.org/Transitions/Roll-to-Deep-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Roll to Deep Half Guard escapes a buggy choke by rolling toward th
   "@type": "DefinedTerm",
   "name": "Roll to Deep Half Guard",
   "description": "Roll to Deep Half Guard is a counterattacking escape from the bottom of a buggy choke, using rotational momentum toward the attacker's near leg to burrow into deep half guard with immediate sweep and back-take options.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

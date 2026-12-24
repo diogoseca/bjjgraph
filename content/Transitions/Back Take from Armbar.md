@@ -27,7 +27,7 @@ description: "The Back Take from Armbar is for when they turn into you to save t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from Armbar", "item": "https://bjjgraph.org/Transitions/Back-Take-from-Armbar" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Back Take from Armbar is for when they turn into you to save t
   "@type": "DefinedTerm",
   "name": "Back Take from Armbar",
   "description": "Back Take from Armbar is a chain-attack transition where the attacker abandons a well-defended armbar and exploits the opponent's defensive rotation to thread hooks and secure dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

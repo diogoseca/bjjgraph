@@ -155,7 +155,7 @@ description: "The Anaconda from Turtle is a setup from on top that ends in Anaco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

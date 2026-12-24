@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "feints", "misdirection", "setups", "deception", "timi
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Hide the next attack", "item": "https://bjjgraph.org/Learning/Mask-Your-Intentions"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "strategy", "feints", "misdirection", "setups", "deception", "timi
   "@type": "DefinedTerm",
   "name": "Hide the next attack",
   "description": "An attack is harder to read when its early grips and movements also support another credible option.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Escape from Crab Ride works from turtle: drive your hips away 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape from Crab Ride", "item": "https://bjjgraph.org/Transitions/Escape-from-Crab-Ride" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Escape from Crab Ride works from turtle: drive your hips away 
   "@type": "DefinedTerm",
   "name": "Escape from Crab Ride",
   "description": "Escape from Crab Ride is a defensive transition from turtle bottom that strips the top player's single hook, blocks the second-hook insertion, and recovers half guard before crab ride consolidates into full back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

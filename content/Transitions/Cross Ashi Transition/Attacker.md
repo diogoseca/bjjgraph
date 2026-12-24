@@ -155,7 +155,7 @@ description: "Cross Ashi Transition is used from Ushiro Ashi-Garami: with two ha
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

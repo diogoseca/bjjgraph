@@ -155,7 +155,7 @@ description: "On the Bridge Escape from Kuzure Kesa Gatame, turn your head for a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

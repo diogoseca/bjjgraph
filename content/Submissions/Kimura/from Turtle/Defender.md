@@ -129,19 +129,19 @@ description: "In Turtle, hold your own wrist, lapel or belt to block the Kimura.
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Turtle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Turtle/Defender"
     }
   ]
 }

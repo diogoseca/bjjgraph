@@ -129,7 +129,7 @@ description: "As they Roll to Turtle out of your Side Control, follow to a seatb
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -161,7 +161,7 @@ description: "Arm Extraction from Clamp Guard is for the top player. Put a hand 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

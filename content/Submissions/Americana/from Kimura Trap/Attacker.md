@@ -155,19 +155,19 @@ description: "You threaten the Kimura from the Kimura Trap, feel them pull the e
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Kimura Trap",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kimura-Trap"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kimura-Trap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kimura-Trap/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kimura-Trap/Attacker"
     }
   ]
 }

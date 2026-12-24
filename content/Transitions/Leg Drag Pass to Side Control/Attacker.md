@@ -149,7 +149,7 @@ description: "Leg Drag Pass to Side Control turns a passing grip into a settled 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

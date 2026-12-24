@@ -123,19 +123,19 @@ description: "Trapped in the Saddle, meet the Kneebar as their grip leaves your 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Saddle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Saddle/Defender"
     }
   ]
 }

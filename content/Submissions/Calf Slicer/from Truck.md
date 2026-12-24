@@ -27,8 +27,8 @@ description: "The Calf Slicer from Truck puts your shin behind the calf and fold
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Truck", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Truck" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Truck", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Truck" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Calf Slicer from Truck puts your shin behind the calf and fold
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Truck",
   "description": "The Calf Slicer from Truck is a 10th Planet leg compression submission that wedges your shin across the opponent's trapped calf and folds their heel toward their hamstring, crushing the gastrocnemius for the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

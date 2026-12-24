@@ -28,7 +28,7 @@ description: "The Ezekiel Choke uses your own gi sleeve as a fulcrum to squeeze 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke" }
   ]
 }
@@ -100,7 +100,7 @@ description: "The Ezekiel Choke uses your own gi sleeve as a fulcrum to squeeze 
   "@type": "DefinedTerm",
   "name": "Ezekiel Choke",
   "description": "The Ezekiel Choke is a gi blood choke that uses your own sleeve as a fulcrum to compress both carotid arteries, finishable from mount, side control, and other dominant top positions even when the opponent's hands are free.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

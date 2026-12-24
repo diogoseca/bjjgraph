@@ -155,19 +155,19 @@ description: "The Omoplata from Inverted Guard catches the arm they reach in wit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Inverted Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Inverted-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Inverted-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Inverted-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Inverted-Guard/Attacker"
     }
   ]
 }

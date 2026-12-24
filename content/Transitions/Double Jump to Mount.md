@@ -27,7 +27,7 @@ description: "When taking the back is off, Double Jump to Mount pulls your leg h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Jump to Mount", "item": "https://bjjgraph.org/Transitions/Double-Jump-to-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "When taking the back is off, Double Jump to Mount pulls your leg h
   "@type": "DefinedTerm",
   "name": "Double Jump to Mount",
   "description": "Double Jump to Mount is a turtle-attack transition where the top player extracts both inside leg hooks and steps over a flattened, belly-down opponent to establish dominant mount when back-taking is no longer viable.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -150,7 +150,7 @@ description: "Kouchi Gari needs a collar grip and a sleeve or wrist. Step deep w
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "Old School is a half guard that joins the lockdown with a deep und
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Old School", "item": "https://bjjgraph.org/Positions/Old-School" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Old School", "item": "https://bjjgraph.org/Positions/Half-Guard/Old-School" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Old School is a half guard that joins the lockdown with a deep und
   "@type": "DefinedTerm",
   "name": "Old School",
   "description": "Old School is a 10th Planet half guard variant where the bottom player combines lockdown leg control, a deep underhook, and head control to threaten the signature Old School Sweep to mount and the Electric Chair submission, while the top player counters with whizzer and crossface pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

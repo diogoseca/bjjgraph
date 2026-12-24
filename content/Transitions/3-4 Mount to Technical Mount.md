@@ -27,7 +27,7 @@ description: "Moving from 3-4 Mount to Technical Mount starts when they turn or 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "3-4 Mount to Technical Mount", "item": "https://bjjgraph.org/Transitions/3-4-Mount-to-Technical-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Moving from 3-4 Mount to Technical Mount starts when they turn or 
   "@type": "DefinedTerm",
   "name": "3-4 Mount to Technical Mount",
   "description": "The 3-4 Mount to Technical Mount transition advances from asymmetric mount control into a stepped-leg position by isolating the opponent's near arm and sliding the posted knee toward their head as they turn or frame, unlocking high-percentage armbar and back-take threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

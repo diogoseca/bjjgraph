@@ -27,7 +27,7 @@ description: "From X-Guard to Inside Ashi-Garami: stay hip to hip the whole way,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "X-Guard to Ashi Garami", "item": "https://bjjgraph.org/Transitions/X-Guard-to-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "From X-Guard to Inside Ashi-Garami: stay hip to hip the whole way,
   "@type": "DefinedTerm",
   "name": "X-Guard to Ashi Garami",
   "description": "X-Guard to Ashi Garami is a bottom-position transition that reconfigures X-Guard's trapped-leg control into an Inside Ashi-Garami leg entanglement, converting a sweep threat into direct access to ankle locks and heel hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

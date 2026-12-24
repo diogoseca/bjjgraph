@@ -27,7 +27,7 @@ description: "Counter Entangle from Cross Ashi threads your free leg between the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Entangle from Cross Ashi", "item": "https://bjjgraph.org/Transitions/Counter-Entangle-from-Cross-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Counter Entangle from Cross Ashi threads your free leg between the
   "@type": "DefinedTerm",
   "name": "Counter Entangle from Cross Ashi",
   "description": "Counter Entangle from Cross Ashi is a defensive leg-lock transition where the bottom player threads their free leg through the opponent's structure to convert a disadvantageous Cross Ashi-Garami into the neutral, symmetrical 50-50 Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

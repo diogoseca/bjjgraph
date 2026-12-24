@@ -27,7 +27,7 @@ description: "The Stack Pass from Meathook tucks your chin and drives your shoul
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass from Meathook", "item": "https://bjjgraph.org/Transitions/Stack-Pass-from-Meathook" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Stack Pass from Meathook tucks your chin and drives your shoul
   "@type": "DefinedTerm",
   "name": "Stack Pass from Meathook",
   "description": "The Stack Pass from Meathook is an aggressive guard pass where the trapped top player drives forward to fold the opponent's hips over their shoulders, collapsing the Rubber Guard shin hook to free the isolated arm and pass to half guard or side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

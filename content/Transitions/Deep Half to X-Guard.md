@@ -27,7 +27,7 @@ description: "Deep Half to X-Guard begins when the top player starts pulling the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Deep Half to X-Guard", "item": "https://bjjgraph.org/Transitions/Deep-Half-to-X-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Deep Half to X-Guard begins when the top player starts pulling the
   "@type": "DefinedTerm",
   "name": "Deep Half to X-Guard",
   "description": "Deep Half to X-Guard is a bottom-game guard transition where the player threads X-Guard hooks as the top opponent extracts their leg from deep half, converting a stalling sweep exchange into a high-percentage elevation-sweep platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

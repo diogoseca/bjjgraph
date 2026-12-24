@@ -27,7 +27,7 @@ description: "When a Darce is defended, the Darce to Anaconda Switch releases th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Darce to Anaconda Switch", "item": "https://bjjgraph.org/Transitions/Darce-to-Anaconda-Switch" }
   ]
 }
@@ -66,7 +66,7 @@ description: "When a Darce is defended, the Darce to Anaconda Switch releases th
   "@type": "DefinedTerm",
   "name": "Darce to Anaconda Switch",
   "description": "The Darce to Anaconda Switch is a front-headlock grip reconfiguration in which the attacker abandons a defended Darce choke and re-threads the choking arm into an Anaconda configuration, attacking a fresh choking angle while preserving top control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

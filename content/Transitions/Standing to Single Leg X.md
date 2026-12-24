@@ -27,7 +27,7 @@ description: "Standing to Single Leg X drops your hips under their lead leg as t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing to Single Leg X", "item": "https://bjjgraph.org/Transitions/Standing-to-Single-Leg-X" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Standing to Single Leg X drops your hips under their lead leg as t
   "@type": "DefinedTerm",
   "name": "Standing to Single Leg X",
   "description": "Standing to Single Leg X is a guard-pull entry where the bottom player drops beneath the opponent's lead leg from standing and wraps it in a Single Leg X (Ashi) hook, landing directly in a sweep- and leg-lock-ready entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

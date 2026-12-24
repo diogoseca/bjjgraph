@@ -161,7 +161,7 @@ description: "Chair Sit to Back starts on top of Turtle. Take their near hip, si
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "To Defend Old School Sweep, act once the lockdown and underhook ap
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Defend Old School Sweep", "item": "https://bjjgraph.org/Transitions/Defend-Old-School-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "To Defend Old School Sweep, act once the lockdown and underhook ap
   "@type": "DefinedTerm",
   "name": "Defend Old School Sweep",
   "description": "Defend Old School Sweep is the half guard top counter to the lockdown-based Old School Sweep, neutralizing the bottom player's underhook and head control with a deep whizzer, heavy crossface, and a wide base to recover passing position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

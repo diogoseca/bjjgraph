@@ -27,8 +27,8 @@ description: "The Kimura from New York Control converts your deep overhook into 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from New York Control", "item": "https://bjjgraph.org/Submissions/Kimura-from-New-York-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from New York Control", "item": "https://bjjgraph.org/Submissions/Kimura/from-New-York-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Kimura from New York Control converts your deep overhook into 
   "@type": "DefinedTerm",
   "name": "Kimura from New York Control",
   "description": "The Kimura from New York Control is an opportunistic figure-four shoulder lock from 10th Planet rubber guard, converting the bottom player's deep overhook into the Kimura grip to torque the top opponent's shoulder when they post heavy.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

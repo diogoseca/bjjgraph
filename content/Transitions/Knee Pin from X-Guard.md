@@ -27,7 +27,7 @@ description: "The Knee Pin from X-Guard is a pressure pass against a deep inside
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Pin from X-Guard", "item": "https://bjjgraph.org/Transitions/Knee-Pin-from-X-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Knee Pin from X-Guard is a pressure pass against a deep inside
   "@type": "DefinedTerm",
   "name": "Knee Pin from X-Guard",
   "description": "The Knee Pin from X-Guard is a pressure-based guard pass in which the top player drives the bottom player's inside hooking knee to the mat, collapsing the X-structure to extract the trapped leg and advance into Half Guard Top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

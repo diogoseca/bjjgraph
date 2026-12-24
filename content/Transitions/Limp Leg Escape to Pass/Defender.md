@@ -129,7 +129,7 @@ description: "As the bottom player facing the Limp Leg Escape to Pass, stretch t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

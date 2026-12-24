@@ -121,7 +121,7 @@ description: "Against the Crossface from Dogfight, tuck your chin toward your un
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

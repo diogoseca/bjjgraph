@@ -155,19 +155,19 @@ description: "Execute the Armbar from S Mount with precision. Step-by-step finis
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from S Mount",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-S-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-S-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-S-Mount/Attacker"
     }
   ]
 }

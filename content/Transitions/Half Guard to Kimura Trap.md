@@ -27,7 +27,7 @@ description: "Half Guard to Kimura Trap waits for their arm to commit. Stay on y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Kimura Trap", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Kimura-Trap" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Half Guard to Kimura Trap waits for their arm to commit. Stay on y
   "@type": "DefinedTerm",
   "name": "Half Guard to Kimura Trap",
   "description": "Half Guard to Kimura Trap is a bottom-side control entry that threads the inside arm under the opponent's exposed tricep to lock a figure-four grip, converting half guard retention into the Kimura Trap control system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

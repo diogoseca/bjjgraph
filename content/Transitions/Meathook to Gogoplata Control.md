@@ -27,7 +27,7 @@ description: "Meathook to Gogoplata Control is for when they drive forward. You 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Meathook to Gogoplata Control", "item": "https://bjjgraph.org/Transitions/Meathook-to-Gogoplata-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Meathook to Gogoplata Control is for when they drive forward. You 
   "@type": "DefinedTerm",
   "name": "Meathook to Gogoplata Control",
   "description": "Meathook to Gogoplata Control is a 10th Planet Rubber Guard transition where the bottom player redirects the arm-isolating shin from the opponent's tricep to their throat when they drive forward, converting arm control into an immediate gogoplata choke threat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

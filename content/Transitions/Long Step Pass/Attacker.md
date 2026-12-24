@@ -155,7 +155,7 @@ description: "The Long Step Pass is a standing pressure pass. Angle off, step de
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

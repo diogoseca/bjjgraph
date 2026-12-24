@@ -129,7 +129,7 @@ description: "Defending Leg Drag Pass to Side Control, act as they let go of you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

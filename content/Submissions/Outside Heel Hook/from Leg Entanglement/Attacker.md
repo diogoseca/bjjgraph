@@ -155,19 +155,19 @@ description: "The Outside Heel Hook from Leg Entanglement places your wrist blad
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Leg Entanglement",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Leg-Entanglement"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Leg-Entanglement/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Leg-Entanglement/Attacker"
     }
   ]
 }

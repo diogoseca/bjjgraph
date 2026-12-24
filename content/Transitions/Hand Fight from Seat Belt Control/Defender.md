@@ -121,7 +121,7 @@ description: "Against Hand Fight from Seat Belt Control, you have the back. Tigh
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

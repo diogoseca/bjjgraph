@@ -155,7 +155,7 @@ description: "Shin-to-Shin to Single Leg X keeps the shin pushing until your ins
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

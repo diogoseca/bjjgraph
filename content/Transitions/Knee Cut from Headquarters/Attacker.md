@@ -155,7 +155,7 @@ description: "In the Knee Cut from Headquarters you secure a crossface or underh
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

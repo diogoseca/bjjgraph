@@ -149,7 +149,7 @@ description: "Consolidate Mount turns a new Mount into a secure one for you on t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

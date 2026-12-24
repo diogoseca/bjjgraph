@@ -27,7 +27,7 @@ description: "The Backstep Pass from Reverse X-Guard shifts your weight to the f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep Pass from Reverse X-Guard", "item": "https://bjjgraph.org/Transitions/Backstep-Pass-from-Reverse-X-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Backstep Pass from Reverse X-Guard shifts your weight to the f
   "@type": "DefinedTerm",
   "name": "Backstep Pass from Reverse X-Guard",
   "description": "The Backstep Pass from Reverse X-Guard is a rotational guard pass where the top player pivots away from the opponent's stacked hooks, extracts the trapped leg through a controlled arc, and lands perpendicular in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

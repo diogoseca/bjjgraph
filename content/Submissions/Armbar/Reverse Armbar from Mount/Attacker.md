@@ -149,19 +149,19 @@ description: "Reverse Armbar from Mount: you turn all the way to face their feet
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Armbar from Mount",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Armbar-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Reverse-Armbar-from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Reverse-Armbar-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/Reverse-Armbar-from-Mount/Attacker"
     }
   ]
 }

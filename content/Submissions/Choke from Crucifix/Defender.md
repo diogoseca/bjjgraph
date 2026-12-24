@@ -123,7 +123,7 @@ description: "Without your arms, the Choke from Crucifix is fought with chin and
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",

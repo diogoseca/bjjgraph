@@ -161,19 +161,19 @@ description: "Threaten sweeps from Lasso Guard to make them commit weight, then 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Lasso Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Lasso-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Lasso-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Lasso-Guard/Attacker"
     }
   ]
 }

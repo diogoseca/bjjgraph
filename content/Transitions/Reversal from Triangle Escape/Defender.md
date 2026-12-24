@@ -121,7 +121,7 @@ description: "Your triangle is loosening and the Reversal from Triangle Escape i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

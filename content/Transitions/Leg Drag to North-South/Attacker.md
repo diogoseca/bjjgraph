@@ -149,7 +149,7 @@ description: "Leg Drag to North-South swaps a blocked pass for a new angle. Pin 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

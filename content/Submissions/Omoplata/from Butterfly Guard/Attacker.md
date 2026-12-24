@@ -149,19 +149,19 @@ description: "Execute the Omoplata from Butterfly Guard with hook elevation setu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Butterfly Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Butterfly-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Butterfly-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Butterfly-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Butterfly-Guard/Attacker"
     }
   ]
 }

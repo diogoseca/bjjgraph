@@ -155,7 +155,7 @@ description: "The Overhook Guard Sweep begins in Closed Guard. You pull their po
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

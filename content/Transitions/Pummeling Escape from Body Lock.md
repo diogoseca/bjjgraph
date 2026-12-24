@@ -27,7 +27,7 @@ description: "The Pummeling Escape from Body Lock works your elbows and forearms
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pummeling Escape from Body Lock", "item": "https://bjjgraph.org/Transitions/Pummeling-Escape-from-Body-Lock" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Pummeling Escape from Body Lock works your elbows and forearms
   "@type": "DefinedTerm",
   "name": "Pummeling Escape from Body Lock",
   "description": "The pummeling escape from body lock is a standing escape in which the trapped bottom player threads elbows and forearms inside the opponent's locked grip through rotational pummeling, structurally breaking the lock to recover a neutral clinch.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

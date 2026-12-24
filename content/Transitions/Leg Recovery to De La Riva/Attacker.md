@@ -149,7 +149,7 @@ description: "Leg Recovery to De La Riva avoids pulling straight back against th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

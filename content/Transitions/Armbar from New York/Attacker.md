@@ -161,7 +161,7 @@ description: "The Armbar from New York is an attack from Rubber Guard. Break the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

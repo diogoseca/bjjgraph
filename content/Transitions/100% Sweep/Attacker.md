@@ -161,19 +161,19 @@ description: "The 100% Sweep reverses Closed Guard from the bottom. Break their 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "100% Sweep",
-      "item": "https://bjjgraph.org/Transitions/100%-Sweep"
+      "item": "https://bjjgraph.org/Transitions/100-percent-Sweep"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Transitions/100%-Sweep/Attacker"
+      "item": "https://bjjgraph.org/Transitions/100-percent-Sweep/Attacker"
     }
   ]
 }

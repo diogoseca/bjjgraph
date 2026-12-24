@@ -140,13 +140,13 @@ description: "Reverse Half Guard Bottom faces away from the opponent while holdi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Half Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/Reverse-Half-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Reverse-Half-Guard/Bottom"
     }
   ]
 }

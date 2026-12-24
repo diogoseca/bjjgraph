@@ -27,7 +27,7 @@ description: "In Seated Guard you sit with your hips on the mat and keep moving.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Seated Guard", "item": "https://bjjgraph.org/Positions/Seated-Guard" }
   ]
 }
@@ -88,7 +88,7 @@ description: "In Seated Guard you sit with your hips on the mat and keep moving.
   "@type": "DefinedTerm",
   "name": "Seated Guard",
   "description": "Seated Guard is an upright open-guard position where the bottom player sits with hips grounded and hands posted for base, using active legs to manage distance, threaten sweeps, and retain the option to technical stand-up at any moment.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

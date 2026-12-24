@@ -149,7 +149,7 @@ description: "The Back Door Escape gets you out of Darce Control. Push off their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

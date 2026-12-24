@@ -28,7 +28,7 @@ description: "The Knee Slice Pass cuts one knee across their trapped thighs whil
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice Pass", "item": "https://bjjgraph.org/Transitions/Knee-Slice-Pass" }
   ]
 }
@@ -67,7 +67,7 @@ description: "The Knee Slice Pass cuts one knee across their trapped thighs whil
   "@type": "DefinedTerm",
   "name": "Knee Slice Pass",
   "description": "The Knee Slice Pass is a guard pass where the top player drives one knee diagonally across the opponent's trapped thighs while pinning their upper body with a crossface or underhook, cutting through half guard to reach side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

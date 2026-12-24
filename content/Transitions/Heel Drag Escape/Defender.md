@@ -121,7 +121,7 @@ description: "Defending the Heel Drag Escape from Mount means watching your feet
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

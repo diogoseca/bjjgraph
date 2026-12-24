@@ -161,7 +161,7 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

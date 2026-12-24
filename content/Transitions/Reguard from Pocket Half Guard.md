@@ -27,7 +27,7 @@ description: "Reguard from Pocket Half Guard gives up the deep underhook for a f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reguard from Pocket Half Guard", "item": "https://bjjgraph.org/Transitions/Reguard-from-Pocket-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Reguard from Pocket Half Guard gives up the deep underhook for a f
   "@type": "DefinedTerm",
   "name": "Reguard from Pocket Half Guard",
   "description": "Reguard from Pocket Half Guard is a defensive transition where the bottom player trades the deep underhook for a forearm frame and knee shield, retreating from a compromised pocket half guard into structurally sound standard half guard before the pass completes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

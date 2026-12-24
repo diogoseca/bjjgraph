@@ -155,19 +155,19 @@ description: "Bow and Arrow Choke from Back Control: hooks and seatbelt come fir
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Back Control",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Back-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Back-Control/Attacker"
     }
   ]
 }

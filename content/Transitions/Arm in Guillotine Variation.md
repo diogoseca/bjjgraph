@@ -27,7 +27,7 @@ description: "The Arm in Guillotine Variation keeps the choke when their near ar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine Variation", "item": "https://bjjgraph.org/Transitions/Arm-in-Guillotine-Variation" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Arm in Guillotine Variation keeps the choke when their near ar
   "@type": "DefinedTerm",
   "name": "Arm in Guillotine Variation",
   "description": "The arm-in guillotine variation is a front-headlock finish from top guillotine control where the opponent's own trapped near-side arm compresses one carotid while the attacker's forearm attacks the other, producing bilateral blood-choke pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

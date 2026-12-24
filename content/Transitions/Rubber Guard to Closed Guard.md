@@ -27,7 +27,7 @@ description: "Rubber Guard to Closed Guard swaps your high leg control for grips
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rubber Guard to Closed Guard", "item": "https://bjjgraph.org/Transitions/Rubber-Guard-to-Closed-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Rubber Guard to Closed Guard swaps your high leg control for grips
   "@type": "DefinedTerm",
   "name": "Rubber Guard to Closed Guard",
   "description": "Rubber Guard to Closed Guard is a defensive positional reset where the bottom player lowers the high-threaded leg and re-crosses the ankles, trading the 10th Planet system's specialized arm control for closed guard's sustainable, versatile bottom game.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

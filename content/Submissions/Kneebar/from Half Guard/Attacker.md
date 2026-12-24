@@ -149,19 +149,19 @@ description: "A Half Guard Kneebar attacks from bottom. Once your legs isolate t
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Half-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Half-Guard/Attacker"
     }
   ]
 }

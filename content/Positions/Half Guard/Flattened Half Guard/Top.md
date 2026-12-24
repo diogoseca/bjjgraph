@@ -140,13 +140,13 @@ description: "Flattened Half Guard Top is the point to hold or pass. Keep the cr
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Flattened Half Guard Top",
-      "item": "https://bjjgraph.org/Positions/Flattened-Half-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Flattened-Half-Guard/Top"
     }
   ]
 }

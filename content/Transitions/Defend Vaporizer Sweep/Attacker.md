@@ -155,7 +155,7 @@ description: "Defend Vaporizer Sweep begins with reading which way they mean to 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

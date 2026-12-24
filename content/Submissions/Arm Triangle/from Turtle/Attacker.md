@@ -155,19 +155,19 @@ description: "Arm Triangle from Turtle: your weight stays on their back while th
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Turtle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Turtle/Attacker"
     }
   ]
 }

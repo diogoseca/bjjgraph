@@ -121,19 +121,19 @@ description: "Defend and escape the Darce choke from leg drag position. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Leg Drag",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Leg-Drag"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Leg-Drag"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Leg-Drag/Defender"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Leg-Drag/Defender"
     }
   ]
 }

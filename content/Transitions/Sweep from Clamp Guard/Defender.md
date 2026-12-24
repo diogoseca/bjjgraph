@@ -129,7 +129,7 @@ description: "Facing a Sweep from Clamp Guard with your arm caught, save the fre
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

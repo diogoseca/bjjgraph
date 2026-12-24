@@ -129,7 +129,7 @@ description: "Mid spin is your moment against Reverse Mount to Side Control. Bri
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

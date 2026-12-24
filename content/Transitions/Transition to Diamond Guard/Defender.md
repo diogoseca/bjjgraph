@@ -129,7 +129,7 @@ description: "Defending the Transition to Diamond Guard, pull your arm back befo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

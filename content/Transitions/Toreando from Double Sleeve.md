@@ -27,7 +27,7 @@ description: "The Toreando from Double Sleeve breaks their grips on your sleeves
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toreando from Double Sleeve", "item": "https://bjjgraph.org/Transitions/Toreando-from-Double-Sleeve" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Toreando from Double Sleeve breaks their grips on your sleeves
   "@type": "DefinedTerm",
   "name": "Toreando from Double Sleeve",
   "description": "The Toreando from Double Sleeve is a gi guard pass where the top player breaks bilateral sleeve grips, seizes both pant legs, and swings the opponent's legs aside to circle into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "The Mounted Crucifix Armbar from Mounted Crucifix: pick a trapped 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Mounted Crucifix Armbar from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar-from-Mounted-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Mounted Crucifix Armbar from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar/from-Mounted-Crucifix" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Mounted Crucifix Armbar from Mounted Crucifix: pick a trapped 
   "@type": "DefinedTerm",
   "name": "Mounted Crucifix Armbar from Mounted Crucifix",
   "description": "The Mounted Crucifix Armbar is an elbow-hyperextension finish applied from the mounted crucifix, where the attacker's legs have already trapped the arm—eliminating the hardest phase of a standard armbar and forcing the defender into a choke-or-armbar dilemma.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

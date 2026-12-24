@@ -129,7 +129,7 @@ description: "From the Saddle, stop the Boot Scoot Escape by following their hip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

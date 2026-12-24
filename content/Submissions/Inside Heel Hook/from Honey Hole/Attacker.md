@@ -155,19 +155,19 @@ description: "For an Inside Heel Hook from Honey Hole, check the inside leg tria
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Heel Hook from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Honey-Hole/Attacker"
     }
   ]
 }

@@ -129,7 +129,7 @@ description: "Defend the Overhook Guard Sweep by posting your free hand wide whe
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Frame and Shrimp from Knee on Belly braces on their knee and hip. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Shrimp from Knee on Belly", "item": "https://bjjgraph.org/Transitions/Frame-and-Shrimp-from-Knee-on-Belly" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Frame and Shrimp from Knee on Belly braces on their knee and hip. 
   "@type": "DefinedTerm",
   "name": "Frame and Shrimp from Knee on Belly",
   "description": "Frame and Shrimp from Knee on Belly is a fundamental bottom escape where the trapped player frames against the controlling knee and hip, then bridges and shrimps to displace their hips laterally and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

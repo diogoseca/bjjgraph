@@ -27,7 +27,7 @@ description: "A Single Leg X Entry catches their standing leg from Seated Guard.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg X Entry", "item": "https://bjjgraph.org/Transitions/Single-Leg-X-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "A Single Leg X Entry catches their standing leg from Seated Guard.
   "@type": "DefinedTerm",
   "name": "Single Leg X Entry",
   "description": "Single Leg X Entry is a guard transition from seated guard where the bottom player traps a standing opponent's leg with an inside hook and hip frame to reach Single Leg X-Guard, opening immediate sweep and leg-lock threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

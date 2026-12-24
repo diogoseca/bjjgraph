@@ -27,7 +27,7 @@ description: "Omoplata to Back follows their forward roll out of the shoulder lo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Omoplata to Back", "item": "https://bjjgraph.org/Transitions/Omoplata-to-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Omoplata to Back follows their forward roll out of the shoulder lo
   "@type": "DefinedTerm",
   "name": "Omoplata to Back",
   "description": "Omoplata to Back is a guard transition that converts an opponent's forward-roll escape from the omoplata shoulder lock into dominant back control by riding the trapped shoulder through the roll and securing hooks plus a seatbelt grip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

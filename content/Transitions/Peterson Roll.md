@@ -27,7 +27,7 @@ description: "The Peterson Roll answers a reach from behind when you are in Turt
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Peterson Roll", "item": "https://bjjgraph.org/Transitions/Peterson-Roll" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Peterson Roll answers a reach from behind when you are in Turt
   "@type": "DefinedTerm",
   "name": "Peterson Roll",
   "description": "The Peterson Roll is a wrestling-derived reversal from turtle bottom that traps the opponent's attacking arm and channels their forward pressure into a roll, landing you on top in side control or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

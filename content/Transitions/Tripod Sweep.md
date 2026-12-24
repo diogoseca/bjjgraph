@@ -27,7 +27,7 @@ description: "The Tripod Sweep starts in Spider Guard. One foot and a hand on th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Tripod Sweep", "item": "https://bjjgraph.org/Transitions/Tripod-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Tripod Sweep starts in Spider Guard. One foot and a hand on th
   "@type": "DefinedTerm",
   "name": "Tripod Sweep",
   "description": "The Tripod Sweep is a Spider Guard sweep where the bottom player uses sleeve and bicep control plus a far-ankle grip to off-balance a standing opponent backward, removing their base and coming up on top as they fall.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

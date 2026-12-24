@@ -121,7 +121,7 @@ description: "Against Posture Recovery from Closed Guard, pull on the collar and
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Against Closed Guard to Overhook Guard, you are on top. Keep elbow
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

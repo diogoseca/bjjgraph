@@ -27,7 +27,7 @@ description: "Shin-to-Shin from Headquarters lets you stop their pass from under
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shin-to-Shin from Headquarters", "item": "https://bjjgraph.org/Transitions/Shin-to-Shin-from-Headquarters" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Shin-to-Shin from Headquarters lets you stop their pass from under
   "@type": "DefinedTerm",
   "name": "Shin-to-Shin from Headquarters",
   "description": "Shin-to-Shin from Headquarters is a guard-recovery transition where the bottom player, pinned under headquarters passing pressure, inserts their free shin across the passer's lead shin to arrest forward momentum and rebuild an offensive open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

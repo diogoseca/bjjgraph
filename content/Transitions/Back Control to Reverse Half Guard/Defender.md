@@ -129,7 +129,7 @@ description: "Back Control to Reverse Half Guard can catch you mid escape. Rotat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

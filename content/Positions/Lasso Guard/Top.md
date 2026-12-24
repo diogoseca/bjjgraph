@@ -140,13 +140,13 @@ description: "Lasso Guard Top has one of your arms tied by their shin and sleeve
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Lasso Guard Top",
-      "item": "https://bjjgraph.org/Positions/Lasso-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Lasso-Guard/Top"
     }
   ]
 }

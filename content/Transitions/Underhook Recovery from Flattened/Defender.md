@@ -129,7 +129,7 @@ description: "Against Underhook Recovery from Flattened, you are on top. Drive t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Facing a Rolling Guard Pull, react the moment their hips drop. Str
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

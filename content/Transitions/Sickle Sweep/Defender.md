@@ -129,7 +129,7 @@ description: "Stopping a Sickle Sweep, keep your posture up and hips back. Step 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

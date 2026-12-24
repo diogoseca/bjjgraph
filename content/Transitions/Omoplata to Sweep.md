@@ -27,7 +27,7 @@ description: "Omoplata to Sweep waits for them to roll forward or post their fre
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Omoplata to Sweep", "item": "https://bjjgraph.org/Transitions/Omoplata-to-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Omoplata to Sweep waits for them to roll forward or post their fre
   "@type": "DefinedTerm",
   "name": "Omoplata to Sweep",
   "description": "Omoplata to Sweep is a guard reversal that converts an opponent's defensive reaction to the omoplata shoulder lock — rolling forward or posting the free hand — into rotational momentum that sweeps them to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

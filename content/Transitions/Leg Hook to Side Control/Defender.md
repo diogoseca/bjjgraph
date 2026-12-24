@@ -129,7 +129,7 @@ description: "When they try Leg Hook to Side Control, clamp the hooked leg and f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

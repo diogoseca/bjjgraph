@@ -155,7 +155,7 @@ description: "Shin-to-Shin from Headquarters breaks their chain of knee cuts and
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -121,7 +121,7 @@ description: "On their back, you answer Escape Seat Belt Control by tightening t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

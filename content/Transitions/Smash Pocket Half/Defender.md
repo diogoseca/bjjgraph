@@ -121,7 +121,7 @@ description: "As Smash Pocket Half starts, guard your hip frame. Pull for the Ol
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

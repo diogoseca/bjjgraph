@@ -155,7 +155,7 @@ description: "For the Bridge and Roll, frame on hips or biceps, pick the weaker 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

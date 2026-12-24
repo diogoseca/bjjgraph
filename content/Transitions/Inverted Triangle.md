@@ -27,7 +27,7 @@ description: "When they turn the trapped shoulder inward in your triangle, the I
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inverted Triangle", "item": "https://bjjgraph.org/Transitions/Inverted-Triangle" }
   ]
 }
@@ -77,7 +77,7 @@ description: "When they turn the trapped shoulder inward in your triangle, the I
   "@type": "DefinedTerm",
   "name": "Inverted Triangle",
   "description": "The Inverted Triangle is a reverse-angle triangle choke launched from triangle control when the opponent turns their trapped shoulder inward, requiring a 180-degree hip rotation to compress the carotids from behind their neck.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

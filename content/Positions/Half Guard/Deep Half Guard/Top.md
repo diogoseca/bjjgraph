@@ -140,13 +140,13 @@ description: "Deep Half Guard Top has the opponent wedged under your hips. Keep 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Deep Half Guard Top",
-      "item": "https://bjjgraph.org/Positions/Deep-Half-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Deep-Half-Guard/Top"
     }
   ]
 }

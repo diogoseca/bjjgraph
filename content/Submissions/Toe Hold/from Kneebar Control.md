@@ -27,8 +27,8 @@ description: "A Toe Hold from Kneebar Control takes the foot when they bend the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Kneebar Control", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Kneebar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Kneebar Control", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Kneebar-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "A Toe Hold from Kneebar Control takes the foot when they bend the 
   "@type": "DefinedTerm",
   "name": "Toe Hold from Kneebar Control",
   "description": "The Toe Hold from Kneebar Control is a rotational footlock applied when an opponent bends their knee to defend the kneebar, attacking the ankle and foot ligaments while forming a chain attack where defending one submission exposes the other.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "A Butterfly Hook Sweep pulls their weight onto a deep instep hook,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Hook Sweep", "item": "https://bjjgraph.org/Transitions/Butterfly-Hook-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "A Butterfly Hook Sweep pulls their weight onto a deep instep hook,
   "@type": "DefinedTerm",
   "name": "Butterfly Hook Sweep",
   "description": "The Butterfly Hook Sweep is a high-percentage butterfly guard reversal where the bottom player loads the opponent's weight onto a deep instep hook, then elevates and off-balances them with synchronized upper-body grips to tip them over into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

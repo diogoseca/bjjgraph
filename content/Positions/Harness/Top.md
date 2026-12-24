@@ -141,13 +141,13 @@ description: "Harness Top holds the back with the seat belt grip. Stay chest to 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Harness Top",
-      "item": "https://bjjgraph.org/Positions/Harness-Top"
+      "item": "https://bjjgraph.org/Positions/Harness/Top"
     }
   ]
 }

@@ -140,13 +140,13 @@ description: "50-50 Guard Bottom puts you under their hips with legs mirrored. H
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "50-50 Guard Bottom",
-      "item": "https://bjjgraph.org/Positions/50-50-Guard-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/50-50-Guard/Bottom"
     }
   ]
 }

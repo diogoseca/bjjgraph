@@ -137,19 +137,19 @@ description: "Defending the Kimura from Half Guard starts with your elbow tight 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Half-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Half-Guard/Defender"
     }
   ]
 }

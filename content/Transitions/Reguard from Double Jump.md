@@ -27,7 +27,7 @@ description: "Reguard from Double Jump gives up the sweep threats to reset. You 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reguard from Double Jump", "item": "https://bjjgraph.org/Transitions/Reguard-from-Double-Jump" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Reguard from Double Jump gives up the sweep threats to reset. You 
   "@type": "DefinedTerm",
   "name": "Reguard from Double Jump",
   "description": "Reguard from Double Jump is a defensive guard-recovery transition where the bottom player extracts their legs from the Double Jump entanglement and closes full guard around the opponent's waist, trading explosive sweep threats for a stable closed-guard attacking platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

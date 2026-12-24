@@ -27,7 +27,7 @@ description: "The Over-Under Pass from Half Guard stacks their hips with one arm
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Over-Under Pass", "item": "https://bjjgraph.org/Transitions/Over-Under-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Over-Under Pass from Half Guard stacks their hips with one arm
   "@type": "DefinedTerm",
   "name": "Over-Under Pass",
   "description": "The Over-Under Pass is a pressure-based guard pass from Half Guard Top where the passer threads one arm under the opponent's near leg and traps the far leg with an over-hook, stacking their hips to eliminate mobility and circle laterally into Side Control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

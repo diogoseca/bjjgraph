@@ -27,7 +27,7 @@ description: "Escape Body Lock fights a rear clasp while you are standing: widen
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Body Lock", "item": "https://bjjgraph.org/Transitions/Escape-Body-Lock" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Escape Body Lock fights a rear clasp while you are standing: widen
   "@type": "DefinedTerm",
   "name": "Escape Body Lock",
   "description": "The Escape Body Lock is a standing defensive transition where the trapped grappler breaks an opponent's clasped rear torso grip through hand fighting and explosive hip switching, recovering to clinch or turtle before a takedown or back take lands.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

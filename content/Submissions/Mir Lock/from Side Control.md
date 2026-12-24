@@ -27,8 +27,8 @@ description: "The Mir Lock from Side Control starts like an Americana but straig
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Mir Lock from Side Control", "item": "https://bjjgraph.org/Submissions/Mir-Lock-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Mir Lock from Side Control", "item": "https://bjjgraph.org/Submissions/Mir-Lock/from-Side-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Mir Lock from Side Control starts like an Americana but straig
   "@type": "DefinedTerm",
   "name": "Mir Lock from Side Control",
   "description": "The Mir Lock from Side Control is a straight-arm shoulder lock that hyperextends and externally rotates the glenohumeral joint, applied from top side control by isolating the opponent's near arm and driving body weight through the trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

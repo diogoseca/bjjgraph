@@ -140,13 +140,13 @@ description: "Butterfly Half Guard Top fights two threats: a trapped leg and a h
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Butterfly Half Guard Top",
-      "item": "https://bjjgraph.org/Positions/Butterfly-Half-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Butterfly-Half-Guard/Top"
     }
   ]
 }

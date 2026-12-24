@@ -27,7 +27,7 @@ description: "The RDLR Backstep Counter beats the hook on your leg by stepping i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "RDLR Backstep Counter", "item": "https://bjjgraph.org/Transitions/RDLR-Backstep-Counter" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The RDLR Backstep Counter beats the hook on your leg by stepping i
   "@type": "DefinedTerm",
   "name": "RDLR Backstep Counter",
   "description": "The RDLR Backstep Counter is a guard pass where the top player arcs the hooked leg backward to clear the Reverse De La Riva hook, removing its rotational control and establishing Headquarters Position for systematic passing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

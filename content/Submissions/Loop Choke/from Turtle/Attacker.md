@@ -155,19 +155,19 @@ description: "The Loop Choke from Turtle sets the grip before any roll. Hold the
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Turtle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Turtle/Attacker"
     }
   ]
 }

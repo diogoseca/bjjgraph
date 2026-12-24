@@ -123,7 +123,7 @@ description: "When they try Counter Entry to Opponent's Leg against your ankle l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

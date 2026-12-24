@@ -161,7 +161,7 @@ description: "Guard Recovery from Triangle Control gets the trapped top player o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

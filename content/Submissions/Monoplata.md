@@ -27,7 +27,7 @@ description: "The Monoplata is a shoulder lock done with the legs. It works wher
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Monoplata", "item": "https://bjjgraph.org/Submissions/Monoplata" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Monoplata is a shoulder lock done with the legs. It works wher
   "@type": "DefinedTerm",
   "name": "Monoplata",
   "description": "The Monoplata is a guard-based shoulder-lock submission family that isolates the opponent's arm in a figure-four leg entanglement to apply rotational pressure on the shoulder joint, finishing where a standard omoplata is defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Guard Recovery from Double Unders answers a stack with both legs t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Double Unders", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Double-Unders" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Guard Recovery from Double Unders answers a stack with both legs t
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Double Unders",
   "description": "Guard Recovery from Double Unders is the bottom player's defensive sequence of framing, hip-escaping, and sequentially extracting both trapped legs to break the bilateral-underhook stack and reclaim closed or open guard before the pass completes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

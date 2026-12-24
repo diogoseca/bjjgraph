@@ -27,8 +27,8 @@ description: "In the Ten Finger Guillotine from Guillotine Control, the head is 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine-from-Guillotine-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine from Guillotine Control", "item": "https://bjjgraph.org/Submissions/Ten-Finger-Guillotine/from-Guillotine-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "In the Ten Finger Guillotine from Guillotine Control, the head is 
   "@type": "DefinedTerm",
   "name": "Ten Finger Guillotine from Guillotine Control",
   "description": "The Ten Finger Guillotine from Guillotine Control is a blood choke finished by interlacing all ten fingers around an opponent's already-controlled neck, exploiting the pre-established head control to set choking depth before locking the strongest possible grip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

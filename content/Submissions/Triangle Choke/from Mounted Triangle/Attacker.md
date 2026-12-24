@@ -155,19 +155,19 @@ description: "The Triangle Choke from Mounted Triangle starts with a leg over th
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Mounted Triangle",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Mounted-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Mounted-Triangle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Mounted-Triangle/Attacker"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "The Re-pull Half Guard from Dogfight is a chosen retreat when the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Re-pull Half Guard from Dogfight", "item": "https://bjjgraph.org/Transitions/Re-pull-Half-Guard-from-Dogfight" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Re-pull Half Guard from Dogfight is a chosen retreat when the 
   "@type": "DefinedTerm",
   "name": "Re-pull Half Guard from Dogfight",
   "description": "The Re-pull Half Guard from Dogfight is a deliberate, frame-first retreat in which the bottom player disengages a deteriorating dogfight scramble and re-establishes a structured half guard—knee shield and distance intact—rather than being driven flat.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

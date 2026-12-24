@@ -27,7 +27,7 @@ description: "Stack Pass Over Lapel Barrier folds them instead of clearing the l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass Over Lapel Barrier", "item": "https://bjjgraph.org/Transitions/Stack-Pass-Over-Lapel-Barrier" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Stack Pass Over Lapel Barrier folds them instead of clearing the l
   "@type": "DefinedTerm",
   "name": "Stack Pass Over Lapel Barrier",
   "description": "Stack Pass Over Lapel Barrier is a high-pressure gi guard pass that defeats lapel guard by driving the opponent's knees toward their face, compressing their spine to nullify the fabric entanglement and complete the pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

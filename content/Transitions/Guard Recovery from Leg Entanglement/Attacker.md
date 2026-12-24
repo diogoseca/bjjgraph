@@ -155,7 +155,7 @@ description: "Guard Recovery from Leg Entanglement protects the heel, plants a f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

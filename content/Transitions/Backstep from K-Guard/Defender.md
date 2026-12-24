@@ -121,7 +121,7 @@ description: "Stop a Backstep from K-Guard by pulling their leg across with your
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

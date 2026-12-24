@@ -27,8 +27,8 @@ description: "Seat Belt Control holds the back with one arm over the shoulder an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Seat Belt Control Back", "item": "https://bjjgraph.org/Positions/Seat-Belt-Control-Back" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Seat Belt Control Back", "item": "https://bjjgraph.org/Positions/Back-Control/Seat-Belt-Control-Back" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Seat Belt Control holds the back with one arm over the shoulder an
   "@type": "DefinedTerm",
   "name": "Seat Belt Control Back",
   "description": "Seat Belt Control is the dominant back-control configuration in which one arm crosses over the opponent's shoulder and the other threads under the far armpit, hands joined across the chest while both hooks pin the hips.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

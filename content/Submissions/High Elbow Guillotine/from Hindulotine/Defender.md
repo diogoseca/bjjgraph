@@ -121,19 +121,19 @@ description: "High Elbow Guillotine from Hindulotine (defender): A support elbow
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "High Elbow Guillotine from Hindulotine",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Hindulotine"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Hindulotine/Defender"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Hindulotine/Defender"
     }
   ]
 }

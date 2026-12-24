@@ -135,7 +135,7 @@ description: "Against Head Extraction to Posture, you hold the gogoplata. Lift y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

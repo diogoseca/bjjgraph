@@ -129,7 +129,7 @@ description: "On top against the X-Guard Sweep, drop your hips and widen your ba
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

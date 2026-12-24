@@ -129,19 +129,19 @@ description: "Defending the Loop Choke from Mount begins before their hand slide
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Mount",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Mount/Defender"
     }
   ]
 }

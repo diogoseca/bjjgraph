@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "training", "investing-in-loss"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Make a bad round useful", "item": "https://bjjgraph.org/Learning/Investing-in-Loss"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "training", "investing-in-loss"]
   "@type": "DefinedTerm",
   "name": "Make a bad round useful",
   "description": "A lost exchange becomes useful when you can identify what happened and set up a better attempt at the same problem.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

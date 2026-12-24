@@ -155,19 +155,19 @@ description: "Baseball Bat Choke from Knee on Belly: while they fight your knee 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Baseball Bat Choke from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke-from-Knee-on-Belly/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke/from-Knee-on-Belly/Attacker"
     }
   ]
 }

@@ -149,19 +149,19 @@ description: "The Armbar from Guard attacks the elbow from your back: pull the a
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Guard",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Guard/Attacker"
     }
   ]
 }

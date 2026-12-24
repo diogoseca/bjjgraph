@@ -27,7 +27,7 @@ description: "The Lumberjack Sweep works from the underhook in half guard. Dig i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lumberjack Sweep", "item": "https://bjjgraph.org/Transitions/Lumberjack-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Lumberjack Sweep works from the underhook in half guard. Dig i
   "@type": "DefinedTerm",
   "name": "Lumberjack Sweep",
   "description": "The Lumberjack Sweep is a half guard bottom sweep that uses a deep far-side underhook and an explosive chopping hip elevation to off-balance a forward-pressuring opponent and rotate them over into side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

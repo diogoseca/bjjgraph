@@ -155,7 +155,7 @@ description: "Turn into Opponent from Back is an escape: scoot your hips to the 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

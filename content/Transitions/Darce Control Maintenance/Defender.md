@@ -121,7 +121,7 @@ description: "As Darce Control Maintenance settles on you, work your trapped arm
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

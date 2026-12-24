@@ -155,7 +155,7 @@ description: "The Whip-up Sweep uses their forward pressure. From Lockdown, exte
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

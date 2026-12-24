@@ -155,7 +155,7 @@ description: "Guard Pass from Williams Guard starts by rotating your trapped arm
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

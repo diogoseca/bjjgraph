@@ -27,7 +27,7 @@ description: "The Russian Lasso Sweep turns your lasso leg into a fulcrum. Colla
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Russian Lasso Sweep", "item": "https://bjjgraph.org/Transitions/Russian-Lasso-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Russian Lasso Sweep turns your lasso leg into a fulcrum. Colla
   "@type": "DefinedTerm",
   "name": "Russian Lasso Sweep",
   "description": "The Russian Lasso Sweep is a rotational gi sweep from Russian Leg Lasso guard that turns the deep lasso into a fulcrum and, with coordinated collar and sleeve grips, topples the passer into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

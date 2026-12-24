@@ -27,7 +27,7 @@ description: "Inversion to Turtle leaves Ushiro Ashi-Garami by turning all the w
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inversion to Turtle", "item": "https://bjjgraph.org/Transitions/Inversion-to-Turtle" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Inversion to Turtle leaves Ushiro Ashi-Garami by turning all the w
   "@type": "DefinedTerm",
   "name": "Inversion to Turtle",
   "description": "Inversion to Turtle is a defensive escape from Ushiro Ashi-Garami in which the trapped player commits to a full hip rotation, stripping the leg entanglement to land in turtle and trading imminent heel hook danger for manageable back exposure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

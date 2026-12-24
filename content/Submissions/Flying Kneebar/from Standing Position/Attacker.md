@@ -155,19 +155,19 @@ description: "With the Flying Kneebar from Standing Position, jump off your back
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Flying Kneebar from Standing Position",
-      "item": "https://bjjgraph.org/Submissions/Flying-Kneebar-from-Standing-Position"
+      "item": "https://bjjgraph.org/Submissions/Flying-Kneebar/from-Standing-Position"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Flying-Kneebar-from-Standing-Position/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Flying-Kneebar/from-Standing-Position/Attacker"
     }
   ]
 }

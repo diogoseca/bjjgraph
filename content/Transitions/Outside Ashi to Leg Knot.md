@@ -28,7 +28,7 @@ description: "Outside Ashi to Leg Knot weaves your legs through theirs. Pinch th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Outside Ashi to Leg Knot", "item": "https://bjjgraph.org/Transitions/Outside-Ashi-to-Leg-Knot" }
   ]
 }
@@ -45,7 +45,7 @@ description: "Outside Ashi to Leg Knot weaves your legs through theirs. Pinch th
   "@type": "DefinedTerm",
   "name": "Outside Ashi to Leg Knot",
   "description": "The Outside Ashi to Leg Knot is a leg-lock entry in which the top player, controlling the opponent's leg in outside ashi-garami, weaves their own legs across and through the opponent's to consolidate the knotted crossed-leg entanglement and unlock heel hook and saddle attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

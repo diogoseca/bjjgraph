@@ -155,7 +155,7 @@ description: "Recover Full Guard from Quarter Guard brings you back to Half Guar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Double Sleeve Guard is a gi open guard where the bottom player hol
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Double Sleeve Guard", "item": "https://bjjgraph.org/Positions/Double-Sleeve-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Double Sleeve Guard is a gi open guard where the bottom player hol
   "@type": "DefinedTerm",
   "name": "Double Sleeve Guard",
   "description": "Double Sleeve Guard is a gi-based open guard where the bottom player grips both of the opponent's sleeve cuffs while framing with the feet on the hips or biceps, shutting down upper-body grips to set up sweeps and guard transitions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

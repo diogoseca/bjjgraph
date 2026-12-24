@@ -27,7 +27,7 @@ description: "Cross Body to Back Control takes the seatbelt from a side-on ride 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Body to Back Control", "item": "https://bjjgraph.org/Transitions/Cross-Body-to-Back-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Cross Body to Back Control takes the seatbelt from a side-on ride 
   "@type": "DefinedTerm",
   "name": "Cross Body to Back Control",
   "description": "Cross Body to Back Control is the turtle-attack transition where the top player rotates from the perpendicular cross body ride into parallel back control, threading hooks and locking the seatbelt while preserving unbroken chest-to-back pressure throughout.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "The Kimura from Overhook Control starts with their arm already tra
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Overhook Control", "item": "https://bjjgraph.org/Submissions/Kimura-from-Overhook-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Overhook Control", "item": "https://bjjgraph.org/Submissions/Kimura/from-Overhook-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kimura from Overhook Control starts with their arm already tra
   "@type": "DefinedTerm",
   "name": "Kimura from Overhook Control",
   "description": "The Kimura from Overhook Control is a figure-four shoulder lock executed by converting an established whizzer/overhook arm wrap into forced internal rotation, attacking the rotator cuff and shoulder capsule from top, turtle, clinch, and half-guard contexts.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

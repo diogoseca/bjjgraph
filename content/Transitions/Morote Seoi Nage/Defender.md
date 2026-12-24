@@ -129,7 +129,7 @@ description: "Against Morote Seoi Nage, stand tall with hips back and refuse the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

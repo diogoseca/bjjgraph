@@ -155,7 +155,7 @@ description: "With the Lapel Strip from Worm Guard you free your own leg. Break 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

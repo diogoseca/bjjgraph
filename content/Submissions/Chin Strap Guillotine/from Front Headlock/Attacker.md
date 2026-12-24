@@ -155,19 +155,19 @@ description: "The Chin Strap Guillotine puts their head to one side of you and y
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Chin Strap Guillotine from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine-from-Front-Headlock/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine/from-Front-Headlock/Attacker"
     }
   ]
 }

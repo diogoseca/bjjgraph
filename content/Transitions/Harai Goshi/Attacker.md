@@ -149,7 +149,7 @@ description: "Harai Goshi is your hip throw from standing. Take the grips, step 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

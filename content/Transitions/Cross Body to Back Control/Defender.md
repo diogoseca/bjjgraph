@@ -129,7 +129,7 @@ description: "Stopping Cross Body to Back Control, act while they rotate: keep e
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

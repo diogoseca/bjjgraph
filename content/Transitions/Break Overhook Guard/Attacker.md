@@ -155,7 +155,7 @@ description: "To Break Overhook Guard, spread your knees, catch the overhooking 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

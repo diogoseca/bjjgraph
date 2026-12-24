@@ -140,13 +140,13 @@ description: "Omoplata Control Bottom drives your hips toward the trapped should
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Omoplata-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Omoplata-Control/Bottom"
     }
   ]
 }

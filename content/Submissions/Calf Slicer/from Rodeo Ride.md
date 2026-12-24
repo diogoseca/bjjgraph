@@ -27,8 +27,8 @@ description: "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled op
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Rodeo Ride", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Rodeo-Ride" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Rodeo Ride", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Rodeo-Ride" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled op
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Rodeo Ride",
   "description": "The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone while hyperextending the knee until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

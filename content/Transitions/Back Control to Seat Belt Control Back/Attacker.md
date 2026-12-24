@@ -155,7 +155,7 @@ description: "With Back Control to Seat Belt Control Back, keep your chest glued
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

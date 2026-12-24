@@ -27,7 +27,7 @@ description: "The Anaconda Choke locks their neck and near arm in one loop of yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda Choke", "item": "https://bjjgraph.org/Transitions/Anaconda-Choke" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Anaconda Choke locks their neck and near arm in one loop of yo
   "@type": "DefinedTerm",
   "name": "Anaconda Choke",
   "description": "The Anaconda Choke is a no-gi blood strangle finished from the front headlock by threading your choking arm under the opponent's near armpit and around their neck, then gator-rolling to compress the carotids against their own trapped shoulder.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

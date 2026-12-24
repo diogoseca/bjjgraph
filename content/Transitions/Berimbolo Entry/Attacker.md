@@ -149,7 +149,7 @@ description: "To run the Berimbolo Entry, set a deep hook, pull their far hip as
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

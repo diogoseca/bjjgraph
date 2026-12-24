@@ -155,7 +155,7 @@ description: "Knee Extraction is your way out of an ankle lock. Bend the knee ea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

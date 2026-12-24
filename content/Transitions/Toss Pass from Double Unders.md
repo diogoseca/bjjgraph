@@ -27,7 +27,7 @@ description: "Faster than a stack, the Toss Pass from Double Unders presses into
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Toss Pass from Double Unders", "item": "https://bjjgraph.org/Transitions/Toss-Pass-from-Double-Unders" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Faster than a stack, the Toss Pass from Double Unders presses into
   "@type": "DefinedTerm",
   "name": "Toss Pass from Double Unders",
   "description": "The Toss Pass from Double Unders is an explosive guard pass in which the top player uses bilateral underhook control to fling the opponent's trapped legs laterally to one side, clearing them to land directly in side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

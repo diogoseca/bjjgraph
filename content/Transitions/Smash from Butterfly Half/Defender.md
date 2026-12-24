@@ -129,7 +129,7 @@ description: "From the bottom, Smash from Butterfly Half must be met early. Lift
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

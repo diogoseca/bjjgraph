@@ -129,7 +129,7 @@ description: "Defending the Knee Slice Despite Lapel, keep tension in the lapel.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

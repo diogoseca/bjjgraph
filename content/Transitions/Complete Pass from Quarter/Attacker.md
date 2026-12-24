@@ -155,7 +155,7 @@ description: "The Complete Pass from Quarter is for you on top: push out any kne
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

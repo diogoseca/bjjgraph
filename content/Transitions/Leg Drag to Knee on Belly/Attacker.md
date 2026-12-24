@@ -149,7 +149,7 @@ description: "Leg Drag to Knee on Belly trades the pin on their leg for a knee o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -149,7 +149,7 @@ description: "The Hook Sweep from Butterfly Guard uses your grips to break their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

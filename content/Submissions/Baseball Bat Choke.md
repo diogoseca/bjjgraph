@@ -28,7 +28,7 @@ description: "The Baseball Bat Choke crosses your hands on the collar as if they
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Baseball Bat Choke", "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke" }
   ]
 }
@@ -89,7 +89,7 @@ description: "The Baseball Bat Choke crosses your hands on the collar as if they
   "@type": "DefinedTerm",
   "name": "Baseball Bat Choke",
   "description": "The Baseball Bat Choke is a gi blood choke that scissors the carotid arteries using crossed, baseball-bat-style collar grips, finished from dominant top pins such as side control, knee-on-belly, north-south, and turtle.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

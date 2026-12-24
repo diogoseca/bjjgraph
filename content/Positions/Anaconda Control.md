@@ -27,7 +27,7 @@ description: "Anaconda Control is a front headlock hold: the top player's arms c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Anaconda Control", "item": "https://bjjgraph.org/Positions/Anaconda-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Anaconda Control is a front headlock hold: the top player's arms c
   "@type": "DefinedTerm",
   "name": "Anaconda Control",
   "description": "Anaconda Control is a front-headlock submission position where the top player threads an arm under the opponent's near armpit and around the neck, clasping hands into a constricting loop that threatens the anaconda choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

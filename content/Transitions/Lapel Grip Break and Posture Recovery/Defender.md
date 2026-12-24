@@ -129,7 +129,7 @@ description: "From Ringworm Guard, resist the Lapel Grip Break and Posture Recov
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

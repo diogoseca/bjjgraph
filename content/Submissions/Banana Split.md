@@ -27,7 +27,7 @@ description: "The Banana Split pulls the legs apart from the truck or the lockdo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Banana Split", "item": "https://bjjgraph.org/Submissions/Banana-Split" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Banana Split pulls the legs apart from the truck or the lockdo
   "@type": "DefinedTerm",
   "name": "Banana Split",
   "description": "The Banana Split is a compression submission that pries an opponent's legs apart from the truck or lockdown, over-stretching the hip adductors and groin beyond their range until the splitting pressure forces a tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

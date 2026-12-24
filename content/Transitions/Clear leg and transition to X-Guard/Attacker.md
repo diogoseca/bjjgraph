@@ -149,7 +149,7 @@ description: "Clear leg and transition to X-Guard starts in Leg Knot: grip their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

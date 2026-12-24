@@ -149,7 +149,7 @@ description: "The Darce Setup takes you from a front headlock to Darce Control: 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

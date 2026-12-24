@@ -155,7 +155,7 @@ description: "In the Straight Footlock your knees pinch and the hips do the fini
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

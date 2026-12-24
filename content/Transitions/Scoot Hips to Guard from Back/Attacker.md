@@ -161,7 +161,7 @@ description: "Scoot Hips to Guard from Back: protect your neck, strip the seat b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

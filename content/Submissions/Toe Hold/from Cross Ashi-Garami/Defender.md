@@ -121,19 +121,19 @@ description: "Defend the toe hold from cross ashi-garami with early recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Cross Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Cross-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Cross-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Cross-Ashi-Garami/Defender"
     }
   ]
 }

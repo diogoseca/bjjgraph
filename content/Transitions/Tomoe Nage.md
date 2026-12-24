@@ -28,7 +28,7 @@ description: "With collar and sleeve grips, Tomoe Nage pulls them forward as you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Tomoe Nage", "item": "https://bjjgraph.org/Transitions/Tomoe-Nage" }
   ]
 }
@@ -67,7 +67,7 @@ description: "With collar and sleeve grips, Tomoe Nage pulls them forward as you
   "@type": "DefinedTerm",
   "name": "Tomoe Nage",
   "description": "Tomoe Nage is a judo sacrifice throw where you drop to your back and plant a foot on the opponent's hip or lower abdomen to launch them overhead in a circular arc, landing in closed guard or following through to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "The Can Opener from Closed Guard pulls the head down with laced fi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Can Opener from Closed Guard", "item": "https://bjjgraph.org/Submissions/Can-Opener-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Can Opener from Closed Guard", "item": "https://bjjgraph.org/Submissions/Can-Opener/from-Closed-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Can Opener from Closed Guard pulls the head down with laced fi
   "@type": "DefinedTerm",
   "name": "Can Opener from Closed Guard",
   "description": "The Can Opener from Closed Guard is a banned cervical neck crank where the top player clasps both hands behind the trapped opponent's head and curls it forward, compressing the spine to force a guard opening or tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

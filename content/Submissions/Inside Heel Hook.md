@@ -27,7 +27,7 @@ description: "The Inside Heel Hook turns the heel inward from Inside Ashi-Garami
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Inside Heel Hook", "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook" }
   ]
 }
@@ -99,7 +99,7 @@ description: "The Inside Heel Hook turns the heel inward from Inside Ashi-Garami
   "@type": "DefinedTerm",
   "name": "Inside Heel Hook",
   "description": "The Inside Heel Hook is a rotational leg lock applied from inside leg entanglements like Inside Ashi-Garami and the Saddle, twisting the heel inward to torque the knee's ligaments (ACL, MCL, LCL) for a fast, low-warning finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

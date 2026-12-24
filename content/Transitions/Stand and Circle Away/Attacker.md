@@ -155,7 +155,7 @@ description: "Stand and Circle Away starts with your chin tucked and hands fight
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

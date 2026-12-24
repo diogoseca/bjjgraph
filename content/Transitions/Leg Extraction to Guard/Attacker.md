@@ -149,7 +149,7 @@ description: "Leg Extraction to Guard peels their legs off in turn. With your fo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

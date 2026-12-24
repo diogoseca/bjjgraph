@@ -27,7 +27,7 @@ description: "Escape Reverse Half Guard turns you back toward your opponent. Fra
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Reverse Half Guard", "item": "https://bjjgraph.org/Transitions/Escape-Reverse-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Escape Reverse Half Guard turns you back toward your opponent. Fra
   "@type": "DefinedTerm",
   "name": "Escape Reverse Half Guard",
   "description": "Escape Reverse Half Guard is a bottom-player guard-recovery transition that combines hip framing with explosive rotation to turn out of the back-exposed inverted half guard and re-establish a facing standard half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

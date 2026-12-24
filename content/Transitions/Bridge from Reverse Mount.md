@@ -27,7 +27,7 @@ description: "Bridge from Reverse Mount displaces a top player who faces your le
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge from Reverse Mount", "item": "https://bjjgraph.org/Transitions/Bridge-from-Reverse-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Bridge from Reverse Mount displaces a top player who faces your le
   "@type": "DefinedTerm",
   "name": "Bridge from Reverse Mount",
   "description": "Bridge from Reverse Mount is a bottom escape that uses an angled, explosive hip bridge to displace a backward-facing top opponent and turn face-down into turtle, trading a pinned reverse mount for a more recoverable defensive base.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -129,7 +129,7 @@ description: "Defending the Arm Triangle from Front Headlock, reach your near ar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "With the Triangle Choke from Mounted Triangle, gravity helps you. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Mounted Triangle", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Mounted-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Mounted Triangle", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Mounted-Triangle" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "With the Triangle Choke from Mounted Triangle, gravity helps you. 
   "@type": "DefinedTerm",
   "name": "Triangle Choke from Mounted Triangle",
   "description": "Triangle Choke from Mounted Triangle is a top-position blood choke where the attacker, mounted with one leg over the opponent's shoulder and that arm trapped, squeezes a figure-four lock to compress both carotid arteries until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

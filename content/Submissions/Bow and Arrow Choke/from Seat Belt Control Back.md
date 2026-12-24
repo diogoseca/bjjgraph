@@ -27,8 +27,8 @@ description: "The Bow and Arrow Choke from Seat Belt Control Back swaps the seat
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Seat-Belt-Control-Back" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Seat-Belt-Control-Back" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Bow and Arrow Choke from Seat Belt Control Back swaps the seat
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Seat Belt Control Back",
   "description": "The Bow and Arrow Choke from Seat Belt Control Back is a gi strangle that converts the seat belt grip into a deep cross-collar lapel grip, then drives opposing leg-and-collar extension to scissor both carotid arteries shut from back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

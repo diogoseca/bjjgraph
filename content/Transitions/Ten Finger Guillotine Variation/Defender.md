@@ -129,7 +129,7 @@ description: "Your chance against the Ten Finger Guillotine Variation is the mom
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

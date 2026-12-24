@@ -140,13 +140,13 @@ description: "Technical Mount Top posts one leg out, shin square to their body, 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Technical Mount Top",
-      "item": "https://bjjgraph.org/Positions/Technical-Mount-Top"
+      "item": "https://bjjgraph.org/Positions/Mount/Technical-Mount/Top"
     }
   ]
 }

@@ -156,7 +156,7 @@ description: "Tomoe Nage is a sacrifice throw from standing. Grip the collar, si
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

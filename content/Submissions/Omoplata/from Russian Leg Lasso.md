@@ -27,8 +27,8 @@ description: "The Omoplata from Russian Leg Lasso starts with your leg already t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Russian Leg Lasso", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Russian-Leg-Lasso" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Russian Leg Lasso", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Russian-Leg-Lasso" }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ description: "The Omoplata from Russian Leg Lasso starts with your leg already t
   "@type": "DefinedTerm",
   "name": "Omoplata from Russian Leg Lasso",
   "description": "The omoplata from Russian Leg Lasso is a shoulder lock that converts the deep lasso's already-threaded leg into an omoplata, pivoting the hips perpendicular to trap and internally rotate the opponent's controlled arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

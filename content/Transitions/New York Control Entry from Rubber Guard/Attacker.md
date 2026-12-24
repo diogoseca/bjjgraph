@@ -155,7 +155,7 @@ description: "New York Control Entry from Rubber Guard starts with their arm tra
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

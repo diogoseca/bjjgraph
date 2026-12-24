@@ -155,19 +155,19 @@ description: "Your ribcage in North-South holds their elbow while your hands bui
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from North-South",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-North-South"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-North-South"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-North-South/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-North-South/Attacker"
     }
   ]
 }

@@ -155,7 +155,7 @@ description: "Crucifix from Turtle is for you on top: control the near arm, hook
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

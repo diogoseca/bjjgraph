@@ -27,7 +27,7 @@ description: "The Stack Pass opens Closed Guard, drives their knees toward their
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass", "item": "https://bjjgraph.org/Transitions/Stack-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Stack Pass opens Closed Guard, drives their knees toward their
   "@type": "DefinedTerm",
   "name": "Stack Pass",
   "description": "The Stack Pass is a top-pressure guard pass that drives the opponent's knees over their shoulders to invert their spine, neutralizing hip mobility and clearing the legs into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

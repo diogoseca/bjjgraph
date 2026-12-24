@@ -129,7 +129,7 @@ description: "On top in 50-50 Guard, you meet Extract legs and stand up by attac
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

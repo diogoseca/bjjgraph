@@ -149,7 +149,7 @@ description: "Go from Mounted Crucifix to S Mount by turning your hips and movin
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

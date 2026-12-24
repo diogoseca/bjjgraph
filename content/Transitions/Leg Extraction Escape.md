@@ -27,7 +27,7 @@ description: "The Leg Extraction Escape leaves Gogoplata Control. Push the hips 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction Escape", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-Escape" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Leg Extraction Escape leaves Gogoplata Control. Push the hips 
   "@type": "DefinedTerm",
   "name": "Leg Extraction Escape",
   "description": "The Leg Extraction Escape is a systematic defense against Gogoplata Control where the trapped top player neutralizes the foot-behind-head anchor, drives the hips down, and slides the head laterally free to recover Half Guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

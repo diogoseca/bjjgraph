@@ -129,7 +129,7 @@ description: "From the top of Leg Knot, you stop Counter-entangle to 50-50 Guard
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

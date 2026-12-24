@@ -129,7 +129,7 @@ description: "Countering Hip Escape to Turtle, you squeeze harder as they turn t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,8 +27,8 @@ description: "The Electric Chair attacks the hip and groin from the lockdown. Un
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Electric Chair from Electric Chair", "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Electric-Chair" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Electric Chair from Electric Chair", "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Electric-Chair" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Electric Chair attacks the hip and groin from the lockdown. Un
   "@type": "DefinedTerm",
   "name": "Electric Chair from Electric Chair",
   "description": "The Electric Chair is a 10th Planet lockdown half-guard submission that hyperabducts the opponent's trapped leg through combined lockdown, deep underhook, and far-ankle control, forcing a tap with intense pressure on the hip joint, adductors, and groin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -123,7 +123,7 @@ description: "Your chance against the Fallback to Inside Ashi-Garami is the loos
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

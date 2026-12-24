@@ -129,7 +129,7 @@ description: "Defending Leg Drag to Inside Ashi, straighten your trapped leg as 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

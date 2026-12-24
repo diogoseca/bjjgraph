@@ -149,19 +149,19 @@ description: "The Rolling Omoplata from Omoplata Control turns a scramble or fai
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rolling Omoplata from Omoplata Control",
-      "item": "https://bjjgraph.org/Submissions/Rolling-Omoplata-from-Omoplata-Control"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/Rolling-Omoplata-from-Omoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Rolling-Omoplata-from-Omoplata-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/Rolling-Omoplata-from-Omoplata-Control/Attacker"
     }
   ]
 }

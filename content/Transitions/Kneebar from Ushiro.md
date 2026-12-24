@@ -27,7 +27,7 @@ description: "The Kneebar from Ushiro Ashi-Garami comes when the opponent straig
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kneebar from Ushiro", "item": "https://bjjgraph.org/Transitions/Kneebar-from-Ushiro" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Kneebar from Ushiro Ashi-Garami comes when the opponent straig
   "@type": "DefinedTerm",
   "name": "Kneebar from Ushiro",
   "description": "Kneebar from Ushiro is a leg-lock transition out of reversed ushiro ashi-garami that hyperextends the opponent's knee when their heel-hook defense straightens the trapped leg, weaponizing the very posture used to protect the heel.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

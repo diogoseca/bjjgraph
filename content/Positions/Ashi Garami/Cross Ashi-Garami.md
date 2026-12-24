@@ -27,8 +27,8 @@ description: "Cross Ashi-Garami crosses the legs over a trapped leg in a figure-
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Cross Ashi-Garami", "item": "https://bjjgraph.org/Positions/Cross-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Cross Ashi-Garami", "item": "https://bjjgraph.org/Positions/Ashi-Garami/Cross-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Cross Ashi-Garami crosses the legs over a trapped leg in a figure-
   "@type": "DefinedTerm",
   "name": "Cross Ashi-Garami",
   "description": "Cross Ashi-Garami is a crossed-leg entanglement where the top player's legs cross over the opponent's trapped leg, forming a figure-four wedge that maximizes rotational control for heel hooks while sharply limiting the bottom player's escape options.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

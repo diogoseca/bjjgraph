@@ -155,19 +155,19 @@ description: "Belly Down Armbar from Open Guard: put two hands on the reaching a
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Open Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Open-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Open-Guard/Attacker"
     }
   ]
 }

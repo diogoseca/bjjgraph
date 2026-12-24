@@ -27,7 +27,7 @@ description: "A Bull Pass from Seated grips both of their legs at the knees or s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bull Pass from Seated", "item": "https://bjjgraph.org/Transitions/Bull-Pass-from-Seated" }
   ]
 }
@@ -66,7 +66,7 @@ description: "A Bull Pass from Seated grips both of their legs at the knees or s
   "@type": "DefinedTerm",
   "name": "Bull Pass from Seated",
   "description": "The Bull Pass from Seated is a pressure-based guard pass where the top player grips both of a seated opponent's legs and drives them forcefully to one side while advancing the hips and chest past the leg line into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

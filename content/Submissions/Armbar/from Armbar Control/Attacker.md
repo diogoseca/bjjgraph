@@ -155,19 +155,19 @@ description: "On the Armbar from Armbar Control, your hips rise while your hands
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Armbar Control",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Armbar-Control"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Armbar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Armbar-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Armbar-Control/Attacker"
     }
   ]
 }

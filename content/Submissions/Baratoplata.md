@@ -27,7 +27,7 @@ description: "The Baratoplata, a shoulder lock of the omoplata family, weaves yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Baratoplata", "item": "https://bjjgraph.org/Submissions/Baratoplata" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Baratoplata, a shoulder lock of the omoplata family, weaves yo
   "@type": "DefinedTerm",
   "name": "Baratoplata",
   "description": "The Baratoplata is a 10th Planet shoulder lock that weaves the attacker's arm through the opponent's trapped arm and levers the shoulder past its range from rubber guard, functioning as the omoplata's harder-to-defend cousin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

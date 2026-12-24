@@ -149,7 +149,7 @@ description: "The Ringworm Guard Entry builds on your worm guard wrap. Grip thei
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

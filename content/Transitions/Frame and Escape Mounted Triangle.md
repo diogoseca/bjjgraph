@@ -27,7 +27,7 @@ description: "You escape a Mounted Triangle by framing on their hip and thigh an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Escape Mounted Triangle", "item": "https://bjjgraph.org/Transitions/Frame-and-Escape-Mounted-Triangle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "You escape a Mounted Triangle by framing on their hip and thigh an
   "@type": "DefinedTerm",
   "name": "Frame and Escape Mounted Triangle",
   "description": "Frame and Escape Mounted Triangle is a bottom-position defense that uses structural forearm frames against the opponent's hip and thigh combined with directional hip escapes toward the trapped arm to open the triangle angle and recover half or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

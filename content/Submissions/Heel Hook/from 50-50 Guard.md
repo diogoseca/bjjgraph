@@ -27,8 +27,8 @@ description: "From 50-50 Guard, the Heel Hook starts with winning the inside leg
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from 50-50 Guard", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-50-50-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from 50-50 Guard", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-50-50-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "From 50-50 Guard, the Heel Hook starts with winning the inside leg
   "@type": "DefinedTerm",
   "name": "Heel Hook from 50-50 Guard",
   "description": "The heel hook from 50-50 Guard is a rotational leg lock that attacks the knee ligaments by cupping and twisting the opponent's exposed heel, demanding the attacker first win inside position in the symmetrical entanglement before finishing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

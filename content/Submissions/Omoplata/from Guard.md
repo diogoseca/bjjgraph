@@ -27,8 +27,8 @@ description: "The Omoplata from Guard starts in Overhook Guard. Break the postur
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Guard", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Guard", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Omoplata from Guard starts in Overhook Guard. Break the postur
   "@type": "DefinedTerm",
   "name": "Omoplata from Guard",
   "description": "The Omoplata from Guard is a bottom-guard shoulder lock that traps the opponent's arm with your legs and rotates their shoulder through forward hip extension, doubling as a high-percentage sweep and back-take launchpad.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

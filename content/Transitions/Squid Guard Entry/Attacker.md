@@ -149,7 +149,7 @@ description: "The Squid Guard Entry is timed to a pressure pass. As they drive i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

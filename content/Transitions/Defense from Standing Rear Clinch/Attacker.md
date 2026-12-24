@@ -155,7 +155,7 @@ description: "Defense from Standing Rear Clinch starts at their clasped hands. Y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

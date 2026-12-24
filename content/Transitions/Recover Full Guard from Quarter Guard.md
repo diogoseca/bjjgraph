@@ -27,7 +27,7 @@ description: "Recover Full Guard from Quarter Guard gets you back to Half Guard 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Recover Full Guard from Quarter Guard", "item": "https://bjjgraph.org/Transitions/Recover-Full-Guard-from-Quarter-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Recover Full Guard from Quarter Guard gets you back to Half Guard 
   "@type": "DefinedTerm",
   "name": "Recover Full Guard from Quarter Guard",
   "description": "Recover Full Guard from Quarter Guard is a guard-retention technique where the bottom player frames and hip-escapes from compromised quarter guard to reinsert the inside knee and re-establish functional half guard before the passer reaches side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

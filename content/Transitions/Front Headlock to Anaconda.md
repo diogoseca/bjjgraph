@@ -27,7 +27,7 @@ description: "From Front Headlock to Anaconda Control: drive the head down with 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Front Headlock to Anaconda", "item": "https://bjjgraph.org/Transitions/Front-Headlock-to-Anaconda" }
   ]
 }
@@ -66,7 +66,7 @@ description: "From Front Headlock to Anaconda Control: drive the head down with 
   "@type": "DefinedTerm",
   "name": "Front Headlock to Anaconda",
   "description": "Front Headlock to Anaconda is a finishing sequence where you thread your choking arm across a bent-over opponent's neck, trap their near arm inside the loop, and roll to lock the constricting anaconda choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

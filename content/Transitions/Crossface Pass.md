@@ -27,7 +27,7 @@ description: "The Crossface Pass drives your forearm across their jaw in Half Gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crossface Pass", "item": "https://bjjgraph.org/Transitions/Crossface-Pass" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Crossface Pass drives your forearm across their jaw in Half Gu
   "@type": "DefinedTerm",
   "name": "Crossface Pass",
   "description": "The Crossface Pass is a half-guard-top pressure pass that drives a forearm crossface across the opponent's jaw to flatten them and turn their head away, neutralizing frames while the trapped leg is extracted to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -140,13 +140,13 @@ description: "Cross Ashi-Garami Bottom has a leg caught between crossed legs, wi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Ashi-Garami Bottom",
-      "item": "https://bjjgraph.org/Positions/Cross-Ashi-Garami-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Cross-Ashi-Garami/Bottom"
     }
   ]
 }

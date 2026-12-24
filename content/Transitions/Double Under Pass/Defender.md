@@ -129,7 +129,7 @@ description: "Defend the Double Under Pass before their hands clasp: frame on th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

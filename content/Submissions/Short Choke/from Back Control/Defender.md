@@ -123,19 +123,19 @@ description: "Defending the Short Choke from Back Control is about their first g
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Back Control",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Back-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Back-Control/Defender"
     }
   ]
 }

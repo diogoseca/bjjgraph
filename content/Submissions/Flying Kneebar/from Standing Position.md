@@ -27,8 +27,8 @@ description: "The Flying Kneebar from Standing Position is timed to a forward st
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Flying Kneebar from Standing Position", "item": "https://bjjgraph.org/Submissions/Flying-Kneebar-from-Standing-Position" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Flying Kneebar from Standing Position", "item": "https://bjjgraph.org/Submissions/Flying-Kneebar/from-Standing-Position" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Flying Kneebar from Standing Position is timed to a forward st
   "@type": "DefinedTerm",
   "name": "Flying Kneebar from Standing Position",
   "description": "The Flying Kneebar is a dynamic leg-lock submission where the attacker leaps onto a standing opponent's leg and spins into a kneebar in mid-air, driving the hip behind the knee to hyperextend the joint and threaten the PCL, MCL, and LCL.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,8 +27,8 @@ description: "New York Control wraps a leg over the opponent's shoulder and lock
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "New York Control", "item": "https://bjjgraph.org/Positions/New-York-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "New York Control", "item": "https://bjjgraph.org/Positions/Rubber-Guard/New-York-Control" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "New York Control wraps a leg over the opponent's shoulder and lock
   "@type": "DefinedTerm",
   "name": "New York Control",
   "description": "New York Control is an advanced 10th Planet rubber guard position where the bottom player wraps one leg over the opponent's shoulder and locks a deep overhook, shutting down passes while threatening triangle, omoplata, and gogoplata finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

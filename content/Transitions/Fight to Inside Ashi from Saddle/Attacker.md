@@ -155,7 +155,7 @@ description: "Fight to Inside Ashi from Saddle is damage control: guard your hee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

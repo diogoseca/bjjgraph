@@ -155,7 +155,7 @@ description: "Execute the Posture Up from Triangle escape in BJJ. Step-by-step g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

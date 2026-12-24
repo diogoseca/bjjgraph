@@ -155,7 +155,7 @@ description: "The Jailbreak to Deep Half Entry turns your roll into a dive when 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

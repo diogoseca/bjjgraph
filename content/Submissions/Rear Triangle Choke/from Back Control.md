@@ -27,8 +27,8 @@ description: "The Rear Triangle Choke from Back Control begins with a rear naked
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Back-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Back-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Rear Triangle Choke from Back Control begins with a rear naked
   "@type": "DefinedTerm",
   "name": "Rear Triangle Choke from Back Control",
   "description": "The Rear Triangle Choke from Back Control is a blood choke where the attacker isolates one of the defender's arms and laces a leg across the neck, compressing both carotid arteries between thigh and trapped shoulder while retaining back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

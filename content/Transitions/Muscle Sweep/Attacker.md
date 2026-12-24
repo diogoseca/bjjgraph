@@ -149,7 +149,7 @@ description: "The Muscle Sweep needs their posture broken first. From Closed Gua
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

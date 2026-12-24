@@ -129,7 +129,7 @@ description: "Stopping Half Guard to Quarter Guard from the bottom: fight for th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

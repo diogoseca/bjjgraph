@@ -27,8 +27,8 @@ description: "From Mounted Crucifix, the Belly Down Armbar picks one of the arms
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mounted Crucifix", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Crucifix" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "From Mounted Crucifix, the Belly Down Armbar picks one of the arms
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Mounted Crucifix",
   "description": "The belly down armbar from mounted crucifix is a prone elbow lock where the attacker, already controlling both arms via leg entanglement, rotates face-down over an isolated arm to hyperextend the elbow against the pelvis.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

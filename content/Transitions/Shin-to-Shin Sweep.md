@@ -27,7 +27,7 @@ description: "The Shin-to-Shin Sweep combines your upper body pull with a rising
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shin-to-Shin Sweep", "item": "https://bjjgraph.org/Transitions/Shin-to-Shin-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Shin-to-Shin Sweep combines your upper body pull with a rising
   "@type": "DefinedTerm",
   "name": "Shin-to-Shin Sweep",
   "description": "The Shin-to-Shin Sweep is an off-balancing technique from shin-to-shin guard that converts the perpendicular shin connection into a sweeping lever, toppling a standing or based opponent directly to mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

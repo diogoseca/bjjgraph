@@ -27,7 +27,7 @@ description: "Front Headlock to Back circles you toward your choking arm while y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Front Headlock to Back", "item": "https://bjjgraph.org/Transitions/Front-Headlock-to-Back" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Front Headlock to Back circles you toward your choking arm while y
   "@type": "DefinedTerm",
   "name": "Front Headlock to Back",
   "description": "Front Headlock to Back is a top transition that converts front headlock control of a turtled or bent-over opponent into dominant back control by circling toward the choking-arm side, inserting hooks sequentially, then switching the headlock to a seat-belt harness.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

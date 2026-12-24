@@ -27,8 +27,8 @@ description: "The Heel Hook from Ashi Garami uses the outside entanglement. Capt
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Ashi Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Ashi Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ashi-Garami" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Heel Hook from Ashi Garami uses the outside entanglement. Capt
   "@type": "DefinedTerm",
   "name": "Heel Hook from Ashi Garami",
   "description": "The heel hook from Ashi Garami is a rotational leg-lock submission from the standard outside leg entanglement that twists the captured heel to stress the knee's cruciate and collateral ligaments, forcing a tap or opening advances up the leg-lock hierarchy.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

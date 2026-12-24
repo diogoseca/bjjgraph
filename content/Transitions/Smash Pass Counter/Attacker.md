@@ -149,7 +149,7 @@ description: "The Smash Pass Counter has you fall into the lapel wrap, turn thei
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -161,19 +161,19 @@ description: "The Toe Hold from Outside Ashi turns a trap on your leg into an at
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Outside Ashi",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Outside-Ashi"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Outside-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Outside-Ashi/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Outside-Ashi/Attacker"
     }
   ]
 }

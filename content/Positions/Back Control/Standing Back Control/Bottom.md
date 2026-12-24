@@ -140,13 +140,13 @@ description: "Standing Back Control Bottom is dangerous, but the hold is unstabl
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Standing Back Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Standing-Back-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Back-Control/Standing-Back-Control/Bottom"
     }
   ]
 }

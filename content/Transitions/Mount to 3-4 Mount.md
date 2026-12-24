@@ -27,7 +27,7 @@ description: "Mount to 3-4 Mount loads your weight on one knee, then slides the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount to 3-4 Mount", "item": "https://bjjgraph.org/Transitions/Mount-to-3-4-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Mount to 3-4 Mount loads your weight on one knee, then slides the 
   "@type": "DefinedTerm",
   "name": "Mount to 3-4 Mount",
   "description": "Mount to 3-4 Mount is a positional adjustment from standard mount where the top player extracts one leg and posts the foot outside the opponent's body, trading symmetric stability for faster entries to S-mount, armbars, and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

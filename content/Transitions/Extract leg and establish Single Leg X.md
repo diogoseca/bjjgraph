@@ -27,7 +27,7 @@ description: "When you Extract leg and establish Single Leg X, you relax the cau
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Extract leg and establish Single Leg X", "item": "https://bjjgraph.org/Transitions/Extract-leg-and-establish-Single-Leg-X" }
   ]
 }
@@ -44,7 +44,7 @@ description: "When you Extract leg and establish Single Leg X, you relax the cau
   "@type": "DefinedTerm",
   "name": "Extract leg and establish Single Leg X",
   "description": "Extract leg and establish Single Leg X is a defensive leg-entanglement transition from Leg Knot Bottom where you clear the trapped leg with limp-leg mechanics and immediately build Single Leg X-Guard, converting a compromised position into an offensive sweeping platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

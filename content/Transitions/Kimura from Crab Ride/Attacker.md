@@ -155,7 +155,7 @@ description: "On a turtled opponent, the Kimura from Crab Ride keeps your hook a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

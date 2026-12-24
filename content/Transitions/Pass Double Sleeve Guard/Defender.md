@@ -121,7 +121,7 @@ description: "To stop the pass on your Double Sleeve Guard, keep tension in both
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

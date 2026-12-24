@@ -27,8 +27,8 @@ description: "The Baseball Bat Choke from Knee on Belly grips both sides of thei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Baseball Bat Choke from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke-from-Knee-on-Belly" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Baseball Bat Choke from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke/from-Knee-on-Belly" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Baseball Bat Choke from Knee on Belly grips both sides of thei
   "@type": "DefinedTerm",
   "name": "Baseball Bat Choke from Knee on Belly",
   "description": "The Baseball Bat Choke from Knee on Belly is a gi blood choke that uses a same-direction double-collar grip and a spinning finish, weaponizing the position's diaphragm pressure to open the collar and compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

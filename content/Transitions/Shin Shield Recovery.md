@@ -27,7 +27,7 @@ description: "Shin Shield Recovery turns a Leg Hook under pressure into Knee Shi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shin Shield Recovery", "item": "https://bjjgraph.org/Transitions/Shin-Shield-Recovery" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Shin Shield Recovery turns a Leg Hook under pressure into Knee Shi
   "@type": "DefinedTerm",
   "name": "Shin Shield Recovery",
   "description": "Shin Shield Recovery is a half guard retention technique in which the bottom player threads their inside shin across the opponent's torso to build a load-bearing frame, stalling a developing pass and rebuilding to knee shield half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

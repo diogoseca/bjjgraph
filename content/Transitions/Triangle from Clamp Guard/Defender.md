@@ -121,7 +121,7 @@ description: "Facing the Triangle from Clamp Guard, posture up with your chin tu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

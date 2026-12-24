@@ -27,7 +27,7 @@ description: "With their arms under both your legs, the Sweep from Double Unders
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Double Unders", "item": "https://bjjgraph.org/Transitions/Sweep-from-Double-Unders" }
   ]
 }
@@ -66,7 +66,7 @@ description: "With their arms under both your legs, the Sweep from Double Unders
   "@type": "DefinedTerm",
   "name": "Sweep from Double Unders",
   "description": "The Sweep from Double Unders is a bottom-player counter-reversal that harnesses the passer's committed forward stacking pressure through overhead, lateral-bridge, or leg-hook mechanics to dump them and come up into Side Control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

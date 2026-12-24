@@ -28,7 +28,7 @@ description: "In the Hip Bump Sweep you trap one of their arms from Closed Guard
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Bump Sweep", "item": "https://bjjgraph.org/Transitions/Hip-Bump-Sweep" }
   ]
 }
@@ -100,7 +100,7 @@ description: "In the Hip Bump Sweep you trap one of their arms from Closed Guard
   "@type": "DefinedTerm",
   "name": "Hip Bump Sweep",
   "description": "The Hip Bump Sweep is a fundamental closed-guard reversal in which the bottom player traps one of the opponent's arms, sits up, and drives a hip into the opponent's torso to topple them sideways and land in mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

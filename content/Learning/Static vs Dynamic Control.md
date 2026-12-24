@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "control", "pinning", "transitions", "pressure", "top-
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Hold when you can, move when you need to", "item": "https://bjjgraph.org/Learning/Static-vs-Dynamic-Control"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "strategy", "control", "pinning", "transitions", "pressure", "top-
   "@type": "DefinedTerm",
   "name": "Hold when you can, move when you need to",
   "description": "Top control combines settling a useful pin with changing grips or position when the opponent’s escape makes that pin difficult to keep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

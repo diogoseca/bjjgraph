@@ -27,8 +27,8 @@ description: "The Toe Hold from Ushiro Ashi-Garami meets an opponent who has par
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Ushiro-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Ushiro-Ashi-Garami" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Toe Hold from Ushiro Ashi-Garami meets an opponent who has par
   "@type": "DefinedTerm",
   "name": "Toe Hold from Ushiro Ashi-Garami",
   "description": "The toe hold from ushiro ashi-garami is a rotational ankle lock applied from the reversed leg entanglement, using a figure-four foot grip to twist the trapped foot toward the opponent's outside hip when their inversion limits heel hook access.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

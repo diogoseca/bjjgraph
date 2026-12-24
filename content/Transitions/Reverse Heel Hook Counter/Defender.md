@@ -129,7 +129,7 @@ description: "Your heel hook attack can be turned around by the Reverse Heel Hoo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

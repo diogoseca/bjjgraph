@@ -27,7 +27,7 @@ description: "The Back Door Escape from Half Guard gives up the underhook fight 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Door Escape from Half Guard", "item": "https://bjjgraph.org/Transitions/Back-Door-Escape-from-Half-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Back Door Escape from Half Guard gives up the underhook fight 
   "@type": "DefinedTerm",
   "name": "Back Door Escape from Half Guard",
   "description": "The Back Door Escape from Half Guard is a bottom-player escape that abandons the underhook battle, turns away from a flattening top opponent, releases the leg entanglement, and exits to turtle to reset the positional exchange.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

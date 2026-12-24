@@ -27,7 +27,7 @@ description: "The Triangle Setup pulls their head down from Closed Guard, draws 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Setup", "item": "https://bjjgraph.org/Transitions/Triangle-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Triangle Setup pulls their head down from Closed Guard, draws 
   "@type": "DefinedTerm",
   "name": "Triangle Setup",
   "description": "Triangle Setup is the closed-guard attacking sequence that breaks the opponent's posture, isolates one arm across your centerline, and creates the angle and leg position needed to lock triangle control around their neck and trapped arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

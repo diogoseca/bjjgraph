@@ -27,8 +27,8 @@ description: "The Kimura from Gift Wrap uses an arm that is already trapped. Shi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Kimura from Gift Wrap uses an arm that is already trapped. Shi
   "@type": "DefinedTerm",
   "name": "Kimura from Gift Wrap",
   "description": "The Kimura from Gift Wrap is a figure-four shoulder lock that converts the already-trapped arm of the Gift Wrap back-control variation into a rotational submission, exploiting the pre-isolated limb to skip the usual grip-fighting phase.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

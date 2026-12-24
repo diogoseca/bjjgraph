@@ -161,7 +161,7 @@ description: "Saddle Entry from Outside Ashi starts with your leg caught. Grip t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

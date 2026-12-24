@@ -27,7 +27,7 @@ description: "The Butterfly Pass keeps a wide base and presses your chest forwar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Pass", "item": "https://bjjgraph.org/Transitions/Butterfly-Pass" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Butterfly Pass keeps a wide base and presses your chest forwar
   "@type": "DefinedTerm",
   "name": "Butterfly Pass",
   "description": "The Butterfly Pass is a top guard-passing technique that defeats butterfly guard by combining a wide, sweep-resistant base with forward chest pressure to systematically flatten the opponent's elevation hooks before advancing to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

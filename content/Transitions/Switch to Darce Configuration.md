@@ -27,7 +27,7 @@ description: "Switch to Darce Configuration answers a top player lifting out of 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Switch to Darce Configuration", "item": "https://bjjgraph.org/Transitions/Switch-to-Darce-Configuration" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Switch to Darce Configuration answers a top player lifting out of 
   "@type": "DefinedTerm",
   "name": "Switch to Darce Configuration",
   "description": "From bottom Buggy Choke, when the top player postures or presses up to escape, keep the head and arm, reach the far hand under their stomach, let go of the leg and come out from under to their head: a front headlock, where the D'Arce is attacked next.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -155,19 +155,19 @@ description: "With the Ezekiel Choke from Closed Guard, you give up posture to a
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ezekiel Choke from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Closed-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Closed-Guard/Attacker"
     }
   ]
 }

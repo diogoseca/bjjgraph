@@ -113,7 +113,7 @@ description: "Counter the heel strip defense when attacking from Ashi Garami. Gr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

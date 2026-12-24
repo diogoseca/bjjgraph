@@ -27,7 +27,7 @@ description: "High Guard to Rubber Guard breaks their posture, walks your closed
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "High Guard to Rubber Guard", "item": "https://bjjgraph.org/Transitions/High-Guard-to-Rubber-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "High Guard to Rubber Guard breaks their posture, walks your closed
   "@type": "DefinedTerm",
   "name": "High Guard to Rubber Guard",
   "description": "High Guard to Rubber Guard is a closed-guard-bottom transition where the bottom player climbs the guard high, threads a leg across the opponent's back, and secures the foot to establish Mission Control, the foundational Rubber Guard position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

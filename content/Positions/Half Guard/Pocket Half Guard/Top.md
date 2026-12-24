@@ -140,13 +140,13 @@ description: "Pocket Half Guard Top has won the underhook and flattened the half
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Pocket Half Guard Top",
-      "item": "https://bjjgraph.org/Positions/Pocket-Half-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Half-Guard/Pocket-Half-Guard/Top"
     }
   ]
 }

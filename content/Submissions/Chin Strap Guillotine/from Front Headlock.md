@@ -27,8 +27,8 @@ description: "The Chin Strap Guillotine from Front Headlock slips a forearm unde
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Chin Strap Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Chin Strap Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine/from-Front-Headlock" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Chin Strap Guillotine from Front Headlock slips a forearm unde
   "@type": "DefinedTerm",
   "name": "Chin Strap Guillotine from Front Headlock",
   "description": "A front-headlock blood choke in which the attacker threads a forearm beneath the opponent's chin, locks a figure-four grip, then pulls the chin toward the chest while driving the shoulder into the neck to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

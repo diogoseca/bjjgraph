@@ -161,7 +161,7 @@ description: "Double Jump to Side Control swaps your hooks for a pin: hold the c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

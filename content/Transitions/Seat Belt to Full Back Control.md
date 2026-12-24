@@ -27,7 +27,7 @@ description: "Seat Belt to Full Back Control adds your hooks to the upper grip. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Seat Belt to Full Back Control", "item": "https://bjjgraph.org/Transitions/Seat-Belt-to-Full-Back-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Seat Belt to Full Back Control adds your hooks to the upper grip. 
   "@type": "DefinedTerm",
   "name": "Seat Belt to Full Back Control",
   "description": "Seat Belt to Full Back Control is the consolidation transition that converts a seat belt grip into complete, hooks-in back control, adding the hip dominance that prevents escape and scores four points in IBJJF competition.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

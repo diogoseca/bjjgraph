@@ -140,13 +140,13 @@ description: "Caught at the bottom of the Saddle, your heel, knee and ankle are 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Saddle Bottom",
-      "item": "https://bjjgraph.org/Positions/Saddle-Bottom"
+      "item": "https://bjjgraph.org/Positions/Ashi-Garami/Saddle/Bottom"
     }
   ]
 }

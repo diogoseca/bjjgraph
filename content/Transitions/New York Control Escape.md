@@ -27,7 +27,7 @@ description: "New York Control Escape frees your trapped arm before touching the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "New York Control Escape", "item": "https://bjjgraph.org/Transitions/New-York-Control-Escape" }
   ]
 }
@@ -44,7 +44,7 @@ description: "New York Control Escape frees your trapped arm before touching the
   "@type": "DefinedTerm",
   "name": "New York Control Escape",
   "description": "The New York Control Escape is the top player's disciplined extraction from 10th Planet rubber guard New York Control: free the trapped overhook first, then clear the shoulder leg wrap to recover open guard top while defending triangle, omoplata, and gogoplata threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

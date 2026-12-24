@@ -27,7 +27,7 @@ description: "For the Worm Guard Entry, pull out their lapel, hip escape, feed i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Worm Guard Entry", "item": "https://bjjgraph.org/Transitions/Worm-Guard-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "For the Worm Guard Entry, pull out their lapel, hip escape, feed i
   "@type": "DefinedTerm",
   "name": "Worm Guard Entry",
   "description": "Worm Guard Entry is the gi-only transition where the bottom player threads the opponent's extracted lapel under their lead thigh and wraps it to their own shin, locking that leg to set up Worm Guard sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

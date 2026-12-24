@@ -123,7 +123,7 @@ description: "Meet a Stack Pass from Inversion while your legs are still free. T
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

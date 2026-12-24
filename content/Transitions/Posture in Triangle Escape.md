@@ -27,7 +27,7 @@ description: "Posture in Triangle Escape drives your hips up and forward to sit 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Posture in Triangle Escape", "item": "https://bjjgraph.org/Transitions/Posture-in-Triangle-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Posture in Triangle Escape drives your hips up and forward to sit 
   "@type": "DefinedTerm",
   "name": "Posture in Triangle Escape",
   "description": "Posture in Triangle Escape is the foundational defensive transition where a grappler trapped in a triangle choke uses hip-driven spinal extension and forward stacking pressure to recover posture, relieve arterial compression, and clear into half guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

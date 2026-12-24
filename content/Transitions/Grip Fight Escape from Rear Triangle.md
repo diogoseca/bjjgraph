@@ -27,7 +27,7 @@ description: "The Grip Fight Escape from Rear Triangle uses your free hand on th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Grip Fight Escape from Rear Triangle", "item": "https://bjjgraph.org/Transitions/Grip-Fight-Escape-from-Rear-Triangle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Grip Fight Escape from Rear Triangle uses your free hand on th
   "@type": "DefinedTerm",
   "name": "Grip Fight Escape from Rear Triangle",
   "description": "The Grip Fight Escape from Rear Triangle is a methodical bottom escape that uses the free hand to dismantle the figure-four's ankle-knee connection grip by grip, freeing the trapped arm and recovering to turtle position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

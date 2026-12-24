@@ -155,7 +155,7 @@ description: "The Far Side Armbar from KOB uses their push on your knee. Seize t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

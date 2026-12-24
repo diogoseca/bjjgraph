@@ -155,7 +155,7 @@ description: "Omoplata Sweep starts from Closed Guard. You open your legs, turn 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Under the Pocket Half Pass, do not let them flatten you. When thei
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

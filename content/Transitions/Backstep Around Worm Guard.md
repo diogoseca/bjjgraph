@@ -27,7 +27,7 @@ description: "Backstep Around Worm Guard frees a leg tied by your own lapel. Pre
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep Around Worm Guard", "item": "https://bjjgraph.org/Transitions/Backstep-Around-Worm-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Backstep Around Worm Guard frees a leg tied by your own lapel. Pre
   "@type": "DefinedTerm",
   "name": "Backstep Around Worm Guard",
   "description": "Backstep around worm guard is a gi guard-passing transition where the top player rotates the lapel-trapped leg backward and circles behind the opponent's lapel structure to reach turtle or side control instead of forcing forward pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

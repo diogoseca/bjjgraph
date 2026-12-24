@@ -27,7 +27,7 @@ description: "Reguard to Butterfly Guard rebuilds hooks that are slipping. Frame
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reguard to Butterfly Guard", "item": "https://bjjgraph.org/Transitions/Reguard-to-Butterfly-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Reguard to Butterfly Guard rebuilds hooks that are slipping. Frame
   "@type": "DefinedTerm",
   "name": "Reguard to Butterfly Guard",
   "description": "Reguard to Butterfly Guard is a bottom-player guard-recovery transition that rebuilds full butterfly guard from compromised hook control by sequencing frames, a hip escape, deep hook reinsertion, and posture recovery before the top player can complete a pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

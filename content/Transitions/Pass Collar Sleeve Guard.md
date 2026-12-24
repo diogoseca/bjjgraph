@@ -27,7 +27,7 @@ description: "Pass Collar Sleeve Guard removes their grips one at a time, collar
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pass Collar Sleeve Guard", "item": "https://bjjgraph.org/Transitions/Pass-Collar-Sleeve-Guard" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Pass Collar Sleeve Guard removes their grips one at a time, collar
   "@type": "DefinedTerm",
   "name": "Pass Collar Sleeve Guard",
   "description": "Passing the collar sleeve guard is a gi guard pass that systematically strips the opponent's cross-collar and same-side sleeve grips before driving forward through the centerline to clear the legs and establish side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

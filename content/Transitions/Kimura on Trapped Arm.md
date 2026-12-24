@@ -27,7 +27,7 @@ description: "Kimura on Trapped Arm uses the arm Gift Wrap already holds across 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura on Trapped Arm", "item": "https://bjjgraph.org/Transitions/Kimura-on-Trapped-Arm" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Kimura on Trapped Arm uses the arm Gift Wrap already holds across 
   "@type": "DefinedTerm",
   "name": "Kimura on Trapped Arm",
   "description": "Kimura on Trapped Arm is a shoulder lock attacked from Gift Wrap back control, where the opponent's already-isolated arm sits pre-rotated into the figure-four, stripping away their primary defenses before the submission even begins.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

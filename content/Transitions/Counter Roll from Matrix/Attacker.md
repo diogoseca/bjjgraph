@@ -155,7 +155,7 @@ description: "Counter Roll from Matrix is for when your spin to the back is stop
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

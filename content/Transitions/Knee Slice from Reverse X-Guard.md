@@ -27,7 +27,7 @@ description: "Knee Slice from Reverse X-Guard weakens the main hook before cutti
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Reverse X-Guard", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Reverse-X-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Knee Slice from Reverse X-Guard weakens the main hook before cutti
   "@type": "DefinedTerm",
   "name": "Knee Slice from Reverse X-Guard",
   "description": "The Knee Slice from Reverse X-Guard is a top guard pass in which the passer degrades the bottom player's inverted hooks, then drives a knee diagonally across their thigh line to clear the legs and consolidate side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

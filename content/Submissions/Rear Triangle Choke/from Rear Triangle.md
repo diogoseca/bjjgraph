@@ -27,8 +27,8 @@ description: "The Rear Triangle Choke from Rear Triangle squeezes the neck betwe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Rear-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Rear-Triangle" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Rear Triangle Choke from Rear Triangle squeezes the neck betwe
   "@type": "DefinedTerm",
   "name": "Rear Triangle Choke from Rear Triangle",
   "description": "The Rear Triangle Choke from Rear Triangle is a bilateral blood choke from back control: the attacker's figure-four legs compress both carotids—shin blade on one side, the opponent's own trapped shoulder on the other—forcing a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

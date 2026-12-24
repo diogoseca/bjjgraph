@@ -27,8 +27,8 @@ description: "The Kimura from Front Headlock punishes someone busy guarding thei
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Front Headlock", "item": "https://bjjgraph.org/Submissions/Kimura-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Front Headlock", "item": "https://bjjgraph.org/Submissions/Kimura/from-Front-Headlock" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kimura from Front Headlock punishes someone busy guarding thei
   "@type": "DefinedTerm",
   "name": "Kimura from Front Headlock",
   "description": "The Kimura from front headlock is a figure-four shoulder lock applied to a bent-forward opponent's near arm, isolating the wrist and rotating the shoulder past its limit while chest pressure pins them and punishes committed neck defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

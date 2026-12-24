@@ -27,7 +27,7 @@ description: "The Bridge and Roll, or Upa, traps their arm and foot on one side,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge and Roll", "item": "https://bjjgraph.org/Transitions/Bridge-and-Roll" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Bridge and Roll, or Upa, traps their arm and foot on one side,
   "@type": "DefinedTerm",
   "name": "Bridge and Roll",
   "description": "The Bridge and Roll, or Upa, is the fundamental mount escape in which the bottom player traps the opponent's same-side arm and foot, then bridges explosively over that shoulder to reverse the position and land inside their guard on top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

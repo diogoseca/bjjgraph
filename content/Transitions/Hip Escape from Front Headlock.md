@@ -27,7 +27,7 @@ description: "For the Hip Escape from Front Headlock, tuck your chin, frame on t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape from Front Headlock", "item": "https://bjjgraph.org/Transitions/Hip-Escape-from-Front-Headlock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "For the Hip Escape from Front Headlock, tuck your chin, frame on t
   "@type": "DefinedTerm",
   "name": "Hip Escape from Front Headlock",
   "description": "The hip escape from front headlock is a defensive guard-recovery escape in which the bottom player frames on the opponent's hip and shrimps laterally to clear their trapped head and rebuild closed guard from underneath.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

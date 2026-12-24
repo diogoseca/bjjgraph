@@ -135,7 +135,7 @@ description: "Against a Guard Opening Sequence, pull their posture down with col
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

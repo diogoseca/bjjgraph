@@ -27,7 +27,7 @@ description: "The Can Opener is a neck crank used inside closed guard, more to f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Can Opener", "item": "https://bjjgraph.org/Submissions/Can-Opener" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Can Opener is a neck crank used inside closed guard, more to f
   "@type": "DefinedTerm",
   "name": "Can Opener",
   "description": "The Can Opener is a cervical neck crank applied from inside an opponent's closed guard, interlacing the hands behind their head and driving the forearms down to bend the neck forward—used mainly to force the guard open, and banned under most competition rulesets.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

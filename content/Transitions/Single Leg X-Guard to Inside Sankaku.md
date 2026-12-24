@@ -28,7 +28,7 @@ description: "Single Leg X-Guard to Inside Sankaku off-balances them, spins you 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Single Leg X-Guard to Inside Sankaku", "item": "https://bjjgraph.org/Transitions/Single-Leg-X-Guard-to-Inside-Sankaku" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Single Leg X-Guard to Inside Sankaku off-balances them, spins you 
   "@type": "DefinedTerm",
   "name": "Single Leg X-Guard to Inside Sankaku",
   "description": "The Single Leg X-Guard to Inside Sankaku is a leg-entanglement entry in which the bottom player elevates and off-balances the standing opponent, then spins underneath to fold their own top leg over the trapped leg, locking the Honey Hole figure-four with the inside heel exposed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -149,19 +149,19 @@ description: "With the Kimura from Gift Wrap, you skip much of the grip fight. S
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap/Attacker"
     }
   ]
 }

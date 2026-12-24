@@ -27,7 +27,7 @@ description: "The Backstep from Worm Guard steps the wrapped leg behind them so 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from Worm Guard", "item": "https://bjjgraph.org/Transitions/Backstep-from-Worm-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Backstep from Worm Guard steps the wrapped leg behind them so 
   "@type": "DefinedTerm",
   "name": "Backstep from Worm Guard",
   "description": "The backstep from worm guard is a gi guard pass that clears the lapel entanglement by stepping the trapped leg backward in a wide arc around the bottom player, exploiting the wrap's one-way tension so it slackens, then settling into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

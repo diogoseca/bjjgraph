@@ -10,7 +10,7 @@ description: "BJJ positions by family: closed and open guards, half guard, mount
   "@type": "WebPage",
   "name": "Positions | BJJ Position Guide",
   "description": "BJJ positions by family: closed and open guards, half guard, mount, side control, the back and leg entanglements. Each page shows both sides and their moves.",
-  "url": "https://bjjgraph.org/positions",
+  "url": "https://bjjgraph.org/Positions",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -30,799 +30,799 @@ description: "BJJ positions by family: closed and open guards, half guard, mount
       "@type": "ListItem",
       "position": 1,
       "name": "3-4 Mount",
-      "url": "https://bjjgraph.org/Positions/3-4-mount"
+      "url": "https://bjjgraph.org/Positions/Mount/3-4-Mount"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "50-50 Guard",
-      "url": "https://bjjgraph.org/Positions/50-50-guard"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/50-50-Guard"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Anaconda Control",
-      "url": "https://bjjgraph.org/Positions/anaconda-control"
+      "url": "https://bjjgraph.org/Positions/Anaconda-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Aoki Lock Control",
-      "url": "https://bjjgraph.org/Positions/aoki-lock-control"
+      "url": "https://bjjgraph.org/Positions/Aoki-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "Armbar Control",
-      "url": "https://bjjgraph.org/Positions/armbar-control"
+      "url": "https://bjjgraph.org/Positions/Armbar-Control"
     },
     {
       "@type": "ListItem",
       "position": 6,
       "name": "Ashi Garami",
-      "url": "https://bjjgraph.org/Positions/ashi-garami"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 7,
       "name": "Back Control",
-      "url": "https://bjjgraph.org/Positions/back-control"
+      "url": "https://bjjgraph.org/Positions/Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 8,
       "name": "Backside 50-50",
-      "url": "https://bjjgraph.org/Positions/backside-50-50"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 9,
       "name": "Body Lock",
-      "url": "https://bjjgraph.org/Positions/body-lock"
+      "url": "https://bjjgraph.org/Positions/Body-Lock"
     },
     {
       "@type": "ListItem",
       "position": 10,
       "name": "Body Triangle",
-      "url": "https://bjjgraph.org/Positions/body-triangle"
+      "url": "https://bjjgraph.org/Positions/Back-Control/Body-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 11,
       "name": "Buggy Choke",
-      "url": "https://bjjgraph.org/Positions/buggy-choke"
+      "url": "https://bjjgraph.org/Positions/Buggy-Choke"
     },
     {
       "@type": "ListItem",
       "position": 12,
       "name": "Butterfly Guard",
-      "url": "https://bjjgraph.org/Positions/butterfly-guard"
+      "url": "https://bjjgraph.org/Positions/Butterfly-Guard"
     },
     {
       "@type": "ListItem",
       "position": 13,
       "name": "Butterfly Half Guard",
-      "url": "https://bjjgraph.org/Positions/butterfly-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Butterfly-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 14,
       "name": "Butterfly Hook Control",
-      "url": "https://bjjgraph.org/Positions/butterfly-hook-control"
+      "url": "https://bjjgraph.org/Positions/Butterfly-Guard/Butterfly-Hook-Control"
     },
     {
       "@type": "ListItem",
       "position": 15,
       "name": "Carni",
-      "url": "https://bjjgraph.org/Positions/carni"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Carni"
     },
     {
       "@type": "ListItem",
       "position": 16,
       "name": "Chill Dog",
-      "url": "https://bjjgraph.org/Positions/chill-dog"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Chill-Dog"
     },
     {
       "@type": "ListItem",
       "position": 17,
       "name": "Clamp Guard",
-      "url": "https://bjjgraph.org/Positions/clamp-guard"
+      "url": "https://bjjgraph.org/Positions/Clamp-Guard"
     },
     {
       "@type": "ListItem",
       "position": 18,
       "name": "Clinch",
-      "url": "https://bjjgraph.org/Positions/clinch"
+      "url": "https://bjjgraph.org/Positions/Clinch"
     },
     {
       "@type": "ListItem",
       "position": 19,
       "name": "Closed Guard",
-      "url": "https://bjjgraph.org/Positions/closed-guard"
+      "url": "https://bjjgraph.org/Positions/Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 20,
       "name": "Collar Sleeve Guard",
-      "url": "https://bjjgraph.org/Positions/collar-sleeve-guard"
+      "url": "https://bjjgraph.org/Positions/Collar-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 21,
       "name": "Combat Base",
-      "url": "https://bjjgraph.org/Positions/combat-base"
+      "url": "https://bjjgraph.org/Positions/Combat-Base"
     },
     {
       "@type": "ListItem",
       "position": 22,
       "name": "Crab Ride",
-      "url": "https://bjjgraph.org/Positions/crab-ride"
+      "url": "https://bjjgraph.org/Positions/Crab-Ride"
     },
     {
       "@type": "ListItem",
       "position": 23,
       "name": "Crackhead Control",
-      "url": "https://bjjgraph.org/Positions/crackhead-control"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Crackhead-Control"
     },
     {
       "@type": "ListItem",
       "position": 24,
       "name": "Cross Ashi-Garami",
-      "url": "https://bjjgraph.org/Positions/cross-ashi-garami"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 25,
       "name": "Cross Body Ride",
-      "url": "https://bjjgraph.org/Positions/cross-body-ride"
+      "url": "https://bjjgraph.org/Positions/Cross-Body-Ride"
     },
     {
       "@type": "ListItem",
       "position": 26,
       "name": "Crucifix",
-      "url": "https://bjjgraph.org/Positions/crucifix"
+      "url": "https://bjjgraph.org/Positions/Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 27,
       "name": "Darce Control",
-      "url": "https://bjjgraph.org/Positions/darce-control"
+      "url": "https://bjjgraph.org/Positions/Darce-Control"
     },
     {
       "@type": "ListItem",
       "position": 28,
       "name": "De La Riva Guard",
-      "url": "https://bjjgraph.org/Positions/de-la-riva-guard"
+      "url": "https://bjjgraph.org/Positions/De-La-Riva-Guard"
     },
     {
       "@type": "ListItem",
       "position": 29,
       "name": "Dead Orchard Control",
-      "url": "https://bjjgraph.org/Positions/dead-orchard-control"
+      "url": "https://bjjgraph.org/Positions/Dead-Orchard-Control"
     },
     {
       "@type": "ListItem",
       "position": 30,
       "name": "Deep Half Guard",
-      "url": "https://bjjgraph.org/Positions/deep-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Deep-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 31,
       "name": "Demi Guard",
-      "url": "https://bjjgraph.org/Positions/demi-guard"
+      "url": "https://bjjgraph.org/Positions/Demi-Guard"
     },
     {
       "@type": "ListItem",
       "position": 32,
       "name": "Diamond Guard",
-      "url": "https://bjjgraph.org/Positions/diamond-guard"
+      "url": "https://bjjgraph.org/Positions/Closed-Guard/Diamond-Guard"
     },
     {
       "@type": "ListItem",
       "position": 33,
       "name": "Dogfight Position",
-      "url": "https://bjjgraph.org/Positions/dogfight-position"
+      "url": "https://bjjgraph.org/Positions/Dogfight-Position"
     },
     {
       "@type": "ListItem",
       "position": 34,
       "name": "Double Jump",
-      "url": "https://bjjgraph.org/Positions/double-jump"
+      "url": "https://bjjgraph.org/Positions/Double-Jump"
     },
     {
       "@type": "ListItem",
       "position": 35,
       "name": "Double Sleeve Guard",
-      "url": "https://bjjgraph.org/Positions/double-sleeve-guard"
+      "url": "https://bjjgraph.org/Positions/Double-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 36,
       "name": "Double Unders",
-      "url": "https://bjjgraph.org/Positions/double-unders"
+      "url": "https://bjjgraph.org/Positions/Double-Unders"
     },
     {
       "@type": "ListItem",
       "position": 37,
       "name": "Electric Chair",
-      "url": "https://bjjgraph.org/Positions/electric-chair"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Electric-Chair"
     },
     {
       "@type": "ListItem",
       "position": 38,
       "name": "Estima Lock Control",
-      "url": "https://bjjgraph.org/Positions/estima-lock-control"
+      "url": "https://bjjgraph.org/Positions/Estima-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 39,
       "name": "Feet on Hips Guard",
-      "url": "https://bjjgraph.org/Positions/feet-on-hips-guard"
+      "url": "https://bjjgraph.org/Positions/Feet-on-Hips-Guard"
     },
     {
       "@type": "ListItem",
       "position": 40,
       "name": "Flattened Half Guard",
-      "url": "https://bjjgraph.org/Positions/flattened-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Flattened-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 41,
       "name": "Front Headlock",
-      "url": "https://bjjgraph.org/Positions/front-headlock"
+      "url": "https://bjjgraph.org/Positions/Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 42,
       "name": "Gift Wrap",
-      "url": "https://bjjgraph.org/Positions/gift-wrap"
+      "url": "https://bjjgraph.org/Positions/Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 43,
       "name": "Gogoplata Control",
-      "url": "https://bjjgraph.org/Positions/gogoplata-control"
+      "url": "https://bjjgraph.org/Positions/Gogoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 44,
       "name": "Guillotine Control",
-      "url": "https://bjjgraph.org/Positions/guillotine-control"
+      "url": "https://bjjgraph.org/Positions/Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 45,
       "name": "Half Butterfly",
-      "url": "https://bjjgraph.org/Positions/half-butterfly"
+      "url": "https://bjjgraph.org/Positions/Butterfly-Guard/Half-Butterfly"
     },
     {
       "@type": "ListItem",
       "position": 46,
       "name": "Half Guard",
-      "url": "https://bjjgraph.org/Positions/half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 47,
       "name": "Harness",
-      "url": "https://bjjgraph.org/Positions/harness"
+      "url": "https://bjjgraph.org/Positions/Harness"
     },
     {
       "@type": "ListItem",
       "position": 48,
       "name": "Headquarters Position",
-      "url": "https://bjjgraph.org/Positions/headquarters-position"
+      "url": "https://bjjgraph.org/Positions/Headquarters-Position"
     },
     {
       "@type": "ListItem",
       "position": 49,
       "name": "High Mount",
-      "url": "https://bjjgraph.org/Positions/high-mount"
+      "url": "https://bjjgraph.org/Positions/Mount/High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 50,
       "name": "Hindulotine",
-      "url": "https://bjjgraph.org/Positions/hindulotine"
+      "url": "https://bjjgraph.org/Positions/Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 51,
       "name": "Honey Hole",
-      "url": "https://bjjgraph.org/Positions/honey-hole"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 52,
       "name": "Inside Ashi-Garami",
-      "url": "https://bjjgraph.org/Positions/inside-ashi-garami"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 53,
       "name": "Inside Sankaku",
-      "url": "https://bjjgraph.org/Positions/inside-sankaku"
+      "url": "https://bjjgraph.org/Positions/Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 54,
       "name": "Inverted Guard",
-      "url": "https://bjjgraph.org/Positions/inverted-guard"
+      "url": "https://bjjgraph.org/Positions/Inverted-Guard"
     },
     {
       "@type": "ListItem",
       "position": 55,
       "name": "Inverted Lasso Guard",
-      "url": "https://bjjgraph.org/Positions/inverted-lasso-guard"
+      "url": "https://bjjgraph.org/Positions/Lasso-Guard/Inverted-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 56,
       "name": "Invisible Collar",
-      "url": "https://bjjgraph.org/Positions/invisible-collar"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Invisible-Collar"
     },
     {
       "@type": "ListItem",
       "position": 57,
       "name": "Jailbreak",
-      "url": "https://bjjgraph.org/Positions/jailbreak"
+      "url": "https://bjjgraph.org/Positions/Jailbreak"
     },
     {
       "@type": "ListItem",
       "position": 58,
       "name": "K-Guard",
-      "url": "https://bjjgraph.org/Positions/k-guard"
+      "url": "https://bjjgraph.org/Positions/K-Guard"
     },
     {
       "@type": "ListItem",
       "position": 59,
       "name": "Kesa Gatame",
-      "url": "https://bjjgraph.org/Positions/kesa-gatame"
+      "url": "https://bjjgraph.org/Positions/Side-Control/Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 60,
       "name": "Kimura Trap",
-      "url": "https://bjjgraph.org/Positions/kimura-trap"
+      "url": "https://bjjgraph.org/Positions/Kimura-Trap"
     },
     {
       "@type": "ListItem",
       "position": 61,
       "name": "Knee Shield Half Guard",
-      "url": "https://bjjgraph.org/Positions/knee-shield-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Knee-Shield-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 62,
       "name": "Knee on Belly",
-      "url": "https://bjjgraph.org/Positions/knee-on-belly"
+      "url": "https://bjjgraph.org/Positions/Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 63,
       "name": "Kneebar Control",
-      "url": "https://bjjgraph.org/Positions/kneebar-control"
+      "url": "https://bjjgraph.org/Positions/Kneebar-Control"
     },
     {
       "@type": "ListItem",
       "position": 64,
       "name": "Kuzure Kesa Gatame",
-      "url": "https://bjjgraph.org/Positions/kuzure-kesa-gatame"
+      "url": "https://bjjgraph.org/Positions/Side-Control/Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 65,
       "name": "Lapel Guard",
-      "url": "https://bjjgraph.org/Positions/lapel-guard"
+      "url": "https://bjjgraph.org/Positions/Lapel-Guard"
     },
     {
       "@type": "ListItem",
       "position": 66,
       "name": "Lasso Guard",
-      "url": "https://bjjgraph.org/Positions/lasso-guard"
+      "url": "https://bjjgraph.org/Positions/Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 67,
       "name": "Leg Drag Control",
-      "url": "https://bjjgraph.org/Positions/leg-drag-control"
+      "url": "https://bjjgraph.org/Positions/Leg-Drag-Control"
     },
     {
       "@type": "ListItem",
       "position": 68,
       "name": "Leg Entanglement",
-      "url": "https://bjjgraph.org/Positions/leg-entanglement"
+      "url": "https://bjjgraph.org/Positions/Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 69,
       "name": "Leg Hook",
-      "url": "https://bjjgraph.org/Positions/leg-hook"
+      "url": "https://bjjgraph.org/Positions/Leg-Hook"
     },
     {
       "@type": "ListItem",
       "position": 70,
       "name": "Leg Knot",
-      "url": "https://bjjgraph.org/Positions/leg-knot"
+      "url": "https://bjjgraph.org/Positions/Leg-Knot"
     },
     {
       "@type": "ListItem",
       "position": 71,
       "name": "Leg Weave",
-      "url": "https://bjjgraph.org/Positions/leg-weave"
+      "url": "https://bjjgraph.org/Positions/Leg-Weave"
     },
     {
       "@type": "ListItem",
       "position": 72,
       "name": "Lockdown",
-      "url": "https://bjjgraph.org/Positions/lockdown"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Lockdown"
     },
     {
       "@type": "ListItem",
       "position": 73,
       "name": "Matrix",
-      "url": "https://bjjgraph.org/Positions/matrix"
+      "url": "https://bjjgraph.org/Positions/Matrix"
     },
     {
       "@type": "ListItem",
       "position": 74,
       "name": "Meathook",
-      "url": "https://bjjgraph.org/Positions/meathook"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Meathook"
     },
     {
       "@type": "ListItem",
       "position": 75,
       "name": "Mission Control",
-      "url": "https://bjjgraph.org/Positions/mission-control"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Mission-Control"
     },
     {
       "@type": "ListItem",
       "position": 76,
       "name": "Modified Mount",
-      "url": "https://bjjgraph.org/Positions/modified-mount"
+      "url": "https://bjjgraph.org/Positions/Mount/Modified-Mount"
     },
     {
       "@type": "ListItem",
       "position": 77,
       "name": "Mount",
-      "url": "https://bjjgraph.org/Positions/mount"
+      "url": "https://bjjgraph.org/Positions/Mount"
     },
     {
       "@type": "ListItem",
       "position": 78,
       "name": "Mounted Crucifix",
-      "url": "https://bjjgraph.org/Positions/mounted-crucifix"
+      "url": "https://bjjgraph.org/Positions/Mount/Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 79,
       "name": "Mounted Triangle",
-      "url": "https://bjjgraph.org/Positions/mounted-triangle"
+      "url": "https://bjjgraph.org/Positions/Mount/Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 80,
       "name": "New York",
-      "url": "https://bjjgraph.org/Positions/new-york"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/New-York"
     },
     {
       "@type": "ListItem",
       "position": 81,
       "name": "New York Control",
-      "url": "https://bjjgraph.org/Positions/new-york-control"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/New-York-Control"
     },
     {
       "@type": "ListItem",
       "position": 82,
       "name": "North-South",
-      "url": "https://bjjgraph.org/Positions/north-south"
+      "url": "https://bjjgraph.org/Positions/North-South"
     },
     {
       "@type": "ListItem",
       "position": 83,
       "name": "Old School",
-      "url": "https://bjjgraph.org/Positions/old-school"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Old-School"
     },
     {
       "@type": "ListItem",
       "position": 84,
       "name": "Omoplata Control",
-      "url": "https://bjjgraph.org/Positions/omoplata-control"
+      "url": "https://bjjgraph.org/Positions/Omoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 85,
       "name": "Open Guard",
-      "url": "https://bjjgraph.org/Positions/open-guard"
+      "url": "https://bjjgraph.org/Positions/Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 86,
       "name": "Outside Ashi-Garami",
-      "url": "https://bjjgraph.org/Positions/outside-ashi-garami"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Outside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 87,
       "name": "Overhook Control",
-      "url": "https://bjjgraph.org/Positions/overhook-control"
+      "url": "https://bjjgraph.org/Positions/Overhook-Control"
     },
     {
       "@type": "ListItem",
       "position": 88,
       "name": "Overhook Guard",
-      "url": "https://bjjgraph.org/Positions/overhook-guard"
+      "url": "https://bjjgraph.org/Positions/Overhook-Guard"
     },
     {
       "@type": "ListItem",
       "position": 89,
       "name": "Piranha Guard",
-      "url": "https://bjjgraph.org/Positions/piranha-guard"
+      "url": "https://bjjgraph.org/Positions/Piranha-Guard"
     },
     {
       "@type": "ListItem",
       "position": 90,
       "name": "Pocket Half Guard",
-      "url": "https://bjjgraph.org/Positions/pocket-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Pocket-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 91,
       "name": "Quarter Guard",
-      "url": "https://bjjgraph.org/Positions/quarter-guard"
+      "url": "https://bjjgraph.org/Positions/Quarter-Guard"
     },
     {
       "@type": "ListItem",
       "position": 92,
       "name": "Rear Triangle",
-      "url": "https://bjjgraph.org/Positions/rear-triangle"
+      "url": "https://bjjgraph.org/Positions/Triangle-Control/Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 93,
       "name": "Reverse De La Riva Guard",
-      "url": "https://bjjgraph.org/Positions/reverse-de-la-riva-guard"
+      "url": "https://bjjgraph.org/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard"
     },
     {
       "@type": "ListItem",
       "position": 94,
       "name": "Reverse Half Guard",
-      "url": "https://bjjgraph.org/Positions/reverse-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Reverse-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 95,
       "name": "Reverse Mount",
-      "url": "https://bjjgraph.org/Positions/reverse-mount"
+      "url": "https://bjjgraph.org/Positions/Reverse-Mount"
     },
     {
       "@type": "ListItem",
       "position": 96,
       "name": "Reverse X-Guard",
-      "url": "https://bjjgraph.org/Positions/reverse-x-guard"
+      "url": "https://bjjgraph.org/Positions/X-Guard/Reverse-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 97,
       "name": "Ringworm Guard",
-      "url": "https://bjjgraph.org/Positions/ringworm-guard"
+      "url": "https://bjjgraph.org/Positions/Ringworm-Guard"
     },
     {
       "@type": "ListItem",
       "position": 98,
       "name": "Rodeo Ride",
-      "url": "https://bjjgraph.org/Positions/rodeo-ride"
+      "url": "https://bjjgraph.org/Positions/Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 99,
       "name": "Rubber Guard",
-      "url": "https://bjjgraph.org/Positions/rubber-guard"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard"
     },
     {
       "@type": "ListItem",
       "position": 100,
       "name": "Russian Cowboy",
-      "url": "https://bjjgraph.org/Positions/russian-cowboy"
+      "url": "https://bjjgraph.org/Positions/Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 101,
       "name": "Russian Leg Lasso",
-      "url": "https://bjjgraph.org/Positions/russian-leg-lasso"
+      "url": "https://bjjgraph.org/Positions/Lasso-Guard/Russian-Leg-Lasso"
     },
     {
       "@type": "ListItem",
       "position": 102,
       "name": "S Mount",
-      "url": "https://bjjgraph.org/Positions/s-mount"
+      "url": "https://bjjgraph.org/Positions/Mount/S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 103,
       "name": "Saddle",
-      "url": "https://bjjgraph.org/Positions/saddle"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Saddle"
     },
     {
       "@type": "ListItem",
       "position": 104,
       "name": "Seat Belt Control Back",
-      "url": "https://bjjgraph.org/Positions/seat-belt-control-back"
+      "url": "https://bjjgraph.org/Positions/Back-Control/Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 105,
       "name": "Seated Guard",
-      "url": "https://bjjgraph.org/Positions/seated-guard"
+      "url": "https://bjjgraph.org/Positions/Seated-Guard"
     },
     {
       "@type": "ListItem",
       "position": 106,
       "name": "Shin-to-Shin Guard",
-      "url": "https://bjjgraph.org/Positions/shin-to-shin-guard"
+      "url": "https://bjjgraph.org/Positions/Shin-to-Shin-Guard"
     },
     {
       "@type": "ListItem",
       "position": 107,
       "name": "Shoulder of Justice",
-      "url": "https://bjjgraph.org/Positions/shoulder-of-justice"
+      "url": "https://bjjgraph.org/Positions/Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 108,
       "name": "Side Control",
-      "url": "https://bjjgraph.org/Positions/side-control"
+      "url": "https://bjjgraph.org/Positions/Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 109,
       "name": "Single Leg X-Guard",
-      "url": "https://bjjgraph.org/Positions/single-leg-x-guard"
+      "url": "https://bjjgraph.org/Positions/X-Guard/Single-Leg-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 110,
       "name": "Spider Guard",
-      "url": "https://bjjgraph.org/Positions/spider-guard"
+      "url": "https://bjjgraph.org/Positions/Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 111,
       "name": "Squid Guard",
-      "url": "https://bjjgraph.org/Positions/squid-guard"
+      "url": "https://bjjgraph.org/Positions/Squid-Guard"
     },
     {
       "@type": "ListItem",
       "position": 112,
       "name": "Standing Back Control",
-      "url": "https://bjjgraph.org/Positions/standing-back-control"
+      "url": "https://bjjgraph.org/Positions/Back-Control/Standing-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 113,
       "name": "Standing Guard",
-      "url": "https://bjjgraph.org/Positions/standing-guard"
+      "url": "https://bjjgraph.org/Positions/Standing-Guard"
     },
     {
       "@type": "ListItem",
       "position": 114,
       "name": "Standing Position",
-      "url": "https://bjjgraph.org/Positions/standing-position"
+      "url": "https://bjjgraph.org/Positions/Standing-Position"
     },
     {
       "@type": "ListItem",
       "position": 115,
       "name": "Standing Rear Clinch",
-      "url": "https://bjjgraph.org/Positions/standing-rear-clinch"
+      "url": "https://bjjgraph.org/Positions/Standing-Rear-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 116,
       "name": "Straight Ankle Lock Control",
-      "url": "https://bjjgraph.org/Positions/straight-ankle-lock-control"
+      "url": "https://bjjgraph.org/Positions/Straight-Ankle-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 117,
       "name": "Technical Mount",
-      "url": "https://bjjgraph.org/Positions/technical-mount"
+      "url": "https://bjjgraph.org/Positions/Mount/Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 118,
       "name": "Toe Hold Control",
-      "url": "https://bjjgraph.org/Positions/toe-hold-control"
+      "url": "https://bjjgraph.org/Positions/Toe-Hold-Control"
     },
     {
       "@type": "ListItem",
       "position": 119,
       "name": "Triangle Control",
-      "url": "https://bjjgraph.org/Positions/triangle-control"
+      "url": "https://bjjgraph.org/Positions/Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 120,
       "name": "Triangle Escape Position",
-      "url": "https://bjjgraph.org/Positions/triangle-escape-position"
+      "url": "https://bjjgraph.org/Positions/Triangle-Escape-Position"
     },
     {
       "@type": "ListItem",
       "position": 121,
       "name": "Truck",
-      "url": "https://bjjgraph.org/Positions/truck"
+      "url": "https://bjjgraph.org/Positions/Twister-Control/Truck"
     },
     {
       "@type": "ListItem",
       "position": 122,
       "name": "Turtle",
-      "url": "https://bjjgraph.org/Positions/turtle"
+      "url": "https://bjjgraph.org/Positions/Turtle"
     },
     {
       "@type": "ListItem",
       "position": 123,
       "name": "Twister Control",
-      "url": "https://bjjgraph.org/Positions/twister-control"
+      "url": "https://bjjgraph.org/Positions/Twister-Control"
     },
     {
       "@type": "ListItem",
       "position": 124,
       "name": "Twister Side Control",
-      "url": "https://bjjgraph.org/Positions/twister-side-control"
+      "url": "https://bjjgraph.org/Positions/Twister-Control/Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 125,
       "name": "Ushiro Ashi-Garami",
-      "url": "https://bjjgraph.org/Positions/ushiro-ashi-garami"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Ushiro-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 126,
       "name": "Ushiro Kesa Gatame",
-      "url": "https://bjjgraph.org/Positions/ushiro-kesa-gatame"
+      "url": "https://bjjgraph.org/Positions/Side-Control/Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 127,
       "name": "Vaporizer",
-      "url": "https://bjjgraph.org/Positions/vaporizer"
+      "url": "https://bjjgraph.org/Positions/Vaporizer"
     },
     {
       "@type": "ListItem",
       "position": 128,
       "name": "Williams Guard",
-      "url": "https://bjjgraph.org/Positions/williams-guard"
+      "url": "https://bjjgraph.org/Positions/Williams-Guard"
     },
     {
       "@type": "ListItem",
       "position": 129,
       "name": "Worm Guard",
-      "url": "https://bjjgraph.org/Positions/worm-guard"
+      "url": "https://bjjgraph.org/Positions/Worm-Guard"
     },
     {
       "@type": "ListItem",
       "position": 130,
       "name": "X-Guard",
-      "url": "https://bjjgraph.org/Positions/x-guard"
+      "url": "https://bjjgraph.org/Positions/X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 131,
       "name": "Z-Guard",
-      "url": "https://bjjgraph.org/Positions/z-guard"
+      "url": "https://bjjgraph.org/Positions/Z-Guard"
     },
     {
       "@type": "ListItem",
       "position": 132,
       "name": "Z-Lock Half Guard",
-      "url": "https://bjjgraph.org/Positions/z-lock-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Z-Lock-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 133,
       "name": "Zombie",
-      "url": "https://bjjgraph.org/Positions/zombie"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Zombie"
     }
   ]
 }
@@ -843,7 +843,7 @@ description: "BJJ positions by family: closed and open guards, half guard, mount
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/positions"
+      "item": "https://bjjgraph.org/Positions"
     }
   ]
 }

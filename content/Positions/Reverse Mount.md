@@ -28,7 +28,7 @@ description: "Reverse Mount seats you on the opponent's torso, facing their feet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Reverse Mount", "item": "https://bjjgraph.org/Positions/Reverse-Mount" }
   ]
 }
@@ -45,7 +45,7 @@ description: "Reverse Mount seats you on the opponent's torso, facing their feet
   "@type": "DefinedTerm",
   "name": "Reverse Mount",
   "description": "Reverse Mount is a transitional dominant top position—scored as mount (4 points) under IBJJF—where you sit on the opponent's torso facing their feet, trading head control and visibility for fast conversions to standard mount or back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

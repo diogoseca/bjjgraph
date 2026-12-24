@@ -27,7 +27,7 @@ description: "Gift Wrap to Back pins their near arm across their own neck from S
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap to Back", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-to-Back" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Gift Wrap to Back pins their near arm across their own neck from S
   "@type": "DefinedTerm",
   "name": "Gift Wrap to Back",
   "description": "Gift Wrap to Back is a high-percentage mount-to-back transition where the top player feeds the opponent's near arm across their own neck and traps it, forcing back exposure and rotation into back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

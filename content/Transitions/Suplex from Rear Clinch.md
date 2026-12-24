@@ -27,7 +27,7 @@ description: "The Suplex from Rear Clinch locks your hands around their midsecti
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Suplex from Rear Clinch", "item": "https://bjjgraph.org/Transitions/Suplex-from-Rear-Clinch" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Suplex from Rear Clinch locks your hands around their midsecti
   "@type": "DefinedTerm",
   "name": "Suplex from Rear Clinch",
   "description": "Suplex from Rear Clinch is a high-amplitude wrestling takedown in which the attacker secures a body lock behind a standing opponent and explosively arcs them overhead or laterally to land in dominant side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

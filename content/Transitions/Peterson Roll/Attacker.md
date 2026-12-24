@@ -149,7 +149,7 @@ description: "Peterson Roll turns their forward drive against them. From Turtle,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

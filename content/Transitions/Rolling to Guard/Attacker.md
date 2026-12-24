@@ -155,7 +155,7 @@ description: "Rolling to Guard gets you out of Turtle. Frame for space, drop one
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

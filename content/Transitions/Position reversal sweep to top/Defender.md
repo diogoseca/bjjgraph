@@ -129,7 +129,7 @@ description: "On top in 50-50 Guard, stop the Position reversal sweep to top by 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,7 +129,7 @@ description: "Your own backstep can trigger the Reverse X to Back Take. Drop you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

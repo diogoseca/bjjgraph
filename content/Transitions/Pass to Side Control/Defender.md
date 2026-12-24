@@ -129,7 +129,7 @@ description: "Against the Pass to Side Control from 50-50 Guard, hold their ankl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

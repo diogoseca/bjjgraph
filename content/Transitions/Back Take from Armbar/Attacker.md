@@ -155,7 +155,7 @@ description: "The Back Take from Armbar gives up a well defended arm. Change you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

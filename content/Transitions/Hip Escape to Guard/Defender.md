@@ -129,7 +129,7 @@ description: "Stopping Hip Escape to Guard from the Gift Wrap: drive your hips a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "To Break Clinch, win inside position, strip their strongest grip a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Break Clinch", "item": "https://bjjgraph.org/Transitions/Break-Clinch" }
   ]
 }
@@ -66,7 +66,7 @@ description: "To Break Clinch, win inside position, strip their strongest grip a
   "@type": "DefinedTerm",
   "name": "Break Clinch",
   "description": "The clinch break is a defensive standing transition where the controlled grappler strips the opponent's grips, drives inside forearm frames, and uses explosive backward and lateral footwork to separate from clinch control and reset at neutral standing range.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

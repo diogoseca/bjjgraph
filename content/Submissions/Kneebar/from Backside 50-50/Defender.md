@@ -123,19 +123,19 @@ description: "Under a Kneebar from Backside 50-50, act when their heel grip appe
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Backside-50-50/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Backside-50-50/Defender"
     }
   ]
 }

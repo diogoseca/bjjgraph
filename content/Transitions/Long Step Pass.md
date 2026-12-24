@@ -27,7 +27,7 @@ description: "The Long Step Pass beats Open Guard. You grip their pants or legs,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Long Step Pass", "item": "https://bjjgraph.org/Transitions/Long-Step-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Long Step Pass beats Open Guard. You grip their pants or legs,
   "@type": "DefinedTerm",
   "name": "Long Step Pass",
   "description": "The Long Step Pass is a standing pressure pass where the top player steps one leg deep behind the opponent's hip while driving chest weight forward, clearing open-guard frames to settle into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

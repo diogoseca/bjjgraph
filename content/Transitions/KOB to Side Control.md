@@ -27,7 +27,7 @@ description: "KOB to Side Control gives up the mobile knee pin for a steadier ho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "KOB to Side Control", "item": "https://bjjgraph.org/Transitions/KOB-to-Side-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "KOB to Side Control gives up the mobile knee pin for a steadier ho
   "@type": "DefinedTerm",
   "name": "KOB to Side Control",
   "description": "KOB to Side Control is a top-game consolidation transition where the player deliberately drops from the mobile knee-on-belly pin into stable chest-to-chest side control, trading dynamic pressure for a sustainable platform while denying guard recovery during the knee drop.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

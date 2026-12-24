@@ -155,7 +155,7 @@ description: "In Half Guard to Triangle Escape Position, you feel their legs on 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

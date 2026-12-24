@@ -27,7 +27,7 @@ description: "Armbar Control pins one extended arm with the legs, hips and grips
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar Control", "item": "https://bjjgraph.org/Positions/Armbar-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Armbar Control pins one extended arm with the legs, hips and grips
   "@type": "DefinedTerm",
   "name": "Armbar Control",
   "description": "Armbar Control is a submission control position where one player isolates and pins an opponent's extended arm with their legs, hips, and grips to threaten elbow hyperextension, attacked from the top role and survived or escaped from the bottom role.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -149,7 +149,7 @@ description: "Leg Drag to Inside Ashi turns a stalled pass into a leg attack. Si
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

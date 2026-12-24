@@ -27,7 +27,7 @@ description: "The Stack Escape from Triangle tucks your chin and drives their hi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Escape from Triangle", "item": "https://bjjgraph.org/Transitions/Stack-Escape-from-Triangle" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Stack Escape from Triangle tucks your chin and drives their hi
   "@type": "DefinedTerm",
   "name": "Stack Escape from Triangle",
   "description": "The Stack Escape from Triangle is a top-player defense that drives the trapped opponent's hips above their shoulders, collapsing the choke's perpendicular angle so the legs can be cleared and the position passed toward half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

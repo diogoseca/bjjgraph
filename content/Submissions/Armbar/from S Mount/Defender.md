@@ -137,19 +137,19 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from S Mount",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-S-Mount"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-S-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-S-Mount/Defender"
     }
   ]
 }

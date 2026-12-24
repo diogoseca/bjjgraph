@@ -136,7 +136,7 @@ description: "To stop the Toreando Pass, strip the knee grips early and keep a f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

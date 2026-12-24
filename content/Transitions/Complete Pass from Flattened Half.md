@@ -27,7 +27,7 @@ description: "The Complete Pass from Flattened Half ends in Side Control. Keep c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Complete Pass from Flattened Half", "item": "https://bjjgraph.org/Transitions/Complete-Pass-from-Flattened-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Complete Pass from Flattened Half ends in Side Control. Keep c
   "@type": "DefinedTerm",
   "name": "Complete Pass from Flattened Half",
   "description": "Complete Pass from Flattened Half is the final phase of pressure passing in which the top player extracts their trapped leg from a flattened half guard and consolidates side control while preserving the crossface and chest pressure already established.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

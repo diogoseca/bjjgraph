@@ -27,8 +27,8 @@ description: "The Omoplata from Omoplata Control is the finish once their should
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Omoplata Control", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Omoplata-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Omoplata Control", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Omoplata-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Omoplata from Omoplata Control is the finish once their should
   "@type": "DefinedTerm",
   "name": "Omoplata from Omoplata Control",
   "description": "Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to drive the isolated shoulder into external rotation until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Hip Escape from Side Control answers a settled pin. Frame with you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape from Side Control", "item": "https://bjjgraph.org/Transitions/Hip-Escape-from-Side-Control" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Hip Escape from Side Control answers a settled pin. Frame with you
   "@type": "DefinedTerm",
   "name": "Hip Escape from Side Control",
   "description": "The hip escape from side control is a bottom escape that frames, bridges, and laterally shrimps to create space under a consolidated pin, then inserts a knee shield to recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Collar Sleeve Sweep pairs a cross collar grip with their sleev
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Collar Sleeve Sweep", "item": "https://bjjgraph.org/Transitions/Collar-Sleeve-Sweep" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Collar Sleeve Sweep pairs a cross collar grip with their sleev
   "@type": "DefinedTerm",
   "name": "Collar Sleeve Sweep",
   "description": "The Collar Sleeve Sweep is a high-percentage gi guard sweep where the bottom player pairs a cross-collar grip with a same-side sleeve grip to generate rotational off-balancing that topples the opponent and lets the sweeper come up to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

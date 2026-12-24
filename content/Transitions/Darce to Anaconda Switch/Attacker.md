@@ -161,7 +161,7 @@ description: "Darce to Anaconda Switch is your change of choke from on top: driv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

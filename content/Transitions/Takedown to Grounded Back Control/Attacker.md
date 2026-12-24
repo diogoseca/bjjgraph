@@ -155,7 +155,7 @@ description: "In the Takedown to Grounded Back Control, pull their base to the s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Armbar from Reverse Mount is set while you face their feet, so
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar from Reverse Mount", "item": "https://bjjgraph.org/Transitions/Armbar-from-Reverse-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Armbar from Reverse Mount is set while you face their feet, so
   "@type": "DefinedTerm",
   "name": "Armbar from Reverse Mount",
   "description": "Armbar from Reverse Mount is a submission setup where the top player, seated on the opponent's torso facing their feet, isolates an extended arm and pivots into armbar control to threaten elbow hyperextension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

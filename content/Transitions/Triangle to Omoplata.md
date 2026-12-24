@@ -27,7 +27,7 @@ description: "Against a stacking defense, Triangle to Omoplata controls the wris
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle to Omoplata", "item": "https://bjjgraph.org/Transitions/Triangle-to-Omoplata" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Against a stacking defense, Triangle to Omoplata controls the wris
   "@type": "DefinedTerm",
   "name": "Triangle to Omoplata",
   "description": "Triangle to Omoplata is a guard submission chain that converts a defended triangle choke into an omoplata shoulder lock, exploiting the opponent's forward-driving stack defense to swing a leg over their back and isolate the trapped arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

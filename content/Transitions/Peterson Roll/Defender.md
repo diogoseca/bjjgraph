@@ -129,7 +129,7 @@ description: "On top of a turtle, a wrist grab warns of the Peterson Roll. Post 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

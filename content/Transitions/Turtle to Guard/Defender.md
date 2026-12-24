@@ -129,7 +129,7 @@ description: "Stopping Turtle to Guard means flattening them with your chest or 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

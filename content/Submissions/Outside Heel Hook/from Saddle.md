@@ -27,8 +27,8 @@ description: "The Outside Heel Hook from Saddle is for a defender who hides the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Saddle", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Saddle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Saddle", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Saddle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Outside Heel Hook from Saddle is for a defender who hides the 
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook from Saddle",
   "description": "The outside heel hook from the Saddle is a leg-lock finish that rotates the opponent's heel laterally to torque the knee's lateral ligaments, used as the counter-threat when a defender hides their heel to escape the inside heel hook.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

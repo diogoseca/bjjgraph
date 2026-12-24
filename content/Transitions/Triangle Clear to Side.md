@@ -27,7 +27,7 @@ description: "Triangle Clear to Side opens a Body Triangle. Attack the foot lock
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Clear to Side", "item": "https://bjjgraph.org/Transitions/Triangle-Clear-to-Side" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Triangle Clear to Side opens a Body Triangle. Attack the foot lock
   "@type": "DefinedTerm",
   "name": "Triangle Clear to Side",
   "description": "Triangle Clear to Side is a defensive escape from body triangle back control in which the trapped player attacks the figure-four lock at the ankle, then rotates the hips laterally to extract and establish side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

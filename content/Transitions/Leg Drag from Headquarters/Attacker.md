@@ -155,7 +155,7 @@ description: "The Leg Drag from Headquarters is driven by your hips, not your ar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

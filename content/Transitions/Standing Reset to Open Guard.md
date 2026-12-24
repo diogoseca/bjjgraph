@@ -27,7 +27,7 @@ description: "Standing Reset to Open Guard answers Ringworm Guard by starting ov
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Reset to Open Guard", "item": "https://bjjgraph.org/Transitions/Standing-Reset-to-Open-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Standing Reset to Open Guard answers Ringworm Guard by starting ov
   "@type": "DefinedTerm",
   "name": "Standing Reset to Open Guard",
   "description": "Standing Reset to Open Guard is a top-player extraction from Ringworm Guard in which the passer stands fully upright to strip away secondary controls, unwind the lapel wrap off the trapped leg, and reset to a neutral open-guard passing engagement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

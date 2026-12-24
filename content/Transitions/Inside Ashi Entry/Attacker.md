@@ -149,7 +149,7 @@ description: "For Inside Ashi Entry, you take their near leg with both hands fro
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

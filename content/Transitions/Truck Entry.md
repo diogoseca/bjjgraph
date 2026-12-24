@@ -27,7 +27,7 @@ description: "The Truck Entry works from the side of a Turtle. Lift their far hi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Truck Entry", "item": "https://bjjgraph.org/Transitions/Truck-Entry" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Truck Entry works from the side of a Turtle. Lift their far hi
   "@type": "DefinedTerm",
   "name": "Truck Entry",
   "description": "The Truck Entry is a no-gi transition from Turtle Top that threads a leg hook under the opponent's hips and secures upper-body control, then rolls them into the Truck to open Twister, calf slicer, and back-attack threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

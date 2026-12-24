@@ -155,7 +155,7 @@ description: "For the Straight Ankle Lock Entry, your outside leg first crosses 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

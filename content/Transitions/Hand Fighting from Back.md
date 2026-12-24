@@ -27,7 +27,7 @@ description: "Hand Fighting from Back protects you when they have your back. Tuc
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hand Fighting from Back", "item": "https://bjjgraph.org/Transitions/Hand-Fighting-from-Back" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Hand Fighting from Back protects you when they have your back. Tuc
   "@type": "DefinedTerm",
   "name": "Hand Fighting from Back",
   "description": "Hand Fighting from Back is the foundational defensive sequence where the trapped bottom player uses two-on-one grips and chin protection to neutralize the opponent's choking arm, surviving back control and opening escapes to turtle or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

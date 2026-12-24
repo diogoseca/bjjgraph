@@ -155,7 +155,7 @@ description: "The Guillotine Counter begins with chin down and a grip on the cho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

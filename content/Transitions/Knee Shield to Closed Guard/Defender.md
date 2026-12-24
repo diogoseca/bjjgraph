@@ -115,7 +115,7 @@ description: "Passing against Knee Shield to Closed Guard, keep shoulder pressur
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

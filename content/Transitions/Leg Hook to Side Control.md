@@ -27,7 +27,7 @@ description: "Leg Hook to Side Control turns a leg hook in Half Guard into a fin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Hook to Side Control", "item": "https://bjjgraph.org/Transitions/Leg-Hook-to-Side-Control" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Leg Hook to Side Control turns a leg hook in Half Guard into a fin
   "@type": "DefinedTerm",
   "name": "Leg Hook to Side Control",
   "description": "Leg Hook to Side Control is a half-guard pass completion where the top player extracts their hooked leg from the bottom player's entanglement and clears into dominant side control through continuous upper-body pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

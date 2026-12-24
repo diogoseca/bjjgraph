@@ -27,7 +27,7 @@ description: "In Half Guard to Pocket Half Guard you clear a lane, swim your arm
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Pocket Half Guard", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Pocket-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "In Half Guard to Pocket Half Guard you clear a lane, swim your arm
   "@type": "DefinedTerm",
   "name": "Half Guard to Pocket Half Guard",
   "description": "Half Guard to Pocket Half Guard is a Half Guard Top transition in which the top player threads a deep far-side underhook into the opponent's hip-to-rib pocket and flattens their hips, converting a contested exchange into a dominant pressure-passing platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

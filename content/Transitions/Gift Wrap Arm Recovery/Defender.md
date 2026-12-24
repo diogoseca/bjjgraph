@@ -129,7 +129,7 @@ description: "As they try Gift Wrap Arm Recovery, stay chest to back and keep th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

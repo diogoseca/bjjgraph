@@ -27,7 +27,7 @@ description: "The Explosive Bridge to Guard Recovery waits for their weight to s
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Explosive Bridge to Guard Recovery", "item": "https://bjjgraph.org/Transitions/Explosive-Bridge-to-Guard-Recovery" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Explosive Bridge to Guard Recovery waits for their weight to s
   "@type": "DefinedTerm",
   "name": "Explosive Bridge to Guard Recovery",
   "description": "The Explosive Bridge to Guard Recovery is a North-South bottom escape that times an explosive 45-degree hip bridge to a weight shift, off-balancing the top player just enough to insert the legs and recompose closed or half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Pressure from Shin-to-Shin loads weight onto their shin until its 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pressure from Shin-to-Shin", "item": "https://bjjgraph.org/Transitions/Pressure-from-Shin-to-Shin" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Pressure from Shin-to-Shin loads weight onto their shin until its 
   "@type": "DefinedTerm",
   "name": "Pressure from Shin-to-Shin",
   "description": "Pressure from Shin-to-Shin is a top guard-passing transition where the passer drives controlled downward weight through the trapped shin connection to collapse its perpendicular angle, clearing the leg to advance into Half Guard or Headquarters Position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

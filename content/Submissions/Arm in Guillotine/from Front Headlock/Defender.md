@@ -123,19 +123,19 @@ description: "A trapped arm takes away many Guillotine defenses. Against the Arm
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm in Guillotine from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Front-Headlock/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Front-Headlock/Defender"
     }
   ]
 }

@@ -129,7 +129,7 @@ description: "Defending the Inverted Triangle, you act as their hips start to sw
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

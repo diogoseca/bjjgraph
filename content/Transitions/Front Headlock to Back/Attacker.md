@@ -149,7 +149,7 @@ description: "Front Headlock to Back circles toward your choking arm. Your insid
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

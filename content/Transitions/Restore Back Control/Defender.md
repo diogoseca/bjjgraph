@@ -123,7 +123,7 @@ description: "When they try to Restore Back Control, keep your escape moving. Br
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,19 +129,19 @@ description: "Defend and escape the Inside Sankaku heel hook finish with early r
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Heel Hook from Inside Sankaku",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Inside-Sankaku"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Inside-Sankaku/Defender"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Inside-Sankaku/Defender"
     }
   ]
 }

@@ -129,19 +129,19 @@ description: "On top in Backside 50-50, you stop the Heel Hook by hiding your he
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Backside-50-50/Defender"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Backside-50-50/Defender"
     }
   ]
 }

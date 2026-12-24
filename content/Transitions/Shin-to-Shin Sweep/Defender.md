@@ -121,7 +121,7 @@ description: "Against the Shin-to-Shin Sweep, you are on top. Strip their grips,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

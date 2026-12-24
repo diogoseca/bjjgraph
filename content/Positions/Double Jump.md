@@ -27,7 +27,7 @@ description: "Double Jump means two things: from bottom, shooting both legs unde
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Double Jump", "item": "https://bjjgraph.org/Positions/Double-Jump" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Double Jump means two things: from bottom, shooting both legs unde
   "@type": "DefinedTerm",
   "name": "Double Jump",
   "description": "Double Jump is a dual-context BJJ position: an explosive bottom entry shooting both legs under the opponent into deep half guard, and a top turtle attack using bilateral leg hooks to force back-take dilemmas.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

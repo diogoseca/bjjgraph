@@ -155,7 +155,7 @@ description: "The Technical Stand Up from Open Guard lifts you on a posted hand 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "The Estima Lock Counter Roll has you post your free foot and roll 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Estima Lock Counter Roll", "item": "https://bjjgraph.org/Transitions/Estima-Lock-Counter-Roll" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Estima Lock Counter Roll has you post your free foot and roll 
   "@type": "DefinedTerm",
   "name": "Estima Lock Counter Roll",
   "description": "The Estima Lock Counter Roll is a bottom escape from the Estima Lock where the trapped player rolls toward the controlled foot to neutralize ankle torque and sweep through to half guard top, reversing the leg-lock exchange.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

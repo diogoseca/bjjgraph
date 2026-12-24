@@ -27,7 +27,7 @@ description: "Mount Control is the work of holding Mount as they try to escape. 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount Control", "item": "https://bjjgraph.org/Transitions/Mount-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Mount Control is the work of holding Mount as they try to escape. 
   "@type": "DefinedTerm",
   "name": "Mount Control",
   "description": "Mount Control is the continuous top-mount retention battle in which the top player reads and shuts down every bridge, hip escape, and frame with real-time base adjustments and gravity-driven pressure, keeping the mount inescapable while draining the bottom player's energy.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

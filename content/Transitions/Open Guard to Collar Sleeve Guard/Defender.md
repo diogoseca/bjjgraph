@@ -121,7 +121,7 @@ description: "As the top player against Open Guard to Collar Sleeve Guard, keep 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

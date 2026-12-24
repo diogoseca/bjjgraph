@@ -155,19 +155,19 @@ description: "From Knee on Belly, the Cross Collar Choke builds on their reactio
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Knee-on-Belly/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Knee-on-Belly/Attacker"
     }
   ]
 }

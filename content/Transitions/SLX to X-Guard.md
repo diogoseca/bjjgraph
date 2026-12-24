@@ -27,7 +27,7 @@ description: "SLX to X-Guard keeps your inside hook on their trapped leg while y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "SLX to X-Guard", "item": "https://bjjgraph.org/Transitions/SLX-to-X-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "SLX to X-Guard keeps your inside hook on their trapped leg while y
   "@type": "DefinedTerm",
   "name": "SLX to X-Guard",
   "description": "SLX to X-Guard is a positional upgrade where the bottom player threads their outside foot behind a standing opponent's free knee, capturing the second leg to convert single-leg X control into the higher-leverage double-leg X-Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Clamp Guard is an open guard that traps one arm between the legs w
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Clamp Guard", "item": "https://bjjgraph.org/Positions/Clamp-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Clamp Guard is an open guard that traps one arm between the legs w
   "@type": "DefinedTerm",
   "name": "Clamp Guard",
   "description": "Clamp Guard is a no-gi-friendly open guard that pins one of the opponent's arms between the legs via shin-on-bicep pressure, isolating the limb to chain armbars, triangles, and omoplatas while threatening sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Technical Mount to S Mount turns your hips around their isolated a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Technical Mount to S Mount", "item": "https://bjjgraph.org/Transitions/Technical-Mount-to-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Technical Mount to S Mount turns your hips around their isolated a
   "@type": "DefinedTerm",
   "name": "Technical Mount to S Mount",
   "description": "Technical Mount to S Mount is a mount-offense transition that pivots the hips around the opponent's isolated arm, converting Technical Mount's diagonal stepped-leg angle into S Mount's fully perpendicular alignment to maximize armbar finishing leverage.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -149,19 +149,19 @@ description: "The Neck Crank from Mounted Crucifix starts by checking both arm t
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Neck Crank from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Neck-Crank-from-Mounted-Crucifix/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Neck-Crank/from-Mounted-Crucifix/Attacker"
     }
   ]
 }

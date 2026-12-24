@@ -121,7 +121,7 @@ description: "Stopping the De La Riva Sweep, you on top strip the sleeve grip an
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

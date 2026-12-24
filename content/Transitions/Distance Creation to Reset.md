@@ -27,7 +27,7 @@ description: "Distance Creation to Reset is for a Lapel Guard too tangled to sol
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Distance Creation to Reset", "item": "https://bjjgraph.org/Transitions/Distance-Creation-to-Reset" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Distance Creation to Reset is for a Lapel Guard too tangled to sol
   "@type": "DefinedTerm",
   "name": "Distance Creation to Reset",
   "description": "Distance Creation to Reset is a gi guard-passing transition where the top player clears a complex lapel wrap and steps back to neutral standing, resetting the exchange rather than expending energy fighting through entangled lapel control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

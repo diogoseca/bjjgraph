@@ -161,7 +161,7 @@ description: "Pass Collar Sleeve Guard breaks the collar grip with both hands on
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

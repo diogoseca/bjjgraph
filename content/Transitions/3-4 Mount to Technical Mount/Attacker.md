@@ -155,7 +155,7 @@ description: "The 3-4 Mount to Technical Mount tucks your other leg in as a hook
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

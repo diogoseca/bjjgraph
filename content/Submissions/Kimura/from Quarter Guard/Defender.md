@@ -129,19 +129,19 @@ description: "Defend against the Kimura from Quarter Guard. Learn recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Quarter Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Quarter-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Quarter-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Quarter-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Quarter-Guard/Defender"
     }
   ]
 }

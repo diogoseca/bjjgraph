@@ -27,7 +27,7 @@ description: "Frame and Turn escapes Twister Control. Build the frames before yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Frame and Turn", "item": "https://bjjgraph.org/Transitions/Frame-and-Turn" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Frame and Turn escapes Twister Control. Build the frames before yo
   "@type": "DefinedTerm",
   "name": "Frame and Turn",
   "description": "Frame and Turn is the primary escape from Twister Control bottom, using arm frames and an inward hip turn to systematically reduce spinal rotation and recover Turtle or Half Guard before the twister can be finished.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

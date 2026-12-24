@@ -155,7 +155,7 @@ description: "A Whizzer is an overhook you keep tight with your elbow against th
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

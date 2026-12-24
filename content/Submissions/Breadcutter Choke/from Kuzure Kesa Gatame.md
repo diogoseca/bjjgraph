@@ -27,8 +27,8 @@ description: "From Kuzure Kesa Gatame, the Breadcutter Choke benefits from their
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Breadcutter Choke from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke-from-Kuzure-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Breadcutter Choke from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke/from-Kuzure-Kesa-Gatame" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "From Kuzure Kesa Gatame, the Breadcutter Choke benefits from their
   "@type": "DefinedTerm",
   "name": "Breadcutter Choke from Kuzure Kesa Gatame",
   "description": "The Breadcutter Choke from Kuzure Kesa Gatame is a gi collar choke from modified scarf hold where the opponent's trapped arm clears the defensive frame, letting the attacker set a deep far-side collar grip and shear the forearm blade across both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

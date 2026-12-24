@@ -27,8 +27,8 @@ description: "The Gift Wrap Armbar attacks their free arm while the other stays 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Gift Wrap Armbar from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Gift Wrap Armbar from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Gift Wrap Armbar attacks their free arm while the other stays 
   "@type": "DefinedTerm",
   "name": "Gift Wrap Armbar from Gift Wrap",
   "description": "The Gift Wrap Armbar is a joint lock that hyperextends the opponent's free elbow from gift wrap back control, exploiting the trapped arm to strip away half their armbar defense for a high-percentage finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

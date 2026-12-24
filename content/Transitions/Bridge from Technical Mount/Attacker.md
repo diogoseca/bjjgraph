@@ -155,7 +155,7 @@ description: "On the Bridge from Technical Mount, hide your arms first and wait 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

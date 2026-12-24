@@ -27,7 +27,7 @@ description: "From Pocket Half, this Underhook Sweep comes up in stages: onto yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Underhook Sweep from Pocket Half", "item": "https://bjjgraph.org/Transitions/Underhook-Sweep-from-Pocket-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "From Pocket Half, this Underhook Sweep comes up in stages: onto yo
   "@type": "DefinedTerm",
   "name": "Underhook Sweep from Pocket Half",
   "description": "The Underhook Sweep from Pocket Half is a come-up reversal from pocket half guard bottom that converts a deep cross-back underhook plus the passer's forward pressure into a drive that lands you in side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

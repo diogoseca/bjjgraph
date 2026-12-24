@@ -27,7 +27,7 @@ description: "The Electric Chair Entry from Deep Half adds a lockdown to your un
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Electric Chair Entry from Deep Half", "item": "https://bjjgraph.org/Transitions/Electric-Chair-Entry-from-Deep-Half" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Electric Chair Entry from Deep Half adds a lockdown to your un
   "@type": "DefinedTerm",
   "name": "Electric Chair Entry from Deep Half",
   "description": "The Electric Chair Entry from Deep Half is a bottom-game transition that layers the lockdown onto an existing deep-half underhook, trapping the opponent's near leg to split their base and create a simultaneous sweep-and-submission threat from the Electric Chair.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Arm Drag Escape from Front Headlock grips their choking arm wi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Drag Escape", "item": "https://bjjgraph.org/Transitions/Arm-Drag-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Arm Drag Escape from Front Headlock grips their choking arm wi
   "@type": "DefinedTerm",
   "name": "Arm Drag Escape",
   "description": "The Arm Drag Escape is a front-headlock counter in which you grip the opponent's choking arm two-on-one, drag it across your centerline, and simultaneously circle your head free to recover open guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

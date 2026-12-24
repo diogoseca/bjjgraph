@@ -129,7 +129,7 @@ description: "Caught as they Consolidate Mount, move at once: bridge and shrimp 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

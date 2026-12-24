@@ -155,19 +155,19 @@ description: "The Omoplata from Rubber Guard builds from broken posture, step by
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Rubber Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Rubber-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Rubber-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Rubber-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Rubber-Guard/Attacker"
     }
   ]
 }

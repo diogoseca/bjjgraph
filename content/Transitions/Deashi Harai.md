@@ -27,7 +27,7 @@ description: "Deashi Harai is a foot sweep from standing. Time it as the opponen
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Deashi Harai", "item": "https://bjjgraph.org/Transitions/Deashi-Harai" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Deashi Harai is a foot sweep from standing. Time it as the opponen
   "@type": "DefinedTerm",
   "name": "Deashi Harai",
   "description": "Deashi Harai is a Judo foot sweep adapted for BJJ that brushes the opponent's advancing lead foot away the instant their weight commits forward, off-balancing them backward into a controlled fall to top side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

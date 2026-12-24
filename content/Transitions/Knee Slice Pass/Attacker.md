@@ -162,7 +162,7 @@ description: "For the Knee Slice Pass from Half Guard, grip the collar and clear
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

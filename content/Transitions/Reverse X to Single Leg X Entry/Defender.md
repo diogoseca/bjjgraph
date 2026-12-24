@@ -129,7 +129,7 @@ description: "Watch for the far hook leaving your knee: the Reverse X to Single 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

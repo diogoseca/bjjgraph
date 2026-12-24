@@ -27,7 +27,7 @@ description: "Mounted Triangle to S Mount gives up a defended choke for an armba
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mounted Triangle to S Mount", "item": "https://bjjgraph.org/Transitions/Mounted-Triangle-to-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Mounted Triangle to S Mount gives up a defended choke for an armba
   "@type": "DefinedTerm",
   "name": "Mounted Triangle to S Mount",
   "description": "Mounted Triangle to S Mount is a positional transition where the attacker abandons a defended triangle choke and repositions both legs into S mount, preserving the existing arm isolation to convert into a higher-percentage armbar.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

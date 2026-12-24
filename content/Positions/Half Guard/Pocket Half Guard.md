@@ -27,8 +27,8 @@ description: "Pocket Half Guard is built on a deep underhook into the space betw
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Pocket Half Guard", "item": "https://bjjgraph.org/Positions/Pocket-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Pocket Half Guard", "item": "https://bjjgraph.org/Positions/Half-Guard/Pocket-Half-Guard" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Pocket Half Guard is built on a deep underhook into the space betw
   "@type": "DefinedTerm",
   "name": "Pocket Half Guard",
   "description": "Pocket Half Guard is a half guard variation where a deep underhook into the opponent's hip-to-rib 'pocket' forces a sweep-or-pass dilemma - offensively dominant from bottom, control-heavy from top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

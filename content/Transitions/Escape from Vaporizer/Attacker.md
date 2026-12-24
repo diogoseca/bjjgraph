@@ -161,7 +161,7 @@ description: "Escape from Vaporizer works from on top: widen your base, shoulder
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

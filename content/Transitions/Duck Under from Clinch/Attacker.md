@@ -155,7 +155,7 @@ description: "The Duck Under from Clinch follows a quick push or snap. Drop at t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

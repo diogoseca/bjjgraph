@@ -27,8 +27,8 @@ description: "The Calf Slicer from Russian Cowboy works from single-hook back co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Russian-Cowboy" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Russian-Cowboy" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Calf Slicer from Russian Cowboy works from single-hook back co
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Russian Cowboy",
   "description": "The Calf Slicer from Russian Cowboy is a leg-compression submission where the attacker wedges their shin behind the opponent's bent knee from single-hook back control and folds the lower leg over it, crushing the calf against the shin bone.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

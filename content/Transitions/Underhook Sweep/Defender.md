@@ -129,7 +129,7 @@ description: "Defending the Underhook Sweep in Butterfly Guard, base wide with h
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

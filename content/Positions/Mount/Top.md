@@ -142,13 +142,13 @@ description: "Mount Top puts your knees on either side of their torso. Stay mobi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mount Top",
-      "item": "https://bjjgraph.org/Positions/Mount-Top"
+      "item": "https://bjjgraph.org/Positions/Mount/Top"
     }
   ]
 }

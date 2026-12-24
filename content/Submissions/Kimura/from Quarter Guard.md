@@ -27,8 +27,8 @@ description: "The Kimura from Quarter Guard comes when your pass is nearly done.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Quarter Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Quarter-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Quarter Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Quarter-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Kimura from Quarter Guard comes when your pass is nearly done.
   "@type": "DefinedTerm",
   "name": "Kimura from Quarter Guard",
   "description": "The Kimura from Quarter Guard is a figure-four shoulder lock applied from the dominant top passing position, attacking the bottom player's near arm with forced internal rotation as their underhook or framing attempts expose the wrist.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

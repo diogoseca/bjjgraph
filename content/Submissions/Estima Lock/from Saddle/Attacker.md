@@ -155,19 +155,19 @@ description: "A Saddle Estima Lock begins with a real heel hook threat. When the
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Estima Lock from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Saddle/Attacker"
     }
   ]
 }

@@ -27,7 +27,7 @@ description: "Ashi Garami to Leg Entanglement is for a top player who cannot pul
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ashi Garami to Leg Entanglement", "item": "https://bjjgraph.org/Transitions/Ashi-Garami-to-Leg-Entanglement" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Ashi Garami to Leg Entanglement is for a top player who cannot pul
   "@type": "DefinedTerm",
   "name": "Ashi Garami to Leg Entanglement",
   "description": "Ashi Garami to Leg Entanglement is a counter-offensive transition in which a top player trapped in an opponent's Ashi Garami threads their own free leg into a reciprocal entanglement, converting a defensive predicament into a bilateral leg-control exchange.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

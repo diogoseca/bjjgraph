@@ -27,7 +27,7 @@ description: "The Upa Escape answers Mount: when their weight shifts, block the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Upa Escape", "item": "https://bjjgraph.org/Transitions/Upa-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Upa Escape answers Mount: when their weight shifts, block the 
   "@type": "DefinedTerm",
   "name": "Upa Escape",
   "description": "The Upa Escape, also called the bridge and roll, is the highest-percentage escape from bottom mount, reversing the opponent by trapping their same-side arm and leg and bridging explosively over the trapped shoulder into top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

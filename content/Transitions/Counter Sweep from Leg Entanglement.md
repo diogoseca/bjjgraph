@@ -27,7 +27,7 @@ description: "Counter Sweep from Leg Entanglement waits for the attacker's balan
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Sweep from Leg Entanglement", "item": "https://bjjgraph.org/Transitions/Counter-Sweep-from-Leg-Entanglement" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Counter Sweep from Leg Entanglement waits for the attacker's balan
   "@type": "DefinedTerm",
   "name": "Counter Sweep from Leg Entanglement",
   "description": "The Counter Sweep from Leg Entanglement is a bottom-position reversal in which the defender weaponizes a leg-lock attacker's committed weight and compromised base, off-balancing them with explosive hip drive to sweep into Side Control before the submission finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

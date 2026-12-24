@@ -27,7 +27,7 @@ description: "The Darce Setup starts in Front Headlock. Pin their far arm in, th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Darce Setup", "item": "https://bjjgraph.org/Transitions/Darce-Setup" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Darce Setup starts in Front Headlock. Pin their far arm in, th
   "@type": "DefinedTerm",
   "name": "Darce Setup",
   "description": "The Darce Setup is the transition from front headlock to Darce Control, threading the choking arm deep under the opponent's near armpit and across their neck while trapping the far arm to build the figure-four choke configuration.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

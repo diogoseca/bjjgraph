@@ -27,8 +27,8 @@ description: "The Triangle Choke from Closed Guard traps their neck and one arm 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Closed Guard", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from Closed Guard", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Closed-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "The Triangle Choke from Closed Guard traps their neck and one arm 
   "@type": "DefinedTerm",
   "name": "Triangle Choke from Closed Guard",
   "description": "The Triangle Choke from Closed Guard is a blood choke applied from the bottom that traps one of the opponent's arms and their neck between your legs, using your thigh and their own shoulder to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

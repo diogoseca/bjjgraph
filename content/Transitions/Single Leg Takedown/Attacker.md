@@ -149,7 +149,7 @@ description: "The Single Leg Takedown opens with a feint or grip fight. You drop
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

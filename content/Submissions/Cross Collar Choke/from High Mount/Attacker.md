@@ -155,19 +155,19 @@ description: "A Cross Collar Choke from High Mount puts your hands at their coll
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-High-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-High-Mount/Attacker"
     }
   ]
 }

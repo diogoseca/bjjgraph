@@ -27,7 +27,7 @@ description: "From Leg Hook, the sweep hooks their near leg, underhooks them and
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Leg Hook", "item": "https://bjjgraph.org/Transitions/Sweep-from-Leg-Hook" }
   ]
 }
@@ -66,7 +66,7 @@ description: "From Leg Hook, the sweep hooks their near leg, underhooks them and
   "@type": "DefinedTerm",
   "name": "Sweep from Leg Hook",
   "description": "Sweep from Leg Hook is a high-percentage half guard bottom reversal in which the bottom player combines an active leg hook on the opponent's near leg with an underhook to off-balance the top passer and roll them over into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

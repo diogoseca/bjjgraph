@@ -123,7 +123,7 @@ description: "Your turn-in from Leg Drag Control is what feeds Leg Drag to Cruci
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

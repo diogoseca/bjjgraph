@@ -27,7 +27,7 @@ description: "Leg Extraction Escape from Entanglement clears their hold one poin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Extraction Escape from Entanglement", "item": "https://bjjgraph.org/Transitions/Leg-Extraction-Escape-from-Entanglement" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Leg Extraction Escape from Entanglement clears their hold one poin
   "@type": "DefinedTerm",
   "name": "Leg Extraction Escape from Entanglement",
   "description": "Leg Extraction Escape from Entanglement is a defensive BJJ technique for freeing a trapped leg by sequentially clearing each connection point of an opponent's leg entanglement, then withdrawing the leg to recover open guard while keeping the heel protected.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

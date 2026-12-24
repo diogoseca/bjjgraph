@@ -27,7 +27,7 @@ description: "When your guard is nearly passed, the Sweep from Quarter Guard dig
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sweep from Quarter Guard", "item": "https://bjjgraph.org/Transitions/Sweep-from-Quarter-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "When your guard is nearly passed, the Sweep from Quarter Guard dig
   "@type": "DefinedTerm",
   "name": "Sweep from Quarter Guard",
   "description": "The Sweep from Quarter Guard is an underhook-driven reversal in which the bottom player, with their guard nearly passed, elevates and redirects the forward-committed top player to land in side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

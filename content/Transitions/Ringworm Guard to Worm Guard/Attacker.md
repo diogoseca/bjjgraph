@@ -149,7 +149,7 @@ description: "Ringworm Guard to Worm Guard rethreads their lapel from around the
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

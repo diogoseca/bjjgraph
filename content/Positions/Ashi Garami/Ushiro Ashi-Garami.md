@@ -27,8 +27,8 @@ description: "Ushiro Ashi-Garami is a reversed leg entanglement. It appears when
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Positions/Ushiro-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Positions/Ashi-Garami/Ushiro-Ashi-Garami" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Ushiro Ashi-Garami is a reversed leg entanglement. It appears when
   "@type": "DefinedTerm",
   "name": "Ushiro Ashi-Garami",
   "description": "Ushiro Ashi-Garami is a reversed leg entanglement that arises when an opponent inverts to escape standard ashi-garami, leaving the leg trapped in a flipped figure-four that reshapes heel hook attacks and escape paths.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

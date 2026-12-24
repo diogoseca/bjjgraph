@@ -27,7 +27,7 @@ description: "Turtle to Standing posts a hand, lunges a leg forward and drives y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle to Standing", "item": "https://bjjgraph.org/Transitions/Turtle-to-Standing" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Turtle to Standing posts a hand, lunges a leg forward and drives y
   "@type": "DefinedTerm",
   "name": "Turtle to Standing",
   "description": "The Turtle to Standing escape is a defensive transition where the bottom player explosively posts a hand, drives a leg forward, and extends the hips to rise from turtle back to neutral standing before the opponent can secure the back.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

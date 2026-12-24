@@ -121,7 +121,7 @@ description: "To block Turtle from Side Control Bottom, drive a heavy crossface,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

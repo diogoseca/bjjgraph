@@ -27,7 +27,7 @@ description: "The Front Headlock holds a bent opponent's head and neck against y
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Front Headlock", "item": "https://bjjgraph.org/Positions/Front-Headlock" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Front Headlock holds a bent opponent's head and neck against y
   "@type": "DefinedTerm",
   "name": "Front Headlock",
   "description": "A head-and-arm control position where you pin a bent-forward opponent's head and neck against your chest, creating simultaneous threats of guillotine, anaconda, and darce chokes alongside back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

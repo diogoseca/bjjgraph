@@ -129,7 +129,7 @@ description: "When they invert from Lasso Guard to Inverted Lasso Guard, drive y
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

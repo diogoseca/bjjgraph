@@ -161,7 +161,7 @@ description: "Omoplata to Back asks you to stay joined to their rolling shoulder
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

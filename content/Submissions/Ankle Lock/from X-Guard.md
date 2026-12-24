@@ -27,8 +27,8 @@ description: "The Ankle Lock from X-Guard is a bottom attack on a standing foot.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ankle Lock from X-Guard", "item": "https://bjjgraph.org/Submissions/Ankle-Lock-from-X-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ankle Lock from X-Guard", "item": "https://bjjgraph.org/Submissions/Ankle-Lock/from-X-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "The Ankle Lock from X-Guard is a bottom attack on a standing foot.
   "@type": "DefinedTerm",
   "name": "Ankle Lock from X-Guard",
   "description": "The ankle lock from X-Guard is a straight ankle lock applied from bottom X-Guard, trapping a standing opponent's foot in a figure-four grip and finishing with hip extension against the Achilles tendon and ankle joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

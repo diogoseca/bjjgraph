@@ -141,13 +141,13 @@ description: "Headquarters Position Top pins a leg between your knees from an up
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Headquarters Position Top",
-      "item": "https://bjjgraph.org/Positions/Headquarters-Position-Top"
+      "item": "https://bjjgraph.org/Positions/Headquarters-Position/Top"
     }
   ]
 }

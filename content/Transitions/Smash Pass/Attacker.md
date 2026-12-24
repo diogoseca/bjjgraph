@@ -149,7 +149,7 @@ description: "The Smash Pass crossfaces them, pushes down any knee shield and fl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

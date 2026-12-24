@@ -27,7 +27,7 @@ description: "A Counter Sweep from Outside Ashi punishes the top player for leav
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Sweep from Outside Ashi", "item": "https://bjjgraph.org/Transitions/Counter-Sweep-from-Outside-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "A Counter Sweep from Outside Ashi punishes the top player for leav
   "@type": "DefinedTerm",
   "name": "Counter Sweep from Outside Ashi",
   "description": "The Counter Sweep from Outside Ashi is a bottom-player reversal from outside ashi-garami that converts the figure-four leg entanglement into a sweeping fulcrum, timed to the opponent's leg-extraction escape, toppling them to establish side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

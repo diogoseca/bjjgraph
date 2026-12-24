@@ -29,7 +29,7 @@ description: "Mount means sitting astride an opponent who lies on their back. Ke
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Mount", "item": "https://bjjgraph.org/Positions/Mount" }
   ]
 }
@@ -68,7 +68,7 @@ description: "Mount means sitting astride an opponent who lies on their back. Ke
   "@type": "DefinedTerm",
   "name": "Mount",
   "description": "Mount is the dominant top position where you straddle a supine opponent's midsection, worth 4 IBJJF points and prized as jiu-jitsu's best balance of stifling control and high-percentage submission access.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

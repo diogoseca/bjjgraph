@@ -123,19 +123,19 @@ description: "Defend against the calf slicer from 50-50 Guard with recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from 50-50 Guard",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-50-50-Guard"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-50-50-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-50-50-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-50-50-Guard/Defender"
     }
   ]
 }

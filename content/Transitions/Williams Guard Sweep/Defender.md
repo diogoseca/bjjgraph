@@ -129,7 +129,7 @@ description: "Against the Williams Guard Sweep, stay low on a wide base or step 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

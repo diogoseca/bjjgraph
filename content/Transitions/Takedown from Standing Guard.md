@@ -27,7 +27,7 @@ description: "A Takedown from Standing Guard wins a grip, changes level and atta
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Takedown from Standing Guard", "item": "https://bjjgraph.org/Transitions/Takedown-from-Standing-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "A Takedown from Standing Guard wins a grip, changes level and atta
   "@type": "DefinedTerm",
   "name": "Takedown from Standing Guard",
   "description": "Takedown from Standing Guard is a top-player technique that converts a standing grip-fighting exchange into top ground position using wrestling-based entries—single leg, double leg, body lock, or trip—most often landing in half guard or side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

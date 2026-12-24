@@ -27,7 +27,7 @@ description: "The Tomahawk Sweep chops your top X-Guard hook across a standing o
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Tomahawk Sweep", "item": "https://bjjgraph.org/Transitions/Tomahawk-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Tomahawk Sweep chops your top X-Guard hook across a standing o
   "@type": "DefinedTerm",
   "name": "Tomahawk Sweep",
   "description": "The Tomahawk Sweep is a dynamic X-Guard sweep that combines a diagonal chopping motion of the top hook with forceful bottom-hook extension to rotationally off-balance a standing opponent directly into the mount position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

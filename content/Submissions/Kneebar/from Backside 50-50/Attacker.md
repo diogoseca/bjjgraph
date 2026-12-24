@@ -155,19 +155,19 @@ description: "With the Kneebar from Backside 50-50, your hips swing from facing 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Backside-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Backside-50-50/Attacker"
     }
   ]
 }

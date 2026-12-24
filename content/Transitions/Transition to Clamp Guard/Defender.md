@@ -107,7 +107,7 @@ description: "Stopping the Transition to Clamp Guard, keep your elbows close. Wh
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

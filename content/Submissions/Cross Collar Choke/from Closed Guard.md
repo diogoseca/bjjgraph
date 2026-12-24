@@ -27,8 +27,8 @@ description: "The Cross Collar Choke from Closed Guard breaks their posture with
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Closed Guard", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Cross Collar Choke from Closed Guard", "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Closed-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "The Cross Collar Choke from Closed Guard breaks their posture with
   "@type": "DefinedTerm",
   "name": "Cross Collar Choke from Closed Guard",
   "description": "The cross collar choke from closed guard is a gi blood choke applied from the bottom by feeding two deep cross-collar grips and scissoring the forearm bones against both carotid arteries once the opponent's posture is broken.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

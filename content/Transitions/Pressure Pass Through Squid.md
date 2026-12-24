@@ -27,7 +27,7 @@ description: "The Pressure Pass Through Squid starts with a deep collar grip. Dr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Pressure Pass Through Squid", "item": "https://bjjgraph.org/Transitions/Pressure-Pass-Through-Squid" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Pressure Pass Through Squid starts with a deep collar grip. Dr
   "@type": "DefinedTerm",
   "name": "Pressure Pass Through Squid",
   "description": "Pressure Pass Through Squid is a gi guard pass that defeats squid guard by accepting the lapel-and-arm entanglement and driving heavy chest-to-chest pressure to collapse the bottom player's frames while walking around to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

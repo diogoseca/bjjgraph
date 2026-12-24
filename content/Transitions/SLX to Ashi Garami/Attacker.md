@@ -161,7 +161,7 @@ description: "SLX to Ashi Garami turns a sweeping guard into a leg attack. Contr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

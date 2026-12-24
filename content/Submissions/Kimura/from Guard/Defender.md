@@ -129,19 +129,19 @@ description: "Caught in a Kimura from Guard, posture up and pull your arm free e
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Guard/Defender"
     }
   ]
 }

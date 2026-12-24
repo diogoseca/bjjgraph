@@ -27,7 +27,7 @@ description: "Standing Back Control Entry follows their stand-up. You cinch the 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Back Control Entry", "item": "https://bjjgraph.org/Transitions/Standing-Back-Control-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Standing Back Control Entry follows their stand-up. You cinch the 
   "@type": "DefinedTerm",
   "name": "Standing Back Control Entry",
   "description": "Standing Back Control Entry is the technique of riding an opponent's stand-up escape to transition from grounded back control into standing back control while keeping both hooks, the seatbelt grip, and chest-to-back connection intact through the vertical plane change.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

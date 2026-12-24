@@ -155,7 +155,7 @@ description: "Side Control to Shoulder of Justice begins with their near arm con
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

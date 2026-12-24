@@ -27,7 +27,7 @@ description: "The Inversion Escape answers the Honey Hole early. Post your free 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Inversion Escape", "item": "https://bjjgraph.org/Transitions/Inversion-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Inversion Escape answers the Honey Hole early. Post your free 
   "@type": "DefinedTerm",
   "name": "Inversion Escape",
   "description": "The Inversion Escape is a defensive technique for escaping the Honey Hole (inside sankaku) in which the trapped player explosively inverts over the shoulder to change their leg's angle and extract it before the opponent secures a heel hook grip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

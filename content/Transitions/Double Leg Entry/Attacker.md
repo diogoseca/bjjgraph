@@ -149,7 +149,7 @@ description: "The Double Leg Entry opens with hand fighting to busy their arms. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

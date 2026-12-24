@@ -155,7 +155,7 @@ description: "Leg Extraction from Inside Ashi takes on one control at a time. On
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

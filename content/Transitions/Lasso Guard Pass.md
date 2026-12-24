@@ -27,7 +27,7 @@ description: "The Lasso Guard Pass starts by gripping the sleeve on your lassoed
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lasso Guard Pass", "item": "https://bjjgraph.org/Transitions/Lasso-Guard-Pass" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Lasso Guard Pass starts by gripping the sleeve on your lassoed
   "@type": "DefinedTerm",
   "name": "Lasso Guard Pass",
   "description": "The Lasso Guard Pass is a gi guard-passing sequence where the top player secures the lassoed sleeve, steps outside the lasso leg to kill its leverage, clears the threaded shin, and drives through to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

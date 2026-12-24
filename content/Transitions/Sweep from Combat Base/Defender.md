@@ -121,7 +121,7 @@ description: "Holding Combat Base against a sweep, fight their grips and watch t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

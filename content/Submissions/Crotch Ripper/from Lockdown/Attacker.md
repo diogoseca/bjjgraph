@@ -149,19 +149,19 @@ description: "For the Crotch Ripper from Lockdown, your free leg puts its knee i
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crotch Ripper from Lockdown",
-      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper-from-Lockdown"
+      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper/from-Lockdown"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper-from-Lockdown/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Crotch-Ripper/from-Lockdown/Attacker"
     }
   ]
 }

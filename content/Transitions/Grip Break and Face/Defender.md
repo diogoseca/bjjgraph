@@ -121,7 +121,7 @@ description: "Defending your Standing Back Control from Grip Break and Face: kee
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

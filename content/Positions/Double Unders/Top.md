@@ -140,13 +140,13 @@ description: "Double Unders Top has both arms under the legs and the hands clasp
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Double Unders Top",
-      "item": "https://bjjgraph.org/Positions/Double-Unders-Top"
+      "item": "https://bjjgraph.org/Positions/Double-Unders/Top"
     }
   ]
 }

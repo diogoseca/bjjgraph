@@ -155,7 +155,7 @@ description: "The Double Leg Finish has your hands clasped behind their knees. D
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

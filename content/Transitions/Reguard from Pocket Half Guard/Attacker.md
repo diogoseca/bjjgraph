@@ -155,7 +155,7 @@ description: "Reguard from Pocket Half Guard is a planned step back. Swap the un
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

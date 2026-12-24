@@ -27,8 +27,8 @@ description: "Inside Ashi-Garami is a basic leg entanglement: one leg held betwe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Inside Ashi-Garami", "item": "https://bjjgraph.org/Positions/Inside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Inside Ashi-Garami", "item": "https://bjjgraph.org/Positions/Ashi-Garami/Inside-Ashi-Garami" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Inside Ashi-Garami is a basic leg entanglement: one leg held betwe
   "@type": "DefinedTerm",
   "name": "Inside Ashi-Garami",
   "description": "Inside Ashi-Garami is a foundational leg entanglement that traps one of the opponent's legs between yours with your inside leg across their near hip, opening direct access to straight ankle locks, kneebars, and heel hooks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

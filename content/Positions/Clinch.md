@@ -27,7 +27,7 @@ description: "The Clinch is a close standing position where both grapplers fight
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Clinch", "item": "https://bjjgraph.org/Positions/Clinch" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Clinch is a close standing position where both grapplers fight
   "@type": "DefinedTerm",
   "name": "Clinch",
   "description": "The clinch is a close-range standing position in BJJ where both grapplers fight for upper-body control through underhooks, overhooks, and collar ties, contesting head position and balance to set up takedowns, throws, or guard pulls.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

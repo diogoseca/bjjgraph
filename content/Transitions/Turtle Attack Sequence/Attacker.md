@@ -155,7 +155,7 @@ description: "In the Turtle Attack Sequence you are on top. Keep your chest on t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

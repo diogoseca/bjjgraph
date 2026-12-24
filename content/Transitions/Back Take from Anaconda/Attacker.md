@@ -161,7 +161,7 @@ description: "For the Back Take from Anaconda, keep your chest on their back whi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

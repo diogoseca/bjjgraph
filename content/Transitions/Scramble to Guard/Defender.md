@@ -123,7 +123,7 @@ description: "As they Scramble to Guard from your Twister Control, tighten the l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

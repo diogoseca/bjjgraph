@@ -27,7 +27,7 @@ description: "The Spider Guard Pass strips one of their grips at a time, pins th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Spider Guard Pass", "item": "https://bjjgraph.org/Transitions/Spider-Guard-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Spider Guard Pass strips one of their grips at a time, pins th
   "@type": "DefinedTerm",
   "name": "Spider Guard Pass",
   "description": "The Spider Guard Pass is a gi guard-passing sequence where the top player systematically strips the bottom player's foot-on-bicep hooks and sleeve grips, then drives forward pressure to flatten the hips and pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

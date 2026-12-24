@@ -161,7 +161,7 @@ description: "The 3-4 Mount to S Mount starts with your posted leg already outsi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

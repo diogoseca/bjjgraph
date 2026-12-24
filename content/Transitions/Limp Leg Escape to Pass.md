@@ -27,7 +27,7 @@ description: "The Limp Leg Escape to Pass counters the Electric Chair. Get a cro
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Limp Leg Escape to Pass", "item": "https://bjjgraph.org/Transitions/Limp-Leg-Escape-to-Pass" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Limp Leg Escape to Pass counters the Electric Chair. Get a cro
   "@type": "DefinedTerm",
   "name": "Limp Leg Escape to Pass",
   "description": "The Limp Leg Escape to Pass is the top player's primary counter to the Electric Chair, deliberately relaxing the trapped leg to erase the lockdown's leverage point, then extracting and chaining directly into a half-guard pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "Guard Recovery from Spider Guard grabs a collar or cross grip befo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Spider Guard", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Spider-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Guard Recovery from Spider Guard grabs a collar or cross grip befo
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Spider Guard",
   "description": "Guard Recovery from Spider Guard is a defensive transition in which the bottom player, facing collapsing sleeve and bicep controls, retracts the legs and pulls the opponent forward to wrap and lock closed guard before a pass develops.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

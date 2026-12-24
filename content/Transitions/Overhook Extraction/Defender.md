@@ -129,7 +129,7 @@ description: "To beat Overhook Extraction, you keep your shoulder tight to their
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -27,7 +27,7 @@ description: "Half Guard to X-Guard begins underneath. Hook behind their near kn
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to X-Guard", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-X-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Half Guard to X-Guard begins underneath. Hook behind their near kn
   "@type": "DefinedTerm",
   "name": "Half Guard to X-Guard",
   "description": "Half Guard to X-Guard is a bottom-position transition where you thread a butterfly hook behind your opponent's near knee and cross your outside leg over their hip, converting a trapped-leg half guard into the high-percentage X-Guard sweeping platform.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

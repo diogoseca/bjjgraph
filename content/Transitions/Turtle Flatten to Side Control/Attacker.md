@@ -155,7 +155,7 @@ description: "Turtle Flatten to Side Control skips the hook battle of a back tak
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

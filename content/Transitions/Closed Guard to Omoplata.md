@@ -27,7 +27,7 @@ description: "Closed Guard to Omoplata isolates an arm, moves the hips out to an
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Closed Guard to Omoplata", "item": "https://bjjgraph.org/Transitions/Closed-Guard-to-Omoplata" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Closed Guard to Omoplata isolates an arm, moves the hips out to an
   "@type": "DefinedTerm",
   "name": "Closed Guard to Omoplata",
   "description": "Closed Guard to Omoplata is a shoulder-lock entry from bottom closed guard where you isolate the opponent's arm, angle your hips, and thread a leg over their shoulder to reach omoplata control—threatening submission, sweep, and back take at once.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

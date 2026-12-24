@@ -155,7 +155,7 @@ description: "The Elbow Escape from Flattened Half starts with a small turn onto
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

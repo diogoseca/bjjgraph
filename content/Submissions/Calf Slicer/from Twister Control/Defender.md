@@ -123,19 +123,19 @@ description: "Defend against the calf slicer from twister control. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Twister Control",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Twister-Control"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Twister-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Twister-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Twister-Control/Defender"
     }
   ]
 }

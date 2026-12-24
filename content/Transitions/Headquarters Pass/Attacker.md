@@ -149,7 +149,7 @@ description: "The Headquarters Pass is your way from the top past Half Guard. Ke
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

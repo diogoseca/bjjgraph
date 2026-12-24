@@ -27,7 +27,7 @@ description: "The Back Take from Kesa Gatame works from underneath, as the pin l
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Back-Take-from-Kesa-Gatame" }
   ]
 }
@@ -77,7 +77,7 @@ description: "The Back Take from Kesa Gatame works from underneath, as the pin l
   "@type": "DefinedTerm",
   "name": "Back Take from Kesa Gatame",
   "description": "The Back Take from Kesa Gatame is a bottom-player reversal that exploits the scarf hold's exposed back, turning into the opponent and threading behind them to convert one of grappling's most oppressive pins directly into dominant back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

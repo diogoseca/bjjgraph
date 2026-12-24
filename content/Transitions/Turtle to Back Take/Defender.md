@@ -129,7 +129,7 @@ description: "Defend the Turtle to Back Take by guarding against the seatbelt fi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

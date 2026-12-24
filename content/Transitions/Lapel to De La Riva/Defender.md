@@ -129,7 +129,7 @@ description: "Against Lapel to De La Riva, you can step your lead leg back out o
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -161,7 +161,7 @@ description: "The Truck Position Entry uses their drop from standing. Ride them 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

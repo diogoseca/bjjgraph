@@ -121,7 +121,7 @@ description: "Flatten the Butterfly Half Guard Sweep before it starts. Sprawl wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

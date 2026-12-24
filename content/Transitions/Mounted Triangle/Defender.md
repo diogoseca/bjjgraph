@@ -137,7 +137,7 @@ description: "Defending the Mounted Triangle starts before your arm is isolated:
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

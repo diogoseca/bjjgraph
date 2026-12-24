@@ -27,7 +27,7 @@ description: "The Butterfly Half Guard Sweep hooks under their free leg while yo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Butterfly Half Guard Sweep", "item": "https://bjjgraph.org/Transitions/Butterfly-Half-Guard-Sweep" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Butterfly Half Guard Sweep hooks under their free leg while yo
   "@type": "DefinedTerm",
   "name": "Butterfly Half Guard Sweep",
   "description": "The Butterfly Half Guard Sweep is a bottom-position sweep that combines a butterfly hook under the opponent's free leg with a half-guard trap on their other leg, elevating and toppling them over the trapped leg into side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -27,7 +27,7 @@ description: "The Turtle Attack Sequence goes from Turtle to Back Control. Chest
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turtle Attack Sequence", "item": "https://bjjgraph.org/Transitions/Turtle-Attack-Sequence" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Turtle Attack Sequence goes from Turtle to Back Control. Chest
   "@type": "DefinedTerm",
   "name": "Turtle Attack Sequence",
   "description": "The Turtle Attack Sequence is the systematic top-turtle assault in BJJ where the attacker converts positional advantage into back control, front headlock submissions, or crucifix entries before the bottom player can roll, sit through, or stand to recover.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

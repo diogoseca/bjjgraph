@@ -129,7 +129,7 @@ description: "Your lapel wrap alone will not stop Stack Pass Over Lapel Barrier.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

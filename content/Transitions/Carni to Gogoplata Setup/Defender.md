@@ -129,7 +129,7 @@ description: "Carni to Gogoplata Setup (defender): Use an inside forearm frame b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

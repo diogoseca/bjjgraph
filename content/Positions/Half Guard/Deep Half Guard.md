@@ -27,8 +27,8 @@ description: "Deep Half Guard puts the bottom player's head and shoulder under t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Deep Half Guard", "item": "https://bjjgraph.org/Positions/Deep-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Deep Half Guard", "item": "https://bjjgraph.org/Positions/Half-Guard/Deep-Half-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Deep Half Guard puts the bottom player's head and shoulder under t
   "@type": "DefinedTerm",
   "name": "Deep Half Guard",
   "description": "Deep Half Guard is a bottom half-guard position where the player burrows their shoulder and head beneath the opponent's hips with a deep underhook on the far leg, turning the top player's own weight into leverage for sweeps and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

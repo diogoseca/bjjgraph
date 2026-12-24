@@ -129,7 +129,7 @@ description: "Under knee on belly, you shut out the Far Side Armbar from KOB by 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

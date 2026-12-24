@@ -27,7 +27,7 @@ description: "The Whizzer clamps your arm over their underhooking arm. Angle you
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Whizzer", "item": "https://bjjgraph.org/Transitions/Whizzer" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The Whizzer clamps your arm over their underhooking arm. Angle you
   "@type": "DefinedTerm",
   "name": "Whizzer",
   "description": "The Whizzer is an overhook control where you thread your arm over the opponent's underhooking arm and clamp their shoulder, neutralizing their underhook while opening direct paths to back control, kimuras, and reversal sweeps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

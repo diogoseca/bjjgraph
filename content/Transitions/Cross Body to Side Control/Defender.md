@@ -121,7 +121,7 @@ description: "Defending Cross Body to Side Control from Turtle means keeping you
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

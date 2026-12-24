@@ -27,7 +27,7 @@ description: "Escape from Russian Cowboy protects the neck first, then peels the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape from Russian Cowboy", "item": "https://bjjgraph.org/Transitions/Escape-from-Russian-Cowboy" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Escape from Russian Cowboy protects the neck first, then peels the
   "@type": "DefinedTerm",
   "name": "Escape from Russian Cowboy",
   "description": "The Escape from Russian Cowboy is a single-hook back-defense sequence in which the bottom player protects the neck, strips the leg hook, and frames to recover guard or reverse to side control top rather than feeding the opponent's truck entry.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

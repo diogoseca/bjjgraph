@@ -27,7 +27,7 @@ description: "Knee Slice from Deep Half is a pass for the person on top. Flatten
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Knee Slice from Deep Half", "item": "https://bjjgraph.org/Transitions/Knee-Slice-from-Deep-Half" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Knee Slice from Deep Half is a pass for the person on top. Flatten
   "@type": "DefinedTerm",
   "name": "Knee Slice from Deep Half",
   "description": "The knee slice from deep half guard is a top-player pass that cuts the trapped knee diagonally across the bottom player's body while crossface pressure flattens them, converting deep half top into side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

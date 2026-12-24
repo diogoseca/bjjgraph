@@ -28,7 +28,7 @@ description: "X-Guard places both of your legs in an X around one leg of a stand
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "X-Guard", "item": "https://bjjgraph.org/Positions/X-Guard" }
   ]
 }
@@ -67,7 +67,7 @@ description: "X-Guard places both of your legs in an X around one leg of a stand
   "@type": "DefinedTerm",
   "name": "X-Guard",
   "description": "X-Guard is a bottom open-guard position where you trap one of a standing opponent's legs between both of your own in an X-shaped configuration, removing a posting base to power high-percentage elevation sweeps and leg-lock entries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

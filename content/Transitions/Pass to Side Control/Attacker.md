@@ -155,7 +155,7 @@ description: "To Pass to Side Control from 50-50 Guard, you strip their hold on 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
