@@ -1144,12 +1144,12 @@ for (const V of SIZES) test.describe(`a list's counts, ${V.w}x${V.h}, ${V.touch 
 
 /** THE RULESET CHANGED IN MID-SESSION (v1.424.5). A session under way keeps the plan it was made with, so changed from gi to no-gi it held
  *  moves no-gi does not deal. A place that owed only such moves had no "Guess the moves" card to open, yet it counted as owing them: the ›
- *  before it stayed lit and did nothing, and the day, every card answered, never ended. A move is asked, and holds the day's end, only
- *  where the ruleset played now deals it (`_moveOwed`). The rule itself, both rulesets and both lists: tests/master_cloze.test.mjs.
- *  RED BEFORE (v1.424.1's build): "every lit › leads somewhere".
- *  MUTANT: `small-day-held-by-the-other-ruleset` → "the end card comes, once". BY HAND, in gameplan.js: `ngClozeAsks` not asking the
- *  ruleset → "every lit › leads somewhere". */
+ *  before it stayed lit and did nothing, or, where the day began with them, every card was answered and the day never ended. A move is
+ *  asked, and holds the day's end, only where the ruleset played now deals it (`_moveOwed`). The day here is answered whole, whatever else
+ *  the plan put in it (new moves of other places too). The rule itself, both rulesets and both lists: tests/master_cloze.test.mjs.
+ *  MUTANT: `small-day-held-by-the-other-ruleset` → "the end card comes, once". */
 test("gi changed to no-gi in mid-session, a place owing only moves no-gi does not deal: no lit › is dead, and the day ends once", async ({ page }) => {
+  test.setTimeout(240_000)
   await page.setViewportSize({ width: 1440, height: 900 })
   const FIRST = "Mount|Bottom", GI = "Open Guard|Bottom"
   const j = await movesPlayer(page, [])
@@ -1166,39 +1166,40 @@ test("gi changed to no-gi in mid-session, a place owing only moves no-gi does no
   expect(only.length, "premise: the place is dealt moves in gi that no-gi does not deal it").toBeGreaterThan(0)
   await openPractice(page, j, false, false)
   const now = () => page.evaluate((bar) => {
-    const a = (window as W).__neural, s = a._session, m = a._focusedMini(), b = document.querySelector(bar + " .mn") as HTMLButtonElement
-    return { cz: s.czOpen as string | null, seat: s.czOpen ?? a._masterSeatOf(s, s.keys[s.idx]), at: JSON.stringify([s.czOpen ?? null, s.idx, m ? m.at() : null]), lit: !!b && !b.disabled, answered: !!m?.card && a._gradedToday(s.keys[s.idx], m.card()),
+    const a = (window as W).__neural, s = a._session, m = a._focusedMini(), b = document.querySelector(bar + " .mn") as HTMLButtonElement, c = s.czOpen != null ? s.cz.get(s.czOpen) : null
+    const seats = a._ratingGame("nogi").seats, asked = c ? c.rows.filter((r: W) => r.ask) : []
+    return { cz: s.czOpen as string | null, done: !!c?.done, at: JSON.stringify([s.czOpen ?? null, s.idx, m ? m.at() : null]), lit: !!b && !b.disabled, answered: c ? !!c.done : !!m?.card && a._gradedToday(s.keys[s.idx], m.card()),
+      not: asked.filter((r: W) => typeof seats.get(r.st)?.get(r.mv) !== "number").map((r: W) => [s.czOpen, r.mv]),
       end: document.querySelectorAll("[data-session-complete]").length, sent: (window as W).__sent.filter((x: string) => x === "neural_session_completed").length }
   }, BAR)
-  const next = async () => { await press(page, `${BAR} .mn`, "›", false); await page.waitForTimeout(80) }
+  const step = async (sel: string, what: string) => { await press(page, `${BAR} ${sel}`, what, false); await page.waitForTimeout(80) }
   // the session is under way and keeps its plan; the place's moves, where the day begins with them, are passed: still owed, and none is open
-  for (let n = 0; n < 4 && (await now()).cz; n++) await next()
-  await next()
-  expect((await now()).cz, "premise: a card is open, not the place's moves").toBeNull()
+  for (let n = 0; n < 4 && (await now()).cz; n++) await step(".mn", "›")
+  await step(".mn", "›")
+  expect((await now()).cz, "premise: a card is open, not a place's moves").toBeNull()
   expect(await page.evaluate((k) => (window as W).__neural._session.plan.moves.filter((m: W) => m.seat === k).length, GI), "premise: the day asks the place's moves").toBeGreaterThan(0)
   await page.evaluate(() => (window as W).__neural.setGiMode("nogi"))
-  const walk: string[] = [], dead: string[] = []
-  for (let n = 0; n < 12; n++) {
-    const was = await now(); walk.push(was.at)
-    if (!was.lit) break
-    await next(); if ((await now()).at === was.at) { dead.push(was.at); break }
-  }
-  expect(dead, `every lit › leads somewhere (${JSON.stringify(walk)})`).toEqual([])
-  expect(walk.filter((x) => !x.startsWith("[null")), "no moves card opens that no-gi could not fill").toEqual([])
-  let back = false   // (the cards passed on the way are answered too: from the last one the walk goes back)
-  for (let n = 0; n < 60 && !(await now()).end; n++) {
-    const at = await now()
-    if (at.answered) {
-      if (!at.lit) back = true
-      if (back && (await page.locator(`${BAR} .mp`).isDisabled())) back = false
-      if (back) { await press(page, `${BAR} .mp`, "‹", false); await page.waitForTimeout(80) } else await next()
+  // every card answered, moves cards of other places too: Show, Got it, or for moves Show and the › that grades; from the last one back with ‹ to those passed
+  const walk: string[] = [], dead: string[] = [], not: W[] = []
+  let back = false
+  for (let n = 0; n < 90 && !(await now()).end && !dead.length; n++) {
+    const at = await now(); walk.push(at.at); not.push(...at.not)
+    if (!at.answered) {
+      if (at.cz) { await step("[data-cz-show]", "Show"); await page.waitForTimeout(700); await step(".mn", "› after Show"); await page.waitForTimeout(700); continue }
+      const g = (await mini(page)).graded
+      await step("[data-mini-reveal]", "Show"); await step("[data-mini-got]", "Got it")
+      await expect.poll(async () => (await mini(page)).graded, { message: "premise: the grade took" }).toBeGreaterThan(g); await page.waitForTimeout(700)
       continue
     }
-    const g = (await mini(page)).graded
-    await press(page, `${BAR} [data-mini-reveal]`, "Show", false); await press(page, `${BAR} [data-mini-got]`, "Got it", false)
-    await expect.poll(async () => (await mini(page)).graded, { message: "premise: the grade took" }).toBeGreaterThan(g); await page.waitForTimeout(700)
+    if (!at.lit) { if (back) break; back = true }
+    if (back && (await page.locator(`${BAR} .mp`).isDisabled())) break
+    await step(back ? ".mp" : ".mn", back ? "‹" : "›")
+    if (!back && !(await now()).end && (await now()).at === at.at) dead.push(at.at)
   }
-  const e = await now()
-  expect([e.end, e.sent], `every card answered: the end card comes, once (${JSON.stringify(e)})`).toEqual([1, 1])
+  const e = await now(), trail = JSON.stringify({ e, walk })
+  if (process.env.NG_TRAIL) console.log("TRAIL", trail)
+  expect(dead, `every lit › leads somewhere (${trail})`).toEqual([])
+  expect(not, "no move is asked that no-gi does not deal").toEqual([])
+  expect([e.end, e.sent], `every card answered: the end card comes, once (${trail})`).toEqual([1, 1])
   expect(await page.evaluate((k) => { const a = (window as W).__neural, st = a._ordById.get(a.siteIdOf(a.nodes[a.nodeForKey(k)].id)) + "/bottom"; return Object.values(a.moves[st]).map((r: W) => r[1]) }, GI), "the moves' rows are as they were, for gi").toEqual(only.map(() => 365))
 })
