@@ -136,6 +136,7 @@ const face = (page: Page, sel: string) => page.evaluate((sel) => {
 
 /** A point on the card's title row that a real pointer reaches: the card owns it (§6.1). */
 async function pointOn(page: Page, sel: string) {
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   const at = await page.evaluate((sel) => {
     const c = document.querySelector(sel) as HTMLElement
     ;(window as W).__neural._handTouched = true
