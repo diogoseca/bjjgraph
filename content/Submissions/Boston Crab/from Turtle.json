@@ -87,7 +87,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -236,7 +236,7 @@
         "counter": "Rolling to guard or inverting to escape pressure",
         "effectiveness": "Medium",
         "your_response": "Maintain strong ankle control and control opponent's hip movement by keeping their legs elevated. If opponent begins rolling, be prepared to transition to leg entanglement positions or back control rather than forcing the Boston Crab.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Explosive bridging or pushing up to hands and knees",
@@ -518,7 +518,7 @@
       {
         "action": "Explosive roll to either side during step-over transition",
         "when_to_use": "When attacker is in the process of stepping over your body and has not yet established stable base on both sides. Their balance is compromised during this transitional moment.",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Disrupts attacker's balance completely, often resulting in a scramble where you can recover guard or establish a neutral position",
         "risk": "If attacker has already completed the step-over and is balanced, the roll attempt may accelerate spinal extension by adding rotational force"
       },
@@ -548,7 +548,7 @@
         "how": "Extract at least one leg from attacker's grip before the sit-back is established, then use the free leg to post and rebuild strong turtle base. The attacker must release and reset their attack sequence."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time a rolling escape during the step-over transition when attacker's balance is compromised. The roll disrupts their control and creates a scramble where you can turn to face them and establish closed guard as they attempt to re-engage."
       }
     ],

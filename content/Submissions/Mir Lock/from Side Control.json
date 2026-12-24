@@ -92,7 +92,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -236,7 +236,7 @@
         "counter": "Rolling toward you to relieve shoulder pressure",
         "effectiveness": "Medium",
         "your_response": "Anticipate the roll by posting your far leg and driving your hips backward while maintaining the figure-four grip, following their momentum to back control or remount rather than losing the submission entirely",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Bridging explosively to create space and escape angle",
@@ -551,14 +551,14 @@
       {
         "action": "Explosive bridge toward the trapped arm while turning your body into the attacker to close the hyperextension angle",
         "when_to_use": "When the attacker commits their weight forward to apply finishing pressure, creating a momentary balance vulnerability",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The bridge disrupts the attacker's base and the body turn reduces the shoulder angle, allowing you to extract your arm and recover half guard or close guard",
         "risk": "Medium risk - if mistimed, the bridge can actually accelerate the submission by driving your shoulder further into the lock"
       },
       {
         "action": "Frame against the attacker's hip with your free hand and shrimp away to create distance and extract the trapped arm",
         "when_to_use": "When the attacker's figure-four grip is not yet fully locked or when they lift their hips slightly during the submission attempt",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The hip frame creates enough space to slide your trapped arm free and immediately insert your knee for half guard recovery",
         "risk": "Medium risk - the free arm creating the frame may itself become vulnerable to arm attacks if the shrimp fails"
       },
@@ -577,7 +577,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time an explosive bridge during the attacker's weight commitment, turn into them to close the shoulder angle, extract the trapped arm, and immediately insert your knee to establish half guard with knee shield before they can re-isolate the arm"
       },
       {

@@ -132,7 +132,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -216,7 +216,7 @@
         "counter": "Attempting to turn into you to recover guard",
         "effectiveness": "Low",
         "your_response": "Your crossface and hip control should prevent this entirely. If they create any turning motion, increase your crossface pressure and walk your hips higher to shut down the movement.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Using legs to push your hips away and create distance",
@@ -675,14 +675,14 @@
       {
         "action": "Turn your body toward your opponent and use your legs to push their hips away while maintaining or releasing the guillotine",
         "when_to_use": "When you feel initial shoulder pressure but believe you still have time to create space before the choke locks in fully",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You create enough distance to recover half guard or re-establish a guard position where the guillotine becomes effective again or you can safely release",
         "risk": "Medium risk—if your timing is late, the turning motion can actually tighten the choke by pressing your neck further into their shoulder"
       },
       {
         "action": "Bridge explosively toward the opponent while releasing the guillotine to create a scramble and recover guard",
         "when_to_use": "When the Von Flue pressure is building but has not fully locked in, and you need an explosive movement to disrupt their positioning before the choke completes",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The bridge disrupts their base and shoulder position, creating space to insert your knee and recover half guard or initiate a scramble to a neutral position",
         "risk": "Medium risk—a failed bridge wastes energy and may allow them to reposition with even heavier pressure, and bridging toward them can momentarily increase the choke pressure"
       }
@@ -698,7 +698,7 @@
         "how": "Release the guillotine early before any Von Flue pressure develops, then use the transition period to work a standard side control escape or reversal while your opponent adjusts from the failed Von Flue setup"
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "As you feel initial shoulder pressure, immediately release the guillotine, bridge to create space, and insert your knee to establish half guard before your opponent can consolidate side control with full pressure"
       }
     ],

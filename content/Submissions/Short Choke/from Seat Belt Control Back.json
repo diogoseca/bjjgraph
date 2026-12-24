@@ -114,7 +114,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -219,7 +219,7 @@
         "counter": "Explosive turning escape exploiting the moment the seat belt grip is released for collar access",
         "effectiveness": "Medium",
         "your_response": "Maintain deep hooks and under-arm control to prevent the turn. If they begin rotating, follow with your hips and re-establish seat belt before they complete the escape.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Hands inside the lapel to create a frame preventing the collar from tightening against the neck",
@@ -484,14 +484,14 @@
       {
         "action": "Explosive hip escape during the grip transition to exploit the momentary loss of seat belt control",
         "when_to_use": "The instant you feel the seat belt grip break as the attacker releases the over-arm to reach for the collar. This window lasts only 1-2 seconds.",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Escape back control entirely during the transition window, recovering to guard or half guard position",
         "risk": "If the escape fails, you are now in back control without having addressed the collar grip, potentially in a worse defensive position"
       },
       {
         "action": "Turn toward the choking side to face the attacker and reduce collar leverage",
         "when_to_use": "When the lapel has already been partially fed but not yet secured with a secondary grip. Turning reduces the effective angle of the collar choke.",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Converts the back control situation into a face-to-face position where the collar choke loses mechanical advantage",
         "risk": "Turning exposes you to mount if the attacker follows the rotation and establishes top position during the transition"
       }
@@ -502,7 +502,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Exploit the moment the attacker breaks their seat belt grip to reach for the collar. Execute an explosive hip escape and turn to face the attacker before they can re-establish upper body control, recovering to closed guard position."
       },
       {

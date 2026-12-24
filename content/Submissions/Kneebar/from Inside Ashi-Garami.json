@@ -120,7 +120,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -225,7 +225,7 @@
         "counter": "Sit-up and push - opponent sits up to push your hips off their knee line",
         "effectiveness": "Low",
         "your_response": "Use your leg clamp and foot control to resist the push. If opponent commits both hands to pushing your hips, their base is compromised. Consider releasing the kneebar to sweep them or transition to a different leg attack. Their sit-up often exposes back take opportunities.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Leg straightening defense - opponent hyperextends their own leg to prevent your hip from creating the fulcrum",
@@ -493,7 +493,7 @@
       {
         "action": "Inward knee rotation - turn knee toward attacker to misalign the hyperextension angle",
         "when_to_use": "When attacker has partially established hip position but has not yet applied finishing pressure",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Relieves hyperextension angle and may create opportunity to extract leg or transition to guard recovery",
         "risk": "Medium-high risk. While it relieves kneebar pressure, inward rotation can expose the heel for heel hook attacks if the attacker transitions."
       }
@@ -508,7 +508,7 @@
         "how": "Extract foot early during the attacker's pivot transition before hips engage over knee, returning to neutral ashi position where you can work standing escapes or counter-entangle"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Rotate knee inward and hip escape simultaneously to create enough angle to extract leg entirely, then immediately close distance and establish closed guard before attacker can re-enter the legs"
       }
     ],

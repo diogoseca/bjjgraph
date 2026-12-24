@@ -120,7 +120,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -225,7 +225,7 @@
         "counter": "Explosive bridge and hip escape to create space and disrupt crucifix control",
         "effectiveness": "Medium",
         "your_response": "Stay tight to their back and maintain the leg triangle squeeze. Use the bridge momentum to accelerate your Kimura rotation while they focus on movement rather than arm defense—their escape attempt becomes your finishing opportunity",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Gripping own clothing, shorts, or belt to anchor the arm against rotation",
@@ -486,7 +486,7 @@
       {
         "action": "Explosive hip escape and bridge to disrupt crucifix control",
         "when_to_use": "When the attacker commits both hands to the Kimura setup, temporarily weakening their overall positional control",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to potentially free the trapped arm and recover guard position, eliminating both the crucifix and the Kimura threat",
         "risk": "If the bridge fails, the attacker tightens the crucifix and may accelerate the Kimura finish with increased urgency"
       },
@@ -512,7 +512,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully bridge and hip escape during the Kimura setup phase, freeing both arms and recovering guard position before the attacker can fully secure the figure-four grip and rotational control"
       },
       {

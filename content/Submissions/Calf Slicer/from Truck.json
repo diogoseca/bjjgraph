@@ -90,7 +90,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -238,7 +238,7 @@
         "counter": "Rolling toward you to relieve hip twist",
         "effectiveness": "Medium",
         "your_response": "Use their roll momentum to transition to back control. As they turn toward you, establish your hooks and seat belt grip, abandoning the calf slicer for the higher-percentage back position. Alternatively, if they roll aggressively, you can switch to an inverted triangle or omoplata.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Tucking their heel tight to their hamstring defensively",
@@ -547,14 +547,14 @@
       {
         "action": "Roll toward the attacker to break hip twist and truck structure",
         "when_to_use": "When you still have enough mobility to turn - before the compression is fully locked in and while you have one arm free to post and create the rolling momentum",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Destroys the truck position entirely by eliminating the hip twist that creates the asymmetry needed for the slicer; can lead to guard recovery or scramble",
         "risk": "If attacker reads the roll, they can transition to back control with hooks during your rotation; timing must be decisive and committed"
       },
       {
         "action": "Clear the boot (attacker's foot on your hip) to destabilize truck control",
         "when_to_use": "When you have at least one hand free and the compression is not yet at tap-level intensity - this is a preventive defense that removes the positional foundation rather than fighting the submission directly",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Removes the torque engine of the truck position; without boot pressure, attacker loses the ability to maintain hip twist and prevent your escape movements",
         "risk": "Reaching for the boot with your hand temporarily reduces your ability to defend upper body attacks and may expose your neck if attacker transitions to choke"
       },
@@ -577,7 +577,7 @@
         "how": "Straighten the trapped leg early before full compression is established, preventing the submission while remaining in truck bottom - then work standard truck escapes to improve position"
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Successfully roll toward attacker or clear boot pressure to break the truck structure, then use the resulting scramble to recover half guard with your hips squared and knee shield established"
       }
     ],

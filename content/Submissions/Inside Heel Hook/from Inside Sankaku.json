@@ -132,7 +132,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -244,7 +244,7 @@
         "counter": "Rolling escape - opponent initiates a forward roll to invert and extract their leg from the entanglement",
         "effectiveness": "Low",
         "your_response": "Drive your weight down into the entanglement and pull their trapped knee tight to your body to prevent the roll. If they commit to the roll, follow with them and transition to Saddle control or maintain the heel grip throughout the scramble. The rolling escape rarely succeeds against a tight Inside Sankaku because the figure-four blocks the rotation needed.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -507,7 +507,7 @@
       {
         "action": "Counter-entangle to 50-50 - use your free leg to enter your own leg entanglement on the opponent's leg, neutralizing their positional advantage",
         "when_to_use": "When direct escape is not available and you have sufficient leg dexterity to thread your free leg into a 50-50 configuration around the opponent's attacking leg",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Position transitions to symmetrical 50-50 guard where neither player has dominant heel hook positioning",
         "risk": "Requires advanced leg lock knowledge to execute safely; poor execution can deepen the entanglement or expose your heel further"
       },
@@ -526,7 +526,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully counter-entangle into 50-50 guard to neutralize the opponent's Inside Sankaku advantage, then work from the symmetrical position to disengage and recover to closed guard"
       },
       {

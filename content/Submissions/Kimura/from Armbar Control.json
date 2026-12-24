@@ -121,7 +121,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -226,7 +226,7 @@
         "counter": "Rolling toward the kimura side to relieve rotational pressure",
         "effectiveness": "Medium",
         "your_response": "Follow the roll while maintaining your figure-four grip and leg control. As they rotate, adjust your hip position to stay perpendicular to their shoulder. If they complete a full roll, you may transition to a mounted kimura position.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Sitting up explosively to stack and create posture",
@@ -497,7 +497,7 @@
       {
         "action": "Bridge and roll toward the kimura side to relieve rotational pressure and create scramble",
         "when_to_use": "When the figure-four is secured and rotation has begun but has not reached the point of no return",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Disrupts the attacker's base and hip anchor, potentially creating enough space to extract your arm and recover to guard",
         "risk": "If the attacker follows the roll and maintains grip, you may end up in a worse position with the kimura still locked"
       }
@@ -508,7 +508,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully bridge and roll to disrupt the attacker's positional control, extract the trapped arm during the scramble, and immediately close guard around the attacker before they can re-establish dominant position"
       }
     ],

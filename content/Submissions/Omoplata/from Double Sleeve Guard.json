@@ -127,7 +127,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 17,
         "nogi": 17
@@ -232,7 +232,7 @@
         "counter": "Stepping over attacker's head to relieve shoulder pressure",
         "effectiveness": "Medium",
         "your_response": "Block the step-over by placing your free hand on their knee or hip on the stepping side. If they commit to the step, release the omoplata and immediately re-establish guard with sleeve grips intact, or transition to a sweep by catching their stepping leg.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Pulling the trapped arm free before leg clamp is secured",
@@ -502,14 +502,14 @@
       {
         "action": "Drive forward and stack the attacker flat on their shoulders",
         "when_to_use": "When the attacker stays flat on their back after the leg swing instead of sitting up immediately",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Neutralizes the omoplata by preventing the attacker from sitting up, and allows you to begin extracting your arm and working into closed guard top or passing",
         "risk": "If the attacker has strong leg clamp, stacking may increase the rotational pressure on your shoulder"
       },
       {
         "action": "Step over the attacker's head to relieve shoulder rotation",
         "when_to_use": "Late phase — when you are caught in the omoplata but the attacker's finishing pressure is not yet maximal and you have space to step",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Relieves shoulder pressure and creates a scramble where you can disengage or establish a passing position",
         "risk": "Requires significant flexibility and timing; if the attacker blocks the step with their free hand, it can worsen your position"
       }
@@ -525,7 +525,7 @@
         "how": "Break the cross-pull grip early by retracting your elbow to your hip and re-centering your posture, or execute the forward roll escape to scramble back to a neutral guard passing position"
       },
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Drive forward and stack the attacker during the transition between leg swing and sit-up, closing your legs around their torso to establish closed guard top position"
       }
     ],

@@ -125,7 +125,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -208,13 +208,13 @@
         "counter": "Defender turns into the attacker and recovers guard during grip change",
         "effectiveness": "Medium",
         "your_response": "Follow the turn and transition to technical mount while maintaining whatever neck control you have. The Gift Wrap to mount pathway is a legitimate plan B if the choke fails.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Defender strips hooks during the choking arm transition",
         "effectiveness": "Low",
         "your_response": "If one hook is lost, use the remaining hook and your body weight to maintain back position. Prioritize finishing the choke lock over re-establishing the lost hook—once the figure-four is locked, hooks become less critical.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -483,7 +483,7 @@
       {
         "action": "Turn into the attacker and recover guard",
         "when_to_use": "When the attacker commits both hands to the choke and reduces hook pressure, creating a window to turn the hips",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Escapes back control entirely and recovers to closed guard, a dramatically safer position",
         "risk": "Turning into the attacker while the choking arm is under the chin can accelerate the choke finish"
       }
@@ -499,7 +499,7 @@
         "how": "Successfully defend the chin with your free hand and prevent the choking arm from seating, forcing the attacker to re-establish the Gift Wrap or abandon the choke attempt"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time a hip escape to the attacker's grip transition moment and turn into them while they are switching from arm trap to choke, recovering guard before they can re-establish back control"
       }
     ],

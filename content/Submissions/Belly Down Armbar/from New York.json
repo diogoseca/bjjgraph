@@ -137,7 +137,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -220,7 +220,7 @@
         "counter": "Stack and pressure pass - opponent drives forward explosively during the transition to flatten the attacker and pass guard",
         "effectiveness": "Medium",
         "your_response": "If they stack before you complete the belly down rotation, use the stacking momentum to accelerate your rotation in the opposite direction, pulling them into the belly down position. Keep your legs clamped and wrist control tight through the stack. If the stack is too strong, release and recover to closed guard to prevent the pass.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Hitchhiker escape - opponent rotates their thumb toward the mat and spins their body toward the trapped arm during or after the belly down rotation",
@@ -498,14 +498,14 @@
       {
         "action": "Stack and drive forward during rotation",
         "when_to_use": "When the attacker has begun the belly down rotation but has not completed the full turn - their transitional position is vulnerable to forward pressure",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Flatten the attacker and disrupt the rotation, allowing you to extract the arm and settle into closed guard top position",
         "risk": "Driving forward against a fully locked belly down position is futile and wastes energy that could be spent tapping or addressing the submission"
       },
       {
         "action": "Hitchhiker escape by rotating toward trapped arm",
         "when_to_use": "When the belly down rotation is partially complete but the attacker has not yet established firm wrist control with both hands",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Rotate your body in the direction of the trapped arm's thumb, spinning free of the leg clamp and recovering to closed guard or scrambling to top position",
         "risk": "The belly down position limits hitchhiker effectiveness compared to standard armbar defense - if the attacker follows your rotation, the escape fails and you remain trapped"
       },
@@ -524,7 +524,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Stack the attacker during the rotation phase to prevent the belly down completion, extract the trapped arm as forward pressure disrupts their leg clamp, and settle into closed guard top where the rubber guard threat has been neutralized"
       },
       {

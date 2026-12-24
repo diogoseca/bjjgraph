@@ -124,7 +124,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -223,7 +223,7 @@
         "counter": "Explosive hip rotation to break alignment and scramble free",
         "effectiveness": "Medium",
         "your_response": "Follow their rotation with your hips while tightening the inside leg triangle. If they rotate toward you, transition to belly-down kneebar. If they rotate away, your triangle should prevent completion of the rotation. Use your free leg to post and maintain base.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Push your hips away with the free leg to create space",
@@ -507,7 +507,7 @@
       {
         "action": "Push attacker's hips away with free leg while bridging to create space",
         "when_to_use": "When you still have free leg mobility and the attacker has not controlled both legs",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to extract the trapped leg from the entanglement and transition to guard or standing",
         "risk": "If the attacker hooks your free leg, you lose your last defensive tool and the kneebar becomes very difficult to escape"
       },
@@ -526,7 +526,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully escape the kneebar by creating space with the free leg push, extract the trapped leg from the entanglement, and pull the attacker into your closed guard as they lose positional control"
       },
       {

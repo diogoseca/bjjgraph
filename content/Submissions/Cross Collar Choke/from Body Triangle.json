@@ -112,7 +112,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -194,7 +194,7 @@
         "counter": "Defender turns toward you to face you and escape back control entirely",
         "effectiveness": "Medium",
         "your_response": "Use your body triangle to prevent the turn. If they begin turning, switch to armbar as their arm becomes exposed, or transition to mounted triangle if they fully face you.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Defender reaches back to attack the body triangle lock while you work collar grips",
@@ -428,7 +428,7 @@
       {
         "action": "Turn into attacker: rotate your torso toward the attacker to face them, disrupting back control and collar angle",
         "when_to_use": "When the attacker commits both hands to collar work, reducing their ability to control your upper body",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Escapes back control entirely and recovers to a guard position",
         "risk": "If the body triangle holds during the turn, you may expose your neck to a different choking angle"
       },
@@ -447,7 +447,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Successfully turn into the attacker while stripping collar grips, recovering to closed guard where you are now the top player in their guard"
       },
       {

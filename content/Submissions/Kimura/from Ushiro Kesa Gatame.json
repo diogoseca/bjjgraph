@@ -123,7 +123,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -222,7 +222,7 @@
         "counter": "Explosive bridge and hip escape to recover closed guard during grip transition",
         "effectiveness": "Medium",
         "your_response": "Widen your base immediately and drive hips lower. If they create significant space, abandon the submission and prioritize maintaining top position. You can re-attack once you resettle the pin.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Grabbing own thigh or shorts to anchor the arm against rotation",
@@ -480,7 +480,7 @@
       {
         "action": "Explosive bridge combined with hip escape during grip transition",
         "when_to_use": "When you feel the chest pressure lighten during the attacker's grip change—this momentary window provides the best escape opportunity",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to insert knees and recover closed guard, escaping both the submission and the pin simultaneously",
         "risk": "Failed bridge with poor timing wastes energy and may result in the attacker settling deeper into the pin with the grip established"
       },
@@ -499,7 +499,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Bridge explosively during the attacker's grip transition when chest pressure lightens momentarily, then hip escape simultaneously to insert knees and recover closed guard before they can resettle the pin"
       }
     ],

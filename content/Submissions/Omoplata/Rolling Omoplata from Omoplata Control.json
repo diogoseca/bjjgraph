@@ -88,7 +88,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -275,7 +275,7 @@
         "counter": "Turning into the submission (internal rotation)",
         "effectiveness": "Medium",
         "your_response": "Use your leg across their head to control their ability to turn. If they begin turning in, adjust your hip angle to maintain perpendicular pressure on the shoulder. Alternatively, transition to a triangle choke as they turn their body toward you.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -579,7 +579,7 @@
       {
         "action": "Grab your own belt or lapel with the trapped hand to prevent arm extension while turning your body toward the attacker",
         "when_to_use": "When the attacker has completed the roll and is working to extend your arm for the finish but has not yet achieved full hip pressure",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Prevents the arm extension needed for the submission finish, buying time to work a more complete escape or force the attacker to transition",
         "risk": "This is a temporary stall that buys time but does not escape the position; attacker may transition to triangle or increase pressure to break the grip"
       },
@@ -602,7 +602,7 @@
         "how": "Retract arm early before roll completion or execute a forward roll through the omoplata to reset to neutral positioning where neither player has established control"
       },
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Turn into the attacker while defending the grip, use your posture and weight to drive them flat on their back, and work to establish top position inside their guard as they abandon the omoplata attempt"
       }
     ],

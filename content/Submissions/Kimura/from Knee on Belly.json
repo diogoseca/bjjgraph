@@ -120,7 +120,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -219,7 +219,7 @@
         "counter": "Opponent bridges and rolls toward you to relieve pressure and pull you into guard",
         "effectiveness": "Medium",
         "your_response": "Post your base leg wide and sprawl your hips to prevent the roll. If they succeed in turning, maintain the figure-four grip and transition to a kimura from top position in their guard.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent shrimps away and recovers knee shield or half guard",
@@ -500,7 +500,7 @@
       {
         "action": "Hip escape and guard recovery",
         "when_to_use": "When the attacker commits weight to the kimura attempt and reduces KOB pressure — use their offensive commitment as an escape window",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recover closed guard or half guard with the attacker's grip broken, returning to a neutral guard position",
         "risk": "If the attacker maintains the kimura grip during guard recovery, they may finish the submission from inside your guard"
       },
@@ -519,7 +519,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "When the attacker commits their weight and grips to the kimura attempt, shrimp your hips away from the knee pressure and pull them into your closed guard. The grip transition from KOB to kimura creates a window where the attacker's base is compromised."
       },
       {

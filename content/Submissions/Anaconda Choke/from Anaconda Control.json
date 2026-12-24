@@ -91,7 +91,7 @@
       "result": "failure"
     },
     {
-      "to": "Front Headlock/Bottom",
+      "to": "Front Headlock/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -298,7 +298,7 @@
         "counter": "Straightening trapped arm to create space in the choke",
         "effectiveness": "High",
         "your_response": "This is one of the most effective defenses. Immediately adjust by either transitioning to Darce choke (if their arm straightens completely), or use your legs to hook their straightening arm and pull it back into trapped position. Prevention is best - trap their arm securely before completing figure-four.",
-        "targets_outcome": "Front Headlock/Bottom"
+        "targets_outcome": "Front Headlock/Top"
       }
     ],
     "common_errors": [
@@ -613,7 +613,7 @@
       {
         "action": "Circle away from the choking arm side and recover guard or stand up",
         "when_to_use": "When the grip is partially established but not fully locked - circling creates the angle that makes finishing impossible and opens escape paths",
-        "targets_outcome": "Front Headlock/Bottom",
+        "targets_outcome": "Front Headlock/Top",
         "if_successful": "You escape the Anaconda configuration entirely and recover to half guard, closed guard, or standing position",
         "risk": "Circling the wrong direction (toward the choke) tightens the submission instead of loosening it"
       },
@@ -636,7 +636,7 @@
         "how": "Prevent the figure-four from locking by hand fighting the choking wrist early, straightening your trapped arm to remove bilateral pressure, and circling away before opponent can complete the roll"
       },
       {
-        "outcome": "Front Headlock/Bottom",
+        "outcome": "Front Headlock/Top",
         "how": "Successfully extract your trapped arm and circle away from the choke, reducing the position to standard front headlock defense where you have more escape options available"
       }
     ],

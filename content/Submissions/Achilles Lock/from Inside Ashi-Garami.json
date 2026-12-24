@@ -85,7 +85,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -217,7 +217,7 @@
         "counter": "Boot-and-roll — driving the free foot into your hip and rolling toward the trapped side",
         "effectiveness": "High",
         "your_response": "Sit up into them and drop the outside leg to block the roll, keeping the blade seated throughout.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Sitting up and hand-fighting the finishing arm before it locks",
@@ -364,7 +364,7 @@
       {
         "action": "Boot-and-roll — drive the free foot into their hip and roll toward the trapped side",
         "when_to_use": "When the capture is set but the extension has not begun.",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You unwind the entanglement and come out on top, often inside your own closed guard position.",
         "risk": "Rolling the wrong way winds the ankle tighter and finishes the submission for them."
       },
@@ -390,7 +390,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Boot their hip with the free foot, roll toward the trapped side, and come up as the entanglement unwinds, recovering guard on them as they follow. This is the counter outcome: the finish fails and you win the exchange."
       },
       {

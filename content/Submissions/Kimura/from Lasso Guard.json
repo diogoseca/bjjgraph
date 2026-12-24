@@ -116,7 +116,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -210,7 +210,7 @@
         "counter": "Releasing lasso grips entirely and pulling to closed guard to create defensive distance and remove the arm exposure",
         "effectiveness": "Medium",
         "your_response": "Accept the guard change as a tactical win—the lasso obstacle is removed. Either maintain the Kimura grip through the transition or release to pass the weakened closed guard",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Using the free leg to push on your hip and create frames to prevent the chest pressure needed for finishing",
@@ -467,7 +467,7 @@
       {
         "action": "Bridge toward the Kimura side and hip escape to create space, then reguard to closed guard",
         "when_to_use": "When the figure-four is partially or fully locked but rotational pressure has not yet begun",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You escape the shoulder lock threat and transition to closed guard where the Kimura is significantly harder to finish",
         "risk": "Bridge must be committed and explosive—a weak bridge allows the attacker to settle back into finishing position with better control"
       },
@@ -481,7 +481,7 @@
       {
         "action": "Roll with the Kimura rotation toward the attacker to relieve pressure and create a scramble situation",
         "when_to_use": "Last resort when rotation has begun and the submission is approaching the finishing range",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "The roll disrupts the attacker's base and may create a scramble opportunity or transition to a less dangerous position",
         "risk": "If the attacker follows the roll while maintaining the grip, you may end up in a worse position with the Kimura still locked from mount or side control"
       }
@@ -497,7 +497,7 @@
         "how": "Retract the targeted arm before the figure-four establishes, maintain lasso guard integrity, and continue playing guard with greater awareness of arm positioning and exposure"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Bridge toward the Kimura side and hip escape during the early rotation phase, pulling your arm free and immediately closing your guard around the attacker's waist before they can transition to passing"
       }
     ],

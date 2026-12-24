@@ -94,7 +94,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -253,7 +253,7 @@
         "counter": "Rolling toward you to relieve shoulder pressure",
         "effectiveness": "Medium",
         "your_response": "Follow their roll and transition to mount or take their back as they turn. Maintain the Americana grip throughout the transition and finish from the new position. Keep your weight heavy to make the roll difficult.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Bridging explosively to create space",
@@ -569,7 +569,7 @@
       {
         "action": "Bridge and turn into your opponent while they establish the figure-four, threading your trapped arm across their body",
         "when_to_use": "During the grip transition phase when the opponent lifts their weight to bring their far arm over yours, creating a momentary base weakness",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You recover to closed guard or half guard by using their submission commitment to create space for hip escape",
         "risk": "If mistimed, the turn can accelerate the submission by placing your shoulder in a worse angle for the lock"
       },
@@ -583,7 +583,7 @@
       {
         "action": "Roll toward the opponent aggressively to eliminate the external rotation angle and begin a guard recovery sequence",
         "when_to_use": "When the submission is partially locked but not yet at the finishing angle, and you need to relieve immediate shoulder pressure",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You end up in closed guard or half guard, completely nullifying the Americana threat while improving your overall position",
         "risk": "If the opponent follows your roll and maintains the grip, they may finish from mount instead"
       }
@@ -595,7 +595,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time a hip escape to coincide with the opponent shifting their weight to establish the figure-four grip, using the momentary base weakness to insert your knee and recover closed guard or half guard"
       },
       {

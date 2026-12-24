@@ -142,7 +142,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 19,
         "nogi": 19
@@ -230,7 +230,7 @@
         "counter": "Counter leg entanglement—opponent threads their free leg to enter their own ashi garami",
         "effectiveness": "Medium",
         "your_response": "Prioritize finishing your heel hook before they complete the counter-entangle. If their control becomes established, release the heel hook attempt and focus on winning the positional exchange by securing deeper inside hook or transitioning to saddle.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -458,7 +458,7 @@
       {
         "action": "Counter-entanglement entry—thread your free leg into the attacker's leg configuration to enter your own ashi-garami control",
         "when_to_use": "When the attacker's inside leg becomes exposed during a grip change or positional adjustment, or when they overcommit to the heel hook finish",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Establishes your own leg entanglement control, converting a purely defensive situation into a neutral or favorable exchange",
         "risk": "If timed poorly, you may expose your trapped leg further by loosening your defensive configuration. Only attempt when a clear opening exists."
       }
@@ -470,7 +470,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute a counter-entanglement entry when the attacker overcommits to the heel hook finish and their inside hook becomes shallow. Thread your free leg to establish your own ashi-garami control, then use the positional exchange to recover to a neutral guard position."
       }
     ],

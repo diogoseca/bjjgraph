@@ -125,7 +125,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -230,7 +230,7 @@
         "counter": "Pull guard and sweep during choke transition",
         "effectiveness": "Medium",
         "your_response": "Maintain hip pressure and avoid letting them establish butterfly hooks or closed guard. If they begin pulling guard, accelerate the figure-four lock and finish from the resulting top position rather than fighting to maintain standing base.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -502,14 +502,14 @@
       {
         "action": "Turn into the attacker and circle toward the trapped arm side",
         "when_to_use": "When figure-four is partially locked but choke is not yet tight - turning in reduces the compression angle and can create enough space to extract your head",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Relieves choking pressure and transitions into guard position where you have defensive options",
         "risk": "Turning the wrong direction tightens the choke rather than loosening it"
       },
       {
         "action": "Pull guard to deny the sprawl and finishing extension",
         "when_to_use": "When attacker has established the grip but has not yet sprawled hips away - pulling guard removes the extension force needed to finish",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Attacker cannot generate the hip sprawl extension needed to finish, creating a stalling position where you can work to break the grip",
         "risk": "If attacker adjusts to finish from inside guard, you have limited additional defensive options"
       }
@@ -521,7 +521,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Pull guard during the Darce transition by establishing butterfly hooks or closed guard, which removes the attacker's ability to sprawl and finish the choke. From closed guard, work to break the figure-four grip and establish defensive posture."
       },
       {

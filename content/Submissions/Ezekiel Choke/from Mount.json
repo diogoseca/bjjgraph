@@ -120,7 +120,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -225,13 +225,13 @@
         "counter": "Explosive upa bridge exploiting both arms committed to the choke structure",
         "effectiveness": "High",
         "your_response": "Maintain a wide knee base and heavy forward hip pressure before and during the choke attempt. If you feel the defender loading an upa by planting their feet and shifting their hips, either widen your base further and drive hips down to absorb the bridge, or accelerate the finish if the choke is nearly locked. If a full upa develops before the choke is secured, release the choke and post immediately to defend the sweep rather than stubbornly chasing the finish.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Turning to side and initiating elbow-knee escape while arms are occupied",
         "effectiveness": "Medium",
         "your_response": "The defender turning to the side actually assists the Ezekiel by exposing the near-side carotid more directly to the blade forearm. Follow their turn with your hips and continue the choke. If they create enough angle to begin inserting a knee before the choke finishes, consider transitioning to technical mount and pursuing the choke from the new angle, or abandon to take the back as their turn exposes it.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -499,14 +499,14 @@
       {
         "action": "Upa bridge exploiting both of the attacker's arms being committed to the choking structure and unable to post",
         "when_to_use": "When the attacker commits both arms to the Ezekiel and you feel their weight shift forward with no hands available to post for balance",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Reverses position completely, sweeping the attacker from mount into your closed guard where you gain the offensive advantage",
         "risk": "If the attacker has a sufficiently wide knee base, the bridge may fail and you expend energy without addressing the choke directly"
       },
       {
         "action": "Elbow-knee escape exploiting the attacker's hands being occupied with the choke rather than blocking hip movement",
         "when_to_use": "When the attacker's arms are committed to the sleeve grip and blade forearm and cannot block your hip escape or re-center their mount",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to insert knee shield and recover to half guard or full guard while the attacker's arms are trapped in the choke position",
         "risk": "If the choke is nearly locked, the hip escape motion may not create enough space before the forearm compresses the carotids"
       }
@@ -517,7 +517,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute an upa bridge while the attacker's arms are committed to the Ezekiel structure and unable to post, sweeping them from mount into your closed guard"
       },
       {

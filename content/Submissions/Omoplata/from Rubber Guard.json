@@ -129,7 +129,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 17,
         "nogi": 17
@@ -234,7 +234,7 @@
         "counter": "Stack and drive forward to flatten the attacker and prevent hip rotation",
         "effectiveness": "Low",
         "your_response": "Use their forward momentum to accelerate your hip rotation. Their stacking pressure actually assists the perpendicular alignment. Secure the waist grip as they drive forward and redirect their energy into the finishing position.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Grab own belt or pants to prevent arm extension and block the shoulder rotation",
@@ -502,7 +502,7 @@
       {
         "action": "Stack and drive forward to flatten the attacker's hips",
         "when_to_use": "Early in the hip rotation before the opponent completes their sit-up, when you still have forward pressure available",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Flatten the opponent's hips preventing rotation, extract arm, and recover to closed guard top or pass to side control",
         "risk": "If the opponent is experienced, your forward drive accelerates their hip rotation and helps them reach the finishing position faster"
       },
@@ -521,7 +521,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Stack the opponent during their early hip rotation, drive forward to flatten their hips completely, extract the trapped arm using circular motion, and recover posture to closed guard top position"
       }
     ],

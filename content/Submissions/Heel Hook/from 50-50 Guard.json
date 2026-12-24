@@ -130,7 +130,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 19,
         "nogi": 19
@@ -241,7 +241,7 @@
         "counter": "Leg extraction and escape to standing or closed guard",
         "effectiveness": "Medium",
         "your_response": "Tighten your leg triangle around their trapped leg immediately when you feel extraction attempts. Drive hips forward to close the gap. If extraction succeeds, follow into top position or pursue the back take.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -499,7 +499,7 @@
       {
         "action": "Leg extraction and escape to standing or guard recovery",
         "when_to_use": "When the attacker has clear inside position advantage that you cannot match within 3-5 seconds and continued engagement increases submission risk",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Complete disengagement from the leg entanglement eliminates the heel hook threat and allows re-engagement from a safer position",
         "risk": "Extraction requires temporarily releasing your own leg control, which may expose your heel during the extraction movement"
       },
@@ -522,7 +522,7 @@
         "how": "Strip the attacker's grips through two-on-one fighting, rotate knee inward to hide heel, then recover inside position through hip movement and leg repositioning to reverse to top position"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Extract your trapped leg from the entanglement after breaking the attacker's grip control, use the created space to pull the attacker into your closed guard where leg lock threats are eliminated"
       }
     ],

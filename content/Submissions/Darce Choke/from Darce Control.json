@@ -130,7 +130,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -229,7 +229,7 @@
         "counter": "Rolling through—opponent barrel rolls toward the choking arm side to relieve pressure and scramble",
         "effectiveness": "Medium",
         "your_response": "Follow the roll and maintain the grip. A roll toward the choking side often tightens the choke if you stay connected. If they complete the roll to guard, be prepared to finish from inside their guard or transition to mount by posting and stepping over.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Turning into the choke—opponent rotates to face you, attempting to square up and establish inside position",
@@ -476,7 +476,7 @@
       {
         "action": "Granby roll to guard—invert toward the choking arm and roll through to establish closed or half guard",
         "when_to_use": "When opponent has committed to the finish and arm extraction has failed. This is a late-stage emergency escape that requires flexibility and timing.",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Established in closed guard with the Darce grip broken or significantly weakened by the position change",
         "risk": "A failed granby can accelerate the choke if opponent maintains grip through the roll and ends up in a stronger finishing position"
       },
@@ -495,7 +495,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute a granby roll toward the choking arm, inverting through the position. As you roll, the grip angle changes dramatically and often breaks the figure-four. Pull opponent into your closed guard as you complete the inversion and immediately control their posture to prevent re-establishing the grip."
       },
       {

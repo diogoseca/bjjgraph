@@ -126,7 +126,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 21,
         "nogi": 21
@@ -232,7 +232,7 @@
         "counter": "Explosive bridge and roll attempting to invert the position entirely",
         "effectiveness": "Low",
         "your_response": "Stay heavy and ride the bridge maintaining all control points. The leg entanglement prevents effective bridging when properly established. Use the failed bridge momentum to deepen your chin strap position.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -502,14 +502,14 @@
       {
         "action": "Work systematic leg extraction to free the trapped leg and eliminate the rotational base",
         "when_to_use": "When you have successfully defended the chin strap and can redirect effort to the leg entanglement",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Eliminates the spinal rotation foundation, allowing you to turn and recover guard or escape entirely",
         "risk": "Moving your legs actively may open banana split or calf slicer opportunities for the attacker"
       },
       {
         "action": "Turn into the opponent to reduce spinal rotation and square your hips with your shoulders",
         "when_to_use": "When the chin strap is partially established and leg extraction has failed - a last-resort positional escape",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Eliminates spinal torque and may create scramble opportunities or transition to half guard",
         "risk": "Turning into the opponent exposes your neck to guillotine and front headlock attacks"
       },
@@ -528,7 +528,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully extract the trapped leg to eliminate the rotational base, then turn to face the opponent and recover closed guard. This requires early defensive action before the leg entanglement becomes too deep to escape through technical movement."
       },
       {

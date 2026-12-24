@@ -88,7 +88,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -244,7 +244,7 @@
         "counter": "Rolling toward you to relieve pressure and escape",
         "effectiveness": "Medium",
         "your_response": "Follow the roll while maintaining grip and chest pressure. Land in modified mount or side control position with choke still locked. Use the momentum of their roll to tighten the choke further.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Driving forward and standing to break position",
@@ -572,14 +572,14 @@
       {
         "action": "Circle away from the choking arm side while tucking chin and swimming your trapped arm free, then sit through to guard recovery",
         "when_to_use": "When the arm is threaded but the grip is not yet secured or is loose. Circling removes the perpendicular angle the attacker needs.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You extract your trapped arm and recover to half guard or closed guard, completely neutralizing the choke threat",
         "risk": "Circling the wrong direction (toward the choke) dramatically tightens the submission"
       },
       {
         "action": "Roll through toward the choking arm side, inverting your body to disrupt the attacker's chest-to-back connection and land in guard",
         "when_to_use": "When the choke is partially locked but the attacker's hips are high - use their forward commitment against them by rolling underneath",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You end up in guard or half guard with the choke disrupted due to loss of perpendicular angle and chest connection",
         "risk": "If attacker follows the roll well, you may end up in a tighter choke in a worse position"
       }
@@ -595,7 +595,7 @@
         "how": "Successfully deny the arm threading through early hand fighting and elbow control, keeping opponent in standard front headlock position without choke threat, then work standard front headlock escapes"
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Circle away from the choking arm while sitting through to recover half guard, using the directional change to break the attacker's perpendicular angle and extract your trapped arm from the choking circuit"
       }
     ],

@@ -104,7 +104,7 @@
       "result": "counter"
     },
     {
-      "to": "Open Guard/Bottom",
+      "to": "Open Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -264,7 +264,7 @@
         "counter": "Opponent bridges explosively and extracts leg from entanglement when you lighten knee-line control to reach for heel",
         "effectiveness": "Medium",
         "your_response": "Maintain maximum knee-line control throughout the grip establishment phase. If they create space, immediately re-drive pressure to re-establish the pin before re-attempting the heel hunt. Alternatively, follow their movement and transition to a passing position.",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       }
     ],
     "common_errors": [
@@ -513,7 +513,7 @@
       {
         "action": "Bridge explosively and extract trapped leg from entanglement through internal hip rotation and framing",
         "when_to_use": "When attacker has not yet secured heel grip and their knee-line control is momentarily reduced during grip transition",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "Complete escape from the leg entanglement, recovering to open guard or standing position with full defensive structure",
         "risk": "High risk if attempted while attacker has heel grip—the extraction movement can accelerate rotational damage to the knee"
       }
@@ -529,7 +529,7 @@
         "how": "Protect the heel and address the inside-foot frame. As the knee-line clamp loosens, recover a facing angle and a standard 50-50 configuration without turning through a captured heel."
       },
       {
-        "outcome": "Open Guard/Bottom",
+        "outcome": "Open Guard/Top",
         "how": "Bridge explosively when the attacker lightens knee-line control to transition hands from positional control to heel hunting grips. Frame against their hips with both hands and extract your trapped leg through internal hip rotation, threading the leg free from the entanglement and immediately establishing distance to recover open guard."
       }
     ],

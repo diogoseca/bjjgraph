@@ -92,7 +92,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Top",
+      "to": "Half Guard/Bottom",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -252,7 +252,7 @@
         "counter": "Bottom player steps their free leg over your head to establish a defensive hook behind your shoulder",
         "effectiveness": "Medium",
         "your_response": "Angle your body further away from their free leg during the pivot to increase the distance they must cover. If they do step over, you may need to transition to Half Guard passing or return to standard Backside 50-50 to re-attack rather than forcing a compromised kneebar finish against the defensive hook.",
-        "targets_outcome": "Half Guard/Top"
+        "targets_outcome": "Half Guard/Bottom"
       },
       {
         "counter": "Bottom player rolls in the direction of the kneebar to relieve hyperextension pressure on the knee",
@@ -509,7 +509,7 @@
       {
         "action": "Step your free leg over the attacker's head to establish a defensive hook behind their shoulder, then use this hook to rotate your body toward them and begin extracting your trapped leg from their control",
         "when_to_use": "When the attacker has begun leg isolation but has weak upper body control with their free leg. Effective when your free leg has sufficient mobility and the attacker is focused on heel grip rather than your upper body.",
-        "targets_outcome": "Half Guard/Top",
+        "targets_outcome": "Half Guard/Bottom",
         "if_successful": "The defensive hook disrupts the attacker's perpendicular angle and creates space to extract your trapped leg, allowing transition to Half Guard top position",
         "risk": "Requires timing and hip mobility - if the attacker angles away from your stepping leg or has established strong upper body control, the step-over will fail and you may be worse off"
       }
@@ -521,7 +521,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Top",
+        "outcome": "Half Guard/Bottom",
         "how": "Successfully step your free leg over the attacker's head to establish a defensive hook, then rotate to face them and extract your trapped leg into a Half Guard top position where you maintain top pressure and can begin passing"
       },
       {

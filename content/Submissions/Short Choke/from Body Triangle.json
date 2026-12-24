@@ -118,7 +118,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -217,7 +217,7 @@
         "counter": "Turning into the attacker to face them and relieve collar pressure",
         "effectiveness": "Medium",
         "your_response": "The body triangle should prevent significant rotation, but if they begin turning, follow their movement with hip adjustment and consider transitioning to a bow and arrow choke or armbar as their turn exposes new attack angles. Use the seatbelt to pull them back square if the turn is minimal.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Attacking the body triangle lock to create space and escape",
@@ -481,7 +481,7 @@
       {
         "action": "Turn into the attacker with frame and hip escape",
         "when_to_use": "When the body triangle is slightly loose or the opponent has committed both hands to the choke setup, creating a window for rotation",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Escapes back control entirely and achieves a face-to-face position where you are in the opponent's closed guard, eliminating all back attack threats",
         "risk": "If the body triangle is tight, the rotation attempt fails and you exhaust significant energy while remaining in the same position"
       },
@@ -499,7 +499,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Turn fully into the attacker by using frames and hip escapes when their body triangle loosens during grip transitions, achieving a face-to-face position where you are on top in their closed guard with no back exposure"
       }
     ],

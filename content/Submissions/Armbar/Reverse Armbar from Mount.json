@@ -81,7 +81,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -236,7 +236,7 @@
         "counter": "Stacking pressure by driving forward during setup",
         "effectiveness": "Medium",
         "your_response": "Use their forward pressure to facilitate your rotation by timing the reversal as they press. Their momentum helps your rotation. Alternatively, abandon the reverse armbar and transition to triangle or omoplata.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -525,7 +525,7 @@
       {
         "action": "Bridge explosively and turn into the attacker during their rotation to collapse their base",
         "when_to_use": "When the attacker is mid-rotation and their balance is compromised, before they plant their legs in the new position",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You disrupt the attacker's rotation, free your arm, and recover to closed guard or half guard",
         "risk": "Explosive bridging while arm is trapped can increase joint stress if the attacker maintains grip during the disruption"
       }
@@ -541,7 +541,7 @@
         "how": "Disrupt the attacker's rotation by rolling with their movement or bridging explosively during the transitional phase, forcing them to abandon the submission and return to standard mount where you resume mount escape sequences"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Bridge into the attacker during mid-rotation to collapse their base, free your arm during the scramble, and immediately close your guard around their waist before they can reestablish top control"
       }
     ],

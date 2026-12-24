@@ -122,7 +122,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 17,
         "nogi": 17
@@ -205,7 +205,7 @@
         "counter": "Arm extraction where opponent rotates their elbow inward and pulls the trapped arm free from the leg configuration",
         "effectiveness": "Medium",
         "your_response": "If extraction begins, increase knee pressure toward the mat to tighten the leg clamp on their arm. If the arm continues extracting, immediately transition to triangle choke since their head is already positioned between your legs, or switch to armbar by controlling their wrist and swinging your leg over their face.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Stacking defense where opponent drives forward and presses their weight into the attacker to relieve rotation and compress the guard",
@@ -485,7 +485,7 @@
       {
         "action": "Arm extraction by rotating your elbow inward and pulling the trapped arm free while using your free hand to push against the attacker's controlling leg",
         "when_to_use": "When you have managed to create even slight space between the attacker's leg and your shoulder through posturing or lateral movement",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You free your arm from the omoplata configuration and can recover to guard, though the attacker may immediately transition to triangle or armbar",
         "risk": "Partial extraction can leave you in a worse position if the attacker transitions to triangle choke as your arm comes free, since your head is already between their legs."
       }
@@ -501,7 +501,7 @@
         "how": "Execute the forward roll escape before the attacker can anchor your hips with their belt grip, or posture up enough to neutralize the finishing pressure and force the attacker to reset their control"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully extract the trapped arm through elbow rotation and pulling while creating space with posture, then immediately close your guard to prevent the attacker from transitioning to triangle or armbar"
       }
     ],

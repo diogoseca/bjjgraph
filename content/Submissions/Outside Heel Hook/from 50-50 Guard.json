@@ -137,7 +137,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 19,
         "nogi": 19
@@ -248,7 +248,7 @@
         "counter": "Counter-attacking with their own heel hook on your exposed leg",
         "effectiveness": "Low",
         "your_response": "Maintain grip priority and focus on finishing your attack before theirs develops. Your established figure-four grip and advanced position in the finishing sequence gives you the advantage in a mutual heel hook exchange. Tuck your own heel defensively with knee rotation while continuing your attack.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -484,7 +484,7 @@
       {
         "action": "Leg extraction and disengage to standing",
         "when_to_use": "When grip fighting is failing and you cannot prevent heel exposure, or when the positional battle is clearly lost",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Removes your leg from the entanglement entirely and resets to a neutral standing or guard position",
         "risk": "Partial extraction while the attacker maintains heel control can expose your knee to even greater rotational stress during the extraction movement"
       }
@@ -500,7 +500,7 @@
         "how": "Strip the attacker's grips through persistent two-on-one grip fighting before the figure-four is locked, then recover inside position control to reverse to top position through hip elevation and sweep mechanics"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Extract your leg from the entanglement when the attacker overcommits to grip fighting, creating sufficient space to pull your heel free and transition to closed guard by wrapping your legs around the attacker's torso"
       }
     ],

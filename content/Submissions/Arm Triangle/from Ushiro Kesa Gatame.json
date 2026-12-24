@@ -122,7 +122,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -233,7 +233,7 @@
         "counter": "Opponent hooks your leg with their feet and recovers closed guard during the hip walk-around",
         "effectiveness": "Low",
         "your_response": "Maintain the arm triangle grip inside their closed guard and work to open the guard by posting your knee into their tailbone or standing to break the lock. Once the guard opens, immediately resume walking to the finishing angle. The arm triangle grip is still viable inside guard.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -495,14 +495,14 @@
       {
         "action": "Bridge toward the trapped-arm side and pull the attacker into closed guard",
         "when_to_use": "When the arm triangle is partially locked but the attacker has not fully sealed the position with their hip dropped and head low",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to pull the attacker into your closed guard where the arm triangle finishing angle is disrupted and chest compression is impossible",
         "risk": "A strong bridge against a well-positioned attacker may fail and waste critical energy reserves"
       },
       {
         "action": "Walk feet toward attacker's hips and recover guard by inserting knee shield",
         "when_to_use": "When the attacker has locked the grip but is still walking their hips toward the perpendicular finishing angle",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Disrupts the finishing mechanics by pulling the attacker back into a guard position where they cannot generate the chest-to-chest compression needed to complete the blood choke",
         "risk": "If the choke is already significantly tight, hip movement may accelerate the submission by driving your own shoulder deeper into your carotid"
       }
@@ -515,7 +515,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Bridge powerfully toward the trapped-arm side while pulling the attacker into your closed guard. The guard position disrupts the perpendicular finishing angle and eliminates the chest-to-chest compression required to complete the arm triangle blood choke."
       },
       {

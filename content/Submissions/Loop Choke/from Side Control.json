@@ -79,7 +79,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -228,7 +228,7 @@
         "counter": "Defender shrimps away explosively to create distance and recover guard before choke is locked",
         "effectiveness": "Medium",
         "your_response": "Follow their hip escape by maintaining collar grip and driving your shoulder forward. Their shrimping motion can actually tighten the collar around their neck if you maintain grip depth. If they create significant distance, use the collar grip as an anchor to pull yourself back into chest-to-chest contact. The collar grip gives you a tether that makes their shrimp less effective than against standard side control.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Defender turns into you attempting to go to turtle position to escape the collar pressure",
@@ -500,7 +500,7 @@
       {
         "action": "Bridge explosively toward the attacker when they release hip control to reach for the secondary lapel grip",
         "when_to_use": "The moment the attacker's hip-control hand leaves your body to grab the lapel—their base is compromised with both hands occupied on collar work",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Bridge disrupts side control entirely, creating space to recover half guard or closed guard before the loop is established",
         "risk": "Failed bridge expends significant energy, and the attacker may use the collar grip as an anchor to maintain position through the bridge"
       },
@@ -526,7 +526,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time an explosive bridge to the exact moment the attacker releases hip control to reach for the secondary lapel grip, creating a structural weakness in their side control that allows full guard recovery"
       },
       {

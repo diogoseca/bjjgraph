@@ -118,7 +118,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -211,7 +211,7 @@
         "counter": "Opponent bridges explosively during the step-over phase to create a scramble",
         "effectiveness": "Low",
         "your_response": "The bridge is poorly timed if you have committed to the rotation - your weight is already transitioning over their head. Ride the bridge by continuing your rotation and using their upward momentum to accelerate your drop to belly down. If the bridge disrupts your balance, maintain wrist control and settle into whatever top position is available.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -450,7 +450,7 @@
       {
         "action": "Hitchhiker escape - rotate thumb toward the floor and spin your body to follow the arm, removing the hyperextension angle",
         "when_to_use": "Late phase - when belly down is established and grip defense is failing, as a last-resort escape before the arm fully extends",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Removes the hyperextension angle and allows you to spin through to a position where you can recover guard",
         "risk": "Requires precise timing and mobility - if the attacker has tight knee squeeze, the rotation may be blocked, leaving you in a worse position with an extended arm"
       }
@@ -462,7 +462,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute the hitchhiker escape during the late transition phase by rotating your thumb toward the floor and spinning your entire body to follow the arm rotation. This removes the hyperextension angle and creates enough space to pull your arm free and recover closed guard as the attacker's position collapses."
       },
       {

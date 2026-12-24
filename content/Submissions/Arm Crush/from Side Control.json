@@ -84,7 +84,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -219,7 +219,7 @@
         "counter": "Turning toward you to escape side control",
         "effectiveness": "High",
         "your_response": "This is the most effective defense. Counter by using your far arm control on their far shoulder to prevent the turn. If they begin turning successfully, abandon the Arm Crush and transition to taking their back or moving to north-south position.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Straightening the trapped arm completely",
@@ -513,14 +513,14 @@
       {
         "action": "Turn into the attacker by bridging toward them and driving your near shoulder into their chest",
         "when_to_use": "Mid-stage - when the grip is partially established but full crushing pressure has not been applied",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Nullifies the crushing angle and may create enough space to recover half guard or escape to turtle",
         "risk": "Medium - turning aggressively may expose your back if the attacker releases the grip and transitions"
       },
       {
         "action": "Explosive bridge and roll toward the trapped arm side while gripping attacker's far elbow",
         "when_to_use": "Late stage emergency - when grip is locked and pressure is building but not yet at maximum",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Disrupts attacker's base and may create enough space to extract the arm or recover guard",
         "risk": "High - if the bridge fails, you return to the mat with the attacker's grip still locked and they can immediately reapply maximum pressure"
       }
@@ -535,7 +535,7 @@
         "how": "Extract the trapped elbow early before the figure-four grip is established by pulling it tight to your hip and shrimping away from the attacker's wedge attempt"
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Bridge toward the attacker to nullify the crushing angle, then use the space created to insert your knee and establish half guard with a knee shield to prevent re-establishment of the Arm Crush"
       }
     ],

@@ -88,7 +88,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Bottom",
+      "to": "Open Guard/Top",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -232,13 +232,13 @@
         "counter": "Opening guard immediately and transitioning to different guard",
         "effectiveness": "High",
         "your_response": "Smart opponent opens guard voluntarily before pressure builds, moving to open guard, butterfly, or scrambling position. This achieves your goal of opening guard but maintains opponent's defensive control.",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Framing against hips and creating distance",
         "effectiveness": "Medium",
         "your_response": "Opponent uses frames on your hips to push away creating space that reduces neck pressure. You can counter by sitting back and maintaining hand position, but effectiveness drops significantly.",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Hand fighting to break finger clasp",
@@ -250,7 +250,7 @@
         "counter": "Angle change and hip escape",
         "effectiveness": "Medium",
         "your_response": "By angling body and shrimping, opponent can reduce compression angle making technique less effective. Creates opportunities for them to establish better guard position or sweep.",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       }
     ],
     "common_errors": [
@@ -572,7 +572,7 @@
       {
         "action": "Open guard voluntarily, frame against hips, and transition to open guard or butterfly guard",
         "when_to_use": "When neck compression has begun building and you cannot break the hand clasp or posture - prioritize safety over position",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "Immediately relieves all cervical pressure by removing the mechanical trap that your own closed guard creates, allowing you to establish safe distance",
         "risk": "You sacrifice closed guard position, but this is always the correct trade when cervical spine safety is at stake - you can recover guard or work from open guard"
       },
@@ -595,7 +595,7 @@
         "how": "Prevent the setup entirely through proactive grip fighting and posture breaking, or disrupt the technique in early stages by stripping the hand clasp and pulling attacker's posture down to your chest"
       },
       {
-        "outcome": "Open Guard/Bottom",
+        "outcome": "Open Guard/Top",
         "how": "Open guard voluntarily before pressure becomes dangerous, frame against hips to create distance, and transition to butterfly guard or feet-on-hips open guard where you maintain defensive control and offensive options"
       }
     ],

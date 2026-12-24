@@ -88,7 +88,7 @@
       "result": "failure"
     },
     {
-      "to": "Inside Ashi-Garami/Top",
+      "to": "Inside Ashi-Garami/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -237,7 +237,7 @@
         "counter": "Opponent attacks your exposed leg with counter kneebar or heel hook",
         "effectiveness": "High",
         "your_response": "This is the primary danger of 50-50. If opponent establishes control on your foot, you must simultaneously finish your attack quickly (competition) or release and defend (training). Never ignore counter-attacks to your own leg. Consider preemptively hiding your heel by turning it away.",
-        "targets_outcome": "Inside Ashi-Garami/Top"
+        "targets_outcome": "Inside Ashi-Garami/Bottom"
       },
       {
         "counter": "Opponent bridges and rolls, attempting to invert or stack you",
@@ -557,7 +557,7 @@
       {
         "action": "Counter-attack opponent's exposed leg with your own kneebar or heel hook threat",
         "when_to_use": "When opponent has committed to their kneebar attack and their own leg becomes accessible—the 50-50 symmetry means both legs are vulnerable simultaneously",
-        "targets_outcome": "Inside Ashi-Garami/Top",
+        "targets_outcome": "Inside Ashi-Garami/Bottom",
         "if_successful": "Opponent must abandon their attack to defend their own leg, or a mutual submission exchange occurs where the faster or better-positioned practitioner wins",
         "risk": "Counter-attacking while being attacked creates a race condition—if your technique is slower, you may be submitted before your counter takes effect"
       },
@@ -580,7 +580,7 @@
         "how": "Successfully retract your foot from opponent's armpit control and sit up to face them, reestablishing neutral 50-50 engagement where neither player has a submission advantage"
       },
       {
-        "outcome": "Inside Ashi-Garami/Top",
+        "outcome": "Inside Ashi-Garami/Bottom",
         "how": "Counter-attack opponent's exposed leg during their kneebar attempt, forcing them to release your leg and defend against your leg entanglement, reversing the attacking dynamic"
       }
     ],

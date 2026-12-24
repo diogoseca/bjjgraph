@@ -129,7 +129,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -217,7 +217,7 @@
         "counter": "Explosive bridge and hip escape to create space and recover to guard",
         "effectiveness": "Low",
         "your_response": "Ride the bridge by flattening your hips and maintaining tight chest connection. Use your hooks to absorb the hip movement. The figure-four grip holds through bridging if your elbow control is solid. Resume pressure once they settle.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -474,7 +474,7 @@
       {
         "action": "Explosive bridge and hip escape toward the Kimura side to recover guard position",
         "when_to_use": "When the attacker commits weight to the Kimura and loosens back control to focus on the submission finish",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Escapes back control entirely and recovers to closed guard or half guard, eliminating both the Gift Wrap and Kimura threats",
         "risk": "If the bridge fails, it can accelerate the Kimura finish by creating additional space for the attacker to rotate"
       },
@@ -493,7 +493,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time an explosive bridge and hip escape to coincide with the attacker's weight commitment to the Kimura finish, using the momentary loosening of back control to slide hips out and recover to closed guard"
       },
       {

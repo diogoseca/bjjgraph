@@ -87,7 +87,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 22,
         "nogi": 22
@@ -223,7 +223,7 @@
         "counter": "Roll forward or granby to escape the truck and recover guard",
         "effectiveness": "Medium",
         "your_response": "Stay tight to the hips to smother the roll. If they commit to the roll, follow their hips to keep the twister hook and re-establish the truck, or take the back as they expose it. Do not release the far leg prematurely as this grants them the escape for free.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Widen base and post far leg to prevent isolation before split is loaded",
@@ -533,7 +533,7 @@
       {
         "action": "Forward roll or granby over the attacker to escape the truck entanglement",
         "when_to_use": "When the split is partially loaded and you cannot free your legs through direct extraction. This is a late-stage escape that uses momentum to clear the leg entanglement.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You clear the truck entanglement entirely and recover a guard, conceding a degraded position but escaping the submission. Preferable to taking the tap.",
         "risk": "Attacker may follow your roll and re-establish the truck or take the back. The roll itself can cause injury if the split is already deep and you roll against the stretching direction."
       }
@@ -549,7 +549,7 @@
         "how": "Strip the twister hook by pulling your knee to your chest and prying their hooking foot off your shin, neutralizing the split. The attacker may still hold a degraded truck, so keep squaring up and working to fully extract your leg and turn into them."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Use a forward roll or granby over the attacker to escape the truck entanglement and recover a guard. While this concedes a degraded bottom position, it eliminates the groin stretch immediately. Re-guard and rebuild from there."
       }
     ],
