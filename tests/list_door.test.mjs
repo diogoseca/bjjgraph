@@ -8,7 +8,8 @@
 //      gives up on a technique the graph does not know, a menu the player opened meanwhile, and an app taken down;
 //   4b a payload that lands leaves the menu up; everything else that shut it shuts it (list-door.spec.ts 6 has the landing itself);
 //   6  a received class: kept after the first pull, once, never a second copy of one the account holds, never another class;
-//   8  (and 8b) two tabs of one browser on the class's link: Save in the second keeps no second copy, signed in like the first or still a guest's;
+//   8  (8b, 8c) two tabs of one browser on the class's link: Save in the second keeps no second copy, signed in like the first or still a
+//      guest's; and where that tab cannot be signed in, the class is kept all the same;
 //   9  the note of a class's Save is left by a tab that cannot keep it;
 //   7  a class refused while a sign-up waits for its mail is taken out of the sign-in's note;
 //   5  the guest's foot: a definite guest with Master the game shut, and nobody else; an account still being verified is no guest.
@@ -189,12 +190,12 @@ test("7. a class refused while a sign-up waits for its mail is not owed: the not
 async function twoTabs(run) {
   const rows = new Map(), cloud = new Map(), code = { is: "" }, clone = (x) => JSON.parse(JSON.stringify(x)), IDS = ["Transitions/A", "Transitions/B", "Transitions/C", "Transitions/D"], shared = { session: null };
   const storage = { getItem: (k) => rows.get(k) ?? null, setItem: (k, v) => { rows.set(k, String(v)); }, removeItem: (k) => { rows.delete(k); }, key: (i) => [...rows.keys()][i], get length() { return rows.size; } };
-  const at = { pathname: "/", search: "", hash: "" }, old = {}, later = setTimeout, left = new Set(), world = { setTimeout: (f, ms, ...x) => { const id = later(f, shared.hurry && ms > 1000 ? ms / 50 : ms, ...x); left.add(id); return id; },  location: at, localStorage: storage, window: { __NG_EPOCH_DAY__: 20402, __SUPABASE_URL: "https://accounts.example", location: at } };
+  const at = { pathname: "/", search: "", hash: "" }, old = {}, later = setTimeout, left = new Set(), open = [], world = { setTimeout: (f, ms, ...x) => { const id = later(f, shared.hurry && (ms > 1000 || ms === 250) ? ms / 50 : ms, ...x); left.add(id); return id; },  location: at, localStorage: storage, window: { __NG_EPOCH_DAY__: 20402, __SUPABASE_URL: "https://accounts.example", location: at } };
   for (const k in world) { old[k] = Object.getOwnPropertyDescriptor(globalThis, k); Object.defineProperty(globalThis, k, { configurable: true, writable: true, value: world[k] }); }
   const tab = (path) => {
-    let app; const t = { path, said: [], reads: 0, get app() { return app; } };
+    let app; const t = { path, said: [], reads: 0, get app() { return app; } }; open.push(t);
     const auth = { neuralSyncVersion: 2, isAuthenticated: () => !!shared.session, resolveNeuralUser: async () => { t.reads++; if (t.offline) throw new Error("no answer"); if (t.silent) await new Promise(() => {}); return t.ended ? null : shared.session; },
-      pullNeural: async (id) => ({ userId: id, blob: cloud.has(id) ? clone(cloud.get(id)) : null }), pushNeural: async (b, id) => { cloud.set(id, clone(b)); return true; } };
+      pullNeural: async (id) => t.unread ? Promise.reject(new Error("not read")) : ({ userId: id, blob: cloud.has(id) ? clone(cloud.get(id)) : null }), pushNeural: async (b, id) => { cloud.set(id, clone(b)); return true; } };
     const host = ngProgressCreateHost({ storage, resolveUser: () => auth.resolveNeuralUser(), hold() {}, mount(b) {
       const a = app = new Component({}); host.bind(a, b);
       for (const f of ["_publishKnowledge", "_applyLayers", "_refreshChallengeEvidence", "updateAccountUI", "track", "fx", "_paintBadge", "_setShareCue", "_refreshListSurfaces", "requestFrame", "_syncHideMoves", "_offerShare", "_revealLists", "setFocusIdxSet", "_openReturn"]) a[f] = () => {};
@@ -210,11 +211,13 @@ async function twoTabs(run) {
       // the sign-in as this tab makes it: heard by it alone (a guest's tab loads no sign-in code, so no other guest's tab hears it)
       signIn: async (id = "P") => { shared.session = { id, email: "p@example.com" }; app._applyUser(shared.session); await settled(() => app._pulled); } });
   };
+  /** a browser never used: every tab of the round before is closed (one left open goes on writing into this one's storage), and nothing is stored */
+  const fresh = () => { for (const t of open.splice(0)) t.app?.destroy(); for (const id of left) clearTimeout(id); left.clear(); rows.clear(); cloud.clear(); shared.session = null; shared.hurry = false; };
   const settled = async (is, ms = 4000) => { for (const end = Date.now() + ms; Date.now() < end; ) { if (is()) return true; await new Promise((r) => setTimeout(r, 10)); } return false; };
   try {
     const maker = tab("/"); await maker.boot(); const id = maker.app.newList(); for (const x of IDS.slice(0, 3)) maker.app.addToList(x, id);
-    code.is = maker.app.listShareCode(id); assert.ok(code.is, "premise: the class has a link"); maker.app.deleteList(id); maker.app.destroy(); rows.clear();
-    await run({ tab, link: "/l/" + code.is, IDS, CLASS: IDS.slice(0, 3).join(), settled, rows, cloud, shared, pause: () => new Promise((r) => setTimeout(r, 450)) });
+    code.is = maker.app.listShareCode(id); assert.ok(code.is, "premise: the class has a link"); maker.app.deleteList(id); fresh();
+    await run({ tab, link: "/l/" + code.is, IDS, CLASS: IDS.slice(0, 3).join(), settled, rows, shared, fresh, pause: () => new Promise((r) => setTimeout(r, 450)) });
   } finally { for (const id of left) clearTimeout(id); for (const k in world) { if (old[k]) Object.defineProperty(globalThis, k, old[k]); else delete globalThis[k]; } }   // (a tab's own timers would hold the process for minutes)
 }
 const offered = (t) => !!t.app._sharedIncoming;
@@ -233,10 +236,10 @@ test("8. two tabs on one class's link, both signed in: Save in the second keeps 
   assert.deepEqual([two.lists().sort(), two.said.at(-1)], [[CLASS, IDS.slice(1, 3).join()].sort(), "Saved"], "one technique taken out of it since: the class is kept whole, beside it");
 }));
 
-test("8b. a guest's tab, signed in since in another tab: Save there makes this tab the account's, and keeps the class once", () => twoTabs(async ({ tab, link, CLASS, settled, pause, rows, shared }) => {
+test("8b. a guest's tab, signed in since in another tab: Save there makes this tab the account's, and keeps the class once", () => twoTabs(async ({ tab, link, CLASS, settled, pause, rows, fresh }) => {
   const guests = () => { const k = [...rows.keys()].find((x) => /owner/.test(x) && /guest/.test(x)), b = k && JSON.parse(rows.get(k)); return Object.values((b && (b.blob || b).lists) || {}).length; };
   for (const [what, before, moved, first] of [["the other tab kept it", true, false, "Already saved"], ["and this one has gone on to another page", true, true, "Already saved"], ["the other tab did not keep it", false, false, "Saved"], ["nor did it, and this one has gone on", false, true, "Saved"]]) {
-    rows.clear(); shared.session = null;
+    fresh();
     const one = tab(link), two = tab(link); await one.boot(); await two.boot(); two.app.prep["Mount|Top"] = 3;
     await one.signIn(what); if (before) one.app._saveClass();
     assert.deepEqual([two.app._progressOwner.kind, offered(two), two.app._listDoor()], ["guest", true, false], what + ", premise: the other tab heard of no sign-in, offers the class, and has no door");
@@ -251,17 +254,25 @@ test("8b. a guest's tab, signed in since in another tab: Save there makes this t
   }
 }));
 
-test("8c. that sign-in fails, was ended since, or never answers: the class is kept in this browser, once, however often Save is pressed", () => twoTabs(async ({ tab, link, CLASS, settled, pause, rows, shared }) => {
+test("8c. that sign-in fails, was ended since, or never answers: the class is kept in this browser, once, however often Save is pressed", () => twoTabs(async ({ tab, link, CLASS, settled, pause, fresh, shared }) => {
   for (const [how, what] of [["offline", "the account's service refuses"], ["ended", "the stored session is over"], ["silent", "the service never answers"]]) for (const presses of [1, 3]) {
-    rows.clear(); shared.session = null; shared.hurry = false; const two = tab(link); await two.boot(); two.app.prep["Mount|Top"] = 3;
+    fresh(); const two = tab(link); await two.boot(); two.app.prep["Mount|Top"] = 3;
     shared.session = { id: "Q", email: "q@example.com" }; two[how] = true; shared.hurry = how === "silent";   // (its few seconds, 50 times faster)
     for (let i = 0; i < presses; i++) two.app._saveClass();
     assert.ok(await settled(() => two.lists().length), `${what}, ${presses}: kept`); await pause();
     assert.deepEqual([two.app._progressOwner.kind, two.lists(), offered(two), two.said.filter((x) => /[Ss]aved/.test(x)), two.app.prep["Mount|Top"]], ["guest", [CLASS], false, ["Saved"], 3], `${what}, ${presses}: once, as a guest's, and said once`);
     assert.ok(two.reads >= 1, "premise: the account was asked for");
   }
+  // the sign-in goes through and the account's lists cannot be read: kept in the account's copy in this browser, where the other tab's Save stands too
+  for (const [moved, other, want] of [[false, false, "Saved"], [true, false, "Saved"], [true, true, "Already saved"]]) {
+    fresh(); const one = tab(link), two = tab(link); await one.boot(); await two.boot(); await one.signIn(); if (other) one.app._saveClass();
+    two.unread = true; shared.hurry = true; if (moved) two.path = "/Positions/Mount/Top";
+    two.app._saveClass(); const what = `not read, ${moved ? "gone on to another page" : "on the class's page"}${other ? ", kept in the other tab" : ""}`;
+    assert.ok(await settled(() => two.lists().length && !offered(two)), what + ": kept"); await pause();
+    assert.deepEqual([two.app._progressOwner.kind, !!two.app._pulled, two.lists(), two.said.at(-1)], ["account", false, [CLASS], want], what + ": once");
+  }
   // a guest where nobody is signed in: the account is not asked for at all, so no sign-in code is loaded for them
-  rows.clear(); shared.session = null; shared.hurry = false; const guest = tab(link); await guest.boot(); const asked = guest.reads; guest.app._saveClass();
+  fresh(); const guest = tab(link); await guest.boot(); const asked = guest.reads; guest.app._saveClass();
   assert.deepEqual([guest.lists(), guest.reads - asked], [[CLASS], 0], "nobody signed in: kept at once, and no account asked for");
 }));
 

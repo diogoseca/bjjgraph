@@ -29313,3 +29313,19 @@ The first card of "Master the game" waits in an empty frame, 3 seconds at most (
 What a player can do with practice still open was measured by pressing every control of the page at 1440x900 and 390x844: Feedback is the one field; Settings, the account and the legal pages hold the focus the same way; "/" leaves practice for the search, so no card comes there. A card the player opens takes the focus as before.
 
 **Tests.** `e2e/journeys/practice-card-frame.spec.ts` 5 to 9, and its header's list of what was not covered is one line shorter.
+
+## v1.424.5 — Four small faults: the ruleset changed in mid-session, a press with no time stamp, a class kept twice, a sign-in's note used up (24 Dec 2026)
+
+**1. Gi changed to no-gi in mid-session.** A session under way keeps the plan it was made with, so it could hold moves the other ruleset does not deal (39 moves at 26 seats are dealt in gi alone). A place that owed only such moves had no "Guess the moves" card to open and still counted as owing them: the › before it was lit and did nothing, and with every card answered the day never ended. Two places asked the question, each by itself; one function answers it now (`_moveOwed`, `neural/src/app.src.jsx`): not answered today, and dealt at its seat in the ruleset played now. The rows are not touched: back in gi the moves are asked again.
+
+**2. A press with no time stamp.** A list or a bar redrawn under a press takes no press for 400 ms, by the clock and by the press's own stamp against the stamp of the event that drew it. An event stamped 0 that drew it stood 0 ms from every later one stamped 0, so such presses were refused for good. Both stamps must be there to be compared (`_held`).
+
+**3. A class kept twice from two tabs.** A shared class open in two tabs, saved in the first: the second still offered it, and Save there made a second list. Two ways led there. With both tabs signed in, the second had not read what the first wrote: Save writes what this tab holds first, which brings the other tab's lists in, and then asks the lists (`saveSharedList`). And a guest's tab hears of no sign-in made in another tab, because it loads no sign-in code: its Save went into the guest's copy, which joins the account later, as a second list. Now Save asks whether this browser holds a session (one key of its storage), and only then signs this tab in and keeps the class in the account after its first pull (`_saveClass`). A sign-in that fails, was ended since, or does not answer in 5 seconds: the class is kept in this browser, once, as before; and so it is when the account is reached but its lists cannot be read. Lists saved twice before this are left as they are.
+
+**4. A sign-in's note used up by the wrong tab.** Save on a class can send a guest to a sign-up whose confirmation comes by mail. The first tab that hears of it takes the note that says what to keep; if that was the asking tab, by then on another page, nobody kept the class and nobody said so. A tab that cannot keep the class leaves the note, uncounted, to the tab that can (`_signinCompleted`). Every other note is spent as before.
+
+**5. The held hand.** The comment above `_handHeld` said "up to 800 ms": that is one hold. With the card, the article and the film all late, two in a row came to 1,487 ms, and to 1,549 on a computer slowed six times. A mutant that nothing had killed, a map left deaf after a press inside the hold, has a row and a test now.
+
+**Not mended here.** While the sign-in of 3 is under way (its code is loaded by the press), Save shows nothing for that moment.
+
+**Tests.** `tests/master_cloze.test.mjs`, `tests/press_hold.test.mjs`, `tests/list_door.test.mjs` 8, 8b, 8c and 9 (two tabs with one storage, each writing 0.4 s after a change, as for a player); `e2e/journeys/card-faults.spec.ts` ("gi changed to no-gi in mid-session"), `e2e/journeys/list-door.spec.ts` 14. All red on the app before.

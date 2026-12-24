@@ -13328,10 +13328,11 @@ class Component extends DCLogic {
    * account's own lists are in, and what it answered of this link before: one it holds whole is not kept twice (`saveSharedList`). Only
    * the class on offer here, by its whole code. A pull that fails keeps nothing: the class stays on offer. ONCE: the note is taken by one
    * tab and is gone (`_signinCompleted`), so neither a reload nor another tab keeps it again. Not now, Escape and a closed form write no
-   * note. `was` (`_saveClass`): the class as the guest's tab had it on offer, for a page whose address is no longer its link.
+   * note. `was` (`_saveClass`): the class as the guest's tab had it on offer, for a page whose address is no longer its link; it was
+   * pressed to be kept, so with no pull by the last look it is kept all the same, in the account's copy in this browser.
    */
   _listBack(id, n = 40, was) {
-    const on = this._idIndex && this._pulled;
+    const on = this._idIndex && (this._pulled || (was && n <= 0));
     if (this.__ngDestroyed || (this._pickEl && /\//.test(id))) return;
     if (on && was) this._sharedIncoming = this._sharedIncoming || was;
     if (on && this._sharedIncoming?.code === id) { this.saveSharedList(); return; }
@@ -14464,7 +14465,7 @@ class Component extends DCLogic {
    * SAVE, PRESSED (v1.424.5). A guest's tab loads no sign-in code, so it hears of no sign-in made in another tab: it plays the guest's copy
    * on, and a class kept there joins the account later, beside the one the other tab kept. So where the browser holds a session this tab
    * signs in first, and the account's own instance keeps the class after its first pull, as the way back from a sign-in does
-   * (`_listBack`); what the guest practised joins by the ordinary join. The sign-in code is loaded by this press alone, and only where a
+   * (`_listBack`; without it, after 5 s); what the guest practised joins by the ordinary join. The sign-in code is loaded by this press alone, and only where a
    * session is stored (one key of the browser's storage, `isAuthenticated`). A sign-in that fails, was ended since, or gives no answer in
    * 5 s: kept here, as a guest's, once, as before. Copies made before this are left as they are. tests/list_door.test.mjs 8, 8b, 8c
    */
@@ -14473,7 +14474,7 @@ class Component extends DCLogic {
     if (this._progressOwner?.kind === "guest" && this._auth()?.isAuthenticated?.()) {
       await Promise.race([this._initAuth(), new Promise((r) => setTimeout(r, 5000))]);
       const now = this._progressHost.live();
-      if (now !== this) { now?._listBack(inc.code, 40, inc); return; }
+      if (now !== this) { now?._listBack(inc.code, 20, inc); return; }
     }
     this.saveSharedList();
   }
@@ -26076,7 +26077,8 @@ class Component extends DCLogic {
   // MAY A PRESS ON THE MAP ACT YET? (v1.416.3.) The one answer, asked at BOTH ENDS of a press (`attachInput`): one that begins or
   // ends while the map waits does nothing, on the bare map or on a place; a drag, a pinch, a wheel and Esc never ask.
   //  · THE HAND IS HELD HIDDEN (G0): after a landing `_readerHold` keeps it `data-reader-pending` while the article is laid out, for up to
-  //    800 ms A HOLD: two in a row, a landing and then a layout of its own, came to 1,487 ms on a computer slowed six times. Hidden, it takes no press, so one aimed at a card reached the map behind it, and one press there closes the page and
+  //    800 ms A HOLD: with the card, the article and the film all late, two in a row came to 1,487 ms, and to 1,549 on a computer slowed
+  //    six times. Hidden, it takes no press, so one aimed at a card reached the map behind it, and one press there closes the page and
   //    files the roll. Its LIFTER is `_readerHold` (every layout of the reader), and with cards in the hand it always comes: the hold
   //    arms a timer for its own end, and `layoutNow` waits only for a press on the card or the hand, which nothing hidden can take.
   //    WITHOUT CARDS THE MARK CAN OUTLIVE THE HOLD: a reference page's layout returns before `_readerHold`, so a Principle opened inside
