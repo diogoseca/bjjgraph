@@ -35,11 +35,11 @@
     },
     "description": {
       "type": "string",
-      "description": "SEO meta description 150-160 characters",
+      "description": "SEO meta description 140-160 characters",
       "minLength": 140,
       "maxLength": 180,
       "examples": [
-        "Master standing position in BJJ. Complete guide to grips, takedowns, guard pulls, and maintaining balance with offensive and defensive strategies."
+        "Standing is where a match begins, with both people on their feet. Grips, posture and balance decide who gets the takedown and who has to pull guard."
       ]
     },
     "tags": {
