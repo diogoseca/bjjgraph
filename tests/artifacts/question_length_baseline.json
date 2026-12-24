@@ -3,7 +3,7 @@
     "note": "THE QUESTION-LENGTH RATCHET (scripts/check_question_length.py, ci-validate): playable flashcard questions over 70 characters, counted per card in content/Positions, content/Submissions and content/Transitions. Any other count fails; move it only with `python3 scripts/check_question_length.py --accept --reason \"...\"`, never by hand.",
     "min_cards": "a floor on the cards READ, not on the corpus's size: a walk that reads a fraction of content/ must fail rather than pass with a low count. Set at about half the 21,719 playable cards of 1 Dec 2026."
   },
-  "over_target": 13670,
+  "over_target": 13662,
   "min_cards": 10000,
   "moves": [
     {
@@ -23,6 +23,12 @@
       "from": 13671,
       "to": 13670,
       "reason": "Side Control's card on turning away was replaced: its question is 53 characters, the old one 92"
+    },
+    {
+      "date": "2026-12-24",
+      "from": 13670,
+      "to": 13662,
+      "reason": "Eight long questions of the kneebar pages and of Sweep from Standing Guard are asked in fewer words, or left with a card that taught the finish as the escape"
     }
   ]
 }
